@@ -1,0 +1,200 @@
+{
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "spa:salmuera",
+   "spa:marino"
+  ],
+  "note": "salmuera is a headword of the olive oil standard; otherwise still sabor a mar, a anchoa"
+ },
+ "ax07": {
+  "status": "unsure",
+  "words": [
+   "spa:feculento"
+  ],
+  "note": "feculento names starch content and its filling, mealy effect, not a taste as such"
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "spa:frescor"
+  ],
+  "note": "settled noun for the cooling sensation, used of mint and of high-acid wine"
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "spa:frapé"
+  ],
+  "note": "loanword for crushed-ice drinks, mainly Mexico and the Americas; other forms are dish names"
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "spa:envolvente",
+   "spa:pegarse al paladar",
+   "spa:persistente"
+  ],
+  "note": "envolvente for the pleasant coating, pegarse al paladar for what clings; no noun for the film itself, so ax43.s0 stays unsure"
+ },
+ "ax44.s1": {
+  "status": "word",
+  "words": [
+   "spa:alimonado"
+  ],
+  "note": "learned but settled adjective; everyday speech still says sabor a limón"
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "spa:amoscatelado"
+  ],
+  "note": "wine-trade headword, muscat grape only"
+ },
+ "ax45.s4": {
+  "status": "word",
+  "words": [
+   "spa:confitado"
+  ],
+  "note": "wine-trade word for candied or jammy fruit, alt compotado; not limited to berries"
+ },
+ "ax49.s4": {
+  "status": "word",
+  "words": [
+   "spa:geranio"
+  ],
+  "note": "named wine fault; carnation and the rest only by olor a"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "spa:perfumado"
+  ],
+  "note": ""
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "spa:pepino"
+  ],
+  "note": "cucumber note, a headword of the olive oil standard for long-sealed oil; unripe fruit words (verde, pintón, biche, celeque) are taste and texture"
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "spa:alcanforado",
+   "spa:medicinal"
+  ],
+  "note": "camphor and medicine; single herbs still by olor a"
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "spa:vegetal"
+  ],
+  "note": "tasting term for green pepper, stalks and pods"
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "spa:resinoso",
+   "spa:balsámico"
+  ],
+  "note": ""
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "spa:leñoso",
+   "spa:aceituna helada"
+  ],
+  "note": "leñoso for old wood in coffee, madera húmeda in the oil standard; oak itself is amaderado or olor a roble"
+ },
+ "ax55.s0": {
+  "status": "word",
+  "words": [
+   "spa:acanelado"
+  ],
+  "note": "cinnamon only; clove and nutmeg by olor a"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "spa:avellanado",
+   "spa:almendrado"
+  ],
+  "note": "hazelnut and almond; other nuts by olor a"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "spa:malteado",
+   "spa:socarrado"
+  ],
+  "note": "malt; socarrado for scorched rice, Valencia"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "spa:acaramelado"
+  ],
+  "note": ""
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "spa:acaramelado"
+  ],
+  "note": "alt caramelizado"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "spa:lácteo",
+   "spa:láctico"
+  ],
+  "note": ""
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "spa:lácteo",
+   "spa:lechoso"
+  ],
+  "note": "lechoso leans to body and look"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "spa:ovejuno",
+   "spa:amoniacal"
+  ],
+  "note": "sheep's milk cheese and overripe rind; no general word for cheesy"
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "spa:aguardentoso",
+   "spa:alcohólico"
+  ],
+  "note": "raw spirit; rum, whisky by olor a"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "spa:marino",
+   "spa:yodado",
+   "spa:salino"
+  ],
+  "note": ""
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "spa:lubricante",
+   "spa:químico",
+   "spa:fenólico"
+  ],
+  "note": "lubricante is a headword of the olive oil standard"
+ }
+}

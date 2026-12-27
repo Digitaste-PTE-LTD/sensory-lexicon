@@ -1,0 +1,329 @@
+@ax62.s0
+西冷牛排/sirloin steak:ju,um,meat
+丁骨牛排/T-bone steak:ju,um,meat
+战斧牛排/tomahawk steak:ju,fa,meat
+臀肉牛排/rump steak:ch,um,meat
+侧腹牛排/flank steak:fib,ch,meat
+裙边牛排/skirt steak:fib,ju,meat
+牛臀盖肉/picanha:fa,ju,meat
+牛肩肉/beef chuck:fib,um,meat
+牛小排/beef short ribs:fa,ju,meat
+牛尾/oxtail:ge,fa,meat
+牛脸肉/beef cheek:ge,fib,meat
+牛肉末/minced beef:gr,ju,meat
+和牛/wagyu:mel,fa,meat
+水牛肉/buffalo meat:fib,ch,meat
+牦牛肉/yak meat:fib,ch,meat
+马肉/horse meat:sw,ch,meat
+驴肉/donkey meat:fib,um,meat
+袋鼠肉/kangaroo meat:ch,metal,meat
+老羊肉/mutton:ch,fa,meat
+山羊肉/goat meat:fib,ch,meat
+羊肩肉/lamb shoulder:fa,fib,meat
+羊蝎子/lamb spine:fib,um,meat
+羊肉卷/thin-sliced lamb rolls:fa,meat
+猪肋排/pork spare ribs:fa,ju,meat
+猪肩肉/pork shoulder:fib,ju,meat
+猪肘/pork hock:ge,fa,meat
+猪后腿肉/fresh pork leg:fib,um,meat
+猪小里脊/pork tenderloin:ju,um,meat
+松板肉/pork jowl:sp,fa,meat
+猪肉末/minced pork:gr,ju,meat
+黑猪肉/black pig pork:fa,ju,meat
+猪背膘/pork back fat:fa,waxy
+熟火腿/cooked ham:sa,ju,meat=猪后腿肉,食盐
+塞拉诺火腿/jamón serrano:sa,um,ferm=猪后腿肉,粗盐
+葡式生火腿/presunto:sa,um,meat=猪后腿肉,粗盐
+宣威火腿/Xuanwei ham:sa,um,ferm=猪后腿肉,食盐
+加蒙火腿/gammon:sa,ju,meat=猪后腿肉,食盐
+蜜汁火腿/honey-glazed ham:sw,sa,meat=火腿,蜂蜜
+火鸡火腿/turkey ham:sa,sp,meat=火鸡,食盐
+咸肉/salt-cured pork:sa,fa,meat=五花肉,食盐
+背脊培根/back bacon:sa,um,meat=猪里脊,食盐
+火鸡培根/turkey bacon:sa,ch,smoke=火鸡
+培根丁/lardons:sa,fa,smoke=培根
+潘切塔/pancetta:sa,fa,meat=五花肉,黑胡椒
+瓜恰莱/guanciale:fa,sa,meat=松板肉,黑胡椒
+萨洛/salo:fa,sa,meat=猪背膘,大蒜
+科帕火腿/coppa:sa,um,meat=猪梅花
+风干牛肉火腿/bresaola:sa,um,meat=牛肉
+土耳其香料腌牛肉/pastirma:sa,spice,meat=牛肉,葫芦巴,大蒜
+巴西咸牛肉干/carne seca:sa,ch,meat=牛肉,粗盐
+印尼甜牛肉干/dendeng:sw,ch,spice=牛肉,芫荽籽
+牛肉松/beef floss:sw,fib,meat=牛肉,白砂糖
+德式煎香肠/bratwurst:ju,sa,meat=猪肉末,肉豆蔻
+慕尼黑白香肠/Weisswurst:sm,ju,herb=小牛肉,欧芹
+梅特香肠/Mettwurst:sa,fa,smoke=猪肉末
+博洛尼亚肠/bologna sausage:sa,sp,meat=猪肉,牛肉
+意式茴香生香肠/salsiccia:ju,sa,swsp=猪肉末,茴香籽
+美式辣萨拉米/pepperoni:sa,ho,fa=猪肉,牛肉,甜椒粉
+法式干香肠/saucisson sec:sa,ch,ferm=猪肉
+梅盖兹香肠/merguez:ho,ju,spice=羊肉,孜然,辣椒粉酱
+内脏香肠/andouillette:ch,meat=猪大肠,洋葱
+法式白肠/boudin blanc:sm,sw,meat=猪肉,牛奶,蛋
+西班牙萨拉米/salchichón:sa,fa,spice=猪肉,黑胡椒
+墨西哥鲜辣肠/Mexican chorizo:ho,so,fa=猪肉末,辣椒,醋
+阿根廷烤肠/chorizo criollo:ju,sa,smoke=猪肉,牛肉,大蒜
+葡式熏蒜肠/linguiça:sa,ju,smoke=猪肉,大蒜,甜椒粉
+医生香肠/doktorskaya sausage:sm,sa,meat=猪肉,牛肉,牛奶
+塞尔维拉特香肠/servelat:sa,fa,smoke=猪肉,牛肉
+波兰细干肠/kabanos:sa,ch,smoke=猪肉,葛缕子
+波兰香肠/kielbasa:sa,ju,smoke=猪肉,大蒜
+土耳其蒜肠/sucuk:sa,fa,spice=牛肉,大蒜,孜然
+黎巴嫩小香肠/makanek:ju,so,swsp=羊肉,石榴糖浆,肉桂
+英式早餐香肠/British banger:ju,sa,herb=猪肉末,面包糠,鼠尾草
+美式早餐香肠/breakfast sausage:sa,ju,herb=猪肉末,鼠尾草
+安杜耶香肠/andouille:ho,ch,smoke=猪肉,大蒜
+哈尔滨红肠/Harbin red sausage:sa,ju,smoke=猪肉,大蒜,淀粉
+火腿肠/Chinese ham sausage:sa,sp,meat=猪肉,淀粉
+淀粉肠/starch sausage:sp,sa,st=淀粉,鸡肉
+脆皮肠/cocktail sausages:cr,sa,smoke=猪肉
+台湾香肠/Taiwanese sausage:sw,ju,meat=猪肉,白砂糖,米酒
+川味麻辣香肠/Sichuan mala sausage:ho,ti,smoke=猪肉,辣椒,花椒
+广式润肠/Cantonese liver sausage:sw,fa,meat=鸭肝,猪肉
+泰北香肠/sai ua:ho,ci,herb=猪肉末,香茅,青柠叶
+泰式酸肉肠/naem:so,sp,ferm=猪肉末,猪皮,糯米饭
+泰式依善酸香肠/sai krok Isan:so,ju,ferm=猪肉末,糯米饭,大蒜
+泰式扎肉/mu yo:sp,sa,meat=猪肉
+鸡肉香肠/chicken sausage:sa,ju,meat=鸡肉
+马肠/kazy horse sausage:fa,ch,meat=马肉,大蒜
+@ax62.s1
+琵琶腿/chicken drumstick:ju,um,meat
+翅根/chicken drumettes:ju,ch,meat
+鸡肉末/minced chicken:gr,ju,meat
+土鸡/free-range chicken:ch,um,meat
+三黄鸡/yellow-feathered chicken:sm,um,meat
+乌鸡/silkie chicken:um,ch,meat
+老母鸡/stewing hen:um,ch,fa
+童子鸡/poussin:ju,um,meat
+珍珠鸡/guinea fowl:ch,um,meat
+乳鸽/squab:ju,metal,meat
+鹌鹑/quail:ju,um,meat
+鸭腿/duck leg:fa,um,meat
+火鸡腿/turkey leg:fib,um,meat
+鸭蛋/duck egg:fa,um
+鹅蛋/goose egg:fa,um
+鸽子蛋/pigeon egg:ge,sm
+土鸡蛋/free-range egg:um,fa
+毛鸡蛋/balut:um,ch,meat
+烤鸡蛋/Korean roasted eggs:sp,nut
+腌渍蛋/pickled eggs:so,sp=煮鸡蛋,醋
+蛋液/carton liquid egg:vi,sm=蛋
+板鸭/Nanjing pressed duck:sa,ch,meat=鸭肉,食盐
+盐水鸭/Nanjing salted duck:sa,ju,spice=鸭肉,花椒
+酱鸭/soy-cured duck:sw,sa,meat=鸭肉,酱油
+腊鸭/air-cured duck:sa,fa,meat=鸭肉,食盐
+即食鸡胸肉/ready-to-eat chicken breast:fib,sa,meat=鸡胸肉
+罐头鸡肉/canned chicken:fib,sa,meat=鸡肉,食盐
+@ax62.s2
+猪心/pig's heart:ch,metal,meat
+猪肚/pork stomach:ch,sp,meat
+猪脑/pig's brain:sm,fa
+猪舌/pork tongue:sp,ch,meat
+猪皮/pork skin:ge,ch,fa
+猪尾/pig's tail:ge,fa,ch
+猪头肉/pig's head meat:ge,fa,meat
+猪筒骨/pork leg bone:fa,um,meat
+猪蹄筋/pork tendons:ge,ch
+猪网油/caul fat:fa,meat
+牛肝/beef liver:metal,mepow,meat
+小牛肝/calf's liver:sm,metal,meat
+牛心/beef heart:ch,metal,meat
+金钱肚/honeycomb tripe:ch,sp
+黄喉/beef aorta:cr
+牛肠/beef small intestine:ch,fa,meat
+牛蹄/cow foot:ge,sk,fa
+小牛胸腺/sweetbreads:sm,fa
+羊肝/lamb's liver:metal,sm,meat
+羊腰/lamb kidneys:sp,ju,meat
+羊肚/lamb tripe:ch,meat
+羊脑/lamb brains:sm,fa
+羊蹄/lamb trotters:ge,sk
+羊血/lamb blood curd:sl,metal
+鸭血/duck blood curd:sl,sm,metal
+鸭胗/duck gizzards:ch,cr,meat
+鸭肠/duck intestines:cr,ch
+鸭舌/duck tongues:ge,ch,meat
+鸭脖/duck neck:ch,ho,meat
+鸭掌/duck feet:ge,ch
+鸭头/duck head:ch,ho,meat
+鸭肝/duck liver:sm,fa,metal
+鸡脖/chicken neck:ch,fa,meat
+鸡肠/chicken intestines:ch,meat
+鸡尾肉/chicken tail:fa,sp,meat
+鸡杂/chicken giblets:ch,metal,meat
+@ax62.s3
+鹅油/goose fat:fa,mel,meat
+牛板油/beef suet:fa,waxy,meat
+猪油渣/lard scraps:cr,fa,meat=猪背膘
+咸牛肉/corned beef:sa,fib,meat=牛腩,食盐
+罐头咸牛肉/tinned corned beef:sa,fa,meat=牛肉,食盐
+俄式炖牛肉罐头/tushonka:fa,um,meat=牛肉,月桂叶
+红烧肉罐头/tinned braised pork:fa,um,meat=五花肉,酱油
+法式油封肉酱/rillettes:fa,fib,meat=猪肉,猪油
+乡村肉冻派/pâté de campagne:gr,um,meat=猪肉,猪肝
+猪头肉冻/head cheese:ge,sa,meat=猪头肉
+肝肠/liverwurst:sm,um,meat=猪肝,猪肉
+德式烤肉糕/Leberkäse:sa,sp,meat=猪肉,牛肉,培根
+哈吉斯/haggis:gr,spice,meat=羊杂,麦片,洋葱
+猪肉冻派/pork pie:fl,ge,meat=猪肉,派皮
+土耳其油焖肉/kavurma:fa,fib,meat=牛肉,羊尾油
+摩洛哥油封肉干/khlea:sa,fa,spice=牛肉,牛油,孜然
+土耳其烤羊肠/kokoreç:cr,fa,spice=羊肠,牛至
+羊肠/lamb intestines:ch,fa,meat
+俄式烤猪腿冷盘/buzhenina:ju,sa,veg=猪后腿肉,大蒜
+俄式肉皮冻/kholodets:ge,um,meat=猪蹄,大蒜
+米肠/Korean blood sausage:sk,ch,meat=血豆腐,粉丝,猪大肠
+米血糕/pig's blood rice cake:sk,ch,meat=血豆腐,糯米
+肴肉/Zhenjiang jellied pork:ge,sa,meat=猪肘,食盐
+酱牛肉/soy-spiced beef shank:fib,sa,swsp=牛腱,酱油,八角
+牛肉丸/beef balls:sp,ju,meat=牛肉,淀粉
+印尼牛肉丸/bakso:sp,um,meat=牛肉,木薯粉
+鸡肉丸/chicken meatballs:sp,ju,meat=鸡肉末
+汉堡肉饼/burger patty:ju,fa,meat=牛肉末
+日式叉烧/chashu:fa,sw,um=五花肉,酱油
+冷切肉拼盘/cold cuts:sa,um,meat=熟火腿,萨拉米
+生马肉片/basashi:sw,ch,meat=马肉
+炸牛皮/cow skin crackers:cr,ai,meat=牛皮
+牛皮/cow skin:ge,ch
+@ax63.s1
+熏牛肉/pastrami:sa,spice,smoke=牛腩,黑胡椒,芫荽籽
+烟熏牛胸肉/Texas smoked brisket:fa,ju,smoke=牛腩,黑胡椒
+熏鸡/smoked chicken:sa,ju,smoke=鸡肉
+烟熏火鸡/smoked turkey:sa,fib,smoke=火鸡
+熏火腿/smoked ham:sa,um,smoke=猪后腿肉
+黑森林火腿/Black Forest ham:sa,um,smoke=猪后腿肉
+斯佩克火腿/speck:sa,um,smoke=猪后腿肉
+德式熏猪里脊/Kassler:sa,ju,smoke=猪里脊
+熏猪肘/smoked ham hock:sa,ge,smoke=猪肘
+烟熏排骨/smoked ribs:sw,fa,smoke=猪肋排
+腊排骨/cured pork ribs:sa,ch,smoke=猪肋排,食盐
+熏蛋/smoked eggs:sa,sp,smoke=煮鸡蛋
+@ax60.s0
+低脂牛奶/semi-skimmed milk:sm,dairy
+生牛乳/raw milk:fa,sw,dairy
+无乳糖牛奶/lactose-free milk:sw,dairy
+水牛奶/buffalo milk:fa,sw,dairy
+绵羊奶/sheep's milk:fa,sw,dairy
+牦牛奶/yak milk:fa,sw,dairy
+俄式烘牛奶/baked milk:sw,cara,dairy=牛奶
+脱脂奶粉/skimmed milk powder:mepow,sw,dairy
+奶片/pressed milk tablets:sw,mepow,dairy=奶粉,白砂糖
+高脂浓奶油/double cream:fa,vi,dairy
+稀奶油/single cream:sm,fa,dairy
+法式酸奶油/crème fraîche:so,fa,dairy=奶油
+墨西哥酸奶油/crema mexicana:so,sm,dairy=奶油
+俄式酸奶油/smetana:so,vi,dairy=奶油
+罐装喷射奶油/aerosol whipped cream:ai,sw,dairy=奶油,白砂糖
+咸黄油/salted butter:sa,fa,dairy=黄油,食盐
+发酵黄油/cultured butter:fa,so,dairy=奶油
+蒜香黄油/garlic butter:fa,sa,veg=黄油,大蒜
+印度奶膏/malai:fa,sw,dairy=牛奶
+浓缩奶块/khoya:gr,sw,dairy=牛奶
+@ax60.s1
+水牛马苏里拉/buffalo mozzarella:sp,ju,dairy=水牛奶
+波罗伏洛/provolone:str,sa,dairy
+芳提娜/fontina:mel,nut,dairy
+阿齐亚戈/Asiago:sa,nut,dairy
+孔泰/Comté:nut,um,dairy
+雷布洛雄/Reblochon:sm,nut,dairy
+拉克莱特奶酪/raclette cheese:mel,sa,dairy
+米莫莱特/Mimolette:nut,cara,dairy
+法式白奶酪/fromage blanc:so,sm,dairy=牛奶
+小瑞士奶酪/petit-suisse:sm,so,dairy=牛奶,奶油
+蒜香香草奶酪/garlic and herb cheese:sm,sa,herb=奶油奶酪,大蒜,细香葱
+斯蒂尔顿/Stilton:sa,ho,ferm
+红莱斯特/Red Leicester:nut,sw,dairy
+温斯利代尔/Wensleydale:so,me,dairy
+蒙特雷杰克/Monterey Jack:mel,sm,dairy
+辣椒杰克/pepper jack:ho,mel,dairy=蒙特雷杰克,辣椒
+奶酪凝块/cheese curds:sp,sa,dairy
+涂抹奶酪/cheese spread:sm,sa,dairy
+林堡奶酪/Limburger:ferm,sm,sa
+黄油奶酪/Butterkäse:sm,mel,dairy
+伊丹奶酪/Edam:sp,sa,dairy
+马斯丹/Maasdam:sw,nut,dairy
+挪威棕奶酪/brunost:sw,cara,dairy=乳清,奶油
+墨西哥鲜奶酪/queso fresco:sa,me,dairy=牛奶
+科蒂哈/cotija:sa,gr,dairy
+瓦哈卡奶酪/Oaxaca cheese:str,sa,dairy=牛奶
+帕内拉奶酪/panela cheese:sp,ju,dairy=牛奶
+米纳斯奶酪/Minas cheese:sp,sa,dairy=牛奶
+巴西烤奶酪/queijo coalho:sp,sa,dairy=牛奶
+巴西奶油奶酪/requeijão:sm,vi,dairy=牛奶,奶油
+土耳其白奶酪/beyaz peynir:sa,so,dairy
+卡沙尔奶酪/kaşar:mel,sa,dairy
+图鲁姆皮囊奶酪/tulum cheese:sa,ho,ferm=羊奶
+土耳其乳清奶酪/lor:gr,dairy=乳清
+阿卡维/Akkawi:sa,sp,dairy
+纳布卢西/Nabulsi:sa,sp,dairy
+杜姆亚特奶酪/Domiati:sa,so,dairy=水牛奶
+埃及罗米奶酪/Rumi cheese:sa,spice,dairy=牛奶,黑胡椒
+特沃罗格/tvorog:so,gr,dairy=牛奶
+阿迪格奶酪/Adyghe cheese:sp,sm,dairy=牛奶
+苏鲁古尼/sulguni:str,sa,dairy
+布林扎/bryndza:sa,so,dairy=绵羊奶
+乳扇/rushan:ch,so,dairy=牛奶
+乳饼/rubing:sp,sa,dairy=羊奶
+印度鲜凝乳/chhena:gr,sm,dairy=牛奶,柠檬汁
+@ax60.s2
+老酸奶/set yoghurt:ge,so,dairy=牛奶
+香草酸奶/vanilla yoghurt:sw,so,swsp=酸奶,香草精
+蜂蜜酸奶/honey yoghurt:sw,so,dairy=酸奶,蜂蜜
+谷物酸奶杯/yoghurt with granola:so,cr,dairy=酸奶,烤燕麦片
+孟加拉甜酸奶/mishti doi:sw,cara,dairy=牛奶,白砂糖
+俄式烘烤酸奶/ryazhenka:so,cara,dairy=俄式烘牛奶
+阿拉伯酸乳/laban:so,sa,dairy=牛奶
+印度香料酪乳/chaas:so,sa,spice=酪乳,孜然
+@ax60.s3
+宫廷奶酪/Beijing milk curd:sw,ge,dairy=牛奶,醪糟
+姜撞奶/ginger milk curd:ho,sw,dairy=牛奶,姜汁
+炸鲜奶/fried milk custard:cr,sw,dairy=牛奶,淀粉
+巧克力凝乳棒/glazed curd bar:sw,so,dairy=特沃罗格,巧克力
+藏红花甜酸奶/shrikhand:sw,so,swsp=酸奶,番红花
+印度浓缩甜奶/rabri:sw,vi,dairy=牛奶,白砂糖
+印度奶渣饼/peda:sw,gr,dairy=浓缩奶块,小豆蔻
+@ax60.s4
+豌豆奶/pea milk:sm,green=豌豆
+榛子奶/hazelnut milk:sw,nut=榛子
+核桃奶/walnut milk:sw,nut=核桃
+花生奶/peanut milk:sw,nut=花生
+黑豆浆/black soya milk:sm,nut=黑豆
+椰浆/coconut cream:fa,vi,trop=椰子
+植物鲜奶油/plant-based whipping cream:ai,sw,fa
+植物奶酪/vegan cheese:sa,fa,sm=椰子油,淀粉
+豆乳酸奶/soya yoghurt:so,sm=豆浆
+椰子酸奶/coconut yoghurt:so,fa,trop=椰奶
+@ax97.s2
+温泉蛋/onsen egg:sm,sl,um=蛋
+虎皮蛋/tiger-skin eggs:ch,um=煮鸡蛋,酱油
+蛋饺/egg dumplings:um,ju,meat=蛋,猪肉末
+玉子豆腐/egg tofu:sl,sm,um=蛋,高汤
+茶碗蒸/chawanmushi:sl,um,sm=蛋,高汤,虾
+韩式蒸蛋/gyeran-jjim:ai,sa,um=蛋,高汤
+酱油腌蛋/ramen egg:sa,um,sm=溏心蛋,酱油,味醂
+魔鬼蛋/devilled eggs:sm,sa,ho=煮鸡蛋,蛋黄酱,黄芥末
+鸡蛋沙拉/egg salad:sm,fa=煮鸡蛋,蛋黄酱
+意式烘蛋/frittata:sa,ai,dairy=蛋,奶酪
+土耳其番茄炒蛋/menemen:so,ju,um=蛋,番茄,青椒
+墨西哥农夫煎蛋/huevos rancheros:ho,so,um=煎蛋,玉米饼,莎莎酱
+印度香料炒蛋/egg bhurji:ho,spice,um=蛋,洋葱,辣椒
+泰式煎蛋/khai jiao:cr,fa,um=蛋,鱼露
+罗望子炸蛋/son-in-law eggs:sw,so,cr=煮鸡蛋,罗望子,红葱酥
+印尼辣酱蛋/telur balado:ho,sp=煮鸡蛋,辣椒
+韭菜炒蛋/eggs with garlic chives:um,veg=蛋,韭菜
+芙蓉蛋/egg foo young:um,ai=蛋,豆芽
+素汉堡肉/plant-based burger patty:ju,um,gr=大豆组织蛋白
+素香肠/vegetarian sausage:sa,sp,um=大豆组织蛋白
+素火腿/vegetarian ham:sa,sp,um=豆皮
+素鸭/mock duck:ch,sa,um=豆皮,香菇
+素鸡块/plant-based nuggets:cr,sa,um=大豆组织蛋白,面包糠
+素肉松/vegetarian floss:sw,fib,um=黄豆
+大豆组织蛋白/textured soya protein:ch,sp,fib=黄豆
+面筋/seitan:ch,sp,um=小麦
+油面筋/fried gluten puffs:ai,ch,fa=面筋
+菠萝蜜素肉/pulled jackfruit:fib,ju=菠萝蜜
+油豆腐/tofu puffs:sp,ai,fa=豆腐
+日式油豆皮/aburaage:ch,fa=豆腐
+熏豆腐/smoked tofu:sa,smoke=老豆腐
+翁琼豆渣饼/oncom:nut,ferm=豆渣

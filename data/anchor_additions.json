@@ -1,0 +1,1147 @@
+{
+ "note": "Anchors that a language added to the base because its words had no place on the original 65 axes.",
+ "domains": [
+  {
+   "id": "whole",
+   "zh": "整体风味",
+   "en": "Whole flavour",
+   "desc": {
+    "zh": "不属于某一种味、香或质地，而是对整体风味的强弱、结构、时间和效果的描述。",
+    "en": "Not one taste, smell or texture, but the strength, structure, timing and effect of a flavour as a whole."
+   },
+   "added_by": "cmn"
+  }
+ ],
+ "axes": [
+  {
+   "id": "ax65",
+   "domain": "whole",
+   "group": null,
+   "zh": "浓淡",
+   "en": "Intensity",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "味道或香气的强弱，从寡淡到浓烈。很多语言只说“淡”和“浓”，中文在两端各有一串分得很细的词。",
+    "en": "How strong a taste or aroma is, from bland to intense. Many languages stop at weak and strong; Mandarin has a finely graded run of words at each end."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax66",
+   "domain": "whole",
+   "group": null,
+   "zh": "醇厚与圆润",
+   "en": "Body and roundness",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "入口的分量感和棱角：厚而不薄，圆而不冲。与浓厚味相邻，但说的是整体的体感，多用于茶、酒和汤。",
+    "en": "The weight and the edges of a flavour in the mouth: full, not thin; rounded, not harsh. Close to kokumi but about the overall feel, said mostly of tea, spirits and broths."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax67",
+   "domain": "whole",
+   "group": null,
+   "zh": "平衡与层次",
+   "en": "Balance and layering",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "各种味道之间是否协调，以及它们是否一层一层地展开。",
+    "en": "Whether the tastes in a food agree with one another, and whether they unfold in layers."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax68",
+   "domain": "whole",
+   "group": null,
+   "zh": "时间进程",
+   "en": "Time course",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "味道随时间的变化：入口、咽下之后、留在喉舌间的部分。回甘、喉韵这类词说的都是这一段。",
+    "en": "How a flavour changes over time: on entry, after swallowing, and what stays in the mouth and throat. Words such as huigan and houyun name this stretch."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax69",
+   "domain": "whole",
+   "group": null,
+   "zh": "进食效果",
+   "en": "Effect on eating",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "风味对吃这件事起的作用：开胃、下饭、解腻、入味。说的不是感觉本身，而是它带来的结果。",
+    "en": "What a flavour does to the act of eating: it whets the appetite, carries the rice, cuts richness, soaks in. These name the result, not the sensation."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax70",
+   "domain": "whole",
+   "group": null,
+   "zh": "泛称与好恶",
+   "en": "General terms and liking",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "对味道和气味的总称，以及只分好闻难闻、不指向任何来源的词，比如香和臭。",
+    "en": "Cover terms for taste and smell, and words that only sort pleasant from unpleasant without pointing to any source, such as xiang and chou."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax71",
+   "domain": "whole",
+   "group": null,
+   "zh": "陈化",
+   "en": "Ageing",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "存放和熟成带来的风味，可以是陈香，也可以是陈味。",
+    "en": "The flavour that storage and maturation bring, welcome as aged aroma or unwelcome as staleness."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax72",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "爽",
+   "en": "Clean, brisk bite",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "咬下去干净利落、不黏不滞的口感。它不是脆，也不是滑，而是两者共有的那份清爽，英语里没有对应的词。",
+    "en": "A bite that is clean and brisk, with no cling or drag. Neither crisp nor slippery, but the freshness both can share; English has no word for it."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax73",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "老嫩",
+   "en": "Tenderness and doneness",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "从嫩到老的一条线，说的是含水、纤维和火候共同决定的口感，不只是软硬。",
+    "en": "The line from tender to tough, set by moisture, fibre and how far the food has been cooked; more than hardness alone."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax74",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "紧实与松散",
+   "en": "Density and cohesion",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "食物内部结合得多紧：扎实、瓷实的一端，松散、成坨的另一端。",
+    "en": "How tightly a food holds together: compact and dense at one end, loose or clumped at the other."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax75",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "润",
+   "en": "Moistness",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "不干不柴，带着油水却不出汁的那种滋润感。",
+    "en": "The comfortable moistness of food that is neither dry nor releasing juice."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax76",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "回软",
+   "en": "Lost crispness",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "本来酥脆的东西受潮或放久之后，变得发韧、发软的口感。",
+    "en": "What happens when something once crisp takes on damp or sits too long and turns leathery or limp."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax77",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "渣",
+   "en": "Chew residue",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "嚼到最后嘴里剩不剩纤维和碎渣。化渣是好评，多渣是差评。",
+    "en": "Whether fibre and bits are left in the mouth at the end of chewing. Leaving none is praise, leaving much is a fault."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax78",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "吞咽",
+   "en": "Ease of swallowing",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "咽下去是顺还是噎。",
+    "en": "Whether food goes down easily or lodges in the throat."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax79",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "一口之内的对比",
+   "en": "Contrast within one bite",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "外层和里层质地相反，一口咬下去同时感到两种口感。中文常用四字格来说。",
+    "en": "An outside and an inside of opposite textures, felt together in one bite. Mandarin names these with four-character phrases."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax80",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "咬声",
+   "en": "Bite sound",
+   "added_by": "cmn",
+   "desc": {
+    "zh": "咬和嚼时发出的声音，中文用拟声词直接当口感词。",
+    "en": "The sound of biting and chewing; Mandarin uses the sound words themselves as texture words."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax81",
+   "key": "salt-level",
+   "domain": "taste",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "咸淡是否到位",
+   "en": "Salt level",
+   "added_by": "deu",
+   "support": [
+    "deu",
+    "hin",
+    "ind",
+    "ita",
+    "kor",
+    "por",
+    "rus",
+    "spa",
+    "tha",
+    "tur"
+   ],
+   "desc": {
+    "zh": "盐放得够不够：缺盐、略淡而好吃、正好、略咸而好吃、过量。说的是调味的度，不是咸味的种类。",
+    "en": "Whether the salt falls short, sits right or goes over, including the shades on either side that people like. It judges the seasoning, not a kind of saltiness."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax82",
+   "key": "not-sweet",
+   "domain": "taste",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "不甜",
+   "en": "Not sweet",
+   "added_by": "deu",
+   "support": [
+    "deu",
+    "eng",
+    "fra",
+    "hin",
+    "ind",
+    "ita",
+    "por",
+    "rus",
+    "tha",
+    "tur"
+   ],
+   "desc": {
+    "zh": "把“没有甜味”本身当成一种性质：残糖少的酒、不加糖的咖啡、咸口的面点。",
+    "en": "Lack of sweetness as a quality in its own right: a wine with little sugar left, unsweetened coffee, a pie on the savoury side."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax83",
+   "key": "water-taste",
+   "domain": "taste",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "水的味道",
+   "en": "Taste of water",
+   "added_by": "arb",
+   "support": [
+    "arb",
+    "cmn",
+    "hin",
+    "ind",
+    "rus",
+    "tha",
+    "tur"
+   ],
+   "desc": {
+    "zh": "水本身好不好喝：从甘甜清冽的淡水，到发硬、微咸、咸得发苦的水。",
+    "en": "How water itself tastes, from fresh and clean through hard and brackish to brine that turns bitter."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax84",
+   "key": "room-temperature",
+   "domain": "temp",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "常温",
+   "en": "Room temperature",
+   "added_by": "deu",
+   "support": [
+    "deu",
+    "fra",
+    "hin",
+    "ind",
+    "ita",
+    "por",
+    "rus",
+    "spa",
+    "tha",
+    "tur"
+   ],
+   "desc": {
+    "zh": "既不冰镇也不加热，就是所处环境的温度。点水、点酒时，它是和“冰的”并列的一个选项。",
+    "en": "Neither chilled nor heated. When ordering water or wine it is a choice of its own beside cold."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax85",
+   "key": "acrid-egumi",
+   "domain": "chem",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "戟喉的涩麻",
+   "en": "Acrid throat-catch",
+   "added_by": "hin",
+   "support": [
+    "hin",
+    "ind",
+    "jpn",
+    "kor",
+    "tha"
+   ],
+   "desc": {
+    "zh": "没处理好的竹笋、芋头、野菜带来的味道：又苦又涩，同时扎舌头、刺喉咙。",
+    "en": "The harshness of undertreated bamboo shoots, taro or wild greens: bitter and drying, with a prickle on the tongue and a catch in the throat."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax86",
+   "key": "waterlogged",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "泡胀发软",
+   "en": "Swollen in liquid",
+   "added_by": "deu",
+   "support": [
+    "cmn",
+    "deu",
+    "ind",
+    "jpn",
+    "kor",
+    "por",
+    "rus",
+    "tha"
+   ],
+   "desc": {
+    "zh": "面条、面包干、面皮在汤水里吸胀，失去形状和嚼劲。",
+    "en": "What happens to noodles, bread or pastry left in liquid: they swell, slacken and lose their bite."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax87",
+   "key": "texture-general",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "口感统称",
+   "en": "General texture terms",
+   "added_by": "deu",
+   "support": [
+    "cmn",
+    "deu",
+    "ita",
+    "jpn",
+    "kor",
+    "rus",
+    "tha"
+   ],
+   "desc": {
+    "zh": "统称口感的词，有的还按牙齿、舌头、口腔分工。它们不说具体是哪种口感。",
+    "en": "Cover terms for texture, some divided by teeth, tongue and mouth. They do not say which texture it is."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax88",
+   "key": "grain-wetness",
+   "domain": "texture",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "饭与面团的干湿",
+   "en": "Wetness of rice and dough",
+   "added_by": "kor",
+   "support": [
+    "kor",
+    "tha",
+    "tur"
+   ],
+   "desc": {
+    "zh": "米饭和面团的水放得多还是少：偏干偏硬、正好、软烂粘手。",
+    "en": "How much water went into cooked rice or dough: too dry and firm, just right, or wet and pasty."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax89",
+   "key": "raw-animal-odour",
+   "domain": "aroma",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "生腥膻臊",
+   "en": "Raw animal odour",
+   "added_by": "arb",
+   "support": [
+    "arb",
+    "cmn",
+    "hin",
+    "ind",
+    "ita",
+    "kor",
+    "tha"
+   ],
+   "desc": {
+    "zh": "生鱼、生禽、生肉、鸡蛋和血共有的气味，沾手沾锅，做饭时要设法去掉。底层原先按来源拆开，这些语言把它当成一种。",
+    "en": "The smell shared by raw fish, poultry, meat, egg and blood, which the cook works to remove. The base splits it by source; these languages treat it as one."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax90",
+   "key": "scent-diffusion",
+   "domain": "aroma",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "气味的扩散与留驻",
+   "en": "How a scent spreads and stays",
+   "added_by": "arb",
+   "support": [
+    "arb",
+    "cmn",
+    "hin",
+    "ind",
+    "kor",
+    "rus",
+    "tha",
+    "tur"
+   ],
+   "desc": {
+    "zh": "气味怎样来、怎样散、怎样留：随风一缕、扑面一冲、弥漫满屋、久久不去。",
+    "en": "How a smell arrives, spreads and lingers: a thread on the breeze, a blast in the face, a whole room filled."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax91",
+   "key": "clean-cloying",
+   "domain": "whole",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "清爽与腻",
+   "en": "Clean versus cloying",
+   "added_by": "ind",
+   "support": [
+    "cmn",
+    "ind",
+    "jpn",
+    "kor",
+    "tha"
+   ],
+   "desc": {
+    "zh": "吃完之后口里干净轻快，还是油、甜、重味赖着不走。它不是味道的浓淡，也不只是油脂的多少。",
+    "en": "Whether a food leaves the mouth clean and light, or whether fat, sugar and seasoning outstay their welcome. It is neither intensity nor simply the amount of fat."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax92",
+   "key": "tangy-spiced",
+   "domain": "whole",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "酸辣咸香齐来",
+   "en": "Tangy, hot and salty at once",
+   "added_by": "hin",
+   "support": [
+    "hin",
+    "ind",
+    "tha"
+   ],
+   "desc": {
+    "zh": "酸、辣、咸、香料同时冲上来，让人咂嘴、还想再吃。是一种整体味型，不是单一味道。",
+    "en": "Sour, hot, salty and spiced arriving together, so that one smacks the lips and wants more. A whole flavour type, not one taste."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax93",
+   "key": "body-relief",
+   "domain": "whole",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "下肚后的舒坦",
+   "en": "Relief in the body",
+   "added_by": "ind",
+   "support": [
+    "ind",
+    "kor",
+    "tha"
+   ],
+   "desc": {
+    "zh": "食物，多是热汤，下肚后胸腹松开、发汗、通体舒畅。说的是身体的反应。",
+    "en": "The easing of chest and stomach that a food, usually a hot broth, brings once swallowed. It is the response of the body."
+   },
+   "mech": null
+  },
+  {
+   "id": "ax94",
+   "key": "thermal-nature",
+   "domain": "whole",
+   "group": {
+    "zh": "由语言补充",
+    "en": "Added by languages"
+   },
+   "zh": "食物的寒热之性",
+   "en": "Heating or cooling nature",
+   "added_by": "hin",
+   "support": [
+    "hin",
+    "ind",
+    "tha"
+   ],
+   "desc": {
+    "zh": "按当地说法，食物吃下去让身体发热还是降温，与入口的温度和辣度无关。这是饮食观念，不是测量结果。",
+    "en": "In local understanding, whether a food heats or cools the body after eating, whatever its temperature or chilli heat. A food belief, not a measurement."
+   },
+   "mech": null
+  }
+ ],
+ "remap": {
+  "ax65": {
+   "rel": "narrower",
+   "words": [
+    "淡",
+    "清淡",
+    "寡淡",
+    "平淡",
+    "薄",
+    "寡",
+    "单薄",
+    "浓",
+    "浓郁",
+    "重口味",
+    "够味",
+    "浓香",
+    "幽香",
+    "馨香",
+    "馥郁",
+    "淡雅",
+    "清幽",
+    "香喷喷",
+    "喷香",
+    "扑鼻"
+   ]
+  },
+  "ax66": {
+   "rel": "narrower",
+   "words": [
+    "醇",
+    "醇和",
+    "厚重",
+    "饱满",
+    "圆润",
+    "柔和",
+    "浓强",
+    "醇厚",
+    "厚",
+    "浓厚"
+   ]
+  },
+  "ax67": {
+   "rel": "narrower",
+   "words": [
+    "协调",
+    "平衡",
+    "层次",
+    "调和"
+   ]
+  },
+  "ax68": {
+   "rel": "narrower",
+   "words": [
+    "回味",
+    "余味",
+    "后味",
+    "喉韵",
+    "回甘",
+    "回甜",
+    "后劲",
+    "净爽"
+   ]
+  },
+  "ax69": {
+   "rel": "narrower",
+   "words": [
+    "开胃",
+    "下饭",
+    "解腻",
+    "入味",
+    "提鲜",
+    "有滋有味",
+    "爽口",
+    "清爽",
+    "生津",
+    "上头",
+    "齁",
+    "去腥"
+   ]
+  },
+  "ax70": {
+   "rel": "close",
+   "words": [
+    "气味",
+    "味儿",
+    "香气",
+    "滋味",
+    "口味",
+    "五味",
+    "香",
+    "臭",
+    "异味",
+    "杂味",
+    "怪味儿",
+    "串味",
+    "味型",
+    "风味",
+    "口感",
+    "色香味"
+   ]
+  },
+  "ax71": {
+   "rel": "narrower",
+   "words": [
+    "陈",
+    "陈味",
+    "陈香",
+    "陈酿香"
+   ]
+  },
+  "ax72": {
+   "rel": "narrower",
+   "words": [
+    "爽",
+    "爽利",
+    "利口"
+   ],
+   "second": [
+    "爽滑",
+    "爽脆",
+    "脆爽"
+   ]
+  },
+  "ax73": {
+   "rel": "narrower",
+   "words": [
+    "嫩",
+    "老",
+    "夹生"
+   ],
+   "second": [
+    "柴",
+    "细嫩",
+    "软嫩",
+    "鲜嫩",
+    "滑嫩",
+    "嫩滑",
+    "脆嫩",
+    "肥嫩",
+    "水嫩"
+   ]
+  },
+  "ax74": {
+   "rel": "narrower",
+   "words": [
+    "松散",
+    "紧实",
+    "扎实",
+    "瓷实",
+    "坨"
+   ]
+  },
+  "ax75": {
+   "rel": "narrower",
+   "words": [
+    "润",
+    "滋润"
+   ],
+   "second": [
+    "油润",
+    "水灵"
+   ]
+  },
+  "ax76": {
+   "rel": "narrower",
+   "words": [
+    "皮",
+    "艮",
+    "回软",
+    "软塌塌",
+    "糠"
+   ]
+  },
+  "ax77": {
+   "rel": "narrower",
+   "words": [
+    "渣",
+    "化渣"
+   ]
+  },
+  "ax78": {
+   "rel": "narrower",
+   "words": [
+    "噎",
+    "顺"
+   ]
+  },
+  "ax79": {
+   "rel": "narrower",
+   "words": [
+    "外酥里嫩",
+    "外焦里嫩",
+    "皮脆肉嫩"
+   ],
+   "second": [
+    "骨酥肉烂"
+   ]
+  },
+  "ax80": {
+   "rel": "narrower",
+   "words": [
+    "嘎嘣",
+    "咔嚓",
+    "嘎吱",
+    "咯吱"
+   ],
+   "second": [
+    "嘎嘣脆"
+   ]
+  },
+  "ax81": {
+   "rel": "narrower",
+   "words": [
+    "hin:अलोना",
+    "hin:स्वादानुसार",
+    "ind:cemplang",
+    "ind:tawar",
+    "ita:sciapo",
+    "ita:sciocco",
+    "ita:dolce di sale",
+    "ita:giusto di sale",
+    "kor:간간하다",
+    "kor:싱겁다",
+    "kor:심심하다",
+    "kor:슴슴하다",
+    "kor:삼삼하다",
+    "kor:간",
+    "kor:간이 맞다",
+    "por:insosso",
+    "rus:недосоленный",
+    "rus:по вкусу",
+    "spa:soso",
+    "spa:simple",
+    "spa:punto de sal",
+    "tha:อ่อนเค็ม",
+    "tur:tuzsuz"
+   ],
+   "second": [
+    "deu:versalzen",
+    "deu:nüchtern",
+    "hin:फीका",
+    "hin:नमक तेज़ होना",
+    "ind:pas",
+    "ind:keasinan",
+    "rus:пересоленный",
+    "rus:пресный",
+    "tha:จืด#2",
+    "tha:เค็มปี๋",
+    "tur:kararında",
+    "tur:şap gibi"
+   ]
+  },
+  "ax82": {
+   "rel": "narrower",
+   "words": [
+    "deu:trocken#2",
+    "deu:halbtrocken",
+    "deu:feinherb",
+    "deu:herzhaft",
+    "eng:dry",
+    "eng:brut",
+    "fra:sec#2",
+    "fra:brut",
+    "hin:फीका#2",
+    "ind:tawar#2",
+    "ind:pahit#2",
+    "ita:secco#2",
+    "ita:amaro#2",
+    "por:seco",
+    "por:chimarrão",
+    "rus:сухой#2",
+    "rus:полусладкий",
+    "rus:брют",
+    "rus:несладкий",
+    "tha:จืด#3",
+    "tur:sade",
+    "tur:şekersiz",
+    "tur:sek"
+   ],
+   "second": [
+    "eng:off-dry",
+    "eng:savoury",
+    "tur:acı kahve"
+   ]
+  },
+  "ax83": {
+   "rel": "narrower",
+   "words": [
+    "arb:عذب",
+    "arb:زلال",
+    "arb:أجاج",
+    "arb:هماج",
+    "arb:ماسط",
+    "cmn:苦水",
+    "hin:मीठा पानी",
+    "ind:air tawar",
+    "ind:anta",
+    "ind:payau",
+    "rus:пресная вода",
+    "tha:จืด#3",
+    "tur:tatlı su",
+    "tur:acı su"
+   ],
+   "second": [
+    "arb:مج",
+    "hin:खारा",
+    "rus:жёсткая вода",
+    "tha:กร่อย",
+    "tur:kireçli"
+   ]
+  },
+  "ax84": {
+   "rel": "narrower",
+   "words": [
+    "deu:zimmerwarm",
+    "deu:chambrieren",
+    "fra:chambré",
+    "fra:à température ambiante",
+    "hin:नॉर्मल",
+    "ind:suhu ruang",
+    "ita:a temperatura ambiente",
+    "por:natural",
+    "rus:комнатной температуры",
+    "spa:al tiempo",
+    "spa:del tiempo",
+    "tha:ไม่เย็น",
+    "tur:oda sıcaklığında"
+   ],
+   "second": []
+  },
+  "ax85": {
+   "rel": "narrower",
+   "words": [
+    "hin:कनकनाना",
+    "hin:गला काटना",
+    "ind:gatal",
+    "ind:lidas",
+    "jpn:えぐい",
+    "jpn:灰汁",
+    "jpn:いがらっぽい",
+    "kor:아리다",
+    "tha:คันคอ",
+    "tha:กัดลิ้น"
+   ],
+   "second": [
+    "tha:ขื่น"
+   ]
+  },
+  "ax86": {
+   "rel": "narrower",
+   "words": [
+    "deu:durchgeweicht",
+    "deu:gatschig",
+    "ind:melar",
+    "jpn:のびる",
+    "jpn:ふやける",
+    "kor:퍼지다",
+    "kor:붇다",
+    "por:empapado",
+    "rus:размокший",
+    "tha:อืด"
+   ],
+   "second": [
+    "cmn:坨"
+   ]
+  },
+  "ax87": {
+   "rel": "narrower",
+   "words": [
+    "deu:Konsistenz",
+    "deu:Mundgefühl",
+    "ita:consistenza",
+    "ita:struttura",
+    "jpn:食感",
+    "jpn:歯ごたえ",
+    "jpn:舌触り",
+    "jpn:口当たり",
+    "kor:식감",
+    "rus:консистенция",
+    "rus:текстура",
+    "tha:เนื้อสัมผัส",
+    "tha:รสสัมผัส"
+   ],
+   "second": [
+    "cmn:口感",
+    "kor:씹는 맛"
+   ]
+  },
+  "ax88": {
+   "rel": "narrower",
+   "words": [
+    "kor:고슬고슬하다",
+    "kor:되다",
+    "kor:질다",
+    "tur:tane tane",
+    "tur:lapa"
+   ],
+   "second": [
+    "tha:ละมุนละไม",
+    "tha:แฉะ"
+   ]
+  },
+  "ax89": {
+   "rel": "narrower",
+   "words": [
+    "arb:زفر",
+    "arb:زفارة",
+    "arb:زهومة",
+    "arb:سهك",
+    "cmn:腥膻",
+    "cmn:腥臊",
+    "ita:lezzo",
+    "tha:คาว",
+    "tha:ดับคาว"
+   ],
+   "second": [
+    "cmn:腥",
+    "cmn:腥气",
+    "cmn:去腥",
+    "hin:बिसायँध",
+    "hin:हीक",
+    "ind:amis",
+    "ind:anyir",
+    "ita:freschino",
+    "kor:비린내",
+    "kor:비리다",
+    "kor:비릿하다"
+   ]
+  },
+  "ax90": {
+   "rel": "narrower",
+   "words": [
+    "arb:فواح",
+    "arb:فوحان",
+    "arb:تضوع",
+    "arb:عبق",
+    "hin:लपट",
+    "hin:भभका",
+    "hin:महमहाना",
+    "hin:बसना",
+    "ind:semerbak",
+    "ind:menguar",
+    "kor:진동하다",
+    "kor:솔솔",
+    "rus:тянуть",
+    "rus:шлейф",
+    "rus:въедливый",
+    "tha:โฉ่",
+    "tha:หึ่ง",
+    "tha:คลุ้ง",
+    "tha:ฟุ้ง",
+    "tha:อบอวล",
+    "tha:ตลบอบอวล",
+    "tha:หอมฉุย",
+    "tha:หอมหวน",
+    "tha:โชย",
+    "tha:เตะจมูก",
+    "tha:ขจร",
+    "tur:burcu burcu",
+    "tur:buram buram",
+    "tur:sinmek"
+   ],
+   "second": [
+    "cmn:扑鼻"
+   ]
+  },
+  "ax91": {
+   "rel": "narrower",
+   "words": [
+    "cmn:肥而不腻",
+    "ind:segar",
+    "ind:enek",
+    "jpn:さっぱり",
+    "jpn:あっさり",
+    "jpn:すっきり",
+    "jpn:しつこい",
+    "jpn:くどい",
+    "kor:담백하다",
+    "kor:개운하다",
+    "kor:깔끔하다",
+    "kor:산뜻하다"
+   ],
+   "second": [
+    "cmn:清爽",
+    "cmn:爽口",
+    "cmn:腻",
+    "cmn:油腻",
+    "cmn:甜腻",
+    "cmn:解腻",
+    "ind:giung",
+    "kor:느끼하다",
+    "kor:텁텁하다",
+    "tha:เลี่ยน",
+    "tha:เอียน",
+    "tha:ตัดเลี่ยน"
+   ]
+  },
+  "ax92": {
+   "rel": "narrower",
+   "words": [
+    "hin:चटपटा",
+    "hin:चटख़ारा",
+    "ind:nano-nano"
+   ],
+   "second": [
+    "tha:แซ่บ",
+    "tha:จัดจ้าน"
+   ]
+  },
+  "ax93": {
+   "rel": "narrower",
+   "words": [
+    "ind:plong",
+    "kor:시원하다",
+    "kor:이열치열",
+    "kor:속이 풀리다",
+    "tha:โล่งคอ",
+    "tha:ชื่นใจ"
+   ],
+   "second": []
+  },
+  "ax94": {
+   "rel": "narrower",
+   "words": [
+    "hin:ठंडा#2",
+    "hin:गरम#2",
+    "hin:तासीर",
+    "ind:panas dalam",
+    "tha:แก้ร้อนใน"
+   ],
+   "second": []
+  }
+ },
+ "keep_first": [
+  "醇厚",
+  "厚",
+  "浓厚",
+  "回甘",
+  "回甜"
+ ]
+}

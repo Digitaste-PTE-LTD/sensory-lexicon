@@ -1,0 +1,9 @@
+{
+ "ax44": {"status": "word", "words": ["kor:시트러스"], "note": "Loan used in wine, coffee and perfume talk for the whole family; conf medium. Single fruits stay source + 향."},
+ "ax54.s1": {"status": "word", "words": ["kor:우디하다"], "note": "Loan from perfume, wine and whisky talk; conf medium. Kinds of wood stay source + 향."},
+ "ax61.s0": {"status": "word", "words": ["kor:부케"], "note": "Trade loan for the scent an aged wine develops. The plain smell of wine stays source + 향."},
+ "ax63.s2": {"status": "word", "words": ["kor:담배내"], "note": "Dictionary noun for the smell of tobacco and of smoking."},
+ "ax64.s4": {"status": "word", "words": ["kor:소독내"], "note": "Dictionary noun for the smell of disinfectant; covers chlorine and hospital smells only, not petrol, paint or plastic."},
+ "ax84": {"status": "word", "words": ["kor:상온"], "note": "Everyday noun, also used when ordering drinks."},
+ "ax94": {"status": "word", "words": ["kor:냉하다"], "note": "Cooling side only. The warming side is put as a phrase; the adjective 온하다 is confined to Korean medicine."}
+}

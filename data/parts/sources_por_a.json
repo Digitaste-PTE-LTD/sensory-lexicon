@@ -1,0 +1,158 @@
+{
+ "priberam": {
+  "cite": "Dicionário Priberam da Língua Portuguesa, em linha. Priberam Informática.",
+  "url": "https://dicionario.priberam.org/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michaelis": {
+  "cite": "Michaelis: Dicionário Brasileiro da Língua Portuguesa, on-line. Editora Melhoramentos.",
+  "url": "https://michaelis.uol.com.br/moderno-portugues/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dicio": {
+  "cite": "Dicio: Dicionário Online de Português. 7Graus.",
+  "url": "https://www.dicio.com.br/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "publico_vinho": {
+  "cite": "Público, Terroir (Fugas). Bê-á-bá do vinho (wine glossary).",
+  "url": "https://www.publico.pt/fugas/terroir/be-a-ba-do-vinho",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nsc_vinho": {
+  "cite": "NSC Total. Dicionário do vinho: conheça termos específicos relacionados a esse universo.",
+  "url": "https://www.nsctotal.com.br/?p=7131642",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "observador_agulha": {
+  "cite": "Observador. Existe um vinho que é verde, mas tem muitas cores, 2022.",
+  "url": "https://observador.pt/2022/10/20/existe-um-vinho-que-e-verde-mas-tem-muitas-cores/",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "deco_azeite": {
+  "cite": "DECO PROteste. Azeite: como testamos; Como escolher, saborear e conservar azeite.",
+  "url": "https://www.deco.proteste.pt/alimentacao/azeite/como-testamos",
+  "type": "consumer guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "pdg_cob": {
+  "cite": "Perfect Daily Grind em português. Classificação do café no Brasil explicada: análise sensorial e de qualidade de bebida, 2022 (summarises the official COB grades).",
+  "url": "https://perfectdailygrind.com/pt/2022/08/16/classificacao-do-cafe-no-brasil-explicada-analise-sensorial-e-de-qualidade-de-bebida/",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "embrapa_cachaca": {
+  "cite": "Pinheiro, S. H. de M. Avaliação sensorial das bebidas aguardente de cana industrial e cachaça de alambique. Doctoral thesis, Universidade Federal de Viçosa, 2010.",
+  "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/883462/1/OT10016.pdf",
+  "type": "academic work",
+  "licence": "see repository for terms"
+ },
+ "diariopara_jambu": {
+  "cite": "Diário do Pará. Treme! Saiba o motivo da tremedeira causada pelo jambu, 2025.",
+  "url": "https://diariodopara.com.br/para/saiba-o-motivo-da-tremedeira-causada-pelo-jambu/",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diariopara_glos": {
+  "cite": "Diário do Pará. Guia saboroso: entenda os ingredientes e sabores únicos da culinária paraense, 2025.",
+  "url": "https://diariodopara.com.br/entretenimento/voce/guia-saboroso-entenda-os-ingredientes-e-sabores-unicos-da-culinaria-paraense/",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "agazeta_cerveja": {
+  "cite": "A Gazeta. De colarinho a copo sujo: veja os principais erros ao servir cerveja, 2021.",
+  "url": "https://www.agazeta.com.br/colunas/tayna-feitosa/de-colarinho-a-copo-sujo-veja-os-principais-erros-ao-servir-cerveja-0621",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "whitman": {
+  "cite": "Whitman Wire. How do you like your beer? Here's how people in Teresina prefer it, 2014.",
+  "url": "https://whitmanwire.com/?p=89091",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tudogostoso_trinc": {
+  "cite": "TudoGostoso. Cerveja congelou, e agora?, 2026.",
+  "url": "https://www.tudogostoso.com.br/noticias/cerveja-congelou-e-agora-calma-que-tem-solucao-e-e-perfeita-para-quem-quer-a-bebida-trincando-nesse-calor-a26067.htm",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tudogostoso_cura": {
+  "cite": "TudoGostoso. Queijo meia cura: o que é e como fazer, 2021.",
+  "url": "https://www.tudogostoso.com.br/noticias/queijo-meia-cura-o-que-e-e-como-fazer-a6089.htm",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "itatiaia_queijo": {
+  "cite": "Rádio Itatiaia. Queijos de Minas: conheça as diferenças entre QMA, frescal, meia cura e padrão.",
+  "url": "https://www.itatiaia.com.br/agro/queijos-de-minas-conheca-as-diferencas-entre-qma-frescal-meia-cura-e-padrao/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "meioemensagem": {
+  "cite": "Meio & Mensagem. Skol resgata assinatura Desce Redondo, 2023.",
+  "url": "https://www.meioemensagem.com.br/comunicacao/skol-resgata-assinatura-desce-redondo",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sounds_pt": {
+  "cite": "The Sounds of Portuguese. Ordering drinks in Portugal.",
+  "url": "https://thesoundsofportuguese.com/ordering-drinks-in-portugal/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lexang": {
+  "cite": "Lexique angolais (Portuguese of Angola, with literary citations). Lingalog.",
+  "url": "https://lingalog.net/_media/cours/jpc/palops/tds/literaturas/lexique_angolais.pdf",
+  "type": "glossary",
+  "licence": "see site for terms"
+ },
+ "guide_alentejo": {
+  "cite": "Guia Michelin. À mesa do Alentejo: uma viagem sensorial pelos sabores e aromas da planície, 2024.",
+  "url": "https://guide.michelin.com/pt/pt_PT/article/travel/a-mesa-do-alentejo-uma-viagem-sensorial-pelos-sabores-e-aromas-da-planicie",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wikipedia_por": {
+  "cite": "Wikipédia em português. Culinária da Bahia, de Minas Gerais, do Pará, do Rio Grande do Sul, de Angola; Alheira; Butelo; Queijo São Jorge.",
+  "url": "https://pt.wikipedia.org/",
+  "type": "encyclopaedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikipedia_cv": {
+  "cite": "Wikipedia. Cape Verdean cuisine.",
+  "url": "https://en.wikipedia.org/wiki/Cape_Verdean_cuisine",
+  "type": "encyclopaedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "portalsf_ao": {
+  "cite": "Portal São Francisco. Culinária angolana.",
+  "url": "https://www.portalsaofrancisco.com.br/culinaria/culinaria-angolana",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "portalsf_mz": {
+  "cite": "Portal São Francisco. Culinária moçambicana.",
+  "url": "https://www.portalsaofrancisco.com.br/culinaria/culinaria-mocambicana",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_por": {
+  "cite": "Compiler's judgement from general current Portuguese usage in Portugal and Brazil (menus, food media, everyday speech), December 2026. Used where a word or regional nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "compiler_por": {
+  "cite": "Compiler's synthesis (Portuguese-language cuisines): written from general knowledge of Lusophone food culture. Cards that rest mainly on this key are marked conf medium.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

@@ -1,0 +1,1347 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "jpn:脂っこい",
+   "jpn:ぎとぎと",
+   "jpn:クリーミー"
+  ],
+  "note": "Rich vocabulary for grease; approval usually goes to creamy or melting words."
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Fats are named by source: batā no fūmi, rādo no fūmi, X no abura."
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "jpn:油臭い"
+  ],
+  "note": "Only the oxidised, stale side has a word. No word for the taste of fatty acids themselves."
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "jpn:クリーミー"
+  ],
+  "note": "Loanword; no native equivalent in everyday use."
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "jpn:脂っこい",
+   "jpn:ぎとぎと",
+   "jpn:からっと"
+  ],
+  "note": "Greasy, glistening and grease-free are all lexicalised."
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "jpn:渋い",
+   "jpn:収斂味",
+   "jpn:きしきし"
+  ],
+  "note": "Shibui (part A) treats astringency as a taste. Kishikishi names only the squeaky drag on the teeth."
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named by source: shibugaki no shibumi, tannin."
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "jpn:渋い",
+   "jpn:収斂味"
+  ],
+  "note": "Both are part A cards; no everyday words for grades of tannin."
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "jpn:ぱさぱさ",
+   "jpn:ぼそぼそ",
+   "jpn:もそもそ"
+  ],
+  "note": "Dryness is always mixed with crumbling or trouble swallowing; no word for the mouth-drying effect alone."
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ぱさぱさ",
+   "jpn:ぼそぼそ",
+   "jpn:もそもそ"
+  ],
+  "note": "Dryness is always mixed with crumbling or trouble swallowing; no word for the mouth-drying effect alone."
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "jpn:みずみずしい",
+   "jpn:ジューシー",
+   "jpn:じゅわっと"
+  ],
+  "note": "Produce, meat and seeping broth are kept apart."
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "jpn:みずみずしい",
+   "jpn:ジューシー",
+   "jpn:じゅわっと"
+  ],
+  "note": "Produce, meat and seeping broth are kept apart."
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "jpn:ぬるぬる",
+   "jpn:ぬめり",
+   "jpn:つるつる"
+  ],
+  "note": "Splits slippery with mucilage from slippery and clean."
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ぬるぬる",
+   "jpn:ぬめり",
+   "jpn:つるつる"
+  ],
+  "note": "Splits slippery with mucilage from slippery and clean."
+ },
+ "ax24": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Rō no yō na (like wax) is an ad hoc comparison, and the 445-term list has no waxy term."
+ },
+ "ax24.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Rō no yō na (like wax) is an ad hoc comparison, and the 445-term list has no waxy term."
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "jpn:粉っぽい"
+  ],
+  "note": "One word covers chalky, floury and undissolved powder."
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "jpn:粉っぽい"
+  ],
+  "note": "One word covers chalky, floury and undissolved powder."
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "jpn:硬い",
+   "jpn:柔らかい",
+   "jpn:カチカチ",
+   "jpn:ゴリゴリ",
+   "jpn:こわい"
+  ],
+  "note": "Neutral adjectives plus mimetics for extremes."
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "jpn:硬い",
+   "jpn:柔らかい",
+   "jpn:カチカチ",
+   "jpn:ゴリゴリ",
+   "jpn:こわい"
+  ],
+  "note": "Neutral adjectives plus mimetics for extremes."
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "jpn:サクサク",
+   "jpn:カリカリ",
+   "jpn:パリパリ",
+   "jpn:シャキシャキ",
+   "jpn:コリコリ"
+  ],
+  "note": "The densest field in the language: divided by dryness, thickness, hardness and voicing."
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "jpn:サクサク",
+   "jpn:カリカリ",
+   "jpn:パリパリ",
+   "jpn:シャキシャキ",
+   "jpn:コリコリ"
+  ],
+  "note": "The densest field in the language: divided by dryness, thickness, hardness and voicing."
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "jpn:サクサク",
+   "jpn:ほろほろ",
+   "jpn:もろい"
+  ],
+  "note": "Pastry is sakusaku, melting biscuits horohoro. Layering itself is only described (sō ni natta)."
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "jpn:サクサク",
+   "jpn:ほろほろ",
+   "jpn:もろい"
+  ],
+  "note": "Pastry is sakusaku, melting biscuits horohoro. Layering itself is only described (sō ni natta)."
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "jpn:もちもち",
+   "jpn:ぷりぷり",
+   "jpn:ぷるぷる",
+   "jpn:しこしこ",
+   "jpn:こし",
+   "jpn:弾力"
+  ],
+  "note": "Core field of the language, graded by firmness and stickiness."
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "jpn:もちもち",
+   "jpn:ぷりぷり",
+   "jpn:ぷるぷる",
+   "jpn:しこしこ",
+   "jpn:こし",
+   "jpn:弾力"
+  ],
+  "note": "Core field of the language, graded by firmness and stickiness."
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "jpn:噛みごたえ",
+   "jpn:もちもち",
+   "jpn:コリコリ",
+   "jpn:くにゃくにゃ"
+  ],
+  "note": "No single adjective for chewy; praise is kamigotae ga aru, blame is kamikirenai (cannot bite through)."
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "jpn:噛みごたえ",
+   "jpn:もちもち",
+   "jpn:コリコリ",
+   "jpn:くにゃくにゃ"
+  ],
+  "note": "No single adjective for chewy; praise is kamigotae ga aru, blame is kamikirenai (cannot bite through)."
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "jpn:ねばねば",
+   "jpn:ねっとり",
+   "jpn:にちゃにちゃ",
+   "jpn:べたべた"
+  ],
+  "note": "Pleasant and unpleasant stickiness have separate words."
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ねばねば",
+   "jpn:ねっとり",
+   "jpn:にちゃにちゃ",
+   "jpn:べたべた"
+  ],
+  "note": "Pleasant and unpleasant stickiness have separate words."
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "jpn:とろみ",
+   "jpn:とろり",
+   "jpn:どろどろ",
+   "jpn:さらさら",
+   "jpn:もったり"
+  ],
+  "note": "From thin to sludgy, with voicing marking the heavy end."
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "jpn:とろみ",
+   "jpn:とろり",
+   "jpn:どろどろ",
+   "jpn:さらさら",
+   "jpn:もったり"
+  ],
+  "note": "From thin to sludgy, with voicing marking the heavy end."
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "jpn:ぷるぷる",
+   "jpn:つるん",
+   "jpn:ぷにぷに"
+  ],
+  "note": "Named by its wobble or slip, not by the word gel."
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ぷるぷる",
+   "jpn:つるん",
+   "jpn:ぷにぷに"
+  ],
+  "note": "Named by its wobble or slip, not by the word gel."
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "jpn:筋っぽい"
+  ],
+  "note": "From suji, sinew or string."
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "jpn:筋っぽい"
+  ],
+  "note": "From suji, sinew or string."
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "jpn:ざらざら",
+   "jpn:ジャリジャリ",
+   "jpn:つぶつぶ",
+   "jpn:シャリシャリ",
+   "jpn:だま"
+  ],
+  "note": "Graded by grain size and by whether the grain is welcome."
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ざらざら",
+   "jpn:ジャリジャリ",
+   "jpn:つぶつぶ",
+   "jpn:シャリシャリ",
+   "jpn:だま"
+  ],
+  "note": "Graded by grain size and by whether the grain is welcome."
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "jpn:ほくほく"
+  ],
+  "note": "Praise only. A mealy apple is described with other words (boketa ringo)."
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ほくほく"
+  ],
+  "note": "Praise only. A mealy apple is described with other words (boketa ringo)."
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "jpn:ふわふわ",
+   "jpn:ふんわり",
+   "jpn:ふかふか",
+   "jpn:ふっくら",
+   "jpn:すかすか",
+   "jpn:す"
+  ],
+  "note": "Welcome air and unwelcome holes are separate words."
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ふわふわ",
+   "jpn:ふんわり",
+   "jpn:ふかふか",
+   "jpn:ふっくら",
+   "jpn:すかすか",
+   "jpn:す"
+  ],
+  "note": "Welcome air and unwelcome holes are separate words."
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "jpn:なめらか",
+   "jpn:きめ細かい",
+   "jpn:つるつる"
+  ],
+  "note": "Feel on the tongue against fineness of structure."
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "jpn:なめらか",
+   "jpn:きめ細かい",
+   "jpn:つるつる"
+  ],
+  "note": "Feel on the tongue against fineness of structure."
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "jpn:とろける",
+   "jpn:口溶け",
+   "jpn:とろとろ"
+  ],
+  "note": "Verb, noun and mimetic all exist."
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "jpn:とろける",
+   "jpn:口溶け",
+   "jpn:とろとろ"
+  ],
+  "note": "Verb, noun and mimetic all exist."
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "jpn:口溶け"
+  ],
+  "note": "Shares the melting word; no separate term for dissolving in saliva. Sutto tokeru is a free phrase."
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "jpn:口溶け"
+  ],
+  "note": "Shares the melting word; no separate term for dissolving in saliva. Sutto tokeru is a free phrase."
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "jpn:ぷちぷち",
+   "jpn:じゅわっと",
+   "jpn:ぷりぷり"
+  ],
+  "note": "Popping beads and welling juice; no fixed word for a molten filling."
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ぷちぷち",
+   "jpn:じゅわっと",
+   "jpn:ぷりぷり"
+  ],
+  "note": "Popping beads and welling juice; no fixed word for a molten filling."
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "jpn:糸を引く",
+   "jpn:ねばねば"
+  ],
+  "note": "A set phrase, typical of natto."
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "jpn:糸を引く",
+   "jpn:ねばねば"
+  ],
+  "note": "A set phrase, typical of natto."
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "jpn:舌に残る",
+   "jpn:べたべた"
+  ],
+  "note": "A phrase; no dedicated adjective for a coating film."
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "jpn:舌に残る",
+   "jpn:べたべた"
+  ],
+  "note": "A phrase; no dedicated adjective for a coating film."
+ },
+ "ax72": {
+  "status": "word",
+  "words": [
+   "jpn:歯切れ",
+   "jpn:シャキシャキ"
+  ],
+  "note": "Clean parting under the teeth is a noun that is judged good or bad."
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "jpn:柔らかい",
+   "jpn:しんなり",
+   "jpn:くたくた",
+   "jpn:芯がある"
+  ],
+  "note": "Tender is the same word as soft; no single word for overcooked-tough, the opposite of tender."
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "jpn:ぱらぱら",
+   "jpn:ぽろぽろ",
+   "jpn:ぼろぼろ",
+   "jpn:ずっしり",
+   "jpn:ぎっしり"
+  ],
+  "note": "Loose grains, crumbs and dense mass are all named."
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "jpn:しっとり",
+   "jpn:ふっくら"
+  ],
+  "note": "Shittori is an exact match."
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "jpn:湿気る",
+   "jpn:べちゃべちゃ"
+  ],
+  "note": "A dedicated verb for going soft in damp air."
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "jpn:筋っぽい"
+  ],
+  "note": "Only the fibrous side has a word; clean, residue-free chewing has no settled term."
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "jpn:のどごし",
+   "jpn:もそもそ",
+   "jpn:つるつる"
+  ],
+  "note": "Swallowing itself has a noun, nodogoshi; difficulty swallowing is mosomoso."
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "jpn:外はカリッと中はふんわり",
+   "jpn:ふわとろ"
+  ],
+  "note": "A phrase frame with exchangeable mimetics, plus clipped blends."
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "jpn:バリバリ",
+   "jpn:ポリポリ",
+   "jpn:ガリガリ",
+   "jpn:きしきし"
+  ],
+  "note": "The sound words are the texture words."
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named only by source: X no kaori (yuzu no kaori, kankitsu-kei no kaori). This frame does most of the work for aroma in Japanese."
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: orenji / mikan no kaori."
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: remon no kaori."
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: raimu no kaori."
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: yuzu no kaori, very frequent in cooking."
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kankitsu-kei no kaori (citrus type)."
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "jpn:フルーティー"
+  ],
+  "note": "General loanword only; single berries by X no kaori."
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ichigo no kaori."
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kashisu, burūberī no kaori."
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: berī-kei no kaori."
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: budō no kaori."
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jamu no yō na kaori."
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "jpn:フルーティー",
+   "jpn:吟醸香"
+  ],
+  "note": "General loanword; ginjōka includes banana and melon notes."
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: toropikaru furūtsu, mangō no kaori."
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kokonattsu no kaori."
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: banana no kaori, a standard sake descriptor."
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: meron no kaori, a standard sake descriptor."
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: nankoku furūtsu no kaori."
+ },
+ "ax47": {
+  "status": "word",
+  "words": [
+   "jpn:フルーティー",
+   "jpn:吟醸香"
+  ],
+  "note": "General words only."
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: momo, ume no kaori."
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ringo no kaori, the usual gloss for ethyl caproate in sake."
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: momo no kanzume no yō na kaori."
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named only by source: X no kaori (hoshibudō, dorai furūtsu no kaori), chiefly for wine and aged sake."
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: hoshibudō no kaori."
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: natsume no kaori, little used."
+ },
+ "ax48.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: umeboshi no kaori."
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: dorai furūtsu no kaori."
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "jpn:フローラル",
+   "jpn:かぐわしい",
+   "jpn:馥郁"
+  ],
+  "note": "Floral is a loanword in tasting; the literary words suit flowers but name no kind of flower."
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jasumin, kuchinashi no kaori."
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: bara, sakura no kaori."
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: rabendā, sumire no kaori."
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kinmokusei no kaori."
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kiku no kaori."
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: sekken, kōsui no nioi."
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are used as chemistry terms only."
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "jpn:青臭い",
+   "jpn:草いきれ"
+  ],
+  "note": "Aokusai is the main word, usually a complaint."
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "jpn:草いきれ",
+   "jpn:青臭い"
+  ],
+  "note": "Kusaikire joins the smell of grass with summer heat."
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "jpn:青臭い"
+  ],
+  "note": "Welcome leaf notes go by source: wakaba, sasa no kaori."
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "jpn:青臭い"
+  ],
+  "note": "Covers unripe fruit, raw beans and tomato."
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are used as chemistry terms only."
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: wakaba no kaori, shinme no kaori. In tea judging the term mirumeka names the aroma of very young buds."
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named only by source: X no kaori (hābu no kaori, shiso no kaori)."
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: bajiru, rōzumarī no kaori."
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: minto, hakka no kaori."
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: shiso, mitsuba, yomogi no kaori."
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "jpn:薬臭い"
+  ],
+  "note": "The disliked side only; welcome notes go by source (shōyaku no kaori)."
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: hābutī, hābu no kaori."
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "Raw and strong vegetables take X-kusai (ninniku-kusai, negi-kusai); welcome ones take X no kaori."
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ninniku-kusai, negi no kaori."
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kyabetsu, daikon no nioi."
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: gobō no kaori."
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tomato, pīman no nioi."
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: seri, shungiku no kaori."
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: takenoko no kaori."
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "jpn:かび臭い",
+   "jpn:泥臭い"
+  ],
+  "note": "Mould and mud have fixed -kusai words."
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: matsutake no kaori, shiitake no kaori. A proverb ranks matsutake first for aroma, but no adjective exists."
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "jpn:泥臭い"
+  ],
+  "note": "With the variant tsuchikusai, soil-smelling."
+ },
+ "ax53.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: gobō no tsuchi no kaori."
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "jpn:かび臭い"
+  ],
+  "note": "Exact match; sake and wine judges use the noun kabi-shū."
+ },
+ "ax53.s4": {
+  "status": "unsure",
+  "words": [],
+  "note": "No settled expression found."
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "jpn:木の香",
+   "jpn:樽香"
+  ],
+  "note": "Fresh timber and cask have set terms."
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "jpn:木の香"
+  ],
+  "note": "Species by source: hinoki no kaori, sugi no kaori."
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "jpn:木の香",
+   "jpn:樽香"
+  ],
+  "note": "Set terms."
+ },
+ "ax54.s2": {
+  "status": "unsure",
+  "words": [],
+  "note": "Perfumery terms only."
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kawa no nioi, rezā no kaori in wine."
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: mori no kaori."
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named only by source: X no kaori (shinamon, banira no kaori). Supaishī exists but leans to heat."
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: shinamon, nikki no kaori."
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: anisu no kaori, little used."
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: banira no kaori, also a set descriptor for aged shōchū."
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: supaisu no kaori."
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: shinamon-fū."
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "jpn:鼻をつく"
+  ],
+  "note": "Only the attack on the nose is lexicalised; spices go by source."
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tōgarashi no kaori."
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: sanshō no kaori, koshō no kaori."
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: shōga, wasabi no kaori."
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: karē no nioi, a very common everyday phrase."
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "jpn:鼻をつく",
+   "jpn:つんと"
+  ],
+  "note": "Tsunto is a part A card."
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "The roasted side of nuts falls under kōbashii."
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: nattsu no kaori, kurumi no kaori."
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: pīnattsu no kaori, kinako no kaori."
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: goma no kaori, almost always with kōbashii."
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "jpn:油臭い",
+   "jpn:香ばしい"
+  ],
+  "note": "Stale nuts and roasted nuts."
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Central aroma adjective of the language."
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "For crust and toast; specific breads by source."
+ },
+ "ax58.s1": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: takitate no gohan no kaori, okoge no kaori."
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: kōhī no kaori, chokorēto no kaori."
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "jpn:香ばしい",
+   "jpn:油臭い"
+  ],
+  "note": "Good and bad sides."
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: yakigashi no kaori."
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named only by source: X no kaori (karameru no kaori, hachimitsu no kaori); amai kaori, sweet smell, is the general phrase."
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: karameru no kaori."
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kurozatō no kaori."
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: hachimitsu no kaori."
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: wataame no kaori."
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: karameru-jō no kaori."
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names (sotolon) are used as chemistry terms only."
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "jpn:乳臭い"
+  ],
+  "note": "Disliked or figurative; praise uses miruku no kaori."
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "jpn:乳臭い"
+  ],
+  "note": "As above."
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: chīzu no kaori, chīzu-kusai."
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: yōguruto no kaori."
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: miruku no kaori."
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tōnyū no nioi, or aokusai for raw soya."
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "jpn:吟醸香",
+   "jpn:老香",
+   "jpn:饐える",
+   "jpn:火香"
+  ],
+  "note": "Best-developed professional aroma field: sake and tea."
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Wine terms are loans: aroma, būke; otherwise X no kaori."
+ },
+ "ax61.s1": {
+  "status": "word",
+  "words": [
+   "jpn:吟醸香",
+   "jpn:新酒香",
+   "jpn:老香",
+   "jpn:酒臭い"
+  ],
+  "note": "Dedicated sake terms, negative and positive."
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "jpn:樽香",
+   "jpn:酒臭い"
+  ],
+  "note": "Cask note and boozy smell; spirits have no term of their own."
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kōbo-shū (yeast), hoppu no kaori."
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: su no nioi, nukazuke no nioi."
+ },
+ "ax61.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: shōyu no kaori, miso no kaori, nattō-kusai."
+ },
+ "ax61.s6": {
+  "status": "word",
+  "words": [
+   "jpn:火香",
+   "jpn:覆い香",
+   "jpn:むれ臭"
+  ],
+  "note": "Tea-judging terms. No everyday adjective for the smell of tea."
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "jpn:老香",
+   "jpn:日光臭"
+  ],
+  "note": "Set terms for aged and light-struck faults; solvents by source (arukōru-shū, ryūka-shū)."
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "jpn:饐える",
+   "jpn:臭い"
+  ],
+  "note": "A dedicated verb, matching Mandarin 馊."
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "jpn:獣臭い",
+   "jpn:臭み",
+   "jpn:生臭い"
+  ],
+  "note": "Only off-odours are lexicalised; the good smell of meat goes by source."
+ },
+ "ax62.s0": {
+  "status": "source_only",
+  "words": [
+   "jpn:獣臭い"
+  ],
+  "note": "Pattern: gyūniku, yakiniku no nioi."
+ },
+ "ax62.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tori no nioi, tamago-kusai."
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "jpn:生臭い",
+   "jpn:臭み"
+  ],
+  "note": "Covers blood and offal."
+ },
+ "ax62.s3": {
+  "status": "source_only",
+  "words": [
+   "jpn:香ばしい"
+  ],
+  "note": "Pattern: yakiniku no nioi, often with kōbashii."
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "jpn:獣臭い",
+   "jpn:臭み"
+  ],
+  "note": "No separate everyday words for muttony and urinous smells."
+ },
+ "ax62.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ase-kusai, ashi no nioi, taishū. Regular X-kusai words, not food vocabulary, so no cards."
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "jpn:焦げ臭い",
+   "jpn:きな臭い",
+   "jpn:スモーキー"
+  ],
+  "note": "Burning is native, pleasant smoke is a loanword."
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "jpn:焦げ臭い",
+   "jpn:きな臭い"
+  ],
+  "note": "Burnt food against smouldering cloth or paper."
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "jpn:スモーキー"
+  ],
+  "note": "Otherwise by source: kunsei no kaori."
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tabako-kusai."
+ },
+ "ax63.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: senkō no kaori; makkō-kusai is mostly figurative."
+ },
+ "ax63.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: gomu-shū, gasu-kusai."
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "jpn:磯の香り",
+   "jpn:磯臭い",
+   "jpn:生臭い"
+  ],
+  "note": "Coastal vocabulary with separate words for praise and complaint."
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "jpn:磯の香り",
+   "jpn:磯臭い"
+  ],
+  "note": "The same source with two endings."
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "jpn:生臭い",
+   "jpn:臭み"
+  ],
+  "note": "Good fish aroma goes by source."
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [
+   "jpn:磯の香り"
+  ],
+  "note": "Pattern: ebi, kani no kaori, kōbashii when grilled."
+ },
+ "ax64.s3": {
+  "status": "source_only",
+  "words": [
+   "jpn:金気"
+  ],
+  "note": "Pattern: kanakusai, metal-smelling, beside the part A noun kanake. Wine uses mineraru-kan."
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [
+   "jpn:薬臭い"
+  ],
+  "note": "Pattern: sekiyu-kusai, gasorin-kusai, sekken no nioi."
+ }
+}

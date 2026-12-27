@@ -1,0 +1,18 @@
+{
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没有甜味”为内容的一类说法：酒里残糖少，或食物属于咸食一边而非甜食一边。",
+   "en": "The absence of sweetness as a quality in its own right: little residual sugar in a drink, or food that sits on the salty side of the divide between sweet and savoury."
+  },
+  "words": [
+   "eng:dry",
+   "eng:off-dry",
+   "eng:brut",
+   "eng:savoury"
+  ],
+  "why": "Existing taste anchors name something present. Dry, off-dry and brut grade how little sweetness is left, and savoury sorts food by not being sweet; mapping them to sweet or to umami hides that."
+ }
+}

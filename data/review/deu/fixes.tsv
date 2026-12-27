@@ -1,0 +1,63 @@
+card	deu:Kaubarkeit	ex	Für die Kaubarkeit zählt das Panel, wie oft man das Fleisch bis zum Schlucken kauen muss.	old example used the adjective kaubar, not the headword
+card	deu:Milchsäurestich	ex	Der Wein riecht nach Sauerkraut, das ist wohl ein Milchsäurestich.	old example was a clumsy participle fragment nobody would say
+card	deu:alkalisch	def	Mit hohem pH-Wert und dadurch leicht seifig oder laugig schmeckend.	old wording 'einen Stoff mit hohem pH-Wert enthaltend' was clumsy
+card	deu:triefend	ex	Es gab vor Fett triefende Reibekuchen, aber lecker waren sie.	'waren vor Fett triefend' is not idiomatic; the participle is used before the noun
+card	deu:wachsweich	def	Vom Ei: außen fest, der Dotter innen noch weich, aber nicht mehr flüssig.	der Dotter is the usual gender and the one used on the other egg cards
+card	deu:nach faulen Eiern stinken	gloss	faulig nach Schwefel riechen	'Schwefelwasserstoff ausdünsten' is stilted and describes giving off gas, not smelling
+food	it0472	name	Gelee aus roten Beeren	Beerengrütze is not jelly and nobody says 'Rote Beerengrütze'; Rote Grütze is a separate entry
+food	it0478	name	Sirup aus Schwarzen Johannisbeeren	'Sirupgetränk aus Schwarzer Johannisbeere' is clumsy; cordial is a syrup
+food	it0818	name	Maisbart	usual German name for corn silk (Maisbarttee); Maisseide is a literal translation
+food	it1014	name	Staudensellerie	plain Sellerie is usually understood as celeriac
+food	fd1379	name	Schweinefleisch mit Staudensellerie	stalk celery is meant; plain Sellerie suggests celeriac
+food	it1032	name	Ofengemüse	Röstgemüse is the cook's term for mirepoix
+food	it1463	name	Weißer Nougat	false friend: Nougat alone means hazelnut chocolate nougat in German
+food	it1498	name	Liebesapfel	'Toffee-Apfel' is a literal translation nobody uses
+food	it1537	name	Frischkäse	'Frischer Käse' is literal; the cheese type is Frischkäse
+food	it1555	name	Getrockneter Quark	'Milchquark' is redundant and not said
+food	it1643	name	Branntweinessig	white vinegar is sold as Branntweinessig; 'Weißer Essig' is literal
+food	it1725	name	Schweinefleischfasern	the other floss entries all use Fasern; Flocken does not describe it and the pork was missing
+food	fd0194	name	Schweinebauch mit eingelegtem Blattsenf	mustard greens are Blattsenf elsewhere in the file; Senfkohl can also mean pak choi
+food	fd0287	name	Fisch mit eingelegtem Blattsenf	mustard greens are Blattsenf elsewhere in the file; Senfkohl can also mean pak choi
+food	fd3135	name	Sauer eingelegter Blattsenf	mustard greens are Blattsenf elsewhere in the file; Senfkohl can also mean pak choi
+food	fd0901	name	Schweinerücken	Schweinelende is widely understood as the tenderloin, which is a separate entry
+food	fd1590	name	Igelrosensaft	the fruit itself is called Igelrose in this file
+food	fd2281	name	Rindernierenfett	suet is the raw kidney fat; Rindertalg is already the entry for tallow
+food	fd2743	name	Getrockneter Alaska-Seelachs (Hwangtae)	Pollack is another fish in German; Alaska pollock is Alaska-Seelachs, as elsewhere in the file
+food	fd2843	name	Bugeoguk (Suppe mit getrocknetem Alaska-Seelachs)	Pollack is another fish in German; Alaska pollock is Alaska-Seelachs
+food	fd3404	name	Heidelbeerkuchen	the file uses Heidelbeere everywhere else
+food	fd4872	name	Bagiya (gedämpfte Reismehltaschen aus Mithila)	introductions
+food	fd0799	name	Gebratene Süßkartoffelblätter	introductions
+food	it0088	name	Sojasaucensalz	introductions
+food	it0573	name	Orientalische Melone	introductions
+food	it1011	name	Gartensalat	introductions
+food	it1013	name	Wegwarte	introductions
+food	fd1721	name	Apfelbutter	introductions
+food	fd4769	name	Ensete (Äthiopische Banane)	introductions
+food	it1039	name	Pilz	introductions
+food	it1395	name	Getreide	introductions
+food	it1295	name	Salz und Pfeffer	introductions
+food	it1718	name	Bacon	introductions
+food	it1616	name	Brandy	introductions
+food	it1380	name	Pie-Teig	introductions
+food	fd2015	name	Custardpulver	introductions
+food	fd2201	name	Kiełbasa	introductions
+food	fd2737	name	Gesalzener Pollackrogen (Tarako)	introductions
+food	fd2314	name	Geräucherte Pute	introductions
+food	it1923	name	Hummer und Languste	introductions
+food	fd2240	name	Gepresste Salzente aus Nanjing	introductions
+food	it1450	name	Gebackenes Baiser	introductions
+food	fd1023	name	Japanischer Cream Stew	introductions
+food	fd4938	name	Chicken Pastel (philippinisches Hähnchenragout)	introductions
+food	fd2574	name	Winegret (russischer Rote-Bete-Salat)	introductions
+food	it1532	name	Milchsäure	introductions
+food	it1089	name	Schimmelbelag	introductions
+food	it0337	name	QQ-Fruchtgummi	introductions
+food	it0632	name	Ume-Bonbon	introductions
+food	fd3328	name	Drei-Bohnen-Salat	introductions
+food	fd0506	name	Eggnog	introductions
+food	fd0461	name	Pfundkuchen	introductions
+food	fd0466	name	Erdbeer-Shortcake	introductions
+food	fd3420	name	Sticky Toffee Pudding	introductions
+food	fd2616	name	Mutzen (Faschingsgebäck)	introductions
+food	fd0424	name	Pepperoni-Pizza	introductions
+food	fd3373	name	Jaffa Cakes	introductions

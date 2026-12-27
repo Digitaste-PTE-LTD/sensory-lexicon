@@ -1,0 +1,494 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "deu:süß"
+  ],
+  "note": "plain word"
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "honigsüß, zuckersüß, Karamellgeschmack: built on the source; zuckrig means coated with or made of sugar"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Geschmack nach Süßstoff, nach Lakritz; no taste word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "deu:süßlich",
+   "deu:pappsüß",
+   "deu:picksüß",
+   "deu:lieblich",
+   "deu:edelsüß"
+  ],
+  "note": "excess and wine grades well named; trocken, halbtrocken, feinherb belong to the proposal not-sweet; no word for sweetness that returns after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "deu:sauer",
+   "deu:Säure"
+  ],
+  "note": ""
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Apfelsäure, Weinsäure, Milchsäure name the acids; tasters say nach Milchsäure or milchsauer of the process"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "deu:sauer",
+   "deu:stichig",
+   "deu:einen Stich haben"
+  ],
+  "note": "sauer also means pickled in vinegar; spoilage has its own words; unripe acidity is called grün in wine, a sense not carded"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "deu:den Mund zusammenziehen"
+  ],
+  "note": "fixed phrase; blunt teeth after rhubarb is deu:stumpf in part B"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "deu:säuerlich",
+   "deu:süßsauer",
+   "deu:resch#2",
+   "deu:rassig",
+   "deu:stahlig",
+   "deu:spritzig"
+  ],
+  "note": "rich for wine; every word praises, spitz and aggressiv for harsh acidity were seen in one trade list only"
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "deu:bitter"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; compounds are only named (Koffein, Chinin); Bittere is the taster’s word for the bitterness hops give, listed under qualities"
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Hopfenbittere, bitter wie Kaffee; bitter wie Galle and gallenbitter are fixed intensifiers"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "deu:herb",
+   "deu:zartbitter",
+   "deu:feinherb",
+   "deu:hantig",
+   "deu:Bittere"
+  ],
+  "note": "herb is a dedicated word for a light, liked bitterness without sweetness; none for bitterness turning sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "deu:salzig"
+  ],
+  "note": ""
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "kinds of salt are named (Meersalz, Rauchsalz) and give no taste word"
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "salzig wie Meerwasser, wie Hering; gepökelt names the process"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "deu:versalzen",
+   "deu:brackig",
+   "deu:räss"
+  ],
+  "note": "over the mark has its own word; under it nüchtern (dated), fade or ungesalzen"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "deu:umami"
+  ],
+  "note": "loanword, not yet everyday; würzig, herzhaft and kräftig do the work at table and are wider"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; Glutamat and Geschmacksverstärker name the additive"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Geschmack nach Brühe, nach Pilzen"
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "checked; herzhaft, würzig, kräftig touch it but are not limited to umami"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; kokumi occurs only in food science; vollmundig and rund belong to body"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "deu:metallisch"
+  ],
+  "note": ""
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "schmeckt nach Eisen, nach Blut, nach Dose"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "no taste word; mehlig, in part B, is about texture"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "schmeckt nach Mehl, said of undercooked flour"
+ },
+ "ax08": {
+  "status": "unsure",
+  "words": [],
+  "note": "hartes and kalkhaltiges Wasser are fixed terms for hard water; whether speakers use them for its taste was not established"
+ },
+ "ax08.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "schmeckt nach Kalk, said of tap water"
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "deu:laugig"
+  ],
+  "note": "a dictionary word but rare; tied to lye-dipped baking"
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "deu:laugig",
+   "deu:seifig"
+  ],
+  "note": "seifig is carded in part B; otherwise Laugengeschmack, nach Natron"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "deu:scharf",
+   "deu:brennen"
+  ],
+  "note": "scharf does not separate chilli from mustard or horseradish"
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "deu:scharf"
+  ],
+  "note": "one word for every source; pfefferig is by source; otherwise die Schärfe von Ingwer, von Knoblauch"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "deu:mild",
+   "deu:mittelscharf",
+   "deu:pikant",
+   "deu:scharf",
+   "deu:feurig"
+  ],
+  "note": "a usable scale; mittelscharf began with mustard; rosenscharf is the hot grade of paprika"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "deu:brennen",
+   "deu:kratzig",
+   "deu:Rachenputzer"
+  ],
+  "note": "throat and mouth; no word for lips or tongue tip"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "deu:in die Nase steigen"
+  ],
+  "note": "a phrase; stechend and beißend, in part B, are for smells"
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "deu:mittelscharf"
+  ],
+  "note": "mustard only; horseradish, onion and cinnamon through scharf wie or nach"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "deu:kribbeln"
+  ],
+  "note": "borrowed from skin; no native taste word for the buzz of Sichuan pepper"
+ },
+ "ax12.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; the plants that cause it are not traditional in these kitchens"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "deu:kribbeln",
+   "deu:prickelnd",
+   "deu:bitzeln"
+  ],
+  "note": "words for limbs and fizz, carried over"
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "deu:taub"
+  ],
+  "note": "also pelzig, in part B, for lips after the dentist"
+ },
+ "ax13.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "taub von der Nelke; no word tied to a stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "deu:kühlend",
+   "deu:erfrischend"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "minzig, in part B, names the flavour; mentholhaltig the ingredient"
+ },
+ "ax14.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Kühle im Rachen, minzige Frische"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "deu:wärmen"
+  ],
+  "note": "a verb"
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "deu:feurig",
+   "deu:brandig"
+  ],
+  "note": "both for alcohol: feurig praises, brandig finds fault"
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "deu:prickelnd",
+   "deu:spritzig"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "deu:Sprudel",
+   "deu:Rezenz"
+  ],
+  "note": "a brewers’ noun for the freshness of carbonation; moussieren also exists for sparkling wine"
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "deu:prickelnd",
+   "deu:spritzig",
+   "deu:perlend",
+   "deu:bitzeln",
+   "deu:Rezenz",
+   "deu:schal",
+   "deu:still",
+   "deu:abgestanden"
+  ],
+  "note": "fine and lost bubbles well named"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "deu:kalt",
+   "deu:eiskalt"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "deu:kalt",
+   "deu:kühl",
+   "deu:eiskalt",
+   "deu:Hirnfrost"
+  ],
+  "note": "a word even for the headache"
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "forms are product names: Kaltschale, Halbgefrorenes, Eiswürfel"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "deu:heiß",
+   "deu:warm"
+  ],
+  "note": "warm covers food at serving heat, heiß starts where it can burn"
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "deu:lauwarm",
+   "deu:überschlagen",
+   "deu:handwarm",
+   "deu:warm",
+   "deu:heiß",
+   "deu:pisswarm",
+   "deu:bacherlwarm",
+   "deu:sich die Zunge verbrennen"
+  ],
+  "note": "finely graded around lukewarm; zimmerwarm and chambrieren belong to the proposal room-temperature"
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "deu:ofenfrisch",
+   "deu:aufgewärmt"
+  ],
+  "note": ""
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "deu:fade",
+   "deu:lasch",
+   "deu:wie eingeschlafene Füße schmecken",
+   "deu:dünn",
+   "deu:Plörre",
+   "deu:Blümchenkaffee",
+   "deu:nüchtern",
+   "deu:stark",
+   "deu:kräftig",
+   "deu:würzig"
+  ],
+  "note": "the weak end is far fuller than the strong one; two nouns for weak coffee"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "deu:vollmundig",
+   "deu:Körper",
+   "deu:rund"
+  ],
+  "note": ""
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "deu:ausgewogen",
+   "deu:rund",
+   "deu:Broken Sööt",
+   "deu:Beigeschmack",
+   "deu:abschmecken"
+  ],
+  "note": "layering only as vielschichtig, komplex, not carded"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "deu:Abgang",
+   "deu:Antrunk",
+   "deu:Nachtrunk",
+   "deu:Nachgeschmack",
+   "deu:nachhaltig"
+  ],
+  "note": "beer and wine each have their own set"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "deu:bekömmlich",
+   "deu:schwer",
+   "deu:leicht",
+   "deu:mächtig",
+   "deu:mastig",
+   "deu:währschaft",
+   "deu:deftig",
+   "deu:nach mehr schmecken",
+   "deu:gluschtig",
+   "deu:gustiös",
+   "deu:das Wasser läuft im Mund zusammen",
+   "deu:durchgezogen",
+   "deu:süffig",
+   "deu:erfrischend"
+  ],
+  "note": "very full: how food sits in the stomach is a field of its own"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "deu:Geschmack",
+   "deu:schmecken",
+   "deu:lecker",
+   "deu:köstlich",
+   "deu:fein",
+   "deu:gschmackig",
+   "deu:eklig"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "deu:reif",
+   "deu:abgehangen",
+   "deu:ausgeraucht",
+   "deu:abgestanden",
+   "deu:schal",
+   "deu:kippen"
+  ],
+  "note": "Firne and altbacken are carded in part B"
+ }
+}

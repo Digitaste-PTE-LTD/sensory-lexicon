@@ -1,0 +1,4621 @@
+it0005	rock sugar	मिश्री
+it0044	sour candy	खट्टी टॉफ़ी
+it0072	bitter medicine	कड़वी दवा
+it0086	rock salt	सेंधा नमक
+it0087	fleur de sel	फ़्लर द सेल
+it0088	soy sauce salt	सोया सॉस का नमकीनपन
+it0089	bamboo salt	बाँस का नमक
+it0109	yeast extract	यीस्ट का सत
+it0110	hydrolyzed protein	हाइड्रोलाइज़्ड प्रोटीन
+it0111	kombu	कोम्बू
+it0117	bonito flakes	बोनिटो के लच्छे
+it0118	dry-aged beef	ड्राई-एज्ड बीफ़
+it0130	aged cheese	पुराना चीज़
+it0137	tin can	टिन का डिब्बा
+it0141	bread crumb	ब्रेड का गूदा
+it0146	hard water	कठोर पानी
+it0149	baking soda	खाने का सोडा
+it0150	alkaline noodles	क्षारीय नूडल्स
+it0153	lye water	क्षार का पानी
+it0160	strong alcohol	तेज़ अल्कोहल
+it0216	moderate alcohol	मध्यम अल्कोहल
+it0220	soft drinks	सॉफ़्ट ड्रिंक
+it0223	beer foam	बियर का झाग
+it0225	popping candy	पॉपिंग कैंडी
+it0237	ice cube	बर्फ़ का टुकड़ा
+it0239	shaved ice	घिसी बर्फ़
+it0240	ice water	बर्फ़ का पानी
+it0241	crushed ice	कुटी बर्फ़
+it0243	chilled drink	ठंडा पेय
+it0244	cold noodles	ठंडे नूडल्स
+it0245	cold soup	ठंडा सूप
+it0252	hot soup	गरम सूप
+it0253	hot tea	गरम चाय
+it0255	warm milk	गुनगुना दूध
+it0257	warm wine	गरम की हुई वाइन
+it0258	hot pot	हॉट पॉट
+it0271	oxidized fat	ऑक्सीकृत वसा
+it0275	whole milk	फ़ुल क्रीम दूध
+it0285	red wine tannin	लाल वाइन का टैनिन
+it0287	unripe persimmon	कच्चा जापानी फल
+it0289	walnut skin	अखरोट की झिल्ली
+it0297	dry bread	सूखी ब्रेड
+it0298	cocoa powder	कोको पाउडर
+it0299	protein powder	प्रोटीन पाउडर
+it0302	orange	संतरा
+it0303	juicy steak	रसीला स्टेक
+it0308	grated yam	कसा हुआ रतालू
+it0311	bird’s nest	चिड़िया का घोंसला
+it0312	cocoa butter bloom	कोको बटर की सफ़ेदी
+it0314	non-dairy creamer	ग़ैर-डेयरी क्रीमर
+it0316	calcium tablet	कैल्शियम की गोली
+it0317	protein powder	प्रोटीन पाउडर
+it0318	raw starch	कच्चा स्टार्च
+it0319	matcha powder	माचा पाउडर
+it0321	pudding	पुडिंग
+it0323	nuts	मेवे
+it0324	cartilage	कुरकुरी हड्डी
+it0327	raw apple	कच्चा सेब
+it0328	fried chicken skin	तली मुर्ग़ी की खाल
+it0330	puff pastry	पफ़ पेस्ट्री
+it0335	beef tendon ball	बीफ़ टेंडन बॉल
+it0336	rice cake	चावल का केक
+it0337	gummy candy	गमी कैंडी
+it0338	udon	उडोन
+it0341	mochi	मोची
+it0342	bagel	बेगल
+it0348	ciba	कुटे चिपचिपे चावल का केक
+it0349	water	पानी
+it0354	jelly	जेली
+it0355	konjac	कोंजैक
+it0356	grass jelly	ग्रास जेली
+it0357	guilinggao	गुइलिंगगाओ
+it0358	agar	अगर
+it0360	brisket	ब्रिस्केट
+it0365	coarse sugar	मोटी चीनी
+it0368	floury potato	भुरभुरा आलू
+it0369	cooked chestnut	पका चेस्टनट
+it0371	boiled beans	उबली फलियाँ
+it0373	mousse	मूस
+it0374	soufflé	सूफ़ले
+it0375	meringue	मेरिंग
+it0377	velouté	वेलूते
+it0379	mayonnaise	मेयोनीज़
+it0380	silky chocolate	रेशमी चॉकलेट
+it0382	fatty pork	चर्बीदार सूअर का मांस
+it0386	sugar cube	चीनी का क्यूब
+it0387	instant powder	इंस्टेंट पाउडर
+it0388	edible rice paper	खाने योग्य राइस पेपर
+it0389	popping boba	फूटने वाला बोबा
+it0391	soup dumpling	सूप डंपलिंग
+it0393	molten cheese	पिघला चीज़
+it0396	maltose syrup	माल्टोज़ सिरप
+it0402	sweet orange	मीठा संतरा
+it0403	blood orange	ब्लड ऑरेंज
+it0404	navel orange	नेवल संतरा
+it0405	mandarin	कीनू
+it0406	sugar tangerine	मीठा छोटा संतरा
+it0407	satsuma	सत्सुमा
+it0408	clementine	क्लेमेंटाइन
+it0409	green mandarin	हरा कीनू
+it0410	orange peel	संतरे का छिलका
+it0411	citrus pith	सिट्रस की सफ़ेद परत
+it0412	orange juice	संतरे का रस
+it0414	candied orange peel	चीनी में पगा संतरे का छिलका
+it0415	orange gummy	संतरे की गमी
+it0416	orange soda	संतरे का सोडा
+it0417	aged tangerine peel	पुराना कीनू का छिलका
+it0418	mandarin pith	कीनू के सफ़ेद रेशे
+it0419	lemon	पीला नींबू
+it0420	lemon peel	नींबू का छिलका
+it0421	lemon juice	नींबू का रस
+it0422	citron	बिजौरा नींबू
+it0423	finger lime	फ़िंगर लाइम
+it0424	Meyer lemon	मेयर नींबू
+it0425	lemon sorbet	नींबू का सॉर्बे
+it0426	lemon drop candy	नींबू की टॉफ़ी
+it0429	lemon-lime soda	नींबू सोडा
+it0430	lemon cake	नींबू केक
+it0431	lemon curd	लेमन कर्ड
+it0432	lemon tea	नींबू चाय
+it0433	lime	हरा नींबू
+it0434	lime zest	हरे नींबू का कसा छिलका
+it0435	kaffir lime leaf	काफ़िर लाइम का पत्ता
+it0436	lime juice	हरे नींबू का रस
+it0437	kumquat	कुमक्वाट
+it0438	mojito	मोहितो
+it0439	grapefruit	ग्रेपफ़्रूट
+it0440	pink grapefruit	गुलाबी ग्रेपफ़्रूट
+it0441	grapefruit peel	ग्रेपफ़्रूट का छिलका
+it0442	grapefruit juice	ग्रेपफ़्रूट का रस
+it0443	pomelo	चकोतरा
+it0444	pomelo peel	चकोतरे का छिलका
+it0445	yuzu	युज़ु
+it0446	yuzu tea	युज़ु चाय
+it0447	bitter orange	कड़वी नारंगी
+it0448	bergamot	बर्गमोट
+it0449	hyuganatsu	ह्यूगानात्सु
+it0453	citrus vinegar	सिट्रस सिरका
+it0455	citrus hard candy	सिट्रस टॉफ़ी
+it0456	citrus slush	सिट्रस स्लश
+it0457	lemongrass candy	लेमनग्रास की टॉफ़ी
+it0458	strawberry	स्ट्रॉबेरी
+it0459	wild strawberry	जंगली स्ट्रॉबेरी
+it0460	green strawberry	कच्ची हरी स्ट्रॉबेरी
+it0461	overripe strawberry	ज़्यादा पकी स्ट्रॉबेरी
+it0462	strawberry jam	स्ट्रॉबेरी जैम
+it0463	strawberry candy	स्ट्रॉबेरी टॉफ़ी
+it0464	strawberry milkshake	स्ट्रॉबेरी मिल्कशेक
+it0465	raspberry	रास्पबेरी
+it0466	raspberry jam	रास्पबेरी जैम
+it0468	redcurrant	रेडकरंट
+it0469	cranberry	क्रैनबेरी
+it0470	cranberry juice	क्रैनबेरी का रस
+it0471	red fruit candy	लाल फलों की टॉफ़ी
+it0472	red berry jelly	लाल बेरी की जेली
+it0473	mixed berry compote	मिली-जुली बेरी का कॉम्पोट
+it0474	blackberry	ब्लैकबेरी
+it0475	blackberry jam	ब्लैकबेरी जैम
+it0476	blackcurrant	ब्लैककरंट
+it0477	blackcurrant bud	ब्लैककरंट की कली
+it0478	blackcurrant cordial	ब्लैककरंट का शरबत
+it0479	cassis liqueur	कैसिस लिकर
+it0480	blueberry	ब्लूबेरी
+it0481	blueberry jam	ब्लूबेरी जैम
+it0482	mulberry	शहतूत
+it0483	elderberry	एल्डरबेरी
+it0484	boysenberry	बॉयसनबेरी
+it0485	loganberry	लोगनबेरी
+it0486	haskap	हैस्कैप
+it0487	sea buckthorn	सी बकथॉर्न
+it0488	goji berry	गोजी बेरी
+it0489	gooseberry	गूज़बेरी
+it0490	cloudberry	क्लाउडबेरी
+it0491	lingonberry	लिंगनबेरी
+it0492	rowan berry	रोवन बेरी
+it0493	schisandra	शिज़ांड्रा
+it0494	yangmei	यांगमेई
+it0495	pomegranate	अनार
+it0496	grenadine	अनार का शरबत
+it0497	grape	अंगूर
+it0498	Kyoho grape	क्योहो अंगूर
+it0499	Muscat grape	मस्कट अंगूर
+it0500	green grape	हरा अंगूर
+it0501	grape skin	अंगूर का छिलका
+it0502	grape juice	अंगूर का रस
+it0503	grape candy	अंगूर की टॉफ़ी
+it0504	grape seed	अंगूर के बीज
+it0505	berry liqueur	बेरी लिकर
+it0506	berry smoothie	बेरी स्मूदी
+it0507	berry yogurt	बेरी दही
+it0508	berry tea	बेरी चाय
+it0509	freeze-dried berries	फ़्रीज़-ड्राइड बेरी
+it0510	candied raspberry	चीनी में पगी रास्पबेरी
+it0511	pineapple	अनानास
+it0512	ripe pineapple	पका अनानास
+it0513	canned pineapple	डिब्बाबंद अनानास
+it0514	pineapple juice	अनानास का रस
+it0515	mango	आम
+it0516	green mango	कच्चा आम
+it0517	mango juice	आम का रस
+it0518	mango smoothie	आम की स्मूदी
+it0519	papaya	पपीता
+it0520	papaya seed	पपीते के बीज
+it0521	guava	अमरूद
+it0522	pink guava	गुलाबी अमरूद
+it0523	guava paste	अमरूद का पेस्ट
+it0524	passion fruit	पैशन फ़्रूट
+it0525	passion fruit syrup	पैशन फ़्रूट सिरप
+it0526	lychee	लीची
+it0527	lychee soda	लीची सोडा
+it0528	longan	लोंगन
+it0529	rambutan	रामबुतान
+it0530	mangosteen	मैंगोस्टीन
+it0531	durian	डूरियन
+it0532	jackfruit	कटहल
+it0533	starfruit	कमरख
+it0534	dragon fruit	ड्रैगन फ़्रूट
+it0535	sugar apple	शरीफ़ा
+it0536	soursop	लक्ष्मण फल
+it0537	salak	सलाक
+it0538	wax apple	जमरूल
+it0539	sapodilla	चीकू
+it0540	wampee	वाम्पी
+it0541	canistel	कैनिस्टेल
+it0542	kiwi	कीवी
+it0543	golden kiwi	सुनहरी कीवी
+it0544	fresh fig	ताज़ा अंजीर
+it0545	prickly pear	नागफनी का फल
+it0546	tamarind	इमली
+it0547	noni	नोनी
+it0548	feijoa	फ़ेइजोआ
+it0549	breadfruit	ब्रेडफ़्रूट
+it0550	avocado	एवोकाडो
+it0551	plantain	सब्ज़ी वाला केला
+it0552	coconut	नारियल
+it0553	coconut water	नारियल पानी
+it0554	coconut milk	नारियल का दूध
+it0555	toasted coconut	भुना नारियल
+it0556	desiccated coconut	सूखा कसा नारियल
+it0557	coconut oil	नारियल तेल
+it0558	piña colada	पीन्या कोलाडा
+it0560	banana	केला
+it0561	overripe banana	ज़्यादा पका केला
+it0562	green banana	कच्चा केला
+it0563	banana candy	केले की टॉफ़ी
+it0565	banana chips	केले के चिप्स
+it0566	banana bread	बनाना ब्रेड
+it0568	cantaloupe	ख़रबूज़ा
+it0569	honeydew melon	हनीड्यू ख़रबूज़ा
+it0570	watermelon	तरबूज़
+it0572	muskmelon	जालीदार ख़रबूज़ा
+it0573	oriental melon	कोरियाई ख़रबूज़ा
+it0575	tropical fruit punch	उष्णकटिबंधीय फलों का पंच
+it0576	tropical fruit candy	उष्णकटिबंधीय फलों की टॉफ़ी
+it0577	dried pineapple	सूखा अनानास
+it0578	dried mango	सूखा आम
+it0579	mango pudding	आम की पुडिंग
+it0580	coconut sago	नारियल दूध में साबूदाना
+it0584	peach	आड़ू
+it0585	white peach	सफ़ेद आड़ू
+it0586	yellow peach	पीला आड़ू
+it0587	honey peach	रसीला आड़ू
+it0588	peach skin	आड़ू का छिलका
+it0589	canned peach	डिब्बाबंद आड़ू
+it0590	peach soda	आड़ू सोडा
+it0591	peach yogurt	आड़ू दही
+it0592	nectarine	नेक्टरीन
+it0593	apricot	ख़ुबानी
+it0594	apricot jam	ख़ुबानी जैम
+it0595	plum	आलूबुख़ारा
+it0596	black plum	काला आलूबुख़ारा
+it0597	red plum	लाल आलूबुख़ारा
+it0598	green plum	हरा आलूबुख़ारा
+it0599	ume	उमे
+it0600	cherry	चेरी
+it0601	black cherry	काली चेरी
+it0602	sour cherry	खट्टी चेरी
+it0603	kirsch	किर्श
+it0604	cherry candy	चेरी टॉफ़ी
+it0605	cherry pit	चेरी की गुठली
+it0606	loquat	लोकाट
+it0609	apple	सेब
+it0610	green apple	हरा सेब
+it0611	red apple	लाल सेब
+it0612	ripe apple	पका सेब
+it0613	apple skin	सेब का छिलका
+it0614	apple juice	सेब का रस
+it0615	apple sauce	सेब की प्यूरी
+it0616	baked apple	बेक किया सेब
+it0617	apple core	सेब का बीच का हिस्सा
+it0618	pear	नाशपाती
+it0619	Bartlett pear	बार्टलेट नाशपाती
+it0620	snow pear	चीनी बर्फ़ नाशपाती
+it0621	pear juice	नाशपाती का रस
+it0622	quince	बिही
+it0623	hawthorn	हॉथॉर्न
+it0624	persimmon	जापानी फल
+it0625	crabapple	जंगली सेब
+it0627	apple candy	सेब की टॉफ़ी
+it0628	peach cobbler	आड़ू कॉब्लर
+it0629	apricot almond jam	ख़ुबानी-बादाम जैम
+it0630	plum sauce	आलूबुख़ारे की चटनी
+it0631	cherry pie	चेरी पाई
+it0632	plum candy	आलूबुख़ारे की टॉफ़ी
+it0635	ripe pulp	पका गूदा
+it0637	raisin	किशमिश
+it0638	golden raisin	सुनहरी किशमिश
+it0639	dried currant	सूखा करंट
+it0640	prune	सूखा आलूबुख़ारा
+it0641	dried fig	सूखा अंजीर
+it0642	dried apricot	सूखी ख़ुबानी
+it0643	dried cranberry	सूखी क्रैनबेरी
+it0644	dried apple	सूखा सेब
+it0645	dried persimmon	सूखा जापानी फल
+it0646	dried mulberry	सूखा शहतूत
+it0647	dried blueberry	सूखी ब्लूबेरी
+it0648	dried cherry	सूखी चेरी
+it0649	glacé cherry	चाशनी वाली चेरी
+it0650	mixed dried fruit	मिले-जुले सूखे फल
+it0651	candied fruit	चीनी में पगे फल
+it0652	red date	लाल चीनी बेर
+it0653	black date	काला चीनी बेर
+it0654	candied date	चीनी में पगा बेर
+it0655	medjool date	मेडजूल खजूर
+it0656	date syrup	खजूर का सिरप
+it0657	date paste	चीनी बेर का पेस्ट
+it0658	dried longan	सूखा लोंगन
+it0659	salted dried plum	नमकीन सूखा आलूबुख़ारा
+it0660	smoked dark plum	धुएँ में सूखा आलूबुख़ारा
+it0661	sour plum drink	खट्टे आलूबुख़ारे का शरबत
+it0662	sour plum powder	खट्टे आलूबुख़ारे का पाउडर
+it0663	hawthorn flakes	हॉथॉर्न की टिकिया
+it0664	hawthorn cake	हॉथॉर्न की बर्फ़ी
+it0665	hawthorn roll	हॉथॉर्न का रोल
+it0666	dried rosehip	सूखा गुलाब फल
+it0667	monk fruit	मोंक फ़्रूट
+it0668	dried fruit tea	सूखे फलों की चाय
+it0669	Christmas pudding	क्रिसमस पुडिंग
+it0670	fruitcake	फ़्रूटकेक
+it0671	raisin bread	किशमिश वाली ब्रेड
+it0672	jam	जैम
+it0674	pomace	फलों की खली
+it0676	late-harvest grape	देर से तोड़े अंगूर
+it0677	botrytis	बोट्राइटिस
+it0678	raisin wine	किशमिश की वाइन
+it0679	toasted dried fruit	भुने सूखे फल
+it0680	trail mix	ट्रेल मिक्स
+it0681	dried apple rings	सूखे सेब के छल्ले
+it0682	candied ginger	चीनी में पगी अदरक
+it0683	candied peel	चीनी में पगे छिलके
+it0684	dried ume	सूखा उमे
+it0685	aged fruit chutney	पुरानी फलों की चटनी
+it0686	jam tart	जैम टार्ट
+it0703	jasmine tea	चमेली की चाय
+it0713	rose water	गुलाब जल
+it0716	rose candy	गुलाब की टॉफ़ी
+it0717	rose jam	गुलकंद
+it0731	violet candy	वायलेट की टॉफ़ी
+it0739	osmanthus	ओस्मैंथस
+it0740	osmanthus syrup	ओस्मैंथस सिरप
+it0741	mimosa	मिमोसा
+it0742	linden blossom	लिंडन का फूल
+it0743	calendula	कैलेंडुला
+it0744	sunflower	सूरजमुखी
+it0745	rapeseed blossom	सरसों का फूल
+it0746	wintersweet	विंटरस्वीट
+it0747	beeswax	मधुमोम
+it0748	nectar	मकरंद
+it0749	pollen	पराग
+it0752	chrysanthemum	गुलदाउदी
+it0754	chrysanthemum tea	गुलदाउदी की चाय
+it0755	elderflower	एल्डरफ़्लावर
+it0758	roselle	रोज़ेला
+it0799	green leaf	हरा पत्ता
+it0800	young leaves	कोमल पत्ते
+it0804	tomato leaf	टमाटर का पत्ता
+it0806	fig leaf	अंजीर का पत्ता
+it0807	vine leaf	अंगूर का पत्ता
+it0810	lotus leaf	कमल का पत्ता
+it0811	banana leaf	केले का पत्ता
+it0812	bamboo wrapper leaf	लपेटने वाला बाँस का पत्ता
+it0813	fern	फ़र्न
+it0814	nettle	बिच्छू बूटी
+it0815	dandelion greens	सिंहपर्णी के पत्ते
+it0817	green walnut husk	अखरोट का हरा छिलका
+it0818	corn silk	भुट्टे के रेशे
+it0819	corn husk	भुट्टे का छिलका
+it0820	sugarcane	गन्ना
+it0822	unripe fruit	कच्चा फल
+it0823	green tomato	हरा टमाटर
+it0824	cucumber	खीरा
+it0825	cucumber peel	खीरे का छिलका
+it0826	green pea pod	हरी मटर की फली
+it0827	pea shoots	मटर के कोमल पत्ते
+it0828	sprouts	अंकुर
+it0829	wheatgrass juice	गेहूँ के ज्वारे का रस
+it0830	matcha	माचा
+it0831	grassy olive oil	घास जैसी गंध वाला जैतून तेल
+it0832	raw soybeans	कच्चा सोयाबीन
+it0842	aloe vera	घृतकुमारी
+it0847	mung bean soup	मूँग का सूप
+it0848	pea soup	मटर का सूप
+it0850	basil	मीठी तुलसी
+it0851	Thai basil	थाई तुलसी
+it0852	thyme	थाइम
+it0853	lemon thyme	लेमन थाइम
+it0854	rosemary	रोज़मेरी
+it0855	oregano	ऑरेगैनो
+it0856	marjoram	मरवा
+it0857	sage	सेज
+it0858	bay leaf	तेज पत्ता (लॉरेल)
+it0859	tarragon	टैरागन
+it0860	dill	सोआ
+it0861	parsley	पार्सले
+it0862	chervil	चर्विल
+it0863	cilantro	हरा धनिया
+it0864	fennel fronds	सौंफ के पत्ते
+it0865	fennel	सौंफ का पौधा
+it0866	hyssop	जूफ़ा
+it0867	savory	सेवरी
+it0868	rue	सुदाब
+it0869	borage	बोरेज
+it0870	herbes de Provence	प्रोवांस की जड़ी-बूटियाँ
+it0871	dried herbs	सूखी जड़ी-बूटियाँ
+it0873	mint	पुदीना
+it0874	spearmint	स्पीयरमिंट
+it0875	peppermint	पेपरमिंट
+it0877	wintergreen	विंटरग्रीन
+it0878	mint candy	पुदीने की टॉफ़ी
+it0879	mint tea	पुदीने की चाय
+it0882	lemon balm	लेमन बाम
+it0883	shiso	शिसो
+it0884	lemongrass	लेमनग्रास
+it0885	culantro	बन धनिया
+it0886	laksa leaf	लक्सा का पत्ता
+it0887	curry leaf	करी पत्ता
+it0888	pandan	पांदान
+it0889	mugwort	नागदौना
+it0890	houttuynia	हाउटुइनिया
+it0891	Korean mint	कोरियाई पुदीना
+it0894	chamomile	कैमोमाइल
+it0895	licorice root	मुलेठी
+it0896	ginseng	जिनसेंग
+it0897	dang gui	दांग गुई
+it0898	astragalus	एस्ट्रागैलस
+it0899	Chinese herbal medicine	चीनी जड़ी-बूटी की दवा
+it0901	wormwood	अफ़संतीन
+it0902	verbena	वर्बेना
+it0903	lemon verbena	लेमन वर्बेना
+it0904	yarrow	यारो
+it0906	eucalyptus	नीलगिरी
+it0910	herbal tea	जड़ी-बूटी की चाय
+it0911	cooling herbal tea	ठंडी तासीर वाली चीनी चाय
+it0912	bitter herbs	कड़वी जड़ी-बूटियाँ
+it0913	gentian	जेंशियन
+it0914	cinchona	सिनकोना
+it0915	tonic water	टॉनिक वॉटर
+it0916	bitters	बिटर्स
+it0917	juniper berry	जूनिपर बेरी
+it0918	dandelion root	सिंहपर्णी की जड़
+it0919	goji leaf	गोजी का पत्ता
+it0920	ginkgo leaf	गिंको का पत्ता
+it0921	schizonepeta	शिज़ोनेपेटा
+it0922	herb butter	जड़ी-बूटी वाला मक्खन
+it0923	pesto	पेस्टो
+it0924	herb bread	जड़ी-बूटी वाली ब्रेड
+it0925	rosemary potatoes	रोज़मेरी वाले आलू
+it0926	herb salt	जड़ी-बूटी वाला नमक
+it0927	herbal liqueur	जड़ी-बूटी का लिकर
+it0928	Chartreuse	शार्त्रूज़
+it0931	mint chocolate	मिंट चॉकलेट
+it0932	herbal syrup	जड़ी-बूटी का सिरप
+it0933	loquat syrup	लोकाट की खाँसी वाली दवा
+it0934	thyme honey	थाइम का शहद
+it0935	thyme tea	थाइम की चाय
+it0937	onion	प्याज़
+it0938	raw onion	कच्चा प्याज़
+it0939	sautéed onion	भुना प्याज़
+it0940	garlic	लहसुन
+it0941	raw garlic	कच्चा लहसुन
+it0942	roasted garlic	सिका लहसुन
+it0943	garlic oil	लहसुन का तेल
+it0944	garlic sprouts	लहसुन के हरे पत्ते
+it0945	Chinese chives	चीनी चाइव
+it0946	chives	चाइव
+it0947	scallion	हरा प्याज़
+it0948	shallot	छोटा प्याज़ (शैलट)
+it0949	yellow chives	पीली चीनी चाइव
+it0952	onion soup	प्याज़ का सूप
+it0953	cabbage	पत्तागोभी
+it0954	boiled cabbage	उबली पत्तागोभी
+it0955	broccoli	ब्रोकली
+it0956	cauliflower	फूलगोभी
+it0957	Brussels sprouts	ब्रसेल्स स्प्राउट
+it0958	kale	केल
+it0959	napa cabbage	चीनी पत्तागोभी
+it0960	bok choy	बोक चॉय
+it0961	mustard greens	सरसों का साग
+it0962	Chinese broccoli	चीनी ब्रोकली
+it0963	yu choy	यू चॉय
+it0964	daikon	सफ़ेद मूली
+it0965	radish	छोटी लाल मूली
+it0966	turnip	शलगम
+it0967	watercress	वॉटरक्रेस
+it0968	arugula	अरुगुला
+it0969	carrot	गाजर
+it0970	potato	आलू
+it0971	raw potato	कच्चा आलू
+it0972	boiled potato	उबला आलू
+it0973	mashed potato	मसला हुआ आलू
+it0974	sweet potato	शकरकंद
+it0975	roasted sweet potato	भुनी शकरकंद
+it0976	celeriac	सेलरी की जड़
+it0977	parsnip	पार्सनिप
+it0978	yam	रतालू
+it0979	taro	अरबी
+it0980	lotus root	कमल ककड़ी
+it0981	bamboo shoot	बाँस के कोंपल
+it0982	rhubarb	रूबार्ब
+it0983	tomato	टमाटर
+it0984	ripe tomato	पका टमाटर
+it0985	tomato sauce	टमाटर की चटनी
+it0986	tomato paste	टमाटर का पेस्ट
+it0987	sun-dried tomato	धूप में सूखा टमाटर
+it0988	eggplant	बैंगन
+it0989	roasted eggplant	भुना बैंगन
+it0990	green bell pepper	हरी शिमला मिर्च
+it0991	red bell pepper	लाल शिमला मिर्च
+it0992	roasted bell pepper	भुनी शिमला मिर्च
+it0994	zucchini	ज़ुकीनी
+it0995	pumpkin	कद्दू
+it0996	winter melon	पेठा
+it0997	bitter melon	करेला
+it0998	luffa	तोरई
+it0999	okra	भिंडी
+it1000	corn	मक्का
+it1001	sweet corn	स्वीट कॉर्न
+it1002	boiled corn	उबला भुट्टा
+it1003	canned corn	डिब्बाबंद मक्का
+it1004	green peas	हरी मटर
+it1005	canned peas	डिब्बाबंद मटर
+it1006	fava bean	बाकला
+it1007	green beans	हरी फलियाँ
+it1008	edamame	एडामामे
+it1009	bean sprouts	अंकुरित मूँग
+it1010	spinach	पालक
+it1011	lettuce	सलाद पत्ता
+it1012	endive	एंडाइव
+it1013	chicory	चिकोरी
+it1014	celery	सेलरी
+it1015	celtuce	तने वाला सलाद (सेल्टूस)
+it1016	water spinach	कलमी साग
+it1017	chrysanthemum greens	गुलदाउदी का साग
+it1018	toon shoots	चीनी टून के कोंपल
+it1019	shepherd's purse	शेफ़र्ड्स पर्स
+it1020	purslane	कुलफ़ा
+it1021	amaranth greens	चौलाई का साग
+it1022	asparagus	शतावरी
+it1023	artichoke	आर्टिचोक
+it1024	green olive	हरा जैतून
+it1025	black olive	काला जैतून
+it1026	caper	केपर
+it1027	tofu	टोफ़ू
+it1028	vegetable broth	सब्ज़ियों का शोरबा
+it1029	boiled vegetables	उबली सब्ज़ियाँ
+it1030	vegetable juice	सब्ज़ियों का रस
+it1031	canned vegetables	डिब्बाबंद सब्ज़ियाँ
+it1032	roasted vegetables	भुनी सब्ज़ियाँ
+it1033	vegetable stew	सब्ज़ियों का स्टू
+it1036	cold dressed vegetables	मसाला मिली ठंडी सब्ज़ियाँ
+it1037	garden salad	हरा सलाद
+it1038	stir-fried greens	तेज़ आँच पर भुना साग
+it1039	mushroom	मशरूम
+it1040	raw mushroom	कच्चा मशरूम
+it1041	sautéed mushroom	भुना मशरूम
+it1042	shiitake	शिताके
+it1043	dried shiitake	सूखा शिताके
+it1044	porcini	पोर्चीनी
+it1045	dried porcini	सूखा पोर्चीनी
+it1046	matsutake	मात्सुताके
+it1047	chanterelle	शैंटरेल
+it1048	morel	गुच्छी
+it1049	oyster mushroom	ऑयस्टर मशरूम
+it1050	enoki	एनोकी
+it1051	wood ear	वुड ईयर मशरूम
+it1052	snow fungus	स्नो फ़ंगस
+it1053	bamboo fungus	बाँस मशरूम
+it1054	truffle	ट्रफ़ल
+it1055	black truffle	काला ट्रफ़ल
+it1056	white truffle	सफ़ेद ट्रफ़ल
+it1057	truffle oil	ट्रफ़ल का तेल
+it1058	mushroom soup	मशरूम का सूप
+it1059	mycelium	कवकजाल
+it1081	beetroot	चुक़ंदर
+it1082	burdock root	बर्डॉक की जड़
+it1083	potato skin	आलू का छिलका
+it1086	pu-erh	पु-अर
+it1195	cinnamon	दालचीनी
+it1196	cassia	कैसिया
+it1197	Ceylon cinnamon	सीलोन दालचीनी
+it1198	cinnamon sugar	दालचीनी वाली चीनी
+it1200	clove	लौंग
+it1202	nutmeg	जायफल
+it1203	mace	जावित्री
+it1204	allspice	ऑलस्पाइस
+it1205	cardamom	छोटी इलायची
+it1206	black cardamom	बड़ी इलायची
+it1207	star anise	चक्र फूल
+it1208	aniseed	विलायती सौंफ
+it1209	fennel seed	सौंफ
+it1210	licorice candy	मुलेठी की टॉफ़ी
+it1211	anise liqueur	सौंफ का लिकर
+it1212	caraway	विलायती जीरा
+it1213	dill seed	सोआ के बीज
+it1214	coriander seed	साबुत धनिया
+it1215	vanilla	वनीला
+it1216	vanilla bean	वनीला की फली
+it1218	tonka bean	टोंका बीन
+it1220	saffron	केसर
+it1221	gingerbread spice	जिंजरब्रेड मसाला
+it1222	pumpkin spice	पंपकिन स्पाइस
+it1223	five-spice	फ़ाइव स्पाइस
+it1224	chai spice	चाय मसाला
+it1225	mulled wine spice	मल्ड वाइन मसाला
+it1226	Christmas spices	क्रिसमस के मसाले
+it1227	garam masala	गरम मसाला
+it1228	ras el hanout	रास अल हानूत
+it1229	baharat	बहारात
+it1232	cinnamon apple	दालचीनी वाला सेब
+it1233	spiced honey	मसालेदार शहद
+it1234	spiced tea	मसाला चाय
+it1235	spiced rum	मसालेदार रम
+it1236	spice cookies	मसालेदार कुकी
+it1237	clove-studded orange	लौंग जड़ा संतरा
+it1238	cinnamon tea	दालचीनी की चाय
+it1239	cardamom coffee	इलायची वाली कॉफ़ी
+it1240	vanilla milkshake	वनीला मिल्कशेक
+it1241	vanilla latte	वनीला लाते
+it1242	cinnamon toast	दालचीनी टोस्ट
+it1243	chili pepper	मिर्च
+it1244	dried chili	सूखी मिर्च
+it1245	chili powder	मिर्च पाउडर
+it1246	red pepper flakes	कुटी लाल मिर्च
+it1247	chipotle	चिपोटले
+it1248	smoked paprika	स्मोक्ड पैपरिका
+it1249	paprika	पैपरिका
+it1250	cayenne	कायेन मिर्च
+it1251	habanero	हबानेरो
+it1252	bird's eye chili	बर्ड्स आई मिर्च
+it1253	green chili	हरी मिर्च
+it1254	chili oil	मिर्च का तेल
+it1255	hot sauce	हॉट सॉस
+it1257	black pepper	काली मिर्च
+it1258	white pepper	सफ़ेद मिर्च
+it1259	green peppercorn	हरी गोल मिर्च
+it1260	pink peppercorn	गुलाबी गोल मिर्च
+it1261	long pepper	पिप्पली
+it1262	Sichuan pepper	सिचुआन पेपर
+it1263	green Sichuan pepper	हरा सिचुआन पेपर
+it1264	sansho	सांशो
+it1265	cubeb	कबाबचीनी
+it1267	ginger	अदरक
+it1268	dried ginger	सोंठ
+it1269	ginger candy	अदरक की टॉफ़ी
+it1270	ginger tea	अदरक की चाय
+it1271	galangal	कुलंजन
+it1272	turmeric	हल्दी
+it1273	sand ginger	कपूर कचरी
+it1274	horseradish	हॉर्सरैडिश
+it1275	mustard	मस्टर्ड
+it1276	yellow mustard	पीली मस्टर्ड
+it1277	Dijon mustard	दिजों मस्टर्ड
+it1278	mustard seed	राई
+it1279	wasabi	वसाबी
+it1280	mustard oil	सरसों का तेल
+it1281	cumin	जीरा
+it1282	nigella	कलौंजी
+it1283	fenugreek	मेथी दाना
+it1284	celery seed	सेलरी के बीज
+it1285	asafoetida	हींग
+it1286	curry powder	करी पाउडर
+it1287	curry	करी
+it1288	red curry paste	लाल करी पेस्ट
+it1289	green curry paste	हरी करी पेस्ट
+it1290	mala	मा-ला
+it1291	hotpot base	हॉट पॉट का मसाला आधार
+it1292	thirteen-spice	तेरह मसाले
+it1294	horseradish sauce	हॉर्सरैडिश सॉस
+it1295	salt and pepper	नमक और काली मिर्च
+it1296	harissa	हरीसा
+it1297	gochugaru	गोचुगारू
+it1298	spicy peanuts	मसालेदार मूँगफली
+it1299	chili candy	मिर्च की टॉफ़ी
+it1300	chili chocolate	मिर्च वाली चॉकलेट
+it1301	chili threads	मिर्च के लच्छे
+it1302	pickled chili chicken feet	अचारी मिर्च वाले मुर्ग़ी के पंजे
+it1303	almond	बादाम
+it1304	toasted almond	भुना बादाम
+it1305	bitter almond	कड़वा बादाम
+it1307	marzipan	मार्ज़िपान
+it1308	almond milk	बादाम का दूध
+it1309	walnut	अखरोट
+it1310	hazelnut	हेज़लनट
+it1311	roasted hazelnut	भुना हेज़लनट
+it1312	hazelnut spread	हेज़लनट स्प्रेड
+it1313	cashew	काजू
+it1314	pistachio	पिस्ता
+it1315	pine nut	चिलगोज़ा
+it1316	macadamia	मैकाडेमिया
+it1317	pecan	पेकन
+it1318	Brazil nut	ब्राज़ील नट
+it1319	chestnut	चेस्टनट
+it1320	roasted chestnut	भुना चेस्टनट
+it1321	sugar-roasted chestnut	चीनी में भुना चेस्टनट
+it1322	chestnut purée	चेस्टनट प्यूरी
+it1323	ginkgo nut	गिंको का मेवा
+it1324	peanut	मूँगफली
+it1325	roasted peanut	भुनी मूँगफली
+it1326	peanut butter	मूँगफली का मक्खन
+it1328	peanut brittle	मूँगफली की चिक्की
+it1329	peanut oil	मूँगफली का तेल
+it1330	soybean	सोयाबीन
+it1331	roasted soybean	भुना सोयाबीन
+it1332	kinako	किनाको
+it1333	chickpea	काबुली चना
+it1334	lentil	मसूर
+it1335	red bean	लाल बीन (अज़ुकी)
+it1336	red bean paste	लाल बीन पेस्ट
+it1337	mung bean	मूँग
+it1338	sesame	तिल
+it1339	toasted sesame	भुना तिल
+it1340	black sesame	काला तिल
+it1341	sesame oil	तिल का तेल
+it1342	tahini	ताहिनी
+it1343	sunflower seeds	सूरजमुखी के बीज
+it1344	pumpkin seeds	कद्दू के बीज
+it1345	poppy seed	ख़सख़स
+it1346	flaxseed	अलसी
+it1347	walnut oil	अखरोट का तेल
+it1348	rapeseed oil	रेपसीड तेल
+it1349	olive oil	जैतून का तेल
+it1350	sunflower oil	सूरजमुखी का तेल
+it1351	raw nuts	कच्चे मेवे
+it1352	rancid nuts	बासी मेवे
+it1353	nut skin	मेवे की झिल्ली
+it1355	nut cake	मेवे वाला केक
+it1356	nut chocolate	मेवे वाली चॉकलेट
+it1357	almond biscotti	बादाम बिस्कॉटी
+it1358	peanut soup	मूँगफली का सूप
+it1359	walnut pastry	अखरोट की पेस्ट्री
+it1360	black sesame paste	काले तिल का पेस्ट
+it1361	nutty granola	मेवे वाला ग्रैनोला
+it1362	bread	ब्रेड
+it1363	bread crust	ब्रेड की पपड़ी
+it1364	toast	टोस्ट
+it1365	baguette	बगेट
+it1366	whole wheat bread	आटा ब्रेड
+it1367	rye bread	राई ब्रेड
+it1368	steamed bun	भाप में पका बन
+it1370	dough	गूँधा आटा
+it1371	biscuit	बिस्कुट
+it1372	cookie	कुकी
+it1373	cracker	क्रैकर
+it1374	waffle	वॉफ़ल
+it1375	pancake	पैनकेक
+it1376	cake	केक
+it1377	sponge cake	स्पंज केक
+it1378	egg tart	एग टार्ट
+it1379	croissant	क्रोसाँ
+it1380	pie crust	पाई की पपड़ी
+it1381	apple pie	एप्पल पाई
+it1382	cinnamon roll	सिनेमन रोल
+it1383	blueberry muffin	ब्लूबेरी मफ़िन
+it1384	tortilla	टॉर्टिया
+it1385	flatbread	चपटी रोटी
+it1386	sesame flatbread	तिल वाली रोटी
+it1387	youtiao	यूत्याओ
+it1388	cooked rice	पका चावल
+it1389	scorched rice	तले की चावल खुरचन
+it1390	jasmine rice	जैस्मिन चावल
+it1391	glutinous rice	चिपचिपा चावल
+it1392	popcorn	पॉपकॉर्न
+it1393	oatmeal	ओटमील
+it1394	porridge	जई का दलिया
+it1395	cereal	अनाज
+it1396	cornflakes	कॉर्नफ़्लेक्स
+it1397	rice bran	चावल की भूसी
+it1398	malt	माल्ट
+it1399	toasted malt	भुना माल्ट
+it1401	wheat	गेहूँ
+it1402	flour	आटा
+it1403	buckwheat	कुट्टू
+it1404	soba	सोबा
+it1405	roasted buckwheat tea	भुने कुट्टू की चाय
+it1406	genmaicha	गेनमाइचा
+it1407	roasted barley tea	भुने जौ की चाय
+it1408	toasted oats	भुनी जई
+it1409	roasted corn	भुना भुट्टा
+it1410	hojicha	होजिचा
+it1411	coffee	कॉफ़ी
+it1412	roasted coffee beans	भुने कॉफ़ी के दाने
+it1413	freshly ground coffee	ताज़ा पिसी कॉफ़ी
+it1414	espresso	एस्प्रेसो
+it1415	dark roast coffee	गहरी भुनी कॉफ़ी
+it1416	light roast coffee	हल्की भुनी कॉफ़ी
+it1417	cold brew	कोल्ड ब्रू
+it1418	instant coffee	इंस्टेंट कॉफ़ी
+it1419	coffee grounds	कॉफ़ी की तलछट
+it1421	cocoa	कोको
+it1422	cocoa bean	कोको के दाने
+it1423	chocolate	चॉकलेट
+it1424	dark chocolate	डार्क चॉकलेट
+it1425	milk chocolate	मिल्क चॉकलेट
+it1426	hot chocolate	हॉट चॉकलेट
+it1427	cacao nibs	कोको निब्स
+it1428	pizza	पिज़्ज़ा
+it1429	baked potato	सिका आलू
+it1430	french fries	फ़्रेंच फ़्राइज़
+it1431	potato chips	आलू चिप्स
+it1432	fried food	तला खाना
+it1433	fried dough	तला हुआ आटा
+it1434	doughnut	डोनट
+it1435	frying oil	तलने का तेल
+it1438	mooncake	मूनकेक
+it1439	Chinese shortbread	चीनी नानख़ताई
+it1440	egg roll wafer	एग रोल वेफ़र
+it1441	wafer	वेफ़र
+it1442	scone	स्कोन
+it1443	butter cookie	बटर कुकी
+it1444	gingerbread	जिंजरब्रेड
+it1445	brownie	ब्राउनी
+it1446	pretzel	प्रेट्ज़ेल
+it1447	bagel	बेगल
+it1448	English muffin	इंग्लिश मफ़िन
+it1449	crumpet	क्रम्पेट
+it1450	meringue	मेरिंग
+it1451	macaron	माकारों
+it1452	sesame ball	तिल की तली गोली
+it1453	fried dumpling	तला डंपलिंग
+it1454	baked bun	बेक किया भरवाँ बन
+it1455	scallion pancake	हरे प्याज़ का पराठा
+it1456	caramel	कैरेमल
+it1457	light caramel	हल्का कैरेमल
+it1458	dark caramel	गहरा कैरेमल
+it1459	caramelized sugar	कैरेमल बनी चीनी
+it1460	caramel sauce	कैरेमल सॉस
+it1461	toffee	टॉफ़ी
+it1462	butterscotch	बटरस्कॉच
+it1463	nougat	नूगा
+it1464	crème brûlée	क्रेम ब्रूले
+it1465	burnt sugar	जली चीनी
+it1466	brown sugar	ब्राउन शुगर
+it1467	muscovado	खांड (मस्कोवाडो)
+it1468	maple syrup	मेपल सिरप
+it1469	maple sugar	मेपल शुगर
+it1470	molasses	शीरा
+it1471	syrup	चाशनी
+it1472	golden syrup	गोल्डन सिरप
+it1473	maltose	माल्टोज़
+it1474	cane sugar	गन्ने की चीनी
+it1475	sugarcane juice	गन्ने का रस
+it1476	palm sugar	ताड़ का गुड़
+it1478	brown sugar boba	ब्राउन शुगर बोबा
+it1479	icing	आइसिंग
+it1480	glaze	मीठी चमकदार परत
+it1481	honey	शहद
+it1482	buckwheat honey	कुट्टू का शहद
+it1483	acacia honey	अकेशिया शहद
+it1484	honeycomb	मधुछत्ता
+it1485	mead	मीड
+it1486	honey cake	शहद का केक
+it1487	longan honey	लोंगन का शहद
+it1488	manuka honey	मानुका शहद
+it1489	candy	कैंडी
+it1490	hard candy	सख़्त टॉफ़ी
+it1491	cotton candy	बुढ़िया के बाल
+it1492	marshmallow	मार्शमैलो
+it1493	toasted marshmallow	भुना मार्शमैलो
+it1494	gummy candy	गमी कैंडी
+it1495	milk candy	दूध की टॉफ़ी
+it1496	candied hawthorn	चाशनी चढ़ा हॉथॉर्न
+it1497	candied nuts	चीनी चढ़े मेवे
+it1498	toffee apple	टॉफ़ी चढ़ा सेब
+it1499	pulled sugar	खींची हुई चीनी
+it1500	dragon beard candy	ड्रैगन बियर्ड कैंडी
+it1501	caramel popcorn	कैरेमल पॉपकॉर्न
+it1502	caramelized onion	कैरेमल प्याज़
+it1503	caramelized banana	कैरेमल केला
+it1504	grilled pineapple	ग्रिल किया अनानास
+it1505	caramel apple	कैरेमल सेब
+it1506	candied sweet potato	चाशनी चढ़ी शकरकंद
+it1507	roasted carrot	भुनी गाजर
+it1508	roasted pumpkin	भुना कद्दू
+it1509	caramel milk tea	कैरेमल दूध चाय
+it1510	caramel macchiato	कैरेमल मैकियाटो
+it1516	milk	दूध
+it1517	warm milk	गरम दूध
+it1518	scalded milk	उबाला हुआ दूध
+it1519	milk powder	दूध पाउडर
+it1520	condensed milk	कंडेंस्ड मिल्क
+it1521	evaporated milk	इवैपोरेटेड मिल्क
+it1522	cream	क्रीम
+it1523	whipped cream	फेंटी हुई क्रीम
+it1524	sour cream	खट्टी क्रीम
+it1525	butter	मक्खन
+it1526	melted butter	पिघला मक्खन
+it1527	brown butter	भूरा किया मक्खन
+it1528	ghee	घी
+it1530	milk fat	दूध की वसा
+it1531	milk skin	मलाई
+it1533	goat milk	बकरी का दूध
+it1534	breast milk	माँ का दूध
+it1535	infant formula	शिशु फ़ॉर्मूला दूध
+it1536	cheese	चीज़
+it1537	fresh cheese	ताज़ा चीज़
+it1538	cheddar	चेडर
+it1539	Parmesan	पार्मेज़ान
+it1540	Brie	ब्री
+it1541	Camembert	कैमेम्बर्ट
+it1542	blue cheese	ब्लू चीज़
+it1543	goat cheese	बकरी के दूध का चीज़
+it1544	sheep cheese	भेड़ के दूध का चीज़
+it1545	mozzarella	मोज़रेला
+it1546	cream cheese	क्रीम चीज़
+it1547	Swiss cheese	स्विस चीज़
+it1548	washed-rind cheese	धुली पपड़ी वाला चीज़
+it1549	stinky cheese	बदबूदार चीज़
+it1550	cheese rind	चीज़ की पपड़ी
+it1551	melted cheese	पिघला हुआ चीज़
+it1552	baked cheese	बेक किया चीज़
+it1553	cheesecake	चीज़केक
+it1554	fondue	फ़ॉन्ड्यू
+it1555	dried milk curd	सूखा जमाया दूध
+it1556	yogurt	दही
+it1557	fruit yogurt	फलों वाला दही
+it1558	kefir	केफ़िर
+it1559	buttermilk	छाछ
+it1560	whey	छेने का पानी (व्हे)
+it1561	kumis	कुमिस
+it1562	sour milk	खट्टा दूध
+it1563	spoiled milk	ख़राब दूध
+it1564	milkshake	मिल्कशेक
+it1565	ice cream	आइसक्रीम
+it1566	vanilla ice cream	वनीला आइसक्रीम
+it1567	milk tea	दूध वाली चाय
+it1568	latte	लाते
+it1569	custard	कस्टर्ड
+it1570	custard pudding	कस्टर्ड पुडिंग
+it1571	cream cake	क्रीम केक
+it1572	cream puff	क्रीम पफ़
+it1573	vanilla cream	वनीला क्रीम
+it1574	cream soup	क्रीम सूप
+it1575	béchamel	बेशामेल
+it1576	butter tea	मक्खन वाली चाय
+it1577	milk pudding	दूध की पुडिंग
+it1578	creamy pasta	क्रीमी पास्ता
+it1580	soy milk	सोया दूध
+it1581	oat milk	ओट मिल्क
+it1582	rice milk	चावल का दूध
+it1583	cashew milk	काजू का दूध
+it1584	wine	वाइन
+it1585	red wine	लाल वाइन
+it1586	white wine	सफ़ेद वाइन
+it1587	sparkling wine	स्पार्कलिंग वाइन
+it1588	champagne	शैंपेन
+it1589	lees	वाइन की तलछट
+it1590	aged wine	पुरानी वाइन
+it1591	sherry	शेरी
+it1592	port	पोर्ट
+it1593	Madeira	मदीरा
+it1594	vermouth	वर्मूथ
+it1595	cider	साइडर
+it1596	perry	पेरी
+it1597	umeshu	उमेशु
+it1598	fruit wine	फलों की वाइन
+it1599	Brettanomyces	ब्रेटानोमाइसीज़
+it1600	volatile acidity	वाष्पशील अम्लता
+it1602	rice wine	चावल की शराब
+it1603	Shaoxing wine	शाओशिंग वाइन
+it1604	sake	साके
+it1605	sweet fermented rice	मीठा ख़मीरी चावल
+it1606	makgeolli	माक्गोली
+it1607	baijiu	बाइजिउ
+it1608	sauce-aroma baijiu	सॉस-सुगंध बाइजिउ
+it1609	strong-aroma baijiu	तेज़-सुगंध बाइजिउ
+it1610	light-aroma baijiu	हल्की-सुगंध बाइजिउ
+it1611	sorghum spirit	ज्वार की शराब
+it1612	shochu	शोचू
+it1613	whisky	व्हिस्की
+it1614	bourbon	बर्बन
+it1615	rum	रम
+it1616	brandy	ब्रांडी
+it1617	cognac	कोन्याक
+it1618	gin	जिन
+it1619	vodka	वोदका
+it1620	tequila	टकीला
+it1621	liqueur	लिकर
+it1625	beer	बियर
+it1626	lager	लागर
+it1627	ale	एल
+it1628	IPA	IPA
+it1629	stout	स्टाउट
+it1630	wheat beer	गेहूँ की बियर
+it1631	sour beer	खट्टी बियर
+it1632	hops	हॉप्स
+it1633	yeast	यीस्ट
+it1634	baker's yeast	बेकिंग यीस्ट
+it1635	brewer's yeast	बियर का यीस्ट
+it1636	yeast extract	यीस्ट का सत
+it1637	sourdough	सावरडो
+it1638	rising dough	फूलता हुआ आटा
+it1639	spent grain	शराब का बचा अनाज
+it1640	kvass	क्वास
+it1642	vinegar	सिरका
+it1643	white vinegar	सफ़ेद सिरका
+it1644	rice vinegar	चावल का सिरका
+it1645	aged black vinegar	पुराना काला सिरका
+it1646	balsamic vinegar	बाल्समिक सिरका
+it1647	apple cider vinegar	सेब का सिरका
+it1648	red wine vinegar	लाल वाइन का सिरका
+it1650	sauerkraut	साउरक्राउट
+it1651	kimchi	किमची
+it1652	pickles	खीरे का अचार
+it1653	pickled chili	मिर्च का अचार
+it1654	fermented bamboo shoot	ख़मीरी बाँस के कोंपल
+it1655	pickled long beans	लोबिया फली का अचार
+it1656	preserved mustard greens	सुखाया हुआ सरसों साग का अचार
+it1657	zha cai	झा त्साई
+it1658	dried radish pickle	सूखी मूली का अचार
+it1659	sour broth	खट्टा शोरबा
+it1660	kombucha	कोम्बुचा
+it1661	soy sauce	सोया सॉस
+it1662	light soy sauce	हल्का सोया सॉस
+it1663	dark soy sauce	गहरा सोया सॉस
+it1664	miso	मीसो
+it1665	doubanjiang	दोउबानजियांग
+it1666	fermented black beans	ख़मीर वाली काली सोयाबीन
+it1667	fermented tofu	ख़मीर वाला टोफ़ू
+it1668	stinky tofu	बदबूदार टोफ़ू
+it1669	natto	नात्तो
+it1670	tempeh	टेम्पे
+it1671	sweet bean paste	मीठा गेहूँ-बीन पेस्ट
+it1672	yellow soybean paste	पीला सोयाबीन पेस्ट
+it1673	green tea	हरी चाय
+it1674	black tea	काली चाय
+it1675	oolong	ऊलोंग
+it1676	Tieguanyin	तिएगुआनयिन
+it1677	rock oolong	चट्टानी ऊलोंग
+it1678	white tea	सफ़ेद चाय
+it1679	dark tea	किण्वित गहरी चाय
+it1680	Earl Grey	अर्ल ग्रे
+it1681	yerba mate	येर्बा माते
+it1682	aged tea	पुरानी रखी चाय
+it1683	tea egg	चाय में पका अंडा
+it1701	fermented batter	ख़मीर उठा घोल
+it1702	mash	शराब का घोल (मैश)
+it1703	beef	गोमांस
+it1704	raw beef	कच्चा गोमांस
+it1705	roast beef	भुना गोमांस
+it1706	steak	स्टेक
+it1707	seared steak	सेंका हुआ स्टेक
+it1708	beef broth	गोमांस का शोरबा
+it1709	beef tallow	गाय की चर्बी
+it1710	beef jerky	बीफ़ जर्की
+it1711	lamb	भेड़ का मांस
+it1713	grilled lamb	ग्रिल किया मटन
+it1714	pork	सूअर का मांस
+it1715	roast pork	भुना सूअर का मांस
+it1716	lard	सूअर की चर्बी
+it1717	pork belly	पोर्क बेली
+it1718	bacon	बेकन
+it1719	ham	हैम
+it1720	Jinhua ham	जिनहुआ हैम
+it1721	jamón ibérico	हामोन इबेरिको
+it1722	sausage	सॉसेज
+it1723	Chinese sausage	चीनी सॉसेज
+it1724	salami	सलामी
+it1725	pork floss	सूखे मांस का रेशा
+it1726	dried meat slices	सूखे मांस के पतले टुकड़े
+it1727	venison	हिरन का मांस
+it1728	game	शिकार का मांस
+it1729	chicken	मुर्ग़ी
+it1730	roast chicken	भुनी मुर्ग़ी
+it1731	chicken soup	चिकन सूप
+it1732	chicken skin	मुर्ग़ी की खाल
+it1733	fried chicken	फ़्राइड चिकन
+it1734	duck	बत्तख़
+it1735	roast duck	भुनी बत्तख़
+it1736	foie gras	फ़्वा ग्रा
+it1737	egg	अंडा
+it1738	boiled egg	उबला अंडा
+it1739	fried egg	तला अंडा
+it1740	egg yolk	अंडे की ज़र्दी
+it1741	salted egg	नमकीन अंडा
+it1742	century egg	सेंचुरी एग
+it1743	offal	अंदरूनी अंग
+it1744	liver	कलेजी
+it1745	blood	ख़ून
+it1746	bone	हड्डी
+it1747	bone broth	हड्डी का शोरबा
+it1748	stock	स्टॉक
+it1749	gravy	ग्रेवी
+it1750	braising liquid	मसालेदार पकाने का रस
+it1751	braised pork	मसाले में धीमे पका सूअर का मांस
+it1752	red-braised pork	सोया सॉस में लाल पकी पोर्क बेली
+it1753	stewed meat	मांस का स्टू
+it1754	minced meat	क़ीमा
+it1755	hamburger	हैमबर्गर
+it1756	barbecue	बारबेक्यू
+it1757	kebab	कबाब
+it1758	raw meat	कच्चा मांस
+it1760	animal fat	पशु वसा
+it1762	chicken bouillon	चिकन स्टॉक पाउडर
+it1819	liquid smoke	तरल धुआँ
+it1820	smoked meat	स्मोक्ड मांस
+it1821	smoked cured pork	स्मोक्ड नमकीन पोर्क
+it1822	smoked fish	स्मोक्ड मछली
+it1823	smoked salmon	स्मोक्ड सैमन
+it1824	smoked cheese	स्मोक्ड चीज़
+it1825	lapsang souchong	लैपसांग सूशोंग
+it1826	peaty whisky	पीट वाली व्हिस्की
+it1827	peat smoke	पीट का धुआँ
+it1828	mezcal	मेज़काल
+it1829	smoked salt	स्मोक्ड नमक
+it1830	tea-smoked duck	चाय के धुएँ वाली बत्तख़
+it1831	smoked almonds	स्मोक्ड बादाम
+it1832	smoked maple	स्मोक्ड मेपल
+it1833	smoked olive oil	स्मोक्ड जैतून का तेल
+it1871	sea salt	समुद्री नमक
+it1874	seaweed	समुद्री शैवाल
+it1875	nori	नोरी
+it1876	kelp	केल्प
+it1877	wakame	वाकामे
+it1885	ice	बर्फ़
+it1891	fish	मछली
+it1892	raw fish	कच्ची मछली
+it1894	salmon	सैमन
+it1895	tuna	टूना
+it1896	sardine	सार्डीन
+it1897	anchovy	एंकोवी
+it1898	mackerel	मैकेरल
+it1899	eel	ईल
+it1900	grilled fish	ग्रिल की हुई मछली
+it1901	poached fish	पानी में पकी मछली
+it1902	fish soup	मछली का सूप
+it1903	fish sauce	फ़िश सॉस
+it1904	dried fish	सूखी मछली
+it1905	salted fish	नमकीन मछली
+it1906	fish roe	मछली के अंडे
+it1907	caviar	कैवियार
+it1908	mentaiko	मेंताइको
+it1909	fish oil	मछली का तेल
+it1911	fermented fish	ख़मीरी मछली
+it1912	rotten fish	सड़ी मछली
+it1913	freshwater fish	मीठे पानी की मछली
+it1915	sushi	सुशी
+it1916	fish ball	फ़िश बॉल
+it1917	shrimp	झींगा
+it1918	grilled shrimp	ग्रिल किया झींगा
+it1919	dried shrimp	सूखा झींगा
+it1920	shrimp paste	झींगे का पेस्ट
+it1921	crab	केकड़ा
+it1922	crab roe	केकड़े के अंडे
+it1923	lobster	लॉब्स्टर
+it1924	shellfish	सीप वर्ग
+it1925	oyster	ऑयस्टर
+it1926	oyster sauce	ऑयस्टर सॉस
+it1927	clam	क्लैम
+it1928	scallop	स्कैलप
+it1929	mussel	मसल
+it1930	squid	स्क्विड
+it1931	grilled squid	ग्रिल किया स्क्विड
+it1932	octopus	ऑक्टोपस
+it1933	sea urchin	समुद्री साही
+it1934	sea cucumber	समुद्री खीरा
+it1937	seafood bisque	समुद्री खाने का बिस्क
+it1946	salt	नमक
+it1953	mineral water	मिनरल वॉटर
+it1954	sparkling water	स्पार्कलिंग वॉटर
+fd0001	brown rice	ब्राउन राइस
+fd0002	fried rice	फ़्राइड राइस
+fd0003	egg fried rice	एग फ़्राइड राइस
+fd0004	sushi rice	सुशी वाला चावल
+fd0005	rice ball	ओनिगिरी (चावल का गोला)
+fd0006	rice bowl with topping	राइस बाउल
+fd0007	curry rice	करी चावल
+fd0008	bibimbap	बिबिमबाप
+fd0009	claypot rice	मिट्टी की हाँडी वाला चावल
+fd0010	Hainanese chicken rice	हाइनानीज़ चिकन राइस
+fd0011	coconut rice (nasi lemak)	नासी लेमाक
+fd0012	biryani	बिरयानी
+fd0013	pilaf	पुलाव
+fd0014	paella	पाएया
+fd0015	risotto	रिसोट्टो
+fd0016	sticky rice	स्टिकी राइस
+fd0017	eight-treasure rice	आठ ख़ज़ानों वाला मीठा चावल
+fd0018	zongzi	ज़ोंगज़ी
+fd0019	black rice	काला चावल
+fd0020	mixed-grain rice	मिले-जुले अनाज का चावल
+fd0021	turmeric rice	हल्दी चावल
+fd0022	saffron rice	केसर चावल
+fd0023	rice and beans	चावल और बीन्स
+fd0024	tomato rice (jollof)	जोलोफ़ राइस
+fd0025	rice with tea (ochazuke)	ओचाज़ुके (चाय वाला चावल)
+fd0026	day-old rice	रात का बासी चावल
+fd0027	sliced rice cake	चावल केक के टुकड़े
+fd0028	stuffed vine leaves	अंगूर के पत्तों के डोलमा
+fd0029	rice in a leaf parcel	पत्ते में बँधा चावल
+fd0030	wheat noodles	गेहूँ के नूडल्स
+fd0031	ramen	रामेन
+fd0032	hand-pulled beef noodles	लानझोऊ बीफ़ नूडल्स
+fd0033	beef noodle soup	बीफ़ नूडल सूप
+fd0034	knife-cut noodles	चाकू से कटे नूडल्स
+fd0035	noodles with soybean paste	सोयाबीन पेस्ट वाले नूडल्स
+fd0036	dandan noodles	दानदान नूडल्स
+fd0037	hot dry noodles	वुहान के गरम सूखे नूडल्स
+fd0038	Korean cold noodles	कोरियाई ठंडे नूडल्स
+fd0039	fried noodles	चाउमीन
+fd0040	instant noodles	इंस्टेंट नूडल्स
+fd0041	rice noodles	राइस नूडल्स
+fd0042	rice vermicelli	चावल की सेवइयाँ
+fd0043	flat rice noodles	चपटे राइस नूडल्स
+fd0044	pho	फ़ो
+fd0045	pad thai	पैड थाई
+fd0046	laksa	लक्सा
+fd0047	glass noodles	ग्लास नूडल्स
+fd0048	somen noodles	सोमेन नूडल्स
+fd0049	cold soba	ठंडे सोबा नूडल्स
+fd0050	hot and sour noodles	खट्टे-तीखे नूडल्स
+fd0051	river snail noodles	नदी के घोंघे वाले नूडल्स
+fd0052	spaghetti	स्पेगेटी
+fd0053	macaroni	मैकरोनी
+fd0054	lasagne	लज़ान्या
+fd0055	pasta with tomato sauce	टमाटर सॉस पास्ता
+fd0056	spaghetti bolognese	स्पेगेटी बोलोनीज़
+fd0057	carbonara	कार्बोनारा
+fd0058	pasta with pesto	पेस्टो पास्ता
+fd0059	garlic and oil pasta	लहसुन और तेल वाला पास्ता
+fd0060	macaroni cheese	मैक एंड चीज़
+fd0061	tortellini	टॉर्टेलिनी
+fd0062	ravioli	रैवियोली
+fd0063	gnocchi	न्योकी
+fd0064	couscous	कुसकुस
+fd0065	egg noodles	अंडे वाले नूडल्स
+fd0066	spätzle	श्पेत्ज़ले
+fd0067	dumplings	डंपलिंग
+fd0069	steamed dumplings	स्टीम्ड डंपलिंग
+fd0070	wonton	वॉन्टन
+fd0071	pan-fried pork buns	तवे पर सिके पोर्क बन
+fd0072	steamed stuffed buns	बाओज़ी (भरवाँ स्टीम्ड बन)
+fd0073	barbecue pork buns	बारबेक्यू पोर्क बन
+fd0074	red bean buns	लाल बीन पेस्ट बन
+fd0075	steamed twisted rolls	बल खाए स्टीम्ड बन
+fd0076	shumai	शुमाई
+fd0077	prawn dumplings	झींगे के डंपलिंग
+fd0078	rice noodle rolls	राइस नूडल रोल
+fd0079	pelmeni	पेलमेनी
+fd0080	pierogi	पिएरोगी
+fd0081	khinkali	खिंकाली
+fd0082	manti	मांती
+fd0083	momo	मोमो
+fd0084	samosa	समोसा
+fd0085	empanada	एम्पानाडा
+fd0086	tamales	तमाले
+fd0087	spring rolls	स्प्रिंग रोल
+fd0088	fresh summer rolls	ताज़े समर रोल
+fd0089	piroshki	पिरोश्की
+fd0090	white bread	सफ़ेद ब्रेड
+fd0092	sourdough bread	सावरडो ब्रेड
+fd0093	brioche	ब्रियोश
+fd0094	ciabatta	चियाबाटा
+fd0095	focaccia	फ़ोकाचिया
+fd0096	pita	पीटा ब्रेड
+fd0097	naan	नान
+fd0098	chapati	चपाती
+fd0099	roti canai	रोटी चनाई
+fd0100	dosa	डोसा
+fd0101	tacos	टाको
+fd0102	burrito	बुरीटो
+fd0103	quesadilla	केसाडिया
+fd0104	jianbing	जियानबिंग (चीनी चीला)
+fd0105	flaky scallion pancake	परतदार हरे प्याज़ का पराठा
+fd0106	roujiamo	रोउजियामो (चीनी मांस बर्गर)
+fd0107	sandwich	सैंडविच
+fd0108	ham sandwich	हैम सैंडविच
+fd0109	grilled cheese sandwich	ग्रिल्ड चीज़ सैंडविच
+fd0110	baguette sandwich	बगेट सैंडविच
+fd0111	banh mi	बान मी
+fd0112	club sandwich	क्लब सैंडविच
+fd0113	avocado toast	एवोकाडो टोस्ट
+fd0114	garlic bread	गार्लिक ब्रेड
+fd0115	cornbread	कॉर्नब्रेड
+fd0116	rusks	रस्क
+fd0117	breadcrumbs	ब्रेड क्रम्ब्स
+fd0118	croutons	क्रूटॉन
+fd0119	leavened flatbread	ख़मीरी रोटी
+fd0120	savoury egg crepe	अंडे वाला क्रेप
+fd0121	crepes	क्रेप
+fd0122	French toast	फ़्रेंच टोस्ट
+fd0123	tea sandwiches	चाय वाले छोटे सैंडविच
+fd0124	calzone	कैल्ज़ोने
+fd0125	pide	पीदे (तुर्की पिज़्ज़ा)
+fd0126	simit	सिमित
+fd0127	plain rice porridge	चावल की सादी कांजी
+fd0128	century egg and pork congee	सेंचुरी एग और पोर्क की कांजी
+fd0129	millet porridge	कंगनी का दलिया
+fd0130	eight-treasure porridge	आठ अनाज का मीठा दलिया
+fd0131	mung bean porridge	मूँग का दलिया
+fd0132	maize porridge	मक्के का दलिया
+fd0133	polenta	पोलेंटा
+fd0134	semolina porridge	सूजी का दलिया
+fd0135	buckwheat kasha	कुट्टू का दलिया
+fd0136	ground rice gruel	पिसे चावल का घोल
+fd0137	oatmeal with milk	दूध वाला ओटमील
+fd0138	overnight oats	ओवरनाइट ओट्स
+fd0139	muesli	म्यूसली
+fd0140	granola	ग्रैनोला
+fd0141	breakfast cereal	ब्रेकफ़ास्ट सीरियल
+fd0142	tsampa	सत्तू (त्साम्पा)
+fd0143	clear broth	साफ़ शोरबा
+fd0144	tomato and egg soup	टमाटर-अंडे का सूप
+fd0145	seaweed egg soup	नोरी और अंडे का सूप
+fd0146	hot and sour soup	हॉट एंड सॉर सूप
+fd0147	miso soup	मीसो सूप
+fd0148	sweetcorn soup	स्वीट कॉर्न सूप
+fd0149	pumpkin soup	कद्दू का सूप
+fd0150	cream of mushroom soup	क्रीम ऑफ़ मशरूम सूप
+fd0151	tomato soup	टमाटर का सूप
+fd0152	potato soup	आलू का सूप
+fd0153	gazpacho	गज़पाचो
+fd0154	borscht	बोर्श्ट
+fd0155	clam chowder	क्लैम चाउडर
+fd0156	bisque	बिस्क
+fd0157	bouillabaisse	बुइयाबेस
+fd0158	tom yum	टॉम यम
+fd0159	coconut chicken soup	नारियल दूध वाला चिकन सूप
+fd0160	minestrone	मिनेस्ट्रोने
+fd0161	lentil soup	मसूर का सूप
+fd0162	bean soup	बीन्स का सूप
+fd0163	pork rib soup	पोर्क पसलियों का सूप
+fd0164	oxtail soup	ऑक्सटेल सूप
+fd0165	ginseng chicken soup	जिनसेंग चिकन सूप
+fd0166	tripe soup	ओझड़ी का सूप
+fd0167	mutton soup	मटन सूप
+fd0168	fish head soup	मछली के सिर का सूप
+fd0169	harira	हरीरा
+fd0170	yoghurt soup	दही का सूप
+fd0171	soup with dough pieces	आटे के टुकड़ों वाला सूप
+fd0172	French onion soup with cheese	चीज़ वाला फ़्रेंच अनियन सूप
+fd0173	beef stew	बीफ़ स्टू
+fd0174	beef bourguignon	बीफ़ बूर्गिन्यों
+fd0175	goulash	गूलाश
+fd0176	braised beef brisket	सोया सॉस में पका बीफ़ ब्रिस्केट
+fd0177	beef and potato stew	बीफ़-आलू स्टू
+fd0178	chicken and mushroom stew	चिकन और मशरूम का स्टू
+fd0179	coq au vin	कोक ओ वाँ
+fd0180	tagine	ताजीन
+fd0181	tofu in clay pot	मिट्टी की हाँडी में टोफ़ू
+fd0182	doenjang jjigae	दोएनजांग जीगे
+fd0183	kimchi stew	किमची जीगे
+fd0184	army stew	बुदे जीगे
+fd0185	soft tofu stew	सुंदुबु जीगे
+fd0186	sukiyaki	सुकियाकी
+fd0187	oden	ओदेन
+fd0188	cassoulet	कासुले
+fd0189	feijoada	फ़ेइजोआदा
+fd0190	chilli con carne	चिली कॉन कार्ने
+fd0191	Irish stew	आयरिश स्टू
+fd0192	ratatouille	रैटाटूई
+fd0193	mixed vegetable stew	मिली-जुली सब्ज़ियों का स्टू
+fd0194	pork belly with preserved greens	सरसों के साग वाली पोर्क बेली
+fd0195	steamed pork with rice flour	चावल के आटे में भाप से पका पोर्क
+fd0196	braised pork meatballs	सॉस में पके पोर्क के कोफ़्ते
+fd0197	stewed beans	पकी हुई बीन्स
+fd0198	chickpea stew	काबुली चने का स्टू
+fd0199	cassava leaf stew	कसावा के पत्तों का स्टू
+fd0200	groundnut stew	मूँगफली का स्टू
+fd0201	casserole	कैसरोल
+fd0202	clear-broth hotpot	सादे शोरबे का हॉट पॉट
+fd0203	mala hotpot	माला हॉट पॉट
+fd0204	malatang	मालातांग
+fd0205	lamb hotpot	मटन हॉट पॉट
+fd0206	shabu-shabu	शाबू-शाबू
+fd0207	maocai	माओत्साई
+fd0208	Japanese curry	जापानी करी
+fd0209	butter chicken	बटर चिकन
+fd0210	chicken tikka masala	चिकन टिक्का मसाला
+fd0211	green curry with chicken	थाई ग्रीन करी चिकन
+fd0212	red curry with beef	थाई रेड करी बीफ़
+fd0213	massaman curry	मस्सामन करी
+fd0214	rendang	रेंदांग
+fd0215	dal	दाल
+fd0216	palak paneer	पालक पनीर
+fd0217	chana masala	चना मसाला
+fd0218	fish curry	मछली करी
+fd0219	aloo gobi	आलू गोभी
+fd0220	sweet and sour ribs	खट्टी-मीठी पोर्क पसलियाँ
+fd0221	sweet and sour pork	खट्टा-मीठा पोर्क
+fd0222	twice-cooked pork	दो बार पका पोर्क
+fd0223	shredded pork in garlic sauce	लहसुन सॉस में पोर्क के लच्छे
+fd0224	kung pao chicken	कुंग पाओ चिकन
+fd0225	chicken with dried chillies	सूखी मिर्च वाला चिकन
+fd0226	three-cup chicken	तीन प्याला चिकन
+fd0227	poached chicken	पानी में पका सादा चिकन
+fd0228	salt-baked chicken	नमक में पका चिकन
+fd0229	chicken in chilli oil	चिली ऑयल वाला चिकन
+fd0230	char siu	चार सिउ
+fd0231	Peking duck	पेकिंग डक
+fd0232	Dongpo pork	दोंगपो पोर्क
+fd0233	pork with green peppers	हरी मिर्च वाला पोर्क
+fd0234	cumin lamb	जीरा मटन
+fd0235	beef in chilli broth	मिर्च के शोरबे में बीफ़
+fd0236	sizzling beef	बीफ़ सिज़लर
+fd0237	tonkatsu	टोंकात्सू
+fd0238	schnitzel	श्नित्ज़ेल
+fd0239	meatballs	कोफ़्ते
+fd0240	meat loaf	मीट लोफ़
+fd0241	hamburg steak	हैमबर्ग स्टेक
+fd0242	teriyaki chicken	तेरियाकी चिकन
+fd0243	fried chicken pieces	तले चिकन के टुकड़े
+fd0244	karaage	कारागे
+fd0245	Korean barbecue	कोरियाई बारबेक्यू
+fd0246	grilled ribs	ग्रिल की हुई पसलियाँ
+fd0247	lamb chops	मटन चॉप
+fd0248	pork chop	पोर्क चॉप
+fd0249	roast leg of lamb	भुनी मटन रान
+fd0250	roast suckling pig	भुना दूध-पीता सूअर
+fd0251	roast pork knuckle	भुना पोर्क नकल
+fd0252	doner kebab	डोनर कबाब
+fd0253	shawarma	शावरमा
+fd0254	chicken skewers	चिकन सीख़
+fd0255	satay	साते
+fd0256	tandoori chicken	तंदूरी चिकन
+fd0257	lemon chicken	लेमन चिकन
+fd0258	pig's trotters	सूअर के पाये
+fd0259	chicken feet	मुर्ग़ी के पंजे
+fd0260	beef tongue	बीफ़ की जीभ
+fd0261	tripe	ओझड़ी
+fd0262	pig's ears	सूअर के कान
+fd0263	chicken breast	चिकन ब्रेस्ट
+fd0264	chicken thigh	चिकन की रान
+fd0265	chicken wings	चिकन विंग्स
+fd0266	turkey	टर्की
+fd0267	goose	हंस का मांस
+fd0268	rabbit	ख़रगोश का मांस
+fd0269	veal	बछड़े का मांस
+fd0270	marbled beef	मार्बल्ड बीफ़
+fd0271	beef shank	बीफ़ शैंक
+fd0272	beef tendon	बीफ़ टेंडन
+fd0273	duck breast	बत्तख़ का सीना
+fd0274	beef carpaccio	बीफ़ कार्पाचियो
+fd0275	steak tartare	स्टेक टार्टार
+fd0276	blood sausage	ब्लड सॉसेज
+fd0277	liver pâté	कलेजी का पाटे
+fd0278	luncheon meat	लंचन मीट
+fd0279	prosciutto	प्रोशूट्टो
+fd0280	mortadella	मोर्टाडेला
+fd0281	chorizo	चोरीज़ो
+fd0282	frankfurter	फ़्रैंकफ़र्टर
+fd0283	Sunday roast	संडे रोस्ट
+fd0284	camel meat	ऊँट का मांस
+fd0285	steamed fish	भाप में पकी मछली
+fd0286	braised fish in soy sauce	सोया सॉस में पकी मछली
+fd0287	fish with pickled mustard greens	खट्टे सरसों साग वाली मछली
+fd0288	fish in chilli oil	चिली ऑयल वाली मछली
+fd0289	grilled eel	ग्रिल की हुई ईल
+fd0290	sashimi	साशिमी
+fd0291	tempura	टेम्पुरा
+fd0292	fish and chips	फ़िश एंड चिप्स
+fd0293	ceviche	सेविचे
+fd0294	pan-fried salmon	तवे पर सिकी सैमन
+fd0295	cod	कॉड मछली
+fd0296	salt cod	नमक लगी कॉड
+fd0297	sea bream	सी ब्रीम
+fd0298	sea bass	सी बास
+fd0299	sole	सोल मछली
+fd0300	carp	कार्प मछली
+fd0301	catfish	कैटफ़िश
+fd0302	trout	ट्राउट
+fd0303	herring	हेरिंग
+fd0304	tinned tuna	डिब्बाबंद टूना
+fd0305	fried prawns	तला हुआ झींगा
+fd0306	garlic prawns	लहसुन वाला झींगा
+fd0307	crayfish	क्रेफ़िश
+fd0308	shelled prawns	छिला हुआ झींगा
+fd0309	crab meat	केकड़े का मांस
+fd0310	fried squid rings	तले हुए स्क्विड रिंग
+fd0311	cuttlefish	कटलफ़िश
+fd0312	jellyfish	जेलीफ़िश
+fd0313	abalone	एबलोन
+fd0314	river snails	नदी के घोंघे
+fd0315	fish cake	फ़िश केक
+fd0316	crab sticks	क्रैब स्टिक
+fd0317	fish tofu	फ़िश टोफ़ू
+fd0318	salmon roe	सैमन के अंडे
+fd0319	mussels in cream	क्रीम में पके मसल
+fd0320	clams with garlic	लहसुन वाले क्लैम
+fd0321	fish fillet	फ़िश फ़िले
+fd0322	fish fingers	फ़िश फ़िंगर
+fd0323	fish maw	मछली का सूखा वाताशय
+fd0324	prawn crackers	झींगा पापड़
+fd0325	fish floss	मछली का सूखा रेशा
+fd0326	fish skin	मछली की खाल
+fd0327	soft-boiled egg	आधा उबला अंडा
+fd0329	scrambled eggs	स्क्रैम्बल्ड एग
+fd0330	omelette	ऑमलेट
+fd0331	steamed egg custard	भाप में पका अंडे का कस्टर्ड
+fd0332	poached egg	पोच्ड एग
+fd0333	tomatoes and scrambled eggs	टमाटर-अंडे की भुर्जी
+fd0334	shakshuka	शकशूका
+fd0335	rolled omelette	जापानी रोल ऑमलेट
+fd0336	eggs Benedict	एग्स बेनेडिक्ट
+fd0337	soy-braised egg	सोया सॉस में पका अंडा
+fd0338	egg white	अंडे की सफ़ेदी
+fd0339	quail eggs	बटेर के अंडे
+fd0340	tortilla española	स्पेनिश ऑमलेट
+fd0341	mapo tofu	मापो टोफ़ू
+fd0342	home-style fried tofu	घरेलू तला टोफ़ू
+fd0343	silken tofu	सिल्कन टोफ़ू
+fd0344	firm tofu	सख़्त टोफ़ू
+fd0345	fried tofu	तला हुआ टोफ़ू
+fd0346	frozen tofu	फ़्रोज़न टोफ़ू
+fd0347	pressed tofu	दबाया हुआ टोफ़ू
+fd0348	dried tofu skin	सूखी टोफ़ू की परत
+fd0349	tofu pudding	मुलायम टोफ़ू पुडिंग
+fd0350	vegetarian chicken	टोफ़ू का शाकाहारी चिकन
+fd0351	braised wheat gluten	सॉस में पका सेतान
+fd0352	plant-based meat	प्लांट-बेस्ड मीट
+fd0353	greens with garlic	लहसुन वाला साग
+fd0354	dry-fried green beans	सूखी भुनी फ़्रेंच बीन्स
+fd0355	fried potato, aubergine and pepper	तले आलू, बैंगन और शिमला मिर्च
+fd0356	aubergine in garlic sauce	लहसुन सॉस वाला बैंगन
+fd0357	shredded potato with vinegar	सिरके वाले आलू के लच्छे
+fd0358	hand-torn cabbage	हाथ से तोड़ी पत्ता गोभी
+fd0359	smashed cucumber salad	कुटे खीरे का सलाद
+fd0360	wood ear salad	काले फ़ंगस मशरूम का सलाद
+fd0361	seaweed salad	समुद्री शैवाल का सलाद
+fd0362	Caesar salad	सीज़र सलाद
+fd0363	Greek salad	ग्रीक सलाद
+fd0364	potato salad	आलू का सलाद
+fd0365	salade niçoise	निस्वाज़ सलाद
+fd0366	tabbouleh	तबूले
+fd0367	coleslaw	कोलस्लॉ
+fd0368	caprese salad	काप्रेसे सलाद
+fd0369	green papaya salad	हरे पपीते का सलाद
+fd0370	fruit salad	फ़्रूट सलाद
+fd0371	roast potatoes	रोस्ट आलू
+fd0372	hash browns	हैश ब्राउन
+fd0373	croquettes	क्रोकेट
+fd0374	gratin	ग्रैटिन
+fd0375	baba ghanoush	बाबा ग़नूश
+fd0376	stuffed peppers	भरवाँ शिमला मिर्च
+fd0377	vegetable fritters	सब्ज़ियों के पकौड़े
+fd0378	stuffed courgettes	भरवाँ तोरी
+fd0379	blanched greens	उबला हुआ साग
+fd0380	braised bamboo shoots	सॉस में पकी बाँस की कोंपलें
+fd0381	stir-fried bean sprouts	भुनी हुई अंकुरित मूँग
+fd0382	boiled broccoli	उबली ब्रोकली
+fd0383	grilled asparagus	ग्रिल्ड एस्पैरागस
+fd0384	blanched choy sum	उबला चोय सम
+fd0385	banchan side dishes	बानचान (कोरियाई साइड डिश)
+fd0386	spinach with sesame	तिल वाला पालक
+fd0387	stewed cabbage	धीमी पकी पत्ता गोभी
+fd0388	braised sauerkraut	पका हुआ साउरक्राउट
+fd0389	takoyaki	ताकोयाकी
+fd0390	okonomiyaki	ओकोनोमियाकी
+fd0391	taiyaki	ताइयाकी
+fd0392	tteokbokki	तेओकबोक्की
+fd0393	gimbap	किम्बाप
+fd0394	egg waffle	हांगकांग एग वॉफ़ल
+fd0395	fried stinky tofu	तला हुआ बदबूदार टोफ़ू
+fd0396	cold skin noodles	लियांगपी (ठंडे नूडल्स)
+fd0397	mutton soup with bread	रोटी वाला मटन सूप
+fd0398	meat skewers	सीख़ कबाब
+fd0399	corn on the cob	भुट्टा
+fd0400	sugar painting	चीनी की चित्रकारी
+fd0401	fried rice cake	तला हुआ राइस केक
+fd0402	rolling donkey rice cake	सोयाबीन आटे में लिपटा राइस रोल
+fd0403	falafel	फ़लाफ़ल
+fd0404	hummus	हम्मस
+fd0405	fried cheese	फ़्राइड चीज़
+fd0406	churros	चुरोस
+fd0407	arancini	अरांचीनी
+fd0408	cheese bread (pão de queijo)	पाओ दे केइजो (चीज़ ब्रेड)
+fd0409	fried banana	तला हुआ केला
+fd0410	cassava chips	कसावा चिप्स
+fd0411	pani puri	पानी पूरी (गोलगप्पे)
+fd0412	onion bhaji	प्याज़ के पकौड़े
+fd0413	spicy snails	मसालेदार घोंघे
+fd0414	nachos	नाचोस
+fd0415	currywurst	करीवुर्स्ट
+fd0416	Scotch egg	स्कॉच एग
+fd0417	roast chestnuts on the street	ठेले के भुने चेस्टनट
+fd0418	beef burger	बीफ़ बर्गर
+fd0419	cheeseburger	चीज़बर्गर
+fd0420	hot dog	हॉट डॉग
+fd0421	chicken nuggets	चिकन नगेट्स
+fd0422	onion rings	अनियन रिंग्स
+fd0423	fries with cheese	चीज़ फ़्राइज़
+fd0424	pepperoni pizza	पेपरोनी पिज़्ज़ा
+fd0425	margherita pizza	मार्गरीटा पिज़्ज़ा
+fd0426	fried chicken burger	फ़्राइड चिकन बर्गर
+fd0427	corn dog	कॉर्न डॉग
+fd0428	frozen pizza	फ़्रोज़न पिज़्ज़ा
+fd0429	bento lunch box	बेंटो बॉक्स
+fd0430	airline meal	हवाई जहाज़ का खाना
+fd0431	canteen food	कैंटीन का खाना
+fd0432	salted crisps	नमकीन आलू चिप्स
+fd0433	barbecue crisps	बारबेक्यू चिप्स
+fd0434	corn chips	कॉर्न चिप्स
+fd0435	prawn sticks	झींगा स्टिक
+fd0436	puffed snacks	फूले हुए स्नैक्स
+fd0437	rice crackers	राइस क्रैकर
+fd0438	puffed rice squares	मुरमुरे की चिक्की
+fd0439	seaweed snack	नोरी स्नैक
+fd0440	spicy gluten strips	तीखी ग्लूटेन स्ट्रिप
+fd0441	salted crackers	नमकीन क्रैकर
+fd0442	cheese crackers	चीज़ क्रैकर
+fd0443	mixed nuts	मिक्स मेवे
+fd0444	salted cashews	नमकीन काजू
+fd0445	energy bar	एनर्जी बार
+fd0446	protein bar	प्रोटीन बार
+fd0447	crispy rice snack	कुरकुरा चावल स्नैक
+fd0448	salted popcorn	नमकीन पॉपकॉर्न
+fd0449	sweet popcorn	मीठा पॉपकॉर्न
+fd0450	pork crackling	सूअर की कुरकुरी खाल
+fd0451	shredded dried squid	सूखे स्क्विड के रेशे
+fd0452	vegetable crisps	सब्ज़ियों के चिप्स
+fd0453	sandwich biscuits	क्रीम बिस्कुट
+fd0454	chocolate biscuits	चॉकलेट बिस्कुट
+fd0455	digestive biscuits	डाइजेस्टिव बिस्कुट
+fd0456	oat biscuits	ओट्स बिस्कुट
+fd0457	chocolate wafer bar	चॉकलेट वेफ़र
+fd0458	salted plum sweets	नमकीन आलूबुख़ारा टॉफ़ी
+fd0459	chocolate cake	चॉकलेट केक
+fd0460	chiffon cake	शिफ़ॉन केक
+fd0461	pound cake	पाउंड केक
+fd0462	carrot cake	गाजर का केक
+fd0463	red velvet cake	रेड वेलवेट केक
+fd0464	tiramisu	तिरामिसू
+fd0465	Black Forest cake	ब्लैक फ़ॉरेस्ट केक
+fd0466	strawberry shortcake	स्ट्रॉबेरी शॉर्टकेक
+fd0467	cupcakes	कपकेक
+fd0468	mille-feuille	मिलफ़ॉय
+fd0469	éclairs	एक्लेयर
+fd0470	fruit tart	फ़्रूट टार्ट
+fd0471	lemon tart	लेमन टार्ट
+fd0472	pain au chocolat	चॉकलेट क्रोसाँ
+fd0473	Danish pastry	डेनिश पेस्ट्री
+fd0474	apple strudel	एप्पल स्ट्रूडल
+fd0475	madeleines	मैडलिन
+fd0476	financiers	फ़िनांसिए
+fd0477	waffles with cream	क्रीम वाला वॉफ़ल
+fd0478	soufflé pancakes	सूफ़ले पैनकेक
+fd0479	dorayaki	दोरायाकी
+fd0480	mung bean cake	मूँग का केक
+fd0481	pineapple cake	अनानास पेस्ट्री केक
+fd0482	sweetheart cake	पेठे वाली चीनी पेस्ट्री
+fd0483	egg yolk pastry	अंडे की ज़र्दी वाली पेस्ट्री
+fd0484	steamed sponge cake	भाप में पका स्पंज केक
+fd0485	sweet rice cake	मीठा राइस केक
+fd0486	baklava	बकलावा
+fd0487	kunafa	कुनाफ़ा
+fd0488	halva	हलवा
+fd0489	rum baba	रम बाबा
+fd0490	panettone	पैनेटोने
+fd0491	stollen	श्टोलेन
+fd0492	banana cake	बनाना केक
+fd0493	cheese tart	चीज़ टार्ट
+fd0494	cream bun	क्रीम बन
+fd0495	pineapple bun	पाइनएप्पल बन
+fd0496	red bean bread	लाल बीन ब्रेड
+fd0497	lemon meringue pie	लेमन मेरिंग पाई
+fd0498	pumpkin pie	कद्दू की पाई
+fd0499	pecan pie	पेकन पाई
+fd0500	rice pudding	चावल की खीर
+fd0501	crème caramel	कैरेमल कस्टर्ड
+fd0502	panna cotta	पाना कोटा
+fd0503	chocolate mousse	चॉकलेट मूस
+fd0504	chocolate pudding	चॉकलेट पुडिंग
+fd0505	bread pudding	ब्रेड पुडिंग
+fd0506	eggnog	एगनॉग
+fd0507	sorbet	सॉर्बे
+fd0508	gelato	जेलाटो
+fd0509	chocolate ice cream	चॉकलेट आइसक्रीम
+fd0510	strawberry ice cream	स्ट्रॉबेरी आइसक्रीम
+fd0511	matcha ice cream	माचा आइसक्रीम
+fd0512	ice lolly	बर्फ़ की चुस्की
+fd0513	ice cream bar	आइसक्रीम बार
+fd0514	slush	स्लश
+fd0515	shaved ice with red beans	लाल बीन वाली घिसी बर्फ़
+fd0516	milk shaved ice	दूध की घिसी बर्फ़
+fd0517	sundae	संडे आइसक्रीम
+fd0518	frozen yoghurt	फ़्रोज़न योगर्ट
+fd0519	almond jelly	बादाम की जेली
+fd0520	coconut jelly	नारियल की जेली
+fd0521	mango pomelo sago	आम, चकोतरे और साबूदाने की मिठाई
+fd0522	mango sticky rice	मैंगो स्टिकी राइस
+fd0523	glutinous rice balls in syrup	चाशनी में चावल के गोले
+fd0524	taro balls	अरबी के मीठे गोले
+fd0525	red bean soup	मीठा लाल बीन सूप
+fd0526	snow fungus soup	सफ़ेद फ़ंगस का मीठा सूप
+fd0527	sweet tofu pudding	मीठी टोफ़ू पुडिंग
+fd0528	starch jelly	स्टार्च की जेली
+fd0529	yokan	योकान
+fd0530	gulab jamun	गुलाब जामुन
+fd0531	rasgulla	रसगुल्ला
+fd0532	fruit in syrup	चाशनी वाले फल
+fd0533	white chocolate	व्हाइट चॉकलेट
+fd0534	chocolate truffles	चॉकलेट ट्रफ़ल
+fd0535	filled chocolates	भरवाँ चॉकलेट
+fd0536	chocolate spread	चॉकलेट स्प्रेड
+fd0537	chewing gum	च्युइंग गम
+fd0538	bubble gum	बबल गम
+fd0539	fruit drops	फलों वाली टॉफ़ी
+fd0540	gummy bears	गमी बेयर
+fd0542	milk sweets	मिल्क टॉफ़ी
+fd0543	salted caramel	नमकीन कैरेमल
+fd0544	sesame brittle	तिल की चिक्की
+fd0545	Turkish delight	टर्किश डिलाइट
+fd0546	fudge	फ़ज
+fd0547	sugared almonds	चीनी चढ़े बादाम
+fd0548	throat lozenges	गले की गोलियाँ
+fd0549	sour gummies	खट्टी गमी
+fd0550	lollipop	लॉलीपॉप
+fd0551	jelly sweets	जेली कैंडी
+fd0552	drinking water	पीने का पानी
+fd0553	tap water	नल का पानी
+fd0554	bottled water	बोतलबंद पानी
+fd0555	soda water	सोडा वॉटर
+fd0556	fizzy drink	गैस वाली कोल्ड ड्रिंक
+fd0557	cola	कोला
+fd0558	diet cola	डाइट कोला
+fd0559	ginger ale	जिंजर एल
+fd0560	energy drink	एनर्जी ड्रिंक
+fd0561	sports drink	स्पोर्ट्स ड्रिंक
+fd0562	lemonade	नींबू पानी
+fd0563	fruit juice	फलों का रस
+fd0564	tomato juice	टमाटर का रस
+fd0565	carrot juice	गाजर का रस
+fd0566	green juice	हरी सब्ज़ियों का जूस
+fd0567	smoothie	स्मूदी
+fd0568	almond drink	बादाम का पेय
+fd0569	sweetcorn drink	स्वीट कॉर्न का पेय
+fd0570	coconut milk drink	नारियल दूध का पेय
+fd0571	yoghurt drink	पीने वाला दही
+fd0572	fermented milk drink	प्रोबायोटिक दूध पेय
+fd0573	lassi	लस्सी
+fd0574	ayran	आयरान (नमकीन छाछ)
+fd0575	malted milk drink	माल्ट वाला दूध
+fd0576	chocolate milk	चॉकलेट मिल्क
+fd0577	strawberry milk	स्ट्रॉबेरी मिल्क
+fd0578	protein shake	प्रोटीन शेक
+fd0579	iced herbal drink	ठंडा हर्बल पेय
+fd0580	tamarind drink	इमली का शरबत
+fd0581	hibiscus tea	गुड़हल की चाय
+fd0583	sweet fermented rice soup	मीठे ख़मीरी चावल का सूप
+fd0584	strong tea	कड़क चाय
+fd0585	weak tea	हल्की चाय
+fd0586	iced tea	आइस टी
+fd0587	sencha	सेंचा
+fd0588	gyokuro	ग्योकुरो
+fd0589	Longjing tea	लोंगजिंग चाय
+fd0590	Biluochun tea	बिलुओचुन चाय
+fd0592	Darjeeling tea	दार्जिलिंग चाय
+fd0593	Assam tea	असम चाय
+fd0594	Ceylon tea	सीलोन चाय
+fd0595	green tea with milk	दूध वाली ग्रीन टी
+fd0596	bubble tea	बबल टी
+fd0597	Thai iced tea	थाई आइस टी
+fd0598	masala chai	मसाला चाय
+fd0599	English tea with milk	इंग्लिश चाय (दूध वाली)
+fd0600	iced lemon tea	लेमन आइस टी
+fd0601	fruit tea	फलों वाली चाय
+fd0602	matcha latte	माचा लाते
+fd0603	Moroccan mint tea	मोरक्कन पुदीना चाय
+fd0604	honey citron tea	शहद और युज़ु वाली चाय
+fd0605	rooibos	रूइबॉस चाय
+fd0607	black coffee	ब्लैक कॉफ़ी
+fd0608	filter coffee	फ़िल्टर कॉफ़ी
+fd0609	americano	अमेरिकानो
+fd0610	cappuccino	कैपुचीनो
+fd0611	mocha	मोका
+fd0612	flat white	फ़्लैट व्हाइट
+fd0613	iced coffee	आइस्ड कॉफ़ी
+fd0614	Turkish coffee	तुर्की कॉफ़ी
+fd0615	Vietnamese iced coffee	वियतनामी आइस्ड कॉफ़ी
+fd0616	affogato	अफ़ोगातो
+fd0617	three-in-one coffee	थ्री-इन-वन कॉफ़ी
+fd0618	decaf coffee	डिकैफ़ कॉफ़ी
+fd0619	rosé wine	रोज़े वाइन
+fd0620	dry white wine	ड्राई सफ़ेद वाइन
+fd0621	sweet wine	मीठी वाइन
+fd0622	prosecco	प्रोसेको
+fd0623	fortified wine	फ़ोर्टिफ़ाइड वाइन
+fd0624	mulled wine	मसालेदार गरम वाइन
+fd0625	sangria	सांग्रिया
+fd0626	cocktail	कॉकटेल
+fd0627	gin and tonic	जिन और टॉनिक
+fd0628	margarita	मार्गरीटा कॉकटेल
+fd0629	Bloody Mary	ब्लडी मैरी
+fd0630	bitter aperitif	कड़वा अपेरिटिफ़
+fd0631	pilsner	पिल्सनर
+fd0632	dark beer	डार्क बियर
+fd0633	draught beer	ड्राफ़्ट बियर
+fd0634	alcohol-free beer	बिना अल्कोहल की बियर
+fd0635	fruit beer	फलों वाली बियर
+fd0636	hard seltzer	हार्ड सेल्टज़र
+fd0637	highland barley spirit	तिब्बती जौ की शराब
+fd0638	raki and ouzo	राकी और ऊज़ो
+fd0639	cachaça	काशासा
+fd0640	pisco	पिस्को
+fd0641	grappa	ग्राप्पा
+fd0642	absinthe	एब्सिंथ
+fd0643	Irish cream liqueur	आयरिश क्रीम लिकर
+fd0644	sparkling cider	स्पार्कलिंग साइडर
+fd0645	ketchup	टमाटर केचप
+fd0646	tomato and basil sauce	टमाटर और बेज़िल सॉस
+fd0647	meat sauce	मीट सॉस
+fd0649	hollandaise	हॉलैंडेज़ सॉस
+fd0650	aioli	आयोली
+fd0651	tartare sauce	टार्टर सॉस
+fd0652	Thousand Island dressing	थाउज़ेंड आइलैंड ड्रेसिंग
+fd0653	Caesar dressing	सीज़र ड्रेसिंग
+fd0654	vinaigrette	विनेग्रेट
+fd0655	barbecue sauce	बारबेक्यू सॉस
+fd0656	teriyaki sauce	तेरियाकी सॉस
+fd0657	Worcestershire sauce	वूस्टरशर सॉस
+fd0658	hot pepper vinegar sauce	मिर्च और सिरके का सॉस
+fd0659	sriracha	श्रीराचा
+fd0660	sweet chilli sauce	मीठा चिली सॉस
+fd0661	gochujang	गोचुजांग
+fd0662	doenjang	दोएनजांग
+fd0663	chilli crisp	कुरकुरा चिली ऑयल
+fd0664	sambal	सांबल
+fd0665	guacamole	ग्वाकामोले
+fd0666	salsa	साल्सा
+fd0667	chutney	चटनी
+fd0668	mint sauce	पुदीने का सॉस
+fd0669	tzatziki	त्ज़ात्ज़ीकी
+fd0670	sesame dressing	तिल की ड्रेसिंग
+fd0671	peanut sauce	मूँगफली का सॉस
+fd0672	hoisin sauce	होइसिन सॉस
+fd0673	shacha sauce	शाचा सॉस
+fd0674	XO sauce	XO सॉस
+fd0675	ponzu	पोंज़ू
+fd0676	mentaiko mayonnaise	मेंताइको मेयोनीज़
+fd0677	cheese sauce	चीज़ सॉस
+fd0678	cranberry sauce	क्रैनबेरी सॉस
+fd0679	dulce de leche	दुल्से दे लेचे
+fd0680	bread and jam	ब्रेड और जैम
+fd0681	hazelnut chocolate spread	हेज़लनट चॉकलेट स्प्रेड
+fd0682	yeast extract spread	यीस्ट स्प्रेड
+fd0683	tapenade	जैतून का पेस्ट (तापेनाद)
+fd0684	cream cheese dip	क्रीम चीज़ डिप
+fd0685	granulated sugar	दानेदार चीनी
+fd0686	icing sugar	पिसी चीनी
+fd0687	table salt	खाने का नमक
+fd0688	coarse sea salt	मोटा समुद्री नमक
+fd0689	monosodium glutamate	एमएसजी (अजीनोमोटो)
+fd0690	stock cube	स्टॉक क्यूब
+fd0691	curry roux block	जापानी करी क्यूब
+fd0692	scallion oil	हरे प्याज़ का तेल
+fd0693	ginger juice	अदरक का रस
+fd0694	cooking wine	खाना पकाने की वाइन
+fd0695	mirin	मिरिन
+fd0696	lemon zest	नींबू का कसा छिलका
+fd0697	vanilla extract	वनीला एक्सट्रैक्ट
+fd0698	baking powder	बेकिंग पाउडर
+fd0699	starch	स्टार्च
+fd0700	dried yeast	सूखा यीस्ट
+fd0701	gelatine	जिलेटिन
+fd0702	artificial sweetener	कृत्रिम मिठास
+fd0703	shichimi	शिचिमी मसाला
+fd0704	spiced salt	मसाले वाला नमक
+fd0705	za'atar	ज़ातर
+fd0706	sumac	सुमाक
+fd0707	cooking oil	खाना पकाने का तेल
+fd0708	palm oil	पाम ऑयल
+fd0709	margarine	मार्जरीन
+fd0710	vegetable shortening	वनस्पति घी
+fd0711	chicken fat	मुर्ग़ी की चर्बी
+fd0712	duck fat	बत्तख़ की चर्बी
+fd0713	pickled ginger	अदरक का अचार
+fd0714	pickled onions	सिरके वाला प्याज़
+fd0715	salted pickled vegetables	नमकीन सब्ज़ियों का अचार
+fd0716	pickled daikon (takuan)	जापानी पीली मूली का अचार
+fd0717	taramasalata	तारामासलाता (मछली के अंडों की डिप)
+fd0718	nutritional yeast	न्यूट्रिशनल यीस्ट
+fd0719	cassava flour	कसावा का आटा
+fd0720	tapioca pearls	टैपिओका के मोती
+fd0721	dried strawberries	सूखी स्ट्रॉबेरी
+fd0722	roxburgh rose fruit	रॉक्सबर्ग गुलाब का फल
+fd0723	physalis	रसभरी
+fd0724	jabuticaba	जाबुटिकाबा
+fd0725	açaí	असाई
+fd0726	maqui berry	माकी बेरी
+fd0727	custard apple	शरीफ़ा (सीताफल)
+fd0728	atemoya	एटेमोया
+fd0729	camu camu	कामू कामू
+fd0730	cashew apple	काजू का फल
+fd0731	açaí berries	असाई बेरी
+fd0732	langsat	लांगसाट
+fd0733	rambai fruit	रामबाई
+fd0734	rose apple	गुलाब जामुन (फल)
+fd0735	chilled melon	ठंडा ख़रबूज़ा
+fd0736	seedless watermelon	बिना बीज का तरबूज़
+fd0737	dekopon	देकोपोन संतरा
+fd0738	blood orange juice	ब्लड ऑरेंज का रस
+fd0739	orah mandarin	ओरा कीनू
+fd0740	yuzu kosho	युज़ु कोशो
+fd0741	sudachi	सुदाची
+fd0742	bitter pomelo	कड़वा चकोतरा
+fd0743	flat peach	चपटा आड़ू
+fd0744	apricot fruit leather	ख़ुबानी का पापड़
+fd0745	Gala apple	गाला सेब
+fd0746	Fuji apple	फ़ूजी सेब
+fd0747	crisp persimmon	कड़ा जापानी फल
+fd0748	soft persimmon	नरम पका जापानी फल
+fd0749	Korla pear	कोरला नाशपाती
+fd0750	medlar	मेडलर
+fd0751	rose petal pastry	गुलाब की पंखुड़ियों वाली पेस्ट्री
+fd0752	bee pollen	मधुमक्खी पराग
+fd0753	mangetout	चपटी मटर फली
+fd0754	snow peas	स्नो पी (मटर की फली)
+fd0755	fresh basil leaves	बेज़िल की ताज़ी पत्तियाँ
+fd0756	wild garlic	जंगली लहसुन
+fd0757	raw red onion	कच्चा लाल प्याज़
+fd0758	pearl onions	मोती प्याज़
+fd0759	chopped spring onion	कटा हरा प्याज़
+fd0760	red cabbage	लाल पत्ता गोभी
+fd0761	baby napa cabbage	छोटी चीनी पत्ता गोभी
+fd0763	kohlrabi	गाँठ गोभी
+fd0764	potherb mustard	चीनी सरसों का साग
+fd0765	broccolini	ब्रोकोलिनी
+fd0766	romanesco	रोमानेस्को गोभी
+fd0767	broccoli stem	ब्रोकली का डंठल
+fd0768	purple sweet potato	बैंगनी शकरकंद
+fd0769	new potatoes	नए आलू
+fd0770	cassava	कसावा
+fd0771	water chestnut	कसेरू
+fd0772	arrowhead tuber	ऐरोहेड कंद
+fd0773	Jerusalem artichoke	जेरूसलम आर्टिचोक
+fd0774	jicama	मिश्रीकंद
+fd0775	lily bulb	लिली का कंद
+fd0776	konjac noodles	कोंजैक नूडल्स
+fd0777	cherry tomatoes	चेरी टमाटर
+fd0778	mung bean sprouts	अंकुरित मूँग
+fd0779	soybean sprouts	अंकुरित सोयाबीन
+fd0780	yard-long beans	बरबटी
+fd0781	fuzzy melon	रोएँदार लौकी
+fd0782	chayote	चायोटे
+fd0783	kabocha squash	काबोचा कद्दू
+fd0784	butternut squash	बटरनट कद्दू
+fd0785	baby cucumbers	छोटे खीरे
+fd0786	baby corn	बेबी कॉर्न
+fd0787	courgette flowers	तोरी के फूल
+fd0788	kidney beans	राजमा
+fd0789	black beans	काली बीन्स
+fd0790	white beans	सफ़ेद बीन्स
+fd0791	roasted broad beans	भुना बाकला
+fd0792	romaine-type lettuce	रोमेन लेट्यूस
+fd0793	sweet potato leaves	शकरकंद के पत्ते
+fd0794	Malabar spinach	पोई का साग
+fd0795	sesame leaves (perilla)	पेरिला के पत्ते
+fd0796	kale crisps	केल चिप्स
+fd0797	Swiss chard	स्विस चार्ड
+fd0798	celery leaves	सेलरी के पत्ते
+fd0799	stir-fried greens with chilli	मिर्च वाला भुना साग
+fd0800	iceberg lettuce	आइसबर्ग लेट्यूस
+fd0801	mixed salad leaves	मिले-जुले सलाद पत्ते
+fd0802	wild greens	जंगली साग
+fd0803	tofu skin	टोफ़ू की परत
+fd0804	taro stems	अरबी के डंठल
+fd0805	water bamboo	जंगली चावल का तना
+fd0806	tinned asparagus	डिब्बाबंद एस्पैरागस
+fd0807	frozen vegetables	फ़्रोज़न सब्ज़ियाँ
+fd0808	pickled beans with pork	खट्टी फलियाँ और पोर्क
+fd0809	marinated olives	मसाले में रखे जैतून
+fd0810	palm hearts	ताड़ के पेड़ का गूदा
+fd0811	nopales	नोपाल कैक्टस
+fd0812	daylily buds	डेलिली की कलियाँ
+fd0813	king oyster mushroom	किंग ऑयस्टर मशरूम
+fd0814	shimeji mushrooms	शिमेजी मशरूम
+fd0815	button mushrooms	बटन मशरूम
+fd0816	maitake	माइताके मशरूम
+fd0817	lion's mane mushroom	लायंस मेन मशरूम
+fd0818	tea tree mushroom	टी ट्री मशरूम
+fd0819	termite mushroom	दीमक वाला मशरूम
+fd0820	nameko	नामेको मशरूम
+fd0821	straw mushroom	पुआल मशरूम
+fd0822	pickled mushrooms	मशरूम का अचार
+fd0823	walnut halves	अखरोट की गिरी
+fd0824	roasted cashews	भुने काजू
+fd0825	candied pecans	चीनी चढ़े पेकन
+fd0826	flaked almonds	कटे बादाम (फ़्लेक्स)
+fd0827	toasted coconut flakes	भुने नारियल के लच्छे
+fd0828	torreya nuts	टोरेया नट
+fd0829	lotus seeds	कमल गट्टा
+fd0830	pistachio paste	पिस्ता पेस्ट
+fd0831	boiled peanuts	उबली मूँगफली
+fd0832	roasted chickpeas	भुने चने
+fd0833	red lentils	लाल मसूर दाल
+fd0834	split pea cake	मटर दाल का केक
+fd0835	chia seeds	चिया बीज
+fd0836	quinoa	क्विनोआ
+fd0837	sesame salt	तिल का नमक
+fd0838	grapeseed oil	अंगूर के बीज का तेल
+fd0839	black sesame filling	काले तिल की भरावन
+fd0840	semolina	सूजी
+fd0841	millet	कंगनी
+fd0842	pearl barley	पर्ल जौ
+fd0843	bulgur	बुलगुर
+fd0844	black rice grains	काले चावल के दाने
+fd0845	Job's tears	जॉब्स टियर्स अनाज
+fd0846	puffed rice	मुरमुरे
+fd0848	cornmeal	मक्के का आटा
+fd0849	basmati rice	बासमती चावल
+fd0850	new-crop rice	नई फ़सल का चावल
+fd0851	date molasses	खजूर का शीरा
+fd0852	pomegranate molasses	अनार का शीरा
+fd0853	agave syrup	अगावे सिरप
+fd0854	brown sugar syrup	ब्राउन शुगर की चाशनी
+fd0855	wildflower honey	जंगली फूलों का शहद
+fd0856	crystallised honey	जमा हुआ शहद
+fd0857	eucalyptus honey	नीलगिरी का शहद
+fd0858	honey water	शहद पानी
+fd0859	skimmed milk	स्किम्ड दूध
+fd0860	UHT milk	यूएचटी दूध
+fd0861	camel milk	ऊँटनी का दूध
+fd0862	milk foam	दूध का झाग
+fd0863	clotted cream	क्लॉटेड क्रीम
+fd0864	cheese foam topping	चीज़ फ़ोम
+fd0865	feta	फ़ेटा
+fd0866	gouda	गौडा
+fd0867	emmental	एमेंटल
+fd0868	gruyère	ग्रुयेर
+fd0869	ricotta	रिकोटा
+fd0870	burrata	बुराटा
+fd0871	mascarpone	मस्कारपोने
+fd0872	halloumi	हलूमी
+fd0873	cottage cheese	कॉटेज चीज़
+fd0874	processed cheese slices	चीज़ स्लाइस
+fd0875	paneer	पनीर
+fd0876	Roquefort	रोकफ़ोर
+fd0877	Gorgonzola	गोर्गोन्ज़ोला
+fd0878	manchego	मांचेगो
+fd0879	pecorino	पेकोरिनो
+fd0880	string cheese	स्ट्रिंग चीज़
+fd0881	grated cheese powder	चीज़ पाउडर
+fd0882	cheese sticks	चीज़ स्टिक
+fd0883	milk skin snack	सूखी मलाई
+fd0884	Greek yoghurt	ग्रीक योगर्ट
+fd0885	plain yoghurt	सादा दही
+fd0886	strawberry yoghurt	स्ट्रॉबेरी दही
+fd0887	skyr	स्किर
+fd0888	labneh	लबनेह
+fd0889	dried curd (kurt)	सूखे दही की गोलियाँ
+fd0890	pickled snow vegetable	नमक में रखा सरसों का साग
+fd0891	gherkins	छोटे खीरे का अचार
+fd0892	pickled radish	मूली का अचार
+fd0893	radish kimchi	मूली की किमची
+fd0894	preserved lemon	नमक वाले नींबू का अचार
+fd0895	pickled herring	सिरके वाली हेरिंग मछली
+fd0896	umeboshi	उमेबोशी
+fd0897	sweet pickled garlic	लहसुन का मीठा अचार
+fd0898	cabbage kimchi	पत्ता गोभी की किमची
+fd0899	sliced fatty beef	चर्बीदार बीफ़ के पतले टुकड़े
+fd0900	rack of lamb	मेमने की पसलियाँ
+fd0901	pork loin	पोर्क लॉइन
+fd0902	smoked sausage	स्मोक्ड सॉसेज
+fd0903	biltong	बिल्टोंग
+fd0904	pork blood curd	सूअर के ख़ून का टोफ़ू
+fd0905	bone marrow	बोन मैरो (नल्ली)
+fd0906	lamb offal	भेड़ के अंदरूनी अंग
+fd0907	pig's liver	सूअर की कलेजी
+fd0908	chicken liver	मुर्ग़ी की कलेजी
+fd0909	kidneys	गुर्दे
+fd0910	chicken hearts	मुर्ग़ी के दिल
+fd0911	chicken gizzards	मुर्ग़ी की पथरी
+fd0912	sea grapes	समुद्री अंगूर शैवाल
+fd0913	sea lettuce	सी लेट्यूस
+fd0914	hijiki	हिजिकी
+fd0915	roasted seaweed sheets	भुनी नोरी शीट
+fd0916	Pacific saury	सॉरी मछली
+fd0917	flounder	फ़्लाउंडर मछली
+fd0918	ribbonfish	रिबन फ़िश
+fd0919	yellow croaker	पीली क्रोकर मछली
+fd0920	tinned anchovies	डिब्बाबंद एंकोवी
+fd0921	tinned sardines	डिब्बाबंद सार्डीन
+fd0922	dried fish slices	सूखी मछली के टुकड़े
+fd0923	kippers	किपर (स्मोक्ड हेरिंग)
+fd0924	tilapia	तिलापिया
+fd0925	shrimp in the shell	छिलके वाला झींगा
+fd0926	mantis shrimp	मैंटिस झींगा
+fd0927	carpet shell clams	छोटे क्लैम
+fd0928	razor clams	रेज़र क्लैम
+fd0929	dried squid	सूखा स्क्विड
+fd0930	dried scallops	सूखा स्कैलप
+fd0931	king crab	किंग क्रैब
+fd0932	hairy crab	चीनी रोएँदार केकड़ा
+fd0933	escargots	एस्कार्गो (घोंघे)
+fd0934	Sauvignon Blanc	सोविन्यों ब्लाँ
+fd0935	Chardonnay	शार्डने
+fd0936	Riesling	रीसलिंग
+fd0937	Cabernet Sauvignon	कैबरने सोविन्यों
+fd0938	Merlot	मर्लो
+fd0939	Pinot Noir	पिनो नुआर
+fd0940	Syrah	सिरा
+fd0941	Gewürztraminer	गेवुर्त्स्ट्रामिनर
+fd0942	Chablis	शाब्ली
+fd0943	Rioja	रियोहा
+fd0944	Barolo	बारोलो
+fd0945	Sauternes	सोतेर्न
+fd0946	cava	कावा
+fd0947	crémant	क्रेमाँ
+fd0948	Beaujolais	बोजोले
+fd0949	fruit liqueur	फलों का लिकर
+fd0950	craft beer	क्राफ़्ट बियर
+fd0951	light lager	लाइट लागर
+fd0952	pale ale	पेल एल
+fd0953	rice spirit	चावल की तेज़ शराब
+fd0954	home-made spirit	घर की बनी शराब
+fd0955	advocaat	एडवोकाट (अंडे का लिकर)
+fd0956	single malt whisky	सिंगल मॉल्ट व्हिस्की
+fd0957	daiquiri	डाइकिरी
+fd0958	shandy	शैंडी
+fd0959	spring water	झरने का पानी
+fd0960	well water	कुएँ का पानी
+fd0961	boiled water	उबला हुआ पानी
+fd0962	sparkling mineral water	गैस वाला मिनरल वॉटर
+fd0963	fruit soda	फलों वाला सोडा
+fd0964	pomegranate juice	अनार का रस
+fd0965	peach juice	आड़ू का रस
+fd0966	watermelon juice	तरबूज़ का रस
+fd0967	aloe drink	एलोवेरा जूस
+fd0968	grass jelly drink	ग्रास जेली ड्रिंक
+fd0969	banana milk	बनाना मिल्क
+fd0970	palm toddy	ताड़ी
+fd0971	speciality coffee	स्पेशियलिटी कॉफ़ी
+fd0972	natural-process coffee	नैचुरल प्रोसेस कॉफ़ी
+fd0973	washed coffee	वॉश्ड कॉफ़ी
+fd0974	over-extracted coffee	ज़्यादा निचोड़ी हुई कॉफ़ी
+fd0975	latte macchiato	लाते मैकियाटो
+fd0976	French press coffee	फ़्रेंच प्रेस कॉफ़ी
+fd0977	capsule coffee	कैप्सूल कॉफ़ी
+fd0978	robusta coffee	रोबस्टा कॉफ़ी
+fd0979	arabica coffee	अरेबिका कॉफ़ी
+fd0980	leftover rice	बचा हुआ चावल
+fd0981	rice cooked with mixed ingredients	मिली-जुली सामग्री वाला चावल
+fd0982	bamboo rice	बाँस में पका चावल
+fd0983	lamb with rice	मटन चावल
+fd0984	couscous salad	कुसकुस सलाद
+fd0985	rice salad	चावल का सलाद
+fd0986	wide starch noodles	चौड़े स्टार्च नूडल्स
+fd0987	noodle soup	नूडल सूप
+fd0988	plain noodles in broth	सादे सूप वाले नूडल्स
+fd0989	chicken noodle soup	चिकन नूडल सूप
+fd0990	fusilli	फ़ुसिली
+fd0991	penne	पेने
+fd0992	pasta salad	पास्ता सलाद
+fd0993	udon-style thick noodles	मोटे नूडल्स
+fd0995	fried wontons	तले हुए वॉन्टन
+fd0996	rice flour dumplings	चावल के आटे के गोले
+fd0997	bread dumplings	ब्रेड के डंपलिंग
+fd0998	deep-fried dumplings	तले हुए डंपलिंग
+fd0999	varenyky	वारेनिकी
+fd1000	bread rolls	ब्रेड रोल
+fd1001	breadsticks	ब्रेडस्टिक
+fd1002	country bread	देहाती ब्रेड
+fd1003	milk bread	मिल्क ब्रेड
+fd1004	puri	पूरी
+fd1005	roti	रोटी
+fd1006	lavash	लवाश
+fd1007	khachapuri	खाचापुरी
+fd1008	meat pie	मीट पाई
+fd1009	börek	बोरेक
+fd1010	quiche	कीश
+fd1011	savoury pancake	नमकीन पैनकेक
+fd1012	potato pancakes	आलू के पैनकेक
+fd1013	vegetable soup	सब्ज़ियों का सूप
+fd1014	cabbage soup	पत्ता गोभी का सूप
+fd1015	beef consommé	बीफ़ कॉन्सोमे
+fd1016	tinned soup	डिब्बाबंद सूप
+fd1017	winter melon soup	पेठे का सूप
+fd1019	cream of chicken soup	क्रीम ऑफ़ चिकन सूप
+fd1020	bean sprout soup	अंकुरित बीन का सूप
+fd1021	okra stew	भिंडी का स्टू
+fd1022	lentil stew	मसूर का स्टू
+fd1023	cream stew	क्रीम स्टू
+fd1024	braised ox cheek	धीमे पका बीफ़ गाल
+fd1025	braised lamb shank	धीमे पकी मटन नल्ली
+fd1026	chicken in mole	मोले सॉस वाला चिकन
+fd1027	braised chicken with potatoes	आलू वाला चिकन स्टू
+fd1028	coconut curry	नारियल वाली करी
+fd1029	goat curry	बकरे की करी
+fd1030	korma	क़ोरमा
+fd1031	fillet steak	फ़िले स्टेक
+fd1032	ribeye steak	रिबआई स्टेक
+fd1033	pepper steak	काली मिर्च वाला स्टेक
+fd1034	pulled pork	पुल्ड पोर्क
+fd1035	duck confit	डक कॉन्फ़ी
+fd1036	roast goose	भुना हंस
+fd1037	turkey breast	टर्की ब्रेस्ट
+fd1038	pork intestines	सूअर की आँतें
+fd1039	chicken cartilage	मुर्ग़ी की नरम हड्डी
+fd1040	wild boar	जंगली सूअर का मांस
+fd1041	pheasant	तीतर का मांस
+fd1042	hare	जंगली ख़रगोश का मांस
+fd1043	wild duck	जंगली बत्तख़
+fd1044	aspic	मांस की जेली
+fd1045	chicken Kiev	चिकन कीव
+fd1046	grilled sausage	ग्रिल किया सॉसेज
+fd1047	'nduja	एनदूया
+fd1048	marinated meat	मैरिनेट किया मांस
+fd1049	lean pork	बिना चर्बी का पोर्क
+fd1050	beef tenderloin	बीफ़ टेंडरलॉइन
+fd1051	pork neck	सूअर की गर्दन का मांस
+fd1052	chicken tenders	चिकन टेंडर्स
+fd1053	pork balls	पोर्क बॉल
+fd1054	fatty tuna	चर्बीदार टूना
+fd1055	flying fish roe	उड़न मछली के अंडे
+fd1056	poached cod	पानी में पकी कॉड
+fd1057	skate	स्केट मछली
+fd1058	loach	लोच मछली
+fd1059	river fish	नदी की मछली
+fd1060	salted anchovies	नमक लगी एंकोवी
+fd1061	tuna in oil	तेल में रखी टूना
+fd1062	salt cod fritters	कॉड के पकौड़े
+fd1063	seafood platter	सी फ़ूड प्लैटर
+fd1064	drunken shrimp	शराब में डूबा झींगा
+fd1065	pan-fried fish	तवा मछली
+fd1066	salted egg yolk	नमकीन अंडे की ज़र्दी
+fd1067	raw egg	कच्चा अंडा
+fd1068	soft scrambled eggs	मुलायम स्क्रैम्बल्ड एग
+fd1069	runny egg yolk	बहती ज़र्दी
+fd1070	soya pulp	ओकारा (सोया का गूदा)
+fd1071	cheese omelette	चीज़ ऑमलेट
+fd1072	tomato salad	टमाटर का सलाद
+fd1073	Olivier salad	रशियन सलाद
+fd1074	aligot	आलिगो (चीज़ वाला मैश्ड आलू)
+fd1075	fried aubergine	तला हुआ बैंगन
+fd1076	fried cassava	तला हुआ कसावा
+fd1077	cauliflower cheese	चीज़ वाली फूल गोभी
+fd1078	steamed sweet potato	भाप में पकी शकरकंद
+fd1079	steamed pumpkin	भाप में पका कद्दू
+fd1080	steamed potato	भाप में पका आलू
+fd1081	pickled vegetable plate	अचार की थाली
+fd1082	potato wedges	पोटैटो वेजेज़
+fd1083	Padrón peppers	पाद्रोन मिर्च
+fd1084	raita	रायता
+fd1085	grilled skewered seafood	ग्रिल्ड सी फ़ूड सीख़
+fd1086	fried starch sausage	तला हुआ स्टार्च सॉसेज
+fd1087	spicy fried chicken	तीखा फ़्राइड चिकन
+fd1088	bhel puri	भेल पूरी
+fd1089	cheese puffs	चीज़ बॉल्स
+fd1090	salted biscuits	नमकीन बिस्कुट
+fd1091	betel nut	सुपारी
+fd1092	roasted sunflower seeds	भुने सूरजमुखी के बीज
+fd1093	sugar-free gum	शुगर-फ़्री च्युइंग गम
+fd1094	chocolate with puffed cereal	राइस क्रिस्पी चॉकलेट
+fd1095	Portuguese custard tart	पुर्तगाली एग टार्ट
+fd1096	canelés	कानेले
+fd1098	molten chocolate cake	चॉकलेट लावा केक
+fd1099	tres leches cake	त्रेस लेचेस केक
+fd1100	Japanese cheesecake	जापानी चीज़केक
+fd1101	yoghurt cake	दही का केक
+fd1102	shortbread	शॉर्टब्रेड
+fd1103	soft cookies	नरम कुकी
+fd1104	pandan layer cake	पांडन लेयर केक
+fd1105	cassava cake	कसावा केक
+fd1106	petits fours	पेती फ़ूर
+fd1107	speculaas	स्पेकुलास
+fd1108	buttercream	बटरक्रीम
+fd1109	fondant icing	फ़ॉन्डेंट
+fd1110	chocolate ganache	चॉकलेट गनाश
+fd1111	filo pastry	फ़िलो पेस्ट्री
+fd1112	shortcrust pastry	शॉर्टक्रस्ट पेस्ट्री
+fd1113	milk biscuits	दूध के बिस्कुट
+fd1114	chilled rice cake	ठंडा राइस केक
+fd1115	fruit jelly	फ़्रूट जेली
+fd1116	fruit compote	फलों का कॉम्पोट
+fd1117	granita	ग्रानीता
+fd1118	chia pudding	चिया पुडिंग
+fd1119	banana split	बनाना स्प्लिट
+fd1120	coconut ice cream	नारियल आइसक्रीम
+fd1121	tapioca pudding	साबूदाने की खीर
+fd1122	quince jelly	बिही की जेली
+fd1123	agar jelly	अगर जेली
+fd1124	liqueur chocolates	लिकर वाली चॉकलेट
+fd1125	rum balls	रम बॉल
+fd1126	cinder toffee	हनीकॉम्ब टॉफ़ी
+fd1127	tamarind sweets	इमली की टॉफ़ी
+fd1128	strawberry sweets	स्ट्रॉबेरी वाली टॉफ़ी
+fd1129	filled boiled sweets	भरावन वाली टॉफ़ी
+fd1130	compound chocolate	कंपाउंड चॉकलेट
+fd1131	sherbet powder	फ़िज़ी पाउडर कैंडी
+fd1132	chocolate-coated almonds	चॉकलेट चढ़े बादाम
+fd1133	chilli sauce	चिली सॉस
+fd1134	salad dressing	सलाद ड्रेसिंग
+fd1135	sweet and sour sauce	खट्टा-मीठा सॉस
+fd1136	cream sauce	क्रीम सॉस
+fd1137	butter sauce	बटर सॉस
+fd1138	ajvar	आइवर (लाल शिमला मिर्च की चटनी)
+fd1139	chocolate sauce	चॉकलेट सॉस
+fd1140	raspberry coulis	रास्पबेरी सॉस
+fd1141	marinade	मैरिनेड
+fd1142	almond butter	बादाम का मक्खन
+fd1143	curry ketchup	करी केचप
+fd1144	habanero sauce	हबानेरो सॉस
+fd1145	dipping sauce	डिपिंग सॉस
+fd1146	mole sauce	मोले सॉस
+fd1147	squid ink sauce	स्क्विड की स्याही का सॉस
+fd1148	garlic powder	लहसुन पाउडर
+fd1149	onion powder	प्याज़ पाउडर
+fd1150	pickle brine	अचार का पानी
+fd1151	fried shallots	तला हुआ छोटा प्याज़
+fd1152	fried garlic	तला हुआ लहसुन
+fd1153	avocado oil	एवोकाडो का तेल
+fd1154	hazelnut oil	हेज़लनट का तेल
+fd1155	lamb tail fat	दुम्बे की चर्बी
+fd1156	verjuice	कच्चे अंगूर का रस
+fd1157	pickled chilli brine	मिर्च के अचार का पानी
+fd1158	Himalayan salt	हिमालयन गुलाबी नमक
+fd1159	fine salt	बारीक नमक
+fd1161	leeks	लीक
+fd1162	garden cress	हालिम का साग
+fd1163	bracken shoots	फ़र्न की कोंपलें
+fd1164	sorrel	चूका साग
+fd1165	baby artichokes	छोटे आर्टिचोक
+fd1166	stink beans	पेताई बीन्स
+fd1167	acorn jelly	बलूत की जेली
+fd1168	astringent persimmon	कसैला जापानी फल
+fd1169	tart fruit	खट्टा फल
+fd1170	linden tea	लिंडेन की चाय
+fd1171	chamomile tea	कैमोमाइल चाय
+fd1172	cough syrup	खाँसी का सिरप
+fd1173	hard cheese	सख़्त चीज़
+fd1174	soft cheese	नरम चीज़
+fd1175	alpine cheese	आल्प्स का चीज़
+fd1176	taleggio	तालेज्जो
+fd1177	Grana Padano	ग्राना पादानो
+fd1178	Havarti	हावार्ती
+fd1179	quark	क्वार्क
+fd1180	Munster	मुंस्टर
+fd1181	kaymak	कायमाक
+fd1187	uncooked rice	कच्चा चावल
+fd1182	spelt	स्पेल्ट गेहूँ
+fd1183	amaranth grain	राजगीरा
+fd1184	oat bran	जई का चोकर
+fd1185	royal jelly	रॉयल जेली
+fd1186	seafood salad	सी फ़ूड सलाद
+fd1188	Sichuan pickles	सिचुआन का अचार
+fd1189	Yangzhou fried rice	यांगझोऊ फ़्राइड राइस
+fd1190	rice with cured meats	सूखे नमकीन मांस वाला चावल
+fd1191	Taiwanese braised pork rice	ताइवानी पोर्क राइस
+fd1192	pork knuckle rice	सूअर के पाये वाला चावल
+fd1193	roast duck rice	भुनी बत्तख़ वाला चावल
+fd1194	char siu rice	चार सिउ राइस
+fd1195	Shanghai sticky rice roll	शंघाई स्टिकी राइस रोल
+fd1196	sticky rice with chicken in lotus leaf	कमल के पत्ते में चिकन स्टिकी राइस
+fd1197	Hong Kong baked pork chop rice	हांगकांग बेक्ड पोर्क चॉप राइस
+fd1198	gyudon	ग्यूडोन
+fd1199	oyakodon	ओयाकोडोन
+fd1200	katsudon	कात्सुडोन
+fd1201	unagi rice	उनागी राइस
+fd1202	kaisendon	काइसेनडोन
+fd1203	omurice	ओमुराइस
+fd1204	katsu curry	कात्सु करी
+fd1205	tamago kake gohan	कच्चे अंडे वाला जापानी चावल
+fd1206	inari sushi	इनारी सुशी
+fd1207	nigiri sushi	निगिरी सुशी
+fd1208	temaki	तेमाकी
+fd1209	dolsot bibimbap	डोलसोत बिबिमबाप
+fd1210	kimchi fried rice	किमची फ़्राइड राइस
+fd1211	gukbap	गुकबाप
+fd1212	com tam	कॉम ताम
+fd1213	khao pad	खाओ पाद (थाई फ़्राइड राइस)
+fd1214	pineapple fried rice	अनानास फ़्राइड राइस
+fd1215	nasi goreng	नासी गोरेंग
+fd1216	economy rice	इकॉनमी राइस (मिली-जुली सब्ज़ियों वाला चावल)
+fd1217	sinangag	सिनांगाग (लहसुन फ़्राइड राइस)
+fd1218	scallion oil noodles	हरे प्याज़ के तेल वाले नूडल्स
+fd1219	Chongqing spicy noodles	चोंगचिंग तीखे नूडल्स
+fd1220	biangbiang noodles	बियांगबियांग नूडल्स
+fd1221	Shaanxi saozi noodles	शान्शी साओज़ी नूडल्स
+fd1222	Henan stewed noodles	हेनान स्टू नूडल्स
+fd1223	noodles with thick gravy	गाढ़ी ग्रेवी वाले नूडल्स
+fd1224	tomato and egg noodles	टमाटर-अंडे वाले नूडल्स
+fd1225	noodles with snow vegetable and pork	सरसों के साग और पोर्क वाले नूडल्स
+fd1226	wonton noodles	वॉन्टन नूडल्स
+fd1227	beef brisket noodles	बीफ़ ब्रिस्केट नूडल्स
+fd1228	beef chow fun	बीफ़ चाउ फ़न
+fd1229	Singapore-style fried vermicelli	सिंगापुरी नूडल्स
+fd1230	crossing-the-bridge noodles	क्रॉसिंग द ब्रिज नूडल्स
+fd1231	Guilin rice noodles	गुइलिन राइस नूडल्स
+fd1232	Hunan rice noodle soup	हुनान राइस नूडल सूप
+fd1233	oyster vermicelli	ऑयस्टर वाली महीन सेवइयाँ
+fd1234	laghman	लगमान
+fd1235	braised noodles with green beans	हरी बीन्स वाले दम नूडल्स
+fd1236	Hong Kong cart noodles	हांगकांग कार्ट नूडल्स
+fd1237	instant noodles with luncheon meat and egg	लंचन मीट और अंडे वाले इंस्टेंट नूडल्स
+fd1238	potato starch noodles	आलू स्टार्च के नूडल्स
+fd1239	yakisoba	याकिसोबा
+fd1240	shoyu ramen	शोयू रामेन
+fd1241	tonkotsu ramen	तोनकोत्सु रामेन
+fd1242	miso ramen	मीसो रामेन
+fd1243	tsukemen	त्सुकेमेन
+fd1244	curry udon	करी उदोन
+fd1245	kitsune udon	कित्सुने उदोन
+fd1246	hiyashi chuka	हियाशी चूका
+fd1247	mentaiko spaghetti	मेंताइको स्पेगेटी
+fd1248	spaghetti Napolitan	स्पेगेटी नपोलितान
+fd1249	japchae	जापचे
+fd1250	kalguksu	कालगुक्सु
+fd1251	jajangmyeon	जाजांगम्योन
+fd1252	jjamppong	जाम्पोंग
+fd1253	bun cha	बुन चा
+fd1254	bun bo Hue	बुन बो ह्वे
+fd1255	bun rieu	बुन रिएउ
+fd1256	pad see ew	पैड सी यू
+fd1257	pad kee mao	पैड की माओ
+fd1258	boat noodles	थाई बोट नूडल्स
+fd1259	khao soi	खाओ सोई
+fd1260	mie goreng	मी गोरेंग
+fd1261	mie ayam	मी आयम
+fd1262	char kway teow	चार क्वे तियाओ
+fd1263	prawn noodle soup	झींगा नूडल सूप
+fd1264	Singapore Hokkien mee	सिंगापुर होक्किएन मी
+fd1265	mee rebus	मी रेबुस
+fd1266	assam laksa	असम लक्सा
+fd1267	pan mee	पान मी
+fd1268	bak chor mee	बाक चोर मी
+fd1269	pancit canton	पानसित कैंटन
+fd1270	wontons in chilli oil	चिली ऑयल वॉन्टन
+fd1271	Chinese chive pockets	चीनी चाइव की भरवाँ रोटी
+fd1272	custard buns	कस्टर्ड बन
+fd1273	salted egg yolk lava buns	नमकीन अंडे की ज़र्दी वाले लावा बन
+fd1274	vegetable buns	सब्ज़ी वाले स्टीम्ड बन
+fd1275	gua bao	गुआ बाओ
+fd1276	fried glutinous rice dumplings	चिपचिपे चावल के तले डंपलिंग
+fd1277	steamed corn buns	भाप में पके मक्के के बन
+fd1278	Taiwanese ba-wan	ताइवानी बा-वान
+fd1279	mandu	मांडू
+fd1280	banh cuon	बान कुओन
+fd1281	cha gio	चा जियो
+fd1282	popiah	पोपिया
+fd1283	curry puff	करी पफ़
+fd1284	lumpia	लुम्पिया
+fd1285	guokui	गुओकुई (चीनी कड़क रोटी)
+fd1286	egg-filled pancake	अंडा भरा चीनी पराठा
+fd1287	spicy sauce flatbread	तीखी चटनी वाली चीनी रोटी
+fd1288	pan-fried beef pie	बीफ़ भरी तवा रोटी
+fd1289	Taiwanese pepper bun	ताइवानी पेपर बन
+fd1290	pineapple bun with butter	मक्खन वाला पाइनएप्पल बन
+fd1291	Hong Kong French toast	हांगकांग फ़्रेंच टोस्ट
+fd1292	Macau pork chop bun	मकाऊ पोर्क चॉप बन
+fd1293	yakisoba bread	याकिसोबा पान
+fd1294	Japanese curry bread	जापानी करी ब्रेड
+fd1295	egg sandwich	अंडा सैंडविच
+fd1296	katsu sandwich	कात्सु सैंडविच
+fd1297	kaya toast	काया टोस्ट
+fd1298	murtabak	मुर्तबाक
+fd1299	pandesal	पांडेसाल
+fd1300	sliced fish congee	मछली के टुकड़ों वाली कांजी
+fd1301	Chaoshan clay pot congee	चाओशान मिट्टी की हाँडी वाली कांजी
+fd1302	shredded chicken congee	चिकन के रेशों वाली कांजी
+fd1303	sweet potato congee	शकरकंद की कांजी
+fd1304	pumpkin porridge	कद्दू का दलिया
+fd1305	rice in hot broth	गरम शोरबे में चावल
+fd1306	hobakjuk	होबाकजुक (कोरियाई कद्दू दलिया)
+fd1307	abalone porridge	एबलोन की कांजी
+fd1308	bubur ayam	बुबुर आयम
+fd1309	arroz caldo	अरोज़ काल्दो
+fd1310	Henan peppery soup	हेनान का काली मिर्च वाला सूप
+fd1311	dough drop soup	आटे की गोलियों वाला सूप
+fd1312	egg drop soup	एग ड्रॉप सूप
+fd1313	crucian carp and tofu soup	क्रूशियन कार्प और टोफ़ू सूप
+fd1314	sweetcorn and pork rib soup	मक्का और पोर्क पसलियों का सूप
+fd1315	lotus root and pork rib soup	कमल ककड़ी और पोर्क पसलियों का सूप
+fd1316	winter melon and meatball soup	पेठे और कोफ़्ते का सूप
+fd1317	salted pork and bamboo shoot soup	नमकीन पोर्क और बाँस की कोंपलों का सूप
+fd1318	silkie chicken soup	सिल्की मुर्ग़ी का सूप
+fd1319	chicken and sweetcorn soup	चिकन स्वीट कॉर्न सूप
+fd1320	fish ball soup	फ़िश बॉल सूप
+fd1321	duck blood and glass noodle soup	बत्तख़ के ख़ून और ग्लास नूडल्स का सूप
+fd1322	lamb offal soup	मेमने के अंदरूनी अंगों का सूप
+fd1323	tonjiru	तोनजिरु
+fd1324	tteokguk	त्तोकगुक
+fd1325	miyeokguk	मियोकगुक (कोरियाई शैवाल सूप)
+fd1326	seolleongtang	सोलोंगतांग
+fd1327	yukgaejang	युक्गेजांग
+fd1328	canh chua	कान चुआ
+fd1329	soto ayam	सोतो आयम
+fd1330	rawon	रावोन
+fd1331	bakso	बक्सो
+fd1332	sayur asem	सायुर आसम
+fd1333	bak kut teh	बाक कुत तेह
+fd1334	sinigang	सिनिगांग
+fd1335	tinola	तिनोला
+fd1336	Xinjiang big plate chicken	शिनजियांग बिग प्लेट चिकन
+fd1337	braised chicken with shiitake	शिताके के साथ पका चिकन
+fd1338	beef brisket with tomato	टमाटर वाला बीफ़ ब्रिस्केट
+fd1339	braised lamb	सोया सॉस में पका मेमना
+fd1340	duck braised in beer	बियर में पकी बत्तख़
+fd1341	pork stewed with glass noodles	ग्लास नूडल्स वाला पोर्क स्टू
+fd1342	chicken braised with chestnuts	चेस्टनट के साथ पका चिकन
+fd1343	braised pig's trotters in soy sauce	सोया सॉस में पके सूअर के पाये
+fd1344	duck blood and tripe in chilli broth	माओशुएवांग (तीखे शोरबे में ख़ून का टोफ़ू और ओझड़ी)
+fd1345	aubergine and salted fish in clay pot	मिट्टी की हाँडी में बैंगन और नमकीन मछली
+fd1346	Buddha jumps over the wall	बुद्धा जंप्स ओवर द वॉल सूप
+fd1347	nikujaga	निकुजागा
+fd1348	gamjatang	गामजातांग
+fd1349	galbi-jjim	गालबी जिम
+fd1350	jjimdak	जिमदाक
+fd1351	bo kho	बो खो
+fd1352	thit kho	थित खो
+fd1353	gudeg	गुदेग
+fd1354	sayur lodeh	सायुर लोदेह
+fd1355	adobo	फ़िलिपीनी अडोबो
+fd1356	kare-kare	कारे-कारे
+fd1357	mala dry pot	माला ड्राई पॉट
+fd1358	Chaoshan beef hotpot	चाओशान बीफ़ हॉट पॉट
+fd1359	tomato hotpot	टमाटर हॉट पॉट
+fd1360	coconut water chicken hotpot	नारियल पानी वाला चिकन हॉट पॉट
+fd1361	chuanchuan hotpot skewers	छुआनछुआन (सीख़ वाला हॉट पॉट)
+fd1362	Guizhou sour soup fish	गुइझोऊ की खट्टे सूप वाली मछली
+fd1363	mookata	मूकाता
+fd1364	curry beef brisket	करी वाला बीफ़ ब्रिस्केट
+fd1365	panang curry	पनांग करी
+fd1366	Thai yellow curry	थाई पीली करी
+fd1367	chicken curry with potatoes	आलू वाली चिकन करी
+fd1368	fish head curry	मछली के सिर की करी
+fd1369	shredded pork in sweet bean sauce	मीठी बीन सॉस में पोर्क के लच्छे
+fd1370	guobaorou	गुओबाओरोउ (कुरकुरा खट्टा-मीठा पोर्क)
+fd1371	moo shu pork	मू शू पोर्क
+fd1372	Hunan stir-fried pork with chillies	हुनान मिर्च वाला भुना पोर्क
+fd1373	crispy fried pork strips	कुरकुरी तली पोर्क की पट्टियाँ
+fd1374	sliced pork with garlic sauce	लहसुन सॉस वाले पोर्क के टुकड़े
+fd1375	sliced beef and tripe in chilli oil	चिली ऑयल में बीफ़ और ओझड़ी के टुकड़े
+fd1376	soy-braised beef shank	सोया सॉस में पका बीफ़ शैंक
+fd1377	lamb stir-fried with scallions	हरे प्याज़ के साथ भुना मेमना
+fd1378	glass noodles with minced pork	पोर्क क़ीमे वाले ग्लास नूडल्स
+fd1379	pork with celery	सेलरी वाला पोर्क
+fd1380	beef in oyster sauce	ऑयस्टर सॉस वाला बीफ़
+fd1381	beef strips with black pepper	काली मिर्च वाली बीफ़ की पट्टियाँ
+fd1382	steamed ribs with black beans	काली बीन्स के साथ भाप में पकी पसलियाँ
+fd1383	cola chicken wings	कोला चिकन विंग्स
+fd1384	soy sauce chicken	सोया सॉस चिकन
+fd1385	Taiwanese popcorn chicken	ताइवानी पॉपकॉर्न चिकन
+fd1386	Taiwanese fried chicken cutlet	ताइवानी फ़्राइड चिकन कटलेट
+fd1387	dim sum chicken feet	काली बीन सॉस वाले मुर्ग़ी के पंजे
+fd1388	Nanjing salted duck	नानजिंग की नमकीन बत्तख़
+fd1389	crispy roast pork belly	कुरकुरी भुनी पोर्क बेली
+fd1390	stir-fried pork liver	तेज़ आँच पर भुनी सूअर की कलेजी
+fd1391	soy-braised pork ribs	सोया सॉस में पकी पोर्क पसलियाँ
+fd1392	Chinese salt-cured pork	चीनी नमक लगा पोर्क
+fd1393	spicy braised duck neck	मसालेदार बत्तख़ की गर्दन
+fd1394	shogayaki	शोगायाकी (अदरक वाला पोर्क)
+fd1395	bulgogi	बुलगोगी
+fd1396	samgyeopsal	सामग्योप्साल
+fd1397	jeyuk bokkeum	जेयुक बोक्कुम
+fd1398	dakgalbi	डाकगालबी
+fd1399	bossam	बोस्साम
+fd1400	yangnyeom chicken	यांगन्योम चिकन
+fd1401	soondae	सुनदे (कोरियाई ब्लड सॉसेज)
+fd1402	cha lua	चा लुआ
+fd1403	pad kra pao	पैड क्रा पाओ
+fd1404	larb	लार्ब
+fd1405	gai yang	गाई यांग (थाई ग्रिल्ड चिकन)
+fd1406	moo ping	मू पिंग (थाई पोर्क सीख़)
+fd1407	ayam goreng	आयम गोरेंग
+fd1408	ayam geprek	आयम गेप्रेक
+fd1409	sisig	सिसिग
+fd1410	longganisa	लोंगानीसा
+fd1411	fish head with chopped chillies	कुटी मिर्च वाला मछली का सिर
+fd1412	squirrel-shaped sweet and sour fish	खट्टी-मीठी गिलहरी मछली
+fd1413	Chongqing grilled fish in chilli sauce	चोंगचिंग तीखी ग्रिल मछली
+fd1414	braised ribbonfish	सोया सॉस में पकी रिबन फ़िश
+fd1415	braised prawns in soy and sugar	सोया सॉस और चीनी में पके झींगे
+fd1416	plain boiled prawns	सादे उबले झींगे
+fd1417	salt and pepper prawns	नमक-मिर्च वाले झींगे
+fd1418	mala crayfish	माला क्रेफ़िश
+fd1419	steamed scallops with garlic and glass noodles	लहसुन और ग्लास नूडल्स वाले स्कैलप
+fd1420	crab with ginger and scallion	अदरक और हरे प्याज़ वाला केकड़ा
+fd1421	clams stir-fried with chilli	मिर्च में भुने क्लैम
+fd1422	oyster omelette	ऑयस्टर ऑमलेट
+fd1423	tinned dace with black beans	काली बीन्स वाली डिब्बाबंद डेस मछली
+fd1424	minced prawn balls for hotpot	हॉट पॉट वाले झींगा क़ीमे के गोले
+fd1425	mackerel simmered in miso	मीसो में पकी मैकेरल
+fd1426	Japanese fried oysters	काकी फ़्राई (तले ऑयस्टर)
+fd1427	ojingeo bokkeum	ओजिंगओ बोक्कुम (तीखा स्क्विड)
+fd1428	ganjang gejang	गानजांग गेजांग
+fd1429	ca kho to	का खो तो
+fd1430	tod mun pla	तोद मन प्ला (थाई फ़िश केक)
+fd1431	crab in yellow curry sauce	पीली करी सॉस में केकड़ा
+fd1432	otak-otak	ओताक-ओताक
+fd1433	chilli crab	चिली क्रैब
+fd1434	cereal prawns	सीरियल झींगा
+fd1435	sambal stingray	सांबल स्टिंगरे
+fd1436	eggs with Chinese chives	चीनी चाइव वाली अंडे की भुर्जी
+fd1437	bitter melon with eggs	करेले वाली अंडे की भुर्जी
+fd1438	shrimp with scrambled eggs	झींगा और अंडे की भुर्जी
+fd1439	steamed egg with minced pork	क़ीमे वाला भाप में पका अंडा
+fd1440	cold tofu with scallions	हरे प्याज़ वाला ठंडा टोफ़ू
+fd1441	cold tofu with century egg	सेंचुरी एग वाला ठंडा टोफ़ू
+fd1442	Hakka stuffed tofu	हक्का भरवाँ टोफ़ू
+fd1443	pressed tofu with green peppers	हरी मिर्च वाला दबाया टोफ़ू
+fd1444	chawanmushi	चवानमुशी
+fd1445	agedashi tofu	आगेदाशी टोफ़ू
+fd1446	khai jiao	खाई जियाओ (थाई ऑमलेट)
+fd1447	tempe goreng	तला हुआ तेम्पे
+fd1448	blistered green peppers	तवे पर सिकी हरी मिर्च
+fd1449	braised aubergine in soy sauce	सोया सॉस में पका बैंगन
+fd1450	grilled aubergine with garlic	लहसुन वाला ग्रिल्ड बैंगन
+fd1451	napa cabbage with vinegar	सिरके वाली चीनी पत्तागोभी
+fd1452	dry pot cauliflower	ड्राई पॉट फूल गोभी
+fd1453	lettuce in oyster sauce	ऑयस्टर सॉस वाला सलाद पत्ता
+fd1454	baby cabbage in broth	शोरबे में छोटी चीनी पत्ता गोभी
+fd1455	sweetcorn with pine nuts	चिलगोज़े वाला स्वीट कॉर्न
+fd1456	Buddha's delight	बुद्धाज़ डिलाइट (मिली-जुली सब्ज़ियाँ)
+fd1457	lotus root salad	कमल ककड़ी का सलाद
+fd1458	lotus root stuffed with sticky rice	चिपचिपे चावल भरी कमल ककड़ी
+fd1459	peanuts in black vinegar	काले सिरके वाली मूँगफली
+fd1460	houttuynia root salad	हाउटुइनिया की जड़ का सलाद
+fd1461	fried lotus root sandwiches	तली भरवाँ कमल ककड़ी
+fd1462	kinpira gobo	किनपिरा गोबो
+fd1463	gado-gado	गाडो-गाडो
+fd1464	rojak	रोजाक
+fd1465	water spinach with shrimp paste	झींगा पेस्ट वाला कलमी साग
+fd1466	yum woon sen	यम वुन सेन
+fd1467	pinakbet	पिनाकबेत
+fd1468	lamb skewers	मेमने की सीख़
+fd1469	Dongbei grilled cold noodles	दोंगबेई ग्रिल्ड कोल्ड नूडल्स
+fd1470	spicy crinkle-cut fried potatoes	तीखे लहरदार तले आलू
+fd1471	grilled gluten skewers	ग्रिल्ड ग्लूटेन सीख़
+fd1472	deep-fried skewers	तली हुई सीख़ें
+fd1473	grilled oysters with garlic	लहसुन वाले ग्रिल्ड ऑयस्टर
+fd1474	curry fish balls	करी फ़िश बॉल
+fd1475	beef offal with daikon	मूली के साथ पके बीफ़ के अंदरूनी अंग
+fd1476	turnip cake	मूली का केक
+fd1477	Taiwanese sausage in sticky rice sausage	स्टिकी राइस में लिपटा ताइवानी सॉसेज
+fd1478	Wuhan doupi	वुहान दोउपी
+fd1479	Beijing offal stew with bread	बीजिंग लूझू (अंदरूनी अंगों और रोटी का स्टू)
+fd1480	kimchi pancake	किमची का चीला
+fd1481	haemul pajeon	हेमुल पाजोन (सी फ़ूड चीला)
+fd1482	hotteok	होत्तोक
+fd1483	gyeran-ppang	ग्येरान पांग (कोरियाई अंडा ब्रेड)
+fd1484	banh xeo	बान सेओ
+fd1485	Singapore fried carrot cake	सिंगापुरी फ़्राइड कैरट केक (मूली का)
+fd1486	pempek	पेम्पेक
+fd1487	turon	तुरोन (तला केला रोल)
+fd1488	balut	बालुत
+fd1489	fried dough twists	माहुआ (चीनी तले आटे की चोटी)
+fd1490	crunchy coated peanuts	कोटेड मूँगफली
+fd1491	spicy konjac strips	तीखी कोंजैक स्ट्रिप
+fd1492	kaki no tane	काकी नो ताने
+fd1493	salted egg fish skin	नमकीन अंडे वाली मछली की खाल
+fd1494	qingtuan	छिंगत्वान (हरे चिपचिपे चावल के गोले)
+fd1495	sachima	साचिमा
+fd1496	Cantonese steamed brown sugar cake	कैंटोनीज़ ब्राउन शुगर स्टीम्ड केक
+fd1497	osmanthus cake	ओस्मैंथस केक
+fd1498	fried ciba with brown sugar	ब्राउन शुगर वाला तला चिपचिपा चावल केक
+fd1499	snow skin mochi with cream	क्रीम भरा स्नो स्किन मोची
+fd1500	pork mooncake	पोर्क मूनकेक
+fd1501	snow skin mooncake	स्नो स्किन मूनकेक
+fd1502	taro pastry	अरबी की पेस्ट्री
+fd1503	daifuku	दाइफ़ुकु
+fd1504	mitarashi dango	मिताराशी दांगो
+fd1505	warabi mochi	वाराबी मोची
+fd1506	melon pan	मेलन पान
+fd1507	imagawayaki	इमागावायाकी
+fd1508	injeolmi	इनजोल्मी
+fd1509	yakgwa	याकग्वा
+fd1510	khanom krok	खानोम क्रोक
+fd1511	martabak manis	मार्ताबाक मानिस
+fd1512	klepon	क्लेपोन
+fd1513	kuih lapis	कुएह लापिस
+fd1514	bibingka	बिबिंगका
+fd1515	ginger milk curd	अदरक वाला जमा दूध
+fd1516	rice balls in sweet fermented rice	मीठे ख़मीरी चावल में चावल के गोले
+fd1517	Sichuan ice jelly	सिचुआन आइस जेली
+fd1518	sweet taro paste	अरबी का मीठा पेस्ट
+fd1519	pear stewed with rock sugar	मिश्री में पकी नाशपाती
+fd1520	zenzai	ज़ेनज़ाई
+fd1521	che	चे (वियतनामी मीठा सूप)
+fd1522	bananas in coconut milk	नारियल दूध में केला
+fd1523	cendol	चेंडोल
+fd1524	bubur cha cha	बुबुर चा चा
+fd1525	halo-halo	हालो-हालो
+fd1526	ube halaya	उबे हलाया
+fd1527	Valencia orange	वैलेंसिया संतरा
+fd1528	Bingtang orange	बिंगतांग संतरा
+fd1529	Cara Cara orange	कारा कारा संतरा
+fd1530	Ehime jelly orange	एहिमे जेली संतरा
+fd1531	ponkan	पोंकन संतरा
+fd1532	Harumi mandarin	हारुमी संतरा
+fd1533	Murcott mandarin	मर्कॉट संतरा
+fd1534	Gonggan mandarin	गोंगगान संतरा
+fd1535	Nanfeng tangerine	नानफ़ेंग संतरा
+fd1536	canned mandarin segments	डिब्बाबंद संतरे की फाँकें
+fd1537	mandarin juice	मैंडरिन संतरे का रस
+fd1538	orange squash	ऑरेंज स्क्वैश
+fd1539	marmalade	मार्मलेड
+fd1540	liquorice tangerine peel	मुलेठी वाले संतरे के छिलके
+fd1541	sweet lime (mosambi)	मौसंबी
+fd1542	Buddha's hand	बुद्धा हैंड (उँगलीदार नींबू)
+fd1543	dried lemon slices	सूखे नींबू के टुकड़े
+fd1544	honey-soaked lemon slices	शहद में डूबे नींबू के टुकड़े
+fd1545	lemon and rock sugar syrup	नींबू और मिश्री का सिरप
+fd1546	calamansi	कालामांसी
+fd1547	shikuwasa	शिकुवासा
+fd1548	dried black lime (loomi)	काला सूखा नींबू (लूमी)
+fd1549	lime cordial	लाइम कॉर्डियल
+fd1550	nimbu pani	नींबू पानी
+fd1551	salted kumquat	नमकीन कुमक्वाट
+fd1552	candied kumquat	चाशनी वाला कुमक्वाट
+fd1553	lime pickle	नींबू का अचार
+fd1554	Shatian pomelo	शातियान चकोतरा
+fd1555	red-fleshed pomelo	लाल गूदे वाला चकोतरा
+fd1556	wendan pomelo	वेनदान चकोतरा
+fd1557	Changshan huyou	चांगशान हुयोउ चकोतरा
+fd1558	kabosu	काबोसु
+fd1559	candied pomelo peel	चकोतरे के छिलके का मुरब्बा
+fd1560	pineberry	पाइनबेरी (सफ़ेद स्ट्रॉबेरी)
+fd1561	Amaou strawberry	अमाओउ स्ट्रॉबेरी
+fd1562	Benihoppe strawberry	बेनिहोप्पे स्ट्रॉबेरी
+fd1563	golden raspberry	सुनहरी रास्पबेरी
+fd1564	whitecurrant	सफ़ेद करंट
+fd1565	strawberry juice	स्ट्रॉबेरी का रस
+fd1566	strawberry syrup	स्ट्रॉबेरी सिरप
+fd1567	raspberry syrup	रास्पबेरी सिरप
+fd1568	redcurrant jelly	रेडकरंट जेली
+fd1569	strawberry tanghulu	स्ट्रॉबेरी तांगहुलु
+fd1570	chocolate-dipped strawberries	चॉकलेट में डूबी स्ट्रॉबेरी
+fd1571	bilberry	बिलबेरी
+fd1572	aronia berry	अरोनिया बेरी
+fd1573	black raspberry	काली रास्पबेरी
+fd1574	white mulberry	सफ़ेद शहतूत
+fd1575	black goji berry	काली गोजी बेरी
+fd1576	blackcurrant jam	ब्लैककरंट जैम
+fd1577	blueberry juice	ब्लूबेरी का रस
+fd1578	mulberry juice	शहतूत का रस
+fd1579	elderberry syrup	एल्डरबेरी सिरप
+fd1580	amla	आँवला
+fd1581	cornelian cherry	कॉर्नेलियन चेरी
+fd1582	guelder rose berry	गेल्डर रोज़ बेरी
+fd1583	acerola	एसेरोला चेरी
+fd1584	pitanga	पितांगा (सूरीनाम चेरी)
+fd1585	phalsa berry	फ़ालसा
+fd1586	oleaster fruit	ओलिएस्टर फल
+fd1587	raisin tree fruit	रेज़िन ट्री का फल
+fd1588	akebia	अकेबिया
+fd1589	sea buckthorn juice	सी बकथॉर्न का रस
+fd1590	roxburgh rose juice	रॉक्सबर्ग गुलाब के फल का रस
+fd1591	yangmei juice	यांगमेई का रस
+fd1592	omija tea	ओमिजा चाय
+fd1593	amla murabba	आँवले का मुरब्बा
+fd1594	Shine Muscat grape	शाइन मस्कट अंगूर
+fd1595	Summer Black grape	समर ब्लैक अंगूर
+fd1596	Red Globe grape	रेड ग्लोब अंगूर
+fd1597	Thompson Seedless grape	थॉम्पसन सीडलेस अंगूर
+fd1598	black finger grape	लंबे काले अंगूर
+fd1599	Concord grape	कॉनकॉर्ड अंगूर
+fd1600	mare's teat grape	लंबे हरे अंगूर
+fd1601	grape jelly	अंगूर की जेली
+fd1602	grape molasses	अंगूर का शीरा
+fd1603	frozen mixed berries	फ़्रोज़न मिली-जुली बेरी
+fd1604	mors	मोर्स (रूसी बेरी पेय)
+fd1605	lingonberry jam	लिंगनबेरी जैम
+fd1606	cloudberry jam	क्लाउडबेरी जैम
+fd1607	rosehip jam	रोज़हिप जैम
+fd1608	rote Grütze	रोटे ग्रुत्से (लाल बेरी की पुडिंग)
+fd1609	kissel	किसेल
+fd1610	varenye	वारेन्ये (साबुत फलों का रूसी मुरब्बा)
+fd1611	açaí bowl	असाई बाउल
+fd1612	Alphonso mango	अल्फ़ांसो आम (हापुस)
+fd1613	Nam Dok Mai mango	नाम दोक माई आम
+fd1614	Tainong mango	ताइनोंग आम
+fd1615	Irwin mango	इरविन आम
+fd1616	Ataulfo mango	अताउल्फ़ो आम
+fd1617	golden pineapple	गोल्डन अनानास
+fd1618	snack pineapple	हाथ से तोड़कर खाने वाला अनानास
+fd1619	Musang King durian	मुसांग किंग ड्यूरियन
+fd1620	Monthong durian	मोनथोंग ड्यूरियन
+fd1621	cempedak	चेम्पेडक
+fd1622	young jackfruit	कच्चा कटहल
+fd1623	jackfruit seeds	कटहल के बीज
+fd1624	santol	सैंटोल
+fd1625	star apple	स्टार एप्पल
+fd1626	ambarella	अंबाड़ा
+fd1627	red dragon fruit	लाल गूदे वाला ड्रैगन फ़्रूट
+fd1628	yellow dragon fruit	पीला ड्रैगन फ़्रूट
+fd1629	tamarillo	टैमारिलो
+fd1630	sweet granadilla	मीठा ग्रेनाडिला
+fd1631	lulo (naranjilla)	लूलो
+fd1632	pepino melon	पेपीनो मेलन
+fd1633	mamey sapote	मामे सपोटे
+fd1634	cherimoya	चेरिमोया
+fd1635	cupuaçu	कुपुआसु
+fd1636	cajá	काजा
+fd1637	bael fruit	बेल
+fd1638	peach palm fruit (pupunha)	पीच पाम का फल
+fd1639	green papaya	कच्चा पपीता
+fd1640	passion fruit juice	पैशन फ़्रूट का रस
+fd1641	guava juice	अमरूद का रस
+fd1642	lychee juice	लीची का रस
+fd1643	soursop juice	सावरसोप का रस
+fd1644	papaya milk	पपीता मिल्क
+fd1645	avocado shake	एवोकाडो शेक
+fd1646	canned lychees	डिब्बाबंद लीची
+fd1647	canned longans	डिब्बाबंद लोंगन
+fd1648	mango purée (aamras)	आमरस
+fd1649	aam panna	आम पन्ना
+fd1650	mango lassi	मैंगो लस्सी
+fd1651	young coconut	डाभ (हरा नारियल)
+fd1652	fresh coconut flesh	ताज़ा नारियल की गिरी
+fd1653	coconut milk powder	नारियल दूध पाउडर
+fd1654	nata de coco	नाटा दे कोको
+fd1655	coconut candy	नारियल की टॉफ़ी
+fd1656	kaya jam	काया जैम
+fd1657	toddy palm fruit	ताड़गोला
+fd1658	attap seeds	अत्ताप के बीज
+fd1659	cocada	कोकाडा (ब्राज़ीली नारियल मिठाई)
+fd1660	lady finger banana	इलायची केला
+fd1661	red banana	लाल केला
+fd1662	apple banana	एप्पल केला
+fd1663	pisang awak banana	पिसांग आवाक केला
+fd1664	plantain chips	कच्चे केले के चिप्स
+fd1665	banana blossom	केले का फूल
+fd1666	yellow watermelon	पीला तरबूज़
+fd1667	Bailan melon	बाईलान ख़रबूज़ा
+fd1668	horn-shaped crisp melon	सींग जैसा कुरकुरा ख़रबूज़ा
+fd1669	Yubari melon	यूबारी ख़रबूज़ा
+fd1670	Charentais melon	शारांते ख़रबूज़ा
+fd1671	Piel de Sapo melon	पिएल दे सापो ख़रबूज़ा
+fd1672	kiwano	कीवानो
+fd1673	melon soda	मेलन सोडा
+fd1674	pickled watermelon	तरबूज़ का अचार
+fd1675	winter melon tea	पेठे की चाय
+fd1676	durian paste sweet	ड्यूरियन पेस्ट की मिठाई
+fd1677	jackfruit chips	कटहल के चिप्स
+fd1678	dried papaya	सूखा पपीता
+fd1679	pineapple jam	अनानास का जैम
+fd1680	mango chutney	आम की मीठी चटनी
+fd1681	mango pickle	आम का अचार
+fd1682	mango leather	आम पापड़
+fd1683	amchur	अमचूर
+fd1684	tamarind paste	इमली का पेस्ट
+fd1685	agua fresca	आगुआ फ़्रेस्का (मेक्सिकन फलों का शरबत)
+fd1686	mango with chilli and salt	नमक-मिर्च वाला आम
+fd1687	rujak	रुजाक (इंडोनेशियाई फलों की चाट)
+fd1688	guaraná soda	गुआराना सोडा
+fd1689	eagle-beak peach	ईगल बीक आड़ू
+fd1690	mirabelle plum	मिराबेल आलूबुख़ारा
+fd1691	greengage	ग्रीनगेज आलूबुख़ारा
+fd1692	damson	डैमसन आलूबुख़ारा
+fd1693	Italian prune plum	इटैलियन प्रून आलूबुख़ारा
+fd1694	Sanhua plum	सानहुआ आलूबुख़ारा
+fd1695	crisp green plum	कुरकुरा हरा आलूबुख़ारा
+fd1696	cherry plum	चेरी प्लम
+fd1697	can erik (sour green plums)	तुर्की खट्टा हरा आलूबुख़ारा
+fd1698	Bing cherry	बिंग चेरी
+fd1699	Rainier cherry	रेनियर चेरी
+fd1700	Indian jujube (ber)	बेर
+fd1701	peach gum	आड़ू का गोंद
+fd1702	Red Delicious apple	रेड डिलीशियस सेब
+fd1703	Golden Delicious apple	गोल्डन डिलीशियस सेब
+fd1704	Cripps Pink apple	क्रिप्स पिंक सेब
+fd1705	Honeycrisp apple	हनीक्रिस्प सेब
+fd1706	Ralls Janet apple	रॉल्स जैनेट सेब
+fd1707	Bramley apple	ब्रैम्ली सेब
+fd1708	Cox's Orange Pippin apple	कॉक्स ऑरेंज पिपिन सेब
+fd1709	Antonovka apple	एंतोनोव्का सेब
+fd1710	Ya pear	या नाशपाती
+fd1711	Huangguan pear	हुआंगगुआन नाशपाती
+fd1712	Nanguo pear	नानगुओ नाशपाती
+fd1713	nashi pear	नाशी (जापानी नाशपाती)
+fd1714	Conference pear	कॉन्फ़्रेंस नाशपाती
+fd1715	Bosc pear	बॉस्क नाशपाती
+fd1716	frozen black pear	जमी हुई काली नाशपाती
+fd1717	frozen persimmon	जमा हुआ जापानी फल
+fd1718	tejocote	तेखोकोते (मेक्सिकन हॉथॉर्न)
+fd1719	apple spritzer (Apfelschorle)	सेब के रस वाला सोडा
+fd1720	hot spiced apple cider	मसालेदार गरम सेब का रस
+fd1721	apple butter	एप्पल बटर
+fd1722	soaked apples	पानी में ख़मीर किए सेब
+fd1723	canned pears	डिब्बाबंद नाशपाती
+fd1725	autumn pear syrup	नाशपाती का गाढ़ा सिरप
+fd1726	quince paste (membrillo)	क्विंस पेस्ट (मेम्ब्रीयो)
+fd1727	canned hawthorn	डिब्बाबंद हॉथॉर्न
+fd1728	hawthorn juice	हॉथॉर्न का रस
+fd1729	sugar-coated hawthorn balls	चीनी चढ़ी हॉथॉर्न की गोलियाँ
+fd1730	peach jam	आड़ू का जैम
+fd1731	cherry jam	चेरी जैम
+fd1732	plum butter (powidl)	आलूबुख़ारे का गाढ़ा मुरब्बा
+fd1733	sour cherry juice	खट्टी चेरी का रस
+fd1734	apricot nectar	ख़ुबानी का रस
+fd1735	prune juice	सूखे आलूबुख़ारे का रस
+fd1736	green plum syrup (maesil)	माएसिल सिरप (हरे आलूबुख़ारे का)
+fd1737	crunchy pickled green plum	कुरकुरे हरे आलूबुख़ारे का अचार
+fd1738	maraschino cherries	मैराशिनो चेरी
+fd1739	canned apricots	डिब्बाबंद ख़ुबानी
+fd1740	kompot	कोम्पोत (फलों का उबला पेय)
+fd1741	green raisin	हरी किशमिश
+fd1742	dried lychee	सूखी लीची
+fd1743	dried peach	सूखा आड़ू
+fd1744	dried kiwi	सूखी कीवी
+fd1745	dried Hami melon	सूखा हामी ख़रबूज़ा
+fd1746	candied cherry tomatoes	चीनी में पगे चेरी टमाटर
+fd1747	candied winter melon	पेठा (मिठाई)
+fd1748	grape leather (pestil)	अंगूर का पापड़
+fd1749	churchkhela	चुर्चखेला
+fd1750	fresh jujube	ताज़ा चीनी बेर
+fd1751	winter jujube	सर्दियों का चीनी बेर
+fd1752	Deglet Nour dates	डेगलेट नूर खजूर
+fd1753	Ajwa dates	अजवा खजूर
+fd1754	fresh Barhi dates	ताज़ा बरही खजूर
+fd1755	crispy dried jujube	कुरकुरा सूखा चीनी बेर
+fd1756	ejiao jujubes	अचियाओ वाला चीनी बेर
+fd1757	walnut-stuffed jujube	अखरोट भरा चीनी बेर
+fd1758	jujube tea	चीनी बेर की चाय
+fd1759	date and walnut candy	चीनी बेर और अखरोट की बर्फ़ी
+fd1760	dried yangmei	सूखा यांगमेई
+fd1761	jiayingzi preserved plum	जियायिंगज़ी (मीठा सूखा आलूबुख़ारा)
+fd1762	tangerine peel plums	संतरे के छिलके वाला सूखा आलूबुख़ारा
+fd1763	sugar-frosted preserved plum	चीनी चढ़ा सूखा आलूबुख़ारा
+fd1764	Chinese white olive	चीनी सफ़ेद जैतून
+fd1765	chamoy	चामोय
+fd1766	fig jam	अंजीर का जैम
+fd1767	mincemeat	मिंसमीट (मेवों की मीठी भरावन)
+fd1768	pâtes de fruits	पात दे फ़्रुई (फलों की फ़्रेंच जेली)
+fd1769	pastila	पास्तिला (सेब की रूसी मिठाई)
+fd1770	qamar al-din drink	क़मरुद्दीन शरबत
+fd1771	Dunhuang dried apricot drink	दुनहुआंग का सूखी ख़ुबानी वाला पेय
+fd1772	dried fruit kompot (uzvar)	उज़्वार (सूखे मेवों का पेय)
+fd1774	orange blossom water	संतरे के फूल का अर्क
+fd1779	rosebud tea	गुलाब की कलियों की चाय
+fd1782	cherry blossom tea	चेरी ब्लॉसम चाय
+fd1786	butterfly pea tea	अपराजिता के फूल की चाय
+fd1787	osmanthus tea	ओस्मैंथस चाय
+fd1792	five-flower tea	पाँच फूलों की चाय
+fd1793	Chinese hickory nut	चीनी हिकरी नट
+fd1794	black walnut	काला अखरोट
+fd1795	fresh walnut	ताज़ा अखरोट
+fd1796	green almonds	कच्चा हरा बादाम
+fd1797	sweet apricot kernels	ख़ुबानी की मीठी गिरी
+fd1798	candlenut	कैंडलनट
+fd1799	olive kernels	जैतून की गिरी
+fd1800	acorn	बलूत का फल
+fd1801	fox nuts	कच्चा मखाना
+fd1802	roasted makhana	भुना मखाना
+fd1803	water caltrop	सिंघाड़ा
+fd1804	carob	कैरब
+fd1805	carob molasses	कैरब का शीरा
+fd1806	tiger nuts	टाइगर नट
+fd1807	salted pistachios	नमकीन पिस्ता
+fd1808	salted almonds	नमकीन बादाम
+fd1809	honey butter almonds	हनी बटर बादाम
+fd1810	sugar-roasted almonds	चीनी में भुने बादाम
+fd1811	candied walnuts	चाशनी चढ़े अखरोट
+fd1812	marrons glacés	मारों ग्लासे (चाशनी में पगा चेस्टनट)
+fd1813	milk-flavoured macadamias	दूध के स्वाद वाला मैकाडामिया
+fd1814	cashew butter	काजू का मक्खन
+fd1815	praline paste	प्रालीन पेस्ट
+fd1816	orgeat	ओर्ज़ा (बादाम का सिरप)
+fd1817	turrón	तुर्रोन (स्पेनिश बादाम की मिठाई)
+fd1818	gianduja	जानदूया चॉकलेट
+fd1819	fried peanuts	तली मूँगफली
+fd1820	five-spice peanuts	पंच मसाला मूँगफली
+fd1821	garlic peanuts	लहसुन वाली मूँगफली
+fd1822	crunchy peanut butter	दानेदार मूँगफली का मक्खन
+fd1823	peanut crisp candy	मूँगफली की परतदार मिठाई
+fd1824	paçoca	पासोका
+fd1825	mazapán de cacahuate	मूँगफली का मासापान
+fd1826	lupin beans	ल्यूपिन बीन्स
+fd1827	roasted watermelon seeds	भुने तरबूज़ के बीज
+fd1828	five-spice sunflower seeds	पंच मसाला सूरजमुखी के बीज
+fd1829	hemp seeds	भाँग के बीज
+fd1830	perilla seeds	पेरिला के बीज
+fd1831	basil seeds	सब्ज़ा (तुलसी के बीज)
+fd1832	honey locust seeds	हनी लोकस्ट के बीज
+fd1833	pumpkin seed oil	कद्दू के बीज का तेल
+fd1834	sunflower halva	सूरजमुखी के बीज का हलवा
+fd1835	kozinaki	सूरजमुखी के बीज की चिक्की
+fd1836	black sesame balls	काले तिल के लड्डू
+fd1837	nut bar	नट बार
+fd1838	dukkah	दुक्का
+fd1839	walnut milk	अखरोट का दूध
+fd1840	peanut milk	मूँगफली का दूध
+fd1841	horchata de chufa	ओरचाता (टाइगर नट का पेय)
+fd1842	short-grain japonica rice	छोटे दाने वाला जापोनिका चावल
+fd1843	long-grain indica rice	लंबे दाने वाला इंडिका चावल
+fd1844	Arborio rice	आर्बोरियो चावल
+fd1845	red rice	लाल चावल
+fd1846	black glutinous rice	काला चिपचिपा चावल
+fd1847	sprouted brown rice	अंकुरित ब्राउन राइस
+fd1848	wild rice	जंगली चावल
+fd1849	flattened rice (poha)	पोहा (चिवड़ा)
+fd1850	sorghum grain	ज्वार
+fd1851	glutinous millet	चिपचिपा चेना
+fd1852	finger millet	रागी
+fd1853	pearl millet	बाजरा
+fd1854	highland barley	तिब्बती जौ
+fd1855	steel-cut oats	स्टील-कट ओट्स
+fd1856	wheat berries	साबुत गेहूँ
+fd1857	freekeh	फ़्रीके
+fd1858	wheat germ	गेहूँ का अंकुर (व्हीट जर्म)
+fd1859	wheat bran	गेहूँ का चोकर
+fd1860	cracked corn	दरदरा मक्का
+fd1861	hominy	होमिनी
+fd1862	bread flour	ब्रेड वाला मैदा
+fd1863	cake flour	केक वाला मैदा
+fd1864	whole wheat flour	गेहूँ का आटा
+fd1865	self-raising flour	सेल्फ़-रेज़िंग मैदा
+fd1866	rye flour	राई अनाज का आटा
+fd1867	buckwheat flour	कुट्टू का आटा
+fd1868	oat flour	जई का आटा
+fd1869	naked oat flour	नंगी जई का आटा
+fd1870	rice flour	चावल का आटा
+fd1871	glutinous rice flour	चिपचिपे चावल का आटा
+fd1872	masa harina	मासा आरिना (टॉर्टिया का आटा)
+fd1873	cornstarch	कॉर्नफ़्लोर
+fd1874	potato starch	आलू का स्टार्च
+fd1875	sweet potato starch	शकरकंद का स्टार्च
+fd1876	tapioca starch	टैपिओका स्टार्च
+fd1877	wheat starch	गेहूँ का स्टार्च
+fd1878	mung bean starch	मूँग का स्टार्च
+fd1879	kudzu starch	कुद्ज़ू स्टार्च
+fd1880	lotus root starch	कमल ककड़ी का स्टार्च
+fd1881	water chestnut starch	कसेरू का स्टार्च
+fd1882	sago pearls	साबूदाना
+fd1883	toasted rice powder	भुने चावल का चूरा
+fd1884	pancake mix	पैनकेक मिक्स
+fd1885	tempura flour	टेम्पुरा का आटा
+fd1886	toasted flour gruel	भुने आटे का घोल
+fd1887	misugaru	मिसुगारु (भुने अनाज का कोरियाई पाउडर)
+fd1888	instant cereal drink	इंस्टेंट अनाज का पेय
+fd1889	bran flakes	ब्रैन फ़्लेक्स
+fd1890	wheat biscuit cereal	गेहूँ बिस्किट सीरियल
+fd1891	shredded wheat	श्रेडेड व्हीट
+fd1892	frosted corn flakes	चीनी चढ़े कॉर्नफ़्लेक्स
+fd1893	crisped rice cereal	राइस क्रिस्पीज़
+fd1894	honey oat rings	हनी ओट रिंग्स
+fd1895	chocolate cereal	चॉकलेट सीरियल
+fd1896	cinnamon squares cereal	दालचीनी वाला सीरियल
+fd1897	multigrain bread	मल्टीग्रेन ब्रेड
+fd1898	pumpernickel	पम्परनिकल
+fd1899	Borodinsky bread	बोरोदिन्स्की ब्रेड
+fd1900	Irish soda bread	आयरिश सोडा ब्रेड
+fd1901	hamburger bun	बर्गर बन
+fd1902	hot dog bun	हॉट डॉग बन
+fd1903	kaiser roll	कैसर रोल
+fd1904	rye crispbread	राई की कुरकुरी ब्रेड
+fd1905	pão francês	पाओ फ़्रांसेस (ब्राज़ीली ब्रेड रोल)
+fd1906	bolillo	बोलीयो (मेक्सिकन ब्रेड)
+fd1907	concha	कोंचा (मेक्सिकन मीठी ब्रेड)
+fd1908	challah	हल्ला ब्रेड
+fd1909	matzo	मात्ज़ो
+fd1910	taralli	ताराल्ली
+fd1911	salt butter roll	नमकीन बटर रोल
+fd1912	cream cheese garlic bread	क्रीम चीज़ गार्लिक ब्रेड
+fd1913	coconut bun	नारियल बन
+fd1914	panko	पैंको
+fd1915	fried dough strands	तले हुए आटे के लच्छे
+fd1916	fried dough cake	तली हुई आटे की टिकिया
+fd1917	griddled cornmeal cake	तवे पर सिकी मक्के की टिकिया
+fd1918	baiji flatbread bun	बाईजी रोटी
+fd1919	layered flatbread	परतदार चीनी रोटी
+fd1920	thin spring pancakes	पतली स्प्रिंग रोटी
+fd1921	sticky rice roll with youtiao	यूटियाओ भरा स्टिकी राइस रोल
+fd1922	paratha	पराठा
+fd1923	aloo paratha	आलू पराठा
+fd1924	makki roti	मक्की की रोटी
+fd1925	idli	इडली
+fd1926	uttapam	उत्तपम
+fd1927	appam	अप्पम
+fd1928	dhokla	ढोकला
+fd1929	papadum	पापड़
+fd1930	flour tortilla	मैदे की टॉर्टिया
+fd1931	tostada	तोस्तादा
+fd1932	taco shell	टाको शेल
+fd1933	arepa	अरेपा
+fd1934	pupusa	पुपुसा
+fd1935	gordita	गोर्दिता
+fd1936	sopaipilla	सोपाइपिया
+fd1937	piadina	प्यादीना
+fd1938	tarte flambée	तार्त फ़्लाँबे
+fd1939	galette bretonne	ब्रेतों गालेत (कुट्टू का क्रेप)
+fd1940	blini	ब्लिनी
+fd1941	oladyi	ओलाद्यी (रूसी मोटे पैनकेक)
+fd1942	lahmacun	लहमाजुन
+fd1943	gözleme	गोज़लेमे
+fd1944	bazlama	बज़लामा
+fd1945	poğaça	पोआचा
+fd1946	aish baladi	ऐश बलदी
+fd1947	manakish	मनाक़ीश
+fd1948	saj bread	साज रोटी
+fd1949	khobz	खोब्ज़
+fd1950	msemen	म्सेमेन
+fd1951	pajeon	पाजोन (हरे प्याज़ का कोरियाई चीला)
+fd1952	bindaetteok	बिंदेत्तोक (कोरियाई मूँग चीला)
+fd1953	martabak	मार्ताबाक
+fd1954	brown sugar steamed triangles	ब्राउन शुगर वाले तिकोने बन
+fd1955	dumpling wrappers	डंपलिंग की पपड़ी
+fd1956	wonton wrappers	वॉन्टन की पपड़ी
+fd1957	spring roll wrappers	स्प्रिंग रोल शीट
+fd1958	rice paper wrappers	राइस पेपर
+fd1959	Maultaschen	माउलताशेन
+fd1960	potato dumplings (Knödel)	आलू के डंपलिंग (क्नोडेल)
+fd1961	Schupfnudeln	शूप्फ़नूडेल्न
+fd1962	taro cake	अरबी का केक
+fd1963	kirimochi	किरीमोची
+fd1964	ketupat	केतुपात
+fd1965	lontong	लोनतोंग
+fd1966	rice with vermicelli	सेवइयों वाला चावल
+fd1967	koshari	कोशरी
+fd1968	khichdi	खिचड़ी
+fd1969	dried wheat noodles	सूखे गेहूँ के नूडल्स
+fd1970	hand-rolled noodles	हाथ से बेले नूडल्स
+fd1971	yi mein	यी मीन
+fd1972	thin salted wheat vermicelli	गेहूँ की महीन नमकीन सेवइयाँ
+fd1974	cat's ear noodles	कैट्स ईयर नूडल्स
+fd1975	buckwheat pressed noodles	कुट्टू के दबाकर बने नूडल्स
+fd1976	steamed oat noodle rolls	भाप में पके जई के नूडल रोल
+fd1977	sweet potato noodles	शकरकंद के नूडल्स
+fd1978	mung bean sheet jelly	मूँग स्टार्च की चादर
+fd1979	rice pin noodles	राइस पिन नूडल्स
+fd1980	jjolmyeon	जोलम्योन
+fd1981	sujebi	सुजेबी
+fd1982	wholemeal pasta	आटा पास्ता
+fd1983	angel hair pasta	एंजल हेयर पास्ता
+fd1984	linguine	लिंग्विने
+fd1985	tagliatelle	ताल्यातेल्ले
+fd1986	fettuccine	फ़ेत्तुचीने
+fd1987	bucatini	बुकातीनी
+fd1988	farfalle	फ़ारफ़ाल्ले (तितली पास्ता)
+fd1989	conchiglie	कोंकिल्ये (शंख पास्ता)
+fd1990	orecchiette	ओरेकिएत्ते
+fd1991	orzo	ओर्ज़ो
+fd1992	rigatoni	रिगातोनी
+fd1993	cannelloni	कैनेलोनी
+fd1994	fideos	फ़िदेओस
+fd1995	alphabet pasta	अक्षर वाला पास्ता
+fd1996	pearl couscous	मोती कुसकुस
+fd1997	grits	ग्रिट्स
+fd1998	pearl barley porridge	पर्ल जौ का दलिया
+fd1999	upma	उपमा
+fd2000	atole	अतोले
+fd2001	demerara sugar	डेमेरारा चीनी
+fd2002	panela	पानेला
+fd2003	jaggery	गुड़
+fd2004	vanilla sugar	वनीला चीनी
+fd2005	corn syrup	कॉर्न सिरप
+fd2006	high-fructose corn syrup	हाई-फ़्रुक्टोज़ कॉर्न सिरप
+fd2007	rice syrup	चावल का सिरप
+fd2008	sugar beet syrup	चुकंदर का शीरा
+fd2009	erythritol	एरिथ्रिटॉल
+fd2010	xylitol	ज़ाइलिटॉल
+fd2011	stevia sweetener	स्टीविया
+fd2012	sugar sprinkles	रंगीन शुगर स्प्रिंकल्स
+fd2013	cookie dough	कुकी का आटा
+fd2014	pizza dough	पिज़्ज़ा का आटा
+fd2015	custard powder	कस्टर्ड पाउडर
+fd2016	cream of tartar	क्रीम ऑफ़ टार्टर
+fd2017	almond extract	बादाम का एसेंस
+fd2018	fresh yeast	ताज़ा यीस्ट
+fd2019	gram flour	बेसन
+fd2020	urad beans	उड़द
+fd2021	soybean oil	सोयाबीन तेल
+fd2022	almond flour	बादाम का आटा
+fd2023	corn oil	मक्के का तेल
+fd2024	rice bran oil	राइस ब्रान तेल
+fd2025	safflower oil	कुसुम का तेल
+fd2026	camellia oil	कमेलिया तेल
+fd2027	linseed oil	अलसी का तेल
+fd2028	perilla oil	पेरिला का तेल
+fd2029	tahini sauce	ताहिनी सॉस
+fd2030	furikake	फ़ुरिकाके
+fd2031	coconut cream	नारियल की क्रीम
+fd2032	coconut chutney	नारियल की चटनी
+fd2033	Chinkiang vinegar	चिनच्यांग सिरका
+fd2034	Japanese black vinegar	जापानी काला सिरका
+fd2035	sushi vinegar	सुशी सिरका
+fd2036	white wine vinegar	सफ़ेद वाइन का सिरका
+fd2037	sherry vinegar	शेरी सिरका
+fd2038	malt vinegar	माल्ट सिरका
+fd2039	chopped salted chillies	कुटी मिर्च का नमकीन अचार
+fd2040	pickled jalapeños	हालापेन्यो मिर्च का अचार
+fd2041	sweet pickle relish	मीठी खीरा रेलिश
+fd2042	piccalilli	पिकालिली
+fd2043	tamari	तमारी
+fd2044	seasoned soy sauce for steamed fish	मछली पर डालने वाला सोया सॉस
+fd2045	kecap manis	केचाप मानिस (मीठा सोया सॉस)
+fd2046	thick soy paste	गाढ़ा सोया पेस्ट
+fd2047	Korean soup soy sauce	सूप वाला कोरियाई सोया सॉस
+fd2048	mentsuyu	मेंत्सुयु
+fd2049	red miso	लाल मीसो
+fd2050	white miso	सफ़ेद मीसो
+fd2051	ssamjang	स्सामजांग
+fd2052	cheonggukjang	चोंगगुकजांग
+fd2053	chu hou paste	चू हो पेस्ट
+fd2054	red fermented bean curd	लाल ख़मीरी टोफ़ू
+fd2055	Thai fermented soybean paste	थाई ख़मीरी सोयाबीन पेस्ट
+fd2056	rice koji	चावल का कोजी
+fd2057	shio koji	शियो कोजी
+fd2058	red yeast rice	लाल ख़मीर वाला चावल
+fd2059	sake lees	साके की तलछट
+fd2060	okonomiyaki sauce	ओकोनोमियाकी सॉस
+fd2061	tonkatsu sauce	टोंकात्सू सॉस
+fd2062	yakiniku sauce	याकिनिकु सॉस
+fd2063	seitan	सेतान
+fd2064	Japanese soy dressing	जापानी सोया ड्रेसिंग
+fd2065	passata	पासाता (छना टमाटर)
+fd2066	canned chopped tomatoes	डिब्बाबंद कटे टमाटर
+fd2067	pizza sauce	पिज़्ज़ा सॉस
+fd2068	pico de gallo	पीको दे गायो
+fd2069	salsa verde	साल्सा वर्दे
+fd2070	sofrito	सोफ्रितो
+fd2071	Turkish pepper paste	तुर्की लाल मिर्च का पेस्ट
+fd2072	cocktail sauce	कॉकटेल सॉस
+fd2073	brown sauce	ब्राउन सॉस
+fd2074	chimichurri	चिमिचुर्री
+fd2075	green chutney	हरी चटनी
+fd2076	ginger scallion sauce	अदरक और हरे प्याज़ का सॉस
+fd2077	Italian seasoning	इटैलियन सीज़निंग
+fd2078	Frankfurt green sauce	फ़्रैंकफ़र्ट का ग्रीन सॉस
+fd2079	rémoulade	रेमूलाड सॉस
+fd2080	chive flower paste	चीनी चाइव के फूलों की चटनी
+fd2081	dried fenugreek leaves	कसूरी मेथी
+fd2082	Italian dressing	इटैलियन ड्रेसिंग
+fd2083	ranch dressing	रैंच ड्रेसिंग
+fd2084	blue cheese dressing	ब्लू चीज़ ड्रेसिंग
+fd2085	alfredo sauce	अल्फ़्रेडो सॉस
+fd2086	béarnaise sauce	बेआर्नेज़ सॉस
+fd2087	demi-glace	डेमी-ग्लास सॉस
+fd2088	gravy granules	ग्रेवी पाउडर
+fd2089	onion gravy	प्याज़ की ग्रेवी
+fd2090	dashi	दाशी
+fd2091	dried anchovy broth	सूखी एंकोवी का शोरबा
+fd2092	fish stock	मछली का स्टॉक
+fd2093	abalone sauce	एबलोन सॉस
+fd2094	kala namak	काला नमक
+fd2095	vegetarian oyster sauce	शाकाहारी ऑयस्टर सॉस
+fd2096	mushroom seasoning powder	मशरूम का मसाला पाउडर
+fd2097	ajwain	अजवाइन
+fd2098	tsaoko	त्साओको (चीनी काली इलायची)
+fd2099	braising spice bag	चीनी स्टू का मसाला पैकेट
+fd2100	Aleppo pepper flakes	अलेप्पो मिर्च
+fd2101	ancho chilli	आंचो मिर्च
+fd2102	guajillo chilli	ग्वाहीयो मिर्च
+fd2103	Buffalo sauce	बफ़ेलो सॉस
+fd2104	piri-piri sauce	पिरी-पिरी सॉस
+fd2105	garlic chilli sauce	लहसुन-मिर्च का सॉस
+fd2106	nam prik pao	नाम प्रिक पाओ
+fd2107	enchilada sauce	एंचिलाडा सॉस
+fd2108	adjika	अजिका
+fd2109	Sichuan pepper oil	सिचुआन पेपर का तेल
+fd2110	mountain pepper (litsea)	लित्सिया (पहाड़ी मिर्च)
+fd2111	black pepper sauce	काली मिर्च का सॉस
+fd2112	lemon pepper	लेमन पेपर मसाला
+fd2113	wholegrain mustard	साबुत दानों वाला मस्टर्ड
+fd2114	honey mustard	हनी मस्टर्ड
+fd2115	Bavarian sweet mustard	बवेरियन मीठा मस्टर्ड
+fd2116	karashi mustard	काराशी मस्टर्ड
+fd2117	mustard powder	राई का पाउडर
+fd2118	yellow curry paste	पीली करी पेस्ट
+fd2119	panang curry paste	पनांग करी पेस्ट
+fd2120	chaat masala	चाट मसाला
+fd2121	sambar powder	सांभर मसाला
+fd2122	tandoori masala	तंदूरी मसाला
+fd2123	panch phoron	पंच फोरन
+fd2124	taco seasoning	टाको मसाला
+fd2125	Cajun seasoning	केजन मसाला
+fd2126	barbecue skewer spice	बारबेक्यू सीख़ का मसाला
+fd2127	annatto	अनाटो (सिंदूरी के बीज)
+fd2128	garlic salt	लहसुन वाला नमक
+fd2129	toum	तूम (लहसुन का लेबनानी सॉस)
+fd2130	tamarind chutney	इमली की चटनी
+fd2131	tkemali sauce	त्केमाली सॉस
+fd2132	Japanese mayonnaise	जापानी मेयोनीज़
+fd2133	sirloin steak	सरलॉइन स्टेक
+fd2134	T-bone steak	टी-बोन स्टेक
+fd2135	tomahawk steak	टोमाहॉक स्टेक
+fd2136	rump steak	रम्प स्टेक
+fd2137	flank steak	फ़्लैंक स्टेक
+fd2138	skirt steak	स्कर्ट स्टेक
+fd2139	picanha	पिकान्या
+fd2140	beef chuck	बीफ़ चक
+fd2141	beef short ribs	बीफ़ शॉर्ट रिब्स
+fd2142	oxtail	ऑक्सटेल
+fd2143	beef cheek	बीफ़ गाल
+fd2144	minced beef	बीफ़ क़ीमा
+fd2145	wagyu	वाग्यू बीफ़
+fd2146	buffalo meat	भैंस का मांस
+fd2147	yak meat	याक का मांस
+fd2148	horse meat	घोड़े का मांस
+fd2149	donkey meat	गधे का मांस
+fd2150	kangaroo meat	कंगारू का मांस
+fd2151	mutton	बड़ी भेड़ का मांस
+fd2152	goat meat	बकरे का मांस
+fd2153	lamb shoulder	मेमने का कंधा
+fd2154	lamb spine	मेमने की रीढ़
+fd2155	thin-sliced lamb rolls	मेमने के मांस के पतले रोल
+fd2156	pork spare ribs	पोर्क की पसलियाँ
+fd2157	pork shoulder	पोर्क का कंधा
+fd2158	pork hock	पोर्क हॉक
+fd2159	fresh pork leg	पोर्क की ताज़ी रान
+fd2160	pork tenderloin	पोर्क टेंडरलॉइन
+fd2161	pork jowl	सूअर के जबड़े का मांस
+fd2162	minced pork	पोर्क क़ीमा
+fd2163	black pig pork	काले सूअर का मांस
+fd2164	pork back fat	सूअर की पीठ की चर्बी
+fd2165	cooked ham	पका हुआ हैम
+fd2166	jamón serrano	हामोन सेरानो
+fd2167	presunto	प्रेज़ुंतो
+fd2168	Xuanwei ham	शुआनवेई हैम
+fd2169	gammon	गैमन
+fd2170	honey-glazed ham	हनी ग्लेज़्ड हैम
+fd2171	turkey ham	टर्की हैम
+fd2172	back bacon	बैक बेकन
+fd2173	turkey bacon	टर्की बेकन
+fd2174	lardons	बेकन के टुकड़े
+fd2175	pancetta	पैंचेटा
+fd2176	guanciale	ग्वांचाले
+fd2177	salo	सालो
+fd2178	coppa	कोप्पा
+fd2179	bresaola	ब्रेज़ाओला
+fd2180	pastirma	पास्तिरमा
+fd2181	carne seca	कार्ने सेका (नमकीन सूखा बीफ़)
+fd2182	dendeng	देंदेंग (मीठी बीफ़ जर्की)
+fd2183	beef floss	बीफ़ फ़्लॉस
+fd2184	bratwurst	ब्राटवुर्स्ट
+fd2185	Weisswurst	वाइसवुर्स्ट
+fd2186	Mettwurst	मेटवुर्स्ट
+fd2187	bologna sausage	बोलोन्या सॉसेज
+fd2188	salsiccia	साल्सिच्चा
+fd2189	pepperoni	पेपरोनी
+fd2190	saucisson sec	सोसिसों सेक
+fd2191	merguez	मेर्गेज़
+fd2192	andouillette	आंदुइएट
+fd2193	boudin blanc	बूदाँ ब्लाँ
+fd2194	salchichón	साल्चीचोन
+fd2195	Mexican chorizo	मेक्सिकन चोरीज़ो
+fd2196	chorizo criollo	चोरीज़ो क्रियोयो
+fd2197	linguiça	लिंग्विसा
+fd2198	doktorskaya sausage	डॉक्टर सॉसेज (रूसी)
+fd2199	servelat	सेरवेलात
+fd2200	kabanos	काबानोस
+fd2201	kielbasa	किएलबासा
+fd2202	sucuk	सुजुक
+fd2203	makanek	मकानेक
+fd2204	British banger	ब्रिटिश बैंगर सॉसेज
+fd2205	breakfast sausage	ब्रेकफ़ास्ट सॉसेज
+fd2206	andouille	आंदूई सॉसेज
+fd2207	Harbin red sausage	हार्बिन लाल सॉसेज
+fd2208	Chinese ham sausage	चीनी हैम सॉसेज
+fd2209	starch sausage	स्टार्च सॉसेज
+fd2210	cocktail sausages	कॉकटेल सॉसेज
+fd2211	Taiwanese sausage	ताइवानी सॉसेज
+fd2212	Sichuan mala sausage	सिचुआन माला सॉसेज
+fd2213	Cantonese liver sausage	कैंटोनीज़ कलेजी सॉसेज
+fd2214	sai ua	साई ऊआ
+fd2215	naem	नैम
+fd2216	sai krok Isan	साई क्रोक ईसान
+fd2217	mu yo	मू यो
+fd2218	chicken sausage	चिकन सॉसेज
+fd2219	kazy horse sausage	क़ाज़ी (घोड़े के मांस का सॉसेज)
+fd2220	chicken drumstick	चिकन ड्रमस्टिक
+fd2221	chicken drumettes	चिकन ड्रमेट्स
+fd2222	minced chicken	चिकन क़ीमा
+fd2223	free-range chicken	देसी मुर्ग़ी
+fd2224	yellow-feathered chicken	पीले पंखों वाली मुर्ग़ी
+fd2225	silkie chicken	सिल्की मुर्ग़ी (काली)
+fd2226	stewing hen	बूढ़ी मुर्ग़ी
+fd2227	poussin	पूसैं (छोटा चूज़ा)
+fd2228	guinea fowl	गिनी फ़ाउल
+fd2229	squab	कबूतर का चूज़ा
+fd2230	quail	बटेर
+fd2231	duck leg	बत्तख़ की रान
+fd2232	turkey leg	टर्की की रान
+fd2233	duck egg	बत्तख़ का अंडा
+fd2234	goose egg	हंस का अंडा
+fd2235	pigeon egg	कबूतर का अंडा
+fd2236	free-range egg	देसी अंडा
+fd2237	Korean roasted eggs	कोरियाई भुने अंडे
+fd2238	pickled eggs	सिरके वाले अंडे
+fd2239	carton liquid egg	डिब्बाबंद तरल अंडा
+fd2240	Nanjing pressed duck	नानजिंग की दबाई हुई नमकीन बत्तख़
+fd2241	soy-cured duck	सोया सॉस में पकी बत्तख़
+fd2242	air-cured duck	हवा में सुखाई बत्तख़
+fd2243	ready-to-eat chicken breast	रेडी-टू-ईट चिकन ब्रेस्ट
+fd2244	canned chicken	डिब्बाबंद चिकन
+fd2245	pig's heart	सूअर का दिल
+fd2246	pork stomach	सूअर की ओझड़ी
+fd2247	pig's brain	सूअर का भेजा
+fd2248	pork tongue	सूअर की जीभ
+fd2249	pork skin	सूअर की खाल
+fd2250	pig's tail	सूअर की पूँछ
+fd2251	pig's head meat	सूअर के सिर का मांस
+fd2252	pork leg bone	सूअर की टाँग की हड्डी
+fd2253	pork tendons	सूअर के टेंडन
+fd2254	caul fat	सूअर की जालीदार चर्बी
+fd2255	beef liver	बीफ़ की कलेजी
+fd2256	calf's liver	बछड़े की कलेजी
+fd2257	beef heart	बीफ़ का दिल
+fd2258	honeycomb tripe	जालीदार ओझड़ी
+fd2259	beef aorta	बीफ़ की महाधमनी
+fd2260	beef small intestine	बीफ़ की छोटी आँत
+fd2261	cow foot	गाय के पाये
+fd2262	sweetbreads	स्वीटब्रेड (बछड़े की थाइमस ग्रंथि)
+fd2263	lamb's liver	मेमने की कलेजी
+fd2264	lamb kidneys	मेमने के गुर्दे
+fd2265	lamb tripe	मेमने की ओझड़ी
+fd2266	lamb brains	मेमने का भेजा
+fd2267	lamb trotters	मटन पाये
+fd2268	lamb blood curd	मेमने के ख़ून का टोफ़ू
+fd2269	duck blood curd	बत्तख़ के ख़ून का टोफ़ू
+fd2270	duck gizzards	बत्तख़ की पथरी
+fd2271	duck intestines	बत्तख़ की आँतें
+fd2272	duck tongues	बत्तख़ की जीभ
+fd2273	duck feet	बत्तख़ के पंजे
+fd2274	duck head	बत्तख़ का सिर
+fd2275	duck liver	बत्तख़ की कलेजी
+fd2276	chicken neck	मुर्ग़ी की गर्दन
+fd2277	chicken intestines	मुर्ग़ी की आँतें
+fd2278	chicken tail	मुर्ग़ी की पूँछ
+fd2279	chicken giblets	मुर्ग़ी के अंदरूनी अंग
+fd2280	goose fat	हंस की चर्बी
+fd2281	beef suet	गाय की ठोस चर्बी
+fd2282	lard scraps	सूअर की चर्बी के कुरकुरे टुकड़े
+fd2283	corned beef	कॉर्न्ड बीफ़
+fd2284	tinned corned beef	डिब्बाबंद कॉर्न्ड बीफ़
+fd2285	tushonka	तुशोंका (डिब्बाबंद पका मांस)
+fd2286	tinned braised pork	डिब्बाबंद सोया सॉस वाला पोर्क
+fd2287	rillettes	रियेत
+fd2288	pâté de campagne	देहाती पाटे
+fd2289	head cheese	हेड चीज़ (सूअर के सिर की जेली)
+fd2290	liverwurst	लिवरवुर्स्ट
+fd2291	Leberkäse	लेबरकेज़े
+fd2292	haggis	हैगिस
+fd2293	pork pie	पोर्क पाई
+fd2294	kavurma	कावुर्मा
+fd2295	khlea	खली (चर्बी में रखा सूखा मांस)
+fd2296	kokoreç	कोकोरेच
+fd2297	lamb intestines	मेमने की आँतें
+fd2298	buzhenina	बुझेनीना (रूसी बेक्ड पोर्क)
+fd2299	kholodets	खोलोदेत्स (रूसी मांस की जेली)
+fd2301	pig's blood rice cake	सूअर के ख़ून वाला राइस केक
+fd2302	Zhenjiang jellied pork	झेनजियांग पोर्क जेली
+fd2303	beef balls	बीफ़ बॉल
+fd2304	chicken meatballs	चिकन के कोफ़्ते
+fd2305	burger patty	बर्गर पैटी
+fd2306	chashu	चाशू
+fd2307	cold cuts	कोल्ड कट्स
+fd2308	basashi	बासाशी (कच्चा घोड़े का मांस)
+fd2309	cow skin crackers	गाय की खाल के पापड़
+fd2310	cow skin	गाय की खाल
+fd2311	pastrami	पास्त्रामी
+fd2312	Texas smoked brisket	टेक्सस स्मोक्ड ब्रिस्केट
+fd2313	smoked chicken	स्मोक्ड चिकन
+fd2314	smoked turkey	स्मोक्ड टर्की
+fd2315	smoked ham	स्मोक्ड हैम
+fd2316	Black Forest ham	ब्लैक फ़ॉरेस्ट हैम
+fd2317	speck	स्पेक
+fd2318	Kassler	कासलर
+fd2319	smoked ham hock	स्मोक्ड हैम हॉक
+fd2320	smoked ribs	स्मोक्ड पसलियाँ
+fd2321	cured pork ribs	नमक लगी सूखी पोर्क पसलियाँ
+fd2322	smoked eggs	स्मोक्ड अंडे
+fd2323	semi-skimmed milk	टोंड दूध
+fd2324	raw milk	कच्चा दूध
+fd2325	lactose-free milk	लैक्टोज़-फ़्री दूध
+fd2326	buffalo milk	भैंस का दूध
+fd2327	sheep's milk	भेड़ का दूध
+fd2328	yak milk	याक का दूध
+fd2329	baked milk	बेक किया हुआ दूध
+fd2330	skimmed milk powder	स्किम्ड मिल्क पाउडर
+fd2331	pressed milk tablets	मिल्क टैबलेट
+fd2332	double cream	डबल क्रीम
+fd2333	single cream	सिंगल क्रीम
+fd2334	crème fraîche	क्रेम फ़्रेश
+fd2335	crema mexicana	मेक्सिकन क्रेमा
+fd2336	smetana	स्मेताना
+fd2337	aerosol whipped cream	स्प्रे वाली व्हिप्ड क्रीम
+fd2338	salted butter	नमकीन मक्खन
+fd2339	cultured butter	कल्चर्ड मक्खन
+fd2340	garlic butter	लहसुन वाला मक्खन
+fd2341	malai	मलाई
+fd2342	khoya	खोया (मावा)
+fd2343	buffalo mozzarella	भैंस के दूध का मोज़रेला
+fd2344	provolone	प्रोवोलोने
+fd2345	fontina	फ़ोंतीना
+fd2346	Asiago	आज़ियागो
+fd2347	Comté	कोंते
+fd2348	Reblochon	रब्लोशों
+fd2349	raclette cheese	राक्लेट चीज़
+fd2350	Mimolette	मिमोलेट
+fd2351	fromage blanc	फ़्रोमाज ब्लाँ
+fd2352	petit-suisse	पेति स्विस
+fd2353	garlic and herb cheese	लहसुन और जड़ी-बूटी वाला चीज़
+fd2354	Stilton	स्टिल्टन
+fd2355	Red Leicester	रेड लेस्टर
+fd2356	Wensleydale	वेंस्लीडेल
+fd2357	Monterey Jack	मोंटेरे जैक
+fd2358	pepper jack	पेपर जैक
+fd2359	cheese curds	चीज़ कर्ड्स
+fd2360	cheese spread	चीज़ स्प्रेड
+fd2361	Limburger	लिम्बर्गर
+fd2362	Butterkäse	बटरकेज़े
+fd2363	Edam	एडम चीज़
+fd2364	Maasdam	मासडैम
+fd2365	brunost	ब्रूनोस्ट (नॉर्वे का भूरा चीज़)
+fd2366	queso fresco	केसो फ़्रेस्को
+fd2367	cotija	कोतिखा
+fd2368	Oaxaca cheese	ओआहाका चीज़
+fd2369	panela cheese	पानेला चीज़
+fd2370	Minas cheese	मिनास चीज़
+fd2371	queijo coalho	केइजो कोआल्यो
+fd2372	requeijão	रेकेइजाओं
+fd2373	beyaz peynir	बेयाज़ पेयनिर (तुर्की सफ़ेद चीज़)
+fd2374	kaşar	काशर
+fd2375	tulum cheese	तुलुम चीज़
+fd2376	lor	लोर (तुर्की रिकोटा)
+fd2377	Akkawi	अक्कावी
+fd2378	Nabulsi	नाबुलसी
+fd2379	Domiati	दोमियाती
+fd2380	Rumi cheese	रूमी चीज़
+fd2381	tvorog	त्वोरोग
+fd2382	Adyghe cheese	अदिगेई चीज़
+fd2383	sulguni	सुलुगुनी
+fd2384	bryndza	ब्रिंद्ज़ा
+fd2385	rushan	रुशान (युन्नान का सूखा चीज़)
+fd2386	rubing	रुबिंग (युन्नान का पनीर)
+fd2387	chhena	छेना
+fd2388	set yoghurt	जमा हुआ दही
+fd2389	vanilla yoghurt	वनीला दही
+fd2390	honey yoghurt	शहद वाला दही
+fd2391	yoghurt with granola	ग्रैनोला वाला दही
+fd2392	mishti doi	मिष्टी दोई
+fd2393	ryazhenka	रियाझेंका
+fd2394	laban	लबन
+fd2395	chaas	मसाला छाछ
+fd2396	Beijing milk curd	बीजिंग का दूध कस्टर्ड
+fd2397	fried milk custard	तला हुआ दूध कस्टर्ड
+fd2398	glazed curd bar	चॉकलेट चढ़ी त्वोरोग बार
+fd2399	shrikhand	श्रीखंड
+fd2400	rabri	रबड़ी
+fd2401	peda	पेड़ा
+fd2402	pea milk	मटर का दूध
+fd2403	hazelnut milk	हेज़लनट का दूध
+fd2404	black soya milk	काली सोयाबीन का दूध
+fd2405	plant-based whipping cream	प्लांट-बेस्ड व्हिपिंग क्रीम
+fd2406	vegan cheese	वीगन चीज़
+fd2407	soya yoghurt	सोया दही
+fd2408	coconut yoghurt	नारियल का दही
+fd2409	onsen egg	ओनसेन अंडा
+fd2410	tiger-skin eggs	तले छिलकेदार उबले अंडे
+fd2411	egg dumplings	अंडे की पपड़ी वाले डंपलिंग
+fd2412	egg tofu	एग टोफ़ू
+fd2413	gyeran-jjim	ग्येरान जिम (कोरियाई भाप अंडा)
+fd2414	ramen egg	रामेन अंडा
+fd2415	devilled eggs	डेविल्ड एग्स
+fd2416	egg salad	अंडे का सलाद
+fd2417	frittata	फ़्रिताता
+fd2418	menemen	मेनेमेन
+fd2419	huevos rancheros	वेवोस रांचेरोस
+fd2420	egg bhurji	अंडा भुर्जी
+fd2421	son-in-law eggs	सन-इन-लॉ एग्स (इमली सॉस में तले अंडे)
+fd2422	telur balado	तेलुर बालादो
+fd2423	egg foo young	एग फ़ू यंग
+fd2424	plant-based burger patty	प्लांट-बेस्ड बर्गर पैटी
+fd2425	vegetarian sausage	शाकाहारी सॉसेज
+fd2426	vegetarian ham	शाकाहारी हैम
+fd2427	mock duck	शाकाहारी बत्तख़
+fd2428	plant-based nuggets	प्लांट-बेस्ड नगेट्स
+fd2429	vegetarian floss	शाकाहारी फ़्लॉस
+fd2430	textured soya protein	सोया चंक्स
+fd2431	fried gluten puffs	तले हुए ग्लूटेन के गोले
+fd2432	pulled jackfruit	पुल्ड कटहल
+fd2433	aburaage	आबुरागे
+fd2434	smoked tofu	स्मोक्ड टोफ़ू
+fd2435	oncom	ओनचोम
+fd2436	lemon rice	लेमन राइस
+fd2437	curd rice	दही चावल
+fd2438	poha	पोहा
+fd2439	mujaddara	मुजद्दरा
+fd2440	maqluba	मक़लूबा
+fd2441	kabsa	कब्सा
+fd2442	mandi	मंदी
+fd2443	mansaf	मंसफ़
+fd2444	tahdig	तहदीग
+fd2445	sabzi polo	सब्ज़ी पोलो
+fd2446	chickpea pilaf	काबुली चने का पुलाव
+fd2447	thieboudienne	थिएबूडिएन
+fd2448	beshbarmak	बेशबरमाक
+fd2449	macarona bechamel	मिस्री बेशामेल मैकरोनी
+fd2450	navy-style macaroni	नेवी स्टाइल मैकरोनी
+fd2451	chebureki	चेबुरेकी
+fd2452	belyashi	बेल्याशी
+fd2453	cherry varenyky	चेरी वारेनिकी
+fd2454	kibbeh	किब्बेह
+fd2455	spinach fatayer	पालक फ़तायर
+fd2456	pastilla	पास्तिया (मोरक्कन परतदार पाई)
+fd2457	kachori	कचौड़ी
+fd2458	bhatura	भटूरा
+fd2459	garlic naan	गार्लिक नान
+fd2460	masala dosa	मसाला डोसा
+fd2461	besan chilla	बेसन का चीला
+fd2462	kati roll	काठी रोल
+fd2463	sfiha	स्फ़ीहा
+fd2464	dürüm	दुरुम
+fd2465	balık ekmek	बालिक एकमेक (तुर्की फ़िश सैंडविच)
+fd2466	Ossetian pie	ओसेतियन पाई
+fd2467	cheese blintzes	चीज़ ब्लिंट्ज़
+fd2468	banitsa	बानित्सा
+fd2469	lángos	लांगोश
+fd2470	zapiekanka	ज़ापिएकांका
+fd2471	bublik	बुबलिक
+fd2472	injera	इंजेरा
+fd2473	Ugandan rolex	युगांडा रोलेक्स (अंडा रोल)
+fd2474	bunny chow	बनी चाओ
+fd2475	haleem	हलीम
+fd2476	pumpkin millet porridge	कद्दू और कंगनी का मीठा दलिया
+fd2477	ugali	उगाली
+fd2478	fufu	फ़ुफ़ु
+fd2479	pounded yam	कुटा हुआ रतालू
+fd2480	garri	गारी
+fd2481	attiéké	अत्तिएके
+fd2482	rasam	रसम
+fd2483	thukpa	थुकपा
+fd2484	molokhia	मुलूख़िया
+fd2485	tarhana soup	तरहाना सूप
+fd2486	ezogelin soup	एज़ोगेलिन सूप
+fd2487	ash reshteh	आश रेश्ते
+fd2488	khash	खाश
+fd2489	kharcho	खारचो
+fd2490	shurpa	शूरपा
+fd2491	solyanka	सोल्यांका
+fd2492	ukha	उखा (रूसी मछली सूप)
+fd2493	rassolnik	रासोलनिक
+fd2494	okroshka	अक्रोश्का
+fd2495	cold beetroot soup	ठंडा चुकंदर सूप
+fd2496	sorrel soup	चूका साग का सूप
+fd2497	sauerkraut soup	साउरक्राउट सूप
+fd2498	żurek	ज़ुरेक
+fd2499	meatball soup	कोफ़्ते का सूप
+fd2500	tarator	तारातोर
+fd2501	milk noodle soup	दूध वाला नूडल सूप
+fd2502	egusi soup	एगुसी सूप
+fd2503	pepper soup	पश्चिमी अफ़्रीकी पेपर सूप
+fd2504	palm nut soup	पाम फल का सूप
+fd2505	ful medames	फ़ूल मुदम्मस
+fd2506	fatteh	फ़त्तेह
+fd2507	couscous with lamb and vegetables	मेमने और सब्ज़ियों वाला कुसकुस
+fd2508	kefta tagine	कोफ़्ता ताजीन
+fd2509	ghormeh sabzi	क़ोरमे सब्ज़ी
+fd2510	fesenjan	फ़ेसेंजान
+fd2511	abgoosht	आबगोश्त
+fd2512	kuru fasulye	कुरु फ़सुल्ये
+fd2513	chakhokhbili	चाखोखबिली
+fd2514	lobio	लोबियो
+fd2515	beef stroganoff	बीफ़ स्ट्रोगनॉफ़
+fd2516	pot-roasted beef with potatoes	आलू के साथ हाँडी में पका बीफ़
+fd2517	bigos	बिगोस
+fd2518	chicken paprikash	चिकन पैप्रिकाश
+fd2519	stuffed cabbage rolls	भरवाँ पत्ता गोभी रोल
+fd2520	doro wat	डोरो वात
+fd2521	shiro wat	शिरो वात
+fd2522	misir wat	मिसिर वात
+fd2523	chicken yassa	चिकन यासा
+fd2524	efo riro	एफ़ो रीरो
+fd2525	red red	रेड रेड (पाम ऑयल में पका लोबिया)
+fd2526	chakalaka	चकलाका
+fd2527	rogan josh	रोग़न जोश
+fd2528	vindaloo	विंदालू
+fd2529	dal makhani	दाल मखनी
+fd2530	rajma	राजमा करी
+fd2531	sambar	सांभर
+fd2532	kadhi	कढ़ी
+fd2533	keema	क़ीमा करी
+fd2534	nihari	निहारी
+fd2535	egg curry	अंडा करी
+fd2536	prawn curry	झींगा करी
+fd2537	matar paneer	मटर पनीर
+fd2538	paneer butter masala	पनीर बटर मसाला
+fd2539	chicken karahi	कड़ाही चिकन
+fd2540	seekh kebab	सीख़ कबाब (क़ीमे वाला)
+fd2541	chicken tikka	चिकन टिक्का
+fd2542	chilli chicken	चिली चिकन
+fd2543	shish tawook	शीश ताऊक
+fd2544	joojeh kabab	जूजे कबाब
+fd2545	kabab koobideh	कूबीदे कबाब
+fd2546	Adana kebab	अदाना कबाब
+fd2547	İskender kebab	इस्केंदर कबाब
+fd2548	köfte	तुर्की कोफ़्ता
+fd2549	karnıyarık	कार्नियारिक
+fd2550	moussaka	मुसाका
+fd2551	musakhan	मुसख़्ख़न
+fd2552	kotlety	कोतलेती (रूसी कटलेट)
+fd2553	ćevapi	चेवापी
+fd2554	suya	सूया
+fd2555	piri-piri chicken	पिरी-पिरी चिकन
+fd2556	nyama choma	न्यामा चोमा
+fd2557	boerewors	बूरेवोर्स
+fd2558	midye dolma	मिदिये दोल्मा (चावल भरे मसल)
+fd2559	vobla	वोब्ला (सूखी रोच मछली)
+fd2560	smoked sprats in oil	तेल में रखी स्मोक्ड स्प्रैट
+fd2561	dressed herring salad	शुबा (चुकंदर और हेरिंग का सलाद)
+fd2562	stuffed eggs	रूसी भरवाँ अंडे
+fd2563	baingan bharta	बैंगन का भरता
+fd2564	bhindi masala	भिंडी मसाला
+fd2565	jeera aloo	जीरा आलू
+fd2566	gobi manchurian	गोभी मंचूरियन
+fd2567	fattoush	फ़त्तूश
+fd2568	batata harra	बताता हर्रा
+fd2569	green beans in olive oil	जैतून के तेल में पकी हरी बीन्स
+fd2570	imam bayıldı	इमाम बायिल्दी
+fd2571	shepherd's salad	चोबान सलाद (तुर्की)
+fd2572	çiğ köfte	चिय कोफ़्ता
+fd2573	zaalouk	ज़ालूक
+fd2574	vinegret	विनेग्रेट सलाद (रूसी चुकंदर सलाद)
+fd2575	mimosa salad	मिमोसा सलाद
+fd2576	crab stick salad	क्रैब स्टिक सलाद
+fd2577	Korean-style carrot salad	कोरियाई गाजर सलाद
+fd2578	Shopska salad	शोप्स्का सलाद
+fd2579	eggplant caviar	बैंगन कैवियार
+fd2580	squash caviar	तोरी कैवियार
+fd2581	sukuma wiki	सुकुमा विकी
+fd2582	pakora	पकौड़ा
+fd2583	aloo tikki	आलू टिक्की
+fd2584	vada pav	वड़ा पाव
+fd2585	pav bhaji	पाव भाजी
+fd2586	chole bhature	छोले भटूरे
+fd2587	medu vada	मेदु वड़ा
+fd2588	dahi vada	दही वड़ा
+fd2589	papdi chaat	पापड़ी चाट
+fd2590	paneer tikka	पनीर टिक्का
+fd2591	kottu roti	कोट्टू रोटी
+fd2592	hawawshi	हवावशी
+fd2593	kumpir	कुम्पीर
+fd2594	baursak	बौरसाक
+fd2595	syrniki	सिर्निकी
+fd2596	akara	अकारा
+fd2597	moin moin	मोइन मोइन
+fd2598	fried sweet plantain	तला पका प्लांटेन
+fd2599	puff-puff	पफ़-पफ़
+fd2600	mandazi	मंदाज़ी
+fd2601	sev	सेव
+fd2602	murukku	मुरुक्कू
+fd2603	chivda	चिवड़ा नमकीन
+fd2604	paan	पान
+fd2605	sushki	सुश्की
+fd2606	rye croutons	राई ब्रेड के क्रूटॉन
+fd2607	chin chin	चिन चिन
+fd2608	maamoul	मामूल
+fd2609	ghraybeh	ग़ुरैबा
+fd2610	basbousa	बसबूसा
+fd2611	qatayef	क़तायफ़
+fd2612	chebakia	शेबाकिया
+fd2613	jalebi	जलेबी
+fd2614	lokma	लोकमा
+fd2615	chak-chak	चक-चक
+fd2616	angel wings	एंजल विंग्स (तली कुरकुरी पेस्ट्री)
+fd2617	bird's milk cake	बर्ड्स मिल्क केक
+fd2618	kartoshka cake	कार्तोश्का केक
+fd2619	pryanik	प्र्यानिक
+fd2620	vatrushka	वात्रुश्का
+fd2621	tvorog zapekanka	त्वोरोग ज़ापेकांका
+fd2622	sharlotka	शार्लोत्का
+fd2623	oreshki	ओरेश्की
+fd2624	kulich	कुलिच
+fd2625	pączki	पोंचकी
+fd2626	poppy seed roll	खसखस रोल
+fd2627	babka	बाबका
+fd2628	chimney cake	चिमनी केक
+fd2629	milk tart	मिल्क टार्ट
+fd2630	kulfi	कुल्फ़ी
+fd2631	ras malai	रसमलाई
+fd2632	gajar ka halwa	गाजर का हलवा
+fd2633	sooji halwa	सूजी का हलवा
+fd2634	muhallebi	मुहल्लबी
+fd2635	sütlaç	सुतलाच (तुर्की बेक्ड खीर)
+fd2636	ashure	आशूरे
+fd2637	dondurma	दोन्दुरमा (तुर्की आइसक्रीम)
+fd2638	umm ali	उम्म अली
+fd2639	paskha	पास्खा
+fd2640	barfi	बर्फ़ी
+fd2641	kaju katli	काजू कतली
+fd2642	besan laddu	बेसन का लड्डू
+fd2643	soan papdi	सोन पापड़ी
+fd2644	pişmaniye	पिश्मानिये
+fd2646	zefir	ज़ेफ़िर
+fd2647	krówki	क्रूफ़की (पोलिश दूध की टॉफ़ी)
+fd2648	sirene	सिरेने (बुल्गारियाई सफ़ेद चीज़)
+fd2649	kashkaval	काशकावाल
+fd2650	chechil	चेचिल
+fd2652	falooda	फ़ालूदा
+fd2653	turmeric milk	हल्दी वाला दूध
+fd2654	sahlab	सहलब
+fd2655	noon chai	नून चाय
+fd2656	Turkish tea	तुर्की चाय
+fd2657	Arabic coffee	अरबी कॉफ़ी
+fd2658	South Indian filter coffee	दक्षिण भारतीय फ़िल्टर कॉफ़ी
+fd2661	lemon mint juice	पुदीने वाला नींबू पानी
+fd2662	West African ginger drink	पश्चिमी अफ़्रीकी अदरक का शरबत
+fd2663	sbiten	स्बितेन (शहद-मसाले का गरम पेय)
+fd2664	fireweed tea	फ़ायरवीड की चाय
+fd2665	birch sap	बर्च के पेड़ का रस
+fd2666	tarragon soda	टैरागन सोडा
+fd2667	boza	बोज़ा
+fd2668	slivovitz	स्लिवोवित्स (आलूबुख़ारे की ब्रांडी)
+fd2669	şalgam	शलगम का खट्टा रस (तुर्की)
+fd2670	pink pickled turnips	गुलाबी शलगम का अचार
+fd2671	pickled tomatoes	टमाटर का अचार
+fd2673	muhammara	मुहम्मरा
+fd2674	zhug	ज़ूग
+fd2675	baobab fruit	बाओबाब फल
+fd2676	berbere	बरबेरे मसाला
+fd2677	chana dal	चना दाल
+fd2678	pigeon peas	अरहर
+fd2679	egusi seeds	एगुसी के बीज
+fd2681	teff	टेफ़
+fd2682	vermicelli noodles	पतली सेवइयाँ
+fd2683	drumstick pods	सहजन की फली
+fd2684	bottle gourd	लौकी
+fd2685	jute leaves	जूट के पत्ते
+fd2686	grass carp	ग्रास कार्प
+fd2687	crucian carp	क्रूशियन कार्प
+fd2688	bighead carp	बिगहेड कार्प
+fd2689	mandarin fish	मैंडरिन मछली
+fd2690	Wuchang bream	वूचांग ब्रीम
+fd2691	snakehead fish	सौल मछली
+fd2692	ricefield eel	धान के खेत की ईल
+fd2693	pomfret	पापलेट (पॉम्फ़्रेट)
+fd2694	grouper	ग्रूपर (हमूर)
+fd2695	turbot	टर्बट मछली
+fd2696	halibut	हैलिबट
+fd2697	plaice	प्लेस मछली
+fd2698	tongue sole	टंग सोल मछली
+fd2699	Spanish mackerel	सुरमई
+fd2700	horse mackerel	हॉर्स मैकेरल
+fd2701	yellowtail	येलोटेल (हमाची)
+fd2702	skipjack tuna	स्किपजैक टूना
+fd2703	red snapper	रेड स्नैपर
+fd2704	grey mullet	मुलेट मछली
+fd2705	swordfish	स्वॉर्डफ़िश
+fd2706	monkfish	मंकफ़िश
+fd2707	haddock	हैडॉक
+fd2708	Alaska pollock	अलास्का पोलक
+fd2709	hake	हेक मछली
+fd2710	black cod	ब्लैक कॉड
+fd2711	capelin (shishamo)	शिशामो (कैपेलिन)
+fd2712	milkfish	मिल्कफ़िश
+fd2713	pangasius	बासा मछली
+fd2714	barramundi	बारामुंडी (भेटकी)
+fd2715	rohu	रोहू
+fd2716	hilsa	हिलसा
+fd2717	sturgeon	स्टर्जन
+fd2718	zander	ज़ैंडर
+fd2719	freshwater perch	मीठे पानी की पर्च
+fd2720	smelt	स्मेल्ट मछली
+fd2721	icefish	आइसफ़िश
+fd2722	gilt-head bream	गिल्ट-हेड ब्रीम
+fd2723	bluefish	ब्लूफ़िश
+fd2724	Atlantic bonito	अटलांटिक बोनीटो
+fd2725	stingray	स्टिंगरे
+fd2726	smoked eel	स्मोक्ड ईल
+fd2727	smoked mackerel	स्मोक्ड मैकेरल
+fd2728	smoked trout	स्मोक्ड ट्राउट
+fd2729	smoked sprats	स्मोक्ड स्प्रैट
+fd2730	gravlax	ग्रावलैक्स
+fd2731	sardines in tomato sauce	टमाटर सॉस में सार्डीन
+fd2732	tinned mackerel	डिब्बाबंद मैकेरल
+fd2733	tinned salmon	डिब्बाबंद सैमन
+fd2735	tinned cod liver	डिब्बाबंद कॉड की कलेजी
+fd2737	salted cod roe (tarako)	ताराको (नमकीन कॉड के अंडे)
+fd2738	bottarga	बोतार्गा
+fd2739	matjes herring	मात्येस हेरिंग
+fd2740	salted herring	नमकीन हेरिंग
+fd2742	stockfish	स्टॉकफ़िश (सूखी कॉड)
+fd2743	dried pollock (hwangtae)	ह्वांगतै (सूखी पोलक)
+fd2744	dried anchovies	सूखी एंकोवी
+fd2745	conger eel	कॉन्गर ईल
+fd2746	mud carp	मड कार्प
+fd2747	sprat	स्प्रैट
+fd2748	anchovies in vinegar (boquerones)	बोकेरोनेस (सिरके वाली एंकोवी)
+fd2749	pla ra	प्ला रा (थाई ख़मीरी मछली)
+fd2750	anchovy paste	एंकोवी पेस्ट
+fd2751	chikuwa	चिकुवा
+fd2752	kamaboko	कामाबोको
+fd2753	fish sausage	मछली का सॉसेज
+fd2754	Fuzhou stuffed fish balls	फ़ुझोऊ भरवाँ फ़िश बॉल
+fd2755	crispy fried fish skin	कुरकुरी तली मछली की खाल
+fd2756	fish crackers (kerupuk ikan)	मछली के पापड़ (केरुपुक)
+fd2757	tiger prawn	टाइगर झींगा
+fd2758	sweet shrimp (amaebi)	मीठा झींगा (अमाएबी)
+fd2759	northern prawn	उत्तरी समुद्र का झींगा
+fd2760	small river shrimp	नदी का छोटा झींगा
+fd2761	giant river prawn	बड़ा नदी झींगा
+fd2762	brown shrimp	भूरा झींगा
+fd2763	langoustine	लैंगूस्टीन
+fd2764	swimming crab	तैराक केकड़ा
+fd2765	mud crab	मड क्रैब
+fd2766	brown crab	भूरा केकड़ा
+fd2767	snow crab	स्नो क्रैब
+fd2768	soft-shell crab	सॉफ़्ट-शेल क्रैब
+fd2769	blood cockles	ब्लड कॉकल
+fd2770	freshwater clams	मीठे पानी के क्लैम
+fd2771	pen shell scallop	पेन शेल स्कैलप
+fd2772	surf clam	सर्फ़ क्लैम
+fd2773	whelk	वेल्क (समुद्री घोंघा)
+fd2774	babylon snail	बेबीलोन घोंघा
+fd2775	baby octopus	छोटा ऑक्टोपस
+fd2776	baby squid	छोटा स्क्विड
+fd2777	tiny dried shrimp	बहुत छोटा सूखा झींगा
+fd2778	dried cuttlefish	सूखी कटलफ़िश
+fd2779	salted fermented shrimp (saeujeot)	सेउजोत (नमकीन ख़मीरी झींगा)
+fd2780	prawn balls	झींगा बॉल
+fd2781	cuttlefish balls	कटलफ़िश बॉल
+fd2783	sweet and sour fish	खट्टी-मीठी मछली
+fd2784	West Lake fish in vinegar sauce	वेस्ट लेक सिरके वाली मछली
+fd2785	fish fillets in tomato broth	टमाटर शोरबे वाली मछली
+fd2787	steamed hairy crab	भाप में पका रोएँदार केकड़ा
+fd2788	drunken crab	शराब में डूबा केकड़ा
+fd2789	stir-fried squid	तेज़ आँच पर भुना स्क्विड
+fd2790	steamed egg with clams	क्लैम वाला अंडे का कस्टर्ड
+fd2791	yusheng raw fish salad	यूशेंग (कच्ची मछली का सलाद)
+fd2792	salt-grilled fish (shioyaki)	शिओयाकी (नमक लगी ग्रिल मछली)
+fd2793	teriyaki yellowtail	तेरियाकी येलोटेल
+fd2794	fish simmered in sweet soy (nitsuke)	नित्सुके (मीठे सोया सॉस में पकी मछली)
+fd2795	breaded fried horse mackerel (aji fry)	आजी फ़्राई (तली हॉर्स मैकेरल)
+fd2797	spicy stir-fried octopus (nakji bokkeum)	नाकजी बोक्कुम (तीखा ऑक्टोपस)
+fd2798	spicy braised ribbonfish (galchi jorim)	गालची जोरिम (तीखी रिबन फ़िश)
+fd2799	grilled mackerel	ग्रिल की हुई मैकेरल
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	म्योलची बोक्कुम (भुनी सूखी एंकोवी)
+fd2801	stir-fried fish cake (eomuk bokkeum)	ओमुक बोक्कुम (भुना फ़िश केक)
+fd2803	pulpo a la gallega	पुल्पो आ ला गायेगा
+fd2804	fried small fish (pescaíto frito)	तली हुई छोटी मछलियाँ
+fd2805	fish escabeche	एस्काबेचे मछली
+fd2806	aguachile	आगुआचिले
+fd2807	Mexican shrimp cocktail	मेक्सिकन झींगा कॉकटेल
+fd2808	grilled sardines	ग्रिल की हुई सार्डीन
+fd2809	moules marinières	मूल मारिनिएर (वाइन में पके मसल)
+fd2810	moules-frites	मूल फ़्रीत (मसल और फ़्राइज़)
+fd2811	sole meunière	सोल म्यूनिएर
+fd2812	brandade	ब्रांदाद
+fd2813	fritto misto di mare	फ़्रित्तो मिस्तो (तला सी फ़ूड)
+fd2814	masala fish fry	मसाला फ़िश फ़्राई
+fd2815	fish tikka	फ़िश टिक्का
+fd2816	masgouf	मसगूफ़
+fd2817	ikan bakar	इकान बकार
+fd2818	pepes ikan	पेपेस इकान
+fd2819	pecel lele	पेचेल लेले
+fd2820	sambal prawns	सांबल झींगा
+fd2821	Thai steamed fish with lime	नींबू वाली थाई भाप मछली
+fd2823	yum talay	यम तले (थाई सी फ़ूड सलाद)
+fd2824	bacalhau à Brás	बाकाल्याउ आ ब्रास
+fd2825	bacalhau com natas	बाकाल्याउ कोम नातास
+fd2827	fish in aspic (zalivnaya ryba)	मछली की जेली
+fd2828	fish cutlets (kotlety)	मछली के कटलेट
+fd2829	herring in cream sauce	क्रीम सॉस में हेरिंग
+fd2831	fried mussels (midye tava)	तले हुए मसल
+fd2832	fried anchovies (hamsi tava)	तली हुई एंकोवी
+fd2833	grilled octopus	ग्रिल किया ऑक्टोपस
+fd2834	salt-baked fish	नमक में बेक की मछली
+fd2835	shrimp casserole (karides güveç)	तुर्की झींगा कैसरोल
+fd2836	fish pie	फ़िश पाई
+fd2837	potato fishcakes	आलू वाले फ़िश केक
+fd2838	prawn cocktail	प्रॉन कॉकटेल
+fd2839	crab cakes	क्रैब केक
+fd2840	tuna salad	टूना सलाद
+fd2841	seafood boil	सी फ़ूड बॉइल
+fd2842	spicy fish stew (maeuntang)	मेउनतांग (तीखा कोरियाई मछली सूप)
+fd2843	dried pollock soup (bugeoguk)	बुगोगुक (सूखी पोलक का सूप)
+fd2844	fish cake soup (eomuk tang)	फ़िश केक सूप
+fd2845	miso soup with clams	क्लैम वाला मीसो सूप
+fd2846	moqueca	मोकेका
+fd2847	caldeirada	काल्देइराडा
+fd2848	fish tagine with chermoula	मछली का ताजीन
+fd2849	seafood hotpot	सी फ़ूड हॉट पॉट
+fd2850	Bengali mustard fish curry	बंगाली सरसों वाली मछली
+fd2851	asam pedas fish	आसम पेदास मछली
+fd2852	maki rolls	माकी रोल
+fd2853	chirashi sushi	चिराशी सुशी
+fd2854	California roll	कैलिफ़ोर्निया रोल
+fd2855	tempura rice bowl (tendon)	टेनडोन
+fd2856	tuna mayonnaise rice ball	टूना मेयो ओनिगिरी
+fd2857	raw fish bibimbap (hoedeopbap)	होएदेओपबाप
+fd2858	poke bowl	पोके बाउल
+fd2859	prawn fried rice	झींगा फ़्राइड राइस
+fd2860	fried rice with salted fish and chicken	नमकीन मछली और चिकन फ़्राइड राइस
+fd2861	black rice with squid ink (arroz negro)	अर्रोज़ नेग्रो (स्क्विड की स्याही वाला चावल)
+fd2862	seafood risotto	सी फ़ूड रिसोट्टो
+fd2863	arroz de marisco	अर्रोज़ दे मारिस्को (पुर्तगाली सी फ़ूड चावल)
+fd2864	sayadieh	सय्यादिया
+fd2865	prawn biryani	झींगा बिरयानी
+fd2866	jambalaya	जंबालाया
+fd2867	prawn wonton noodles	झींगा वॉन्टन नूडल्स
+fd2868	fish ball noodles	फ़िश बॉल नूडल्स
+fd2869	clam glass noodles	क्लैम वाले ग्लास नूडल्स
+fd2871	clam knife-cut noodles (bajirak kalguksu)	बाजिराक कालगुक्सु (क्लैम वाले नूडल्स)
+fd2872	spaghetti with clams (vongole)	स्पेगेटी वोंगोले (क्लैम वाली)
+fd2873	seafood spaghetti	सी फ़ूड स्पेगेटी
+fd2874	tuna pasta bake	बेक्ड टूना पास्ता
+fd2875	fideuà	फ़िदेउआ
+fd2876	Spanish mackerel dumplings	सुरमई के डंपलिंग
+fd2877	crab roe soup dumplings	केकड़े के अंडे वाले सूप डंपलिंग
+fd2878	tuna sandwich	टूना सैंडविच
+fd2879	bagel with smoked salmon	स्मोक्ड सैमन बेगल
+fd2880	lobster roll	लॉब्स्टर रोल
+fd2881	herring sandwich (Fischbrötchen)	हेरिंग सैंडविच
+fd2882	fish tacos	फ़िश टाको
+fd2883	tuna empanada	टूना एम्पानाडा
+fd2884	rasstegai	रास्तेगाई (रूसी मछली पाई)
+fd2885	blini with caviar	कैवियार वाली ब्लिनी
+fd2886	prawn toast	झींगा टोस्ट
+fd2888	griddled squid skewers	तवे पर भुनी स्क्विड सीख़
+fd2889	acarajé	अकारजे
+fd2890	fish burger	फ़िश बर्गर
+fd2891	garlic scapes	लहसुन के डंठल
+fd2892	blanched garlic shoots	पीले लहसुन के पत्ते
+fd2893	Chinese chive flowers	चीनी चाइव के फूल
+fd2894	rakkyo bulbs	राक्क्यो प्याज़
+fd2895	wild Chinese garlic	चीनी जंगली लहसुन
+fd2896	Mongolian chives	मंगोलियाई चाइव
+fd2897	single-clove garlic	एक कली का लहसुन
+fd2898	black garlic	काला लहसुन
+fd2899	sweet onion	मीठा प्याज़
+fd2900	ramps	रैंप (अमेरिकी जंगली लहसुन)
+fd2901	calçots	कालसोत (कातालान हरा प्याज़)
+fd2902	Shanghai bok choy	शंघाई बोक चोय
+fd2903	baby pak choi greens	छोटे पाक चोय के पत्ते
+fd2904	tatsoi	तात्सोई
+fd2905	purple choy sum	बैंगनी चोय सम
+fd2906	broccoli rabe	ब्रोकली राब
+fd2907	baby mustard buds	बेबी सरसों की कलियाँ
+fd2908	fresh mustard stem	सरसों का ताज़ा मोटा तना
+fd2909	root mustard	सरसों की गाँठदार जड़
+fd2910	heading mustard	गाँठदार सरसों का साग
+fd2911	pointed cabbage	नुकीली पत्ता गोभी
+fd2912	savoy cabbage	सेवॉय पत्ता गोभी
+fd2913	spring greens	स्प्रिंग ग्रीन्स (खुली पत्ता गोभी)
+fd2914	collard greens	कोलार्ड साग
+fd2915	cavolo nero	काली केल (कावोलो नेरो)
+fd2916	purple sprouting broccoli	बैंगनी अंकुरित ब्रोकली
+fd2917	loose-curd cauliflower	खुले फूल वाली फूल गोभी
+fd2918	mizuna	मिज़ुना
+fd2919	komatsuna	कोमात्सुना
+fd2920	radish greens	मूली के पत्ते
+fd2921	green radish	हरी मूली
+fd2922	watermelon radish	तरबूज़ी मूली
+fd2923	chonggak radish	चोंगगाक मूली
+fd2924	swede	स्वीड (रुटाबागा)
+fd2925	radish sprouts	मूली के अंकुर
+fd2926	broccoli sprouts	ब्रोकली के अंकुर
+fd2927	wild rocket	जंगली रॉकेट के पत्ते
+fd2928	frozen broccoli	फ़्रोज़न ब्रोकली
+fd2929	eddoes	छोटी अरबी
+fd2930	betel-nut taro	लीपू अरबी
+fd2931	ube	उबे (बैंगनी रतालू)
+fd2932	honey sweet potato	शहद जैसी मीठी शकरकंद
+fd2933	white-fleshed sweet potato	सफ़ेद शकरकंद
+fd2934	waxy potato	मोमी आलू
+fd2935	purple potato	बैंगनी आलू
+fd2936	chuño	चुन्यो (सुखाया-जमाया आलू)
+fd2937	instant mashed potato	इंस्टेंट मैश्ड आलू
+fd2938	frozen chips	फ़्रोज़न फ़्रेंच फ़्राइज़
+fd2939	baby carrots	बेबी गाजर
+fd2940	purple carrot	काली गाजर
+fd2941	arrowroot	अरारोट कंद
+fd2942	kudzu root	कुद्ज़ू की जड़
+fd2943	yacon	याकोन
+fd2944	arracacha	अराकाचा
+fd2945	oca	ओका
+fd2946	salsify	साल्सिफ़ाई
+fd2947	parsley root	पार्सले की जड़
+fd2948	lotus rootlets	कमल की कोमल जड़
+fd2949	Chinese artichoke	चाइनीज़ आर्टिचोक
+fd2950	bellflower root	बेलफ़्लावर की जड़
+fd2951	yam bulbils	रतालू की छोटी गाँठें
+fd2952	dried Chinese yam slices	सूखे चीनी रतालू के टुकड़े
+fd2953	dried shredded daikon	सूखी मूली के लच्छे
+fd2954	winter bamboo shoots	सर्दियों की बाँस की कोंपलें
+fd2955	spring bamboo shoots	वसंत की बाँस की कोंपलें
+fd2956	dried bamboo shoots	सूखी बाँस की कोंपलें
+fd2957	tinned bamboo shoots	डिब्बाबंद बाँस की कोंपलें
+fd2958	menma	मेन्मा
+fd2959	beefsteak tomato	बीफ़स्टेक टमाटर
+fd2960	plum tomato	प्लम टमाटर
+fd2961	heirloom tomato	एयरलूम टमाटर
+fd2962	tinned tomatoes	डिब्बाबंद टमाटर
+fd2963	tomatillo	टोमाटिलो
+fd2964	yellow bell pepper	पीली शिमला मिर्च
+fd2965	roasted peppers in a jar	जार वाली भुनी शिमला मिर्च
+fd2966	piquillo peppers	पिकीयो मिर्च
+fd2967	long Chinese aubergine	लंबा बैंगन
+fd2968	round aubergine	गोल बैंगन
+fd2969	Thai eggplant	थाई बैंगन
+fd2970	pea eggplant	मटर बैंगन
+fd2971	jiló	जिलो
+fd2972	dried aubergine shells	सूखे बैंगन के खोल
+fd2973	ridge gourd	धारीदार तोरई
+fd2974	snake gourd	चिचिंडा
+fd2975	ivy gourd	कुंदरू
+fd2976	pointed gourd	परवल
+fd2977	tinda	टिंडा
+fd2978	white bitter melon	सफ़ेद करेला
+fd2979	kanpyo	कानप्यो (सूखी लौकी की पट्टी)
+fd2980	pattypan squash	पैटीपैन स्क्वॉश
+fd2981	spaghetti squash	स्पेगेटी स्क्वॉश
+fd2982	red kuri squash	रेड कुरी कद्दू
+fd2983	tinned pumpkin purée	डिब्बाबंद कद्दू की प्यूरी
+fd2984	English cucumber	इंग्लिश खीरा
+fd2985	northern Chinese field cucumber	उत्तरी चीन का देसी खीरा
+fd2986	old cucumber	पका हुआ खीरा
+fd2987	snake melon	ककड़ी
+fd2988	maxixe	माशीशी (छोटा कँटीला खीरा)
+fd2989	waxy corn	चिपचिपा मक्का
+fd2990	vacuum-packed corn cob	वैक्यूम पैक भुट्टा
+fd2991	frozen sweetcorn	फ़्रोज़न स्वीट कॉर्न
+fd2992	tinned hominy	डिब्बाबंद होमिनी
+fd2993	choclo	चोक्लो
+fd2994	frozen peas	फ़्रोज़न मटर
+fd2995	sugar snap peas	शुगर स्नैप मटर
+fd2996	haricots verts	पतली फ़्रेंच बीन्स
+fd2997	wax beans	पीली बीन्स
+fd2998	romano beans	चपटी बीन्स
+fd2999	northeast Chinese fat beans	उत्तर-पूर्वी चीन की मोटी फली
+fd3000	runner beans	रनर बीन्स
+fd3001	tinned green beans	डिब्बाबंद हरी बीन्स
+fd3002	dried long beans	सूखी बरबटी
+fd3003	hyacinth beans	सेम
+fd3004	winged beans	चौकोर फली
+fd3005	romaine lettuce	रोमेन लेट्यूस
+fd3006	butterhead lettuce	बटरहेड लेट्यूस
+fd3007	little gem lettuce	लिटिल जेम लेट्यूस
+fd3008	lamb's lettuce	लैंब्स लेट्यूस
+fd3009	radicchio	राडिक्यो
+fd3010	Belgian endive	बेल्जियन एंडाइव
+fd3011	escarole	एस्कारोल
+fd3012	celtuce leaves	सेल्टस के पत्ते
+fd3013	dried celtuce stems	सूखे सेल्टस के डंठल
+fd3014	ice plant	आइस प्लांट
+fd3015	baby spinach	बेबी पालक
+fd3016	frozen spinach	फ़्रोज़न पालक
+fd3017	beet greens	चुकंदर के पत्ते
+fd3018	red amaranth	लाल चौलाई
+fd3019	Okinawan spinach	ओकिनावा पालक
+fd3020	katuk	कटुक (चेकुरमानिस)
+fd3021	cassava leaves	कसावा के पत्ते
+fd3022	papaya leaves	पपीते के पत्ते
+fd3023	taro leaves	अरबी के पत्ते
+fd3024	pumpkin vine tips	कद्दू की बेल की कोंपलें
+fd3025	moringa leaves	सहजन के पत्ते
+fd3026	fresh fenugreek leaves	मेथी
+fd3027	gongura	गोंगूरा (अंबाड़ी)
+fd3028	water snowflake stems	कुमुदिनी के डंठल
+fd3029	water shield	वॉटर शील्ड (जुनसाई)
+fd3030	cardoon	कार्डून
+fd3031	Chinese celery	चाइनीज़ सेलरी
+fd3032	water dropwort	वॉटर ड्रॉपवर्ट (मिनारी)
+fd3033	seleng wormwood stems	सेलेंग वर्मवुड के डंठल
+fd3034	Nanking chrysanthemum leaves	नानजिंग गुलदाउदी के पत्ते
+fd3035	bur clover greens	बर क्लोवर का साग
+fd3036	jambu	जाम्बू
+fd3037	white asparagus	सफ़ेद एस्पैरागस
+fd3038	samphire	सैम्फ़ायर
+fd3039	agretti	अग्रेत्ती
+fd3040	cattail shoots	कैटटेल की कोंपलें
+fd3041	fennel bulb	सौंफ का कंद
+fd3042	artichoke hearts in oil	तेल में रखे आर्टिचोक
+fd3043	caperberries	केपर बेरी
+fd3044	black bean sprouts	अंकुरित काली सोयाबीन
+fd3045	alfalfa sprouts	अल्फ़ाल्फ़ा के अंकुर
+fd3046	peanut sprouts	अंकुरित मूँगफली
+fd3047	microgreens	माइक्रोग्रीन्स
+fd3048	Kalamata olives	कलामाता जैतून
+fd3049	stuffed olives	भरवाँ जैतून
+fd3050	dried vegetable flakes	सूखी सब्ज़ियों के टुकड़े
+fd3051	portobello mushroom	पोर्टोबेलो मशरूम
+fd3052	chestnut mushroom	भूरा बटन मशरूम
+fd3053	phoenix oyster mushroom	फ़ीनिक्स ऑयस्टर मशरूम
+fd3054	golden oyster mushroom	सुनहरा ऑयस्टर मशरूम
+fd3055	white beech mushroom	सफ़ेद बीच मशरूम
+fd3056	seafood mushroom	सी फ़ूड मशरूम
+fd3057	almond mushroom	बादामी मशरूम
+fd3058	honey mushroom	हनी मशरूम
+fd3059	saffron milk cap	सैफ़्रन मिल्क कैप मशरूम
+fd3060	bluing bolete	नीला पड़ने वाला बोलेट मशरूम
+fd3061	ganba fungus	गानबा मशरूम
+fd3062	desert truffle	रेगिस्तानी ट्रफ़ल
+fd3063	cordyceps flowers	कॉर्डिसेप्स मशरूम
+fd3064	golden ear fungus	सुनहरा ईयर मशरूम
+fd3065	nostoc	नोस्टॉक
+fd3066	fat choy	फ़ात चोय (बाल जैसा शैवाल)
+fd3067	tinned mushrooms	डिब्बाबंद मशरूम
+fd3068	crispy shiitake chips	कुरकुरे शिताके चिप्स
+fd3069	lima beans	लीमा बीन्स
+fd3070	cannellini beans	कैनेलिनी बीन्स
+fd3071	navy beans	नेवी बीन्स
+fd3072	pinto beans	पिंटो बीन्स
+fd3073	carioca beans	कारियोका बीन्स
+fd3074	borlotti beans	बोर्लोत्ती बीन्स
+fd3075	gigantes beans	गिगांतेस (बड़ी सफ़ेद बीन्स)
+fd3076	black-eyed peas	लोबिया
+fd3077	green lentils	साबुत हरी मसूर
+fd3078	Puy lentils	पुई मसूर
+fd3079	dried peas	सूखी मटर
+fd3080	split peas	मटर दाल
+fd3081	dried fava beans	सूखा बाकला
+fd3082	mushy peas	मशी पीज़ (मसली हुई मटर)
+fd3083	refried beans	रिफ़्राइड बीन्स
+fd3084	baked beans in tomato sauce	टमाटर सॉस में बेक्ड बीन्स
+fd3085	tinned chickpeas	डिब्बाबंद काबुली चना
+fd3086	tinned kidney beans	डिब्बाबंद राजमा
+fd3087	tinned mixed beans	डिब्बाबंद मिली-जुली बीन्स
+fd3088	dried mixed beans	मिली-जुली सूखी दालें और बीन्स
+fd3090	Indian aster greens	इंडियन एस्टर का साग
+fd3091	lamb's quarters	बथुआ
+fd3092	sow thistle	सोंचल का साग
+fd3093	cudweed	कडवीड का साग
+fd3094	elm seeds	एल्म के बीज
+fd3096	mallow leaves	मैलो के पत्ते
+fd3097	aralia shoots	अरालिया की कोंपलें
+fd3098	fuki stalks	फुकी के डंठल
+fd3099	ostrich fern fiddleheads	ऑस्ट्रिच फ़र्न की कोंपलें
+fd3100	vegetable fern	लिंगड़ा (फ़र्न का साग)
+fd3101	cha-om	चा-ओम
+fd3102	gotu kola	ब्राह्मी (गोटू कोला)
+fd3103	flat-leaf parsley	चपटे पत्तों वाला पार्सले
+fd3104	curly parsley	घुँघराला पार्सले
+fd3105	dried oregano	सूखा ऑरेगैनो
+fd3106	dried mint	सूखा पुदीना
+fd3107	huacatay	हुआकाताय
+fd3108	holy basil	तुलसी
+fd3109	lemon basil	नींबू तुलसी
+fd3110	rice paddy herb	राइस पैडी हर्ब
+fd3111	mitsuba	मित्सुबा
+fd3112	red shiso	लाल शिसो
+fd3113	wild betel leaf	जंगली पान का पत्ता
+fd3114	betel leaf	पान का पत्ता
+fd3115	coriander root	हरे धनिये की जड़
+fd3116	salam leaves	सलाम के पत्ते (इंडोनेशियाई तेजपत्ता)
+fd3117	epazote	एपाज़ोते
+fd3118	hoja santa	ओखा सांता
+fd3119	long green pepper	लंबी हरी मिर्च
+fd3120	twisted green chilli	ऐंठी हुई हरी मिर्च
+fd3121	Hangzhou pepper	हांगझोऊ मिर्च
+fd3122	thin long chilli	पतली लंबी मिर्च
+fd3123	shishito peppers	शिशितो मिर्च
+fd3124	erjingtiao chilli	अर्चिंगत्याओ मिर्च
+fd3125	jalapeño	हालापेन्यो मिर्च
+fd3126	poblano	पोब्लानो मिर्च
+fd3127	Scotch bonnet	स्कॉच बोनेट मिर्च
+fd3128	ají amarillo	आही अमारियो मिर्च
+fd3129	pepperoncini	पेपेरोनचीनी
+fd3130	young ginger	कच्ची अदरक
+fd3131	myoga	म्योगा
+fd3132	fingerroot	फ़िंगररूट
+fd3133	fresh turmeric	कच्ची हल्दी
+fd3134	suan cai	सुआन त्साई (ख़मीरी चीनी पत्तागोभी)
+fd3135	pickled mustard greens	खट्टा सरसों का साग
+fd3136	preserved root mustard	सरसों की जड़ का अचार
+fd3137	Tianjin preserved cabbage	त्यानजिन की नमकीन पत्ता गोभी
+fd3138	Yibin yacai	यीबिन याचाई (सरसों के डंठल का अचार)
+fd3139	preserved olive vegetable	जैतून और सरसों के साग का अचार
+fd3140	soy-pickled cucumber	सोया सॉस में खीरे का अचार
+fd3141	assorted soy pickles	सोया सॉस में मिला-जुला अचार
+fd3142	Sichuan pickled ginger	सिचुआन अदरक का अचार
+fd3143	pickled rakkyo	राक्क्यो का अचार
+fd3144	beni shoga	बेनी शोगा (लाल अदरक)
+fd3145	fukujinzuke	फ़ुकुजिनज़ुके
+fd3146	nukazuke	नुकाज़ुके
+fd3147	asazuke	असाज़ुके
+fd3148	narazuke	नाराज़ुके
+fd3149	cucumber kimchi	खीरे की किमची
+fd3150	green onion kimchi	हरे प्याज़ की किमची
+fd3151	white kimchi	सफ़ेद किमची
+fd3152	dongchimi	दोंगचिमी (पानी वाली मूली किमची)
+fd3153	pickled perilla leaves	पेरिला के पत्तों की किमची
+fd3154	giardiniera	जार्दिनिएरा
+fd3155	bread and butter pickles	खट्टे-मीठे खीरे के टुकड़े
+fd3156	lightly salted cucumbers	हल्के नमक वाले खीरे
+fd3157	pickled beetroot	चुकंदर का अचार
+fd3158	pickled red cabbage	लाल पत्ता गोभी का अचार
+fd3159	pickled turnips	शलगम का अचार
+fd3160	pickled aubergine	बैंगन का अचार
+fd3161	makdous	मकदूस (तेल में भरवाँ बैंगन)
+fd3162	brined vine leaves	नमकीन पानी में रखे अंगूर के पत्ते
+fd3163	curtido	कुर्तीदो
+fd3164	acar	अचार (इंडोनेशियाई)
+fd3165	kelp knots	केल्प की गाँठें
+fd3166	wakame stems	वाकामे के डंठल
+fd3167	mekabu	मेकाबू
+fd3168	mozuku	मोज़ुकु
+fd3169	aonori	आओनोरी
+fd3170	dried green laver	सूखी हरी शैवाल
+fd3171	arame	आरामे
+fd3172	tengusa	तेंगुसा
+fd3173	eucheuma	यूकेमा शैवाल
+fd3174	dulse	डल्स
+fd3175	shio kombu	शिओ कोम्बु
+fd3176	nori tsukudani	नोरी त्सुकुदानी
+fd3177	laverbread	लेवरब्रेड (वेल्श शैवाल पेस्ट)
+fd3178	risotto alla milanese	मिलानी रिसोट्टो
+fd3179	mushroom risotto	मशरूम रिसोट्टो
+fd3180	Mexican red rice	मेक्सिकन लाल चावल
+fd3181	arroz con pollo	अर्रोज़ कोन पोयो
+fd3182	gallo pinto	गायो पिंतो
+fd3183	cacio e pepe	काचो ए पेपे
+fd3184	penne all'arrabbiata	पेने अराबियाता
+fd3185	amatriciana	अमात्रिचाना
+fd3186	fettuccine Alfredo	फ़ेत्तुचीने अल्फ़्रेडो
+fd3187	spaghetti and meatballs	कोफ़्ते वाली स्पेगेटी
+fd3188	pasta alla Norma	पास्ता अल्ला नोर्मा
+fd3189	Käsespätzle	चीज़ श्पेत्ज़ले
+fd3190	tinned spaghetti	डिब्बाबंद स्पेगेटी
+fd3191	spaghetti alla puttanesca	स्पेगेटी पुत्तानेस्का
+fd3192	spinach and ricotta ravioli	पालक-रिकोटा रैवियोली
+fd3193	coxinha	कोशीन्या
+fd3194	pastel	पास्तेल (ब्राज़ीली तली पेस्ट्री)
+fd3195	BLT sandwich	बीएलटी सैंडविच
+fd3196	egg mayonnaise sandwich	एग मेयो सैंडविच
+fd3197	chicken sandwich	चिकन सैंडविच
+fd3198	turkey sandwich	टर्की सैंडविच
+fd3199	peanut butter and jelly sandwich	पीनट बटर और जेली सैंडविच
+fd3200	Reuben sandwich	रूबेन सैंडविच
+fd3201	Philly cheesesteak	फ़िली चीज़स्टेक
+fd3202	submarine sandwich	सबमरीन सैंडविच
+fd3203	panini	पनीनी
+fd3204	Cuban sandwich	क्यूबन सैंडविच
+fd3205	croque-monsieur	क्रोक मस्यु
+fd3206	bacon sandwich	बेकन सैंडविच
+fd3207	breakfast muffin sandwich	ब्रेकफ़ास्ट मफ़िन सैंडविच
+fd3208	chicken wrap	चिकन रैप
+fd3209	cheese on toast	चीज़ टोस्ट
+fd3210	beans on toast	बीन्स टोस्ट
+fd3211	bruschetta	ब्रुस्केटा
+fd3212	pan con tomate	पान कोन तोमाते
+fd3213	smørrebrød	स्मोरब्रोड (डेनिश खुला सैंडविच)
+fd3214	bifana	बिफ़ाना
+fd3215	choripán	चोरिपान
+fd3216	torta	तोर्ता (मेक्सिकन सैंडविच)
+fd3217	fajitas	फ़हीता
+fd3218	enchiladas	एंचिलाडा
+fd3219	Brazilian tapioca crepe	ब्राज़ीली टैपिओका क्रेप
+fd3220	Cornish pasty	कॉर्निश पेस्टी
+fd3221	steak and kidney pie	स्टेक और किडनी पाई
+fd3222	chicken pot pie	चिकन पॉट पाई
+fd3223	sausage roll	सॉसेज रोल
+fd3224	Yorkshire pudding	यॉर्कशायर पुडिंग
+fd3225	buttermilk biscuits	बटरमिल्क बिस्किट (अमेरिकी नरम बन)
+fd3226	tuna melt	टूना मेल्ट
+fd3227	pastrami on rye	राई ब्रेड पास्त्रामी सैंडविच
+fd3228	French dip sandwich	फ़्रेंच डिप सैंडविच
+fd3229	sloppy joe	स्लॉपी जो
+fd3230	po' boy	पो बॉय सैंडविच
+fd3231	croque-madame	क्रोक मदाम
+fd3232	chip butty	चिप बटी
+fd3233	Welsh rarebit	वेल्श रेयरबिट
+fd3234	taquitos	ताकीतो
+fd3235	breakfast burrito	ब्रेकफ़ास्ट बुरीटो
+fd3236	cachapa	काचापा
+fd3237	vol-au-vent	वोलोवाँ
+fd3238	oatcakes	ओटकेक
+fd3239	leek and potato soup	लीक और आलू का सूप
+fd3240	creamy salmon soup	क्रीमी सैमन सूप
+fd3241	broccoli cheese soup	ब्रोकली चीज़ सूप
+fd3242	carrot soup	गाजर का सूप
+fd3243	caldo verde	काल्दो वर्दे
+fd3244	salmorejo	साल्मोरेखो
+fd3245	tortilla soup	टॉर्टिया सूप
+fd3246	pozole	पोसोले
+fd3247	black bean soup	काली बीन्स का सूप
+fd3248	Scotch broth	स्कॉच ब्रॉथ
+fd3249	cream of asparagus soup	क्रीम ऑफ़ एस्पैरागस सूप
+fd3250	cauliflower soup	फूल गोभी का सूप
+fd3251	pasta e fagioli	पास्ता ए फ़ाजोली
+fd3252	tortellini in brodo	शोरबे में टॉर्टेलिनी
+fd3253	ajiaco	अखियाको
+fd3254	beef and ale stew	बियर वाला बीफ़ स्टू
+fd3255	pot roast	पॉट रोस्ट
+fd3256	gumbo	गंबो
+fd3257	blanquette de veau	ब्लांकेत दे वो
+fd3258	pot-au-feu	पोतोफ़
+fd3259	osso buco	ओसो बुको
+fd3260	chicken cacciatore	चिकन काचातोरे
+fd3261	sauerbraten	ज़ाउअरब्राटन
+fd3262	beef rouladen	बीफ़ रूलाडेन
+fd3263	fårikål	फ़ोरिकोल (मेमने और पत्ता गोभी का स्टू)
+fd3264	cocido madrileño	कोसीदो मादरिलेन्यो
+fd3265	fabada	फ़ाबादा
+fd3266	birria	बिरिया
+fd3267	ají de gallina	आही दे गाइना
+fd3268	Lancashire hotpot	लैंकाशायर हॉटपॉट
+fd3269	sausage casserole	सॉसेज कैसरोल
+fd3270	chicken and dumplings	चिकन और डंपलिंग स्टू
+fd3271	choucroute garnie	शूक्रूत गार्नी
+fd3272	Tafelspitz	ताफ़ेलश्पिट्ज़
+fd3273	locro	लोक्रो
+fd3274	full English breakfast	फ़ुल इंग्लिश ब्रेकफ़ास्ट
+fd3275	shepherd's pie	शेफ़र्ड्स पाई
+fd3276	cottage pie	कॉटेज पाई
+fd3277	bangers and mash	बैंगर्स एंड मैश
+fd3278	toad in the hole	टोड इन द होल
+fd3279	beef Wellington	बीफ़ वेलिंगटन
+fd3280	bacon and cabbage	आयरिश बेकन और पत्ता गोभी
+fd3281	steak frites	स्टेक फ़्रीत (फ़्राइज़ के साथ)
+fd3282	cotoletta alla milanese	मिलानी कटलेट
+fd3283	chicken parmigiana	चिकन पार्मिजाना
+fd3284	Frikadellen	फ़्रिकाडेलेन
+fd3285	Zürcher Geschnetzeltes	ज़्यूरिख़ का क्रीमी वील
+fd3286	Swedish meatballs	स्वीडिश मीटबॉल
+fd3287	flæskesteg	फ़्लेस्केस्टाइ (डेनिश भुना पोर्क)
+fd3288	buffalo wings	बफ़ेलो विंग्स
+fd3289	stuffing	स्टफ़िंग (ब्रेड की भरावन)
+fd3290	carnitas	कार्नीतास
+fd3291	al pastor	अल पास्तोर
+fd3292	carne asada	कार्ने असादा
+fd3293	asado	असादो
+fd3294	lomo saltado	लोमो साल्तादो
+fd3295	pollo a la brasa	पोयो आ ला ब्रासा
+fd3296	corned beef hash	कॉर्न्ड बीफ़ हैश
+fd3297	coronation chicken	कोरोनेशन चिकन
+fd3298	saltimbocca	साल्तिमबोक्का
+fd3299	Jägerschnitzel	येगर श्नित्ज़ेल
+fd3300	chicken-fried steak	चिकन-फ़्राइड स्टेक
+fd3301	biscuits and gravy	बिस्किट और ग्रेवी
+fd3302	chicken and waffles	चिकन और वॉफ़ल
+fd3303	pigs in blankets	पिग्स इन ब्लैंकेट्स
+fd3304	ropa vieja	रोपा विएखा
+fd3305	cordon bleu	कॉर्डन ब्लू
+fd3306	rollmops	रोलमॉप्स (हेरिंग रोल)
+fd3307	bacon and eggs	बेकन और अंडे
+fd3308	ham and cheese omelette	हैम और चीज़ ऑमलेट
+fd3309	chilaquiles	चिलाकीलेस
+fd3310	Cobb salad	कॉब सलाद
+fd3311	Waldorf salad	वॉल्डोर्फ़ सलाद
+fd3312	chicken salad	चिकन सलाद
+fd3313	grated carrot salad	कसी गाजर का सलाद
+fd3314	German cucumber salad	जर्मन खीरा सलाद
+fd3315	colcannon	कोलकैनन
+fd3316	braised red cabbage	धीमी पकी लाल पत्ता गोभी
+fd3317	creamed spinach	क्रीमी पालक
+fd3318	crispy fried onions	कुरकुरा तला प्याज़ (बरिस्ता)
+fd3319	gratin dauphinois	ग्रातैं दोफ़िनुआ
+fd3320	rösti	रोश्टी
+fd3321	Bratkartoffeln	ब्राटकार्टोफ़ेल्न
+fd3322	patatas bravas	पातातास ब्रावास
+fd3323	aubergine parmigiana	बैंगन पार्मिजाना
+fd3324	caponata	कापोनाता
+fd3325	tostones	तोस्तोनेस (तले कच्चे केले)
+fd3326	farofa	फ़ारोफ़ा
+fd3327	papa a la huancaína	पापा आ ला वांकाइना
+fd3328	three-bean salad	तीन बीन्स का सलाद
+fd3329	celeriac remoulade	सेलरी की जड़ का रेमूलाड
+fd3330	panzanella	पांज़ानेल्ला
+fd3331	bubble and squeak	बबल एंड स्क्वीक
+fd3332	creamed corn	क्रीमी कॉर्न
+fd3333	green bean casserole	हरी बीन्स कैसरोल
+fd3334	sweet potato casserole	शकरकंद कैसरोल
+fd3335	stuffed mushrooms	भरवाँ मशरूम
+fd3336	chiles rellenos	चिलेस रेयेनोस
+fd3337	elote	एलोते (मेक्सिकन भुट्टा)
+fd3338	mozzarella sticks	मोज़रेला स्टिक्स
+fd3339	raclette	राक्लेट
+fd3340	esquites	एस्कीतेस
+fd3341	tequeños	तेकेन्योस
+fd3342	salchipapas	साल्चीपापास
+fd3343	poutine	पुटीन
+fd3344	chilli cheese fries	चिली चीज़ फ़्राइज़
+fd3345	sweet potato fries	शकरकंद फ़्राइज़
+fd3346	potato tots	टेटर टॉट्स
+fd3347	popcorn chicken	पॉपकॉर्न चिकन
+fd3348	veggie burger	वेज बर्गर
+fd3349	Hawaiian pizza	हवाईयन पिज़्ज़ा
+fd3350	quattro formaggi pizza	चार चीज़ वाला पिज़्ज़ा
+fd3351	mushroom pizza	मशरूम पिज़्ज़ा
+fd3352	deep-dish pizza	डीप-डिश पिज़्ज़ा
+fd3353	chilli dog	चिली डॉग
+fd3354	salt and vinegar crisps	सॉल्ट एंड विनेगर चिप्स
+fd3355	cheese and onion crisps	चीज़ और प्याज़ चिप्स
+fd3356	sour cream and onion crisps	सावर क्रीम और प्याज़ चिप्स
+fd3357	pretzel sticks	प्रेट्ज़ेल स्टिक
+fd3358	peanut puffs	मूँगफली पफ़्स
+fd3359	buttered popcorn	बटर पॉपकॉर्न
+fd3360	honey roasted peanuts	शहद में भुनी मूँगफली
+fd3361	granola bar	ग्रैनोला बार
+fd3362	crispy rice treats	राइस क्रिस्पी ट्रीट
+fd3363	Victoria sponge	विक्टोरिया स्पंज केक
+fd3364	lemon drizzle cake	लेमन ड्रिज़ल केक
+fd3365	coffee and walnut cake	कॉफ़ी-अखरोट केक
+fd3366	Swiss roll	स्विस रोल
+fd3367	jam doughnut	जैम डोनट
+fd3368	mince pies	मिंस पाई
+fd3369	hot cross buns	हॉट क्रॉस बन
+fd3370	flapjack	फ़्लैपजैक
+fd3371	apple crumble	एप्पल क्रम्बल
+fd3372	banoffee pie	बैनॉफ़ी पाई
+fd3373	jaffa cakes	जाफ़ा केक
+fd3374	ginger biscuits	अदरक के बिस्कुट
+fd3375	tarte tatin	तार्त ततां
+fd3376	galette des rois	गालेत दे रुआ
+fd3377	yule log	यूल लॉग केक
+fd3378	opera cake	ओपेरा केक
+fd3379	clafoutis	क्लाफ़ूती
+fd3380	palmiers	पाल्मिए
+fd3381	almond croissant	बादाम क्रोइसाँ
+fd3382	Mont Blanc	मों ब्लाँ
+fd3383	Sachertorte	ज़ाखरटोर्ते
+fd3384	Kaiserschmarrn	काइज़रश्मार्न
+fd3385	Vanillekipferl	वनीला किपफ़ेर्ल
+fd3386	Baumkuchen	बाउमकूखेन
+fd3387	streusel cake	स्ट्रॉयज़ल केक
+fd3388	lebkuchen	लेबकूखेन
+fd3389	cannoli	कैनोली
+fd3390	amaretti	अमारेत्ती
+fd3391	ladyfingers	लेडीफ़िंगर बिस्कुट
+fd3392	roscón de reyes	रोस्कोन दे रेयेस
+fd3393	Basque cheesecake	बास्क चीज़केक
+fd3394	cardamom buns	इलायची बन
+fd3395	semla	सेमला
+fd3396	chocolate chip cookies	चॉकलेट चिप कुकी
+fd3397	oatmeal raisin cookies	ओटमील-किशमिश कुकी
+fd3398	s'mores	स्मोर्स
+fd3399	graham crackers	ग्राहम क्रैकर्स
+fd3400	chocolate muffin	चॉकलेट मफ़िन
+fd3401	angel food cake	एंजल फ़ूड केक
+fd3402	New York cheesecake	न्यूयॉर्क चीज़केक
+fd3403	key lime pie	की लाइम पाई
+fd3404	blueberry pie	ब्लूबेरी पाई
+fd3405	butter tarts	बटर टार्ट
+fd3406	alfajores	अल्फ़ाखोरेस
+fd3407	lamington	लैमिंगटन
+fd3408	pavlova	पावलोवा
+fd3409	Anzac biscuits	एंज़ैक बिस्कुट
+fd3410	Bakewell tart	बेकवेल टार्ट
+fd3411	treacle tart	ट्रीकल टार्ट
+fd3412	fig rolls	अंजीर रोल बिस्कुट
+fd3413	pandoro	पांदोरो
+fd3414	peanut butter cookies	पीनट बटर कुकी
+fd3415	snickerdoodles	स्निकरडूडल
+fd3416	pineapple upside-down cake	पाइनएप्पल अपसाइड-डाउन केक
+fd3417	beignets	बेन्ये
+fd3418	pain aux raisins	पाँ ओ रेज़ाँ (किशमिश वाली पेस्ट्री)
+fd3419	gugelhupf	गूगेलहुप्फ़
+fd3420	sticky toffee pudding	स्टिकी टॉफ़ी पुडिंग
+fd3421	trifle	ट्राइफ़ल
+fd3422	Eton mess	ईटन मेस
+fd3423	crema catalana	क्रेमा कातालाना
+fd3424	passion fruit mousse	पैशन फ़्रूट मूस
+fd3425	ice cream sandwich	आइसक्रीम सैंडविच
+fd3426	mint chocolate chip ice cream	मिंट चॉकलेट चिप आइसक्रीम
+fd3427	rum and raisin ice cream	रम-किशमिश आइसक्रीम
+fd3428	pistachio ice cream	पिस्ता आइसक्रीम
+fd3429	coffee ice cream	कॉफ़ी आइसक्रीम
+fd3430	île flottante	फ़्लोटिंग आइलैंड (मेरिंग और कस्टर्ड)
+fd3431	pears in red wine	रेड वाइन में पकी नाशपाती
+fd3432	brigadeiro	ब्रिगादेइरो
+fd3433	peanut butter cups	पीनट बटर कप
+fd3434	chocolate peppermint creams	पुदीने की क्रीम वाली चॉकलेट
+fd3435	candy cane	कैंडी केन
+fd3436	jelly beans	जेली बीन्स
+fd3437	salty liquorice	नमकीन मुलेठी टॉफ़ी
+fd3438	chocolate-coated raisins	चॉकलेट चढ़ी किशमिश
+fd3439	espresso macchiato	एस्प्रेसो माकियातो
+fd3440	cortado	कोर्तादो
+fd3441	café au lait	कैफ़े ओ ले
+fd3442	iced latte	आइस्ड लाते
+fd3443	Irish coffee	आयरिश कॉफ़ी
+fd3444	moka pot coffee	मोका पॉट कॉफ़ी
+fd3445	chicory coffee	चिकोरी वाली कॉफ़ी
+fd3446	pumpkin spice latte	पंपकिन स्पाइस लाते
+fd3447	Viennese coffee	वियना कॉफ़ी (क्रीम वाली)
+fd3448	ice cream float	आइसक्रीम सोडा
+fd3449	Mexican horchata	मेक्सिकन ओरचाता (चावल-दालचीनी का पेय)
+fd3450	limeade	हरे नींबू का शरबत
+fd3451	grapefruit soda	ग्रेपफ़्रूट सोडा
+fd3452	pink lemonade	गुलाबी लेमनेड
+fd3453	cherry cola	चेरी कोला
+fd3454	cream soda	क्रीम सोडा
+fd3455	ginger beer	जिंजर बियर
+fd3456	root beer	रूट बियर
+fd3457	iced peach tea	पीच आइस टी
+fd3458	English breakfast tea	इंग्लिश ब्रेकफ़ास्ट चाय
+fd3459	spritz	स्प्रिट्ज़
+fd3460	mimosa cocktail	मिमोसा कॉकटेल
+fd3461	kir	कीर
+fd3462	tinto de verano	तिंतो दे वेरानो
+fd3463	Bellini	बेलिनी
+fd3464	English bitter	इंग्लिश बिटर बियर
+fd3465	porter	पोर्टर बियर
+fd3466	Kölsch	कोल्श बियर
+fd3467	michelada	मिचेलादा
+fd3468	Scotch whisky	स्कॉच व्हिस्की
+fd3469	Irish whiskey	आयरिश व्हिस्की
+fd3470	dark rum	डार्क रम
+fd3471	calvados	काल्वाडोस
+fd3472	akvavit	अक्वाविट
+fd3473	fruit schnapps	फलों का श्नैप्स
+fd3474	amaro	अमारो
+fd3475	limoncello	लिमोनचेलो
+fd3476	amaretto	अमारेत्तो
+fd3477	coffee liqueur	कॉफ़ी लिकर
+fd3478	triple sec	ट्रिपल सेक
+fd3479	pastis	पास्तिस
+fd3480	dry martini	ड्राई मार्टिनी
+fd3481	Negroni	नेग्रोनी
+fd3482	old fashioned	ओल्ड फ़ैशन्ड
+fd3483	Manhattan cocktail	मैनहैटन कॉकटेल
+fd3484	whisky sour	व्हिस्की सावर
+fd3485	Moscow mule	मॉस्को म्यूल
+fd3486	cosmopolitan	कॉस्मोपॉलिटन
+fd3487	Long Island iced tea	लॉन्ग आइलैंड आइस्ड टी
+fd3488	Cuba libre	क्यूबा लिब्रे
+fd3489	espresso martini	एस्प्रेसो मार्टिनी
+fd3490	caipirinha	काइपिरीन्या
+fd3491	pisco sour	पिस्को सावर
+fd3492	hot toddy	हॉट टॉडी
+fd3493	White Russian	वाइट रशियन

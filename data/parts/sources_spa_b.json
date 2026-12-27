@@ -1,0 +1,110 @@
+{
+ "dle": {
+  "cite": "Real Academia Española y Asociación de Academias de la Lengua Española. Diccionario de la lengua española, 23.ª ed., versión en línea.",
+  "url": "https://dle.rae.es/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ncsiso5492": {
+  "cite": "NC ISO 5492:2012. Análisis sensorial. Vocabulario (Spanish-language national adoption of ISO 5492:2008). Oficina Nacional de Normalización, Cuba, 2012.",
+  "url": "https://ftp.isdi.co.cu/Biblioteca/BIBLIOTECA%20UNIVERSITARIA%20DEL%20ISDI/COLECCION%20DIGITAL%20DE%20NORMAS%20CUBANAS/2012/NC%20ISO%205492%20a2012%2028p%20wmi.pdf",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "coi15": {
+  "cite": "Consejo Oleícola Internacional. COI/T.20/Doc. n.º 15/Rev. 11. Análisis sensorial del aceite de oliva: método de valoración organoléptica del aceite de oliva virgen, 2024.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2024/10/COI-T20-Doc.-15-REV-11-2024-ES.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "usage_spa": {
+  "cite": "Compiler's judgement from general current Spanish usage (menus, food media, everyday speech), December 2026. Used where a word or regional nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "damer": {
+  "cite": "Asociación de Academias de la Lengua Española. Diccionario de americanismos. Santillana, 2010, online version.",
+  "url": "https://www.asale.org/damer/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dest": {
+  "cite": "Real Academia Española. Diccionario del estudiante, online version.",
+  "url": "https://www.rae.es/diccionario-estudiante/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "antmann2011": {
+  "cite": "Antmann G., Ares G., Varela P., Salvador A., Coste B., Fiszman S. M. Consumers' texture vocabulary: results from a free listing study in three Spanish-speaking countries. Food Quality and Preference 22(1), 165-172, 2011.",
+  "url": "https://doi.org/10.1016/j.foodqual.2010.09.007",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "irta_jamon": {
+  "cite": "IRTA. Manual de evaluación sensorial de jamón y paleta curados, 2022; with the companion IRTA volume on sensory problems of cured ham.",
+  "url": "https://www.irta.cat/wp-content/uploads/2022/06/Manual-de-evaluacion-sensorial-de-jamon-y-paleta-curados_31052022.pdf",
+  "type": "technical manual",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "queso_ipa": {
+  "cite": "Gago Argüello L. M. Guía breve de cata de quesos para aficionados. Cátedra IPA, Universidad de Oviedo, 2020.",
+  "url": "https://www.unioviedo.es/catedraIPA/wp-content/uploads/2020/04/GU%C3%8DA-BREVE-DE-CATA-DE-QUESOS.pdf",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vino_infoagro": {
+  "cite": "Infoagro. Diccionario del vino.",
+  "url": "https://www.infoagro.com/documentos/diccionario_del_vino.asp",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vinetur40": {
+  "cite": "Vinetur. 40 términos que debes conocer para entender de vinos, 2016.",
+  "url": "https://www.vinetur.com/es/2016031723149/40-terminos-que-debes-conocer-para-entender-de-vinos.html",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vinopalma": {
+  "cite": "Vinos La Palma (Consejo Regulador). Tasting course, module 2: aroma families and wine faults.",
+  "url": "https://www.vinoslapalma.com/files/agenda/modulo02.pdf",
+  "type": "course notes",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vinissimus_def": {
+  "cite": "Vinissimus. Defectos del vino más comunes.",
+  "url": "https://www.vinissimus.com/es/content/defectos-del-vino/",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jerez_div": {
+  "cite": "Consejo Regulador de Jerez. La diversidad del Jerez (tasting presentation).",
+  "url": "https://www.sherry.wine/documents/95/05_la_diversidad_del_jerez_0.pdf",
+  "type": "trade presentation",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mexdesc_choquia": {
+  "cite": "México Desconocido. Choquía, ¿qué es, a qué huele y qué significa?",
+  "url": "https://www.mexicodesconocido.com.mx/choquia-que-es-a-que-huele-y-que-significa.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "larepublica_graneado": {
+  "cite": "La República (Peru). Cómo hacer arroz graneado: 7 consejos, 2021.",
+  "url": "https://larepublica.pe/gastronomia/2021/11/28/como-hacer-arroz-graneado-7-consejos-evat",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wordreference": {
+  "cite": "WordReference. Spanish-English dictionary, entry oler.",
+  "url": "https://www.wordreference.com/es/en/translation.asp?spen=oler",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sca_cata": {
+  "cite": "Specialty Coffee Association. Cupping white paper, Spanish version.",
+  "url": "https://sca.coffee/s/SCA_CuppingWhitepaper_SP_V3-6gsr.pdf",
+  "type": "technical document",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

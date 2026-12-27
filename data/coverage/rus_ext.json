@@ -1,0 +1,15 @@
+{
+ "ax02.s0": {"status": "word", "words": ["rus:хина"], "note": "quinine as the proverbial measure of bitterness; caffeine and the rest are still only names of compounds"},
+ "ax07": {"status": "word", "words": ["rus:крахмалистый"], "note": "dictionary word, said of potatoes, peas and maize; as much about texture as about taste"},
+ "ax20.s0": {"status": "word", "words": ["rus:танинный"], "note": "wine and tea trade; everyday speech still names the food, хурма вяжет"},
+ "ax24": {"status": "word", "words": ["rus:восковой"], "note": "often said as a comparison, как воск; the food sense rests on usage, not on a dictionary entry"},
+ "ax45.s3": {"status": "word", "words": ["rus:мускатный", "rus:лисий тон"], "note": "Muscat and Isabella grapes only, both in the wine standard; plain grape is still виноградный"},
+ "ax49.s4": {"status": "word", "words": ["rus:гераниевый тон"], "note": "a wine fault in the standard; the other spicy flowers go by name"},
+ "ax54.s2": {"status": "word", "words": ["rus:шипровый", "rus:фужерный"], "note": "perfume families built on oakmoss; loans"},
+ "ax60.s2": {"status": "word", "words": ["rus:кисломолочный"], "note": "dictionary adjective, both the class of foods and its taste"},
+ "ax61.s3": {"status": "word", "words": ["rus:дрожжевой", "rus:хмелевой"], "note": "yeast and hops; пивной and квасной remain the regular pattern"},
+ "ax63.s2": {"status": "word", "words": ["rus:прокуренный"], "note": "stale smoke in rooms and cloth; tobacco itself is табачный"},
+ "ax64.s3": {"status": "word", "words": ["rus:минеральный", "rus:ружейный кремень"], "note": "wine and brandy tasting; the taste words металлический and железистый were there before"},
+ "ax64.s4": {"status": "word", "words": ["rus:нафталин", "rus:хлорка", "rus:химозный"], "note": "mothballs, bleach, and a colloquial word for anything artificial; petrol and paint by name"},
+ "ax91": {"status": "word", "words": ["rus:чистый"], "note": "the clean side only, from the sensory standard; the cloying side is приторный and тяжёлый, mapped elsewhere"}
+}

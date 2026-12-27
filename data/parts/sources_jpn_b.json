@@ -1,0 +1,98 @@
+{
+ "hayakawa2005": {
+  "cite": "早川文代, 井奥加奈, 阿久澤さゆり, 齋藤昌義, 西成勝好, 山野善正, 神山かおる. 日本語テクスチャー用語の収集. 日本食品科学工学会誌, 2005, 52(8), 337-346. [Hayakawa, F. et al. Collection of Japanese texture terms (Studies on Japanese texture terms part 1). Nippon Shokuhin Kagaku Kogaku Kaishi.]",
+  "url": "https://doi.org/10.3136/nskkk.52.337",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hayakawa2013": {
+  "cite": "Hayakawa, F., Kazami, Y., Nishinari, K., et al. Classification of Japanese texture terms. Journal of Texture Studies, 2013, 44(2), 140-159.",
+  "url": "https://doi.org/10.1111/jtxs.12006",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nfri2016": {
+  "cite": "早川文代. 日本語テクスチャー用語体系 Ver. 1.1. 農研機構 食品研究部門, 2016年7月. [NARO Food Research Institute, Japanese texture term system.]",
+  "url": "https://www.naro.go.jp/nfri-neo/introduction/files/nfri_0304_0726-6.pdf",
+  "type": "term list",
+  "licence": "copyrighted, reproduction not permitted, cited as reference only"
+ },
+ "naro2005": {
+  "cite": "早川文代. 官能評価のためのテクスチャー語彙. 食品総合研究所 研究成果展示会資料, 2005. [NARO poster: texture vocabulary for sensory evaluation.]",
+  "url": "https://www.naro.go.jp/laboratory/nfri/seikatenji/files/2005_p81.pdf",
+  "type": "poster",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jmdict": {
+  "cite": "Electronic Dictionary Research and Development Group. JMdict, Japanese-multilingual dictionary. File of 2026-12-23.",
+  "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "iida2025": {
+  "cite": "Iida, H., & Hori, R. A dictionary-based quantitative analysis of the sound-symbolic system of Japanese ideophones. Proceedings of the 47th Annual Conference of the Cognitive Science Society, 2025.",
+  "url": "https://journalpub.escholarship.org/cognitivesciencesociety/article/49631/galley/37593/download",
+  "type": "conference paper",
+  "licence": "CC BY 4.0"
+ },
+ "ninjal_ipal": {
+  "cite": "国立国語研究所. IPAL 名詞辞書「におい」の項. [NINJAL, IPAL Japanese noun dictionary, entry nioi.]",
+  "url": "https://www2.ninjal.ac.jp/dictionaries/IPALBN/pdf_dir/におい.pdf",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "allabout_nioi": {
+  "cite": "All About ニュース.「くさい」の反対語は？「匂い」と「臭い」の違いは答えられる？",
+  "url": "https://news.allabout.co.jp/articles/o/75406/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "weblio": {
+  "cite": "Weblio 国語辞典「こうばしい」の項（デジタル大辞泉ほか）.",
+  "url": "https://www.weblio.jp/content/こうばしい",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nta_sake": {
+  "cite": "国税庁. 酒類販売管理研修モデルテキスト 第1章 酒類の商品知識等（きき酒用語）, 令和8年版. [National Tax Agency of Japan, model textbook for liquor retail training, tasting terms.]",
+  "url": "https://www.nta.go.jp/taxes/sake/hambai/moderutekisuto/pdf/r08_07_07.pdf",
+  "type": "government textbook",
+  "licence": "government publication, cited as reference only"
+ },
+ "nrib_aged": {
+  "cite": "ボルジギン ソリナ. 清酒の熟成香について. 酒類総合研究所 講演資料, 国税庁.",
+  "url": "https://www.nta.go.jp/taxes/sake/event/pdf/0023005-016_05.pdf",
+  "type": "presentation",
+  "licence": "cited as reference only"
+ },
+ "isogai2015": {
+  "cite": "磯谷敦子. 清酒の老香成分ジメチルトリスルフィド（DMTS）の生成に関する研究. 生物工学会誌, 2015, 93(3), 116-121.",
+  "url": "https://sbj.or.jp/wp-content/uploads/file/sbj/9303/9303_eda.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nivts_tea": {
+  "cite": "山口優一. 日本茶の品質評価の現状と展望. 農業・生物系特定産業技術研究機構 野菜茶業研究所. [Yamaguchi, Y. Quality evaluation of Japanese green tea.]",
+  "url": "https://www.naro.go.jp/PUBLICITY_REPORT/publication/archive/files/vt_s_3_5-2.pdf",
+  "type": "research report",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kyoto_tea": {
+  "cite": "原口健司, 木村泰子. 被覆茶の製茶工程に伴う香気成分の変化. 京都府立茶業研究所, 平成10年度.",
+  "url": "https://www.pref.kyoto.jp/chaken/documents/1325640845186.pdf",
+  "type": "research report",
+  "licence": "cited as reference only"
+ },
+ "usage_jpn": {
+  "cite": "現代日本語の実際の用例（レシピ、飲食記事、商品説明）に基づく編者の判断。辞書や用語集に項目がない語、またはその語義が載っていない場合に用いた。 Editor's judgement from contemporary Japanese usage (recipes, food writing, product copy), used where the cited references lack the word or the sense.",
+  "url": "",
+  "type": "usage",
+  "licence": "not applicable"
+ },
+ "nta_awamori_zh": {
+  "cite": "国税庁 沖縄国税事務所. 泡盛の香味に関する用語体系表（中国語版）. ファイル作成 2021年1月. [Okinawa Regional Taxation Office, awamori flavour vocabulary, Chinese-language version.]",
+  "url": "https://www.nta.go.jp/about/organization/okinawa/sake/flavor_wheel/pdf/11.pdf",
+  "type": "term list",
+  "licence": "government publication, cited as reference only"
+ }
+}

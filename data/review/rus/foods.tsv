@@ -1,0 +1,4621 @@
+it0005	rock sugar	Кусковой леденцовый сахар
+it0044	sour candy	Кислые конфеты
+it0072	bitter medicine	Горькое лекарство
+it0086	rock salt	Каменная соль
+it0087	fleur de sel	Флёр-де-сель
+it0088	soy sauce salt	Солёность соевого соуса
+it0089	bamboo salt	Бамбуковая соль
+it0109	yeast extract	Дрожжевой экстракт
+it0110	hydrolyzed protein	Гидролизованный белок
+it0111	kombu	Комбу
+it0117	bonito flakes	Хлопья бонито
+it0118	dry-aged beef	Говядина сухой выдержки
+it0130	aged cheese	Выдержанный сыр
+it0137	tin can	Консервная банка
+it0141	bread crumb	Хлебный мякиш
+it0146	hard water	Жёсткая вода
+it0149	baking soda	Пищевая сода
+it0150	alkaline noodles	Щелочная лапша
+it0153	lye water	Щелочная вода
+it0160	strong alcohol	Крепкий алкоголь
+it0216	moderate alcohol	Умеренный алкоголь
+it0220	soft drinks	Газированные напитки
+it0223	beer foam	Пивная пена
+it0225	popping candy	Взрывная карамель
+it0237	ice cube	Кубик льда
+it0239	shaved ice	Ледяная стружка
+it0240	ice water	Ледяная вода
+it0241	crushed ice	Колотый лёд
+it0243	chilled drink	Охлаждённый напиток
+it0244	cold noodles	Холодная лапша
+it0245	cold soup	Холодный суп
+it0252	hot soup	Горячий суп
+it0253	hot tea	Горячий чай
+it0255	warm milk	Тёплое молоко
+it0257	warm wine	Тёплое вино
+it0258	hot pot	Хого
+it0271	oxidized fat	Окисленный жир
+it0275	whole milk	Цельное молоко
+it0285	red wine tannin	Танин красного вина
+it0287	unripe persimmon	Незрелая хурма
+it0289	walnut skin	Кожица грецкого ореха
+it0297	dry bread	Сухой хлеб
+it0298	cocoa powder	Какао-порошок
+it0299	protein powder	Протеиновый порошок
+it0302	orange	Апельсин
+it0303	juicy steak	Сочный стейк
+it0308	grated yam	Тёртый ямс
+it0311	bird’s nest	Ласточкино гнездо
+it0312	cocoa butter bloom	Поседение масла какао
+it0314	non-dairy creamer	Растительные сливки
+it0316	calcium tablet	Таблетка кальция
+it0317	protein powder	Протеиновый порошок
+it0318	raw starch	Сырой крахмал
+it0319	matcha powder	Порошок матча
+it0321	pudding	Пудинг
+it0323	nuts	Орехи
+it0324	cartilage	Хрящ
+it0327	raw apple	Сырое яблоко
+it0328	fried chicken skin	Жареная куриная кожа
+it0330	puff pastry	Слоёное тесто
+it0335	beef tendon ball	Шарик из говяжьих сухожилий
+it0336	rice cake	Рисовые клёцки
+it0337	gummy candy	Жевательный мармелад
+it0338	udon	Удон
+it0341	mochi	Моти
+it0342	bagel	Бейгл
+it0348	ciba	Цыба (лепёшка из клейкого риса)
+it0349	water	Вода
+it0354	jelly	Желе
+it0355	konjac	Конняку
+it0356	grass jelly	Травяное желе
+it0357	guilinggao	Гуйлингао
+it0358	agar	Агар
+it0360	brisket	Говяжья грудинка
+it0365	coarse sugar	Крупный сахар
+it0368	floury potato	Рассыпчатый картофель
+it0369	cooked chestnut	Варёный каштан
+it0371	boiled beans	Варёная фасоль
+it0373	mousse	Мусс
+it0374	soufflé	Суфле
+it0375	meringue	Меренга
+it0377	velouté	Велюте
+it0379	mayonnaise	Майонез
+it0380	silky chocolate	Шелковистый шоколад
+it0382	fatty pork	Жирная свинина
+it0386	sugar cube	Кубик сахара
+it0387	instant powder	Растворимый порошок
+it0388	edible rice paper	Съедобная рисовая бумага
+it0389	popping boba	Лопающиеся шарики боба
+it0391	soup dumpling	Пельмень с бульоном (сяолунбао)
+it0393	molten cheese	Расплавленный сыр
+it0396	maltose syrup	Мальтозный сироп
+it0402	sweet orange	Сладкий апельсин
+it0403	blood orange	Красный апельсин
+it0404	navel orange	Апельсин навел
+it0405	mandarin	Мандарин
+it0406	sugar tangerine	Сахарный мандарин
+it0407	satsuma	Сацума
+it0408	clementine	Клементин
+it0409	green mandarin	Зелёный мандарин
+it0410	orange peel	Апельсиновая кожура
+it0411	citrus pith	Белая мякоть кожуры цитруса
+it0412	orange juice	Апельсиновый сок
+it0414	candied orange peel	Цукат из апельсиновой кожуры
+it0415	orange gummy	Апельсиновый мармелад
+it0416	orange soda	Апельсиновая газировка
+it0417	aged tangerine peel	Выдержанная мандариновая кожура
+it0418	mandarin pith	Белые волокна мандарина
+it0419	lemon	Лимон
+it0420	lemon peel	Лимонная кожура
+it0421	lemon juice	Лимонный сок
+it0422	citron	Цитрон
+it0423	finger lime	Пальчиковый лайм
+it0424	Meyer lemon	Лимон Мейера
+it0425	lemon sorbet	Лимонный сорбет
+it0426	lemon drop candy	Лимонный леденец
+it0429	lemon-lime soda	Лимонно-лаймовая газировка
+it0430	lemon cake	Лимонный кекс
+it0431	lemon curd	Лимонный курд
+it0432	lemon tea	Чай с лимоном
+it0433	lime	Лайм
+it0434	lime zest	Цедра лайма
+it0435	kaffir lime leaf	Лист каффир-лайма
+it0436	lime juice	Сок лайма
+it0437	kumquat	Кумкват
+it0438	mojito	Мохито
+it0439	grapefruit	Грейпфрут
+it0440	pink grapefruit	Розовый грейпфрут
+it0441	grapefruit peel	Кожура грейпфрута
+it0442	grapefruit juice	Грейпфрутовый сок
+it0443	pomelo	Помело
+it0444	pomelo peel	Кожура помело
+it0445	yuzu	Юдзу
+it0446	yuzu tea	Чай с юдзу
+it0447	bitter orange	Горький апельсин
+it0448	bergamot	Бергамот
+it0449	hyuganatsu	Хюганацу
+it0453	citrus vinegar	Цитрусовый уксус
+it0455	citrus hard candy	Цитрусовый леденец
+it0456	citrus slush	Цитрусовый слаш
+it0457	lemongrass candy	Конфета с лемонграссом
+it0458	strawberry	Клубника
+it0459	wild strawberry	Земляника
+it0460	green strawberry	Зелёная клубника
+it0461	overripe strawberry	Перезрелая клубника
+it0462	strawberry jam	Клубничное варенье
+it0463	strawberry candy	Клубничная конфета
+it0464	strawberry milkshake	Клубничный молочный коктейль
+it0465	raspberry	Малина
+it0466	raspberry jam	Малиновое варенье
+it0468	redcurrant	Красная смородина
+it0469	cranberry	Клюква
+it0470	cranberry juice	Клюквенный сок
+it0471	red fruit candy	Красная фруктовая карамель
+it0472	red berry jelly	Желе из красных ягод
+it0473	mixed berry compote	Ягодный компот-ассорти
+it0474	blackberry	Ежевика
+it0475	blackberry jam	Ежевичное варенье
+it0476	blackcurrant	Чёрная смородина
+it0477	blackcurrant bud	Почки чёрной смородины
+it0478	blackcurrant cordial	Черносмородиновый напиток
+it0479	cassis liqueur	Ликёр кассис
+it0480	blueberry	Голубика
+it0481	blueberry jam	Голубичное варенье
+it0482	mulberry	Шелковица
+it0483	elderberry	Бузина
+it0484	boysenberry	Бойзенова ягода
+it0485	loganberry	Логанова ягода
+it0486	haskap	Жимолость съедобная
+it0487	sea buckthorn	Облепиха
+it0488	goji berry	Ягоды годжи
+it0489	gooseberry	Крыжовник
+it0490	cloudberry	Морошка
+it0491	lingonberry	Брусника
+it0492	rowan berry	Рябина
+it0493	schisandra	Лимонник китайский
+it0494	yangmei	Янмэй
+it0495	pomegranate	Гранат
+it0496	grenadine	Гренадин
+it0497	grape	Виноград
+it0498	Kyoho grape	Виноград Кёхо
+it0499	Muscat grape	Мускатный виноград
+it0500	green grape	Зелёный виноград
+it0501	grape skin	Кожица винограда
+it0502	grape juice	Виноградный сок
+it0503	grape candy	Виноградная конфета
+it0504	grape seed	Виноградная косточка
+it0505	berry liqueur	Ягодный ликёр
+it0506	berry smoothie	Ягодный смузи
+it0507	berry yogurt	Ягодный йогурт
+it0508	berry tea	Ягодный чай
+it0509	freeze-dried berries	Сублимированные ягоды
+it0510	candied raspberry	Засахаренная малина
+it0511	pineapple	Ананас
+it0512	ripe pineapple	Спелый ананас
+it0513	canned pineapple	Консервированный ананас
+it0514	pineapple juice	Ананасовый сок
+it0515	mango	Манго
+it0516	green mango	Зелёное манго
+it0517	mango juice	Сок манго
+it0518	mango smoothie	Смузи из манго
+it0519	papaya	Папайя
+it0520	papaya seed	Семена папайи
+it0521	guava	Гуава
+it0522	pink guava	Розовая гуава
+it0523	guava paste	Паста из гуавы
+it0524	passion fruit	Маракуйя
+it0525	passion fruit syrup	Сироп маракуйи
+it0526	lychee	Личи
+it0527	lychee soda	Газировка с личи
+it0528	longan	Лонган
+it0529	rambutan	Рамбутан
+it0530	mangosteen	Мангостин
+it0531	durian	Дуриан
+it0532	jackfruit	Джекфрут
+it0533	starfruit	Карамбола
+it0534	dragon fruit	Питайя
+it0535	sugar apple	Сахарное яблоко
+it0536	soursop	Гуанабана
+it0537	salak	Салак
+it0538	wax apple	Восковое яблоко
+it0539	sapodilla	Саподилла
+it0540	wampee	Вампи
+it0541	canistel	Канистель
+it0542	kiwi	Киви
+it0543	golden kiwi	Золотой киви
+it0544	fresh fig	Свежий инжир
+it0545	prickly pear	Опунция
+it0546	tamarind	Тамаринд
+it0547	noni	Нони
+it0548	feijoa	Фейхоа
+it0549	breadfruit	Хлебное дерево (плод)
+it0550	avocado	Авокадо
+it0551	plantain	Плантан
+it0552	coconut	Кокос
+it0553	coconut water	Кокосовая вода
+it0554	coconut milk	Кокосовое молоко
+it0555	toasted coconut	Поджаренный кокос
+it0556	desiccated coconut	Кокосовая стружка
+it0557	coconut oil	Кокосовое масло
+it0558	piña colada	Пина колада
+it0560	banana	Банан
+it0561	overripe banana	Перезрелый банан
+it0562	green banana	Зелёный банан
+it0563	banana candy	Банановая конфета
+it0565	banana chips	Банановые чипсы
+it0566	banana bread	Банановый хлеб
+it0568	cantaloupe	Канталупа
+it0569	honeydew melon	Медовая дыня
+it0570	watermelon	Арбуз
+it0572	muskmelon	Мускусная дыня
+it0573	oriental melon	Корейская дыня
+it0575	tropical fruit punch	Тропический пунш
+it0576	tropical fruit candy	Тропическая карамель
+it0577	dried pineapple	Сушёный ананас
+it0578	dried mango	Сушёное манго
+it0579	mango pudding	Пудинг из манго
+it0580	coconut sago	Саго в кокосовом молоке
+it0584	peach	Персик
+it0585	white peach	Белый персик
+it0586	yellow peach	Жёлтый персик
+it0587	honey peach	Медовый персик
+it0588	peach skin	Кожица персика
+it0589	canned peach	Консервированный персик
+it0590	peach soda	Персиковая газировка
+it0591	peach yogurt	Персиковый йогурт
+it0592	nectarine	Нектарин
+it0593	apricot	Абрикос
+it0594	apricot jam	Абрикосовый джем
+it0595	plum	Слива
+it0596	black plum	Чёрная слива
+it0597	red plum	Красная слива
+it0598	green plum	Зелёная слива
+it0599	ume	Умэ
+it0600	cherry	Черешня
+it0601	black cherry	Чёрная черешня
+it0602	sour cherry	Вишня
+it0603	kirsch	Кирш
+it0604	cherry candy	Вишнёвая конфета
+it0605	cherry pit	Вишнёвая косточка
+it0606	loquat	Локва
+it0609	apple	Яблоко
+it0610	green apple	Зелёное яблоко
+it0611	red apple	Красное яблоко
+it0612	ripe apple	Спелое яблоко
+it0613	apple skin	Яблочная кожура
+it0614	apple juice	Яблочный сок
+it0615	apple sauce	Яблочное пюре
+it0616	baked apple	Печёное яблоко
+it0617	apple core	Яблочная сердцевина
+it0618	pear	Груша
+it0619	Bartlett pear	Груша Вильямс
+it0620	snow pear	Снежная груша
+it0621	pear juice	Грушевый сок
+it0622	quince	Айва
+it0623	hawthorn	Боярышник
+it0624	persimmon	Хурма
+it0625	crabapple	Райское яблоко
+it0627	apple candy	Яблочная конфета
+it0628	peach cobbler	Персиковый коблер
+it0629	apricot almond jam	Абрикосовый джем с миндалём
+it0630	plum sauce	Сливовый соус
+it0631	cherry pie	Вишнёвый пирог
+it0632	plum candy	Сливовая конфета
+it0635	ripe pulp	Спелая мякоть
+it0637	raisin	Изюм
+it0638	golden raisin	Золотистый изюм
+it0639	dried currant	Коринка
+it0640	prune	Чернослив
+it0641	dried fig	Сушёный инжир
+it0642	dried apricot	Курага
+it0643	dried cranberry	Сушёная клюква
+it0644	dried apple	Сушёное яблоко
+it0645	dried persimmon	Сушёная хурма
+it0646	dried mulberry	Сушёная шелковица
+it0647	dried blueberry	Сушёная голубика
+it0648	dried cherry	Сушёная вишня
+it0649	glacé cherry	Коктейльная вишня
+it0650	mixed dried fruit	Смесь сухофруктов
+it0651	candied fruit	Цукаты
+it0652	red date	Унаби (красный финик)
+it0653	black date	Чёрный унаби
+it0654	candied date	Засахаренный унаби
+it0655	medjool date	Финик меджул
+it0656	date syrup	Финиковый сироп
+it0657	date paste	Паста из унаби
+it0658	dried longan	Сушёный лонган
+it0659	salted dried plum	Солёная сушёная слива
+it0660	smoked dark plum	Тёмная копчёная слива
+it0661	sour plum drink	Кислый сливовый напиток
+it0662	sour plum powder	Порошок кислой сливы
+it0663	hawthorn flakes	Пластинки из боярышника
+it0664	hawthorn cake	Пастила из боярышника
+it0665	hawthorn roll	Рулет из боярышника
+it0666	dried rosehip	Сушёный шиповник
+it0667	monk fruit	Архат (ло хань го)
+it0668	dried fruit tea	Чай из сухофруктов
+it0669	Christmas pudding	Рождественский пудинг
+it0670	fruitcake	Фруктовый кекс
+it0671	raisin bread	Хлеб с изюмом
+it0672	jam	Варенье
+it0674	pomace	Выжимки
+it0676	late-harvest grape	Виноград позднего сбора
+it0677	botrytis	Благородная гниль
+it0678	raisin wine	Изюмное вино
+it0679	toasted dried fruit	Поджаренные сухофрукты
+it0680	trail mix	Смесь орехов и сухофруктов
+it0681	dried apple rings	Сушёные яблочные кольца
+it0682	candied ginger	Засахаренный имбирь
+it0683	candied peel	Засахаренная цедра
+it0684	dried ume	Сушёная умэ
+it0685	aged fruit chutney	Выдержанный фруктовый чатни
+it0686	jam tart	Тарталетка с джемом
+it0703	jasmine tea	Жасминовый чай
+it0713	rose water	Розовая вода
+it0716	rose candy	Розовая конфета
+it0717	rose jam	Варенье из роз
+it0731	violet candy	Фиалковая конфета
+it0739	osmanthus	Османтус
+it0740	osmanthus syrup	Сироп из османтуса
+it0741	mimosa	Мимоза
+it0742	linden blossom	Липовый цвет
+it0743	calendula	Календула
+it0744	sunflower	Подсолнух
+it0745	rapeseed blossom	Цвет рапса
+it0746	wintersweet	Химонант
+it0747	beeswax	Пчелиный воск
+it0748	nectar	Нектар
+it0749	pollen	Пыльца
+it0752	chrysanthemum	Хризантема
+it0754	chrysanthemum tea	Чай из хризантемы
+it0755	elderflower	Цвет бузины
+it0758	roselle	Каркаде (розелла)
+it0799	green leaf	Зелёный лист
+it0800	young leaves	Молодые листья
+it0804	tomato leaf	Лист томата
+it0806	fig leaf	Лист инжира
+it0807	vine leaf	Виноградный лист
+it0810	lotus leaf	Лист лотоса
+it0811	banana leaf	Банановый лист
+it0812	bamboo wrapper leaf	Бамбуковый лист для обёртки
+it0813	fern	Папоротник
+it0814	nettle	Крапива
+it0815	dandelion greens	Листья одуванчика
+it0817	green walnut husk	Зелёная скорлупа грецкого ореха
+it0818	corn silk	Кукурузные рыльца
+it0819	corn husk	Обёртка кукурузного початка
+it0820	sugarcane	Сахарный тростник
+it0822	unripe fruit	Незрелый фрукт
+it0823	green tomato	Зелёный томат
+it0824	cucumber	Огурец
+it0825	cucumber peel	Огуречная кожура
+it0826	green pea pod	Стручок зелёного горошка
+it0827	pea shoots	Побеги гороха
+it0828	sprouts	Проростки
+it0829	wheatgrass juice	Сок ростков пшеницы
+it0830	matcha	Матча
+it0831	grassy olive oil	Травянистое оливковое масло
+it0832	raw soybeans	Сырые соевые бобы
+it0842	aloe vera	Алоэ вера
+it0847	mung bean soup	Суп из бобов мунг
+it0848	pea soup	Гороховый суп
+it0850	basil	Базилик
+it0851	Thai basil	Тайский базилик
+it0852	thyme	Тимьян
+it0853	lemon thyme	Лимонный тимьян
+it0854	rosemary	Розмарин
+it0855	oregano	Орегано
+it0856	marjoram	Майоран
+it0857	sage	Шалфей
+it0858	bay leaf	Лавровый лист
+it0859	tarragon	Эстрагон
+it0860	dill	Укроп
+it0861	parsley	Петрушка
+it0862	chervil	Кервель
+it0863	cilantro	Кинза
+it0864	fennel fronds	Зелень фенхеля
+it0865	fennel	Фенхель
+it0866	hyssop	Иссоп
+it0867	savory	Чабер
+it0868	rue	Рута
+it0869	borage	Огуречная трава
+it0870	herbes de Provence	Прованские травы
+it0871	dried herbs	Сушёные травы
+it0873	mint	Мята
+it0874	spearmint	Мята колосистая
+it0875	peppermint	Мята перечная
+it0877	wintergreen	Гаультерия
+it0878	mint candy	Мятная конфета
+it0879	mint tea	Мятный чай
+it0882	lemon balm	Мелисса
+it0883	shiso	Сисо
+it0884	lemongrass	Лемонграсс
+it0885	culantro	Длинный кориандр
+it0886	laksa leaf	Вьетнамский кориандр
+it0887	curry leaf	Лист карри
+it0888	pandan	Пандан
+it0889	mugwort	Полынь (чернобыльник)
+it0890	houttuynia	Хауттюйния
+it0891	Korean mint	Корейская мята
+it0894	chamomile	Ромашка
+it0895	licorice root	Корень солодки
+it0896	ginseng	Женьшень
+it0897	dang gui	Дягиль китайский (дангуй)
+it0898	astragalus	Астрагал
+it0899	Chinese herbal medicine	Китайские лекарственные травы
+it0901	wormwood	Полынь горькая
+it0902	verbena	Вербена
+it0903	lemon verbena	Лимонная вербена
+it0904	yarrow	Тысячелистник
+it0906	eucalyptus	Эвкалипт
+it0910	herbal tea	Травяной чай
+it0911	cooling herbal tea	Охлаждающий травяной чай
+it0912	bitter herbs	Горькие травы
+it0913	gentian	Горечавка
+it0914	cinchona	Хинная кора
+it0915	tonic water	Тоник
+it0916	bitters	Биттер
+it0917	juniper berry	Можжевеловая ягода
+it0918	dandelion root	Корень одуванчика
+it0919	goji leaf	Лист годжи
+it0920	ginkgo leaf	Лист гинкго
+it0921	schizonepeta	Схизонепета
+it0922	herb butter	Масло с травами
+it0923	pesto	Песто
+it0924	herb bread	Хлеб с травами
+it0925	rosemary potatoes	Картофель с розмарином
+it0926	herb salt	Соль с травами
+it0927	herbal liqueur	Травяной ликёр
+it0928	Chartreuse	Шартрез
+it0931	mint chocolate	Мятный шоколад
+it0932	herbal syrup	Травяной сироп
+it0933	loquat syrup	Сироп из локвы
+it0934	thyme honey	Тимьяновый мёд
+it0935	thyme tea	Чай с тимьяном
+it0937	onion	Репчатый лук
+it0938	raw onion	Сырой лук
+it0939	sautéed onion	Пассерованный лук
+it0940	garlic	Чеснок
+it0941	raw garlic	Сырой чеснок
+it0942	roasted garlic	Печёный чеснок
+it0943	garlic oil	Чесночное масло
+it0944	garlic sprouts	Чесночные стрелки
+it0945	Chinese chives	Джусай
+it0946	chives	Шнитт-лук
+it0947	scallion	Лук-батун
+it0948	shallot	Лук-шалот
+it0949	yellow chives	Жёлтый джусай
+it0952	onion soup	Луковый суп
+it0953	cabbage	Белокочанная капуста
+it0954	boiled cabbage	Варёная капуста
+it0955	broccoli	Брокколи
+it0956	cauliflower	Цветная капуста
+it0957	Brussels sprouts	Брюссельская капуста
+it0958	kale	Кудрявая капуста
+it0959	napa cabbage	Пекинская капуста
+it0960	bok choy	Пак-чой
+it0961	mustard greens	Листовая горчица
+it0962	Chinese broccoli	Китайская брокколи
+it0963	yu choy	Чой-сум
+it0964	daikon	Дайкон
+it0965	radish	Редис
+it0966	turnip	Репа
+it0967	watercress	Водяной кресс
+it0968	arugula	Руккола
+it0969	carrot	Морковь
+it0970	potato	Картофель
+it0971	raw potato	Сырой картофель
+it0972	boiled potato	Варёный картофель
+it0973	mashed potato	Картофельное пюре
+it0974	sweet potato	Батат
+it0975	roasted sweet potato	Печёный батат
+it0976	celeriac	Корневой сельдерей
+it0977	parsnip	Пастернак
+it0978	yam	Ямс
+it0979	taro	Таро
+it0980	lotus root	Корень лотоса
+it0981	bamboo shoot	Побег бамбука
+it0982	rhubarb	Ревень
+it0983	tomato	Томат
+it0984	ripe tomato	Спелый томат
+it0985	tomato sauce	Томатный соус
+it0986	tomato paste	Томатная паста
+it0987	sun-dried tomato	Вяленые томаты
+it0988	eggplant	Баклажан
+it0989	roasted eggplant	Печёный баклажан
+it0990	green bell pepper	Зелёный сладкий перец
+it0991	red bell pepper	Красный сладкий перец
+it0992	roasted bell pepper	Печёный сладкий перец
+it0994	zucchini	Кабачок
+it0995	pumpkin	Тыква
+it0996	winter melon	Восковая тыква
+it0997	bitter melon	Горькая дыня
+it0998	luffa	Люффа
+it0999	okra	Бамия
+it1000	corn	Кукуруза
+it1001	sweet corn	Сладкая кукуруза
+it1002	boiled corn	Варёная кукуруза
+it1003	canned corn	Консервированная кукуруза
+it1004	green peas	Зелёный горошек
+it1005	canned peas	Консервированный горошек
+it1006	fava bean	Конские бобы
+it1007	green beans	Стручковая фасоль
+it1008	edamame	Эдамаме
+it1009	bean sprouts	Проростки бобов
+it1010	spinach	Шпинат
+it1011	lettuce	Салат-латук
+it1012	endive	Эндивий
+it1013	chicory	Цикорий
+it1014	celery	Сельдерей
+it1015	celtuce	Стеблевой салат
+it1016	water spinach	Водяной шпинат
+it1017	chrysanthemum greens	Листовая хризантема
+it1018	toon shoots	Побеги туны
+it1019	shepherd's purse	Пастушья сумка
+it1020	purslane	Портулак
+it1021	amaranth greens	Листья амаранта
+it1022	asparagus	Спаржа
+it1023	artichoke	Артишок
+it1024	green olive	Зелёная оливка
+it1025	black olive	Чёрная оливка
+it1026	caper	Каперсы
+it1027	tofu	Тофу
+it1028	vegetable broth	Овощной бульон
+it1029	boiled vegetables	Варёные овощи
+it1030	vegetable juice	Овощной сок
+it1031	canned vegetables	Консервированные овощи
+it1032	roasted vegetables	Печёные овощи
+it1033	vegetable stew	Овощное рагу
+it1036	cold dressed vegetables	Холодные заправленные овощи
+it1037	garden salad	Овощной салат
+it1038	stir-fried greens	Зелень стир-фрай
+it1039	mushroom	Шампиньон
+it1040	raw mushroom	Сырой гриб
+it1041	sautéed mushroom	Жареные грибы
+it1042	shiitake	Шиитаке
+it1043	dried shiitake	Сушёный шиитаке
+it1044	porcini	Белый гриб
+it1045	dried porcini	Сушёный белый гриб
+it1046	matsutake	Мацутакэ
+it1047	chanterelle	Лисичка
+it1048	morel	Сморчок
+it1049	oyster mushroom	Вешенка
+it1050	enoki	Эноки
+it1051	wood ear	Древесное ухо
+it1052	snow fungus	Снежный гриб
+it1053	bamboo fungus	Бамбуковый гриб
+it1054	truffle	Трюфель
+it1055	black truffle	Чёрный трюфель
+it1056	white truffle	Белый трюфель
+it1057	truffle oil	Трюфельное масло
+it1058	mushroom soup	Грибной суп
+it1059	mycelium	Мицелий
+it1081	beetroot	Свёкла
+it1082	burdock root	Корень лопуха
+it1083	potato skin	Картофельная кожура
+it1086	pu-erh	Пуэр
+it1195	cinnamon	Корица
+it1196	cassia	Кассия
+it1197	Ceylon cinnamon	Цейлонская корица
+it1198	cinnamon sugar	Сахар с корицей
+it1200	clove	Гвоздика
+it1202	nutmeg	Мускатный орех
+it1203	mace	Мускатный цвет
+it1204	allspice	Душистый перец
+it1205	cardamom	Кардамон
+it1206	black cardamom	Чёрный кардамон
+it1207	star anise	Бадьян
+it1208	aniseed	Семена аниса
+it1209	fennel seed	Семена фенхеля
+it1210	licorice candy	Лакричные конфеты
+it1211	anise liqueur	Анисовый ликёр
+it1212	caraway	Тмин
+it1213	dill seed	Семена укропа
+it1214	coriander seed	Семена кориандра
+it1215	vanilla	Ваниль
+it1216	vanilla bean	Стручок ванили
+it1218	tonka bean	Бобы тонка
+it1220	saffron	Шафран
+it1221	gingerbread spice	Пряности для имбирного пряника
+it1222	pumpkin spice	Пряности для тыквенного пирога
+it1223	five-spice	Пять специй
+it1224	chai spice	Пряности для чая масала
+it1225	mulled wine spice	Пряности для глинтвейна
+it1226	Christmas spices	Рождественские пряности
+it1227	garam masala	Гарам масала
+it1228	ras el hanout	Рас-эль-ханут
+it1229	baharat	Бахарат
+it1232	cinnamon apple	Яблоко с корицей
+it1233	spiced honey	Мёд с пряностями
+it1234	spiced tea	Пряный чай
+it1235	spiced rum	Пряный ром
+it1236	spice cookies	Пряное печенье
+it1237	clove-studded orange	Апельсин с гвоздикой
+it1238	cinnamon tea	Чай с корицей
+it1239	cardamom coffee	Кофе с кардамоном
+it1240	vanilla milkshake	Ванильный молочный коктейль
+it1241	vanilla latte	Ванильный латте
+it1242	cinnamon toast	Тост с корицей
+it1243	chili pepper	Перец чили
+it1244	dried chili	Сушёный чили
+it1245	chili powder	Молотый чили
+it1246	red pepper flakes	Хлопья красного перца
+it1247	chipotle	Чипотле
+it1248	smoked paprika	Копчёная паприка
+it1249	paprika	Паприка
+it1250	cayenne	Кайенский перец
+it1251	habanero	Хабанеро
+it1252	bird's eye chili	Тайский чили
+it1253	green chili	Зелёный чили
+it1254	chili oil	Масло чили
+it1255	hot sauce	Острый соус
+it1257	black pepper	Чёрный перец
+it1258	white pepper	Белый перец
+it1259	green peppercorn	Зелёный перец горошком
+it1260	pink peppercorn	Розовый перец
+it1261	long pepper	Длинный перец
+it1262	Sichuan pepper	Сычуаньский перец
+it1263	green Sichuan pepper	Зелёный сычуаньский перец
+it1264	sansho	Сансё
+it1265	cubeb	Кубеба
+it1267	ginger	Имбирь
+it1268	dried ginger	Сушёный имбирь
+it1269	ginger candy	Имбирная конфета
+it1270	ginger tea	Имбирный чай
+it1271	galangal	Галангал
+it1272	turmeric	Куркума
+it1273	sand ginger	Кемпферия
+it1274	horseradish	Хрен
+it1275	mustard	Горчица
+it1276	yellow mustard	Жёлтая горчица
+it1277	Dijon mustard	Дижонская горчица
+it1278	mustard seed	Семена горчицы
+it1279	wasabi	Васаби
+it1280	mustard oil	Горчичное масло
+it1281	cumin	Кумин
+it1282	nigella	Нигелла
+it1283	fenugreek	Пажитник
+it1284	celery seed	Семена сельдерея
+it1285	asafoetida	Асафетида
+it1286	curry powder	Порошок карри
+it1287	curry	Карри
+it1288	red curry paste	Красная паста карри
+it1289	green curry paste	Зелёная паста карри
+it1290	mala	Мала
+it1291	hotpot base	Основа для хого
+it1292	thirteen-spice	Смесь тринадцати специй
+it1294	horseradish sauce	Соус из хрена
+it1295	salt and pepper	Соль с перцем
+it1296	harissa	Харисса
+it1297	gochugaru	Кочукару
+it1298	spicy peanuts	Острый арахис
+it1299	chili candy	Конфета с чили
+it1300	chili chocolate	Шоколад с чили
+it1301	chili threads	Нити чили
+it1302	pickled chili chicken feet	Куриные лапки с маринованным чили
+it1303	almond	Миндаль
+it1304	toasted almond	Поджаренный миндаль
+it1305	bitter almond	Горький миндаль
+it1307	marzipan	Марципан
+it1308	almond milk	Миндальное молоко
+it1309	walnut	Грецкий орех
+it1310	hazelnut	Фундук
+it1311	roasted hazelnut	Жареный фундук
+it1312	hazelnut spread	Ореховая паста из фундука
+it1313	cashew	Кешью
+it1314	pistachio	Фисташка
+it1315	pine nut	Кедровый орех
+it1316	macadamia	Макадамия
+it1317	pecan	Пекан
+it1318	Brazil nut	Бразильский орех
+it1319	chestnut	Каштан
+it1320	roasted chestnut	Жареный каштан
+it1321	sugar-roasted chestnut	Каштаны, жаренные в сахаре
+it1322	chestnut purée	Каштановое пюре
+it1323	ginkgo nut	Орех гинкго
+it1324	peanut	Арахис
+it1325	roasted peanut	Жареный арахис
+it1326	peanut butter	Арахисовая паста
+it1328	peanut brittle	Арахисовый козинак
+it1329	peanut oil	Арахисовое масло
+it1330	soybean	Соевые бобы
+it1331	roasted soybean	Жареные соевые бобы
+it1332	kinako	Кинако
+it1333	chickpea	Нут
+it1334	lentil	Чечевица
+it1335	red bean	Красная фасоль адзуки
+it1336	red bean paste	Паста из адзуки
+it1337	mung bean	Бобы мунг
+it1338	sesame	Кунжут
+it1339	toasted sesame	Поджаренный кунжут
+it1340	black sesame	Чёрный кунжут
+it1341	sesame oil	Кунжутное масло
+it1342	tahini	Тахини
+it1343	sunflower seeds	Семечки подсолнечника
+it1344	pumpkin seeds	Тыквенные семечки
+it1345	poppy seed	Мак
+it1346	flaxseed	Льняное семя
+it1347	walnut oil	Масло грецкого ореха
+it1348	rapeseed oil	Рапсовое масло
+it1349	olive oil	Оливковое масло
+it1350	sunflower oil	Подсолнечное масло
+it1351	raw nuts	Сырые орехи
+it1352	rancid nuts	Прогорклые орехи
+it1353	nut skin	Ореховая кожица
+it1355	nut cake	Ореховый торт
+it1356	nut chocolate	Шоколад с орехами
+it1357	almond biscotti	Миндальные бискотти
+it1358	peanut soup	Арахисовый суп
+it1359	walnut pastry	Печенье с грецким орехом
+it1360	black sesame paste	Паста из чёрного кунжута
+it1361	nutty granola	Ореховая гранола
+it1362	bread	Хлеб
+it1363	bread crust	Хлебная корка
+it1364	toast	Тост
+it1365	baguette	Багет
+it1366	whole wheat bread	Цельнозерновой хлеб
+it1367	rye bread	Ржаной хлеб
+it1368	steamed bun	Паровая булочка маньтоу
+it1370	dough	Тесто
+it1371	biscuit	Печенье
+it1372	cookie	Песочное печенье
+it1373	cracker	Крекер
+it1374	waffle	Вафля
+it1375	pancake	Блинчик
+it1376	cake	Торт
+it1377	sponge cake	Бисквит
+it1378	egg tart	Яичная тарталетка
+it1379	croissant	Круассан
+it1380	pie crust	Корж для пирога
+it1381	apple pie	Яблочный пирог
+it1382	cinnamon roll	Булочка с корицей
+it1383	blueberry muffin	Маффин с голубикой
+it1384	tortilla	Тортилья
+it1385	flatbread	Лепёшка
+it1386	sesame flatbread	Лепёшка с кунжутом
+it1387	youtiao	Ютяо (жареные палочки из теста)
+it1388	cooked rice	Варёный рис
+it1389	scorched rice	Рисовая корочка
+it1390	jasmine rice	Жасминовый рис
+it1391	glutinous rice	Клейкий рис
+it1392	popcorn	Попкорн
+it1393	oatmeal	Овсяные хлопья
+it1394	porridge	Овсяная каша
+it1395	cereal	Хлопья на завтрак
+it1396	cornflakes	Кукурузные хлопья
+it1397	rice bran	Рисовые отруби
+it1398	malt	Солод
+it1399	toasted malt	Обжаренный солод
+it1401	wheat	Пшеница
+it1402	flour	Мука
+it1403	buckwheat	Гречиха
+it1404	soba	Соба
+it1405	roasted buckwheat tea	Чай из жареной гречихи
+it1406	genmaicha	Гэммайтя
+it1407	roasted barley tea	Ячменный чай
+it1408	toasted oats	Поджаренный овёс
+it1409	roasted corn	Жареная кукуруза
+it1410	hojicha	Ходзитя
+it1411	coffee	Кофе
+it1412	roasted coffee beans	Обжаренные кофейные зёрна
+it1413	freshly ground coffee	Свежемолотый кофе
+it1414	espresso	Эспрессо
+it1415	dark roast coffee	Кофе тёмной обжарки
+it1416	light roast coffee	Кофе светлой обжарки
+it1417	cold brew	Колд брю
+it1418	instant coffee	Растворимый кофе
+it1419	coffee grounds	Кофейная гуща
+it1421	cocoa	Какао
+it1422	cocoa bean	Какао-боб
+it1423	chocolate	Шоколад
+it1424	dark chocolate	Тёмный шоколад
+it1425	milk chocolate	Молочный шоколад
+it1426	hot chocolate	Горячий шоколад
+it1427	cacao nibs	Какао-крупка
+it1428	pizza	Пицца
+it1429	baked potato	Печёный картофель
+it1430	french fries	Картофель фри
+it1431	potato chips	Картофельные чипсы
+it1432	fried food	Жареное во фритюре
+it1433	fried dough	Жареное тесто
+it1434	doughnut	Пончик
+it1435	frying oil	Масло для фритюра
+it1438	mooncake	Лунный пряник
+it1439	Chinese shortbread	Китайское песочное печенье
+it1440	egg roll wafer	Яичная вафельная трубочка
+it1441	wafer	Вафельный лист
+it1442	scone	Скон
+it1443	butter cookie	Сливочное печенье
+it1444	gingerbread	Имбирный пряник
+it1445	brownie	Брауни
+it1446	pretzel	Крендель
+it1447	bagel	Бейгл
+it1448	English muffin	Английский маффин
+it1449	crumpet	Крампет
+it1450	meringue	Меренга
+it1451	macaron	Макарон
+it1452	sesame ball	Кунжутный шарик
+it1453	fried dumpling	Жареный пельмень
+it1454	baked bun	Печёный пирожок с начинкой
+it1455	scallion pancake	Лепёшка с зелёным луком
+it1456	caramel	Карамель
+it1457	light caramel	Светлая карамель
+it1458	dark caramel	Тёмная карамель
+it1459	caramelized sugar	Карамелизованный сахар
+it1460	caramel sauce	Карамельный соус
+it1461	toffee	Тоффи
+it1462	butterscotch	Баттерскотч
+it1463	nougat	Нуга
+it1464	crème brûlée	Крем-брюле
+it1465	burnt sugar	Жжёный сахар
+it1466	brown sugar	Коричневый сахар
+it1467	muscovado	Мусковадо
+it1468	maple syrup	Кленовый сироп
+it1469	maple sugar	Кленовый сахар
+it1470	molasses	Патока (меласса)
+it1471	syrup	Сироп
+it1472	golden syrup	Золотой сироп
+it1473	maltose	Мальтоза
+it1474	cane sugar	Тростниковый сахар
+it1475	sugarcane juice	Сок сахарного тростника
+it1476	palm sugar	Пальмовый сахар
+it1478	brown sugar boba	Боба с коричневым сахаром
+it1479	icing	Сахарная помадка
+it1480	glaze	Глазурь
+it1481	honey	Мёд
+it1482	buckwheat honey	Гречишный мёд
+it1483	acacia honey	Акациевый мёд
+it1484	honeycomb	Соты
+it1485	mead	Медовуха
+it1486	honey cake	Медовик
+it1487	longan honey	Лонгановый мёд
+it1488	manuka honey	Мёд манука
+it1489	candy	Конфеты
+it1490	hard candy	Леденец
+it1491	cotton candy	Сахарная вата
+it1492	marshmallow	Маршмеллоу
+it1493	toasted marshmallow	Поджаренный маршмеллоу
+it1494	gummy candy	Жевательный мармелад
+it1495	milk candy	Молочная конфета
+it1496	candied hawthorn	Боярышник в карамели на палочке
+it1497	candied nuts	Орехи в сахаре
+it1498	toffee apple	Яблоко в тоффи
+it1499	pulled sugar	Тянутый сахар
+it1500	dragon beard candy	Конфета «борода дракона»
+it1501	caramel popcorn	Карамельный попкорн
+it1502	caramelized onion	Карамелизованный лук
+it1503	caramelized banana	Карамелизованный банан
+it1504	grilled pineapple	Ананас на гриле
+it1505	caramel apple	Яблоко в карамели
+it1506	candied sweet potato	Батат в карамели
+it1507	roasted carrot	Печёная морковь
+it1508	roasted pumpkin	Печёная тыква
+it1509	caramel milk tea	Карамельный молочный чай
+it1510	caramel macchiato	Карамельный макиато
+it1516	milk	Молоко
+it1517	warm milk	Тёплое молоко
+it1518	scalded milk	Кипячёное молоко
+it1519	milk powder	Сухое молоко
+it1520	condensed milk	Сгущённое молоко
+it1521	evaporated milk	Концентрированное молоко без сахара
+it1522	cream	Сливки
+it1523	whipped cream	Взбитые сливки
+it1524	sour cream	Сметана
+it1525	butter	Сливочное масло
+it1526	melted butter	Растопленное сливочное масло
+it1527	brown butter	Масло нуазет
+it1528	ghee	Гхи
+it1530	milk fat	Молочный жир
+it1531	milk skin	Молочная пенка
+it1533	goat milk	Козье молоко
+it1534	breast milk	Грудное молоко
+it1535	infant formula	Детская молочная смесь
+it1536	cheese	Сыр
+it1537	fresh cheese	Свежий сыр
+it1538	cheddar	Чеддер
+it1539	Parmesan	Пармезан
+it1540	Brie	Бри
+it1541	Camembert	Камамбер
+it1542	blue cheese	Голубой сыр
+it1543	goat cheese	Козий сыр
+it1544	sheep cheese	Овечий сыр
+it1545	mozzarella	Моцарелла
+it1546	cream cheese	Сливочный сыр
+it1547	Swiss cheese	Швейцарский сыр
+it1548	washed-rind cheese	Сыр с мытой коркой
+it1549	stinky cheese	Вонючий сыр
+it1550	cheese rind	Сырная корка
+it1551	melted cheese	Расплавленный сыр
+it1552	baked cheese	Запечённый сыр
+it1553	cheesecake	Чизкейк
+it1554	fondue	Фондю
+it1555	dried milk curd	Сушёный творог
+it1556	yogurt	Йогурт
+it1557	fruit yogurt	Фруктовый йогурт
+it1558	kefir	Кефир
+it1559	buttermilk	Пахта
+it1560	whey	Сыворотка
+it1561	kumis	Кумыс
+it1562	sour milk	Скисшее молоко
+it1563	spoiled milk	Испорченное молоко
+it1564	milkshake	Молочный коктейль
+it1565	ice cream	Мороженое
+it1566	vanilla ice cream	Ванильное мороженое
+it1567	milk tea	Молочный чай
+it1568	latte	Латте
+it1569	custard	Заварной крем
+it1570	custard pudding	Яичный пудинг
+it1571	cream cake	Торт со сливками
+it1572	cream puff	Профитроль
+it1573	vanilla cream	Ванильный крем
+it1574	cream soup	Крем-суп
+it1575	béchamel	Бешамель
+it1576	butter tea	Чай с маслом
+it1577	milk pudding	Молочный пудинг
+it1578	creamy pasta	Паста в сливочном соусе
+it1580	soy milk	Соевое молоко
+it1581	oat milk	Овсяное молоко
+it1582	rice milk	Рисовое молоко
+it1583	cashew milk	Молоко кешью
+it1584	wine	Вино
+it1585	red wine	Красное вино
+it1586	white wine	Белое вино
+it1587	sparkling wine	Игристое вино
+it1588	champagne	Шампанское
+it1589	lees	Винный осадок
+it1590	aged wine	Выдержанное вино
+it1591	sherry	Херес
+it1592	port	Портвейн
+it1593	Madeira	Мадера
+it1594	vermouth	Вермут
+it1595	cider	Сидр
+it1596	perry	Перри (грушевый сидр)
+it1597	umeshu	Умэсю
+it1598	fruit wine	Плодовое вино
+it1599	Brettanomyces	Бреттаномицеты
+it1600	volatile acidity	Летучая кислотность
+it1602	rice wine	Рисовое вино
+it1603	Shaoxing wine	Шаосинское вино
+it1604	sake	Сакэ
+it1605	sweet fermented rice	Сладкий ферментированный рис
+it1606	makgeolli	Макколли
+it1607	baijiu	Байцзю
+it1608	sauce-aroma baijiu	Байцзю с соусным ароматом
+it1609	strong-aroma baijiu	Байцзю с сильным ароматом
+it1610	light-aroma baijiu	Байцзю с лёгким ароматом
+it1611	sorghum spirit	Водка из сорго
+it1612	shochu	Сётю
+it1613	whisky	Виски
+it1614	bourbon	Бурбон
+it1615	rum	Ром
+it1616	brandy	Бренди
+it1617	cognac	Коньяк
+it1618	gin	Джин
+it1619	vodka	Водка
+it1620	tequila	Текила
+it1621	liqueur	Ликёр
+it1625	beer	Пиво
+it1626	lager	Лагер
+it1627	ale	Эль
+it1628	IPA	IPA
+it1629	stout	Стаут
+it1630	wheat beer	Пшеничное пиво
+it1631	sour beer	Кислое пиво
+it1632	hops	Хмель
+it1633	yeast	Дрожжи
+it1634	baker's yeast	Хлебопекарные дрожжи
+it1635	brewer's yeast	Пивные дрожжи
+it1636	yeast extract	Дрожжевой экстракт
+it1637	sourdough	Закваска
+it1638	rising dough	Поднимающееся тесто
+it1639	spent grain	Пивная дробина
+it1640	kvass	Квас
+it1642	vinegar	Уксус
+it1643	white vinegar	Белый уксус
+it1644	rice vinegar	Рисовый уксус
+it1645	aged black vinegar	Выдержанный чёрный уксус
+it1646	balsamic vinegar	Бальзамический уксус
+it1647	apple cider vinegar	Яблочный уксус
+it1648	red wine vinegar	Красный винный уксус
+it1650	sauerkraut	Квашеная капуста
+it1651	kimchi	Кимчи
+it1652	pickles	Солёные огурцы
+it1653	pickled chili	Маринованный чили
+it1654	fermented bamboo shoot	Ферментированный побег бамбука
+it1655	pickled long beans	Квашеная длинная фасоль
+it1656	preserved mustard greens	Сушёная квашеная листовая горчица
+it1657	zha cai	Чжацай
+it1658	dried radish pickle	Вяленая солёная редька
+it1659	sour broth	Кислый бульон
+it1660	kombucha	Комбуча
+it1661	soy sauce	Соевый соус
+it1662	light soy sauce	Светлый соевый соус
+it1663	dark soy sauce	Тёмный соевый соус
+it1664	miso	Мисо
+it1665	doubanjiang	Доубаньцзян
+it1666	fermented black beans	Ферментированные чёрные бобы
+it1667	fermented tofu	Ферментированный тофу
+it1668	stinky tofu	Вонючий тофу
+it1669	natto	Натто
+it1670	tempeh	Темпе
+it1671	sweet bean paste	Сладкая мучная паста
+it1672	yellow soybean paste	Жёлтая соевая паста
+it1673	green tea	Зелёный чай
+it1674	black tea	Чёрный чай
+it1675	oolong	Улун
+it1676	Tieguanyin	Те гуань инь
+it1677	rock oolong	Утёсный улун
+it1678	white tea	Белый чай
+it1679	dark tea	Тёмный чай (хэй ча)
+it1680	Earl Grey	Эрл грей
+it1681	yerba mate	Йерба мате
+it1682	aged tea	Выдержанный чай
+it1683	tea egg	Чайное яйцо
+it1701	fermented batter	Забродившее жидкое тесто
+it1702	mash	Затор
+it1703	beef	Говядина
+it1704	raw beef	Сырая говядина
+it1705	roast beef	Ростбиф
+it1706	steak	Стейк
+it1707	seared steak	Обжаренный стейк
+it1708	beef broth	Говяжий бульон
+it1709	beef tallow	Говяжий жир
+it1710	beef jerky	Вяленая говядина
+it1711	lamb	Баранина
+it1713	grilled lamb	Баранина на гриле
+it1714	pork	Свинина
+it1715	roast pork	Жареная свинина
+it1716	lard	Смалец
+it1717	pork belly	Свиная грудинка
+it1718	bacon	Бекон
+it1719	ham	Ветчина
+it1720	Jinhua ham	Цзиньхуаская ветчина
+it1721	jamón ibérico	Хамон иберико
+it1722	sausage	Колбаса
+it1723	Chinese sausage	Китайская колбаса
+it1724	salami	Салями
+it1725	pork floss	Мясной пух
+it1726	dried meat slices	Пластинки сушёного мяса
+it1727	venison	Оленина
+it1728	game	Дичь
+it1729	chicken	Курица
+it1730	roast chicken	Жареная курица
+it1731	chicken soup	Куриный суп
+it1732	chicken skin	Куриная кожа
+it1733	fried chicken	Курица во фритюре
+it1734	duck	Утка
+it1735	roast duck	Жареная утка
+it1736	foie gras	Фуа-гра
+it1737	egg	Яйцо
+it1738	boiled egg	Варёное яйцо
+it1739	fried egg	Яичница-глазунья
+it1740	egg yolk	Яичный желток
+it1741	salted egg	Солёное яйцо
+it1742	century egg	Столетнее яйцо
+it1743	offal	Субпродукты
+it1744	liver	Печень
+it1745	blood	Кровь
+it1746	bone	Кость
+it1747	bone broth	Костный бульон
+it1748	stock	Бульон
+it1749	gravy	Мясная подлива
+it1750	braising liquid	Пряный отвар для тушения
+it1751	braised pork	Тушёная свинина
+it1752	red-braised pork	Красно-тушёная свинина
+it1753	stewed meat	Тушёное мясо
+it1754	minced meat	Фарш
+it1755	hamburger	Гамбургер
+it1756	barbecue	Барбекю
+it1757	kebab	Шашлык
+it1758	raw meat	Сырое мясо
+it1760	animal fat	Животный жир
+it1762	chicken bouillon	Куриный бульонный порошок
+it1819	liquid smoke	Жидкий дым
+it1820	smoked meat	Копчёное мясо
+it1821	smoked cured pork	Копчёно-вяленая свинина
+it1822	smoked fish	Копчёная рыба
+it1823	smoked salmon	Копчёный лосось
+it1824	smoked cheese	Копчёный сыр
+it1825	lapsang souchong	Лапсанг сушонг
+it1826	peaty whisky	Торфяной виски
+it1827	peat smoke	Торфяной дым
+it1828	mezcal	Мескаль
+it1829	smoked salt	Копчёная соль
+it1830	tea-smoked duck	Утка, копчённая на чае
+it1831	smoked almonds	Копчёный миндаль
+it1832	smoked maple	Копчёный кленовый сироп
+it1833	smoked olive oil	Копчёное оливковое масло
+it1871	sea salt	Морская соль
+it1874	seaweed	Водоросли
+it1875	nori	Нори
+it1876	kelp	Ламинария
+it1877	wakame	Вакамэ
+it1885	ice	Лёд
+it1891	fish	Рыба
+it1892	raw fish	Сырая рыба
+it1894	salmon	Лосось
+it1895	tuna	Тунец
+it1896	sardine	Сардина
+it1897	anchovy	Анчоус
+it1898	mackerel	Скумбрия
+it1899	eel	Угорь
+it1900	grilled fish	Рыба на гриле
+it1901	poached fish	Припущенная рыба
+it1902	fish soup	Рыбный суп
+it1903	fish sauce	Рыбный соус
+it1904	dried fish	Вяленая рыба
+it1905	salted fish	Солёная рыба
+it1906	fish roe	Рыбья икра
+it1907	caviar	Чёрная икра
+it1908	mentaiko	Ментайко
+it1909	fish oil	Рыбий жир
+it1911	fermented fish	Ферментированная рыба
+it1912	rotten fish	Тухлая рыба
+it1913	freshwater fish	Пресноводная рыба
+it1915	sushi	Суши
+it1916	fish ball	Рыбный шарик
+it1917	shrimp	Креветка
+it1918	grilled shrimp	Креветка на гриле
+it1919	dried shrimp	Сушёная креветка
+it1920	shrimp paste	Креветочная паста
+it1921	crab	Краб
+it1922	crab roe	Икра краба
+it1923	lobster	Омар
+it1924	shellfish	Моллюски и ракообразные
+it1925	oyster	Устрица
+it1926	oyster sauce	Устричный соус
+it1927	clam	Вонголе
+it1928	scallop	Морской гребешок
+it1929	mussel	Мидия
+it1930	squid	Кальмар
+it1931	grilled squid	Кальмар на гриле
+it1932	octopus	Осьминог
+it1933	sea urchin	Морской ёж
+it1934	sea cucumber	Трепанг
+it1937	seafood bisque	Биск из морепродуктов
+it1946	salt	Соль
+it1953	mineral water	Минеральная вода
+it1954	sparkling water	Газированная вода
+fd0001	brown rice	Бурый рис
+fd0002	fried rice	Жареный рис
+fd0003	egg fried rice	Жареный рис с яйцом
+fd0004	sushi rice	Рис для суши
+fd0005	rice ball	Онигири
+fd0006	rice bowl with topping	Боул с рисом
+fd0007	curry rice	Рис с карри
+fd0008	bibimbap	Пибимпап
+fd0009	claypot rice	Рис в глиняном горшочке
+fd0010	Hainanese chicken rice	Рис с курицей по-хайнаньски
+fd0011	coconut rice (nasi lemak)	Наси лемак (рис в кокосовом молоке)
+fd0012	biryani	Бирьяни
+fd0013	pilaf	Плов
+fd0014	paella	Паэлья
+fd0015	risotto	Ризотто
+fd0016	sticky rice	Клейкий рис
+fd0017	eight-treasure rice	Рис «Восемь сокровищ»
+fd0018	zongzi	Цзунцзы
+fd0019	black rice	Чёрный рис
+fd0020	mixed-grain rice	Рис с разными крупами
+fd0021	turmeric rice	Рис с куркумой
+fd0022	saffron rice	Рис с шафраном
+fd0023	rice and beans	Рис с фасолью
+fd0024	tomato rice (jollof)	Джолоф (рис с томатами)
+fd0025	rice with tea (ochazuke)	Отядзукэ (рис с чаем)
+fd0026	day-old rice	Вчерашний рис
+fd0027	sliced rice cake	Рисовые клёцки ломтиками
+fd0028	stuffed vine leaves	Долма
+fd0029	rice in a leaf parcel	Рис, завёрнутый в лист
+fd0030	wheat noodles	Пшеничная лапша
+fd0031	ramen	Рамен
+fd0032	hand-pulled beef noodles	Ланьчжоуская тянутая лапша
+fd0033	beef noodle soup	Суп с лапшой и говядиной
+fd0034	knife-cut noodles	Строганая лапша
+fd0035	noodles with soybean paste	Чжацзянмянь
+fd0036	dandan noodles	Лапша дань-дань
+fd0037	hot dry noodles	Уханьская лапша с кунжутной пастой
+fd0038	Korean cold noodles	Корейская холодная лапша
+fd0039	fried noodles	Жареная лапша
+fd0040	instant noodles	Лапша быстрого приготовления
+fd0041	rice noodles	Рисовая лапша
+fd0042	rice vermicelli	Тонкая рисовая лапша
+fd0043	flat rice noodles	Плоская рисовая лапша
+fd0044	pho	Суп фо
+fd0045	pad thai	Пад тай
+fd0046	laksa	Лакса
+fd0047	glass noodles	Фунчоза
+fd0048	somen noodles	Сомэн
+fd0049	cold soba	Холодная соба
+fd0050	hot and sour noodles	Кисло-острая лапша
+fd0051	river snail noodles	Лапша с речными улитками
+fd0052	spaghetti	Спагетти
+fd0053	macaroni	Макароны
+fd0054	lasagne	Лазанья
+fd0055	pasta with tomato sauce	Паста с томатным соусом
+fd0056	spaghetti bolognese	Спагетти болоньезе
+fd0057	carbonara	Паста карбонара
+fd0058	pasta with pesto	Паста с песто
+fd0059	garlic and oil pasta	Паста с чесноком и маслом
+fd0060	macaroni cheese	Макароны с сыром
+fd0061	tortellini	Тортеллини
+fd0062	ravioli	Равиоли
+fd0063	gnocchi	Ньокки
+fd0064	couscous	Кускус
+fd0065	egg noodles	Яичная лапша
+fd0066	spätzle	Шпецле
+fd0067	dumplings	Китайские пельмени
+fd0069	steamed dumplings	Китайские пельмени на пару
+fd0070	wonton	Вонтоны
+fd0071	pan-fried pork buns	Жареные баоцзы со свининой
+fd0072	steamed stuffed buns	Баоцзы
+fd0073	barbecue pork buns	Булочки со свининой чар сиу
+fd0074	red bean buns	Булочки с пастой из адзуки
+fd0075	steamed twisted rolls	Витые булочки на пару
+fd0076	shumai	Шумай
+fd0077	prawn dumplings	Пельмени с креветками на пару
+fd0078	rice noodle rolls	Рулетики из рисового теста
+fd0079	pelmeni	Пельмени
+fd0080	pierogi	Польские пироги (вареники)
+fd0081	khinkali	Хинкали
+fd0082	manti	Манты
+fd0083	momo	Момо
+fd0084	samosa	Самоса
+fd0085	empanada	Эмпанада
+fd0086	tamales	Тамале
+fd0087	spring rolls	Спринг-роллы
+fd0088	fresh summer rolls	Свежие роллы в рисовой бумаге
+fd0089	piroshki	Пирожки
+fd0090	white bread	Белый хлеб
+fd0092	sourdough bread	Хлеб на закваске
+fd0093	brioche	Бриошь
+fd0094	ciabatta	Чиабатта
+fd0095	focaccia	Фокачча
+fd0096	pita	Пита
+fd0097	naan	Наан
+fd0098	chapati	Чапати
+fd0099	roti canai	Роти чанай
+fd0100	dosa	Доса
+fd0101	tacos	Тако
+fd0102	burrito	Буррито
+fd0103	quesadilla	Кесадилья
+fd0104	jianbing	Цзяньбин
+fd0105	flaky scallion pancake	Слоёная лепёшка с зелёным луком
+fd0106	roujiamo	Жоуцзямо
+fd0107	sandwich	Сэндвич
+fd0108	ham sandwich	Бутерброд с ветчиной
+fd0109	grilled cheese sandwich	Горячий бутерброд с сыром
+fd0110	baguette sandwich	Сэндвич в багете
+fd0111	banh mi	Бань ми
+fd0112	club sandwich	Клаб-сэндвич
+fd0113	avocado toast	Тост с авокадо
+fd0114	garlic bread	Чесночный хлеб
+fd0115	cornbread	Кукурузный хлеб
+fd0116	rusks	Сухари
+fd0117	breadcrumbs	Панировочные сухари
+fd0118	croutons	Сухарики
+fd0119	leavened flatbread	Дрожжевая лепёшка
+fd0120	savoury egg crepe	Блин с яйцом
+fd0121	crepes	Тонкие блины
+fd0122	French toast	Французский тост
+fd0123	tea sandwiches	Сэндвичи к чаю
+fd0124	calzone	Кальцоне
+fd0125	pide	Пиде
+fd0126	simit	Симит
+fd0127	plain rice porridge	Рисовая каша на воде
+fd0128	century egg and pork congee	Рисовая каша со свининой и столетним яйцом
+fd0129	millet porridge	Пшённая каша
+fd0130	eight-treasure porridge	Каша «Восемь сокровищ»
+fd0131	mung bean porridge	Каша с машем
+fd0132	maize porridge	Кукурузная каша
+fd0133	polenta	Полента
+fd0134	semolina porridge	Манная каша
+fd0135	buckwheat kasha	Гречневая каша
+fd0136	ground rice gruel	Жидкая каша из молотого риса
+fd0137	oatmeal with milk	Овсянка на молоке
+fd0138	overnight oats	Ленивая овсянка
+fd0139	muesli	Мюсли
+fd0140	granola	Гранола
+fd0141	breakfast cereal	Сухой завтрак
+fd0142	tsampa	Цампа
+fd0143	clear broth	Прозрачный бульон
+fd0144	tomato and egg soup	Томатный суп с яйцом
+fd0145	seaweed egg soup	Суп с нори и яйцом
+fd0146	hot and sour soup	Кисло-острый суп
+fd0147	miso soup	Мисо-суп
+fd0148	sweetcorn soup	Кукурузный суп
+fd0149	pumpkin soup	Тыквенный суп
+fd0150	cream of mushroom soup	Грибной крем-суп
+fd0151	tomato soup	Томатный суп
+fd0152	potato soup	Картофельный суп
+fd0153	gazpacho	Гаспачо
+fd0154	borscht	Борщ
+fd0155	clam chowder	Клэм-чаудер
+fd0156	bisque	Биск
+fd0157	bouillabaisse	Буйабес
+fd0158	tom yum	Том ям
+fd0159	coconut chicken soup	Куриный суп на кокосовом молоке
+fd0160	minestrone	Минестроне
+fd0161	lentil soup	Чечевичный суп
+fd0162	bean soup	Фасолевый суп
+fd0163	pork rib soup	Суп на свиных рёбрышках
+fd0164	oxtail soup	Суп из бычьих хвостов
+fd0165	ginseng chicken soup	Самгетхан
+fd0166	tripe soup	Суп из рубца
+fd0167	mutton soup	Суп из баранины
+fd0168	fish head soup	Суп из рыбьей головы
+fd0169	harira	Харира
+fd0170	yoghurt soup	Йогуртовый суп
+fd0171	soup with dough pieces	Суп с кусочками теста
+fd0172	French onion soup with cheese	Французский луковый суп с сыром
+fd0173	beef stew	Тушёная говядина
+fd0174	beef bourguignon	Бёф бургиньон
+fd0175	goulash	Гуляш
+fd0176	braised beef brisket	Тушёная говяжья грудинка
+fd0177	beef and potato stew	Говядина, тушённая с картофелем
+fd0178	chicken and mushroom stew	Курица, тушённая с грибами
+fd0179	coq au vin	Петух в вине
+fd0180	tagine	Тажин
+fd0181	tofu in clay pot	Тофу в горшочке
+fd0182	doenjang jjigae	Твенджан-ччиге
+fd0183	kimchi stew	Кимчи-ччиге
+fd0184	army stew	Корейский армейский суп
+fd0185	soft tofu stew	Сундубу-ччиге
+fd0186	sukiyaki	Сукияки
+fd0187	oden	Одэн
+fd0188	cassoulet	Кассуле
+fd0189	feijoada	Фейжоада
+fd0190	chilli con carne	Чили кон карне
+fd0191	Irish stew	Ирландское рагу
+fd0192	ratatouille	Рататуй
+fd0193	mixed vegetable stew	Овощное рагу
+fd0194	pork belly with preserved greens	Свиная грудинка с солёной горчицей
+fd0195	steamed pork with rice flour	Свинина на пару в рисовой муке
+fd0196	braised pork meatballs	Тефтели «Львиная голова»
+fd0197	stewed beans	Тушёная фасоль
+fd0198	chickpea stew	Тушёный нут
+fd0199	cassava leaf stew	Рагу из листьев маниоки
+fd0200	groundnut stew	Арахисовое рагу
+fd0201	casserole	Жаркое в горшочке
+fd0202	clear-broth hotpot	Хого на прозрачном бульоне
+fd0203	mala hotpot	Хого мала
+fd0204	malatang	Малатан
+fd0205	lamb hotpot	Хого с бараниной
+fd0206	shabu-shabu	Сябу-сябу
+fd0207	maocai	Маоцай
+fd0208	Japanese curry	Японское карри
+fd0209	butter chicken	Баттер чикен
+fd0210	chicken tikka masala	Курица тикка масала
+fd0211	green curry with chicken	Зелёное карри с курицей
+fd0212	red curry with beef	Красное карри с говядиной
+fd0213	massaman curry	Карри массаман
+fd0214	rendang	Ренданг
+fd0215	dal	Дал
+fd0216	palak paneer	Палак панир
+fd0217	chana masala	Чана масала
+fd0218	fish curry	Рыбное карри
+fd0219	aloo gobi	Алу гоби
+fd0220	sweet and sour ribs	Рёбрышки в кисло-сладком соусе
+fd0221	sweet and sour pork	Свинина в кисло-сладком соусе
+fd0222	twice-cooked pork	Дважды приготовленная свинина
+fd0223	shredded pork in garlic sauce	Свиная соломка в чесночном соусе
+fd0224	kung pao chicken	Курица гунбао
+fd0225	chicken with dried chillies	Курица с сушёным чили
+fd0226	three-cup chicken	Курица «Три чашки»
+fd0227	poached chicken	Отварная курица по-кантонски
+fd0228	salt-baked chicken	Курица, запечённая в соли
+fd0229	chicken in chilli oil	Курица в масле чили
+fd0230	char siu	Свинина чар сиу
+fd0231	Peking duck	Утка по-пекински
+fd0232	Dongpo pork	Свинина дунпо
+fd0233	pork with green peppers	Свинина с зелёным перцем
+fd0234	cumin lamb	Баранина с зирой
+fd0235	beef in chilli broth	Говядина в остром бульоне
+fd0236	sizzling beef	Говядина на раскалённой сковороде
+fd0237	tonkatsu	Тонкацу
+fd0238	schnitzel	Шницель
+fd0239	meatballs	Фрикадельки
+fd0240	meat loaf	Мясной хлеб
+fd0241	hamburg steak	Рубленый бифштекс
+fd0242	teriyaki chicken	Курица терияки
+fd0243	fried chicken pieces	Жареные кусочки курицы
+fd0244	karaage	Караагэ
+fd0245	Korean barbecue	Корейское барбекю
+fd0246	grilled ribs	Рёбрышки на гриле
+fd0247	lamb chops	Бараньи отбивные
+fd0248	pork chop	Свиная отбивная
+fd0249	roast leg of lamb	Запечённая баранья нога
+fd0250	roast suckling pig	Жареный молочный поросёнок
+fd0251	roast pork knuckle	Запечённая рулька
+fd0252	doner kebab	Донер-кебаб
+fd0253	shawarma	Шаурма
+fd0254	chicken skewers	Куриные шашлычки
+fd0255	satay	Сатай
+fd0256	tandoori chicken	Курица тандури
+fd0257	lemon chicken	Курица в лимонном соусе
+fd0258	pig's trotters	Свиные ножки
+fd0259	chicken feet	Куриные лапки
+fd0260	beef tongue	Говяжий язык
+fd0261	tripe	Рубец
+fd0262	pig's ears	Свиные уши
+fd0263	chicken breast	Куриная грудка
+fd0264	chicken thigh	Куриное бедро
+fd0265	chicken wings	Куриные крылышки
+fd0266	turkey	Индейка
+fd0267	goose	Гусь
+fd0268	rabbit	Крольчатина
+fd0269	veal	Телятина
+fd0270	marbled beef	Мраморная говядина
+fd0271	beef shank	Говяжья голень
+fd0272	beef tendon	Говяжьи сухожилия
+fd0273	duck breast	Утиная грудка
+fd0274	beef carpaccio	Карпаччо из говядины
+fd0275	steak tartare	Тартар из говядины
+fd0276	blood sausage	Кровяная колбаса
+fd0277	liver pâté	Печёночный паштет
+fd0278	luncheon meat	Консервированная ветчина
+fd0279	prosciutto	Прошутто
+fd0280	mortadella	Мортаделла
+fd0281	chorizo	Чоризо
+fd0282	frankfurter	Сосиска
+fd0283	Sunday roast	Воскресное жаркое
+fd0284	camel meat	Верблюжатина
+fd0285	steamed fish	Рыба на пару
+fd0286	braised fish in soy sauce	Рыба, тушённая в соевом соусе
+fd0287	fish with pickled mustard greens	Рыба с квашеной горчицей
+fd0288	fish in chilli oil	Рыба в масле чили
+fd0289	grilled eel	Угорь на гриле
+fd0290	sashimi	Сашими
+fd0291	tempura	Темпура
+fd0292	fish and chips	Фиш-энд-чипс
+fd0293	ceviche	Севиче
+fd0294	pan-fried salmon	Жареный лосось
+fd0295	cod	Треска
+fd0296	salt cod	Солёная треска
+fd0297	sea bream	Дорада
+fd0298	sea bass	Сибас
+fd0299	sole	Морской язык
+fd0300	carp	Карп
+fd0301	catfish	Сом
+fd0302	trout	Форель
+fd0303	herring	Сельдь
+fd0304	tinned tuna	Консервированный тунец
+fd0305	fried prawns	Жареные креветки
+fd0306	garlic prawns	Креветки с чесноком
+fd0307	crayfish	Раки
+fd0308	shelled prawns	Очищенные креветки
+fd0309	crab meat	Крабовое мясо
+fd0310	fried squid rings	Жареные кольца кальмара
+fd0311	cuttlefish	Каракатица
+fd0312	jellyfish	Медуза
+fd0313	abalone	Морское ушко (абалон)
+fd0314	river snails	Речные улитки
+fd0315	fish cake	Камабоко (рыбный рулет)
+fd0316	crab sticks	Крабовые палочки
+fd0317	fish tofu	Рыбный тофу
+fd0318	salmon roe	Красная икра
+fd0319	mussels in cream	Мидии в сливочном соусе
+fd0320	clams with garlic	Вонголе с чесноком
+fd0321	fish fillet	Рыбное филе
+fd0322	fish fingers	Рыбные палочки
+fd0323	fish maw	Плавательный пузырь рыбы
+fd0324	prawn crackers	Креветочные чипсы
+fd0325	fish floss	Рыбный пух
+fd0326	fish skin	Рыбья кожа
+fd0327	soft-boiled egg	Яйцо всмятку
+fd0329	scrambled eggs	Яичница-болтунья
+fd0330	omelette	Омлет
+fd0331	steamed egg custard	Паровой омлет
+fd0332	poached egg	Яйцо пашот
+fd0333	tomatoes and scrambled eggs	Яичница с помидорами
+fd0334	shakshuka	Шакшука
+fd0335	rolled omelette	Тамагояки
+fd0336	eggs Benedict	Яйца бенедикт
+fd0337	soy-braised egg	Яйцо в соевом маринаде
+fd0338	egg white	Яичный белок
+fd0339	quail eggs	Перепелиные яйца
+fd0340	tortilla española	Испанская тортилья
+fd0341	mapo tofu	Мапо тофу
+fd0342	home-style fried tofu	Жареный тофу по-домашнему
+fd0343	silken tofu	Шёлковый тофу
+fd0344	firm tofu	Твёрдый тофу
+fd0345	fried tofu	Жареный тофу
+fd0346	frozen tofu	Замороженный тофу
+fd0347	pressed tofu	Прессованный тофу
+fd0348	dried tofu skin	Соевая спаржа (фучжу)
+fd0349	tofu pudding	Тофу-пудинг
+fd0350	vegetarian chicken	Вегетарианская курица
+fd0351	braised wheat gluten	Тушёный сейтан
+fd0352	plant-based meat	Растительное мясо
+fd0353	greens with garlic	Зелень с чесноком
+fd0354	dry-fried green beans	Стручковая фасоль по-сычуаньски
+fd0355	fried potato, aubergine and pepper	Ди сань сянь (картофель, баклажан, перец)
+fd0356	aubergine in garlic sauce	Баклажаны в чесночном соусе
+fd0357	shredded potato with vinegar	Картофельная соломка с уксусом
+fd0358	hand-torn cabbage	Жареная рваная капуста
+fd0359	smashed cucumber salad	Битые огурцы
+fd0360	wood ear salad	Салат из древесных грибов
+fd0361	seaweed salad	Салат из морской капусты
+fd0362	Caesar salad	Салат «Цезарь»
+fd0363	Greek salad	Греческий салат
+fd0364	potato salad	Картофельный салат
+fd0365	salade niçoise	Салат нисуаз
+fd0366	tabbouleh	Табуле
+fd0367	coleslaw	Коул-слоу
+fd0368	caprese salad	Капрезе
+fd0369	green papaya salad	Салат из зелёной папайи
+fd0370	fruit salad	Фруктовый салат
+fd0371	roast potatoes	Запечённый картофель
+fd0372	hash browns	Хашбраун
+fd0373	croquettes	Крокеты
+fd0374	gratin	Гратен
+fd0375	baba ghanoush	Бабагануш
+fd0376	stuffed peppers	Фаршированный перец
+fd0377	vegetable fritters	Овощные оладьи
+fd0378	stuffed courgettes	Фаршированные кабачки
+fd0379	blanched greens	Бланшированная зелень
+fd0380	braised bamboo shoots	Тушёные побеги бамбука
+fd0381	stir-fried bean sprouts	Жареные бобовые ростки
+fd0382	boiled broccoli	Отварная брокколи
+fd0383	grilled asparagus	Спаржа на гриле
+fd0384	blanched choy sum	Бланшированный чой-сум
+fd0385	banchan side dishes	Панчхан (корейские закуски)
+fd0386	spinach with sesame	Шпинат с кунжутом
+fd0387	stewed cabbage	Тушёная капуста
+fd0388	braised sauerkraut	Тушёная квашеная капуста
+fd0389	takoyaki	Такояки
+fd0390	okonomiyaki	Окономияки
+fd0391	taiyaki	Тайяки
+fd0392	tteokbokki	Токпокки
+fd0393	gimbap	Кимбап
+fd0394	egg waffle	Гонконгская вафля
+fd0395	fried stinky tofu	Жареный вонючий тофу
+fd0396	cold skin noodles	Лянпи (холодная лапша)
+fd0397	mutton soup with bread	Суп из баранины с лепёшкой
+fd0398	meat skewers	Мясо на шпажках
+fd0399	corn on the cob	Кукуруза в початке
+fd0400	sugar painting	Рисунок из карамели
+fd0401	fried rice cake	Жареное рисовое пирожное
+fd0402	rolling donkey rice cake	Рисовый рулет «Катящийся ослик»
+fd0403	falafel	Фалафель
+fd0404	hummus	Хумус
+fd0405	fried cheese	Жареный сыр
+fd0406	churros	Чуррос
+fd0407	arancini	Аранчини
+fd0408	cheese bread (pão de queijo)	Пан-де-кейжу (сырные булочки)
+fd0409	fried banana	Жареный банан
+fd0410	cassava chips	Чипсы из маниоки
+fd0411	pani puri	Пани пури
+fd0412	onion bhaji	Луковые бхаджи
+fd0413	spicy snails	Острые улитки
+fd0414	nachos	Начос
+fd0415	currywurst	Карривурст
+fd0416	Scotch egg	Яйцо по-шотландски
+fd0417	roast chestnuts on the street	Жареные каштаны с лотка
+fd0418	beef burger	Бургер с говядиной
+fd0419	cheeseburger	Чизбургер
+fd0420	hot dog	Хот-дог
+fd0421	chicken nuggets	Куриные наггетсы
+fd0422	onion rings	Луковые кольца
+fd0423	fries with cheese	Картофель фри с сыром
+fd0424	pepperoni pizza	Пицца пепперони
+fd0425	margherita pizza	Пицца «Маргарита»
+fd0426	fried chicken burger	Чикенбургер
+fd0427	corn dog	Корн-дог
+fd0428	frozen pizza	Замороженная пицца
+fd0429	bento lunch box	Бэнто
+fd0430	airline meal	Еда в самолёте
+fd0431	canteen food	Еда из столовой
+fd0432	salted crisps	Чипсы с солью
+fd0433	barbecue crisps	Чипсы со вкусом барбекю
+fd0434	corn chips	Кукурузные чипсы
+fd0435	prawn sticks	Креветочные палочки
+fd0436	puffed snacks	Воздушные снеки
+fd0437	rice crackers	Рисовые крекеры
+fd0438	puffed rice squares	Козинак из воздушного риса
+fd0439	seaweed snack	Чипсы из нори
+fd0440	spicy gluten strips	Латяо (острая соломка из клейковины)
+fd0441	salted crackers	Солёный крекер
+fd0442	cheese crackers	Сырный крекер
+fd0443	mixed nuts	Смесь орехов
+fd0444	salted cashews	Солёный кешью
+fd0445	energy bar	Энергетический батончик
+fd0446	protein bar	Протеиновый батончик
+fd0447	crispy rice snack	Снеки из рисовой корочки
+fd0448	salted popcorn	Солёный попкорн
+fd0449	sweet popcorn	Сладкий попкорн
+fd0450	pork crackling	Свиные шкварки
+fd0451	shredded dried squid	Сушёный кальмар соломкой
+fd0452	vegetable crisps	Овощные чипсы
+fd0453	sandwich biscuits	Печенье с прослойкой
+fd0454	chocolate biscuits	Шоколадное печенье
+fd0455	digestive biscuits	Печенье дайджестив
+fd0456	oat biscuits	Овсяное печенье
+fd0457	chocolate wafer bar	Вафли в шоколаде
+fd0458	salted plum sweets	Конфеты с солёной сливой
+fd0459	chocolate cake	Шоколадный торт
+fd0460	chiffon cake	Шифоновый бисквит
+fd0461	pound cake	Сливочный кекс
+fd0462	carrot cake	Морковный торт
+fd0463	red velvet cake	Торт «Красный бархат»
+fd0464	tiramisu	Тирамису
+fd0465	Black Forest cake	Торт «Чёрный лес»
+fd0466	strawberry shortcake	Торт с клубникой и сливками
+fd0467	cupcakes	Капкейки
+fd0468	mille-feuille	Мильфей
+fd0469	éclairs	Эклеры
+fd0470	fruit tart	Фруктовый тарт
+fd0471	lemon tart	Лимонный тарт
+fd0472	pain au chocolat	Булочка с шоколадом (пан-о-шоколя)
+fd0473	Danish pastry	Датская слойка
+fd0474	apple strudel	Яблочный штрудель
+fd0475	madeleines	Мадлен
+fd0476	financiers	Финансье
+fd0477	waffles with cream	Вафли со сливками
+fd0478	soufflé pancakes	Панкейки-суфле
+fd0479	dorayaki	Дораяки
+fd0480	mung bean cake	Пирожное из маша
+fd0481	pineapple cake	Тайваньское печенье с ананасом
+fd0482	sweetheart cake	Кантонская слойка с восковой тыквой
+fd0483	egg yolk pastry	Слойка с солёным желтком
+fd0484	steamed sponge cake	Бисквит на пару
+fd0485	sweet rice cake	Сладкое рисовое пирожное
+fd0486	baklava	Пахлава
+fd0487	kunafa	Кнафе
+fd0488	halva	Халва
+fd0489	rum baba	Ромовая баба
+fd0490	panettone	Панеттоне
+fd0491	stollen	Штоллен
+fd0492	banana cake	Банановый кекс
+fd0493	cheese tart	Сырный тарт
+fd0494	cream bun	Булочка с кремом
+fd0495	pineapple bun	Гонконгская «ананасовая» булочка
+fd0496	red bean bread	Хлеб с пастой из адзуки
+fd0497	lemon meringue pie	Лимонный пирог с меренгой
+fd0498	pumpkin pie	Тыквенный пирог
+fd0499	pecan pie	Пирог с пеканом
+fd0500	rice pudding	Рисовый пудинг
+fd0501	crème caramel	Крем-карамель
+fd0502	panna cotta	Панна-котта
+fd0503	chocolate mousse	Шоколадный мусс
+fd0504	chocolate pudding	Шоколадный пудинг
+fd0505	bread pudding	Хлебный пудинг
+fd0506	eggnog	Эгг-ног
+fd0507	sorbet	Сорбет
+fd0508	gelato	Джелато
+fd0509	chocolate ice cream	Шоколадное мороженое
+fd0510	strawberry ice cream	Клубничное мороженое
+fd0511	matcha ice cream	Мороженое с матча
+fd0512	ice lolly	Фруктовый лёд
+fd0513	ice cream bar	Эскимо
+fd0514	slush	Слаш
+fd0515	shaved ice with red beans	Ледяная стружка с адзуки
+fd0516	milk shaved ice	Молочная ледяная стружка
+fd0517	sundae	Сандей
+fd0518	frozen yoghurt	Замороженный йогурт
+fd0519	almond jelly	Миндальное желе
+fd0520	coconut jelly	Кокосовое желе
+fd0521	mango pomelo sago	Десерт из манго, помело и саго
+fd0522	mango sticky rice	Клейкий рис с манго
+fd0523	glutinous rice balls in syrup	Рисовые шарики в сиропе
+fd0524	taro balls	Шарики из таро
+fd0525	red bean soup	Сладкий суп из адзуки
+fd0526	snow fungus soup	Сладкий суп из снежного гриба
+fd0527	sweet tofu pudding	Сладкий тофу-пудинг
+fd0528	starch jelly	Крахмальное желе
+fd0529	yokan	Ёкан
+fd0530	gulab jamun	Гулаб джамун
+fd0531	rasgulla	Расгулла
+fd0532	fruit in syrup	Фрукты в сиропе
+fd0533	white chocolate	Белый шоколад
+fd0534	chocolate truffles	Шоколадные трюфели
+fd0535	filled chocolates	Шоколадные конфеты с начинкой
+fd0536	chocolate spread	Шоколадная паста
+fd0537	chewing gum	Жевательная резинка
+fd0538	bubble gum	Бабл-гам
+fd0539	fruit drops	Фруктовые леденцы
+fd0540	gummy bears	Мармеладные мишки
+fd0542	milk sweets	Молочные конфеты
+fd0543	salted caramel	Солёная карамель
+fd0544	sesame brittle	Кунжутный козинак
+fd0545	Turkish delight	Рахат-лукум
+fd0546	fudge	Сливочная помадка
+fd0547	sugared almonds	Миндаль в сахаре
+fd0548	throat lozenges	Леденцы от горла
+fd0549	sour gummies	Кислый мармелад
+fd0550	lollipop	Леденец на палочке
+fd0551	jelly sweets	Желейные конфеты
+fd0552	drinking water	Питьевая вода
+fd0553	tap water	Вода из-под крана
+fd0554	bottled water	Бутилированная вода
+fd0555	soda water	Содовая
+fd0556	fizzy drink	Газировка
+fd0557	cola	Кола
+fd0558	diet cola	Кола без сахара
+fd0559	ginger ale	Имбирный эль
+fd0560	energy drink	Энергетик
+fd0561	sports drink	Спортивный напиток
+fd0562	lemonade	Лимонад
+fd0563	fruit juice	Фруктовый сок
+fd0564	tomato juice	Томатный сок
+fd0565	carrot juice	Морковный сок
+fd0566	green juice	Зелёный сок из овощей
+fd0567	smoothie	Смузи
+fd0568	almond drink	Миндальный напиток
+fd0569	sweetcorn drink	Кукурузный напиток
+fd0570	coconut milk drink	Напиток из кокосового молока
+fd0571	yoghurt drink	Питьевой йогурт
+fd0572	fermented milk drink	Кисломолочный напиток
+fd0573	lassi	Ласси
+fd0574	ayran	Айран
+fd0575	malted milk drink	Солодовый молочный напиток
+fd0576	chocolate milk	Шоколадное молоко
+fd0577	strawberry milk	Клубничное молоко
+fd0578	protein shake	Протеиновый коктейль
+fd0579	iced herbal drink	Холодный травяной чай
+fd0580	tamarind drink	Напиток из тамаринда
+fd0581	hibiscus tea	Каркаде
+fd0583	sweet fermented rice soup	Сладкий суп с ферментированным рисом
+fd0584	strong tea	Крепкий чай
+fd0585	weak tea	Слабый чай
+fd0586	iced tea	Холодный чай
+fd0587	sencha	Сентя
+fd0588	gyokuro	Гёкуро
+fd0589	Longjing tea	Лунцзин
+fd0590	Biluochun tea	Билочунь
+fd0592	Darjeeling tea	Чай дарджилинг
+fd0593	Assam tea	Чай ассам
+fd0594	Ceylon tea	Цейлонский чай
+fd0595	green tea with milk	Зелёный чай с молоком
+fd0596	bubble tea	Бабл-ти
+fd0597	Thai iced tea	Тайский холодный чай с молоком
+fd0598	masala chai	Масала чай
+fd0599	English tea with milk	Чай с молоком по-английски
+fd0600	iced lemon tea	Холодный чай с лимоном
+fd0601	fruit tea	Фруктовый чай
+fd0602	matcha latte	Матча латте
+fd0603	Moroccan mint tea	Марокканский мятный чай
+fd0604	honey citron tea	Медовый чай с юдзу
+fd0605	rooibos	Ройбуш
+fd0607	black coffee	Чёрный кофе
+fd0608	filter coffee	Фильтр-кофе
+fd0609	americano	Американо
+fd0610	cappuccino	Капучино
+fd0611	mocha	Мокко
+fd0612	flat white	Флэт уайт
+fd0613	iced coffee	Холодный кофе
+fd0614	Turkish coffee	Кофе по-турецки
+fd0615	Vietnamese iced coffee	Вьетнамский холодный кофе
+fd0616	affogato	Аффогато
+fd0617	three-in-one coffee	Кофе «три в одном»
+fd0618	decaf coffee	Кофе без кофеина
+fd0619	rosé wine	Розовое вино
+fd0620	dry white wine	Сухое белое вино
+fd0621	sweet wine	Сладкое вино
+fd0622	prosecco	Просекко
+fd0623	fortified wine	Креплёное вино
+fd0624	mulled wine	Глинтвейн
+fd0625	sangria	Сангрия
+fd0626	cocktail	Коктейль
+fd0627	gin and tonic	Джин-тоник
+fd0628	margarita	Коктейль «Маргарита»
+fd0629	Bloody Mary	Кровавая Мэри
+fd0630	bitter aperitif	Горький аперитив
+fd0631	pilsner	Пилснер
+fd0632	dark beer	Тёмное пиво
+fd0633	draught beer	Разливное пиво
+fd0634	alcohol-free beer	Безалкогольное пиво
+fd0635	fruit beer	Фруктовое пиво
+fd0636	hard seltzer	Хард-зельцер (алкогольная газировка)
+fd0637	highland barley spirit	Тибетская ячменная водка
+fd0638	raki and ouzo	Ракы и узо
+fd0639	cachaça	Кашаса
+fd0640	pisco	Писко
+fd0641	grappa	Граппа
+fd0642	absinthe	Абсент
+fd0643	Irish cream liqueur	Ирландский сливочный ликёр
+fd0644	sparkling cider	Игристый сидр
+fd0645	ketchup	Кетчуп
+fd0646	tomato and basil sauce	Томатный соус с базиликом
+fd0647	meat sauce	Мясной соус
+fd0649	hollandaise	Голландский соус
+fd0650	aioli	Айоли
+fd0651	tartare sauce	Соус тартар
+fd0652	Thousand Island dressing	Соус «Тысяча островов»
+fd0653	Caesar dressing	Соус «Цезарь»
+fd0654	vinaigrette	Уксусно-масляная заправка
+fd0655	barbecue sauce	Соус барбекю
+fd0656	teriyaki sauce	Соус терияки
+fd0657	Worcestershire sauce	Вустерский соус
+fd0658	hot pepper vinegar sauce	Острый перечно-уксусный соус
+fd0659	sriracha	Шрирача
+fd0660	sweet chilli sauce	Сладкий соус чили
+fd0661	gochujang	Кочудян
+fd0662	doenjang	Твенджан
+fd0663	chilli crisp	Хрустящее масло чили
+fd0664	sambal	Самбал
+fd0665	guacamole	Гуакамоле
+fd0666	salsa	Сальса
+fd0667	chutney	Чатни
+fd0668	mint sauce	Мятный соус
+fd0669	tzatziki	Дзадзики
+fd0670	sesame dressing	Кунжутная заправка
+fd0671	peanut sauce	Арахисовый соус
+fd0672	hoisin sauce	Соус хойсин
+fd0673	shacha sauce	Соус шача
+fd0674	XO sauce	Соус XO
+fd0675	ponzu	Понзу
+fd0676	mentaiko mayonnaise	Майонез с ментайко
+fd0677	cheese sauce	Сырный соус
+fd0678	cranberry sauce	Клюквенный соус
+fd0679	dulce de leche	Дульсе де лече
+fd0680	bread and jam	Хлеб с вареньем
+fd0681	hazelnut chocolate spread	Шоколадно-ореховая паста
+fd0682	yeast extract spread	Дрожжевая паста на хлеб
+fd0683	tapenade	Тапенад
+fd0684	cream cheese dip	Дип из сливочного сыра
+fd0685	granulated sugar	Сахарный песок
+fd0686	icing sugar	Сахарная пудра
+fd0687	table salt	Поваренная соль
+fd0688	coarse sea salt	Крупная морская соль
+fd0689	monosodium glutamate	Глутамат натрия
+fd0690	stock cube	Бульонный кубик
+fd0691	curry roux block	Карри в кубиках
+fd0692	scallion oil	Масло с зелёным луком
+fd0693	ginger juice	Имбирный сок
+fd0694	cooking wine	Кулинарное вино
+fd0695	mirin	Мирин
+fd0696	lemon zest	Лимонная цедра
+fd0697	vanilla extract	Ванильный экстракт
+fd0698	baking powder	Разрыхлитель
+fd0699	starch	Крахмал
+fd0700	dried yeast	Сухие дрожжи
+fd0701	gelatine	Желатин
+fd0702	artificial sweetener	Сахарозаменитель
+fd0703	shichimi	Ситими
+fd0704	spiced salt	Соль с пряностями
+fd0705	za'atar	Заатар
+fd0706	sumac	Сумах
+fd0707	cooking oil	Растительное масло
+fd0708	palm oil	Пальмовое масло
+fd0709	margarine	Маргарин
+fd0710	vegetable shortening	Кулинарный жир
+fd0711	chicken fat	Куриный жир
+fd0712	duck fat	Утиный жир
+fd0713	pickled ginger	Маринованный имбирь
+fd0714	pickled onions	Маринованный лук
+fd0715	salted pickled vegetables	Солёные овощи
+fd0716	pickled daikon (takuan)	Такуан (маринованный дайкон)
+fd0717	taramasalata	Тарамасалата
+fd0718	nutritional yeast	Пищевые дрожжи хлопьями
+fd0719	cassava flour	Мука из маниоки
+fd0720	tapioca pearls	Шарики тапиоки
+fd0721	dried strawberries	Сушёная клубника
+fd0722	roxburgh rose fruit	Плод розы Роксбурга
+fd0723	physalis	Физалис
+fd0724	jabuticaba	Жаботикаба
+fd0725	açaí	Пюре асаи
+fd0726	maqui berry	Ягода маки
+fd0727	custard apple	Аннона
+fd0728	atemoya	Атемойя
+fd0729	camu camu	Каму-каму
+fd0730	cashew apple	Яблоко кешью
+fd0731	açaí berries	Ягоды асаи
+fd0732	langsat	Лангсат
+fd0733	rambai fruit	Рамбай
+fd0734	rose apple	Малайское яблоко
+fd0735	chilled melon	Охлаждённая дыня
+fd0736	seedless watermelon	Арбуз без косточек
+fd0737	dekopon	Декопон
+fd0738	blood orange juice	Сок красного апельсина
+fd0739	orah mandarin	Мандарин ора
+fd0740	yuzu kosho	Юдзу косё
+fd0741	sudachi	Судати
+fd0742	bitter pomelo	Горькое помело
+fd0743	flat peach	Инжирный персик
+fd0744	apricot fruit leather	Абрикосовая пастила
+fd0745	Gala apple	Яблоко гала
+fd0746	Fuji apple	Яблоко фуджи
+fd0747	crisp persimmon	Твёрдая хурма
+fd0748	soft persimmon	Мягкая хурма
+fd0749	Korla pear	Корлинская груша
+fd0750	medlar	Мушмула
+fd0751	rose petal pastry	Слойка с лепестками роз
+fd0752	bee pollen	Пчелиная пыльца
+fd0753	mangetout	Сахарный горох в стручках
+fd0754	snow peas	Снежный горошек
+fd0755	fresh basil leaves	Свежие листья базилика
+fd0756	wild garlic	Черемша
+fd0757	raw red onion	Сырой красный лук
+fd0758	pearl onions	Жемчужный лук
+fd0759	chopped spring onion	Нарезанный зелёный лук
+fd0760	red cabbage	Краснокочанная капуста
+fd0761	baby napa cabbage	Мини-капуста пекинская
+fd0763	kohlrabi	Кольраби
+fd0764	potherb mustard	Горчица сюэлихун
+fd0765	broccolini	Брокколини
+fd0766	romanesco	Романеско
+fd0767	broccoli stem	Стебель брокколи
+fd0768	purple sweet potato	Фиолетовый батат
+fd0769	new potatoes	Молодой картофель
+fd0770	cassava	Маниока
+fd0771	water chestnut	Водяной каштан
+fd0772	arrowhead tuber	Клубни стрелолиста
+fd0773	Jerusalem artichoke	Топинамбур
+fd0774	jicama	Хикама
+fd0775	lily bulb	Луковица лилии
+fd0776	konjac noodles	Лапша ширатаки
+fd0777	cherry tomatoes	Помидоры черри
+fd0778	mung bean sprouts	Ростки маша
+fd0779	soybean sprouts	Соевые ростки
+fd0780	yard-long beans	Длинная фасоль (вигна)
+fd0781	fuzzy melon	Мохнатая тыква
+fd0782	chayote	Чайот
+fd0783	kabocha squash	Тыква кабоча
+fd0784	butternut squash	Тыква баттернат
+fd0785	baby cucumbers	Мини-огурцы
+fd0786	baby corn	Мини-кукуруза
+fd0787	courgette flowers	Цветки кабачка
+fd0788	kidney beans	Красная фасоль
+fd0789	black beans	Чёрная фасоль
+fd0790	white beans	Белая фасоль
+fd0791	roasted broad beans	Жареные конские бобы
+fd0792	romaine-type lettuce	Салат ромэн
+fd0793	sweet potato leaves	Листья батата
+fd0794	Malabar spinach	Малабарский шпинат
+fd0795	sesame leaves (perilla)	Листья периллы
+fd0796	kale crisps	Чипсы из кейла
+fd0797	Swiss chard	Мангольд
+fd0798	celery leaves	Листья сельдерея
+fd0799	stir-fried greens with chilli	Жареная зелень с чили
+fd0800	iceberg lettuce	Салат айсберг
+fd0801	mixed salad leaves	Салатный микс
+fd0802	wild greens	Дикорастущая зелень
+fd0803	tofu skin	Юба (соевая пенка)
+fd0804	taro stems	Стебли таро
+fd0805	water bamboo	Водяной бамбук
+fd0806	tinned asparagus	Консервированная спаржа
+fd0807	frozen vegetables	Замороженные овощи
+fd0808	pickled beans with pork	Свинина с квашеной фасолью
+fd0809	marinated olives	Маринованные оливки
+fd0810	palm hearts	Сердцевина пальмы
+fd0811	nopales	Нопаль (листья кактуса)
+fd0812	daylily buds	Бутоны лилейника
+fd0813	king oyster mushroom	Королевская вешенка
+fd0814	shimeji mushrooms	Симэдзи
+fd0815	button mushrooms	Мелкие шампиньоны
+fd0816	maitake	Майтакэ
+fd0817	lion's mane mushroom	Ежовик гребенчатый
+fd0818	tea tree mushroom	Тополиный опёнок
+fd0819	termite mushroom	Термитный гриб
+fd0820	nameko	Намэко
+fd0821	straw mushroom	Соломенный гриб
+fd0822	pickled mushrooms	Маринованные грибы
+fd0823	walnut halves	Половинки грецкого ореха
+fd0824	roasted cashews	Жареный кешью
+fd0825	candied pecans	Пекан в сахаре
+fd0826	flaked almonds	Миндальные лепестки
+fd0827	toasted coconut flakes	Поджаренные кокосовые чипсы
+fd0828	torreya nuts	Орехи торреи
+fd0829	lotus seeds	Семена лотоса
+fd0830	pistachio paste	Фисташковая паста
+fd0831	boiled peanuts	Варёный арахис
+fd0832	roasted chickpeas	Жареный нут
+fd0833	red lentils	Красная чечевица
+fd0834	split pea cake	Гороховое пирожное
+fd0835	chia seeds	Семена чиа
+fd0836	quinoa	Киноа
+fd0837	sesame salt	Кунжутная соль
+fd0838	grapeseed oil	Масло виноградных косточек
+fd0839	black sesame filling	Начинка из чёрного кунжута
+fd0840	semolina	Манная крупа
+fd0841	millet	Пшено
+fd0842	pearl barley	Перловка
+fd0843	bulgur	Булгур
+fd0844	black rice grains	Чёрный рис (крупа)
+fd0845	Job's tears	Бусенник (коикс)
+fd0846	puffed rice	Воздушный рис
+fd0848	cornmeal	Кукурузная мука
+fd0849	basmati rice	Рис басмати
+fd0850	new-crop rice	Рис нового урожая
+fd0851	date molasses	Финиковая патока
+fd0852	pomegranate molasses	Гранатовый соус (наршараб)
+fd0853	agave syrup	Сироп агавы
+fd0854	brown sugar syrup	Сироп из коричневого сахара
+fd0855	wildflower honey	Цветочный мёд
+fd0856	crystallised honey	Засахарившийся мёд
+fd0857	eucalyptus honey	Эвкалиптовый мёд
+fd0858	honey water	Вода с мёдом
+fd0859	skimmed milk	Обезжиренное молоко
+fd0860	UHT milk	Ультрапастеризованное молоко
+fd0861	camel milk	Верблюжье молоко
+fd0862	milk foam	Молочная пена
+fd0863	clotted cream	Густые топлёные сливки
+fd0864	cheese foam topping	Сырная пенка для чая
+fd0865	feta	Фета
+fd0866	gouda	Гауда
+fd0867	emmental	Эмменталь
+fd0868	gruyère	Грюйер
+fd0869	ricotta	Рикотта
+fd0870	burrata	Буррата
+fd0871	mascarpone	Маскарпоне
+fd0872	halloumi	Халлуми
+fd0873	cottage cheese	Зернёный творог
+fd0874	processed cheese slices	Плавленый сыр ломтиками
+fd0875	paneer	Панир
+fd0876	Roquefort	Рокфор
+fd0877	Gorgonzola	Горгонзола
+fd0878	manchego	Манчего
+fd0879	pecorino	Пекорино
+fd0880	string cheese	Сыр косичка
+fd0881	grated cheese powder	Сухой тёртый сыр
+fd0882	cheese sticks	Сырные палочки
+fd0883	milk skin snack	Сушёная молочная пенка
+fd0884	Greek yoghurt	Греческий йогурт
+fd0885	plain yoghurt	Натуральный йогурт
+fd0886	strawberry yoghurt	Клубничный йогурт
+fd0887	skyr	Скир
+fd0888	labneh	Лабне
+fd0889	dried curd (kurt)	Курт
+fd0890	pickled snow vegetable	Солёная горчица сюэлихун
+fd0891	gherkins	Корнишоны
+fd0892	pickled radish	Маринованная редька
+fd0893	radish kimchi	Кимчи из редьки
+fd0894	preserved lemon	Солёные лимоны
+fd0895	pickled herring	Маринованная сельдь
+fd0896	umeboshi	Умэбоси
+fd0897	sweet pickled garlic	Сладкий маринованный чеснок
+fd0898	cabbage kimchi	Кимчи из пекинской капусты
+fd0899	sliced fatty beef	Тонкие ломтики жирной говядины
+fd0900	rack of lamb	Каре ягнёнка
+fd0901	pork loin	Свиная корейка
+fd0902	smoked sausage	Копчёная колбаса
+fd0903	biltong	Билтонг
+fd0904	pork blood curd	Свёрнутая свиная кровь
+fd0905	bone marrow	Костный мозг
+fd0906	lamb offal	Бараньи потроха
+fd0907	pig's liver	Свиная печень
+fd0908	chicken liver	Куриная печень
+fd0909	kidneys	Почки
+fd0910	chicken hearts	Куриные сердечки
+fd0911	chicken gizzards	Куриные желудки
+fd0912	sea grapes	Морской виноград
+fd0913	sea lettuce	Морской салат
+fd0914	hijiki	Хидзики
+fd0915	roasted seaweed sheets	Жареные листы нори
+fd0916	Pacific saury	Сайра
+fd0917	flounder	Камбала
+fd0918	ribbonfish	Рыба-сабля
+fd0919	yellow croaker	Жёлтый горбыль
+fd0920	tinned anchovies	Консервированные анчоусы
+fd0921	tinned sardines	Консервированные сардины
+fd0922	dried fish slices	Сушёная рыба ломтиками
+fd0923	kippers	Копчёная сельдь
+fd0924	tilapia	Тилапия
+fd0925	shrimp in the shell	Креветки в панцире
+fd0926	mantis shrimp	Рак-богомол
+fd0927	carpet shell clams	Морские петушки
+fd0928	razor clams	Морские черенки
+fd0929	dried squid	Сушёный кальмар
+fd0930	dried scallops	Сушёный гребешок
+fd0931	king crab	Камчатский краб
+fd0932	hairy crab	Китайский мохнаторукий краб
+fd0933	escargots	Улитки эскарго
+fd0934	Sauvignon Blanc	Совиньон блан
+fd0935	Chardonnay	Шардоне
+fd0936	Riesling	Рислинг
+fd0937	Cabernet Sauvignon	Каберне совиньон
+fd0938	Merlot	Мерло
+fd0939	Pinot Noir	Пино нуар
+fd0940	Syrah	Сира
+fd0941	Gewürztraminer	Гевюрцтраминер
+fd0942	Chablis	Шабли
+fd0943	Rioja	Риоха
+fd0944	Barolo	Бароло
+fd0945	Sauternes	Сотерн
+fd0946	cava	Кава
+fd0947	crémant	Креман
+fd0948	Beaujolais	Божоле
+fd0949	fruit liqueur	Фруктовый ликёр
+fd0950	craft beer	Крафтовое пиво
+fd0951	light lager	Лёгкий лагер
+fd0952	pale ale	Пейл-эль
+fd0953	rice spirit	Рисовая водка
+fd0954	home-made spirit	Самогон
+fd0955	advocaat	Адвокат (яичный ликёр)
+fd0956	single malt whisky	Односолодовый виски
+fd0957	daiquiri	Дайкири
+fd0958	shandy	Шенди (пиво с лимонадом)
+fd0959	spring water	Родниковая вода
+fd0960	well water	Колодезная вода
+fd0961	boiled water	Кипячёная вода
+fd0962	sparkling mineral water	Газированная минералка
+fd0963	fruit soda	Фруктовая газировка
+fd0964	pomegranate juice	Гранатовый сок
+fd0965	peach juice	Персиковый сок
+fd0966	watermelon juice	Арбузный сок
+fd0967	aloe drink	Напиток с алоэ
+fd0968	grass jelly drink	Напиток с травяным желе
+fd0969	banana milk	Банановое молоко
+fd0970	palm toddy	Пальмовое вино
+fd0971	speciality coffee	Спешелти-кофе
+fd0972	natural-process coffee	Кофе натуральной обработки
+fd0973	washed coffee	Кофе мытой обработки
+fd0974	over-extracted coffee	Переэкстрагированный кофе
+fd0975	latte macchiato	Латте макиато
+fd0976	French press coffee	Кофе из френч-пресса
+fd0977	capsule coffee	Кофе в капсулах
+fd0978	robusta coffee	Робуста
+fd0979	arabica coffee	Арабика
+fd0980	leftover rice	Остатки риса
+fd0981	rice cooked with mixed ingredients	Рис с овощами и мясом
+fd0982	bamboo rice	Рис в бамбуке
+fd0983	lamb with rice	Рис с бараниной
+fd0984	couscous salad	Салат с кускусом
+fd0985	rice salad	Рисовый салат
+fd0986	wide starch noodles	Широкая крахмальная лапша
+fd0987	noodle soup	Суп с лапшой
+fd0988	plain noodles in broth	Лапша в прозрачном бульоне
+fd0989	chicken noodle soup	Куриный суп с лапшой
+fd0990	fusilli	Фузилли
+fd0991	penne	Пенне
+fd0992	pasta salad	Салат с макаронами
+fd0993	udon-style thick noodles	Толстая лапша
+fd0995	fried wontons	Жареные вонтоны
+fd0996	rice flour dumplings	Шарики из рисовой муки
+fd0997	bread dumplings	Хлебные кнедлики
+fd0998	deep-fried dumplings	Пельмени во фритюре
+fd0999	varenyky	Вареники
+fd1000	bread rolls	Булочки
+fd1001	breadsticks	Хлебные палочки
+fd1002	country bread	Деревенский хлеб
+fd1003	milk bread	Молочный хлеб
+fd1004	puri	Пури
+fd1005	roti	Роти
+fd1006	lavash	Лаваш
+fd1007	khachapuri	Хачапури
+fd1008	meat pie	Мясной пирог
+fd1009	börek	Бёрек
+fd1010	quiche	Киш
+fd1011	savoury pancake	Несладкий блин
+fd1012	potato pancakes	Драники
+fd1013	vegetable soup	Овощной суп
+fd1014	cabbage soup	Щи
+fd1015	beef consommé	Говяжье консоме
+fd1016	tinned soup	Консервированный суп
+fd1017	winter melon soup	Суп из восковой тыквы
+fd1019	cream of chicken soup	Куриный крем-суп
+fd1020	bean sprout soup	Суп с соевыми ростками
+fd1021	okra stew	Рагу из бамии
+fd1022	lentil stew	Тушёная чечевица
+fd1023	cream stew	Рагу в сливочном соусе
+fd1024	braised ox cheek	Тушёные говяжьи щёки
+fd1025	braised lamb shank	Тушёная баранья голяшка
+fd1026	chicken in mole	Курица в соусе моле
+fd1027	braised chicken with potatoes	Курица, тушённая с картофелем
+fd1028	coconut curry	Карри на кокосовом молоке
+fd1029	goat curry	Карри из козлятины
+fd1030	korma	Корма
+fd1031	fillet steak	Филе-миньон
+fd1032	ribeye steak	Стейк рибай
+fd1033	pepper steak	Перечный стейк
+fd1034	pulled pork	Рваная свинина
+fd1035	duck confit	Утка конфи
+fd1036	roast goose	Жареный гусь
+fd1037	turkey breast	Грудка индейки
+fd1038	pork intestines	Свиные кишки
+fd1039	chicken cartilage	Куриные хрящи
+fd1040	wild boar	Мясо кабана
+fd1041	pheasant	Фазан
+fd1042	hare	Зайчатина
+fd1043	wild duck	Дикая утка
+fd1044	aspic	Холодец
+fd1045	chicken Kiev	Котлета по-киевски
+fd1046	grilled sausage	Колбаски на гриле
+fd1047	'nduja	Ндуйя
+fd1048	marinated meat	Маринованное мясо
+fd1049	lean pork	Постная свинина
+fd1050	beef tenderloin	Говяжья вырезка
+fd1051	pork neck	Свиная шея
+fd1052	chicken tenders	Куриные стрипсы
+fd1053	pork balls	Шарики из свинины
+fd1054	fatty tuna	Жирный тунец (торо)
+fd1055	flying fish roe	Икра летучей рыбы (тобико)
+fd1056	poached cod	Отварная треска
+fd1057	skate	Скат
+fd1058	loach	Вьюн
+fd1059	river fish	Речная рыба
+fd1060	salted anchovies	Солёные анчоусы
+fd1061	tuna in oil	Тунец в масле
+fd1062	salt cod fritters	Крокеты из солёной трески
+fd1063	seafood platter	Ассорти из морепродуктов
+fd1064	drunken shrimp	«Пьяные» креветки
+fd1065	pan-fried fish	Жареная рыба
+fd1066	salted egg yolk	Солёный яичный желток
+fd1067	raw egg	Сырое яйцо
+fd1068	soft scrambled eggs	Нежная яичница-болтунья
+fd1069	runny egg yolk	Жидкий желток
+fd1070	soya pulp	Окара
+fd1071	cheese omelette	Омлет с сыром
+fd1072	tomato salad	Салат из помидоров
+fd1073	Olivier salad	Салат оливье
+fd1074	aligot	Алиго (картофельное пюре с сыром)
+fd1075	fried aubergine	Жареные баклажаны
+fd1076	fried cassava	Жареная маниока
+fd1077	cauliflower cheese	Цветная капуста под сырным соусом
+fd1078	steamed sweet potato	Батат на пару
+fd1079	steamed pumpkin	Тыква на пару
+fd1080	steamed potato	Картофель на пару
+fd1081	pickled vegetable plate	Ассорти солений
+fd1082	potato wedges	Картофель по-деревенски
+fd1083	Padrón peppers	Перчики падрон
+fd1084	raita	Райта
+fd1085	grilled skewered seafood	Морепродукты на шпажках
+fd1086	fried starch sausage	Жареная крахмальная колбаска
+fd1087	spicy fried chicken	Острая жареная курица
+fd1088	bhel puri	Бхел пури
+fd1089	cheese puffs	Сырные кукурузные шарики
+fd1090	salted biscuits	Солёное печенье
+fd1091	betel nut	Орех бетеля
+fd1092	roasted sunflower seeds	Жареные семечки
+fd1093	sugar-free gum	Жвачка без сахара
+fd1094	chocolate with puffed cereal	Шоколад с воздушными злаками
+fd1095	Portuguese custard tart	Паштел-де-ната
+fd1096	canelés	Канеле
+fd1098	molten chocolate cake	Шоколадный фондан
+fd1099	tres leches cake	Торт «Три молока»
+fd1100	Japanese cheesecake	Японский чизкейк
+fd1101	yoghurt cake	Йогуртовый торт
+fd1102	shortbread	Шортбред
+fd1103	soft cookies	Мягкое печенье
+fd1104	pandan layer cake	Слоёный торт с панданом
+fd1105	cassava cake	Пирог из маниоки
+fd1106	petits fours	Птифуры
+fd1107	speculaas	Спекулос
+fd1108	buttercream	Масляный крем
+fd1109	fondant icing	Сахарная мастика
+fd1110	chocolate ganache	Шоколадный ганаш
+fd1111	filo pastry	Тесто фило
+fd1112	shortcrust pastry	Песочное тесто
+fd1113	milk biscuits	Молочное печенье
+fd1114	chilled rice cake	Холодное рисовое пирожное
+fd1115	fruit jelly	Фруктовое желе
+fd1116	fruit compote	Фруктовое пюре
+fd1117	granita	Гранита
+fd1118	chia pudding	Чиа-пудинг
+fd1119	banana split	Банана-сплит
+fd1120	coconut ice cream	Кокосовое мороженое
+fd1121	tapioca pudding	Пудинг из тапиоки
+fd1122	quince jelly	Айвовое желе
+fd1123	agar jelly	Желе из агара
+fd1124	liqueur chocolates	Шоколадные конфеты с ликёром
+fd1125	rum balls	Ромовые шарики
+fd1126	cinder toffee	Пористая карамель
+fd1127	tamarind sweets	Конфеты из тамаринда
+fd1128	strawberry sweets	Клубничные конфеты
+fd1129	filled boiled sweets	Карамель с начинкой
+fd1130	compound chocolate	Кондитерская плитка
+fd1131	sherbet powder	Шипучка в порошке
+fd1132	chocolate-coated almonds	Миндаль в шоколаде
+fd1133	chilli sauce	Соус чили
+fd1134	salad dressing	Салатная заправка
+fd1135	sweet and sour sauce	Кисло-сладкий соус
+fd1136	cream sauce	Сливочный соус
+fd1137	butter sauce	Соус на сливочном масле
+fd1138	ajvar	Айвар
+fd1139	chocolate sauce	Шоколадный соус
+fd1140	raspberry coulis	Малиновый кули
+fd1141	marinade	Маринад
+fd1142	almond butter	Миндальная паста
+fd1143	curry ketchup	Кетчуп с карри
+fd1144	habanero sauce	Соус из хабанеро
+fd1145	dipping sauce	Соус для макания
+fd1146	mole sauce	Соус моле
+fd1147	squid ink sauce	Соус с чернилами каракатицы
+fd1148	garlic powder	Чесночный порошок
+fd1149	onion powder	Луковый порошок
+fd1150	pickle brine	Огуречный рассол
+fd1151	fried shallots	Жареный лук-шалот
+fd1152	fried garlic	Жареный чеснок
+fd1153	avocado oil	Масло авокадо
+fd1154	hazelnut oil	Масло фундука
+fd1155	lamb tail fat	Курдючный жир
+fd1156	verjuice	Вержю
+fd1157	pickled chilli brine	Рассол маринованного чили
+fd1158	Himalayan salt	Гималайская соль
+fd1159	fine salt	Мелкая соль
+fd1161	leeks	Лук-порей
+fd1162	garden cress	Кресс-салат
+fd1163	bracken shoots	Побеги папоротника
+fd1164	sorrel	Щавель
+fd1165	baby artichokes	Молодые артишоки
+fd1166	stink beans	Петай (вонючие бобы)
+fd1167	acorn jelly	Желе из желудей
+fd1168	astringent persimmon	Вяжущая хурма
+fd1169	tart fruit	Кислые фрукты
+fd1170	linden tea	Липовый чай
+fd1171	chamomile tea	Ромашковый чай
+fd1172	cough syrup	Сироп от кашля
+fd1173	hard cheese	Твёрдый сыр
+fd1174	soft cheese	Мягкий сыр
+fd1175	alpine cheese	Альпийский сыр
+fd1176	taleggio	Таледжо
+fd1177	Grana Padano	Грана падано
+fd1178	Havarti	Хаварти
+fd1179	quark	Творог
+fd1180	Munster	Мюнстер
+fd1181	kaymak	Каймак
+fd1187	uncooked rice	Рис (крупа)
+fd1182	spelt	Спельта
+fd1183	amaranth grain	Зерно амаранта
+fd1184	oat bran	Овсяные отруби
+fd1185	royal jelly	Маточное молочко
+fd1186	seafood salad	Салат с морепродуктами
+fd1188	Sichuan pickles	Сычуаньские соленья
+fd1189	Yangzhou fried rice	Жареный рис по-янчжоуски
+fd1190	rice with cured meats	Рис с вялеными колбасками и мясом
+fd1191	Taiwanese braised pork rice	Тайваньский рис с тушёной свининой
+fd1192	pork knuckle rice	Рис со свиной ножкой
+fd1193	roast duck rice	Рис с жареной уткой
+fd1194	char siu rice	Рис со свининой чар сиу
+fd1195	Shanghai sticky rice roll	Шанхайский ролл из клейкого риса
+fd1196	sticky rice with chicken in lotus leaf	Клейкий рис с курицей в листе лотоса
+fd1197	Hong Kong baked pork chop rice	Гонконгский запечённый рис со свиной отбивной
+fd1198	gyudon	Гюдон
+fd1199	oyakodon	Оякодон
+fd1200	katsudon	Кацудон
+fd1201	unagi rice	Рис с угрём
+fd1202	kaisendon	Кайсэндон
+fd1203	omurice	Омурайс
+fd1204	katsu curry	Кацу карри
+fd1205	tamago kake gohan	Рис с сырым яйцом (тамаго какэ гохан)
+fd1206	inari sushi	Инари суши
+fd1207	nigiri sushi	Нигири
+fd1208	temaki	Тэмаки
+fd1209	dolsot bibimbap	Тольсот пибимпап
+fd1210	kimchi fried rice	Жареный рис с кимчи
+fd1211	gukbap	Кукпап
+fd1212	com tam	Ком там (вьетнамский дроблёный рис)
+fd1213	khao pad	Као пад (тайский жареный рис)
+fd1214	pineapple fried rice	Жареный рис с ананасом
+fd1215	nasi goreng	Наси горенг
+fd1216	economy rice	Рис с закусками на выбор
+fd1217	sinangag	Синангаг (филиппинский чесночный рис)
+fd1218	scallion oil noodles	Лапша с луковым маслом
+fd1219	Chongqing spicy noodles	Чунцинская острая лапша
+fd1220	biangbiang noodles	Лапша бянбян
+fd1221	Shaanxi saozi noodles	Шэньсийская лапша саоцзы
+fd1222	Henan stewed noodles	Хэнаньская тушёная лапша
+fd1223	noodles with thick gravy	Лапша с густой подливой
+fd1224	tomato and egg noodles	Лапша с помидорами и яйцом
+fd1225	noodles with snow vegetable and pork	Лапша со свининой и солёной горчицей
+fd1226	wonton noodles	Суп с вонтонами и лапшой
+fd1227	beef brisket noodles	Лапша с говяжьей грудинкой
+fd1228	beef chow fun	Жареная рисовая лапша с говядиной
+fd1229	Singapore-style fried vermicelli	Сингапурская жареная вермишель
+fd1230	crossing-the-bridge noodles	Рисовая лапша «Через мост»
+fd1231	Guilin rice noodles	Гуйлиньская рисовая лапша
+fd1232	Hunan rice noodle soup	Хунаньский суп с рисовой лапшой
+fd1233	oyster vermicelli	Вермишель с устрицами
+fd1234	laghman	Лагман
+fd1235	braised noodles with green beans	Лапша, тушённая со стручковой фасолью
+fd1236	Hong Kong cart noodles	Гонконгская лапша с тележки
+fd1237	instant noodles with luncheon meat and egg	Лапша быстрого приготовления с ветчиной и яйцом
+fd1238	potato starch noodles	Лапша из картофельного крахмала
+fd1239	yakisoba	Якисоба
+fd1240	shoyu ramen	Сёю рамен
+fd1241	tonkotsu ramen	Тонкоцу рамен
+fd1242	miso ramen	Мисо рамен
+fd1243	tsukemen	Цукэмэн
+fd1244	curry udon	Удон с карри
+fd1245	kitsune udon	Кицунэ удон
+fd1246	hiyashi chuka	Хияси тюка
+fd1247	mentaiko spaghetti	Спагетти с ментайко
+fd1248	spaghetti Napolitan	Спагетти «Наполитан» по-японски
+fd1249	japchae	Чапчхэ
+fd1250	kalguksu	Кальгуксу
+fd1251	jajangmyeon	Чаджанмён
+fd1252	jjamppong	Чампон (корейский)
+fd1253	bun cha	Бун ча
+fd1254	bun bo Hue	Бун бо хюэ
+fd1255	bun rieu	Бун риеу
+fd1256	pad see ew	Пад си ю
+fd1257	pad kee mao	Пад ки мао
+fd1258	boat noodles	Лодочная лапша
+fd1259	khao soi	Кхао сой
+fd1260	mie goreng	Ми горенг
+fd1261	mie ayam	Ми аям
+fd1262	char kway teow	Чар квай теоу
+fd1263	prawn noodle soup	Суп с лапшой и креветками
+fd1264	Singapore Hokkien mee	Сингапурская лапша хоккиен ми
+fd1265	mee rebus	Ми ребус
+fd1266	assam laksa	Асам лакса
+fd1267	pan mee	Пан ми
+fd1268	bak chor mee	Бак чор ми
+fd1269	pancit canton	Пансит кантон
+fd1270	wontons in chilli oil	Вонтоны в масле чили
+fd1271	Chinese chive pockets	Пирожки с джусаем
+fd1272	custard buns	Булочки с заварным кремом на пару
+fd1273	salted egg yolk lava buns	Булочки с текучим солёным желтком
+fd1274	vegetable buns	Баоцзы с овощами
+fd1275	gua bao	Гуа бао
+fd1276	fried glutinous rice dumplings	Жареные пирожки из клейкого риса
+fd1277	steamed corn buns	Вотоу (кукурузные булочки на пару)
+fd1278	Taiwanese ba-wan	Тайваньские мясные шары ба-ван
+fd1279	mandu	Манду
+fd1280	banh cuon	Бань куон
+fd1281	cha gio	Нем (вьетнамские жареные роллы)
+fd1282	popiah	Попиа
+fd1283	curry puff	Карри пафф
+fd1284	lumpia	Лумпия
+fd1285	guokui	Гокуй
+fd1286	egg-filled pancake	Лепёшка с яйцом внутри
+fd1287	spicy sauce flatbread	Лепёшка с острым соусом
+fd1288	pan-fried beef pie	Жареная лепёшка с говядиной
+fd1289	Taiwanese pepper bun	Тайваньская перечная булочка
+fd1290	pineapple bun with butter	Ананасовая булочка с маслом
+fd1291	Hong Kong French toast	Французский тост по-гонконгски
+fd1292	Macau pork chop bun	Булочка со свиной отбивной по-макаоски
+fd1293	yakisoba bread	Булочка с якисобой
+fd1294	Japanese curry bread	Каре пан (булочка с карри)
+fd1295	egg sandwich	Сэндвич с яйцом
+fd1296	katsu sandwich	Кацу сандо
+fd1297	kaya toast	Тост с кая
+fd1298	murtabak	Муртабак
+fd1299	pandesal	Пандесаль
+fd1300	sliced fish congee	Рисовая каша с ломтиками рыбы
+fd1301	Chaoshan clay pot congee	Чаошаньская рисовая каша в горшочке
+fd1302	shredded chicken congee	Рисовая каша с курицей
+fd1303	sweet potato congee	Рисовая каша с бататом
+fd1304	pumpkin porridge	Тыквенная каша
+fd1305	rice in hot broth	Рис в горячем бульоне
+fd1306	hobakjuk	Хобакчук (корейская тыквенная каша)
+fd1307	abalone porridge	Каша с морским ушком
+fd1308	bubur ayam	Бубур аям
+fd1309	arroz caldo	Аррос кальдо
+fd1310	Henan peppery soup	Хэнаньский перечный суп
+fd1311	dough drop soup	Суп с мелкими комочками теста
+fd1312	egg drop soup	Яичный суп
+fd1313	crucian carp and tofu soup	Суп с карасём и тофу
+fd1314	sweetcorn and pork rib soup	Суп из свиных рёбрышек с кукурузой
+fd1315	lotus root and pork rib soup	Суп из свиных рёбрышек с корнем лотоса
+fd1316	winter melon and meatball soup	Суп с восковой тыквой и фрикадельками
+fd1317	salted pork and bamboo shoot soup	Суп с солёной свининой и побегами бамбука
+fd1318	silkie chicken soup	Суп из шёлковой курицы
+fd1319	chicken and sweetcorn soup	Кукурузный суп с курицей
+fd1320	fish ball soup	Суп с рыбными шариками
+fd1321	duck blood and glass noodle soup	Суп с утиной кровью и фунчозой
+fd1322	lamb offal soup	Суп из бараньих потрохов
+fd1323	tonjiru	Тондзиру
+fd1324	tteokguk	Ттоккук
+fd1325	miyeokguk	Миёккук
+fd1326	seolleongtang	Соллонтхан
+fd1327	yukgaejang	Юккеджан
+fd1328	canh chua	Кань чуа
+fd1329	soto ayam	Сото аям
+fd1330	rawon	Равон
+fd1331	bakso	Баксо
+fd1332	sayur asem	Сайур асем
+fd1333	bak kut teh	Бак кут те
+fd1334	sinigang	Синиганг
+fd1335	tinola	Тинола
+fd1336	Xinjiang big plate chicken	Дапаньцзи (курица по-синьцзянски)
+fd1337	braised chicken with shiitake	Курица, тушённая с шиитаке
+fd1338	beef brisket with tomato	Говяжья грудинка с помидорами
+fd1339	braised lamb	Тушёная баранина
+fd1340	duck braised in beer	Утка, тушённая в пиве
+fd1341	pork stewed with glass noodles	Свинина, тушённая с фунчозой
+fd1342	chicken braised with chestnuts	Курица, тушённая с каштанами
+fd1343	braised pig's trotters in soy sauce	Свиные ножки, тушённые в соевом соусе
+fd1344	duck blood and tripe in chilli broth	Утиная кровь и рубец в остром бульоне
+fd1345	aubergine and salted fish in clay pot	Баклажаны с солёной рыбой в горшочке
+fd1346	Buddha jumps over the wall	«Будда прыгает через стену»
+fd1347	nikujaga	Никудзяга
+fd1348	gamjatang	Камджатхан
+fd1349	galbi-jjim	Кальбиччим
+fd1350	jjimdak	Ччимтак
+fd1351	bo kho	Бо кхо
+fd1352	thit kho	Тхит кхо
+fd1353	gudeg	Гудег
+fd1354	sayur lodeh	Сайур лоде
+fd1355	adobo	Адобо
+fd1356	kare-kare	Каре-каре
+fd1357	mala dry pot	Сухой горшок мала
+fd1358	Chaoshan beef hotpot	Чаошаньский хого с говядиной
+fd1359	tomato hotpot	Томатный хого
+fd1360	coconut water chicken hotpot	Хого с курицей на кокосовой воде
+fd1361	chuanchuan hotpot skewers	Чуаньчуань (хого на шпажках)
+fd1362	Guizhou sour soup fish	Рыба в кислом бульоне по-гуйчжоуски
+fd1363	mookata	Му ката
+fd1364	curry beef brisket	Говяжья грудинка карри
+fd1365	panang curry	Карри пананг
+fd1366	Thai yellow curry	Тайское жёлтое карри
+fd1367	chicken curry with potatoes	Куриное карри с картофелем
+fd1368	fish head curry	Карри из рыбьей головы
+fd1369	shredded pork in sweet bean sauce	Свиная соломка в сладком бобовом соусе
+fd1370	guobaorou	Габажоу (свинина в кисло-сладком соусе)
+fd1371	moo shu pork	Свинина му шу
+fd1372	Hunan stir-fried pork with chillies	Хунаньская жареная свинина с чили
+fd1373	crispy fried pork strips	Хрустящие ломтики жареной свинины
+fd1374	sliced pork with garlic sauce	Отварная свинина с чесночным соусом
+fd1375	sliced beef and tripe in chilli oil	Говядина и рубец в масле чили
+fd1376	soy-braised beef shank	Говяжья голень в соевом маринаде
+fd1377	lamb stir-fried with scallions	Баранина, жаренная с луком-батуном
+fd1378	glass noodles with minced pork	Фунчоза со свиным фаршем
+fd1379	pork with celery	Свинина с сельдереем
+fd1380	beef in oyster sauce	Говядина в устричном соусе
+fd1381	beef strips with black pepper	Говяжья соломка с чёрным перцем
+fd1382	steamed ribs with black beans	Рёбрышки на пару с чёрными бобами
+fd1383	cola chicken wings	Куриные крылышки в коле
+fd1384	soy sauce chicken	Курица в соевом соусе
+fd1385	Taiwanese popcorn chicken	Тайваньская курица попкорн
+fd1386	Taiwanese fried chicken cutlet	Тайваньская куриная отбивная во фритюре
+fd1387	dim sum chicken feet	Куриные лапки димсам
+fd1388	Nanjing salted duck	Нанкинская солёная утка
+fd1389	crispy roast pork belly	Свиная грудинка с хрустящей корочкой
+fd1390	stir-fried pork liver	Жареная свиная печень
+fd1391	soy-braised pork ribs	Свиные рёбрышки, тушённые в соевом соусе
+fd1392	Chinese salt-cured pork	Китайская солёная свинина
+fd1393	spicy braised duck neck	Острые утиные шейки
+fd1394	shogayaki	Сёгаяки
+fd1395	bulgogi	Пулькоги
+fd1396	samgyeopsal	Самгёпсаль
+fd1397	jeyuk bokkeum	Чеюк поккым
+fd1398	dakgalbi	Таккальби
+fd1399	bossam	Поссам
+fd1400	yangnyeom chicken	Яннём чикен
+fd1401	soondae	Сундэ
+fd1402	cha lua	Тя луа (вьетнамская ветчина)
+fd1403	pad kra pao	Пад кра пао
+fd1404	larb	Ларб
+fd1405	gai yang	Гай янг
+fd1406	moo ping	Му пинг
+fd1407	ayam goreng	Аям горенг
+fd1408	ayam geprek	Аям гепрек
+fd1409	sisig	Сисиг
+fd1410	longganisa	Лонганиса
+fd1411	fish head with chopped chillies	Рыбья голова с рубленым чили
+fd1412	squirrel-shaped sweet and sour fish	Рыба-белка в кисло-сладком соусе
+fd1413	Chongqing grilled fish in chilli sauce	Чунцинская рыба гриль в остром соусе
+fd1414	braised ribbonfish	Тушёная рыба-сабля
+fd1415	braised prawns in soy and sugar	Креветки, тушённые в соевом соусе с сахаром
+fd1416	plain boiled prawns	Отварные креветки
+fd1417	salt and pepper prawns	Креветки с солью и перцем
+fd1418	mala crayfish	Раки мала
+fd1419	steamed scallops with garlic and glass noodles	Гребешки на пару с чесноком и фунчозой
+fd1420	crab with ginger and scallion	Краб с имбирём и зелёным луком
+fd1421	clams stir-fried with chilli	Моллюски, жаренные с чили
+fd1422	oyster omelette	Омлет с устрицами
+fd1423	tinned dace with black beans	Консервированный карп с чёрными бобами
+fd1424	minced prawn balls for hotpot	Шарики из рубленых креветок для хого
+fd1425	mackerel simmered in miso	Скумбрия, томлённая в мисо
+fd1426	Japanese fried oysters	Каки фрай (жареные устрицы)
+fd1427	ojingeo bokkeum	Оджино поккым
+fd1428	ganjang gejang	Канджан кеджан
+fd1429	ca kho to	Ка кхо то
+fd1430	tod mun pla	Тод ман пла
+fd1431	crab in yellow curry sauce	Краб в соусе карри
+fd1432	otak-otak	Отак-отак
+fd1433	chilli crab	Чили-краб
+fd1434	cereal prawns	Креветки в хрустящих хлопьях
+fd1435	sambal stingray	Скат с самбалом
+fd1436	eggs with Chinese chives	Яичница с джусаем
+fd1437	bitter melon with eggs	Яичница с горькой дыней
+fd1438	shrimp with scrambled eggs	Яичница-болтунья с креветками
+fd1439	steamed egg with minced pork	Паровой омлет с фаршем
+fd1440	cold tofu with scallions	Холодный тофу с зелёным луком
+fd1441	cold tofu with century egg	Холодный тофу со столетним яйцом
+fd1442	Hakka stuffed tofu	Фаршированный тофу хакка
+fd1443	pressed tofu with green peppers	Прессованный тофу с зелёным перцем
+fd1444	chawanmushi	Тяванмуси
+fd1445	agedashi tofu	Агэдаси тофу
+fd1446	khai jiao	Кай джиао (тайский омлет)
+fd1447	tempe goreng	Жареный темпе
+fd1448	blistered green peppers	Зелёный перец «Тигровая шкура»
+fd1449	braised aubergine in soy sauce	Баклажаны, тушённые в соевом соусе
+fd1450	grilled aubergine with garlic	Баклажан на гриле с чесноком
+fd1451	napa cabbage with vinegar	Пекинская капуста с уксусом
+fd1452	dry pot cauliflower	Цветная капуста в сухом горшке
+fd1453	lettuce in oyster sauce	Салат-латук в устричном соусе
+fd1454	baby cabbage in broth	Мини-капуста в бульоне
+fd1455	sweetcorn with pine nuts	Кукуруза с кедровыми орехами
+fd1456	Buddha's delight	Овощное рагу «Услада Будды»
+fd1457	lotus root salad	Салат из корня лотоса
+fd1458	lotus root stuffed with sticky rice	Корень лотоса, фаршированный клейким рисом
+fd1459	peanuts in black vinegar	Арахис в чёрном уксусе
+fd1460	houttuynia root salad	Салат из корня хауттюйнии
+fd1461	fried lotus root sandwiches	Жареный корень лотоса с фаршем
+fd1462	kinpira gobo	Кимпира гобо
+fd1463	gado-gado	Гадо-гадо
+fd1464	rojak	Роджак
+fd1465	water spinach with shrimp paste	Водяной шпинат с креветочной пастой
+fd1466	yum woon sen	Ям вун сен
+fd1467	pinakbet	Пинакбет
+fd1468	lamb skewers	Шашлычки из баранины
+fd1469	Dongbei grilled cold noodles	Дунбэйская холодная лапша на гриле
+fd1470	spicy crinkle-cut fried potatoes	Острый волнистый картофель
+fd1471	grilled gluten skewers	Сейтан на шпажках
+fd1472	deep-fried skewers	Шпажки во фритюре
+fd1473	grilled oysters with garlic	Устрицы на гриле с чесноком
+fd1474	curry fish balls	Рыбные шарики карри
+fd1475	beef offal with daikon	Говяжьи потроха с дайконом
+fd1476	turnip cake	Пирог из редьки
+fd1477	Taiwanese sausage in sticky rice sausage	Тайваньская колбаска в рисовой колбаске
+fd1478	Wuhan doupi	Уханьский доупи
+fd1479	Beijing offal stew with bread	Пекинское рагу из потрохов с лепёшкой
+fd1480	kimchi pancake	Кимчиджон
+fd1481	haemul pajeon	Хэмуль паджон
+fd1482	hotteok	Хотток
+fd1483	gyeran-ppang	Керан ппан
+fd1484	banh xeo	Бань сео
+fd1485	Singapore fried carrot cake	Сингапурский жареный пирог из редьки
+fd1486	pempek	Пемпек
+fd1487	turon	Турон (жареный банан в тесте)
+fd1488	balut	Балут
+fd1489	fried dough twists	Махуа (хрустящие жгуты)
+fd1490	crunchy coated peanuts	Арахис в хрустящей оболочке
+fd1491	spicy konjac strips	Острые полоски из конняку
+fd1492	kaki no tane	Каки-но танэ
+fd1493	salted egg fish skin	Рыбья кожа с солёным желтком
+fd1494	qingtuan	Цинтуань
+fd1495	sachima	Сацима
+fd1496	Cantonese steamed brown sugar cake	Кантонский бисквит на пару с коричневым сахаром
+fd1497	osmanthus cake	Пирожное с османтусом
+fd1498	fried ciba with brown sugar	Жареная цыба с коричневым сахаром
+fd1499	snow skin mochi with cream	Моти со сливками
+fd1500	pork mooncake	Лунный пряник со свининой
+fd1501	snow skin mooncake	Лунный пряник «Снежная кожица»
+fd1502	taro pastry	Слойка с таро
+fd1503	daifuku	Дайфуку
+fd1504	mitarashi dango	Митараси данго
+fd1505	warabi mochi	Вараби моти
+fd1506	melon pan	Мэлон пан
+fd1507	imagawayaki	Имагаваяки
+fd1508	injeolmi	Инджольми
+fd1509	yakgwa	Якква
+fd1510	khanom krok	Каном крок
+fd1511	martabak manis	Мартабак манис
+fd1512	klepon	Клепон
+fd1513	kuih lapis	Куэ лапис
+fd1514	bibingka	Бибингка
+fd1515	ginger milk curd	Имбирное молочное желе
+fd1516	rice balls in sweet fermented rice	Рисовые шарики в сладком ферментированном рисе
+fd1517	Sichuan ice jelly	Сычуаньское ледяное желе
+fd1518	sweet taro paste	Сладкая паста из таро
+fd1519	pear stewed with rock sugar	Груша, томлённая с леденцовым сахаром
+fd1520	zenzai	Дзэндзай
+fd1521	che	Че (вьетнамский десерт)
+fd1522	bananas in coconut milk	Бананы в кокосовом молоке
+fd1523	cendol	Чендол
+fd1524	bubur cha cha	Бубур ча-ча
+fd1525	halo-halo	Хало-хало
+fd1526	ube halaya	Убе халая
+fd1527	Valencia orange	Апельсин валенсия
+fd1528	Bingtang orange	Апельсин бинтан
+fd1529	Cara Cara orange	Апельсин кара-кара
+fd1530	Ehime jelly orange	Желейный апельсин эхимэ
+fd1531	ponkan	Понкан
+fd1532	Harumi mandarin	Мандарин харуми
+fd1533	Murcott mandarin	Мандарин муркотт
+fd1534	Gonggan mandarin	Мандарин гунгань
+fd1535	Nanfeng tangerine	Наньфэнский мандарин
+fd1536	canned mandarin segments	Консервированные мандарины
+fd1537	mandarin juice	Мандариновый сок
+fd1538	orange squash	Апельсиновый сквош (концентрат)
+fd1539	marmalade	Мармелад из цитрусовых
+fd1540	liquorice tangerine peel	Мандариновые корочки с солодкой
+fd1541	sweet lime (mosambi)	Сладкий лайм (мосамби)
+fd1542	Buddha's hand	Рука Будды (цитрон)
+fd1543	dried lemon slices	Сушёный лимон ломтиками
+fd1544	honey-soaked lemon slices	Лимон в меду
+fd1545	lemon and rock sugar syrup	Лимонный сироп с леденцовым сахаром
+fd1546	calamansi	Каламанси
+fd1547	shikuwasa	Сикуваса
+fd1548	dried black lime (loomi)	Чёрный лайм (луми)
+fd1549	lime cordial	Лаймовый кордиал
+fd1550	nimbu pani	Нимбу пани (индийский лимонад с лаймом)
+fd1551	salted kumquat	Солёный кумкват
+fd1552	candied kumquat	Засахаренный кумкват
+fd1553	lime pickle	Индийский пикуль из лайма
+fd1554	Shatian pomelo	Помело шатянь
+fd1555	red-fleshed pomelo	Красное помело
+fd1556	wendan pomelo	Помело вэньдань
+fd1557	Changshan huyou	Чаншаньский хую
+fd1558	kabosu	Кабосу
+fd1559	candied pomelo peel	Засахаренная кожура помело
+fd1560	pineberry	Белая клубника (пайнберри)
+fd1561	Amaou strawberry	Клубника амао
+fd1562	Benihoppe strawberry	Клубника бэнихоппэ
+fd1563	golden raspberry	Жёлтая малина
+fd1564	whitecurrant	Белая смородина
+fd1565	strawberry juice	Клубничный сок
+fd1566	strawberry syrup	Клубничный сироп
+fd1567	raspberry syrup	Малиновый сироп
+fd1568	redcurrant jelly	Желе из красной смородины
+fd1569	strawberry tanghulu	Танхулу из клубники
+fd1570	chocolate-dipped strawberries	Клубника в шоколаде
+fd1571	bilberry	Черника
+fd1572	aronia berry	Черноплодная рябина
+fd1573	black raspberry	Чёрная малина
+fd1574	white mulberry	Белая шелковица
+fd1575	black goji berry	Чёрные ягоды годжи
+fd1576	blackcurrant jam	Черносмородиновое варенье
+fd1577	blueberry juice	Голубичный сок
+fd1578	mulberry juice	Сок шелковицы
+fd1579	elderberry syrup	Сироп из бузины
+fd1580	amla	Амла (индийский крыжовник)
+fd1581	cornelian cherry	Кизил
+fd1582	guelder rose berry	Калина
+fd1583	acerola	Ацерола
+fd1584	pitanga	Питанга (суринамская вишня)
+fd1585	phalsa berry	Фалса
+fd1586	oleaster fruit	Лох (джида)
+fd1587	raisin tree fruit	Плоды говении (конфетное дерево)
+fd1588	akebia	Акебия
+fd1589	sea buckthorn juice	Облепиховый сок
+fd1590	roxburgh rose juice	Сок розы Роксбурга
+fd1591	yangmei juice	Сок янмэй
+fd1592	omija tea	Чай из лимонника
+fd1593	amla murabba	Мурабба из амлы
+fd1594	Shine Muscat grape	Виноград шайн мускат
+fd1595	Summer Black grape	Виноград саммер блэк
+fd1596	Red Globe grape	Виноград ред глоб
+fd1597	Thompson Seedless grape	Виноград кишмиш
+fd1598	black finger grape	Чёрный пальчиковый виноград
+fd1599	Concord grape	Виноград конкорд
+fd1600	mare's teat grape	Виноград «Кобылий сосок»
+fd1601	grape jelly	Виноградное желе
+fd1602	grape molasses	Виноградный бекмес
+fd1603	frozen mixed berries	Замороженная ягодная смесь
+fd1604	mors	Морс
+fd1605	lingonberry jam	Брусничное варенье
+fd1606	cloudberry jam	Варенье из морошки
+fd1607	rosehip jam	Варенье из шиповника
+fd1608	rote Grütze	Роте грютце
+fd1609	kissel	Кисель
+fd1610	varenye	Варенье из цельных ягод
+fd1611	açaí bowl	Асаи боул
+fd1612	Alphonso mango	Манго альфонсо
+fd1613	Nam Dok Mai mango	Манго нам док май
+fd1614	Tainong mango	Манго тайнун
+fd1615	Irwin mango	Манго ирвин
+fd1616	Ataulfo mango	Манго атаульфо
+fd1617	golden pineapple	Золотой ананас
+fd1618	snack pineapple	Ананас, разламываемый руками
+fd1619	Musang King durian	Дуриан мусанг кинг
+fd1620	Monthong durian	Дуриан монтонг
+fd1621	cempedak	Чемпедак
+fd1622	young jackfruit	Незрелый джекфрут
+fd1623	jackfruit seeds	Семена джекфрута
+fd1624	santol	Сантол
+fd1625	star apple	Звёздное яблоко (каймито)
+fd1626	ambarella	Амбарелла
+fd1627	red dragon fruit	Красная питайя
+fd1628	yellow dragon fruit	Жёлтая питайя
+fd1629	tamarillo	Тамарилло
+fd1630	sweet granadilla	Гранадилла
+fd1631	lulo (naranjilla)	Луло (наранхилья)
+fd1632	pepino melon	Пепино
+fd1633	mamey sapote	Мамей
+fd1634	cherimoya	Черимойя
+fd1635	cupuaçu	Купуасу
+fd1636	cajá	Кажа
+fd1637	bael fruit	Баиль
+fd1638	peach palm fruit (pupunha)	Персиковая пальма (пупунья)
+fd1639	green papaya	Зелёная папайя
+fd1640	passion fruit juice	Сок маракуйи
+fd1641	guava juice	Сок гуавы
+fd1642	lychee juice	Сок личи
+fd1643	soursop juice	Сок гуанабаны
+fd1644	papaya milk	Папайя с молоком
+fd1645	avocado shake	Коктейль из авокадо
+fd1646	canned lychees	Консервированные личи
+fd1647	canned longans	Консервированные лонганы
+fd1648	mango purée (aamras)	Аамрас (пюре из манго)
+fd1649	aam panna	Аам панна (напиток из зелёного манго)
+fd1650	mango lassi	Манго ласси
+fd1651	young coconut	Молодой кокос
+fd1652	fresh coconut flesh	Свежая мякоть кокоса
+fd1653	coconut milk powder	Сухое кокосовое молоко
+fd1654	nata de coco	Ната де коко
+fd1655	coconut candy	Кокосовые конфеты
+fd1656	kaya jam	Кокосовый джем кая
+fd1657	toddy palm fruit	Плод пальмировой пальмы
+fd1658	attap seeds	Семена пальмы нипа
+fd1659	cocada	Кокада
+fd1660	lady finger banana	Банан «Дамские пальчики»
+fd1661	red banana	Красный банан
+fd1662	apple banana	Яблочный банан
+fd1663	pisang awak banana	Банан писанг аванг
+fd1664	plantain chips	Чипсы из плантана
+fd1665	banana blossom	Цветок банана
+fd1666	yellow watermelon	Жёлтый арбуз
+fd1667	Bailan melon	Дыня байлань
+fd1668	horn-shaped crisp melon	Хрустящая дыня «Рог»
+fd1669	Yubari melon	Дыня юбари
+fd1670	Charentais melon	Дыня шаранте
+fd1671	Piel de Sapo melon	Дыня пьель де сапо
+fd1672	kiwano	Кивано
+fd1673	melon soda	Дынная газировка
+fd1674	pickled watermelon	Солёный арбуз
+fd1675	winter melon tea	Чай из восковой тыквы
+fd1676	durian paste sweet	Пастила из дуриана
+fd1677	jackfruit chips	Чипсы из джекфрута
+fd1678	dried papaya	Сушёная папайя
+fd1679	pineapple jam	Ананасовый джем
+fd1680	mango chutney	Чатни из манго
+fd1681	mango pickle	Индийский пикуль из манго
+fd1682	mango leather	Пастила из манго
+fd1683	amchur	Амчур
+fd1684	tamarind paste	Паста тамаринда
+fd1685	agua fresca	Агуа фреска
+fd1686	mango with chilli and salt	Манго с чили и солью
+fd1687	rujak	Руджак (фрукты с острым соусом)
+fd1688	guaraná soda	Газировка с гуараной
+fd1689	eagle-beak peach	Персик «Орлиный клюв»
+fd1690	mirabelle plum	Мирабель
+fd1691	greengage	Ренклод
+fd1692	damson	Тернослива
+fd1693	Italian prune plum	Венгерка (слива)
+fd1694	Sanhua plum	Слива саньхуа
+fd1695	crisp green plum	Хрустящая зелёная слива
+fd1696	cherry plum	Алыча
+fd1697	can erik (sour green plums)	Джан эрик (зелёная алыча)
+fd1698	Bing cherry	Черешня бинг
+fd1699	Rainier cherry	Черешня рейнир
+fd1700	Indian jujube (ber)	Индийский унаби (бер)
+fd1701	peach gum	Персиковая камедь
+fd1702	Red Delicious apple	Яблоко ред делишес
+fd1703	Golden Delicious apple	Яблоко голден делишес
+fd1704	Cripps Pink apple	Яблоко пинк леди
+fd1705	Honeycrisp apple	Яблоко хани крисп
+fd1706	Ralls Janet apple	Яблоко ролс джанет
+fd1707	Bramley apple	Яблоко брамли
+fd1708	Cox's Orange Pippin apple	Яблоко кокс оранж
+fd1709	Antonovka apple	Антоновка
+fd1710	Ya pear	Груша я
+fd1711	Huangguan pear	Груша хуангуань
+fd1712	Nanguo pear	Груша наньго
+fd1713	nashi pear	Груша наши
+fd1714	Conference pear	Груша конференция
+fd1715	Bosc pear	Груша боск
+fd1716	frozen black pear	Мороженая чёрная груша
+fd1717	frozen persimmon	Мороженая хурма
+fd1718	tejocote	Техокоте (мексиканский боярышник)
+fd1719	apple spritzer (Apfelschorle)	Яблочный шорле
+fd1720	hot spiced apple cider	Горячий яблочный сок с пряностями
+fd1721	apple butter	Яблочное повидло
+fd1722	soaked apples	Мочёные яблоки
+fd1723	canned pears	Консервированные груши
+fd1725	autumn pear syrup	Грушевый сироп от кашля
+fd1726	quince paste (membrillo)	Айвовый мармелад (мембрильо)
+fd1727	canned hawthorn	Консервированный боярышник
+fd1728	hawthorn juice	Сок боярышника
+fd1729	sugar-coated hawthorn balls	Боярышник в сахаре
+fd1730	peach jam	Персиковое варенье
+fd1731	cherry jam	Вишнёвое варенье
+fd1732	plum butter (powidl)	Сливовое повидло
+fd1733	sour cherry juice	Вишнёвый сок
+fd1734	apricot nectar	Абрикосовый нектар
+fd1735	prune juice	Сок из чернослива
+fd1736	green plum syrup (maesil)	Сироп из зелёной сливы (мэсиль)
+fd1737	crunchy pickled green plum	Хрустящая маринованная зелёная слива
+fd1738	maraschino cherries	Вишня мараскино
+fd1739	canned apricots	Консервированные абрикосы
+fd1740	kompot	Компот
+fd1741	green raisin	Зелёный изюм
+fd1742	dried lychee	Сушёные личи
+fd1743	dried peach	Сушёный персик
+fd1744	dried kiwi	Сушёный киви
+fd1745	dried Hami melon	Сушёная хамийская дыня
+fd1746	candied cherry tomatoes	Вяленые помидоры черри в сахаре
+fd1747	candied winter melon	Засахаренная восковая тыква
+fd1748	grape leather (pestil)	Виноградная пастила (пестиль)
+fd1749	churchkhela	Чурчхела
+fd1750	fresh jujube	Свежий унаби
+fd1751	winter jujube	Зимний унаби
+fd1752	Deglet Nour dates	Финики деглет нур
+fd1753	Ajwa dates	Финики аджва
+fd1754	fresh Barhi dates	Свежие финики бархи
+fd1755	crispy dried jujube	Хрустящий сушёный унаби
+fd1756	ejiao jujubes	Унаби с эцзяо
+fd1757	walnut-stuffed jujube	Унаби с грецким орехом
+fd1758	jujube tea	Чай с унаби
+fd1759	date and walnut candy	Конфеты из унаби с грецким орехом
+fd1760	dried yangmei	Сушёный янмэй
+fd1761	jiayingzi preserved plum	Вяленая слива цзяинцзы
+fd1762	tangerine peel plums	Слива с мандариновой кожурой
+fd1763	sugar-frosted preserved plum	Вяленая слива в сахарном инее
+fd1764	Chinese white olive	Китайская белая олива
+fd1765	chamoy	Чамой
+fd1766	fig jam	Инжирное варенье
+fd1767	mincemeat	Минсмит (сладкая начинка из сухофруктов)
+fd1768	pâtes de fruits	Фруктовый мармелад (пат-де-фрюи)
+fd1769	pastila	Пастила
+fd1770	qamar al-din drink	Амардин (абрикосовый напиток)
+fd1771	Dunhuang dried apricot drink	Дуньхуанский напиток из кураги
+fd1772	dried fruit kompot (uzvar)	Узвар
+fd1774	orange blossom water	Вода из цветков апельсина
+fd1779	rosebud tea	Чай из бутонов роз
+fd1782	cherry blossom tea	Чай с цветами сакуры
+fd1786	butterfly pea tea	Синий чай (анчан)
+fd1787	osmanthus tea	Чай с османтусом
+fd1792	five-flower tea	Чай «Пять цветков»
+fd1793	Chinese hickory nut	Китайский гикори
+fd1794	black walnut	Чёрный орех
+fd1795	fresh walnut	Свежий грецкий орех
+fd1796	green almonds	Зелёный миндаль
+fd1797	sweet apricot kernels	Сладкие абрикосовые ядра
+fd1798	candlenut	Кемири (свечной орех)
+fd1799	olive kernels	Ядра китайской оливы
+fd1800	acorn	Жёлуди
+fd1801	fox nuts	Семена эвриалы
+fd1802	roasted makhana	Макхана
+fd1803	water caltrop	Водяной орех (чилим)
+fd1804	carob	Кэроб
+fd1805	carob molasses	Сироп кэроба
+fd1806	tiger nuts	Чуфа (земляной миндаль)
+fd1807	salted pistachios	Солёные фисташки
+fd1808	salted almonds	Солёный миндаль
+fd1809	honey butter almonds	Миндаль с мёдом и сливочным маслом
+fd1810	sugar-roasted almonds	Миндаль, жаренный в сахаре
+fd1811	candied walnuts	Грецкий орех в карамели
+fd1812	marrons glacés	Марон гляссе
+fd1813	milk-flavoured macadamias	Макадамия со вкусом молока
+fd1814	cashew butter	Паста из кешью
+fd1815	praline paste	Пралине (ореховая паста)
+fd1816	orgeat	Оршад (миндальный сироп)
+fd1817	turrón	Туррон
+fd1818	gianduja	Джандуйя
+fd1819	fried peanuts	Арахис, жаренный в масле
+fd1820	five-spice peanuts	Арахис с пятью специями
+fd1821	garlic peanuts	Арахис с чесноком
+fd1822	crunchy peanut butter	Арахисовая паста с кусочками
+fd1823	peanut crisp candy	Хрустящие арахисовые конфеты
+fd1824	paçoca	Пасока
+fd1825	mazapán de cacahuate	Арахисовый масапан
+fd1826	lupin beans	Люпин
+fd1827	roasted watermelon seeds	Жареные арбузные семечки
+fd1828	five-spice sunflower seeds	Семечки с пятью специями
+fd1829	hemp seeds	Семена конопли
+fd1830	perilla seeds	Семена периллы
+fd1831	basil seeds	Семена базилика
+fd1832	honey locust seeds	Семена гледичии
+fd1833	pumpkin seed oil	Тыквенное масло
+fd1834	sunflower halva	Подсолнечная халва
+fd1835	kozinaki	Козинаки
+fd1836	black sesame balls	Шарики из чёрного кунжута
+fd1837	nut bar	Ореховый батончик
+fd1838	dukkah	Дукка
+fd1839	walnut milk	Ореховое молоко (из грецкого ореха)
+fd1840	peanut milk	Арахисовое молоко
+fd1841	horchata de chufa	Орчата из чуфы
+fd1842	short-grain japonica rice	Круглозёрный рис
+fd1843	long-grain indica rice	Длиннозёрный рис
+fd1844	Arborio rice	Рис арборио
+fd1845	red rice	Красный рис
+fd1846	black glutinous rice	Чёрный клейкий рис
+fd1847	sprouted brown rice	Пророщенный бурый рис
+fd1848	wild rice	Дикий рис
+fd1849	flattened rice (poha)	Рисовые хлопья поха
+fd1850	sorghum grain	Крупа сорго
+fd1851	glutinous millet	Клейкое пшено
+fd1852	finger millet	Пальчатое просо (раги)
+fd1853	pearl millet	Жемчужное просо (баджра)
+fd1854	highland barley	Голозёрный тибетский ячмень
+fd1855	steel-cut oats	Резаная овсяная крупа
+fd1856	wheat berries	Пшеница в зёрнах
+fd1857	freekeh	Фрике
+fd1858	wheat germ	Зародыши пшеницы
+fd1859	wheat bran	Пшеничные отруби
+fd1860	cracked corn	Кукурузная крупа
+fd1861	hominy	Хомини (очищенная кукуруза)
+fd1862	bread flour	Хлебопекарная мука
+fd1863	cake flour	Мука для бисквитов
+fd1864	whole wheat flour	Цельнозерновая мука
+fd1865	self-raising flour	Самоподнимающаяся мука
+fd1866	rye flour	Ржаная мука
+fd1867	buckwheat flour	Гречневая мука
+fd1868	oat flour	Овсяная мука
+fd1869	naked oat flour	Мука из голозёрного овса
+fd1870	rice flour	Рисовая мука
+fd1871	glutinous rice flour	Мука из клейкого риса
+fd1872	masa harina	Маса харина
+fd1873	cornstarch	Кукурузный крахмал
+fd1874	potato starch	Картофельный крахмал
+fd1875	sweet potato starch	Крахмал из батата
+fd1876	tapioca starch	Крахмал тапиоки
+fd1877	wheat starch	Пшеничный крахмал
+fd1878	mung bean starch	Крахмал из маша
+fd1879	kudzu starch	Крахмал кудзу
+fd1880	lotus root starch	Крахмал из корня лотоса
+fd1881	water chestnut starch	Крахмал из водяного каштана
+fd1882	sago pearls	Саго
+fd1883	toasted rice powder	Молотый обжаренный рис
+fd1884	pancake mix	Смесь для блинчиков
+fd1885	tempura flour	Мука для темпуры
+fd1886	toasted flour gruel	Каша из обжаренной муки
+fd1887	misugaru	Мисукару
+fd1888	instant cereal drink	Растворимый злаковый напиток
+fd1889	bran flakes	Хлопья из отрубей
+fd1890	wheat biscuit cereal	Пшеничные брикеты на завтрак
+fd1891	shredded wheat	Подушечки из пшеничной соломки
+fd1892	frosted corn flakes	Кукурузные хлопья в сахарной глазури
+fd1893	crisped rice cereal	Хрустящие рисовые хлопья
+fd1894	honey oat rings	Медовые овсяные колечки
+fd1895	chocolate cereal	Шоколадные шарики на завтрак
+fd1896	cinnamon squares cereal	Хлопья с корицей
+fd1897	multigrain bread	Многозерновой хлеб
+fd1898	pumpernickel	Пумперникель
+fd1899	Borodinsky bread	Бородинский хлеб
+fd1900	Irish soda bread	Ирландский содовый хлеб
+fd1901	hamburger bun	Булочка для бургера
+fd1902	hot dog bun	Булочка для хот-дога
+fd1903	kaiser roll	Кайзерка
+fd1904	rye crispbread	Ржаные хлебцы
+fd1905	pão francês	Бразильская французская булочка
+fd1906	bolillo	Болильо
+fd1907	concha	Конча
+fd1908	challah	Хала
+fd1909	matzo	Маца
+fd1910	taralli	Таралли
+fd1911	salt butter roll	Булочка с солёным маслом (сио пан)
+fd1912	cream cheese garlic bread	Корейский чесночный хлеб со сливочным сыром
+fd1913	coconut bun	Кокосовая булочка
+fd1914	panko	Панко
+fd1915	fried dough strands	Саньцзы (хрустящие жгутики из теста)
+fd1916	fried dough cake	Жареная лепёшка юбин
+fd1917	griddled cornmeal cake	Кукурузная лепёшка на сковороде
+fd1918	baiji flatbread bun	Лепёшка байцзи
+fd1919	layered flatbread	Многослойная лепёшка
+fd1920	thin spring pancakes	Тонкие весенние блинчики
+fd1921	sticky rice roll with youtiao	Ролл из клейкого риса с ютяо
+fd1922	paratha	Паратха
+fd1923	aloo paratha	Алу паратха
+fd1924	makki roti	Макки роти
+fd1925	idli	Идли
+fd1926	uttapam	Уттапам
+fd1927	appam	Аппам
+fd1928	dhokla	Дхокла
+fd1929	papadum	Пападам
+fd1930	flour tortilla	Пшеничная тортилья
+fd1931	tostada	Тостада
+fd1932	taco shell	Хрустящая ракушка для тако
+fd1933	arepa	Арепа
+fd1934	pupusa	Пупуса
+fd1935	gordita	Гордита
+fd1936	sopaipilla	Сопаипилья
+fd1937	piadina	Пьядина
+fd1938	tarte flambée	Фламкухен
+fd1939	galette bretonne	Бретонский галет
+fd1940	blini	Блины
+fd1941	oladyi	Оладьи
+fd1942	lahmacun	Лахмаджун
+fd1943	gözleme	Гёзлеме
+fd1944	bazlama	Базлама
+fd1945	poğaça	Погача
+fd1946	aish baladi	Эйш балади
+fd1947	manakish	Манакиш
+fd1948	saj bread	Лепёшка садж
+fd1949	khobz	Хобз
+fd1950	msemen	Мсеммен
+fd1951	pajeon	Паджон
+fd1952	bindaetteok	Пиндэтток
+fd1953	martabak	Мартабак
+fd1954	brown sugar steamed triangles	Паровые треугольники с коричневым сахаром
+fd1955	dumpling wrappers	Тесто для пельменей (кружки)
+fd1956	wonton wrappers	Тесто для вонтонов
+fd1957	spring roll wrappers	Тесто для спринг-роллов
+fd1958	rice paper wrappers	Рисовая бумага
+fd1959	Maultaschen	Маульташен
+fd1960	potato dumplings (Knödel)	Картофельные кнедли
+fd1961	Schupfnudeln	Шупфнудельн
+fd1962	taro cake	Пирог из таро
+fd1963	kirimochi	Киримоти
+fd1964	ketupat	Кетупат
+fd1965	lontong	Лонтонг
+fd1966	rice with vermicelli	Плов с вермишелью
+fd1967	koshari	Кошари
+fd1968	khichdi	Кичари
+fd1969	dried wheat noodles	Сушёная пшеничная лапша
+fd1970	hand-rolled noodles	Домашняя раскатанная лапша
+fd1971	yi mein	И-мянь (яичная жареная лапша)
+fd1972	thin salted wheat vermicelli	Тонкая солёная пшеничная вермишель
+fd1974	cat's ear noodles	Лапша «Кошачьи ушки»
+fd1975	buckwheat pressed noodles	Гречневая прессованная лапша
+fd1976	steamed oat noodle rolls	Паровые рулетики из овсяного теста
+fd1977	sweet potato noodles	Лапша из батата
+fd1978	mung bean sheet jelly	Крахмальные листы из маша
+fd1979	rice pin noodles	Рисовая лапша-иголочки
+fd1980	jjolmyeon	Чольмён
+fd1981	sujebi	Суджеби
+fd1982	wholemeal pasta	Цельнозерновая паста
+fd1983	angel hair pasta	Капеллини (ангельские волосы)
+fd1984	linguine	Лингвини
+fd1985	tagliatelle	Тальятелле
+fd1986	fettuccine	Феттучине
+fd1987	bucatini	Букатини
+fd1988	farfalle	Фарфалле
+fd1989	conchiglie	Конкилье
+fd1990	orecchiette	Орекьетте
+fd1991	orzo	Орзо
+fd1992	rigatoni	Ригатони
+fd1993	cannelloni	Каннеллони
+fd1994	fideos	Фидеос
+fd1995	alphabet pasta	Макароны-буквы
+fd1996	pearl couscous	Птитим (жемчужный кускус)
+fd1997	grits	Гритс
+fd1998	pearl barley porridge	Перловая каша
+fd1999	upma	Упма
+fd2000	atole	Атоле
+fd2001	demerara sugar	Сахар демерара
+fd2002	panela	Панела (нерафинированный сахар)
+fd2003	jaggery	Джаггери
+fd2004	vanilla sugar	Ванильный сахар
+fd2005	corn syrup	Кукурузный сироп
+fd2006	high-fructose corn syrup	Глюкозно-фруктозный сироп
+fd2007	rice syrup	Рисовый сироп
+fd2008	sugar beet syrup	Свекольный сироп
+fd2009	erythritol	Эритрит
+fd2010	xylitol	Ксилит
+fd2011	stevia sweetener	Стевия
+fd2012	sugar sprinkles	Кондитерская посыпка
+fd2013	cookie dough	Тесто для печенья
+fd2014	pizza dough	Тесто для пиццы
+fd2015	custard powder	Порошок для заварного крема
+fd2016	cream of tartar	Винный камень
+fd2017	almond extract	Миндальный экстракт
+fd2018	fresh yeast	Свежие дрожжи
+fd2019	gram flour	Нутовая мука
+fd2020	urad beans	Урад (чёрный маш)
+fd2021	soybean oil	Соевое масло
+fd2022	almond flour	Миндальная мука
+fd2023	corn oil	Кукурузное масло
+fd2024	rice bran oil	Масло рисовых отрубей
+fd2025	safflower oil	Сафлоровое масло
+fd2026	camellia oil	Масло семян камелии
+fd2027	linseed oil	Льняное масло
+fd2028	perilla oil	Масло периллы
+fd2029	tahini sauce	Соус из тахини
+fd2030	furikake	Фурикакэ
+fd2031	coconut cream	Кокосовые сливки
+fd2032	coconut chutney	Кокосовый чатни
+fd2033	Chinkiang vinegar	Чжэньцзянский уксус
+fd2034	Japanese black vinegar	Японский чёрный уксус
+fd2035	sushi vinegar	Уксус для суши
+fd2036	white wine vinegar	Белый винный уксус
+fd2037	sherry vinegar	Хересный уксус
+fd2038	malt vinegar	Солодовый уксус
+fd2039	chopped salted chillies	Рубленый солёный чили
+fd2040	pickled jalapeños	Маринованный халапеньо
+fd2041	sweet pickle relish	Сладкий огуречный релиш
+fd2042	piccalilli	Пикалилли
+fd2043	tamari	Тамари
+fd2044	seasoned soy sauce for steamed fish	Соевый соус для рыбы на пару
+fd2045	kecap manis	Кечап манис
+fd2046	thick soy paste	Густой соевый соус
+fd2047	Korean soup soy sauce	Корейский соевый соус для супа
+fd2048	mentsuyu	Мэнцую
+fd2049	red miso	Красное мисо
+fd2050	white miso	Белое мисо
+fd2051	ssamjang	Самджан
+fd2052	cheonggukjang	Чхонгукчан
+fd2053	chu hou paste	Соус чу хоу
+fd2054	red fermented bean curd	Красный ферментированный тофу
+fd2055	Thai fermented soybean paste	Тайская паста из ферментированной сои
+fd2056	rice koji	Рисовый кодзи
+fd2057	shio koji	Сио кодзи
+fd2058	red yeast rice	Красный дрожжевой рис
+fd2059	sake lees	Сакэ касу (винный осадок сакэ)
+fd2060	okonomiyaki sauce	Соус для окономияки
+fd2061	tonkatsu sauce	Соус тонкацу
+fd2062	yakiniku sauce	Соус якинику
+fd2063	seitan	Сейтан
+fd2064	Japanese soy dressing	Японская заправка с соевым соусом
+fd2065	passata	Пассата
+fd2066	canned chopped tomatoes	Консервированные резаные томаты
+fd2067	pizza sauce	Соус для пиццы
+fd2068	pico de gallo	Пико де гальо
+fd2069	salsa verde	Сальса верде
+fd2070	sofrito	Софрито
+fd2071	Turkish pepper paste	Турецкая паста из красного перца
+fd2072	cocktail sauce	Коктейльный соус
+fd2073	brown sauce	Коричневый соус (британский)
+fd2074	chimichurri	Чимичурри
+fd2075	green chutney	Зелёный чатни
+fd2076	ginger scallion sauce	Соус из имбиря и зелёного лука
+fd2077	Italian seasoning	Итальянские травы
+fd2078	Frankfurt green sauce	Франкфуртский зелёный соус
+fd2079	rémoulade	Соус ремулад
+fd2080	chive flower paste	Паста из цветков джусая
+fd2081	dried fenugreek leaves	Касури метхи (сушёные листья пажитника)
+fd2082	Italian dressing	Итальянская заправка
+fd2083	ranch dressing	Соус ранч
+fd2084	blue cheese dressing	Заправка с голубым сыром
+fd2085	alfredo sauce	Соус альфредо
+fd2086	béarnaise sauce	Беарнский соус
+fd2087	demi-glace	Демиглас
+fd2088	gravy granules	Растворимая подлива в гранулах
+fd2089	onion gravy	Луковая подлива
+fd2090	dashi	Даси
+fd2091	dried anchovy broth	Бульон из сушёных анчоусов
+fd2092	fish stock	Рыбный бульон
+fd2093	abalone sauce	Соус из морского ушка
+fd2094	kala namak	Чёрная соль (кала намак)
+fd2095	vegetarian oyster sauce	Вегетарианский устричный соус
+fd2096	mushroom seasoning powder	Грибная приправа
+fd2097	ajwain	Ажгон
+fd2098	tsaoko	Цаого (китайский чёрный кардамон)
+fd2099	braising spice bag	Мешочек специй для тушения
+fd2100	Aleppo pepper flakes	Перец алеппо
+fd2101	ancho chilli	Перец анчо
+fd2102	guajillo chilli	Перец гуахильо
+fd2103	Buffalo sauce	Соус баффало
+fd2104	piri-piri sauce	Соус пири-пири
+fd2105	garlic chilli sauce	Соус чили с чесноком
+fd2106	nam prik pao	Нам прик пао
+fd2107	enchilada sauce	Соус энчилада
+fd2108	adjika	Аджика
+fd2109	Sichuan pepper oil	Масло сычуаньского перца
+fd2110	mountain pepper (litsea)	Горный перец (литсея)
+fd2111	black pepper sauce	Соус из чёрного перца
+fd2112	lemon pepper	Лимонный перец
+fd2113	wholegrain mustard	Зернистая горчица
+fd2114	honey mustard	Медовая горчица
+fd2115	Bavarian sweet mustard	Баварская сладкая горчица
+fd2116	karashi mustard	Караси (японская горчица)
+fd2117	mustard powder	Горчичный порошок
+fd2118	yellow curry paste	Жёлтая паста карри
+fd2119	panang curry paste	Паста карри пананг
+fd2120	chaat masala	Чат масала
+fd2121	sambar powder	Приправа для самбара
+fd2122	tandoori masala	Тандури масала
+fd2123	panch phoron	Панч-пхорон
+fd2124	taco seasoning	Приправа для тако
+fd2125	Cajun seasoning	Каджунская приправа
+fd2126	barbecue skewer spice	Приправа для шашлычков
+fd2127	annatto	Аннато
+fd2128	garlic salt	Чесночная соль
+fd2129	toum	Тум (ливанский чесночный соус)
+fd2130	tamarind chutney	Чатни из тамаринда
+fd2131	tkemali sauce	Ткемали
+fd2132	Japanese mayonnaise	Японский майонез
+fd2133	sirloin steak	Стейк стриплойн
+fd2134	T-bone steak	Стейк тибон
+fd2135	tomahawk steak	Стейк томагавк
+fd2136	rump steak	Стейк рамп
+fd2137	flank steak	Стейк фланк
+fd2138	skirt steak	Стейк скёрт
+fd2139	picanha	Пиканья
+fd2140	beef chuck	Говяжья лопатка
+fd2141	beef short ribs	Короткие говяжьи рёбра
+fd2142	oxtail	Бычий хвост
+fd2143	beef cheek	Говяжьи щёки
+fd2144	minced beef	Говяжий фарш
+fd2145	wagyu	Вагю
+fd2146	buffalo meat	Мясо буйвола
+fd2147	yak meat	Мясо яка
+fd2148	horse meat	Конина
+fd2149	donkey meat	Ослятина
+fd2150	kangaroo meat	Мясо кенгуру
+fd2151	mutton	Мясо взрослой овцы
+fd2152	goat meat	Козлятина
+fd2153	lamb shoulder	Баранья лопатка
+fd2154	lamb spine	Бараний хребет
+fd2155	thin-sliced lamb rolls	Баранина тонкими рулетиками
+fd2156	pork spare ribs	Свиные рёбрышки
+fd2157	pork shoulder	Свиная лопатка
+fd2158	pork hock	Свиная рулька
+fd2159	fresh pork leg	Свиной окорок
+fd2160	pork tenderloin	Свиная вырезка
+fd2161	pork jowl	Свиная щека
+fd2162	minced pork	Свиной фарш
+fd2163	black pig pork	Мясо чёрной свиньи
+fd2164	pork back fat	Свиной хребтовый шпик
+fd2165	cooked ham	Варёная ветчина
+fd2166	jamón serrano	Хамон серрано
+fd2167	presunto	Презунту
+fd2168	Xuanwei ham	Сюаньвэйская ветчина
+fd2169	gammon	Гаммон
+fd2170	honey-glazed ham	Ветчина в медовой глазури
+fd2171	turkey ham	Ветчина из индейки
+fd2172	back bacon	Бекон из корейки
+fd2173	turkey bacon	Бекон из индейки
+fd2174	lardons	Лардоны
+fd2175	pancetta	Панчетта
+fd2176	guanciale	Гуанчале
+fd2177	salo	Сало
+fd2178	coppa	Коппа
+fd2179	bresaola	Брезаола
+fd2180	pastirma	Бастурма
+fd2181	carne seca	Карне сека
+fd2182	dendeng	Денденг
+fd2183	beef floss	Говяжий пух
+fd2184	bratwurst	Братвурст
+fd2185	Weisswurst	Белые мюнхенские колбаски
+fd2186	Mettwurst	Меттвурст
+fd2187	bologna sausage	Болонская колбаса
+fd2188	salsiccia	Сальсичча
+fd2189	pepperoni	Пепперони
+fd2190	saucisson sec	Сосиссон сек
+fd2191	merguez	Мергез
+fd2192	andouillette	Андуйет
+fd2193	boudin blanc	Буден блан
+fd2194	salchichón	Сальчичон
+fd2195	Mexican chorizo	Мексиканский чоризо
+fd2196	chorizo criollo	Аргентинский чоризо
+fd2197	linguiça	Лингиса
+fd2198	doktorskaya sausage	Докторская колбаса
+fd2199	servelat	Сервелат
+fd2200	kabanos	Кабаносы
+fd2201	kielbasa	Польская колбаса
+fd2202	sucuk	Суджук
+fd2203	makanek	Маканек
+fd2204	British banger	Британские колбаски
+fd2205	breakfast sausage	Колбаски для завтрака
+fd2206	andouille	Андуй
+fd2207	Harbin red sausage	Харбинская красная колбаса
+fd2208	Chinese ham sausage	Китайская варёная сосиска в оболочке
+fd2209	starch sausage	Крахмальная сосиска
+fd2210	cocktail sausages	Коктейльные сосиски
+fd2211	Taiwanese sausage	Тайваньская колбаска
+fd2212	Sichuan mala sausage	Сычуаньская колбаса мала
+fd2213	Cantonese liver sausage	Кантонская печёночная колбаса
+fd2214	sai ua	Сай уа
+fd2215	naem	Нэм (тайская кислая колбаса)
+fd2216	sai krok Isan	Сай крок исан
+fd2217	mu yo	Му йо
+fd2218	chicken sausage	Куриная колбаса
+fd2219	kazy horse sausage	Казы
+fd2220	chicken drumstick	Куриная голень
+fd2221	chicken drumettes	Плечевая часть куриного крыла
+fd2222	minced chicken	Куриный фарш
+fd2223	free-range chicken	Деревенская курица
+fd2224	yellow-feathered chicken	Желтопёрая курица
+fd2225	silkie chicken	Шёлковая курица
+fd2226	stewing hen	Суповая курица
+fd2227	poussin	Цыплёнок-корнишон
+fd2228	guinea fowl	Цесарка
+fd2229	squab	Голубь
+fd2230	quail	Перепел
+fd2231	duck leg	Утиная ножка
+fd2232	turkey leg	Голень индейки
+fd2233	duck egg	Утиное яйцо
+fd2234	goose egg	Гусиное яйцо
+fd2235	pigeon egg	Голубиное яйцо
+fd2236	free-range egg	Деревенское яйцо
+fd2237	Korean roasted eggs	Корейские печёные яйца
+fd2238	pickled eggs	Маринованные яйца
+fd2239	carton liquid egg	Жидкое яйцо в пакете
+fd2240	Nanjing pressed duck	Нанкинская прессованная утка
+fd2241	soy-cured duck	Утка, вяленная в соевом соусе
+fd2242	air-cured duck	Вяленая утка
+fd2243	ready-to-eat chicken breast	Готовая куриная грудка
+fd2244	canned chicken	Консервированная курица
+fd2245	pig's heart	Свиное сердце
+fd2246	pork stomach	Свиной желудок
+fd2247	pig's brain	Свиные мозги
+fd2248	pork tongue	Свиной язык
+fd2249	pork skin	Свиная шкурка
+fd2250	pig's tail	Свиной хвост
+fd2251	pig's head meat	Мясо свиной головы
+fd2252	pork leg bone	Свиная трубчатая кость
+fd2253	pork tendons	Свиные сухожилия
+fd2254	caul fat	Свиной сальник
+fd2255	beef liver	Говяжья печень
+fd2256	calf's liver	Телячья печень
+fd2257	beef heart	Говяжье сердце
+fd2258	honeycomb tripe	Рубец-сетка
+fd2259	beef aorta	Говяжья аорта
+fd2260	beef small intestine	Говяжьи кишки
+fd2261	cow foot	Говяжьи ножки
+fd2262	sweetbreads	Сладкое мясо (зобная железа)
+fd2263	lamb's liver	Баранья печень
+fd2264	lamb kidneys	Бараньи почки
+fd2265	lamb tripe	Бараний рубец
+fd2266	lamb brains	Бараньи мозги
+fd2267	lamb trotters	Бараньи ножки
+fd2268	lamb blood curd	Свёрнутая баранья кровь
+fd2269	duck blood curd	Свёрнутая утиная кровь
+fd2270	duck gizzards	Утиные желудки
+fd2271	duck intestines	Утиные кишки
+fd2272	duck tongues	Утиные языки
+fd2273	duck feet	Утиные лапки
+fd2274	duck head	Утиная голова
+fd2275	duck liver	Утиная печень
+fd2276	chicken neck	Куриная шея
+fd2277	chicken intestines	Куриные кишки
+fd2278	chicken tail	Куриный хвостик
+fd2279	chicken giblets	Куриные потроха
+fd2280	goose fat	Гусиный жир
+fd2281	beef suet	Говяжий нутряной жир
+fd2282	lard scraps	Шкварки из смальца
+fd2283	corned beef	Солонина
+fd2284	tinned corned beef	Консервированная солонина
+fd2285	tushonka	Тушёнка
+fd2286	tinned braised pork	Консервированная тушёная свинина
+fd2287	rillettes	Рийет
+fd2288	pâté de campagne	Деревенский паштет
+fd2289	head cheese	Зельц
+fd2290	liverwurst	Ливерная колбаса
+fd2291	Leberkäse	Леберкезе
+fd2292	haggis	Хаггис
+fd2293	pork pie	Английский пирог со свининой
+fd2294	kavurma	Кавурма
+fd2295	khlea	Хли (марокканское вяленое мясо)
+fd2296	kokoreç	Кокореч
+fd2297	lamb intestines	Бараньи кишки
+fd2298	buzhenina	Буженина
+fd2299	kholodets	Холодец
+fd2301	pig's blood rice cake	Рисовый брикет со свиной кровью
+fd2302	Zhenjiang jellied pork	Чжэньцзянская заливная свинина
+fd2303	beef balls	Говяжьи шарики
+fd2304	chicken meatballs	Куриные фрикадельки
+fd2305	burger patty	Котлета для бургера
+fd2306	chashu	Тясю
+fd2307	cold cuts	Мясная нарезка
+fd2308	basashi	Басаси
+fd2309	cow skin crackers	Чипсы из говяжьей кожи
+fd2310	cow skin	Говяжья кожа
+fd2311	pastrami	Пастрами
+fd2312	Texas smoked brisket	Копчёный брискет по-техасски
+fd2313	smoked chicken	Копчёная курица
+fd2314	smoked turkey	Копчёная индейка
+fd2315	smoked ham	Копчёная ветчина
+fd2316	Black Forest ham	Шварцвальдская ветчина
+fd2317	speck	Шпек
+fd2318	Kassler	Касслер
+fd2319	smoked ham hock	Копчёная рулька
+fd2320	smoked ribs	Копчёные рёбрышки
+fd2321	cured pork ribs	Вяленые свиные рёбрышки
+fd2322	smoked eggs	Копчёные яйца
+fd2323	semi-skimmed milk	Молоко пониженной жирности
+fd2324	raw milk	Сырое молоко
+fd2325	lactose-free milk	Безлактозное молоко
+fd2326	buffalo milk	Буйволиное молоко
+fd2327	sheep's milk	Овечье молоко
+fd2328	yak milk	Молоко яка
+fd2329	baked milk	Топлёное молоко
+fd2330	skimmed milk powder	Сухое обезжиренное молоко
+fd2331	pressed milk tablets	Молочные таблетки
+fd2332	double cream	Жирные сливки
+fd2333	single cream	Питьевые сливки
+fd2334	crème fraîche	Крем-фреш
+fd2335	crema mexicana	Мексиканская сметана
+fd2336	smetana	Сметана
+fd2337	aerosol whipped cream	Взбитые сливки в баллончике
+fd2338	salted butter	Солёное сливочное масло
+fd2339	cultured butter	Кислосливочное масло
+fd2340	garlic butter	Сливочное масло с чесноком
+fd2341	malai	Малай (индийские сливки)
+fd2342	khoya	Кхоя
+fd2343	buffalo mozzarella	Моцарелла из буйволиного молока
+fd2344	provolone	Проволоне
+fd2345	fontina	Фонтина
+fd2346	Asiago	Азиаго
+fd2347	Comté	Конте
+fd2348	Reblochon	Реблошон
+fd2349	raclette cheese	Сыр раклет
+fd2350	Mimolette	Мимолет
+fd2351	fromage blanc	Фромаж блан
+fd2352	petit-suisse	Пти-сюис
+fd2353	garlic and herb cheese	Сыр с чесноком и травами
+fd2354	Stilton	Стилтон
+fd2355	Red Leicester	Ред лестер
+fd2356	Wensleydale	Уэнслидейл
+fd2357	Monterey Jack	Монтерей джек
+fd2358	pepper jack	Пеппер джек
+fd2359	cheese curds	Сырное зерно (кёрдс)
+fd2360	cheese spread	Плавленый сыр для намазывания
+fd2361	Limburger	Лимбургер
+fd2362	Butterkäse	Буттеркезе
+fd2363	Edam	Эдам
+fd2364	Maasdam	Маасдам
+fd2365	brunost	Брюност
+fd2366	queso fresco	Кесо фреско
+fd2367	cotija	Котиха
+fd2368	Oaxaca cheese	Сыр оахака
+fd2369	panela cheese	Сыр панела
+fd2370	Minas cheese	Сыр минас
+fd2371	queijo coalho	Кейжу коальо
+fd2372	requeijão	Рекейжан
+fd2373	beyaz peynir	Бейаз пейнир
+fd2374	kaşar	Кашар
+fd2375	tulum cheese	Сыр тулум
+fd2376	lor	Лор
+fd2377	Akkawi	Аккави
+fd2378	Nabulsi	Набульси
+fd2379	Domiati	Сыр думьяти
+fd2380	Rumi cheese	Сыр руми
+fd2381	tvorog	Творог
+fd2382	Adyghe cheese	Адыгейский сыр
+fd2383	sulguni	Сулугуни
+fd2384	bryndza	Брынза
+fd2385	rushan	Жушань (юньнаньский молочный веер)
+fd2386	rubing	Жубин (юньнаньский козий сыр)
+fd2387	chhena	Чхена
+fd2388	set yoghurt	Термостатный йогурт
+fd2389	vanilla yoghurt	Ванильный йогурт
+fd2390	honey yoghurt	Йогурт с мёдом
+fd2391	yoghurt with granola	Йогурт с гранолой
+fd2392	mishti doi	Мишти дой
+fd2393	ryazhenka	Ряженка
+fd2394	laban	Лабан
+fd2395	chaas	Чаас
+fd2396	Beijing milk curd	Пекинский молочный десерт
+fd2397	fried milk custard	Жареный молочный крем
+fd2398	glazed curd bar	Глазированный сырок
+fd2399	shrikhand	Шрикханд
+fd2400	rabri	Рабри
+fd2401	peda	Педа
+fd2402	pea milk	Гороховое молоко
+fd2403	hazelnut milk	Молоко из фундука
+fd2404	black soya milk	Молоко из чёрной сои
+fd2405	plant-based whipping cream	Растительные взбитые сливки
+fd2406	vegan cheese	Веганский сыр
+fd2407	soya yoghurt	Соевый йогурт
+fd2408	coconut yoghurt	Кокосовый йогурт
+fd2409	onsen egg	Онсэн тамаго
+fd2410	tiger-skin eggs	Яйца «Тигровая шкура»
+fd2411	egg dumplings	Яичные пельмешки
+fd2412	egg tofu	Яичный тофу
+fd2413	gyeran-jjim	Керанччим
+fd2414	ramen egg	Яйцо для рамена (адзитама)
+fd2415	devilled eggs	Яйца по-дьявольски
+fd2416	egg salad	Яичный салат
+fd2417	frittata	Фриттата
+fd2418	menemen	Менемен
+fd2419	huevos rancheros	Уэвос ранчерос
+fd2420	egg bhurji	Яичная бхурджи
+fd2421	son-in-law eggs	Яйца зятя
+fd2422	telur balado	Телур баладо
+fd2423	egg foo young	Омлет фу-янг
+fd2424	plant-based burger patty	Растительная котлета для бургера
+fd2425	vegetarian sausage	Вегетарианская колбаса
+fd2426	vegetarian ham	Вегетарианская ветчина
+fd2427	mock duck	Вегетарианская утка
+fd2428	plant-based nuggets	Растительные наггетсы
+fd2429	vegetarian floss	Вегетарианский мясной пух
+fd2430	textured soya protein	Соевый текстурат
+fd2431	fried gluten puffs	Жареные шарики из клейковины
+fd2432	pulled jackfruit	Рваный джекфрут
+fd2433	aburaage	Абураагэ
+fd2434	smoked tofu	Копчёный тофу
+fd2435	oncom	Ончом
+fd2436	lemon rice	Лимонный рис
+fd2437	curd rice	Рис с йогуртом
+fd2438	poha	Поха
+fd2439	mujaddara	Муджаддара
+fd2440	maqluba	Маклюба
+fd2441	kabsa	Кабса
+fd2442	mandi	Манди
+fd2443	mansaf	Мансаф
+fd2444	tahdig	Тадиг
+fd2445	sabzi polo	Сабзи поло
+fd2446	chickpea pilaf	Плов с нутом
+fd2447	thieboudienne	Тьебудьен
+fd2448	beshbarmak	Бешбармак
+fd2449	macarona bechamel	Макарона бешамель
+fd2450	navy-style macaroni	Макароны по-флотски
+fd2451	chebureki	Чебуреки
+fd2452	belyashi	Беляши
+fd2453	cherry varenyky	Вареники с вишней
+fd2454	kibbeh	Киббе
+fd2455	spinach fatayer	Фатаер со шпинатом
+fd2456	pastilla	Пастилья (марокканский слоёный пирог)
+fd2457	kachori	Качори
+fd2458	bhatura	Бхатура
+fd2459	garlic naan	Наан с чесноком
+fd2460	masala dosa	Масала доса
+fd2461	besan chilla	Бесан чилла
+fd2462	kati roll	Кати ролл
+fd2463	sfiha	Сфиха
+fd2464	dürüm	Дюрюм
+fd2465	balık ekmek	Балык экмек
+fd2466	Ossetian pie	Осетинский пирог
+fd2467	cheese blintzes	Блинчики с творогом
+fd2468	banitsa	Баница
+fd2469	lángos	Лангош
+fd2470	zapiekanka	Запеканка (польский горячий багет)
+fd2471	bublik	Бублик
+fd2472	injera	Инджера
+fd2473	Ugandan rolex	Угандийский ролекс
+fd2474	bunny chow	Банни чау
+fd2475	haleem	Халим
+fd2476	pumpkin millet porridge	Пшённая каша с тыквой
+fd2477	ugali	Угали
+fd2478	fufu	Фуфу
+fd2479	pounded yam	Толчёный ямс
+fd2480	garri	Гари (крупа из маниоки)
+fd2481	attiéké	Аттьеке
+fd2482	rasam	Расам
+fd2483	thukpa	Тхукпа
+fd2484	molokhia	Мулухия
+fd2485	tarhana soup	Суп тархана
+fd2486	ezogelin soup	Суп эзогелин
+fd2487	ash reshteh	Аш реште
+fd2488	khash	Хаш
+fd2489	kharcho	Харчо
+fd2490	shurpa	Шурпа
+fd2491	solyanka	Солянка
+fd2492	ukha	Уха
+fd2493	rassolnik	Рассольник
+fd2494	okroshka	Окрошка
+fd2495	cold beetroot soup	Холодный свекольник
+fd2496	sorrel soup	Щавелевый суп
+fd2497	sauerkraut soup	Щи из квашеной капусты
+fd2498	żurek	Журек
+fd2499	meatball soup	Суп с фрикадельками
+fd2500	tarator	Таратор
+fd2501	milk noodle soup	Молочный суп с вермишелью
+fd2502	egusi soup	Суп эгуси
+fd2503	pepper soup	Западноафриканский перечный суп
+fd2504	palm nut soup	Суп из плодов масличной пальмы
+fd2505	ful medames	Фуль медамес
+fd2506	fatteh	Фатте
+fd2507	couscous with lamb and vegetables	Кускус с бараниной и овощами
+fd2508	kefta tagine	Тажин с кефтой
+fd2509	ghormeh sabzi	Горме сабзи
+fd2510	fesenjan	Фесенджан
+fd2511	abgoosht	Абгушт
+fd2512	kuru fasulye	Куру фасулье
+fd2513	chakhokhbili	Чахохбили
+fd2514	lobio	Лобио
+fd2515	beef stroganoff	Бефстроганов
+fd2516	pot-roasted beef with potatoes	Говядина в горшочке с картофелем
+fd2517	bigos	Бигос
+fd2518	chicken paprikash	Паприкаш из курицы
+fd2519	stuffed cabbage rolls	Голубцы
+fd2520	doro wat	Доро ват
+fd2521	shiro wat	Широ ват
+fd2522	misir wat	Мисир ват
+fd2523	chicken yassa	Курица ясса
+fd2524	efo riro	Эфо риро
+fd2525	red red	Ред ред (фасоль в пальмовом масле)
+fd2526	chakalaka	Чакалака
+fd2527	rogan josh	Роган джош
+fd2528	vindaloo	Виндалу
+fd2529	dal makhani	Дал макхани
+fd2530	rajma	Раджма
+fd2531	sambar	Самбар
+fd2532	kadhi	Кадхи
+fd2533	keema	Кима
+fd2534	nihari	Нихари
+fd2535	egg curry	Яичное карри
+fd2536	prawn curry	Карри с креветками
+fd2537	matar paneer	Матар панир
+fd2538	paneer butter masala	Панир баттер масала
+fd2539	chicken karahi	Курица карахи
+fd2540	seekh kebab	Сик кебаб
+fd2541	chicken tikka	Курица тикка
+fd2542	chilli chicken	Чили чикен по-индийски
+fd2543	shish tawook	Шиш таук
+fd2544	joojeh kabab	Джудже кебаб
+fd2545	kabab koobideh	Кебаб кубиде
+fd2546	Adana kebab	Адана-кебаб
+fd2547	İskender kebab	Искандер-кебаб
+fd2548	köfte	Кёфте
+fd2549	karnıyarık	Карныярык
+fd2550	moussaka	Мусака
+fd2551	musakhan	Мусахан
+fd2552	kotlety	Котлеты
+fd2553	ćevapi	Чевапчичи
+fd2554	suya	Суя
+fd2555	piri-piri chicken	Курица пири-пири
+fd2556	nyama choma	Ньяма чома
+fd2557	boerewors	Бурворс
+fd2558	midye dolma	Мидии, фаршированные рисом
+fd2559	vobla	Вобла
+fd2560	smoked sprats in oil	Шпроты в масле
+fd2561	dressed herring salad	Сельдь под шубой
+fd2562	stuffed eggs	Фаршированные яйца
+fd2563	baingan bharta	Байнган бхарта
+fd2564	bhindi masala	Бхинди масала
+fd2565	jeera aloo	Джира алу
+fd2566	gobi manchurian	Гоби манчуриан
+fd2567	fattoush	Фаттуш
+fd2568	batata harra	Батата харра
+fd2569	green beans in olive oil	Стручковая фасоль в оливковом масле
+fd2570	imam bayıldı	Имам баялды
+fd2571	shepherd's salad	Чобан салатасы (пастуший салат)
+fd2572	çiğ köfte	Чиг кёфте
+fd2573	zaalouk	Заалюк
+fd2574	vinegret	Винегрет
+fd2575	mimosa salad	Салат «Мимоза»
+fd2576	crab stick salad	Крабовый салат
+fd2577	Korean-style carrot salad	Морковь по-корейски
+fd2578	Shopska salad	Шопский салат
+fd2579	eggplant caviar	Баклажанная икра
+fd2580	squash caviar	Кабачковая икра
+fd2581	sukuma wiki	Сукума вики
+fd2582	pakora	Пакора
+fd2583	aloo tikki	Алу тикки
+fd2584	vada pav	Вада пав
+fd2585	pav bhaji	Пав бхаджи
+fd2586	chole bhature	Чоле бхатуре
+fd2587	medu vada	Меду вада
+fd2588	dahi vada	Дахи вада
+fd2589	papdi chaat	Папди чат
+fd2590	paneer tikka	Панир тикка
+fd2591	kottu roti	Котту роти
+fd2592	hawawshi	Хавауши
+fd2593	kumpir	Кумпир
+fd2594	baursak	Баурсаки
+fd2595	syrniki	Сырники
+fd2596	akara	Акара
+fd2597	moin moin	Мой-мой
+fd2598	fried sweet plantain	Жареный сладкий плантан
+fd2599	puff-puff	Пафф-пафф
+fd2600	mandazi	Мандази
+fd2601	sev	Сев
+fd2602	murukku	Мурукку
+fd2603	chivda	Чивда
+fd2604	paan	Паан
+fd2605	sushki	Сушки
+fd2606	rye croutons	Ржаные сухарики
+fd2607	chin chin	Чин-чин
+fd2608	maamoul	Маамуль
+fd2609	ghraybeh	Гурайба
+fd2610	basbousa	Басбуса
+fd2611	qatayef	Катаеф
+fd2612	chebakia	Шебакия
+fd2613	jalebi	Джалеби
+fd2614	lokma	Локма
+fd2615	chak-chak	Чак-чак
+fd2616	angel wings	Хворост
+fd2617	bird's milk cake	Торт «Птичье молоко»
+fd2618	kartoshka cake	Пирожное «Картошка»
+fd2619	pryanik	Пряник
+fd2620	vatrushka	Ватрушка
+fd2621	tvorog zapekanka	Творожная запеканка
+fd2622	sharlotka	Шарлотка
+fd2623	oreshki	Орешки со сгущёнкой
+fd2624	kulich	Кулич
+fd2625	pączki	Пончки (польские пончики)
+fd2626	poppy seed roll	Рулет с маком
+fd2627	babka	Бабка (плетёный хлеб с шоколадом)
+fd2628	chimney cake	Трдельник
+fd2629	milk tart	Южноафриканский молочный тарт
+fd2630	kulfi	Кулфи
+fd2631	ras malai	Рас малай
+fd2632	gajar ka halwa	Морковная халва
+fd2633	sooji halwa	Халва из манной крупы
+fd2634	muhallebi	Мухаллеби
+fd2635	sütlaç	Сютлач
+fd2636	ashure	Ашуре
+fd2637	dondurma	Дондурма
+fd2638	umm ali	Умм али
+fd2639	paskha	Творожная пасха
+fd2640	barfi	Барфи
+fd2641	kaju katli	Каджу катли
+fd2642	besan laddu	Ладду из нутовой муки
+fd2643	soan papdi	Соан папди
+fd2644	pişmaniye	Пишмание
+fd2646	zefir	Зефир
+fd2647	krówki	Коровка (конфета)
+fd2648	sirene	Сирене
+fd2649	kashkaval	Кашкавал
+fd2650	chechil	Чечил
+fd2652	falooda	Фалуда
+fd2653	turmeric milk	Золотое молоко (с куркумой)
+fd2654	sahlab	Салеп
+fd2655	noon chai	Нун-чай (розовый кашмирский чай)
+fd2656	Turkish tea	Турецкий чай
+fd2657	Arabic coffee	Арабский кофе
+fd2658	South Indian filter coffee	Южноиндийский фильтр-кофе
+fd2661	lemon mint juice	Лимонад с мятой
+fd2662	West African ginger drink	Западноафриканский имбирный напиток
+fd2663	sbiten	Сбитень
+fd2664	fireweed tea	Иван-чай
+fd2665	birch sap	Берёзовый сок
+fd2666	tarragon soda	Тархун
+fd2667	boza	Буза
+fd2668	slivovitz	Сливовица
+fd2669	şalgam	Шалгам
+fd2670	pink pickled turnips	Розовая маринованная репа
+fd2671	pickled tomatoes	Солёные помидоры
+fd2673	muhammara	Мухаммара
+fd2674	zhug	Схуг
+fd2675	baobab fruit	Плод баобаба
+fd2676	berbere	Бербере
+fd2677	chana dal	Чана дал
+fd2678	pigeon peas	Голубиный горох
+fd2679	egusi seeds	Семена эгуси
+fd2681	teff	Тефф
+fd2682	vermicelli noodles	Вермишель
+fd2683	drumstick pods	Стручки моринги
+fd2684	bottle gourd	Бутылочная тыква (лагенария)
+fd2685	jute leaves	Листья джута
+fd2686	grass carp	Белый амур
+fd2687	crucian carp	Карась
+fd2688	bighead carp	Пёстрый толстолобик
+fd2689	mandarin fish	Китайский окунь
+fd2690	Wuchang bream	Учанский лещ
+fd2691	snakehead fish	Змееголов
+fd2692	ricefield eel	Рисовый угорь
+fd2693	pomfret	Помфрет
+fd2694	grouper	Групер
+fd2695	turbot	Тюрбо
+fd2696	halibut	Палтус
+fd2697	plaice	Морская камбала
+fd2698	tongue sole	Косорот (китайский морской язык)
+fd2699	Spanish mackerel	Испанская макрель
+fd2700	horse mackerel	Ставрида
+fd2701	yellowtail	Желтохвост
+fd2702	skipjack tuna	Полосатый тунец
+fd2703	red snapper	Красный луциан
+fd2704	grey mullet	Кефаль
+fd2705	swordfish	Рыба-меч
+fd2706	monkfish	Морской чёрт
+fd2707	haddock	Пикша
+fd2708	Alaska pollock	Минтай
+fd2709	hake	Хек
+fd2710	black cod	Угольная рыба
+fd2711	capelin (shishamo)	Мойва
+fd2712	milkfish	Ханос (молочная рыба)
+fd2713	pangasius	Пангасиус
+fd2714	barramundi	Баррамунди
+fd2715	rohu	Роху
+fd2716	hilsa	Хильса
+fd2717	sturgeon	Осётр
+fd2718	zander	Судак
+fd2719	freshwater perch	Речной окунь
+fd2720	smelt	Корюшка
+fd2721	icefish	Рыба-лапша
+fd2722	gilt-head bream	Дорада
+fd2723	bluefish	Луфарь
+fd2724	Atlantic bonito	Пеламида
+fd2725	stingray	Скат-хвостокол
+fd2726	smoked eel	Копчёный угорь
+fd2727	smoked mackerel	Копчёная скумбрия
+fd2728	smoked trout	Копчёная форель
+fd2729	smoked sprats	Копчёная килька
+fd2730	gravlax	Гравлакс
+fd2731	sardines in tomato sauce	Сардины в томатном соусе
+fd2732	tinned mackerel	Консервированная скумбрия
+fd2733	tinned salmon	Консервированный лосось
+fd2735	tinned cod liver	Печень трески
+fd2737	salted cod roe (tarako)	Тарако
+fd2738	bottarga	Боттарга
+fd2739	matjes herring	Матье (голландская сельдь)
+fd2740	salted herring	Солёная сельдь
+fd2742	stockfish	Стокфиск
+fd2743	dried pollock (hwangtae)	Сушёный минтай (хвантэ)
+fd2744	dried anchovies	Сушёные анчоусы
+fd2745	conger eel	Морской угорь
+fd2746	mud carp	Илистый карп
+fd2747	sprat	Килька
+fd2748	anchovies in vinegar (boquerones)	Анчоусы в уксусе (бокеронес)
+fd2749	pla ra	Пла ра
+fd2750	anchovy paste	Паста из анчоусов
+fd2751	chikuwa	Тикува
+fd2752	kamaboko	Камабоко
+fd2753	fish sausage	Рыбная колбаса
+fd2754	Fuzhou stuffed fish balls	Фучжоуские рыбные шарики с начинкой
+fd2755	crispy fried fish skin	Хрустящая жареная рыбья кожа
+fd2756	fish crackers (kerupuk ikan)	Рыбные чипсы керупук
+fd2757	tiger prawn	Тигровая креветка
+fd2758	sweet shrimp (amaebi)	Сладкая креветка (амаэби)
+fd2759	northern prawn	Северная креветка
+fd2760	small river shrimp	Мелкие речные креветки
+fd2761	giant river prawn	Гигантская речная креветка
+fd2762	brown shrimp	Серая креветка
+fd2763	langoustine	Лангустины
+fd2764	swimming crab	Краб-плавунец
+fd2765	mud crab	Мангровый краб
+fd2766	brown crab	Коричневый краб
+fd2767	snow crab	Краб-стригун
+fd2768	soft-shell crab	Мягкопанцирный краб
+fd2769	blood cockles	Кровавые моллюски (анадара)
+fd2770	freshwater clams	Пресноводные моллюски
+fd2771	pen shell scallop	Пинна (двустворчатый моллюск)
+fd2772	surf clam	Моллюск хоккигай
+fd2773	whelk	Трубач
+fd2774	babylon snail	Вавилонская улитка
+fd2775	baby octopus	Мини-осьминоги
+fd2776	baby squid	Мини-кальмары
+fd2777	tiny dried shrimp	Мелкие сушёные креветки
+fd2778	dried cuttlefish	Сушёная каракатица
+fd2779	salted fermented shrimp (saeujeot)	Сэуджот (солёные креветки)
+fd2780	prawn balls	Креветочные шарики
+fd2781	cuttlefish balls	Шарики из каракатицы
+fd2783	sweet and sour fish	Рыба в кисло-сладком соусе
+fd2784	West Lake fish in vinegar sauce	Рыба из озера Сиху в уксусном соусе
+fd2785	fish fillets in tomato broth	Рыбное филе в томатном бульоне
+fd2787	steamed hairy crab	Мохнаторукий краб на пару
+fd2788	drunken crab	«Пьяный» краб
+fd2789	stir-fried squid	Кальмары стир-фрай
+fd2790	steamed egg with clams	Паровой омлет с моллюсками
+fd2791	yusheng raw fish salad	Юйшэн (салат из сырой рыбы)
+fd2792	salt-grilled fish (shioyaki)	Рыба, жаренная с солью (сиояки)
+fd2793	teriyaki yellowtail	Желтохвост терияки
+fd2794	fish simmered in sweet soy (nitsuke)	Рыба в сладком соевом соусе (ницукэ)
+fd2795	breaded fried horse mackerel (aji fry)	Ставрида в панировке (адзи фрай)
+fd2797	spicy stir-fried octopus (nakji bokkeum)	Накчи поккым
+fd2798	spicy braised ribbonfish (galchi jorim)	Кальчи чорим
+fd2799	grilled mackerel	Скумбрия на гриле
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	Мёльчи поккым
+fd2801	stir-fried fish cake (eomuk bokkeum)	Омук поккым
+fd2803	pulpo a la gallega	Осьминог по-галисийски
+fd2804	fried small fish (pescaíto frito)	Мелкая жареная рыба
+fd2805	fish escabeche	Рыба эскабече
+fd2806	aguachile	Агуачиле
+fd2807	Mexican shrimp cocktail	Мексиканский коктейль из креветок
+fd2808	grilled sardines	Сардины на гриле
+fd2809	moules marinières	Мидии мариньер
+fd2810	moules-frites	Мидии с картофелем фри
+fd2811	sole meunière	Морской язык меньер
+fd2812	brandade	Брандад
+fd2813	fritto misto di mare	Фритто мисто из морепродуктов
+fd2814	masala fish fry	Жареная рыба масала
+fd2815	fish tikka	Рыба тикка
+fd2816	masgouf	Масгуф
+fd2817	ikan bakar	Икан бакар
+fd2818	pepes ikan	Пепес икан
+fd2819	pecel lele	Печель леле
+fd2820	sambal prawns	Креветки с самбалом
+fd2821	Thai steamed fish with lime	Тайская рыба на пару с лаймом
+fd2823	yum talay	Ям тале (тайский салат с морепродуктами)
+fd2824	bacalhau à Brás	Треска по-бразски (бакальяу а браш)
+fd2825	bacalhau com natas	Треска в сливках (бакальяу ком наташ)
+fd2827	fish in aspic (zalivnaya ryba)	Заливная рыба
+fd2828	fish cutlets (kotlety)	Рыбные котлеты
+fd2829	herring in cream sauce	Сельдь в сливочном соусе
+fd2831	fried mussels (midye tava)	Жареные мидии
+fd2832	fried anchovies (hamsi tava)	Жареная хамса
+fd2833	grilled octopus	Осьминог на гриле
+fd2834	salt-baked fish	Рыба, запечённая в соли
+fd2835	shrimp casserole (karides güveç)	Креветки в горшочке по-турецки
+fd2836	fish pie	Рыбный пирог
+fd2837	potato fishcakes	Рыбно-картофельные котлеты
+fd2838	prawn cocktail	Коктейль из креветок
+fd2839	crab cakes	Крабовые котлеты
+fd2840	tuna salad	Салат с тунцом
+fd2841	seafood boil	Морепродукты, сваренные с пряностями
+fd2842	spicy fish stew (maeuntang)	Мэунтхан
+fd2843	dried pollock soup (bugeoguk)	Суп из сушёного минтая (пугоккук)
+fd2844	fish cake soup (eomuk tang)	Омуктхан
+fd2845	miso soup with clams	Мисо-суп с моллюсками
+fd2846	moqueca	Мокека
+fd2847	caldeirada	Калдейрада
+fd2848	fish tagine with chermoula	Рыбный тажин с чермулой
+fd2849	seafood hotpot	Хого с морепродуктами
+fd2850	Bengali mustard fish curry	Бенгальское рыбное карри с горчицей
+fd2851	asam pedas fish	Асам педас с рыбой
+fd2852	maki rolls	Маки (роллы)
+fd2853	chirashi sushi	Тираси
+fd2854	California roll	Ролл «Калифорния»
+fd2855	tempura rice bowl (tendon)	Тэндон (рис с темпурой)
+fd2856	tuna mayonnaise rice ball	Онигири с тунцом и майонезом
+fd2857	raw fish bibimbap (hoedeopbap)	Хведоппап
+fd2858	poke bowl	Поке
+fd2859	prawn fried rice	Жареный рис с креветками
+fd2860	fried rice with salted fish and chicken	Жареный рис с солёной рыбой и курицей
+fd2861	black rice with squid ink (arroz negro)	Чёрный рис с чернилами каракатицы
+fd2862	seafood risotto	Ризотто с морепродуктами
+fd2863	arroz de marisco	Португальский рис с морепродуктами
+fd2864	sayadieh	Сайядия
+fd2865	prawn biryani	Бирьяни с креветками
+fd2866	jambalaya	Джамбалайя
+fd2867	prawn wonton noodles	Лапша с креветочными вонтонами
+fd2868	fish ball noodles	Лапша с рыбными шариками
+fd2869	clam glass noodles	Фунчоза с моллюсками
+fd2871	clam knife-cut noodles (bajirak kalguksu)	Кальгуксу с моллюсками
+fd2872	spaghetti with clams (vongole)	Спагетти вонголе
+fd2873	seafood spaghetti	Спагетти с морепродуктами
+fd2874	tuna pasta bake	Запеканка из пасты с тунцом
+fd2875	fideuà	Фидеуа
+fd2876	Spanish mackerel dumplings	Пельмени с макрелью
+fd2877	crab roe soup dumplings	Сяолунбао с крабовой икрой
+fd2878	tuna sandwich	Сэндвич с тунцом
+fd2879	bagel with smoked salmon	Бейгл с копчёным лососем
+fd2880	lobster roll	Лобстер-ролл
+fd2881	herring sandwich (Fischbrötchen)	Фишбрётхен (булочка с сельдью)
+fd2882	fish tacos	Тако с рыбой
+fd2883	tuna empanada	Эмпанада с тунцом
+fd2884	rasstegai	Расстегай
+fd2885	blini with caviar	Блины с икрой
+fd2886	prawn toast	Креветочные тосты
+fd2888	griddled squid skewers	Кальмары на шпажках
+fd2889	acarajé	Акараже
+fd2890	fish burger	Фишбургер
+fd2891	garlic scapes	Молодые чесночные стрелки
+fd2892	blanched garlic shoots	Жёлтые побеги чеснока
+fd2893	Chinese chive flowers	Цветки джусая
+fd2894	rakkyo bulbs	Луковицы раккё
+fd2895	wild Chinese garlic	Дикий китайский чеснок
+fd2896	Mongolian chives	Монгольский лук
+fd2897	single-clove garlic	Чеснок однозубка
+fd2898	black garlic	Чёрный чеснок
+fd2899	sweet onion	Сладкий лук
+fd2900	ramps	Американская черемша
+fd2901	calçots	Кальсотс
+fd2902	Shanghai bok choy	Шанхайский пак-чой
+fd2903	baby pak choi greens	Молодая зелень пак-чоя
+fd2904	tatsoi	Татсой
+fd2905	purple choy sum	Пурпурный чой-сум
+fd2906	broccoli rabe	Рапини
+fd2907	baby mustard buds	Почки горчицы эрцай
+fd2908	fresh mustard stem	Свежий стебель горчицы
+fd2909	root mustard	Корневая горчица
+fd2910	heading mustard	Кочанная горчица
+fd2911	pointed cabbage	Остроконечная капуста
+fd2912	savoy cabbage	Савойская капуста
+fd2913	spring greens	Весенняя листовая капуста
+fd2914	collard greens	Капуста колларда
+fd2915	cavolo nero	Тосканская капуста (каволо неро)
+fd2916	purple sprouting broccoli	Пурпурная брокколи
+fd2917	loose-curd cauliflower	Рыхлая цветная капуста
+fd2918	mizuna	Мидзуна
+fd2919	komatsuna	Комацуна
+fd2920	radish greens	Ботва редьки
+fd2921	green radish	Зелёная редька
+fd2922	watermelon radish	Арбузная редька
+fd2923	chonggak radish	Корейская редька чонгак
+fd2924	swede	Брюква
+fd2925	radish sprouts	Ростки редиса
+fd2926	broccoli sprouts	Ростки брокколи
+fd2927	wild rocket	Дикая руккола
+fd2928	frozen broccoli	Замороженная брокколи
+fd2929	eddoes	Мелкое таро
+fd2930	betel-nut taro	Таро из Липу
+fd2931	ube	Убе (фиолетовый ямс)
+fd2932	honey sweet potato	Медовый батат
+fd2933	white-fleshed sweet potato	Белый батат
+fd2934	waxy potato	Восковой картофель
+fd2935	purple potato	Фиолетовый картофель
+fd2936	chuño	Чуньо
+fd2937	instant mashed potato	Картофельное пюре быстрого приготовления
+fd2938	frozen chips	Замороженный картофель фри
+fd2939	baby carrots	Мини-морковь
+fd2940	purple carrot	Фиолетовая морковь
+fd2941	arrowroot	Маранта
+fd2942	kudzu root	Корень кудзу
+fd2943	yacon	Якон
+fd2944	arracacha	Арракача
+fd2945	oca	Ока
+fd2946	salsify	Козлобородник (сальсифи)
+fd2947	parsley root	Корень петрушки
+fd2948	lotus rootlets	Молодые побеги лотоса
+fd2949	Chinese artichoke	Стахис
+fd2950	bellflower root	Корень колокольчика (тораджи)
+fd2951	yam bulbils	Клубеньки ямса
+fd2952	dried Chinese yam slices	Сушёный китайский ямс
+fd2953	dried shredded daikon	Сушёная стружка дайкона
+fd2954	winter bamboo shoots	Зимние побеги бамбука
+fd2955	spring bamboo shoots	Весенние побеги бамбука
+fd2956	dried bamboo shoots	Сушёные побеги бамбука
+fd2957	tinned bamboo shoots	Консервированные побеги бамбука
+fd2958	menma	Менма
+fd2959	beefsteak tomato	Мясистый томат бифштекс
+fd2960	plum tomato	Сливовидный томат
+fd2961	heirloom tomato	Томат старинного сорта
+fd2962	tinned tomatoes	Консервированные томаты
+fd2963	tomatillo	Томатильо
+fd2964	yellow bell pepper	Жёлтый сладкий перец
+fd2965	roasted peppers in a jar	Печёный перец в банке
+fd2966	piquillo peppers	Перец пикильо
+fd2967	long Chinese aubergine	Длинный китайский баклажан
+fd2968	round aubergine	Круглый баклажан
+fd2969	Thai eggplant	Тайский баклажан
+fd2970	pea eggplant	Гороховидный баклажан
+fd2971	jiló	Жило (горький баклажан)
+fd2972	dried aubergine shells	Сушёные баклажаны
+fd2973	ridge gourd	Ребристая люффа
+fd2974	snake gourd	Змеиная тыква (трихозант)
+fd2975	ivy gourd	Тиндора (плющевая тыква)
+fd2976	pointed gourd	Парвал
+fd2977	tinda	Тинда
+fd2978	white bitter melon	Белая горькая дыня
+fd2979	kanpyo	Кампё
+fd2980	pattypan squash	Патиссон
+fd2981	spaghetti squash	Тыква спагетти
+fd2982	red kuri squash	Тыква красная кури
+fd2983	tinned pumpkin purée	Консервированное тыквенное пюре
+fd2984	English cucumber	Длинный тепличный огурец
+fd2985	northern Chinese field cucumber	Китайский грунтовой огурец
+fd2986	old cucumber	Переспелый огурец
+fd2987	snake melon	Змеевидная дыня (армянский огурец)
+fd2988	maxixe	Машише (антильский огурец)
+fd2989	waxy corn	Восковая кукуруза
+fd2990	vacuum-packed corn cob	Варёная кукуруза в вакууме
+fd2991	frozen sweetcorn	Замороженная кукуруза
+fd2992	tinned hominy	Консервированный хомини
+fd2993	choclo	Чокло
+fd2994	frozen peas	Замороженный горошек
+fd2995	sugar snap peas	Хрустящий сахарный горошек
+fd2996	haricots verts	Тонкая зелёная фасоль
+fd2997	wax beans	Жёлтая стручковая фасоль
+fd2998	romano beans	Плоская стручковая фасоль
+fd2999	northeast Chinese fat beans	Дунбэйская мясистая фасоль
+fd3000	runner beans	Огненно-красная фасоль
+fd3001	tinned green beans	Консервированная стручковая фасоль
+fd3002	dried long beans	Сушёная длинная фасоль
+fd3003	hyacinth beans	Гиацинтовые бобы
+fd3004	winged beans	Крылатые бобы
+fd3005	romaine lettuce	Салат романо
+fd3006	butterhead lettuce	Маслянистый кочанный салат
+fd3007	little gem lettuce	Салат мини-ромэн
+fd3008	lamb's lettuce	Салат корн
+fd3009	radicchio	Радиккио
+fd3010	Belgian endive	Витлуф (бельгийский цикорий)
+fd3011	escarole	Эскариоль
+fd3012	celtuce leaves	Листья стеблевого салата
+fd3013	dried celtuce stems	Сушёный стеблевой салат
+fd3014	ice plant	Хрустальная травка
+fd3015	baby spinach	Молодой шпинат
+fd3016	frozen spinach	Замороженный шпинат
+fd3017	beet greens	Свекольная ботва
+fd3018	red amaranth	Красный амарант
+fd3019	Okinawan spinach	Окинавский шпинат
+fd3020	katuk	Катук
+fd3021	cassava leaves	Листья маниоки
+fd3022	papaya leaves	Листья папайи
+fd3023	taro leaves	Листья таро
+fd3024	pumpkin vine tips	Побеги тыквы
+fd3025	moringa leaves	Листья моринги
+fd3026	fresh fenugreek leaves	Свежие листья пажитника
+fd3027	gongura	Гонгура
+fd3028	water snowflake stems	Стебли болотноцветника
+fd3029	water shield	Бразения (водяной щит)
+fd3030	cardoon	Кардон
+fd3031	Chinese celery	Китайский сельдерей
+fd3032	water dropwort	Омежник
+fd3033	seleng wormwood stems	Стебли селенгинской полыни
+fd3034	Nanking chrysanthemum leaves	Листья нанкинской хризантемы
+fd3035	bur clover greens	Зелень люцерны
+fd3036	jambu	Жамбу
+fd3037	white asparagus	Белая спаржа
+fd3038	samphire	Солерос
+fd3039	agretti	Агретти
+fd3040	cattail shoots	Побеги рогоза
+fd3041	fennel bulb	Клубень фенхеля
+fd3042	artichoke hearts in oil	Артишоки в масле
+fd3043	caperberries	Каперсовые ягоды
+fd3044	black bean sprouts	Ростки чёрной сои
+fd3045	alfalfa sprouts	Ростки люцерны
+fd3046	peanut sprouts	Ростки арахиса
+fd3047	microgreens	Микрозелень
+fd3048	Kalamata olives	Оливки каламата
+fd3049	stuffed olives	Фаршированные оливки
+fd3050	dried vegetable flakes	Сушёные овощи хлопьями
+fd3051	portobello mushroom	Портобелло
+fd3052	chestnut mushroom	Коричневый шампиньон
+fd3053	phoenix oyster mushroom	Лёгочная вешенка
+fd3054	golden oyster mushroom	Золотистая вешенка (ильмак)
+fd3055	white beech mushroom	Белый симэдзи
+fd3056	seafood mushroom	Гриб хайсянь (длинный симэдзи)
+fd3057	almond mushroom	Агарик бразильский (миндальный гриб)
+fd3058	honey mushroom	Опята
+fd3059	saffron milk cap	Рыжики
+fd3060	bluing bolete	Синеющий боровик
+fd3061	ganba fungus	Гриб ганьба
+fd3062	desert truffle	Пустынный трюфель
+fd3063	cordyceps flowers	Кордицепс (плодовые тела)
+fd3064	golden ear fungus	Золотой гриб (дрожалка)
+fd3065	nostoc	Носток
+fd3066	fat choy	Фацай (водоросль-волос)
+fd3067	tinned mushrooms	Консервированные грибы
+fd3068	crispy shiitake chips	Хрустящие чипсы из шиитаке
+fd3069	lima beans	Лимская фасоль
+fd3070	cannellini beans	Фасоль каннеллини
+fd3071	navy beans	Мелкая белая фасоль (нэви)
+fd3072	pinto beans	Фасоль пинто
+fd3073	carioca beans	Фасоль кариока
+fd3074	borlotti beans	Фасоль борлотти
+fd3075	gigantes beans	Гигантская греческая фасоль
+fd3076	black-eyed peas	Фасоль «чёрный глаз»
+fd3077	green lentils	Зелёная чечевица
+fd3078	Puy lentils	Чечевица пюи
+fd3079	dried peas	Сухой горох
+fd3080	split peas	Колотый горох
+fd3081	dried fava beans	Сухие конские бобы
+fd3082	mushy peas	Британское гороховое пюре
+fd3083	refried beans	Пережаренная фасоль по-мексикански
+fd3084	baked beans in tomato sauce	Фасоль в томатном соусе
+fd3085	tinned chickpeas	Консервированный нут
+fd3086	tinned kidney beans	Консервированная красная фасоль
+fd3087	tinned mixed beans	Консервированная смесь бобовых
+fd3088	dried mixed beans	Сухая смесь бобовых
+fd3090	Indian aster greens	Зелень калимериса
+fd3091	lamb's quarters	Лебеда
+fd3092	sow thistle	Осот
+fd3093	cudweed	Сушеница
+fd3094	elm seeds	Семена вяза
+fd3096	mallow leaves	Листья мальвы
+fd3097	aralia shoots	Побеги аралии
+fd3098	fuki stalks	Стебли белокопытника (фуки)
+fd3099	ostrich fern fiddleheads	Побеги страусника
+fd3100	vegetable fern	Овощной папоротник
+fd3101	cha-om	Ча-ом
+fd3102	gotu kola	Готу кола
+fd3103	flat-leaf parsley	Плоская петрушка
+fd3104	curly parsley	Кудрявая петрушка
+fd3105	dried oregano	Сушёный орегано
+fd3106	dried mint	Сушёная мята
+fd3107	huacatay	Уакатай
+fd3108	holy basil	Священный базилик (тулси)
+fd3109	lemon basil	Лимонный базилик
+fd3110	rice paddy herb	Рисовая трава (нго ом)
+fd3111	mitsuba	Мицуба
+fd3112	red shiso	Красный сисо
+fd3113	wild betel leaf	Листья дикого бетеля (ла лот)
+fd3114	betel leaf	Листья бетеля
+fd3115	coriander root	Корень кинзы
+fd3116	salam leaves	Листья салам
+fd3117	epazote	Эпазоте
+fd3118	hoja santa	Оха санта
+fd3119	long green pepper	Длинный зелёный перец
+fd3120	twisted green chilli	Витой зелёный чили
+fd3121	Hangzhou pepper	Ханчжоуский перец
+fd3122	thin long chilli	Тонкий длинный чили
+fd3123	shishito peppers	Перчики сисито
+fd3124	erjingtiao chilli	Чили эрцзинтяо
+fd3125	jalapeño	Халапеньо
+fd3126	poblano	Перец поблано
+fd3127	Scotch bonnet	Перец скотч боннет
+fd3128	ají amarillo	Ахи амарильо
+fd3129	pepperoncini	Пеперончини
+fd3130	young ginger	Молодой имбирь
+fd3131	myoga	Мёга
+fd3132	fingerroot	Китайский имбирь (крачай)
+fd3133	fresh turmeric	Свежая куркума
+fd3134	suan cai	Дунбэйская квашеная капуста
+fd3135	pickled mustard greens	Квашеная листовая горчица
+fd3136	preserved root mustard	Солёная корневая горчица
+fd3137	Tianjin preserved cabbage	Тяньцзиньская солёная капуста
+fd3138	Yibin yacai	Ибиньский яцай
+fd3139	preserved olive vegetable	Паста из горчицы с оливками
+fd3140	soy-pickled cucumber	Огурцы в соевом соусе
+fd3141	assorted soy pickles	Ассорти овощей в соевом соусе
+fd3142	Sichuan pickled ginger	Сычуаньский квашеный имбирь
+fd3143	pickled rakkyo	Маринованный раккё
+fd3144	beni shoga	Бэни сёга
+fd3145	fukujinzuke	Фукудзиндзукэ
+fd3146	nukazuke	Нукадзукэ
+fd3147	asazuke	Асадзукэ
+fd3148	narazuke	Нарадзукэ
+fd3149	cucumber kimchi	Кимчи из огурцов
+fd3150	green onion kimchi	Кимчи из зелёного лука
+fd3151	white kimchi	Белое кимчи
+fd3152	dongchimi	Тончхими
+fd3153	pickled perilla leaves	Маринованные листья периллы
+fd3154	giardiniera	Джардиньера
+fd3155	bread and butter pickles	Сладкие маринованные огурцы ломтиками
+fd3156	lightly salted cucumbers	Малосольные огурцы
+fd3157	pickled beetroot	Маринованная свёкла
+fd3158	pickled red cabbage	Маринованная краснокочанная капуста
+fd3159	pickled turnips	Маринованная репа
+fd3160	pickled aubergine	Маринованные баклажаны
+fd3161	makdous	Макдус
+fd3162	brined vine leaves	Солёные виноградные листья
+fd3163	curtido	Куртидо
+fd3164	acar	Ачар (индонезийские маринованные овощи)
+fd3165	kelp knots	Узелки из ламинарии
+fd3166	wakame stems	Стебли вакамэ
+fd3167	mekabu	Мэкабу
+fd3168	mozuku	Модзуку
+fd3169	aonori	Аонори
+fd3170	dried green laver	Сушёные зелёные водоросли
+fd3171	arame	Арамэ
+fd3172	tengusa	Тэнгуса
+fd3173	eucheuma	Эухеума
+fd3174	dulse	Дульсе (красная водоросль)
+fd3175	shio kombu	Сио комбу
+fd3176	nori tsukudani	Нори цукудани
+fd3177	laverbread	Лавербред
+fd3178	risotto alla milanese	Ризотто по-милански
+fd3179	mushroom risotto	Ризотто с грибами
+fd3180	Mexican red rice	Красный рис по-мексикански
+fd3181	arroz con pollo	Аррос кон польо (рис с курицей)
+fd3182	gallo pinto	Гальо пинто
+fd3183	cacio e pepe	Качо э пепе
+fd3184	penne all'arrabbiata	Пенне аррабьята
+fd3185	amatriciana	Паста аматричана
+fd3186	fettuccine Alfredo	Феттучине альфредо
+fd3187	spaghetti and meatballs	Спагетти с фрикадельками
+fd3188	pasta alla Norma	Паста алла норма
+fd3189	Käsespätzle	Шпецле с сыром
+fd3190	tinned spaghetti	Консервированные спагетти
+fd3191	spaghetti alla puttanesca	Спагетти путтанеска
+fd3192	spinach and ricotta ravioli	Равиоли со шпинатом и рикоттой
+fd3193	coxinha	Кошинья
+fd3194	pastel	Бразильский пастел
+fd3195	BLT sandwich	Сэндвич с беконом, салатом и томатом
+fd3196	egg mayonnaise sandwich	Сэндвич с яйцом и майонезом
+fd3197	chicken sandwich	Сэндвич с курицей
+fd3198	turkey sandwich	Сэндвич с индейкой
+fd3199	peanut butter and jelly sandwich	Сэндвич с арахисовой пастой и джемом
+fd3200	Reuben sandwich	Сэндвич «Рубен»
+fd3201	Philly cheesesteak	Филли чизстейк
+fd3202	submarine sandwich	Сабмарин (длинный сэндвич)
+fd3203	panini	Панини
+fd3204	Cuban sandwich	Кубинский сэндвич
+fd3205	croque-monsieur	Крок-месье
+fd3206	bacon sandwich	Сэндвич с беконом
+fd3207	breakfast muffin sandwich	Маффин-сэндвич на завтрак
+fd3208	chicken wrap	Ролл с курицей
+fd3209	cheese on toast	Тост с сыром
+fd3210	beans on toast	Тост с фасолью
+fd3211	bruschetta	Брускетта
+fd3212	pan con tomate	Пан кон томате
+fd3213	smørrebrød	Смёрребрёд
+fd3214	bifana	Бифана
+fd3215	choripán	Чорипан
+fd3216	torta	Мексиканская торта
+fd3217	fajitas	Фахитас
+fd3218	enchiladas	Энчиладас
+fd3219	Brazilian tapioca crepe	Бразильский блинчик из тапиоки
+fd3220	Cornish pasty	Корнуолльский пирожок
+fd3221	steak and kidney pie	Пирог с говядиной и почками
+fd3222	chicken pot pie	Куриный пирог
+fd3223	sausage roll	Сосиска в слоёном тесте
+fd3224	Yorkshire pudding	Йоркширский пудинг
+fd3225	buttermilk biscuits	Американские булочки на пахте
+fd3226	tuna melt	Горячий сэндвич с тунцом и сыром
+fd3227	pastrami on rye	Сэндвич с пастрами на ржаном хлебе
+fd3228	French dip sandwich	Сэндвич «Френч дип»
+fd3229	sloppy joe	Слоппи джо
+fd3230	po' boy	По-бой
+fd3231	croque-madame	Крок-мадам
+fd3232	chip butty	Сэндвич с картофелем фри
+fd3233	Welsh rarebit	Валлийские гренки с сыром
+fd3234	taquitos	Такитос
+fd3235	breakfast burrito	Буррито на завтрак
+fd3236	cachapa	Качапа
+fd3237	vol-au-vent	Волованы
+fd3238	oatcakes	Шотландские овсяные лепёшки
+fd3239	leek and potato soup	Суп из лука-порея и картофеля
+fd3240	creamy salmon soup	Сливочный суп с лососем
+fd3241	broccoli cheese soup	Сырный суп с брокколи
+fd3242	carrot soup	Морковный суп
+fd3243	caldo verde	Калду верде
+fd3244	salmorejo	Сальморехо
+fd3245	tortilla soup	Суп с тортильей
+fd3246	pozole	Посоле
+fd3247	black bean soup	Суп из чёрной фасоли
+fd3248	Scotch broth	Шотландская похлёбка
+fd3249	cream of asparagus soup	Крем-суп из спаржи
+fd3250	cauliflower soup	Суп из цветной капусты
+fd3251	pasta e fagioli	Паста э фаджоли
+fd3252	tortellini in brodo	Тортеллини в бульоне
+fd3253	ajiaco	Ахиако
+fd3254	beef and ale stew	Говядина, тушённая в эле
+fd3255	pot roast	Говядина, тушённая куском (пот-рост)
+fd3256	gumbo	Гамбо
+fd3257	blanquette de veau	Бланкет из телятины
+fd3258	pot-au-feu	Потофё
+fd3259	osso buco	Оссобуко
+fd3260	chicken cacciatore	Курица каччаторе
+fd3261	sauerbraten	Зауэрбратен
+fd3262	beef rouladen	Говяжьи рулеты по-немецки
+fd3263	fårikål	Форикол
+fd3264	cocido madrileño	Косидо по-мадридски
+fd3265	fabada	Фабада
+fd3266	birria	Биррия
+fd3267	ají de gallina	Ахи де гальина
+fd3268	Lancashire hotpot	Ланкаширский хотпот
+fd3269	sausage casserole	Тушёные колбаски с овощами
+fd3270	chicken and dumplings	Курица с клёцками
+fd3271	choucroute garnie	Шукрут
+fd3272	Tafelspitz	Тафельшпиц
+fd3273	locro	Локро
+fd3274	full English breakfast	Полный английский завтрак
+fd3275	shepherd's pie	Пастуший пирог
+fd3276	cottage pie	Деревенский пирог (коттедж-пай)
+fd3277	bangers and mash	Колбаски с картофельным пюре
+fd3278	toad in the hole	Жаба в норке (колбаски в тесте)
+fd3279	beef Wellington	Говядина веллингтон
+fd3280	bacon and cabbage	Бекон с капустой по-ирландски
+fd3281	steak frites	Стейк с картофелем фри
+fd3282	cotoletta alla milanese	Котлета по-милански
+fd3283	chicken parmigiana	Курица пармиджана
+fd3284	Frikadellen	Фрикадели (немецкие котлеты)
+fd3285	Zürcher Geschnetzeltes	Телятина по-цюрихски
+fd3286	Swedish meatballs	Шведские фрикадельки
+fd3287	flæskesteg	Флескестег
+fd3288	buffalo wings	Крылышки баффало
+fd3289	stuffing	Начинка для птицы из хлеба
+fd3290	carnitas	Карнитас
+fd3291	al pastor	Тако аль пастор
+fd3292	carne asada	Карне асада
+fd3293	asado	Асадо
+fd3294	lomo saltado	Ломо сальтадо
+fd3295	pollo a la brasa	Перуанская курица на углях
+fd3296	corned beef hash	Хэш из солонины с картофелем
+fd3297	coronation chicken	Коронационная курица
+fd3298	saltimbocca	Сальтимбокка
+fd3299	Jägerschnitzel	Егершницель
+fd3300	chicken-fried steak	Стейк в кляре по-американски
+fd3301	biscuits and gravy	Булочки с мясной подливой
+fd3302	chicken and waffles	Курица с вафлями
+fd3303	pigs in blankets	Сосиски в беконе
+fd3304	ropa vieja	Ропа вьеха
+fd3305	cordon bleu	Кордон блю
+fd3306	rollmops	Рольмопс
+fd3307	bacon and eggs	Яичница с беконом
+fd3308	ham and cheese omelette	Омлет с ветчиной и сыром
+fd3309	chilaquiles	Чилакилес
+fd3310	Cobb salad	Салат «Кобб»
+fd3311	Waldorf salad	Вальдорфский салат
+fd3312	chicken salad	Салат с курицей
+fd3313	grated carrot salad	Салат из тёртой моркови
+fd3314	German cucumber salad	Немецкий огуречный салат
+fd3315	colcannon	Колканнон
+fd3316	braised red cabbage	Тушёная краснокочанная капуста
+fd3317	creamed spinach	Шпинат в сливках
+fd3318	crispy fried onions	Хрустящий жареный лук
+fd3319	gratin dauphinois	Гратен дофинуа
+fd3320	rösti	Рёшти
+fd3321	Bratkartoffeln	Жареный картофель по-немецки
+fd3322	patatas bravas	Пататас бравас
+fd3323	aubergine parmigiana	Пармиджана из баклажанов
+fd3324	caponata	Капоната
+fd3325	tostones	Тостонес
+fd3326	farofa	Фарофа
+fd3327	papa a la huancaína	Папа а ла уанкаина
+fd3328	three-bean salad	Салат из трёх видов фасоли
+fd3329	celeriac remoulade	Салат из корневого сельдерея с ремуладом
+fd3330	panzanella	Панцанелла
+fd3331	bubble and squeak	Бабл-энд-сквик
+fd3332	creamed corn	Кукуруза в сливках
+fd3333	green bean casserole	Запеканка из стручковой фасоли
+fd3334	sweet potato casserole	Запеканка из батата
+fd3335	stuffed mushrooms	Фаршированные грибы
+fd3336	chiles rellenos	Чили рельенос
+fd3337	elote	Элоте
+fd3338	mozzarella sticks	Палочки из моцареллы
+fd3339	raclette	Раклет
+fd3340	esquites	Эскитес
+fd3341	tequeños	Текеньос
+fd3342	salchipapas	Сальчипапас
+fd3343	poutine	Путин (картофель фри с сыром и подливой)
+fd3344	chilli cheese fries	Картофель фри с чили и сыром
+fd3345	sweet potato fries	Батат фри
+fd3346	potato tots	Картофельные шарики
+fd3347	popcorn chicken	Курица попкорн
+fd3348	veggie burger	Вегетарианский бургер
+fd3349	Hawaiian pizza	Гавайская пицца
+fd3350	quattro formaggi pizza	Пицца «Четыре сыра»
+fd3351	mushroom pizza	Пицца с грибами
+fd3352	deep-dish pizza	Чикагская пицца
+fd3353	chilli dog	Чили-дог
+fd3354	salt and vinegar crisps	Чипсы с солью и уксусом
+fd3355	cheese and onion crisps	Чипсы с сыром и луком
+fd3356	sour cream and onion crisps	Чипсы со сметаной и луком
+fd3357	pretzel sticks	Солёная соломка
+fd3358	peanut puffs	Арахисовые кукурузные палочки
+fd3359	buttered popcorn	Попкорн со сливочным маслом
+fd3360	honey roasted peanuts	Арахис в меду
+fd3361	granola bar	Батончик мюсли
+fd3362	crispy rice treats	Батончики из воздушного риса с маршмеллоу
+fd3363	Victoria sponge	Бисквит королевы Виктории
+fd3364	lemon drizzle cake	Лимонный кекс с глазурью
+fd3365	coffee and walnut cake	Торт с кофе и грецким орехом
+fd3366	Swiss roll	Бисквитный рулет
+fd3367	jam doughnut	Пончик с джемом
+fd3368	mince pies	Пирожки с минсмитом
+fd3369	hot cross buns	Крестовые булочки
+fd3370	flapjack	Британские овсяные батончики
+fd3371	apple crumble	Яблочный крамбл
+fd3372	banoffee pie	Баноффи пай
+fd3373	jaffa cakes	Бисквитное печенье с апельсиновым желе
+fd3374	ginger biscuits	Имбирное печенье
+fd3375	tarte tatin	Тарт татен
+fd3376	galette des rois	Галета королей
+fd3377	yule log	Рождественское полено
+fd3378	opera cake	Торт «Опера»
+fd3379	clafoutis	Клафути
+fd3380	palmiers	Пальмье (печенье «Ушки»)
+fd3381	almond croissant	Миндальный круассан
+fd3382	Mont Blanc	Монблан
+fd3383	Sachertorte	Торт «Захер»
+fd3384	Kaiserschmarrn	Кайзершмаррн
+fd3385	Vanillekipferl	Ванильные рогалики
+fd3386	Baumkuchen	Баумкухен
+fd3387	streusel cake	Штрейзелькухен
+fd3388	lebkuchen	Лебкухен
+fd3389	cannoli	Канноли
+fd3390	amaretti	Амаретти
+fd3391	ladyfingers	Савоярди
+fd3392	roscón de reyes	Роскон де рейес
+fd3393	Basque cheesecake	Баскский чизкейк
+fd3394	cardamom buns	Булочки с кардамоном
+fd3395	semla	Семла
+fd3396	chocolate chip cookies	Печенье с шоколадной крошкой
+fd3397	oatmeal raisin cookies	Овсяное печенье с изюмом
+fd3398	s'mores	Сморы
+fd3399	graham crackers	Крекеры грэм
+fd3400	chocolate muffin	Шоколадный маффин
+fd3401	angel food cake	Ангельский бисквит
+fd3402	New York cheesecake	Чизкейк «Нью-Йорк»
+fd3403	key lime pie	Лаймовый пирог
+fd3404	blueberry pie	Голубичный пирог
+fd3405	butter tarts	Канадские масляные тарталетки
+fd3406	alfajores	Альфахорес
+fd3407	lamington	Ламингтон
+fd3408	pavlova	Торт «Павлова»
+fd3409	Anzac biscuits	Печенье анзак
+fd3410	Bakewell tart	Бейквеллский тарт
+fd3411	treacle tart	Тарт с патокой
+fd3412	fig rolls	Печенье с инжиром
+fd3413	pandoro	Пандоро
+fd3414	peanut butter cookies	Печенье с арахисовой пастой
+fd3415	snickerdoodles	Сникердудл
+fd3416	pineapple upside-down cake	Перевёрнутый ананасовый пирог
+fd3417	beignets	Бенье
+fd3418	pain aux raisins	Булочка-улитка с изюмом
+fd3419	gugelhupf	Гугельхупф
+fd3420	sticky toffee pudding	Финиковый пудинг с тоффи
+fd3421	trifle	Трайфл
+fd3422	Eton mess	Итонская мешанина
+fd3423	crema catalana	Крема каталана
+fd3424	passion fruit mousse	Мусс из маракуйи
+fd3425	ice cream sandwich	Сэндвич с мороженым
+fd3426	mint chocolate chip ice cream	Мятное мороженое с шоколадной крошкой
+fd3427	rum and raisin ice cream	Мороженое с ромом и изюмом
+fd3428	pistachio ice cream	Фисташковое мороженое
+fd3429	coffee ice cream	Кофейное мороженое
+fd3430	île flottante	Плавучий остров
+fd3431	pears in red wine	Груши в красном вине
+fd3432	brigadeiro	Бригадейро
+fd3433	peanut butter cups	Шоколадные корзиночки с арахисовой пастой
+fd3434	chocolate peppermint creams	Шоколад с мятной начинкой
+fd3435	candy cane	Рождественская карамельная трость
+fd3436	jelly beans	Желейные бобы
+fd3437	salty liquorice	Солёная лакрица
+fd3438	chocolate-coated raisins	Изюм в шоколаде
+fd3439	espresso macchiato	Эспрессо макиато
+fd3440	cortado	Кортадо
+fd3441	café au lait	Кофе с молоком (кафе-о-ле)
+fd3442	iced latte	Айс-латте
+fd3443	Irish coffee	Кофе по-ирландски
+fd3444	moka pot coffee	Кофе из гейзерной кофеварки
+fd3445	chicory coffee	Кофе с цикорием
+fd3446	pumpkin spice latte	Тыквенный латте с пряностями
+fd3447	Viennese coffee	Кофе по-венски
+fd3448	ice cream float	Газировка с мороженым
+fd3449	Mexican horchata	Мексиканская орчата
+fd3450	limeade	Лаймад
+fd3451	grapefruit soda	Грейпфрутовая газировка
+fd3452	pink lemonade	Розовый лимонад
+fd3453	cherry cola	Вишнёвая кола
+fd3454	cream soda	Крем-сода
+fd3455	ginger beer	Имбирное пиво
+fd3456	root beer	Рутбир
+fd3457	iced peach tea	Холодный чай с персиком
+fd3458	English breakfast tea	Чай «Английский завтрак»
+fd3459	spritz	Шприц (коктейль)
+fd3460	mimosa cocktail	Коктейль «Мимоза»
+fd3461	kir	Кир
+fd3462	tinto de verano	Тинто де верано
+fd3463	Bellini	Беллини
+fd3464	English bitter	Английский биттер
+fd3465	porter	Портер
+fd3466	Kölsch	Кёльш
+fd3467	michelada	Мичелада
+fd3468	Scotch whisky	Шотландский виски
+fd3469	Irish whiskey	Ирландский виски
+fd3470	dark rum	Тёмный ром
+fd3471	calvados	Кальвадос
+fd3472	akvavit	Аквавит
+fd3473	fruit schnapps	Фруктовый шнапс
+fd3474	amaro	Амаро
+fd3475	limoncello	Лимончелло
+fd3476	amaretto	Амаретто
+fd3477	coffee liqueur	Кофейный ликёр
+fd3478	triple sec	Трипл-сек
+fd3479	pastis	Пастис
+fd3480	dry martini	Сухой мартини
+fd3481	Negroni	Негрони
+fd3482	old fashioned	Олд фешен
+fd3483	Manhattan cocktail	Коктейль «Манхэттен»
+fd3484	whisky sour	Виски сауэр
+fd3485	Moscow mule	Московский мул
+fd3486	cosmopolitan	Космополитен
+fd3487	Long Island iced tea	Лонг-Айленд айс ти
+fd3488	Cuba libre	Куба либре
+fd3489	espresso martini	Эспрессо мартини
+fd3490	caipirinha	Кайпиринья
+fd3491	pisco sour	Писко сауэр
+fd3492	hot toddy	Горячий тодди
+fd3493	White Russian	Белый русский

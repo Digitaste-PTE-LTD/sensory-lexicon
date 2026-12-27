@@ -1,0 +1,4621 @@
+it0005	rock sugar	Kaya şekeri
+it0044	sour candy	Ekşi şeker
+it0072	bitter medicine	Acı ilaç
+it0086	rock salt	Kaya tuzu
+it0087	fleur de sel	Fleur de sel
+it0088	soy sauce salt	Soya sosu tuzluluğu
+it0089	bamboo salt	Bambu tuzu
+it0109	yeast extract	Maya özütü
+it0110	hydrolyzed protein	Hidrolize protein
+it0111	kombu	Kombu
+it0117	bonito flakes	Palamut pulu (katsuobushi)
+it0118	dry-aged beef	Kuru dinlendirilmiş dana eti
+it0130	aged cheese	Olgun peynir
+it0137	tin can	Konserve kutusu
+it0141	bread crumb	Ekmek içi
+it0146	hard water	Sert su
+it0149	baking soda	Kabartma sodası
+it0150	alkaline noodles	Alkali erişte
+it0153	lye water	Küllü su
+it0160	strong alcohol	Sert alkol
+it0216	moderate alcohol	Orta derecede alkol
+it0220	soft drinks	Gazlı içecekler
+it0223	beer foam	Bira köpüğü
+it0225	popping candy	Patlayan şeker
+it0237	ice cube	Buz küpü
+it0239	shaved ice	Rendelenmiş buz
+it0240	ice water	Buzlu su
+it0241	crushed ice	Kırılmış buz
+it0243	chilled drink	Soğutulmuş içecek
+it0244	cold noodles	Soğuk erişte
+it0245	cold soup	Soğuk çorba
+it0252	hot soup	Sıcak çorba
+it0253	hot tea	Sıcak çay
+it0255	warm milk	Ilık süt
+it0257	warm wine	Isıtılmış şarap
+it0258	hot pot	Hot pot (sofrada pişen çorba)
+it0271	oxidized fat	Oksitlenmiş yağ
+it0275	whole milk	Tam yağlı süt
+it0285	red wine tannin	Kırmızı şarap taneni
+it0287	unripe persimmon	Ham Trabzon hurması
+it0289	walnut skin	Ceviz zarı
+it0297	dry bread	Kuru ekmek
+it0298	cocoa powder	Kakao tozu
+it0299	protein powder	Protein tozu
+it0302	orange	Portakal
+it0303	juicy steak	Sulu biftek
+it0308	grated yam	Rendelenmiş yam
+it0311	bird’s nest	Kuş yuvası
+it0312	cocoa butter bloom	Kakao yağının ağarması
+it0314	non-dairy creamer	Bitkisel kahve kreması
+it0316	calcium tablet	Kalsiyum tableti
+it0317	protein powder	Protein tozu
+it0318	raw starch	Çiğ nişasta
+it0319	matcha powder	Matcha tozu
+it0321	pudding	Puding
+it0323	nuts	Kuruyemiş
+it0324	cartilage	Kıkırdak
+it0327	raw apple	Çiğ elma
+it0328	fried chicken skin	Kızarmış tavuk derisi
+it0330	puff pastry	Milföy
+it0335	beef tendon ball	Dana tendonu köftesi
+it0336	rice cake	Pirinç keki
+it0337	gummy candy	Jelibon
+it0338	udon	Udon
+it0341	mochi	Mochi
+it0342	bagel	Bagel
+it0348	ciba	Ciba (yapışkan pirinç keki)
+it0349	water	Su
+it0354	jelly	Jöle
+it0355	konjac	Konjak
+it0356	grass jelly	Ot jölesi
+it0357	guilinggao	Guilinggao (bitkisel jöle)
+it0358	agar	Agar
+it0360	brisket	Döş eti
+it0365	coarse sugar	İri şeker
+it0368	floury potato	Unlu patates
+it0369	cooked chestnut	Pişmiş kestane
+it0371	boiled beans	Haşlanmış fasulye
+it0373	mousse	Mus
+it0374	soufflé	Sufle
+it0375	meringue	Beze
+it0377	velouté	Velouté
+it0379	mayonnaise	Mayonez
+it0380	silky chocolate	İpeksi çikolata
+it0382	fatty pork	Yağlı domuz eti
+it0386	sugar cube	Küp şeker
+it0387	instant powder	Hazır toz
+it0388	edible rice paper	Yenebilir pirinç kâğıdı
+it0389	popping boba	Patlayan boba
+it0391	soup dumpling	Çorbalı mantı (xiaolongbao)
+it0393	molten cheese	Akışkan peynir
+it0396	maltose syrup	Maltoz şurubu
+it0402	sweet orange	Tatlı portakal
+it0403	blood orange	Kan portakalı
+it0404	navel orange	Göbekli portakal
+it0405	mandarin	Mandalina
+it0406	sugar tangerine	Şeker mandalinası
+it0407	satsuma	Satsuma
+it0408	clementine	Klementin
+it0409	green mandarin	Yeşil mandalina
+it0410	orange peel	Portakal kabuğu
+it0411	citrus pith	Narenciye kabuğunun beyazı
+it0412	orange juice	Portakal suyu
+it0414	candied orange peel	Portakal kabuğu şekerlemesi
+it0415	orange gummy	Portakallı jelibon
+it0416	orange soda	Portakallı gazoz
+it0417	aged tangerine peel	Yıllanmış mandalina kabuğu
+it0418	mandarin pith	Mandalinanın beyaz lifleri
+it0419	lemon	Limon
+it0420	lemon peel	Limon kabuğu
+it0421	lemon juice	Limon suyu
+it0422	citron	Ağaç kavunu
+it0423	finger lime	Parmak limonu
+it0424	Meyer lemon	Meyer limonu
+it0425	lemon sorbet	Limon sorbesi
+it0426	lemon drop candy	Limonlu şeker
+it0429	lemon-lime soda	Limonlu gazoz
+it0430	lemon cake	Limonlu kek
+it0431	lemon curd	Limon kreması
+it0432	lemon tea	Limonlu çay
+it0433	lime	Misket limonu
+it0434	lime zest	Misket limonu kabuğu rendesi
+it0435	kaffir lime leaf	Kaffir misket limonu yaprağı
+it0436	lime juice	Misket limonu suyu
+it0437	kumquat	Kamkat
+it0438	mojito	Mojito
+it0439	grapefruit	Greyfurt
+it0440	pink grapefruit	Pembe greyfurt
+it0441	grapefruit peel	Greyfurt kabuğu
+it0442	grapefruit juice	Greyfurt suyu
+it0443	pomelo	Pomelo
+it0444	pomelo peel	Pomelo kabuğu
+it0445	yuzu	Yuzu
+it0446	yuzu tea	Yuzu çayı
+it0447	bitter orange	Turunç
+it0448	bergamot	Bergamot
+it0449	hyuganatsu	Hyuganatsu
+it0453	citrus vinegar	Narenciye sirkesi
+it0455	citrus hard candy	Narenciyeli sert şeker
+it0456	citrus slush	Narenciyeli buzlu içecek
+it0457	lemongrass candy	Limon otlu şeker
+it0458	strawberry	Çilek
+it0459	wild strawberry	Dağ çileği
+it0460	green strawberry	Yeşil çilek
+it0461	overripe strawberry	Aşırı olgun çilek
+it0462	strawberry jam	Çilek reçeli
+it0463	strawberry candy	Çilekli şeker
+it0464	strawberry milkshake	Çilekli milkshake
+it0465	raspberry	Ahududu
+it0466	raspberry jam	Ahududu reçeli
+it0468	redcurrant	Kırmızı frenk üzümü
+it0469	cranberry	Turna yemişi
+it0470	cranberry juice	Turna yemişi suyu
+it0471	red fruit candy	Kırmızı meyveli şeker
+it0472	red berry jelly	Kırmızı meyveli jöle
+it0473	mixed berry compote	Karışık orman meyveli komposto
+it0474	blackberry	Böğürtlen
+it0475	blackberry jam	Böğürtlen reçeli
+it0476	blackcurrant	Siyah frenk üzümü
+it0477	blackcurrant bud	Siyah frenk üzümü tomurcuğu
+it0478	blackcurrant cordial	Siyah frenk üzümü şurubu içeceği
+it0479	cassis liqueur	Kasis likörü
+it0480	blueberry	Yaban mersini
+it0481	blueberry jam	Yaban mersini reçeli
+it0482	mulberry	Dut
+it0483	elderberry	Mürver meyvesi
+it0484	boysenberry	Boysen böğürtleni
+it0485	loganberry	Logan böğürtleni
+it0486	haskap	Mavi hanımeli meyvesi
+it0487	sea buckthorn	Yalancı iğde
+it0488	goji berry	Goji meyvesi
+it0489	gooseberry	Bektaşi üzümü
+it0490	cloudberry	Bataklık ahududusu
+it0491	lingonberry	Kırmızı yaban mersini
+it0492	rowan berry	Üvez
+it0493	schisandra	Şizandra
+it0494	yangmei	Yangmei
+it0495	pomegranate	Nar
+it0496	grenadine	Nar şurubu (grenadin)
+it0497	grape	Üzüm
+it0498	Kyoho grape	Kyoho üzümü
+it0499	Muscat grape	Misket üzümü
+it0500	green grape	Yeşil üzüm
+it0501	grape skin	Üzüm kabuğu
+it0502	grape juice	Üzüm suyu
+it0503	grape candy	Üzümlü şeker
+it0504	grape seed	Üzüm çekirdeği
+it0505	berry liqueur	Orman meyveli likör
+it0506	berry smoothie	Orman meyveli smoothie
+it0507	berry yogurt	Orman meyveli yoğurt
+it0508	berry tea	Orman meyveli çay
+it0509	freeze-dried berries	Dondurularak kurutulmuş orman meyveleri
+it0510	candied raspberry	Şekerlenmiş ahududu
+it0511	pineapple	Ananas
+it0512	ripe pineapple	Olgun ananas
+it0513	canned pineapple	Konserve ananas
+it0514	pineapple juice	Ananas suyu
+it0515	mango	Mango
+it0516	green mango	Yeşil mango
+it0517	mango juice	Mango suyu
+it0518	mango smoothie	Mangolu smoothie
+it0519	papaya	Papaya
+it0520	papaya seed	Papaya çekirdeği
+it0521	guava	Guava
+it0522	pink guava	Pembe guava
+it0523	guava paste	Guava ezmesi
+it0524	passion fruit	Çarkıfelek meyvesi
+it0525	passion fruit syrup	Çarkıfelek şurubu
+it0526	lychee	Liçi
+it0527	lychee soda	Liçili gazoz
+it0528	longan	Longan
+it0529	rambutan	Rambutan
+it0530	mangosteen	Mangostan
+it0531	durian	Durian
+it0532	jackfruit	Jak meyvesi
+it0533	starfruit	Yıldız meyvesi
+it0534	dragon fruit	Ejder meyvesi
+it0535	sugar apple	Şeker elması
+it0536	soursop	Dikenli anona
+it0537	salak	Salak (yılan derili meyve)
+it0538	wax apple	Mum elması
+it0539	sapodilla	Sapodilla
+it0540	wampee	Wampi
+it0541	canistel	Kanistel
+it0542	kiwi	Kivi
+it0543	golden kiwi	Altın kivi
+it0544	fresh fig	Taze incir
+it0545	prickly pear	Frenk inciri
+it0546	tamarind	Demirhindi
+it0547	noni	Noni
+it0548	feijoa	Feijoa
+it0549	breadfruit	Ekmek meyvesi
+it0550	avocado	Avokado
+it0551	plantain	Plantain (pişirmelik muz)
+it0552	coconut	Hindistan cevizi
+it0553	coconut water	Hindistan cevizi suyu
+it0554	coconut milk	Hindistan cevizi sütü
+it0555	toasted coconut	Kavrulmuş hindistan cevizi
+it0556	desiccated coconut	Hindistan cevizi rendesi
+it0557	coconut oil	Hindistan cevizi yağı
+it0558	piña colada	Piña colada
+it0560	banana	Muz
+it0561	overripe banana	Aşırı olgun muz
+it0562	green banana	Yeşil muz
+it0563	banana candy	Muzlu şeker
+it0565	banana chips	Muz cipsi
+it0566	banana bread	Muzlu ekmek
+it0568	cantaloupe	Kantalup kavunu
+it0569	honeydew melon	Bal kavunu
+it0570	watermelon	Karpuz
+it0572	muskmelon	Ağ desenli kavun
+it0573	oriental melon	Kore kavunu
+it0575	tropical fruit punch	Tropikal meyve punçu
+it0576	tropical fruit candy	Tropikal meyveli şeker
+it0577	dried pineapple	Kuru ananas
+it0578	dried mango	Kuru mango
+it0579	mango pudding	Mangolu puding
+it0580	coconut sago	Hindistan cevizli sago
+it0584	peach	Şeftali
+it0585	white peach	Beyaz şeftali
+it0586	yellow peach	Sarı şeftali
+it0587	honey peach	Bal şeftalisi
+it0588	peach skin	Şeftali kabuğu
+it0589	canned peach	Konserve şeftali
+it0590	peach soda	Şeftalili gazoz
+it0591	peach yogurt	Şeftalili yoğurt
+it0592	nectarine	Nektarin
+it0593	apricot	Kayısı
+it0594	apricot jam	Kayısı reçeli
+it0595	plum	Erik
+it0596	black plum	Siyah erik
+it0597	red plum	Kırmızı erik
+it0598	green plum	Yeşil erik
+it0599	ume	Ume (Japon eriği)
+it0600	cherry	Kiraz
+it0601	black cherry	Siyah kiraz
+it0602	sour cherry	Vişne
+it0603	kirsch	Kirsch
+it0604	cherry candy	Kirazlı şeker
+it0605	cherry pit	Kiraz çekirdeği
+it0606	loquat	Yenidünya
+it0609	apple	Elma
+it0610	green apple	Yeşil elma
+it0611	red apple	Kırmızı elma
+it0612	ripe apple	Olgun elma
+it0613	apple skin	Elma kabuğu
+it0614	apple juice	Elma suyu
+it0615	apple sauce	Elma püresi
+it0616	baked apple	Fırınlanmış elma
+it0617	apple core	Elma koçanı
+it0618	pear	Armut
+it0619	Bartlett pear	Bartlett armudu
+it0620	snow pear	Kar armudu
+it0621	pear juice	Armut suyu
+it0622	quince	Ayva
+it0623	hawthorn	Alıç
+it0624	persimmon	Trabzon hurması
+it0625	crabapple	Yaban elması
+it0627	apple candy	Elmalı şeker
+it0628	peach cobbler	Şeftalili cobbler
+it0629	apricot almond jam	Bademli kayısı reçeli
+it0630	plum sauce	Erik sosu
+it0631	cherry pie	Kirazlı turta
+it0632	plum candy	Erikli şeker
+it0635	ripe pulp	Olgun meyve eti
+it0637	raisin	Kuru üzüm
+it0638	golden raisin	Sarı kuru üzüm
+it0639	dried currant	Kuş üzümü
+it0640	prune	Kuru erik
+it0641	dried fig	Kuru incir
+it0642	dried apricot	Kuru kayısı
+it0643	dried cranberry	Kuru turna yemişi
+it0644	dried apple	Kuru elma
+it0645	dried persimmon	Kuru Trabzon hurması
+it0646	dried mulberry	Kuru dut
+it0647	dried blueberry	Kuru yaban mersini
+it0648	dried cherry	Kuru kiraz
+it0649	glacé cherry	Kiraz şekerlemesi
+it0650	mixed dried fruit	Karışık kuru meyve
+it0651	candied fruit	Meyve şekerlemesi
+it0652	red date	Hünnap
+it0653	black date	Siyah hünnap
+it0654	candied date	Şekerlenmiş hünnap
+it0655	medjool date	Medjool hurması
+it0656	date syrup	Hurma şurubu
+it0657	date paste	Hünnap ezmesi
+it0658	dried longan	Kuru longan
+it0659	salted dried plum	Tuzlu kuru erik
+it0660	smoked dark plum	Tütsülenmiş koyu erik
+it0661	sour plum drink	Ekşi erik şerbeti
+it0662	sour plum powder	Ekşi erik tozu
+it0663	hawthorn flakes	Alıç pulları
+it0664	hawthorn cake	Alıç peltesi
+it0665	hawthorn roll	Alıç pestili
+it0666	dried rosehip	Kuru kuşburnu
+it0667	monk fruit	Keşiş meyvesi
+it0668	dried fruit tea	Kuru meyve çayı
+it0669	Christmas pudding	Noel pudingi
+it0670	fruitcake	Meyveli kek
+it0671	raisin bread	Üzümlü ekmek
+it0672	jam	Reçel
+it0674	pomace	Cibre
+it0676	late-harvest grape	Geç hasat üzüm
+it0677	botrytis	Asil küf
+it0678	raisin wine	Kuru üzüm şarabı
+it0679	toasted dried fruit	Kavrulmuş kuru meyve
+it0680	trail mix	Kuru meyveli çerez karışımı
+it0681	dried apple rings	Kuru elma halkaları
+it0682	candied ginger	Zencefil şekerlemesi
+it0683	candied peel	Kabuk şekerlemesi
+it0684	dried ume	Kuru ume
+it0685	aged fruit chutney	Yıllanmış meyve çatnisi
+it0686	jam tart	Reçelli tart
+it0703	jasmine tea	Yaseminli çay
+it0713	rose water	Gül suyu
+it0716	rose candy	Güllü şeker
+it0717	rose jam	Gül reçeli
+it0731	violet candy	Menekşeli şeker
+it0739	osmanthus	Osmanthus
+it0740	osmanthus syrup	Osmanthus şurubu
+it0741	mimosa	Mimoza
+it0742	linden blossom	Ihlamur çiçeği
+it0743	calendula	Aynısefa
+it0744	sunflower	Ayçiçeği
+it0745	rapeseed blossom	Kolza çiçeği
+it0746	wintersweet	Kış çiçeği (chimonanthus)
+it0747	beeswax	Bal mumu
+it0748	nectar	Nektar
+it0749	pollen	Polen
+it0752	chrysanthemum	Kasımpatı
+it0754	chrysanthemum tea	Kasımpatı çayı
+it0755	elderflower	Mürver çiçeği
+it0758	roselle	Bamya çiçeği (roselle)
+it0799	green leaf	Yeşil yaprak
+it0800	young leaves	Körpe yapraklar
+it0804	tomato leaf	Domates yaprağı
+it0806	fig leaf	İncir yaprağı
+it0807	vine leaf	Asma yaprağı
+it0810	lotus leaf	Lotus yaprağı
+it0811	banana leaf	Muz yaprağı
+it0812	bamboo wrapper leaf	Sarmalık bambu yaprağı
+it0813	fern	Eğrelti otu
+it0814	nettle	Isırgan
+it0815	dandelion greens	Karahindiba yaprağı
+it0817	green walnut husk	Yeşil ceviz kabuğu
+it0818	corn silk	Mısır püskülü
+it0819	corn husk	Mısır koçanı yaprağı
+it0820	sugarcane	Şeker kamışı
+it0822	unripe fruit	Ham meyve
+it0823	green tomato	Yeşil domates
+it0824	cucumber	Salatalık
+it0825	cucumber peel	Salatalık kabuğu
+it0826	green pea pod	Yeşil bezelye kabuğu
+it0827	pea shoots	Bezelye filizi
+it0828	sprouts	Filizler
+it0829	wheatgrass juice	Buğday çimi suyu
+it0830	matcha	Matcha
+it0831	grassy olive oil	Çimensi zeytinyağı
+it0832	raw soybeans	Çiğ soya fasulyesi
+it0842	aloe vera	Aloe vera
+it0847	mung bean soup	Maş fasulyesi çorbası
+it0848	pea soup	Bezelye çorbası
+it0850	basil	Fesleğen
+it0851	Thai basil	Tayland fesleğeni
+it0852	thyme	Kekik
+it0853	lemon thyme	Limon kekiği
+it0854	rosemary	Biberiye
+it0855	oregano	İzmir kekiği (oregano)
+it0856	marjoram	Mercanköşk
+it0857	sage	Adaçayı
+it0858	bay leaf	Defne yaprağı
+it0859	tarragon	Tarhun
+it0860	dill	Dereotu
+it0861	parsley	Maydanoz
+it0862	chervil	Frenk maydanozu
+it0863	cilantro	Kişniş yaprağı
+it0864	fennel fronds	Rezene yaprağı
+it0865	fennel	Rezene
+it0866	hyssop	Zufa otu
+it0867	savory	Sater otu
+it0868	rue	Sedef otu
+it0869	borage	Hodan
+it0870	herbes de Provence	Provence otları
+it0871	dried herbs	Kurutulmuş otlar
+it0873	mint	Nane
+it0874	spearmint	Bahçe nanesi
+it0875	peppermint	Tıbbi nane
+it0877	wintergreen	Keklik üzümü
+it0878	mint candy	Naneli şeker
+it0879	mint tea	Nane çayı
+it0882	lemon balm	Oğul otu
+it0883	shiso	Shiso
+it0884	lemongrass	Limon otu
+it0885	culantro	Uzun kişniş
+it0886	laksa leaf	Vietnam kişnişi
+it0887	curry leaf	Köri yaprağı
+it0888	pandan	Pandan
+it0889	mugwort	Çin pelini
+it0890	houttuynia	Houttuynia
+it0891	Korean mint	Kore nanesi
+it0894	chamomile	Papatya
+it0895	licorice root	Meyan kökü
+it0896	ginseng	Ginseng
+it0897	dang gui	Çin melek otu (dang gui)
+it0898	astragalus	Geven
+it0899	Chinese herbal medicine	Çin şifalı otları
+it0901	wormwood	Pelin
+it0902	verbena	Mine çiçeği
+it0903	lemon verbena	Limon mine çiçeği
+it0904	yarrow	Civanperçemi
+it0906	eucalyptus	Okaliptüs
+it0910	herbal tea	Bitki çayı
+it0911	cooling herbal tea	Serinleten bitki çayı
+it0912	bitter herbs	Acı otlar
+it0913	gentian	Centiyan
+it0914	cinchona	Kınakına
+it0915	tonic water	Tonik
+it0916	bitters	Bitter (kokteyl acısı)
+it0917	juniper berry	Ardıç meyvesi
+it0918	dandelion root	Karahindiba kökü
+it0919	goji leaf	Goji yaprağı
+it0920	ginkgo leaf	Ginkgo yaprağı
+it0921	schizonepeta	Schizonepeta
+it0922	herb butter	Otlu tereyağı
+it0923	pesto	Pesto
+it0924	herb bread	Otlu ekmek
+it0925	rosemary potatoes	Biberiyeli patates
+it0926	herb salt	Otlu tuz
+it0927	herbal liqueur	Ot likörü
+it0928	Chartreuse	Chartreuse
+it0931	mint chocolate	Naneli çikolata
+it0932	herbal syrup	Bitkisel şurup
+it0933	loquat syrup	Yenidünya şurubu
+it0934	thyme honey	Kekik balı
+it0935	thyme tea	Kekik çayı
+it0937	onion	Soğan
+it0938	raw onion	Çiğ soğan
+it0939	sautéed onion	Sote soğan
+it0940	garlic	Sarımsak
+it0941	raw garlic	Çiğ sarımsak
+it0942	roasted garlic	Közlenmiş sarımsak
+it0943	garlic oil	Sarımsak yağı
+it0944	garlic sprouts	Sarımsak filizi
+it0945	Chinese chives	Çin frenk soğanı
+it0946	chives	Frenk soğanı
+it0947	scallion	Yeşil soğan
+it0948	shallot	Arpacık soğanı
+it0949	yellow chives	Sarı Çin frenk soğanı
+it0952	onion soup	Soğan çorbası
+it0953	cabbage	Lahana
+it0954	boiled cabbage	Haşlanmış lahana
+it0955	broccoli	Brokoli
+it0956	cauliflower	Karnabahar
+it0957	Brussels sprouts	Brüksel lahanası
+it0958	kale	Kıvırcık kara lahana
+it0959	napa cabbage	Çin lahanası
+it0960	bok choy	Bok choy
+it0961	mustard greens	Hardal yaprağı
+it0962	Chinese broccoli	Çin brokolisi
+it0963	yu choy	Choy sum
+it0964	daikon	Daikon turpu
+it0965	radish	Kırmızı turp
+it0966	turnip	Şalgam
+it0967	watercress	Su teresi
+it0968	arugula	Roka
+it0969	carrot	Havuç
+it0970	potato	Patates
+it0971	raw potato	Çiğ patates
+it0972	boiled potato	Haşlanmış patates
+it0973	mashed potato	Patates püresi
+it0974	sweet potato	Tatlı patates
+it0975	roasted sweet potato	Közlenmiş tatlı patates
+it0976	celeriac	Kök kereviz
+it0977	parsnip	Yaban havucu
+it0978	yam	Yam
+it0979	taro	Taro
+it0980	lotus root	Lotus kökü
+it0981	bamboo shoot	Bambu filizi
+it0982	rhubarb	Ravent
+it0983	tomato	Domates
+it0984	ripe tomato	Olgun domates
+it0985	tomato sauce	Domates sosu
+it0986	tomato paste	Domates salçası
+it0987	sun-dried tomato	Kuru domates
+it0988	eggplant	Patlıcan
+it0989	roasted eggplant	Közlenmiş patlıcan
+it0990	green bell pepper	Yeşil dolmalık biber
+it0991	red bell pepper	Kırmızı dolmalık biber
+it0992	roasted bell pepper	Közlenmiş biber
+it0994	zucchini	Kabak
+it0995	pumpkin	Balkabağı
+it0996	winter melon	Kış kavunu
+it0997	bitter melon	Kudret narı
+it0998	luffa	Lif kabağı
+it0999	okra	Bamya
+it1000	corn	Mısır
+it1001	sweet corn	Tatlı mısır
+it1002	boiled corn	Haşlanmış mısır
+it1003	canned corn	Konserve mısır
+it1004	green peas	Bezelye
+it1005	canned peas	Konserve bezelye
+it1006	fava bean	Bakla
+it1007	green beans	Taze fasulye
+it1008	edamame	Edamame
+it1009	bean sprouts	Fasulye filizi
+it1010	spinach	Ispanak
+it1011	lettuce	Marul
+it1012	endive	Frenk salatası
+it1013	chicory	Hindiba
+it1014	celery	Kereviz sapı
+it1015	celtuce	Sap marul
+it1016	water spinach	Su ıspanağı
+it1017	chrysanthemum greens	Yenebilir kasımpatı yaprağı
+it1018	toon shoots	Toona filizi
+it1019	shepherd's purse	Çoban çantası
+it1020	purslane	Semizotu
+it1021	amaranth greens	Amarant yaprağı
+it1022	asparagus	Kuşkonmaz
+it1023	artichoke	Enginar
+it1024	green olive	Yeşil zeytin
+it1025	black olive	Siyah zeytin
+it1026	caper	Kapari
+it1027	tofu	Tofu
+it1028	vegetable broth	Sebze suyu
+it1029	boiled vegetables	Haşlanmış sebze
+it1030	vegetable juice	İçilen sebze suyu
+it1031	canned vegetables	Konserve sebze
+it1032	roasted vegetables	Fırınlanmış sebze
+it1033	vegetable stew	Sebze güveci
+it1036	cold dressed vegetables	Soğuk soslu sebze
+it1037	garden salad	Yeşil salata
+it1038	stir-fried greens	Wokta yeşillik
+it1039	mushroom	Mantar
+it1040	raw mushroom	Çiğ mantar
+it1041	sautéed mushroom	Sote mantar
+it1042	shiitake	Shiitake
+it1043	dried shiitake	Kuru shiitake
+it1044	porcini	Porçini
+it1045	dried porcini	Kuru porçini
+it1046	matsutake	Matsutake
+it1047	chanterelle	Cüce kız mantarı
+it1048	morel	Kuzugöbeği
+it1049	oyster mushroom	İstiridye mantarı
+it1050	enoki	Enoki
+it1051	wood ear	Kara kulak mantarı
+it1052	snow fungus	Kar mantarı
+it1053	bamboo fungus	Bambu mantarı
+it1054	truffle	Trüf
+it1055	black truffle	Siyah trüf
+it1056	white truffle	Beyaz trüf
+it1057	truffle oil	Trüf yağı
+it1058	mushroom soup	Mantar çorbası
+it1059	mycelium	Miselyum
+it1081	beetroot	Pancar
+it1082	burdock root	Dulavrat otu kökü
+it1083	potato skin	Patates kabuğu
+it1086	pu-erh	Pu-erh
+it1195	cinnamon	Tarçın
+it1196	cassia	Çin tarçını
+it1197	Ceylon cinnamon	Seylan tarçını
+it1198	cinnamon sugar	Tarçınlı şeker
+it1200	clove	Karanfil
+it1202	nutmeg	Muskat
+it1203	mace	Besbase
+it1204	allspice	Yenibahar
+it1205	cardamom	Kakule
+it1206	black cardamom	Siyah kakule
+it1207	star anise	Yıldız anason
+it1208	aniseed	Anason tohumu
+it1209	fennel seed	Rezene tohumu
+it1210	licorice candy	Meyan şekerlemesi
+it1211	anise liqueur	Anasonlu likör
+it1212	caraway	Frenk kimyonu
+it1213	dill seed	Dereotu tohumu
+it1214	coriander seed	Kişniş tohumu
+it1215	vanilla	Vanilya
+it1216	vanilla bean	Vanilya çubuğu
+it1218	tonka bean	Tonka fasulyesi
+it1220	saffron	Safran
+it1221	gingerbread spice	Zencefilli kurabiye baharatı
+it1222	pumpkin spice	Balkabağı baharatı
+it1223	five-spice	Beş baharat
+it1224	chai spice	Chai baharatı
+it1225	mulled wine spice	Sıcak şarap baharatı
+it1226	Christmas spices	Noel baharatları
+it1227	garam masala	Garam masala
+it1228	ras el hanout	Ras el hanut
+it1229	baharat	Bahârat
+it1232	cinnamon apple	Tarçınlı elma
+it1233	spiced honey	Baharatlı bal
+it1234	spiced tea	Baharatlı çay
+it1235	spiced rum	Baharatlı rom
+it1236	spice cookies	Baharatlı kurabiye
+it1237	clove-studded orange	Karanfil saplanmış portakal
+it1238	cinnamon tea	Tarçın çayı
+it1239	cardamom coffee	Kakuleli kahve
+it1240	vanilla milkshake	Vanilyalı milkshake
+it1241	vanilla latte	Vanilyalı latte
+it1242	cinnamon toast	Tarçınlı kızarmış ekmek
+it1243	chili pepper	Acı biber
+it1244	dried chili	Kuru acı biber
+it1245	chili powder	Acı toz biber
+it1246	red pepper flakes	Pul biber
+it1247	chipotle	Chipotle
+it1248	smoked paprika	Tütsülenmiş kırmızı toz biber
+it1249	paprika	Kırmızı toz biber
+it1250	cayenne	Arnavut biberi
+it1251	habanero	Habanero
+it1252	bird's eye chili	Kuş gözü biberi
+it1253	green chili	Yeşil acı biber
+it1254	chili oil	Acı biber yağı
+it1255	hot sauce	Acı sos
+it1257	black pepper	Karabiber
+it1258	white pepper	Beyaz biber
+it1259	green peppercorn	Yeşil tane biber
+it1260	pink peppercorn	Pembe tane biber
+it1261	long pepper	Uzun biber (dar-ı fülfül)
+it1262	Sichuan pepper	Siçuan biberi
+it1263	green Sichuan pepper	Yeşil Siçuan biberi
+it1264	sansho	Sansho
+it1265	cubeb	Kebabiye
+it1267	ginger	Zencefil
+it1268	dried ginger	Kuru zencefil
+it1269	ginger candy	Zencefilli şeker
+it1270	ginger tea	Zencefil çayı
+it1271	galangal	Havlıcan
+it1272	turmeric	Zerdeçal
+it1273	sand ginger	Kum zencefili
+it1274	horseradish	Yaban turpu
+it1275	mustard	Hardal
+it1276	yellow mustard	Sarı hardal
+it1277	Dijon mustard	Dijon hardalı
+it1278	mustard seed	Hardal tohumu
+it1279	wasabi	Vasabi
+it1280	mustard oil	Hardal yağı
+it1281	cumin	Kimyon
+it1282	nigella	Çörek otu
+it1283	fenugreek	Çemen otu
+it1284	celery seed	Kereviz tohumu
+it1285	asafoetida	Şeytan tersi
+it1286	curry powder	Köri tozu
+it1287	curry	Köri
+it1288	red curry paste	Kırmızı köri ezmesi
+it1289	green curry paste	Yeşil köri ezmesi
+it1290	mala	Mala
+it1291	hotpot base	Hot pot harcı
+it1292	thirteen-spice	On üç baharat
+it1294	horseradish sauce	Yaban turpu sosu
+it1295	salt and pepper	Tuz ve biber
+it1296	harissa	Harissa
+it1297	gochugaru	Gochugaru
+it1298	spicy peanuts	Acılı yer fıstığı
+it1299	chili candy	Acı biberli şeker
+it1300	chili chocolate	Acı biberli çikolata
+it1301	chili threads	Acı biber teli
+it1302	pickled chili chicken feet	Acı biber turşulu tavuk ayağı
+it1303	almond	Badem
+it1304	toasted almond	Kavrulmuş badem
+it1305	bitter almond	Acı badem
+it1307	marzipan	Badem ezmesi
+it1308	almond milk	Badem sütü
+it1309	walnut	Ceviz
+it1310	hazelnut	Fındık
+it1311	roasted hazelnut	Kavrulmuş fındık
+it1312	hazelnut spread	Fındık kreması
+it1313	cashew	Kaju
+it1314	pistachio	Antep fıstığı
+it1315	pine nut	Çam fıstığı
+it1316	macadamia	Makadamya
+it1317	pecan	Pekan cevizi
+it1318	Brazil nut	Brezilya cevizi
+it1319	chestnut	Kestane
+it1320	roasted chestnut	Kestane kebap
+it1321	sugar-roasted chestnut	Şekerde kavrulmuş kestane
+it1322	chestnut purée	Kestane püresi
+it1323	ginkgo nut	Ginkgo yemişi
+it1324	peanut	Yer fıstığı
+it1325	roasted peanut	Kavrulmuş yer fıstığı
+it1326	peanut butter	Fıstık ezmesi
+it1328	peanut brittle	Yer fıstığı krokanı
+it1329	peanut oil	Yer fıstığı yağı
+it1330	soybean	Soya fasulyesi
+it1331	roasted soybean	Kavrulmuş soya fasulyesi
+it1332	kinako	Kinako
+it1333	chickpea	Nohut
+it1334	lentil	Mercimek
+it1335	red bean	Kırmızı fasulye (azuki)
+it1336	red bean paste	Kırmızı fasulye ezmesi
+it1337	mung bean	Maş fasulyesi
+it1338	sesame	Susam
+it1339	toasted sesame	Kavrulmuş susam
+it1340	black sesame	Siyah susam
+it1341	sesame oil	Susam yağı
+it1342	tahini	Tahin
+it1343	sunflower seeds	Ay çekirdeği
+it1344	pumpkin seeds	Kabak çekirdeği
+it1345	poppy seed	Haşhaş tohumu
+it1346	flaxseed	Keten tohumu
+it1347	walnut oil	Ceviz yağı
+it1348	rapeseed oil	Kolza yağı
+it1349	olive oil	Zeytinyağı
+it1350	sunflower oil	Ayçiçek yağı
+it1351	raw nuts	Çiğ kuruyemiş
+it1352	rancid nuts	Acımış kuruyemiş
+it1353	nut skin	Kuruyemiş zarı
+it1355	nut cake	Kuruyemişli kek
+it1356	nut chocolate	Kuruyemişli çikolata
+it1357	almond biscotti	Bademli biscotti
+it1358	peanut soup	Yer fıstığı çorbası
+it1359	walnut pastry	Cevizli kurabiye
+it1360	black sesame paste	Siyah susam ezmesi
+it1361	nutty granola	Kuruyemişli granola
+it1362	bread	Ekmek
+it1363	bread crust	Ekmek kabuğu
+it1364	toast	Kızarmış ekmek
+it1365	baguette	Baget
+it1366	whole wheat bread	Tam buğday ekmeği
+it1367	rye bread	Çavdar ekmeği
+it1368	steamed bun	Buharda pişmiş ekmek (mantou)
+it1370	dough	Hamur
+it1371	biscuit	Bisküvi
+it1372	cookie	Kurabiye
+it1373	cracker	Kraker
+it1374	waffle	Waffle
+it1375	pancake	Pankek
+it1376	cake	Pasta
+it1377	sponge cake	Pandispanya
+it1378	egg tart	Yumurtalı tart
+it1379	croissant	Kruvasan
+it1380	pie crust	Turta hamuru
+it1381	apple pie	Elmalı turta
+it1382	cinnamon roll	Tarçınlı çörek
+it1383	blueberry muffin	Yaban mersinli muffin
+it1384	tortilla	Tortilla
+it1385	flatbread	Yassı ekmek
+it1386	sesame flatbread	Susamlı yassı ekmek
+it1387	youtiao	Youtiao (kızarmış hamur çubuğu)
+it1388	cooked rice	Pişmiş pirinç
+it1389	scorched rice	Dibi tutmuş pirinç
+it1390	jasmine rice	Yasemin pirinci
+it1391	glutinous rice	Yapışkan pirinç
+it1392	popcorn	Patlamış mısır
+it1393	oatmeal	Yulaf ezmesi
+it1394	porridge	Yulaf lapası
+it1395	cereal	Kahvaltılık gevrek
+it1396	cornflakes	Mısır gevreği
+it1397	rice bran	Pirinç kepeği
+it1398	malt	Malt
+it1399	toasted malt	Kavrulmuş malt
+it1401	wheat	Buğday
+it1402	flour	Un
+it1403	buckwheat	Karabuğday
+it1404	soba	Soba
+it1405	roasted buckwheat tea	Kavrulmuş karabuğday çayı
+it1406	genmaicha	Genmaicha
+it1407	roasted barley tea	Kavrulmuş arpa çayı
+it1408	toasted oats	Kavrulmuş yulaf
+it1409	roasted corn	Közlenmiş mısır
+it1410	hojicha	Hojicha
+it1411	coffee	Kahve
+it1412	roasted coffee beans	Kavrulmuş kahve çekirdeği
+it1413	freshly ground coffee	Yeni çekilmiş kahve
+it1414	espresso	Espresso
+it1415	dark roast coffee	Koyu kavrulmuş kahve
+it1416	light roast coffee	Açık kavrulmuş kahve
+it1417	cold brew	Soğuk demleme kahve
+it1418	instant coffee	Hazır kahve
+it1419	coffee grounds	Kahve telvesi
+it1421	cocoa	Kakao
+it1422	cocoa bean	Kakao çekirdeği
+it1423	chocolate	Çikolata
+it1424	dark chocolate	Bitter çikolata
+it1425	milk chocolate	Sütlü çikolata
+it1426	hot chocolate	Sıcak çikolata
+it1427	cacao nibs	Kakao kırığı
+it1428	pizza	Pizza
+it1429	baked potato	Fırında patates
+it1430	french fries	Patates kızartması
+it1431	potato chips	Patates cipsi
+it1432	fried food	Kızartma
+it1433	fried dough	Kızarmış hamur
+it1434	doughnut	Donut
+it1435	frying oil	Kızartma yağı
+it1438	mooncake	Ay keki
+it1439	Chinese shortbread	Çin kurabiyesi
+it1440	egg roll wafer	Yumurtalı gofret rulo
+it1441	wafer	Gofret
+it1442	scone	Scone
+it1443	butter cookie	Tereyağlı kurabiye
+it1444	gingerbread	Zencefilli kurabiye
+it1445	brownie	Brownie
+it1446	pretzel	Pretzel
+it1447	bagel	Bagel
+it1448	English muffin	İngiliz muffini
+it1449	crumpet	Crumpet
+it1450	meringue	Beze
+it1451	macaron	Makaron
+it1452	sesame ball	Susam topu
+it1453	fried dumpling	Tavada mantı
+it1454	baked bun	Fırınlanmış içli çörek
+it1455	scallion pancake	Yeşil soğanlı gözleme
+it1456	caramel	Karamel
+it1457	light caramel	Açık karamel
+it1458	dark caramel	Koyu karamel
+it1459	caramelized sugar	Karamelize şeker
+it1460	caramel sauce	Karamel sosu
+it1461	toffee	Toffee
+it1462	butterscotch	Butterscotch
+it1463	nougat	Nuga
+it1464	crème brûlée	Krem brüle
+it1465	burnt sugar	Yakılmış şeker
+it1466	brown sugar	Esmer şeker
+it1467	muscovado	Muskovado
+it1468	maple syrup	Akçaağaç şurubu
+it1469	maple sugar	Akçaağaç şekeri
+it1470	molasses	Melas
+it1471	syrup	Şurup
+it1472	golden syrup	Altın şurup
+it1473	maltose	Maltoz
+it1474	cane sugar	Kamış şekeri
+it1475	sugarcane juice	Şeker kamışı suyu
+it1476	palm sugar	Palmiye şekeri
+it1478	brown sugar boba	Esmer şekerli boba
+it1479	icing	Şekerli krema kaplama
+it1480	glaze	Parlak şekerli sos
+it1481	honey	Bal
+it1482	buckwheat honey	Karabuğday balı
+it1483	acacia honey	Akasya balı
+it1484	honeycomb	Bal peteği
+it1485	mead	Bal şarabı
+it1486	honey cake	Ballı kek
+it1487	longan honey	Longan balı
+it1488	manuka honey	Manuka balı
+it1489	candy	Şekerleme
+it1490	hard candy	Sert şeker
+it1491	cotton candy	Pamuk şeker
+it1492	marshmallow	Marshmallow
+it1493	toasted marshmallow	Ateşte kızarmış marshmallow
+it1494	gummy candy	Jelibon
+it1495	milk candy	Sütlü şeker
+it1496	candied hawthorn	Çubukta şekerli alıç
+it1497	candied nuts	Şekerli kuruyemiş
+it1498	toffee apple	Toffee kaplı elma
+it1499	pulled sugar	Çekme şeker
+it1500	dragon beard candy	Çin tel helvası (ejder sakalı)
+it1501	caramel popcorn	Karamelli patlamış mısır
+it1502	caramelized onion	Karamelize soğan
+it1503	caramelized banana	Karamelize muz
+it1504	grilled pineapple	Izgara ananas
+it1505	caramel apple	Karamelli elma
+it1506	candied sweet potato	Karamelli tatlı patates
+it1507	roasted carrot	Fırınlanmış havuç
+it1508	roasted pumpkin	Fırınlanmış balkabağı
+it1509	caramel milk tea	Karamelli sütlü çay
+it1510	caramel macchiato	Karamelli macchiato
+it1516	milk	Süt
+it1517	warm milk	Ilık süt
+it1518	scalded milk	Kaynatılmış süt
+it1519	milk powder	Süt tozu
+it1520	condensed milk	Şekerli yoğun süt
+it1521	evaporated milk	Şekersiz yoğun süt
+it1522	cream	Krema
+it1523	whipped cream	Çırpılmış krema
+it1524	sour cream	Ekşi krema
+it1525	butter	Tereyağı
+it1526	melted butter	Eritilmiş tereyağı
+it1527	brown butter	Yakılmış tereyağı
+it1528	ghee	Ghee
+it1530	milk fat	Süt yağı
+it1531	milk skin	Süt kaymağı
+it1533	goat milk	Keçi sütü
+it1534	breast milk	Anne sütü
+it1535	infant formula	Bebek maması
+it1536	cheese	Peynir
+it1537	fresh cheese	Taze peynir
+it1538	cheddar	Çedar
+it1539	Parmesan	Parmesan
+it1540	Brie	Brie
+it1541	Camembert	Camembert
+it1542	blue cheese	Küflü peynir
+it1543	goat cheese	Keçi peyniri
+it1544	sheep cheese	Koyun peyniri
+it1545	mozzarella	Mozzarella
+it1546	cream cheese	Krem peynir
+it1547	Swiss cheese	İsviçre peyniri
+it1548	washed-rind cheese	Yıkanmış kabuklu peynir
+it1549	stinky cheese	Kötü kokulu peynir
+it1550	cheese rind	Peynir kabuğu
+it1551	melted cheese	Erimiş peynir
+it1552	baked cheese	Fırınlanmış peynir
+it1553	cheesecake	Cheesecake
+it1554	fondue	Fondü
+it1555	dried milk curd	Kurutulmuş süt loru
+it1556	yogurt	Yoğurt
+it1557	fruit yogurt	Meyveli yoğurt
+it1558	kefir	Kefir
+it1559	buttermilk	Yayık ayranı
+it1560	whey	Peynir altı suyu
+it1561	kumis	Kımız
+it1562	sour milk	Ekşimiş süt
+it1563	spoiled milk	Bozulmuş süt
+it1564	milkshake	Milkshake
+it1565	ice cream	Dondurma
+it1566	vanilla ice cream	Vanilyalı dondurma
+it1567	milk tea	Sütlü çay
+it1568	latte	Latte
+it1569	custard	Muhallebi kreması
+it1570	custard pudding	Yumurtalı puding
+it1571	cream cake	Kremalı pasta
+it1572	cream puff	Kremalı şu
+it1573	vanilla cream	Vanilyalı krema
+it1574	cream soup	Kremalı çorba
+it1575	béchamel	Beşamel
+it1576	butter tea	Tereyağlı çay
+it1577	milk pudding	Sütlü puding
+it1578	creamy pasta	Kremalı makarna
+it1580	soy milk	Soya sütü
+it1581	oat milk	Yulaf sütü
+it1582	rice milk	Pirinç sütü
+it1583	cashew milk	Kaju sütü
+it1584	wine	Şarap
+it1585	red wine	Kırmızı şarap
+it1586	white wine	Beyaz şarap
+it1587	sparkling wine	Köpüklü şarap
+it1588	champagne	Şampanya
+it1589	lees	Şarap tortusu
+it1590	aged wine	Yıllanmış şarap
+it1591	sherry	Şeri
+it1592	port	Porto
+it1593	Madeira	Madeira şarabı
+it1594	vermouth	Vermut
+it1595	cider	Elma şarabı
+it1596	perry	Armut şarabı
+it1597	umeshu	Umeshu
+it1598	fruit wine	Meyve şarabı
+it1599	Brettanomyces	Brettanomyces
+it1600	volatile acidity	Uçucu asitlik
+it1602	rice wine	Pirinç şarabı
+it1603	Shaoxing wine	Shaoxing şarabı
+it1604	sake	Sake
+it1605	sweet fermented rice	Tatlı fermente pirinç
+it1606	makgeolli	Makgeolli
+it1607	baijiu	Baijiu
+it1608	sauce-aroma baijiu	Sos aromalı baijiu
+it1609	strong-aroma baijiu	Yoğun aromalı baijiu
+it1610	light-aroma baijiu	Hafif aromalı baijiu
+it1611	sorghum spirit	Sorgum içkisi
+it1612	shochu	Shochu
+it1613	whisky	Viski
+it1614	bourbon	Burbon
+it1615	rum	Rom
+it1616	brandy	Brendi
+it1617	cognac	Konyak
+it1618	gin	Cin
+it1619	vodka	Votka
+it1620	tequila	Tekila
+it1621	liqueur	Likör
+it1625	beer	Bira
+it1626	lager	Lager
+it1627	ale	Ale
+it1628	IPA	IPA
+it1629	stout	Stout
+it1630	wheat beer	Buğday birası
+it1631	sour beer	Ekşi bira
+it1632	hops	Şerbetçi otu
+it1633	yeast	Maya
+it1634	baker's yeast	Ekmek mayası
+it1635	brewer's yeast	Bira mayası
+it1636	yeast extract	Maya özütü
+it1637	sourdough	Ekşi maya
+it1638	rising dough	Kabaran hamur
+it1639	spent grain	Bira posası
+it1640	kvass	Kvas
+it1642	vinegar	Sirke
+it1643	white vinegar	Beyaz sirke
+it1644	rice vinegar	Pirinç sirkesi
+it1645	aged black vinegar	Yıllanmış siyah sirke
+it1646	balsamic vinegar	Balzamik sirke
+it1647	apple cider vinegar	Elma sirkesi
+it1648	red wine vinegar	Kırmızı şarap sirkesi
+it1650	sauerkraut	Lahana turşusu
+it1651	kimchi	Kimchi
+it1652	pickles	Salatalık turşusu
+it1653	pickled chili	Acı biber turşusu
+it1654	fermented bamboo shoot	Fermente bambu filizi
+it1655	pickled long beans	Börülce turşusu
+it1656	preserved mustard greens	Kurutulmuş hardal yaprağı turşusu
+it1657	zha cai	Zha cai
+it1658	dried radish pickle	Kuru turp turşusu
+it1659	sour broth	Ekşi et suyu
+it1660	kombucha	Kombucha
+it1661	soy sauce	Soya sosu
+it1662	light soy sauce	Açık soya sosu
+it1663	dark soy sauce	Koyu soya sosu
+it1664	miso	Miso
+it1665	doubanjiang	Doubanjiang
+it1666	fermented black beans	Fermente siyah fasulye
+it1667	fermented tofu	Fermente tofu
+it1668	stinky tofu	Kokulu tofu
+it1669	natto	Natto
+it1670	tempeh	Tempeh
+it1671	sweet bean paste	Tatlı fasulye ezmesi
+it1672	yellow soybean paste	Sarı soya ezmesi
+it1673	green tea	Yeşil çay
+it1674	black tea	Siyah çay
+it1675	oolong	Oolong
+it1676	Tieguanyin	Tieguanyin
+it1677	rock oolong	Kaya oolongu
+it1678	white tea	Beyaz çay
+it1679	dark tea	Koyu çay (hei cha)
+it1680	Earl Grey	Earl Grey
+it1681	yerba mate	Yerba mate
+it1682	aged tea	Yıllanmış çay
+it1683	tea egg	Çayda pişmiş yumurta
+it1701	fermented batter	Fermente sulu hamur
+it1702	mash	Mayşe
+it1703	beef	Dana eti
+it1704	raw beef	Çiğ dana eti
+it1705	roast beef	Fırında dana eti
+it1706	steak	Biftek
+it1707	seared steak	Mühürlenmiş biftek
+it1708	beef broth	Dana suyu
+it1709	beef tallow	Dana iç yağı
+it1710	beef jerky	Kurutulmuş dana eti
+it1711	lamb	Kuzu eti
+it1713	grilled lamb	Izgara kuzu
+it1714	pork	Domuz eti
+it1715	roast pork	Fırında domuz eti
+it1716	lard	Domuz yağı
+it1717	pork belly	Domuz göbeği
+it1718	bacon	Domuz pastırması (bacon)
+it1719	ham	Jambon
+it1720	Jinhua ham	Jinhua jambonu
+it1721	jamón ibérico	İberya jambonu
+it1722	sausage	Sosis
+it1723	Chinese sausage	Çin sosisi
+it1724	salami	Salam
+it1725	pork floss	Didiklenmiş kuru et
+it1726	dried meat slices	Kurutulmuş et dilimleri
+it1727	venison	Geyik eti
+it1728	game	Av eti
+it1729	chicken	Tavuk eti
+it1730	roast chicken	Fırında tavuk
+it1731	chicken soup	Tavuk çorbası
+it1732	chicken skin	Tavuk derisi
+it1733	fried chicken	Kızarmış tavuk
+it1734	duck	Ördek eti
+it1735	roast duck	Fırında ördek
+it1736	foie gras	Kaz ciğeri
+it1737	egg	Yumurta
+it1738	boiled egg	Haşlanmış yumurta
+it1739	fried egg	Sahanda yumurta
+it1740	egg yolk	Yumurta sarısı
+it1741	salted egg	Tuzlanmış yumurta
+it1742	century egg	Yüzyıl yumurtası
+it1743	offal	Sakatat
+it1744	liver	Karaciğer
+it1745	blood	Kan
+it1746	bone	Kemik
+it1747	bone broth	Kemik suyu
+it1748	stock	Et suyu
+it1749	gravy	Et sosu
+it1750	braising liquid	Baharatlı pişirme suyu
+it1751	braised pork	Baharatlı suda pişmiş domuz
+it1752	red-braised pork	Kırmızı usul pişmiş domuz
+it1753	stewed meat	Güveçte et
+it1754	minced meat	Kıyma
+it1755	hamburger	Hamburger
+it1756	barbecue	Mangal
+it1757	kebab	Kebap
+it1758	raw meat	Çiğ et
+it1760	animal fat	Hayvansal yağ
+it1762	chicken bouillon	Tavuk bulyonu
+it1819	liquid smoke	Sıvı duman
+it1820	smoked meat	Tütsülenmiş et
+it1821	smoked cured pork	Tütsülenmiş kürlenmiş domuz
+it1822	smoked fish	Tütsülenmiş balık
+it1823	smoked salmon	Tütsülenmiş somon
+it1824	smoked cheese	Tütsülenmiş peynir
+it1825	lapsang souchong	Lapsang souchong
+it1826	peaty whisky	Turbalı viski
+it1827	peat smoke	Turba dumanı
+it1828	mezcal	Mezcal
+it1829	smoked salt	Tütsülenmiş tuz
+it1830	tea-smoked duck	Çayla tütsülenmiş ördek
+it1831	smoked almonds	Tütsülenmiş badem
+it1832	smoked maple	Tütsülenmiş akçaağaç şurubu
+it1833	smoked olive oil	Tütsülenmiş zeytinyağı
+it1871	sea salt	Deniz tuzu
+it1874	seaweed	Deniz yosunu
+it1875	nori	Nori
+it1876	kelp	Kelp
+it1877	wakame	Wakame
+it1885	ice	Buz
+it1891	fish	Balık
+it1892	raw fish	Çiğ balık
+it1894	salmon	Somon
+it1895	tuna	Ton balığı
+it1896	sardine	Sardalya
+it1897	anchovy	Hamsi
+it1898	mackerel	Uskumru
+it1899	eel	Yılan balığı
+it1900	grilled fish	Izgara balık
+it1901	poached fish	Suda pişmiş balık
+it1902	fish soup	Balık çorbası
+it1903	fish sauce	Balık sosu
+it1904	dried fish	Kurutulmuş balık
+it1905	salted fish	Tuzlu balık
+it1906	fish roe	Balık yumurtası
+it1907	caviar	Havyar
+it1908	mentaiko	Mentaiko
+it1909	fish oil	Balık yağı
+it1911	fermented fish	Fermente balık
+it1912	rotten fish	Çürük balık
+it1913	freshwater fish	Tatlı su balığı
+it1915	sushi	Suşi
+it1916	fish ball	Balık köftesi
+it1917	shrimp	Karides
+it1918	grilled shrimp	Izgara karides
+it1919	dried shrimp	Kuru karides
+it1920	shrimp paste	Karides ezmesi
+it1921	crab	Yengeç
+it1922	crab roe	Yengeç yumurtası
+it1923	lobster	Istakoz
+it1924	shellfish	Kabuklu deniz ürünü
+it1925	oyster	İstiridye
+it1926	oyster sauce	İstiridye sosu
+it1927	clam	Kum midyesi
+it1928	scallop	Deniz tarağı
+it1929	mussel	Midye
+it1930	squid	Kalamar
+it1931	grilled squid	Izgara kalamar
+it1932	octopus	Ahtapot
+it1933	sea urchin	Deniz kestanesi
+it1934	sea cucumber	Deniz hıyarı
+it1937	seafood bisque	Deniz ürünlü bisk çorbası
+it1946	salt	Tuz
+it1953	mineral water	Maden suyu
+it1954	sparkling water	Köpüren su
+fd0001	brown rice	Esmer pirinç pilavı
+fd0002	fried rice	Kızarmış pirinç
+fd0003	egg fried rice	Yumurtalı kızarmış pirinç
+fd0004	sushi rice	Suşi pirinci
+fd0005	rice ball	Pirinç topu (onigiri)
+fd0006	rice bowl with topping	Malzemeli pilav kâsesi
+fd0007	curry rice	Köri soslu pilav
+fd0008	bibimbap	Bibimbap
+fd0009	claypot rice	Toprak kapta pilav
+fd0010	Hainanese chicken rice	Hainan usulü tavuklu pilav
+fd0011	coconut rice (nasi lemak)	Hindistan cevizli pilav (nasi lemak)
+fd0012	biryani	Biryani
+fd0013	pilaf	Pilav
+fd0014	paella	Paella
+fd0015	risotto	Risotto
+fd0016	sticky rice	Yapışkan pirinç pilavı
+fd0017	eight-treasure rice	Sekiz hazineli pirinç tatlısı
+fd0018	zongzi	Zongzi (yaprakta pirinç)
+fd0019	black rice	Siyah pirinç pilavı
+fd0020	mixed-grain rice	Karışık tahıllı pilav
+fd0021	turmeric rice	Zerdeçallı pilav
+fd0022	saffron rice	Safranlı pilav
+fd0023	rice and beans	Fasulyeli pilav
+fd0024	tomato rice (jollof)	Domatesli pilav (jollof)
+fd0025	rice with tea (ochazuke)	Çaylı pilav (ochazuke)
+fd0026	day-old rice	Bir gün beklemiş pilav
+fd0027	sliced rice cake	Dilim pirinç keki
+fd0028	stuffed vine leaves	Yaprak sarma
+fd0029	rice in a leaf parcel	Yaprağa sarılı pilav
+fd0030	wheat noodles	Buğday eriştesi
+fd0031	ramen	Ramen
+fd0032	hand-pulled beef noodles	El çekmesi dana etli erişte
+fd0033	beef noodle soup	Dana etli erişte çorbası
+fd0034	knife-cut noodles	Bıçak kesmesi erişte
+fd0035	noodles with soybean paste	Soya ezmeli erişte
+fd0036	dandan noodles	Dan dan eriştesi
+fd0037	hot dry noodles	Vuhan usulü susamlı erişte
+fd0038	Korean cold noodles	Kore usulü soğuk erişte
+fd0039	fried noodles	Kızarmış erişte
+fd0040	instant noodles	Hazır erişte
+fd0041	rice noodles	Pirinç eriştesi
+fd0042	rice vermicelli	İnce pirinç eriştesi
+fd0043	flat rice noodles	Yassı pirinç eriştesi
+fd0044	pho	Pho çorbası
+fd0045	pad thai	Pad thai
+fd0046	laksa	Laksa
+fd0047	glass noodles	Cam erişte
+fd0048	somen noodles	Somen eriştesi
+fd0049	cold soba	Soğuk soba
+fd0050	hot and sour noodles	Acılı ekşili erişte
+fd0051	river snail noodles	Nehir salyangozlu erişte
+fd0052	spaghetti	Spagetti
+fd0053	macaroni	Dirsek makarna
+fd0054	lasagne	Lazanya
+fd0055	pasta with tomato sauce	Domates soslu makarna
+fd0056	spaghetti bolognese	Bolonez soslu spagetti
+fd0057	carbonara	Carbonara
+fd0058	pasta with pesto	Pesto soslu makarna
+fd0059	garlic and oil pasta	Sarımsaklı zeytinyağlı makarna
+fd0060	macaroni cheese	Peynirli makarna
+fd0061	tortellini	Tortellini
+fd0062	ravioli	Ravioli
+fd0063	gnocchi	Gnocchi
+fd0064	couscous	Kuskus
+fd0065	egg noodles	Yumurtalı erişte
+fd0066	spätzle	Spätzle (Alman eriştesi)
+fd0067	dumplings	Çin mantısı
+fd0069	steamed dumplings	Buharda Çin mantısı
+fd0070	wonton	Wonton
+fd0071	pan-fried pork buns	Tavada domuz etli çörek
+fd0072	steamed stuffed buns	Buharda içli çörek (baozi)
+fd0073	barbecue pork buns	Barbekü domuz etli çörek
+fd0074	red bean buns	Fasulye ezmeli çörek
+fd0075	steamed twisted rolls	Buharda burma ekmek
+fd0076	shumai	Shumai
+fd0077	prawn dumplings	Karidesli mantı
+fd0078	rice noodle rolls	Buharda pirinç yufkası rulosu
+fd0079	pelmeni	Pelmeni
+fd0080	pierogi	Pierogi
+fd0081	khinkali	Hinkal
+fd0082	manti	Mantı
+fd0083	momo	Momo (Nepal mantısı)
+fd0084	samosa	Samosa
+fd0085	empanada	Empanada
+fd0086	tamales	Tamale
+fd0087	spring rolls	Çin böreği
+fd0088	fresh summer rolls	Pirinç yufkasında taze rulo
+fd0089	piroshki	Piroşki
+fd0090	white bread	Beyaz ekmek
+fd0092	sourdough bread	Ekşi mayalı ekmek
+fd0093	brioche	Brioche
+fd0094	ciabatta	Ciabatta
+fd0095	focaccia	Focaccia
+fd0096	pita	Pita ekmeği
+fd0097	naan	Naan
+fd0098	chapati	Çapati
+fd0099	roti canai	Roti canai
+fd0100	dosa	Dosa
+fd0101	tacos	Taco
+fd0102	burrito	Burrito
+fd0103	quesadilla	Quesadilla
+fd0104	jianbing	Çin krepi (jianbing)
+fd0105	flaky scallion pancake	Katmerli yeşil soğanlı gözleme
+fd0106	roujiamo	Çin usulü etli ekmek
+fd0107	sandwich	Sandviç
+fd0108	ham sandwich	Jambonlu sandviç
+fd0109	grilled cheese sandwich	Kaşarlı tost
+fd0110	baguette sandwich	Baget sandviç
+fd0111	banh mi	Banh mi (Vietnam sandviçi)
+fd0112	club sandwich	Kulüp sandviç
+fd0113	avocado toast	Avokado tost
+fd0114	garlic bread	Sarımsaklı ekmek
+fd0115	cornbread	Mısır ekmeği
+fd0116	rusks	Peksimet
+fd0117	breadcrumbs	Galeta unu
+fd0118	croutons	Kruton
+fd0119	leavened flatbread	Bazlama
+fd0120	savoury egg crepe	Yumurtalı krep
+fd0121	crepes	Krep
+fd0122	French toast	Yumurtalı ekmek
+fd0123	tea sandwiches	Çay sandviçi
+fd0124	calzone	Calzone
+fd0125	pide	Pide
+fd0126	simit	Simit
+fd0127	plain rice porridge	Sade pirinç lapası
+fd0128	century egg and pork congee	Yüzyıl yumurtalı ve domuz etli lapa
+fd0129	millet porridge	Darı lapası
+fd0130	eight-treasure porridge	Sekiz hazineli lapa
+fd0131	mung bean porridge	Maş fasulyeli lapa
+fd0132	maize porridge	Mısır lapası
+fd0133	polenta	Polenta
+fd0134	semolina porridge	İrmik lapası
+fd0135	buckwheat kasha	Karabuğday lapası
+fd0136	ground rice gruel	Pirinç unu bulamacı
+fd0137	oatmeal with milk	Sütlü yulaf lapası
+fd0138	overnight oats	Gece bekletilmiş yulaf
+fd0139	muesli	Müsli
+fd0140	granola	Granola
+fd0141	breakfast cereal	Kahvaltılık gevrek
+fd0142	tsampa	Tsampa (kavrulmuş arpa unu)
+fd0143	clear broth	Süzme et suyu
+fd0144	tomato and egg soup	Domatesli yumurta çorbası
+fd0145	seaweed egg soup	Yosunlu yumurta çorbası
+fd0146	hot and sour soup	Acılı ekşili çorba
+fd0147	miso soup	Miso çorbası
+fd0148	sweetcorn soup	Mısır çorbası
+fd0149	pumpkin soup	Balkabağı çorbası
+fd0150	cream of mushroom soup	Kremalı mantar çorbası
+fd0151	tomato soup	Domates çorbası
+fd0152	potato soup	Patates çorbası
+fd0153	gazpacho	Gazpacho
+fd0154	borscht	Borş çorbası
+fd0155	clam chowder	Kremalı kum midyesi çorbası
+fd0156	bisque	Bisk çorbası
+fd0157	bouillabaisse	Marsilya usulü balık çorbası
+fd0158	tom yum	Tom yum çorbası
+fd0159	coconut chicken soup	Hindistan cevizli tavuk çorbası
+fd0160	minestrone	Minestrone
+fd0161	lentil soup	Mercimek çorbası
+fd0162	bean soup	Fasulye çorbası
+fd0163	pork rib soup	Domuz kaburgası çorbası
+fd0164	oxtail soup	Öküz kuyruğu çorbası
+fd0165	ginseng chicken soup	Ginsengli tavuk çorbası
+fd0166	tripe soup	İşkembe çorbası
+fd0167	mutton soup	Koyun eti çorbası
+fd0168	fish head soup	Balık başı çorbası
+fd0169	harira	Harira çorbası
+fd0170	yoghurt soup	Yayla çorbası
+fd0171	soup with dough pieces	Hamur parçalı çorba
+fd0172	French onion soup with cheese	Fransız usulü peynirli soğan çorbası
+fd0173	beef stew	Dana yahni
+fd0174	beef bourguignon	Burgonya usulü dana yahni
+fd0175	goulash	Gulaş
+fd0176	braised beef brisket	Soya soslu dana döş
+fd0177	beef and potato stew	Etli patates yemeği
+fd0178	chicken and mushroom stew	Mantarlı tavuk yahni
+fd0179	coq au vin	Kırmızı şaraplı tavuk
+fd0180	tagine	Tajin
+fd0181	tofu in clay pot	Güveçte tofu
+fd0182	doenjang jjigae	Kore usulü soya ezmeli güveç
+fd0183	kimchi stew	Kimchi güveci
+fd0184	army stew	Kore ordu güveci
+fd0185	soft tofu stew	Yumuşak tofu güveci
+fd0186	sukiyaki	Sukiyaki
+fd0187	oden	Oden
+fd0188	cassoulet	Cassoulet (etli fasulye güveci)
+fd0189	feijoada	Feijoada (etli siyah fasulye)
+fd0190	chilli con carne	Kıymalı acılı fasulye (chili)
+fd0191	Irish stew	İrlanda yahnisi
+fd0192	ratatouille	Ratatouille
+fd0193	mixed vegetable stew	Türlü
+fd0194	pork belly with preserved greens	Kuru hardal otlu domuz göbeği
+fd0195	steamed pork with rice flour	Pirinç unlu buharda domuz eti
+fd0196	braised pork meatballs	Soslu iri domuz köftesi
+fd0197	stewed beans	Kuru fasulye yemeği
+fd0198	chickpea stew	Nohut yemeği
+fd0199	cassava leaf stew	Manyok yaprağı yahnisi
+fd0200	groundnut stew	Yer fıstıklı yahni
+fd0201	casserole	Güveç
+fd0202	clear-broth hotpot	Sade sulu hot pot
+fd0203	mala hotpot	Mala hot pot
+fd0204	malatang	Malatang
+fd0205	lamb hotpot	Kuzu etli hot pot
+fd0206	shabu-shabu	Shabu-shabu
+fd0207	maocai	Maocai (acılı haşlama kâsesi)
+fd0208	Japanese curry	Japon körisi
+fd0209	butter chicken	Hint usulü tereyağlı tavuk
+fd0210	chicken tikka masala	Tavuk tikka masala
+fd0211	green curry with chicken	Tavuklu yeşil köri
+fd0212	red curry with beef	Dana etli kırmızı köri
+fd0213	massaman curry	Massaman körisi
+fd0214	rendang	Rendang
+fd0215	dal	Dal (Hint mercimek yemeği)
+fd0216	palak paneer	Ispanaklı paneer körisi
+fd0217	chana masala	Nohutlu köri
+fd0218	fish curry	Balıklı köri
+fd0219	aloo gobi	Patatesli karnabaharlı köri
+fd0220	sweet and sour ribs	Tatlı ekşi kaburga
+fd0221	sweet and sour pork	Tatlı ekşi domuz eti
+fd0222	twice-cooked pork	İki kez pişmiş domuz eti
+fd0223	shredded pork in garlic sauce	Sarımsak soslu domuz eti şeritleri
+fd0224	kung pao chicken	Kung pao tavuk
+fd0225	chicken with dried chillies	Kuru acı biberli tavuk
+fd0226	three-cup chicken	Üç fincan tavuk
+fd0227	poached chicken	Haşlama tavuk
+fd0228	salt-baked chicken	Tuzda tavuk
+fd0229	chicken in chilli oil	Acı biber yağlı tavuk
+fd0230	char siu	Char siu (barbekü domuz eti)
+fd0231	Peking duck	Pekin ördeği
+fd0232	Dongpo pork	Dongpo usulü domuz göbeği
+fd0233	pork with green peppers	Yeşil biberli domuz eti
+fd0234	cumin lamb	Kimyonlu kuzu eti
+fd0235	beef in chilli broth	Acılı suda dana eti
+fd0236	sizzling beef	Kızgın sacda dana eti
+fd0237	tonkatsu	Tonkatsu (Japon domuz şnitzeli)
+fd0238	schnitzel	Şnitzel
+fd0239	meatballs	Köfte
+fd0240	meat loaf	Rulo köfte
+fd0241	hamburg steak	Hamburg köftesi
+fd0242	teriyaki chicken	Teriyaki soslu tavuk
+fd0243	fried chicken pieces	Kızarmış tavuk parçaları
+fd0244	karaage	Karaage (Japon kızarmış tavuğu)
+fd0245	Korean barbecue	Kore usulü mangal
+fd0246	grilled ribs	Izgara kaburga
+fd0247	lamb chops	Kuzu pirzola
+fd0248	pork chop	Domuz pirzola
+fd0249	roast leg of lamb	Fırında kuzu but
+fd0250	roast suckling pig	Fırında süt domuzu
+fd0251	roast pork knuckle	Fırında domuz incik
+fd0252	doner kebab	Döner kebap
+fd0253	shawarma	Şavurma
+fd0254	chicken skewers	Tavuk şiş
+fd0255	satay	Satay
+fd0256	tandoori chicken	Tandoori tavuk
+fd0257	lemon chicken	Limonlu tavuk
+fd0258	pig's trotters	Domuz paçası
+fd0259	chicken feet	Tavuk ayağı
+fd0260	beef tongue	Dana dili
+fd0261	tripe	İşkembe
+fd0262	pig's ears	Domuz kulağı
+fd0263	chicken breast	Tavuk göğsü
+fd0264	chicken thigh	Tavuk but
+fd0265	chicken wings	Tavuk kanat
+fd0266	turkey	Hindi eti
+fd0267	goose	Kaz eti
+fd0268	rabbit	Tavşan eti
+fd0269	veal	Süt danası eti
+fd0270	marbled beef	Mermer desenli dana eti
+fd0271	beef shank	Dana incik
+fd0272	beef tendon	Dana tendonu
+fd0273	duck breast	Ördek göğsü
+fd0274	beef carpaccio	Dana carpaccio
+fd0275	steak tartare	Çiğ dana tartar
+fd0276	blood sausage	Kan sosisi
+fd0277	liver pâté	Ciğer ezmesi
+fd0278	luncheon meat	Konserve jambon
+fd0279	prosciutto	Prosciutto
+fd0280	mortadella	Mortadella
+fd0281	chorizo	Chorizo
+fd0282	frankfurter	Frankfurter sosis
+fd0283	Sunday roast	Pazar rostosu
+fd0284	camel meat	Deve eti
+fd0285	steamed fish	Buharda balık
+fd0286	braised fish in soy sauce	Soya sosunda pişmiş balık
+fd0287	fish with pickled mustard greens	Hardal turşulu balık
+fd0288	fish in chilli oil	Acı biber yağında balık
+fd0289	grilled eel	Izgara yılan balığı
+fd0290	sashimi	Saşimi
+fd0291	tempura	Tempura
+fd0292	fish and chips	İngiliz usulü balık ve patates
+fd0293	ceviche	Ceviche
+fd0294	pan-fried salmon	Tavada somon
+fd0295	cod	Morina
+fd0296	salt cod	Tuzlu morina
+fd0297	sea bream	Çipura
+fd0298	sea bass	Levrek
+fd0299	sole	Dil balığı
+fd0300	carp	Sazan
+fd0301	catfish	Yayın balığı
+fd0302	trout	Alabalık
+fd0303	herring	Ringa balığı
+fd0304	tinned tuna	Konserve ton balığı
+fd0305	fried prawns	Kızarmış karides
+fd0306	garlic prawns	Sarımsaklı karides
+fd0307	crayfish	Kerevit
+fd0308	shelled prawns	Ayıklanmış karides
+fd0309	crab meat	Yengeç eti
+fd0310	fried squid rings	Kalamar tava
+fd0311	cuttlefish	Mürekkep balığı
+fd0312	jellyfish	Denizanası
+fd0313	abalone	Deniz kulağı
+fd0314	river snails	Nehir salyangozu
+fd0315	fish cake	Balık keki
+fd0316	crab sticks	Yengeç çubuğu (surimi)
+fd0317	fish tofu	Balık tofusu
+fd0318	salmon roe	Somon havyarı
+fd0319	mussels in cream	Kremalı midye
+fd0320	clams with garlic	Sarımsaklı kum midyesi
+fd0321	fish fillet	Balık filetosu
+fd0322	fish fingers	Çıtır balık çubukları
+fd0323	fish maw	Balık yüzme kesesi
+fd0324	prawn crackers	Karides cipsi
+fd0325	fish floss	Didiklenmiş kuru balık
+fd0326	fish skin	Balık derisi
+fd0327	soft-boiled egg	Rafadan yumurta
+fd0329	scrambled eggs	Çırpılmış yumurta
+fd0330	omelette	Omlet
+fd0331	steamed egg custard	Buharda yumurta muhallebisi
+fd0332	poached egg	Poşe yumurta
+fd0333	tomatoes and scrambled eggs	Domatesli yumurta (menemen)
+fd0334	shakshuka	Shakshuka (domates sosunda yumurta)
+fd0335	rolled omelette	Japon rulo omleti
+fd0336	eggs Benedict	Yumurta Benedict
+fd0337	soy-braised egg	Soya sosunda yumurta
+fd0338	egg white	Yumurta akı
+fd0339	quail eggs	Bıldırcın yumurtası
+fd0340	tortilla española	İspanyol patatesli omleti
+fd0341	mapo tofu	Mapo tofu
+fd0342	home-style fried tofu	Ev usulü kızarmış tofu
+fd0343	silken tofu	İpeksi tofu
+fd0344	firm tofu	Sert tofu
+fd0345	fried tofu	Kızarmış tofu
+fd0346	frozen tofu	Dondurulmuş tofu
+fd0347	pressed tofu	Preslenmiş tofu
+fd0348	dried tofu skin	Kurutulmuş tofu derisi
+fd0349	tofu pudding	Tofu pudingi
+fd0350	vegetarian chicken	Vejetaryen tavuk
+fd0351	braised wheat gluten	Soslu buğday gluteni
+fd0352	plant-based meat	Bitkisel et
+fd0353	greens with garlic	Sarımsaklı yeşillik
+fd0354	dry-fried green beans	Kuru kavrulmuş taze fasulye
+fd0355	fried potato, aubergine and pepper	Patates, patlıcan ve biber kızartması
+fd0356	aubergine in garlic sauce	Sarımsak soslu patlıcan
+fd0357	shredded potato with vinegar	Sirkeli patates şeritleri
+fd0358	hand-torn cabbage	Elle koparılmış lahana sote
+fd0359	smashed cucumber salad	Ezme salatalık salatası
+fd0360	wood ear salad	Kara kulak mantarı salatası
+fd0361	seaweed salad	Deniz yosunu salatası
+fd0362	Caesar salad	Sezar salata
+fd0363	Greek salad	Yunan salatası
+fd0364	potato salad	Patates salatası
+fd0365	salade niçoise	Nis usulü salata
+fd0366	tabbouleh	Tabule
+fd0367	coleslaw	Mayonezli lahana salatası
+fd0368	caprese salad	Caprese salata
+fd0369	green papaya salad	Yeşil papaya salatası
+fd0370	fruit salad	Meyve salatası
+fd0371	roast potatoes	Fırında kızarmış patates
+fd0372	hash browns	Rendelenmiş patates kızartması
+fd0373	croquettes	Kroket
+fd0374	gratin	Graten
+fd0375	baba ghanoush	Babagannuş
+fd0376	stuffed peppers	Biber dolması
+fd0377	vegetable fritters	Mücver
+fd0378	stuffed courgettes	Kabak dolması
+fd0379	blanched greens	Haşlanmış yeşillik
+fd0380	braised bamboo shoots	Soya soslu bambu filizi
+fd0381	stir-fried bean sprouts	Fasulye filizi sote
+fd0382	boiled broccoli	Haşlanmış brokoli
+fd0383	grilled asparagus	Izgara kuşkonmaz
+fd0384	blanched choy sum	Haşlanmış choy sum
+fd0385	banchan side dishes	Kore mezeleri (banchan)
+fd0386	spinach with sesame	Susamlı ıspanak
+fd0387	stewed cabbage	Lahana yemeği
+fd0388	braised sauerkraut	Pişmiş lahana turşusu
+fd0389	takoyaki	Takoyaki (ahtapot topları)
+fd0390	okonomiyaki	Okonomiyaki
+fd0391	taiyaki	Taiyaki (balık biçimli çörek)
+fd0392	tteokbokki	Tteokbokki (acılı pirinç keki)
+fd0393	gimbap	Gimbap
+fd0394	egg waffle	Kabarcıklı waffle
+fd0395	fried stinky tofu	Kızarmış kokulu tofu
+fd0396	cold skin noodles	Liangpi (soğuk Çin eriştesi)
+fd0397	mutton soup with bread	Ekmekli koyun eti çorbası
+fd0398	meat skewers	Şiş kebap
+fd0399	corn on the cob	Koçanda mısır
+fd0400	sugar painting	Şekerden çizilmiş figür
+fd0401	fried rice cake	Kızarmış pirinç keki
+fd0402	rolling donkey rice cake	Soya unlu pirinç rulosu
+fd0403	falafel	Falafel
+fd0404	hummus	Humus
+fd0405	fried cheese	Kızarmış peynir
+fd0406	churros	Churros
+fd0407	arancini	Arancini (kızarmış pirinç topu)
+fd0408	cheese bread (pão de queijo)	Brezilya peynirli ekmeği
+fd0409	fried banana	Kızarmış muz
+fd0410	cassava chips	Manyok cipsi
+fd0411	pani puri	Pani puri
+fd0412	onion bhaji	Hint usulü soğan mücveri
+fd0413	spicy snails	Acılı salyangoz
+fd0414	nachos	Peynirli nachos
+fd0415	currywurst	Köri soslu Alman sosisi
+fd0416	Scotch egg	İskoç yumurtası
+fd0417	roast chestnuts on the street	Sokakta kestane kebap
+fd0418	beef burger	Dana burger
+fd0419	cheeseburger	Çizburger
+fd0420	hot dog	Sosisli sandviç
+fd0421	chicken nuggets	Tavuk nugget
+fd0422	onion rings	Soğan halkası
+fd0423	fries with cheese	Peynirli patates kızartması
+fd0424	pepperoni pizza	Pepperoni pizza
+fd0425	margherita pizza	Margarita pizza
+fd0426	fried chicken burger	Tavuk burger
+fd0427	corn dog	Mısır hamurlu sosis çubuğu
+fd0428	frozen pizza	Dondurulmuş pizza
+fd0429	bento lunch box	Bento kutusu
+fd0430	airline meal	Uçak yemeği
+fd0431	canteen food	Yemekhane yemeği
+fd0432	salted crisps	Sade tuzlu cips
+fd0433	barbecue crisps	Barbekü aromalı cips
+fd0434	corn chips	Mısır cipsi
+fd0435	prawn sticks	Karidesli çubuk cips
+fd0436	puffed snacks	Şişirilmiş çerez
+fd0437	rice crackers	Pirinç krakeri
+fd0438	puffed rice squares	Patlamış pirinç barı
+fd0439	seaweed snack	Nori cipsi
+fd0440	spicy gluten strips	Acılı gluten şeritleri
+fd0441	salted crackers	Tuzlu kraker
+fd0442	cheese crackers	Peynirli kraker
+fd0443	mixed nuts	Karışık kuruyemiş
+fd0444	salted cashews	Tuzlu kaju
+fd0445	energy bar	Enerji barı
+fd0446	protein bar	Protein barı
+fd0447	crispy rice snack	Çıtır pirinç çerezi
+fd0448	salted popcorn	Tuzlu patlamış mısır
+fd0449	sweet popcorn	Şekerli patlamış mısır
+fd0450	pork crackling	Çıtır domuz derisi
+fd0451	shredded dried squid	Tel tel kuru kalamar
+fd0452	vegetable crisps	Sebze cipsi
+fd0453	sandwich biscuits	Kremalı bisküvi
+fd0454	chocolate biscuits	Çikolatalı bisküvi
+fd0455	digestive biscuits	Tam buğday bisküvisi
+fd0456	oat biscuits	Yulaflı bisküvi
+fd0457	chocolate wafer bar	Çikolatalı gofret
+fd0458	salted plum sweets	Tuzlu erikli şeker
+fd0459	chocolate cake	Çikolatalı pasta
+fd0460	chiffon cake	Şifon kek
+fd0461	pound cake	Baton kek
+fd0462	carrot cake	Havuçlu kek
+fd0463	red velvet cake	Kırmızı kadife pasta
+fd0464	tiramisu	Tiramisu
+fd0465	Black Forest cake	Kara Orman pastası
+fd0466	strawberry shortcake	Çilekli pasta
+fd0467	cupcakes	Kapkek
+fd0468	mille-feuille	Kremalı milföy
+fd0469	éclairs	Ekler
+fd0470	fruit tart	Meyveli tart
+fd0471	lemon tart	Limonlu tart
+fd0472	pain au chocolat	Çikolatalı kruvasan
+fd0473	Danish pastry	Danimarka çöreği
+fd0474	apple strudel	Elmalı strudel
+fd0475	madeleines	Madlen
+fd0476	financiers	Financier (küçük bademli kek)
+fd0477	waffles with cream	Kremalı waffle
+fd0478	soufflé pancakes	Sufle pankek
+fd0479	dorayaki	Dorayaki
+fd0480	mung bean cake	Maş fasulyesi kurabiyesi
+fd0481	pineapple cake	Ananas dolgulu kurabiye
+fd0482	sweetheart cake	Kış kavunlu Çin çöreği
+fd0483	egg yolk pastry	Yumurta sarılı çörek
+fd0484	steamed sponge cake	Buharda sünger kek
+fd0485	sweet rice cake	Tatlı pirinç keki
+fd0486	baklava	Baklava
+fd0487	kunafa	Künefe
+fd0488	halva	Helva
+fd0489	rum baba	Rom baba
+fd0490	panettone	Panettone
+fd0491	stollen	Stollen (Alman Noel keki)
+fd0492	banana cake	Muzlu kek
+fd0493	cheese tart	Peynirli tart
+fd0494	cream bun	Kremalı çörek
+fd0495	pineapple bun	Hong Kong ananas çöreği
+fd0496	red bean bread	Kırmızı fasulyeli ekmek
+fd0497	lemon meringue pie	Bezeli limonlu turta
+fd0498	pumpkin pie	Balkabaklı turta
+fd0499	pecan pie	Pekan cevizli turta
+fd0500	rice pudding	Sütlaç
+fd0501	crème caramel	Krem karamel
+fd0502	panna cotta	Panna cotta
+fd0503	chocolate mousse	Çikolatalı mus
+fd0504	chocolate pudding	Çikolatalı puding
+fd0505	bread pudding	Ekmek pudingi
+fd0506	eggnog	Yumurtalı sütlü içki (eggnog)
+fd0507	sorbet	Sorbe
+fd0508	gelato	İtalyan dondurması
+fd0509	chocolate ice cream	Çikolatalı dondurma
+fd0510	strawberry ice cream	Çilekli dondurma
+fd0511	matcha ice cream	Matchalı dondurma
+fd0512	ice lolly	Meyveli çubuk buz
+fd0513	ice cream bar	Çubuk dondurma
+fd0514	slush	Yarı donmuş meyveli içecek
+fd0515	shaved ice with red beans	Kırmızı fasulyeli rendelenmiş buz
+fd0516	milk shaved ice	Sütlü rendelenmiş buz
+fd0517	sundae	Kup dondurma
+fd0518	frozen yoghurt	Donmuş yoğurt
+fd0519	almond jelly	Badem jölesi
+fd0520	coconut jelly	Hindistan cevizi jölesi
+fd0521	mango pomelo sago	Mangolu pomelolu sago
+fd0522	mango sticky rice	Mangolu yapışkan pirinç
+fd0523	glutinous rice balls in syrup	Şerbetli pirinç topları
+fd0524	taro balls	Taro topları
+fd0525	red bean soup	Tatlı kırmızı fasulye çorbası
+fd0526	snow fungus soup	Tatlı kar mantarı çorbası
+fd0527	sweet tofu pudding	Şuruplu tofu pudingi
+fd0528	starch jelly	Nişasta jölesi
+fd0529	yokan	Yokan (fasulye ezmesi jölesi)
+fd0530	gulab jamun	Gulab jamun
+fd0531	rasgulla	Rasgulla
+fd0532	fruit in syrup	Şuruplu meyve
+fd0533	white chocolate	Beyaz çikolata
+fd0534	chocolate truffles	Trüf çikolata
+fd0535	filled chocolates	Dolgulu çikolata
+fd0536	chocolate spread	Sürülebilir çikolata
+fd0537	chewing gum	Sakız
+fd0538	bubble gum	Balonlu sakız
+fd0539	fruit drops	Meyveli sert şeker
+fd0540	gummy bears	Ayıcık jelibon
+fd0542	milk sweets	Sütlü şekerleme
+fd0543	salted caramel	Tuzlu karamel
+fd0544	sesame brittle	Susam krokanı
+fd0545	Turkish delight	Lokum
+fd0546	fudge	Fudge (yumuşak sütlü şekerleme)
+fd0547	sugared almonds	Badem şekeri
+fd0548	throat lozenges	Boğaz pastili
+fd0549	sour gummies	Ekşi jelibon
+fd0550	lollipop	Lolipop
+fd0551	jelly sweets	Jöle şekerleme
+fd0552	drinking water	İçme suyu
+fd0553	tap water	Musluk suyu
+fd0554	bottled water	Şişe suyu
+fd0555	soda water	Soda
+fd0556	fizzy drink	Gazoz
+fd0557	cola	Kola
+fd0558	diet cola	Şekersiz kola
+fd0559	ginger ale	Zencefilli gazoz
+fd0560	energy drink	Enerji içeceği
+fd0561	sports drink	Sporcu içeceği
+fd0562	lemonade	Limonata
+fd0563	fruit juice	Meyve suyu
+fd0564	tomato juice	Domates suyu
+fd0565	carrot juice	Havuç suyu
+fd0566	green juice	Yeşil detoks suyu
+fd0567	smoothie	Smoothie
+fd0568	almond drink	Bademli içecek
+fd0569	sweetcorn drink	Mısırlı içecek
+fd0570	coconut milk drink	Hindistan cevizi sütlü içecek
+fd0571	yoghurt drink	İçilebilir yoğurt
+fd0572	fermented milk drink	Fermente süt içeceği
+fd0573	lassi	Lassi
+fd0574	ayran	Ayran
+fd0575	malted milk drink	Maltlı süt
+fd0576	chocolate milk	Çikolatalı süt
+fd0577	strawberry milk	Çilekli süt
+fd0578	protein shake	Protein içeceği
+fd0579	iced herbal drink	Soğuk bitki çayı
+fd0580	tamarind drink	Demirhindi şerbeti
+fd0581	hibiscus tea	Hibiskus çayı
+fd0583	sweet fermented rice soup	Tatlı fermente pirinç çorbası
+fd0584	strong tea	Demli çay
+fd0585	weak tea	Açık çay
+fd0586	iced tea	Soğuk çay
+fd0587	sencha	Sencha
+fd0588	gyokuro	Gyokuro
+fd0589	Longjing tea	Longjing çayı
+fd0590	Biluochun tea	Biluochun çayı
+fd0592	Darjeeling tea	Darjeeling çayı
+fd0593	Assam tea	Assam çayı
+fd0594	Ceylon tea	Seylan çayı
+fd0595	green tea with milk	Sütlü yeşil çay
+fd0596	bubble tea	Boba çayı
+fd0597	Thai iced tea	Tayland usulü buzlu çay
+fd0598	masala chai	Masala çayı
+fd0599	English tea with milk	İngiliz usulü sütlü çay
+fd0600	iced lemon tea	Limonlu soğuk çay
+fd0601	fruit tea	Meyve çayı
+fd0602	matcha latte	Matcha latte
+fd0603	Moroccan mint tea	Fas usulü nane çayı
+fd0604	honey citron tea	Ballı yuzu çayı
+fd0605	rooibos	Rooibos çayı
+fd0607	black coffee	Sütsüz kahve
+fd0608	filter coffee	Filtre kahve
+fd0609	americano	Americano
+fd0610	cappuccino	Cappuccino
+fd0611	mocha	Mocha
+fd0612	flat white	Flat white
+fd0613	iced coffee	Buzlu kahve
+fd0614	Turkish coffee	Türk kahvesi
+fd0615	Vietnamese iced coffee	Vietnam usulü buzlu kahve
+fd0616	affogato	Affogato
+fd0617	three-in-one coffee	Üçü bir arada kahve
+fd0618	decaf coffee	Kafeinsiz kahve
+fd0619	rosé wine	Pembe şarap
+fd0620	dry white wine	Sek beyaz şarap
+fd0621	sweet wine	Tatlı şarap
+fd0622	prosecco	Prosecco
+fd0623	fortified wine	Alkolü güçlendirilmiş şarap
+fd0624	mulled wine	Sıcak şarap
+fd0625	sangria	Sangria
+fd0626	cocktail	Kokteyl
+fd0627	gin and tonic	Cin tonik
+fd0628	margarita	Margarita
+fd0629	Bloody Mary	Bloody Mary
+fd0630	bitter aperitif	Acı aperitif
+fd0631	pilsner	Pilsner
+fd0632	dark beer	Siyah bira
+fd0633	draught beer	Fıçı bira
+fd0634	alcohol-free beer	Alkolsüz bira
+fd0635	fruit beer	Meyveli bira
+fd0636	hard seltzer	Alkollü meyveli soda
+fd0637	highland barley spirit	Tibet arpa içkisi
+fd0638	raki and ouzo	Rakı ve uzo
+fd0639	cachaça	Cachaça
+fd0640	pisco	Pisco
+fd0641	grappa	Grappa
+fd0642	absinthe	Absent
+fd0643	Irish cream liqueur	İrlanda krema likörü
+fd0644	sparkling cider	Köpüklü elma şarabı
+fd0645	ketchup	Ketçap
+fd0646	tomato and basil sauce	Fesleğenli domates sosu
+fd0647	meat sauce	Kıymalı sos
+fd0649	hollandaise	Hollandez sos
+fd0650	aioli	Aioli (sarımsaklı mayonez)
+fd0651	tartare sauce	Tartar sos
+fd0652	Thousand Island dressing	Bin ada sosu
+fd0653	Caesar dressing	Sezar sosu
+fd0654	vinaigrette	Vinegret sos
+fd0655	barbecue sauce	Barbekü sosu
+fd0656	teriyaki sauce	Teriyaki sosu
+fd0657	Worcestershire sauce	Worcestershire sosu
+fd0658	hot pepper vinegar sauce	Sirkeli acı biber sosu
+fd0659	sriracha	Sriracha sosu
+fd0660	sweet chilli sauce	Tatlı acı biber sosu
+fd0661	gochujang	Gochujang (Kore biber salçası)
+fd0662	doenjang	Doenjang (Kore soya ezmesi)
+fd0663	chilli crisp	Çıtır taneli acı biber yağı
+fd0664	sambal	Sambal
+fd0665	guacamole	Guacamole
+fd0666	salsa	Salsa sosu
+fd0667	chutney	Çatni
+fd0668	mint sauce	Nane sosu
+fd0669	tzatziki	Yunan cacığı
+fd0670	sesame dressing	Susamlı salata sosu
+fd0671	peanut sauce	Yer fıstığı sosu
+fd0672	hoisin sauce	Hoisin sosu
+fd0673	shacha sauce	Shacha sosu
+fd0674	XO sauce	XO sosu
+fd0675	ponzu	Ponzu sosu
+fd0676	mentaiko mayonnaise	Mentaikolu mayonez
+fd0677	cheese sauce	Peynir sosu
+fd0678	cranberry sauce	Turna yemişi sosu
+fd0679	dulce de leche	Süt reçeli
+fd0680	bread and jam	Reçelli ekmek
+fd0681	hazelnut chocolate spread	Kakaolu fındık kreması
+fd0682	yeast extract spread	Sürülebilir maya özütü
+fd0683	tapenade	Zeytin ezmesi
+fd0684	cream cheese dip	Krem peynirli dip sos
+fd0685	granulated sugar	Toz şeker
+fd0686	icing sugar	Pudra şekeri
+fd0687	table salt	Sofra tuzu
+fd0688	coarse sea salt	İri deniz tuzu
+fd0689	monosodium glutamate	Çin tuzu
+fd0690	stock cube	Bulyon tableti
+fd0691	curry roux block	Küp köri harcı
+fd0692	scallion oil	Yeşil soğan yağı
+fd0693	ginger juice	Zencefil suyu
+fd0694	cooking wine	Yemeklik şarap
+fd0695	mirin	Mirin
+fd0696	lemon zest	Limon kabuğu rendesi
+fd0697	vanilla extract	Vanilya özütü
+fd0698	baking powder	Kabartma tozu
+fd0699	starch	Nişasta
+fd0700	dried yeast	Kuru maya
+fd0701	gelatine	Jelatin
+fd0702	artificial sweetener	Yapay tatlandırıcı
+fd0703	shichimi	Shichimi (Japon yedi baharatı)
+fd0704	spiced salt	Baharatlı tuz
+fd0705	za'atar	Zahter
+fd0706	sumac	Sumak
+fd0707	cooking oil	Sıvı yağ
+fd0708	palm oil	Palm yağı
+fd0709	margarine	Margarin
+fd0710	vegetable shortening	Bitkisel katı yağ
+fd0711	chicken fat	Tavuk yağı
+fd0712	duck fat	Ördek yağı
+fd0713	pickled ginger	Zencefil turşusu
+fd0714	pickled onions	Soğan turşusu
+fd0715	salted pickled vegetables	Tuzlu sebze turşusu
+fd0716	pickled daikon (takuan)	Sarı daikon turşusu (takuan)
+fd0717	taramasalata	Tarama
+fd0718	nutritional yeast	Besin mayası
+fd0719	cassava flour	Manyok unu
+fd0720	tapioca pearls	Tapyoka incisi
+fd0721	dried strawberries	Kuru çilek
+fd0722	roxburgh rose fruit	Kestane gülü meyvesi
+fd0723	physalis	Altın çilek
+fd0724	jabuticaba	Jabuticaba (Brezilya üzümü)
+fd0725	açaí	Açaí püresi
+fd0726	maqui berry	Maqui meyvesi
+fd0727	custard apple	Çerimoya
+fd0728	atemoya	Atemoya
+fd0729	camu camu	Camu camu
+fd0730	cashew apple	Kaju elması
+fd0731	açaí berries	Açaí meyvesi
+fd0732	langsat	Langsat
+fd0733	rambai fruit	Rambai meyvesi
+fd0734	rose apple	Gül elması
+fd0735	chilled melon	Soğutulmuş kavun
+fd0736	seedless watermelon	Çekirdeksiz karpuz
+fd0737	dekopon	Dekopon mandalinası
+fd0738	blood orange juice	Kan portakalı suyu
+fd0739	orah mandarin	Orah mandalinası
+fd0740	yuzu kosho	Yuzu kosho (yuzulu biber ezmesi)
+fd0741	sudachi	Sudachi (yeşil Japon limonu)
+fd0742	bitter pomelo	Acı pomelo
+fd0743	flat peach	Yassı şeftali
+fd0744	apricot fruit leather	Kayısı pestili
+fd0745	Gala apple	Gala elma
+fd0746	Fuji apple	Fuji elma
+fd0747	crisp persimmon	Sert Trabzon hurması
+fd0748	soft persimmon	Yumuşak Trabzon hurması
+fd0749	Korla pear	Korla armudu
+fd0750	medlar	Muşmula
+fd0751	rose petal pastry	Gül yapraklı çörek
+fd0752	bee pollen	Arı poleni
+fd0753	mangetout	Sultani bezelye
+fd0754	snow peas	Kar bezelyesi
+fd0755	fresh basil leaves	Taze fesleğen yaprağı
+fd0756	wild garlic	Yabani sarımsak
+fd0757	raw red onion	Çiğ mor soğan
+fd0758	pearl onions	İnci soğan
+fd0759	chopped spring onion	Doğranmış taze soğan
+fd0760	red cabbage	Kırmızı lahana
+fd0761	baby napa cabbage	Bebek Çin lahanası
+fd0763	kohlrabi	Alabaş
+fd0764	potherb mustard	Çin hardal otu
+fd0765	broccolini	Bebek brokoli
+fd0766	romanesco	Romanesco
+fd0767	broccoli stem	Brokoli sapı
+fd0768	purple sweet potato	Mor tatlı patates
+fd0769	new potatoes	Taze patates
+fd0770	cassava	Manyok
+fd0771	water chestnut	Su kestanesi
+fd0772	arrowhead tuber	Su oku yumrusu
+fd0773	Jerusalem artichoke	Yer elması
+fd0774	jicama	Jicama
+fd0775	lily bulb	Zambak soğanı
+fd0776	konjac noodles	Konjak eriştesi
+fd0777	cherry tomatoes	Çeri domates
+fd0778	mung bean sprouts	Maş fasulyesi filizi
+fd0779	soybean sprouts	Soya filizi
+fd0780	yard-long beans	Uzun börülce
+fd0781	fuzzy melon	Tüylü kabak
+fd0782	chayote	Rodos kabağı
+fd0783	kabocha squash	Kabocha kabağı
+fd0784	butternut squash	Butternut kabağı
+fd0785	baby cucumbers	Minik salatalık
+fd0786	baby corn	Bebek mısır
+fd0787	courgette flowers	Kabak çiçeği
+fd0788	kidney beans	Meksika fasulyesi
+fd0789	black beans	Siyah fasulye
+fd0790	white beans	Beyaz fasulye
+fd0791	roasted broad beans	Kavrulmuş bakla
+fd0792	romaine-type lettuce	Uzun yapraklı marul
+fd0793	sweet potato leaves	Tatlı patates yaprağı
+fd0794	Malabar spinach	Malabar ıspanağı
+fd0795	sesame leaves (perilla)	Perilla yaprağı
+fd0796	kale crisps	Kıvırcık kara lahana cipsi
+fd0797	Swiss chard	Pazı
+fd0798	celery leaves	Kereviz yaprağı
+fd0799	stir-fried greens with chilli	Acı biberli yeşillik sote
+fd0800	iceberg lettuce	Aysberg marul
+fd0801	mixed salad leaves	Karışık salata yeşilliği
+fd0802	wild greens	Yabani otlar
+fd0803	tofu skin	Tofu derisi
+fd0804	taro stems	Taro sapı
+fd0805	water bamboo	Su bambusu
+fd0806	tinned asparagus	Konserve kuşkonmaz
+fd0807	frozen vegetables	Dondurulmuş sebze
+fd0808	pickled beans with pork	Domuz etli börülce turşusu
+fd0809	marinated olives	Marine zeytin
+fd0810	palm hearts	Palmiye göbeği
+fd0811	nopales	Kaktüs yaprağı (nopal)
+fd0812	daylily buds	Gün zambağı tomurcuğu
+fd0813	king oyster mushroom	Kral istiridye mantarı
+fd0814	shimeji mushrooms	Shimeji mantarı
+fd0815	button mushrooms	Kültür mantarı
+fd0816	maitake	Maitake mantarı
+fd0817	lion's mane mushroom	Aslan yelesi mantarı
+fd0818	tea tree mushroom	Çay ağacı mantarı
+fd0819	termite mushroom	Termit mantarı
+fd0820	nameko	Nameko mantarı
+fd0821	straw mushroom	Saman mantarı
+fd0822	pickled mushrooms	Mantar turşusu
+fd0823	walnut halves	Ceviz içi
+fd0824	roasted cashews	Kavrulmuş kaju
+fd0825	candied pecans	Şekerli pekan cevizi
+fd0826	flaked almonds	File badem
+fd0827	toasted coconut flakes	Kavrulmuş hindistan cevizi pulu
+fd0828	torreya nuts	Torreya yemişi
+fd0829	lotus seeds	Lotus tohumu
+fd0830	pistachio paste	Antep fıstığı ezmesi
+fd0831	boiled peanuts	Haşlanmış yer fıstığı
+fd0832	roasted chickpeas	Leblebi
+fd0833	red lentils	Kırmızı mercimek
+fd0834	split pea cake	Bezelye ezmesi tatlısı
+fd0835	chia seeds	Chia tohumu
+fd0836	quinoa	Kinoa
+fd0837	sesame salt	Susamlı tuz
+fd0838	grapeseed oil	Üzüm çekirdeği yağı
+fd0839	black sesame filling	Siyah susamlı iç
+fd0840	semolina	İrmik
+fd0841	millet	Darı
+fd0842	pearl barley	İnci arpa
+fd0843	bulgur	Bulgur
+fd0844	black rice grains	Siyah pirinç
+fd0845	Job's tears	Gözyaşı otu tanesi
+fd0846	puffed rice	Patlamış pirinç
+fd0848	cornmeal	Mısır unu
+fd0849	basmati rice	Basmati pirinci
+fd0850	new-crop rice	Yeni mahsul pirinç
+fd0851	date molasses	Hurma pekmezi
+fd0852	pomegranate molasses	Nar ekşisi
+fd0853	agave syrup	Agave şurubu
+fd0854	brown sugar syrup	Esmer şeker şurubu
+fd0855	wildflower honey	Çiçek balı
+fd0856	crystallised honey	Şekerlenmiş bal
+fd0857	eucalyptus honey	Okaliptüs balı
+fd0858	honey water	Ballı su
+fd0859	skimmed milk	Yağsız süt
+fd0860	UHT milk	Uzun ömürlü süt
+fd0861	camel milk	Deve sütü
+fd0862	milk foam	Süt köpüğü
+fd0863	clotted cream	İngiliz kaymağı
+fd0864	cheese foam topping	Peynirli krema köpüğü
+fd0865	feta	Feta peyniri
+fd0866	gouda	Gouda peyniri
+fd0867	emmental	Emmental peyniri
+fd0868	gruyère	Gravyer peyniri
+fd0869	ricotta	Ricotta
+fd0870	burrata	Burrata
+fd0871	mascarpone	Mascarpone
+fd0872	halloumi	Hellim
+fd0873	cottage cheese	Taneli taze peynir
+fd0874	processed cheese slices	Dilimli tost peyniri
+fd0875	paneer	Paneer (Hint peyniri)
+fd0876	Roquefort	Rokfor peyniri
+fd0877	Gorgonzola	Gorgonzola
+fd0878	manchego	Manchego peyniri
+fd0879	pecorino	Pecorino peyniri
+fd0880	string cheese	Dil peyniri
+fd0881	grated cheese powder	Toz peynir
+fd0882	cheese sticks	Peynir çubuğu
+fd0883	milk skin snack	Kurutulmuş kaymak atıştırmalığı
+fd0884	Greek yoghurt	Süzme yoğurt
+fd0885	plain yoghurt	Sade yoğurt
+fd0886	strawberry yoghurt	Çilekli yoğurt
+fd0887	skyr	Skyr (İzlanda yoğurdu)
+fd0888	labneh	Labne
+fd0889	dried curd (kurt)	Kurut
+fd0890	pickled snow vegetable	Hardal otu turşusu
+fd0891	gherkins	Kornişon turşusu
+fd0892	pickled radish	Turp turşusu
+fd0893	radish kimchi	Turp kimchisi
+fd0894	preserved lemon	Tuzlanmış limon
+fd0895	pickled herring	Sirkeli ringa balığı
+fd0896	umeboshi	Umeboshi (tuzlu Japon eriği)
+fd0897	sweet pickled garlic	Tatlı sarımsak turşusu
+fd0898	cabbage kimchi	Lahana kimchisi
+fd0899	sliced fatty beef	İnce dilim yağlı dana eti
+fd0900	rack of lamb	Kuzu kafes
+fd0901	pork loin	Domuz fileto
+fd0902	smoked sausage	Füme sosis
+fd0903	biltong	Biltong (Güney Afrika kuru eti)
+fd0904	pork blood curd	Pıhtılaşmış domuz kanı
+fd0905	bone marrow	Kemik iliği
+fd0906	lamb offal	Kuzu sakatatı
+fd0907	pig's liver	Domuz ciğeri
+fd0908	chicken liver	Tavuk ciğeri
+fd0909	kidneys	Böbrek
+fd0910	chicken hearts	Tavuk yüreği
+fd0911	chicken gizzards	Tavuk taşlığı
+fd0912	sea grapes	Deniz üzümü
+fd0913	sea lettuce	Deniz marulu
+fd0914	hijiki	Hijiki yosunu
+fd0915	roasted seaweed sheets	Kavrulmuş nori
+fd0916	Pacific saury	Pasifik zurna balığı
+fd0917	flounder	Pisi balığı
+fd0918	ribbonfish	Kılkuyruk balığı
+fd0919	yellow croaker	Sarı işkine
+fd0920	tinned anchovies	Konserve ançüez
+fd0921	tinned sardines	Konserve sardalya
+fd0922	dried fish slices	Kurutulmuş balık dilimi
+fd0923	kippers	Tütsülenmiş ringa balığı
+fd0924	tilapia	Tilapya
+fd0925	shrimp in the shell	Kabuklu karides
+fd0926	mantis shrimp	Mantis karidesi
+fd0927	carpet shell clams	Akivades
+fd0928	razor clams	Sülünez
+fd0929	dried squid	Kurutulmuş kalamar
+fd0930	dried scallops	Kurutulmuş deniz tarağı
+fd0931	king crab	Kral yengeç
+fd0932	hairy crab	Tüylü Çin yengeci
+fd0933	escargots	Salyangoz
+fd0934	Sauvignon Blanc	Sauvignon Blanc
+fd0935	Chardonnay	Chardonnay
+fd0936	Riesling	Riesling
+fd0937	Cabernet Sauvignon	Cabernet Sauvignon
+fd0938	Merlot	Merlot
+fd0939	Pinot Noir	Pinot Noir
+fd0940	Syrah	Syrah
+fd0941	Gewürztraminer	Gewürztraminer
+fd0942	Chablis	Chablis şarabı
+fd0943	Rioja	Rioja şarabı
+fd0944	Barolo	Barolo şarabı
+fd0945	Sauternes	Sauternes şarabı
+fd0946	cava	Cava
+fd0947	crémant	Crémant
+fd0948	Beaujolais	Beaujolais şarabı
+fd0949	fruit liqueur	Meyve likörü
+fd0950	craft beer	Butik bira
+fd0951	light lager	Hafif lager
+fd0952	pale ale	Pale ale
+fd0953	rice spirit	Pirinç rakısı
+fd0954	home-made spirit	Ev yapımı içki
+fd0955	advocaat	Yumurta likörü
+fd0956	single malt whisky	Tek malt viski
+fd0957	daiquiri	Daiquiri
+fd0958	shandy	Limonatalı bira
+fd0959	spring water	Kaynak suyu
+fd0960	well water	Kuyu suyu
+fd0961	boiled water	Kaynatılmış su
+fd0962	sparkling mineral water	Gazlı maden suyu
+fd0963	fruit soda	Meyveli gazoz
+fd0964	pomegranate juice	Nar suyu
+fd0965	peach juice	Şeftali suyu
+fd0966	watermelon juice	Karpuz suyu
+fd0967	aloe drink	Aloe vera içeceği
+fd0968	grass jelly drink	Ot jöleli içecek
+fd0969	banana milk	Muzlu süt
+fd0970	palm toddy	Palmiye şarabı
+fd0971	speciality coffee	Nitelikli kahve
+fd0972	natural-process coffee	Doğal işlenmiş kahve
+fd0973	washed coffee	Yıkanmış kahve
+fd0974	over-extracted coffee	Fazla demlenmiş kahve
+fd0975	latte macchiato	Latte macchiato
+fd0976	French press coffee	French press kahve
+fd0977	capsule coffee	Kapsül kahve
+fd0978	robusta coffee	Robusta kahve
+fd0979	arabica coffee	Arabica kahve
+fd0980	leftover rice	Artan pilav
+fd0981	rice cooked with mixed ingredients	Karışık malzemeli pilav
+fd0982	bamboo rice	Bambuda pişmiş pirinç
+fd0983	lamb with rice	Kuzu etli pilav
+fd0984	couscous salad	Kuskus salatası
+fd0985	rice salad	Pirinç salatası
+fd0986	wide starch noodles	Geniş nişasta eriştesi
+fd0987	noodle soup	Erişte çorbası
+fd0988	plain noodles in broth	Et suyuna sade erişte
+fd0989	chicken noodle soup	Tavuklu şehriye çorbası
+fd0990	fusilli	Burgu makarna
+fd0991	penne	Kalem makarna
+fd0992	pasta salad	Makarna salatası
+fd0993	udon-style thick noodles	Udon tipi kalın erişte
+fd0995	fried wontons	Kızarmış wonton
+fd0996	rice flour dumplings	Pirinç unu topları
+fd0997	bread dumplings	Haşlanmış ekmek topu
+fd0998	deep-fried dumplings	Kızarmış Çin mantısı
+fd0999	varenyky	Varenyky (Ukrayna mantısı)
+fd1000	bread rolls	Küçük yuvarlak ekmek
+fd1001	breadsticks	Grissini
+fd1002	country bread	Köy ekmeği
+fd1003	milk bread	Sütlü ekmek
+fd1004	puri	Puri (kızarmış Hint ekmeği)
+fd1005	roti	Roti
+fd1006	lavash	Lavaş
+fd1007	khachapuri	Haçapuri
+fd1008	meat pie	Etli turta
+fd1009	börek	Börek
+fd1010	quiche	Kiş
+fd1011	savoury pancake	Tuzlu pankek
+fd1012	potato pancakes	Patates mücveri
+fd1013	vegetable soup	Sebze çorbası
+fd1014	cabbage soup	Lahana çorbası
+fd1015	beef consommé	Dana konsome
+fd1016	tinned soup	Konserve çorba
+fd1017	winter melon soup	Kış kavunu çorbası
+fd1019	cream of chicken soup	Kremalı tavuk çorbası
+fd1020	bean sprout soup	Fasulye filizi çorbası
+fd1021	okra stew	Bamya yemeği
+fd1022	lentil stew	Mercimek yemeği
+fd1023	cream stew	Kremalı yahni
+fd1024	braised ox cheek	Ağır ateşte dana yanak
+fd1025	braised lamb shank	Kuzu incik
+fd1026	chicken in mole	Mole soslu tavuk
+fd1027	braised chicken with potatoes	Patatesli tavuk yahni
+fd1028	coconut curry	Hindistan cevizli köri
+fd1029	goat curry	Keçi etli köri
+fd1030	korma	Korma
+fd1031	fillet steak	Bonfile
+fd1032	ribeye steak	Antrikot
+fd1033	pepper steak	Karabiberli biftek
+fd1034	pulled pork	Didiklenmiş domuz eti
+fd1035	duck confit	Ördek konfi
+fd1036	roast goose	Fırında kaz
+fd1037	turkey breast	Hindi göğsü
+fd1038	pork intestines	Domuz bağırsağı
+fd1039	chicken cartilage	Tavuk kıkırdağı
+fd1040	wild boar	Yaban domuzu eti
+fd1041	pheasant	Sülün eti
+fd1042	hare	Yaban tavşanı eti
+fd1043	wild duck	Yaban ördeği eti
+fd1044	aspic	Et jölesi
+fd1045	chicken Kiev	Kiev usulü tavuk
+fd1046	grilled sausage	Izgara sosis
+fd1047	'nduja	Nduja (acılı sürme salam)
+fd1048	marinated meat	Marine et
+fd1049	lean pork	Yağsız domuz eti
+fd1050	beef tenderloin	Dana bonfile
+fd1051	pork neck	Domuz boyun eti
+fd1052	chicken tenders	Çıtır tavuk şeritleri
+fd1053	pork balls	Domuz köftesi
+fd1054	fatty tuna	Yağlı ton balığı karnı
+fd1055	flying fish roe	Uçan balık yumurtası
+fd1056	poached cod	Haşlanmış morina
+fd1057	skate	Vatoz
+fd1058	loach	Çoprabalığı
+fd1059	river fish	Nehir balığı
+fd1060	salted anchovies	Tuzlu hamsi
+fd1061	tuna in oil	Yağda ton balığı
+fd1062	salt cod fritters	Tuzlu morina kroketi
+fd1063	seafood platter	Deniz ürünleri tabağı
+fd1064	drunken shrimp	Şarapta sarhoş karides
+fd1065	pan-fried fish	Tavada balık
+fd1066	salted egg yolk	Tuzlanmış yumurta sarısı
+fd1067	raw egg	Çiğ yumurta
+fd1068	soft scrambled eggs	Yumuşak çırpılmış yumurta
+fd1069	runny egg yolk	Akışkan yumurta sarısı
+fd1070	soya pulp	Soya posası
+fd1071	cheese omelette	Peynirli omlet
+fd1072	tomato salad	Domates salatası
+fd1073	Olivier salad	Rus salatası
+fd1074	aligot	Uzayan peynirli patates püresi
+fd1075	fried aubergine	Patlıcan kızartması
+fd1076	fried cassava	Kızarmış manyok
+fd1077	cauliflower cheese	Fırında peynirli karnabahar
+fd1078	steamed sweet potato	Buharda tatlı patates
+fd1079	steamed pumpkin	Buharda balkabağı
+fd1080	steamed potato	Buharda patates
+fd1081	pickled vegetable plate	Turşu tabağı
+fd1082	potato wedges	Elma dilim patates
+fd1083	Padrón peppers	Padrón biberi
+fd1084	raita	Raita (baharatlı yoğurt)
+fd1085	grilled skewered seafood	Izgara deniz ürünü şiş
+fd1086	fried starch sausage	Kızarmış nişasta sucuğu
+fd1087	spicy fried chicken	Acılı kızarmış tavuk
+fd1088	bhel puri	Bhel puri
+fd1089	cheese puffs	Peynirli mısır çerezi
+fd1090	salted biscuits	Tuzlu bisküvi
+fd1091	betel nut	Betel cevizi
+fd1092	roasted sunflower seeds	Kavrulmuş ay çekirdeği
+fd1093	sugar-free gum	Şekersiz sakız
+fd1094	chocolate with puffed cereal	Patlaklı çikolata
+fd1095	Portuguese custard tart	Portekiz usulü kremalı tart
+fd1096	canelés	Canelé
+fd1098	molten chocolate cake	Akışkan çikolatalı kek
+fd1099	tres leches cake	Trileçe
+fd1100	Japanese cheesecake	Japon usulü cheesecake
+fd1101	yoghurt cake	Yoğurtlu kek
+fd1102	shortbread	İskoç tereyağlı kurabiyesi
+fd1103	soft cookies	Yumuşak kurabiye
+fd1104	pandan layer cake	Pandanlı katlı kek
+fd1105	cassava cake	Manyok keki
+fd1106	petits fours	Petifur
+fd1107	speculaas	Speculaas (baharatlı bisküvi)
+fd1108	buttercream	Tereyağlı krema
+fd1109	fondant icing	Şeker hamuru
+fd1110	chocolate ganache	Çikolatalı ganaj
+fd1111	filo pastry	Yufka
+fd1112	shortcrust pastry	Tart hamuru
+fd1113	milk biscuits	Sütlü bisküvi
+fd1114	chilled rice cake	Soğuk pirinç keki
+fd1115	fruit jelly	Meyveli jöle
+fd1116	fruit compote	Komposto
+fd1117	granita	Granita
+fd1118	chia pudding	Chia pudingi
+fd1119	banana split	Muzlu kup dondurma
+fd1120	coconut ice cream	Hindistan cevizli dondurma
+fd1121	tapioca pudding	Tapyoka pudingi
+fd1122	quince jelly	Ayva jölesi
+fd1123	agar jelly	Agar jölesi
+fd1124	liqueur chocolates	Likörlü çikolata
+fd1125	rum balls	Romlu çikolata topu
+fd1126	cinder toffee	Petek karamel
+fd1127	tamarind sweets	Demirhindi şekeri
+fd1128	strawberry sweets	Çilekli şeker
+fd1129	filled boiled sweets	Dolgulu sert şeker
+fd1130	compound chocolate	Kokolin
+fd1131	sherbet powder	Köpüren toz şeker
+fd1132	chocolate-coated almonds	Çikolata kaplı badem
+fd1133	chilli sauce	Acı biber sosu
+fd1134	salad dressing	Salata sosu
+fd1135	sweet and sour sauce	Tatlı ekşi sos
+fd1136	cream sauce	Kremalı sos
+fd1137	butter sauce	Tereyağlı sos
+fd1138	ajvar	Ajvar (köz biber ezmesi)
+fd1139	chocolate sauce	Çikolata sosu
+fd1140	raspberry coulis	Ahududu sosu
+fd1141	marinade	Marine sosu
+fd1142	almond butter	Sürülebilir badem ezmesi
+fd1143	curry ketchup	Körili ketçap
+fd1144	habanero sauce	Habanero sosu
+fd1145	dipping sauce	Dip sos
+fd1146	mole sauce	Mole sosu
+fd1147	squid ink sauce	Mürekkep balığı mürekkebi sosu
+fd1148	garlic powder	Sarımsak tozu
+fd1149	onion powder	Soğan tozu
+fd1150	pickle brine	Turşu suyu
+fd1151	fried shallots	Kızarmış arpacık soğanı
+fd1152	fried garlic	Kızarmış sarımsak
+fd1153	avocado oil	Avokado yağı
+fd1154	hazelnut oil	Fındık yağı
+fd1155	lamb tail fat	Kuyruk yağı
+fd1156	verjuice	Koruk suyu
+fd1157	pickled chilli brine	Acı biber turşusu suyu
+fd1158	Himalayan salt	Himalaya tuzu
+fd1159	fine salt	İnce tuz
+fd1161	leeks	Pırasa
+fd1162	garden cress	Tere
+fd1163	bracken shoots	Eğrelti otu filizi
+fd1164	sorrel	Kuzukulağı
+fd1165	baby artichokes	Bebek enginar
+fd1166	stink beans	Kokulu fasulye (petai)
+fd1167	acorn jelly	Meşe palamudu jölesi
+fd1168	astringent persimmon	Buruk Trabzon hurması
+fd1169	tart fruit	Ekşi meyve
+fd1170	linden tea	Ihlamur
+fd1171	chamomile tea	Papatya çayı
+fd1172	cough syrup	Öksürük şurubu
+fd1173	hard cheese	Sert peynir
+fd1174	soft cheese	Yumuşak peynir
+fd1175	alpine cheese	Alp peyniri
+fd1176	taleggio	Taleggio peyniri
+fd1177	Grana Padano	Grana Padano
+fd1178	Havarti	Havarti peyniri
+fd1179	quark	Quark (süzme taze peynir)
+fd1180	Munster	Munster peyniri
+fd1181	kaymak	Kaymak
+fd1187	uncooked rice	Pirinç
+fd1182	spelt	Spelt buğdayı
+fd1183	amaranth grain	Amarant tohumu
+fd1184	oat bran	Yulaf kepeği
+fd1185	royal jelly	Arı sütü
+fd1186	seafood salad	Deniz ürünleri salatası
+fd1188	Sichuan pickles	Siçuan turşusu
+fd1189	Yangzhou fried rice	Yangzhou usulü kızarmış pirinç
+fd1190	rice with cured meats	Kürlenmiş etli pilav
+fd1191	Taiwanese braised pork rice	Tayvan usulü kıyma soslu domuzlu pilav
+fd1192	pork knuckle rice	Domuz incikli pilav
+fd1193	roast duck rice	Fırında ördekli pilav
+fd1194	char siu rice	Char siu pilavı
+fd1195	Shanghai sticky rice roll	Şanghay yapışkan pirinç rulosu
+fd1196	sticky rice with chicken in lotus leaf	Lotus yaprağında tavuklu yapışkan pirinç
+fd1197	Hong Kong baked pork chop rice	Hong Kong usulü fırında domuz pirzolalı pilav
+fd1198	gyudon	Gyudon (dana etli pilav)
+fd1199	oyakodon	Oyakodon (tavuklu yumurtalı pilav)
+fd1200	katsudon	Katsudon (domuz şnitzelli pilav)
+fd1201	unagi rice	Yılan balıklı pilav
+fd1202	kaisendon	Kaisendon (çiğ deniz ürünlü pilav)
+fd1203	omurice	Omurice (pilavlı Japon omleti)
+fd1204	katsu curry	Katsu köri
+fd1205	tamago kake gohan	Çiğ yumurtalı pilav (tamago kake gohan)
+fd1206	inari sushi	İnari suşi
+fd1207	nigiri sushi	Nigiri suşi
+fd1208	temaki	Temaki
+fd1209	dolsot bibimbap	Taş kapta bibimbap
+fd1210	kimchi fried rice	Kimchili kızarmış pirinç
+fd1211	gukbap	Gukbap (Kore pirinçli çorbası)
+fd1212	com tam	Com tam (Vietnam kırık pirinç tabağı)
+fd1213	khao pad	Khao pad (Tayland kızarmış pirinci)
+fd1214	pineapple fried rice	Ananaslı kızarmış pirinç
+fd1215	nasi goreng	Nasi goreng
+fd1216	economy rice	Karışık yemekli pilav tabağı (economy rice)
+fd1217	sinangag	Sinangag (Filipin sarımsaklı pilavı)
+fd1218	scallion oil noodles	Yeşil soğan yağlı erişte
+fd1219	Chongqing spicy noodles	Chongqing acılı eriştesi
+fd1220	biangbiang noodles	Biangbiang eriştesi
+fd1221	Shaanxi saozi noodles	Shaanxi kıymalı eriştesi (saozi)
+fd1222	Henan stewed noodles	Henan usulü etli erişte
+fd1223	noodles with thick gravy	Koyu soslu erişte
+fd1224	tomato and egg noodles	Domatesli yumurtalı erişte
+fd1225	noodles with snow vegetable and pork	Hardal otlu ve domuz etli erişte
+fd1226	wonton noodles	Wontonlu erişte
+fd1227	beef brisket noodles	Dana döşlü erişte
+fd1228	beef chow fun	Dana etli kızarmış yassı erişte
+fd1229	Singapore-style fried vermicelli	Singapur usulü kızarmış pirinç eriştesi
+fd1230	crossing-the-bridge noodles	Köprü geçen pirinç eriştesi
+fd1231	Guilin rice noodles	Guilin pirinç eriştesi
+fd1232	Hunan rice noodle soup	Hunan pirinç eriştesi çorbası
+fd1233	oyster vermicelli	İstiridyeli ince erişte çorbası
+fd1234	laghman	Lagman
+fd1235	braised noodles with green beans	Taze fasulyeli erişte
+fd1236	Hong Kong cart noodles	Hong Kong araba eriştesi
+fd1237	instant noodles with luncheon meat and egg	Konserve jambonlu yumurtalı hazır erişte
+fd1238	potato starch noodles	Patates nişastası eriştesi
+fd1239	yakisoba	Yakisoba
+fd1240	shoyu ramen	Soya soslu ramen (shoyu)
+fd1241	tonkotsu ramen	Tonkotsu ramen
+fd1242	miso ramen	Misolu ramen
+fd1243	tsukemen	Tsukemen (batırmalı ramen)
+fd1244	curry udon	Körili udon
+fd1245	kitsune udon	Kitsune udon
+fd1246	hiyashi chuka	Hiyashi chuka (soğuk ramen salatası)
+fd1247	mentaiko spaghetti	Mentaikolu spagetti
+fd1248	spaghetti Napolitan	Napolitan (ketçaplı Japon spagettisi)
+fd1249	japchae	Japchae
+fd1250	kalguksu	Kalguksu
+fd1251	jajangmyeon	Jajangmyeon
+fd1252	jjamppong	Jjamppong
+fd1253	bun cha	Bun cha
+fd1254	bun bo Hue	Bun bo Hue
+fd1255	bun rieu	Bun rieu
+fd1256	pad see ew	Pad see ew
+fd1257	pad kee mao	Pad kee mao
+fd1258	boat noodles	Tayland tekne eriştesi
+fd1259	khao soi	Khao soi
+fd1260	mie goreng	Mie goreng
+fd1261	mie ayam	Mie ayam (Endonezya tavuklu eriştesi)
+fd1262	char kway teow	Char kway teow
+fd1263	prawn noodle soup	Karidesli erişte çorbası
+fd1264	Singapore Hokkien mee	Singapur usulü Hokkien mee
+fd1265	mee rebus	Mee rebus
+fd1266	assam laksa	Asam laksa
+fd1267	pan mee	Pan mee
+fd1268	bak chor mee	Bak chor mee (kıymalı erişte)
+fd1269	pancit canton	Pancit canton (Filipin kızarmış eriştesi)
+fd1270	wontons in chilli oil	Acı biber yağında wonton
+fd1271	Chinese chive pockets	Çin frenk soğanlı börek
+fd1272	custard buns	Muhallebili buhar çöreği
+fd1273	salted egg yolk lava buns	Tuzlu yumurta sarılı akışkan çörek
+fd1274	vegetable buns	Sebzeli buhar çöreği
+fd1275	gua bao	Gua bao
+fd1276	fried glutinous rice dumplings	Kızarmış yapışkan pirinç böreği
+fd1277	steamed corn buns	Buharda mısır ekmeği
+fd1278	Taiwanese ba-wan	Ba-wan (Tayvan içli hamur topu)
+fd1279	mandu	Mandu (Kore mantısı)
+fd1280	banh cuon	Banh cuon (Vietnam buharda pirinç rulosu)
+fd1281	cha gio	Cha gio (Vietnam böreği)
+fd1282	popiah	Popiah
+fd1283	curry puff	Körili börek (curry puff)
+fd1284	lumpia	Lumpia (Filipin böreği)
+fd1285	guokui	Guokui (Çin çıtır yassı ekmeği)
+fd1286	egg-filled pancake	Yumurta dolgulu gözleme
+fd1287	spicy sauce flatbread	Acı soslu yassı ekmek
+fd1288	pan-fried beef pie	Dana kıymalı Çin böreği
+fd1289	Taiwanese pepper bun	Tayvan karabiberli etli çöreği
+fd1290	pineapple bun with butter	Tereyağlı ananas çöreği
+fd1291	Hong Kong French toast	Hong Kong usulü yumurtalı ekmek
+fd1292	Macau pork chop bun	Makao usulü domuz pirzolalı sandviç
+fd1293	yakisoba bread	Yakisobalı sandviç
+fd1294	Japanese curry bread	Japon körili ekmeği
+fd1295	egg sandwich	Yumurtalı sandviç
+fd1296	katsu sandwich	Katsu sandviç
+fd1297	kaya toast	Kaya reçelli kızarmış ekmek
+fd1298	murtabak	Murtabak
+fd1299	pandesal	Pandesal
+fd1300	sliced fish congee	Balık dilimli pirinç lapası
+fd1301	Chaoshan clay pot congee	Chaoshan usulü güveçte pirinç lapası
+fd1302	shredded chicken congee	Didiklenmiş tavuklu pirinç lapası
+fd1303	sweet potato congee	Tatlı patatesli pirinç lapası
+fd1304	pumpkin porridge	Balkabağı lapası
+fd1305	rice in hot broth	Sıcak et suyunda pilav
+fd1306	hobakjuk	Hobakjuk (Kore balkabağı lapası)
+fd1307	abalone porridge	Deniz kulaklı pirinç lapası
+fd1308	bubur ayam	Bubur ayam (Endonezya tavuklu lapası)
+fd1309	arroz caldo	Arroz caldo (Filipin tavuklu lapası)
+fd1310	Henan peppery soup	Henan usulü biberli çorba
+fd1311	dough drop soup	Hamur damlalı çorba
+fd1312	egg drop soup	Yumurta çorbası
+fd1313	crucian carp and tofu soup	Havuz balıklı tofu çorbası
+fd1314	sweetcorn and pork rib soup	Mısırlı domuz kaburgası çorbası
+fd1315	lotus root and pork rib soup	Lotus köklü domuz kaburgası çorbası
+fd1316	winter melon and meatball soup	Kış kavunlu köfte çorbası
+fd1317	salted pork and bamboo shoot soup	Tuzlu domuz etli bambu filizi çorbası
+fd1318	silkie chicken soup	İpek tavuğu çorbası
+fd1319	chicken and sweetcorn soup	Tavuklu mısır çorbası
+fd1320	fish ball soup	Balık köftesi çorbası
+fd1321	duck blood and glass noodle soup	Ördek kanlı cam erişte çorbası
+fd1322	lamb offal soup	Kuzu sakatatı çorbası
+fd1323	tonjiru	Tonjiru (domuz etli miso çorbası)
+fd1324	tteokguk	Tteokguk (Kore pirinç keki çorbası)
+fd1325	miyeokguk	Miyeokguk (Kore yosun çorbası)
+fd1326	seolleongtang	Seolleongtang (Kore ilik kemiği çorbası)
+fd1327	yukgaejang	Yukgaejang (acılı Kore dana çorbası)
+fd1328	canh chua	Canh chua (Vietnam ekşi balık çorbası)
+fd1329	soto ayam	Soto ayam (Endonezya tavuk çorbası)
+fd1330	rawon	Rawon (Endonezya siyah dana çorbası)
+fd1331	bakso	Bakso (Endonezya köfte çorbası)
+fd1332	sayur asem	Sayur asem (Endonezya ekşi sebze çorbası)
+fd1333	bak kut teh	Bak kut teh
+fd1334	sinigang	Sinigang (Filipin ekşi çorbası)
+fd1335	tinola	Tinola (Filipin zencefilli tavuk çorbası)
+fd1336	Xinjiang big plate chicken	Sincan usulü büyük tabak tavuk
+fd1337	braised chicken with shiitake	Shiitakeli tavuk yahni
+fd1338	beef brisket with tomato	Domatesli dana döş
+fd1339	braised lamb	Soya soslu kuzu yahni
+fd1340	duck braised in beer	Birada pişmiş ördek
+fd1341	pork stewed with glass noodles	Cam erişteli domuz yahni
+fd1342	chicken braised with chestnuts	Kestaneli tavuk
+fd1343	braised pig's trotters in soy sauce	Soya soslu domuz paçası
+fd1344	duck blood and tripe in chilli broth	Acılı suda ördek kanı ve işkembe
+fd1345	aubergine and salted fish in clay pot	Tuzlu balıklı patlıcan güveci
+fd1346	Buddha jumps over the wall	Buda duvardan atlıyor çorbası
+fd1347	nikujaga	Nikujaga (Japon etli patates yemeği)
+fd1348	gamjatang	Gamjatang (domuz omurgalı patates çorbası)
+fd1349	galbi-jjim	Galbi-jjim (Kore kaburga yahnisi)
+fd1350	jjimdak	Jjimdak (Kore soyalı tavuk yahnisi)
+fd1351	bo kho	Bo kho (Vietnam dana yahnisi)
+fd1352	thit kho	Thit kho (Vietnam karamelize domuz yahnisi)
+fd1353	gudeg	Gudeg (Endonezya jak meyvesi yemeği)
+fd1354	sayur lodeh	Sayur lodeh (hindistan cevizi sütlü sebze yemeği)
+fd1355	adobo	Adobo (Filipin sirkeli yahnisi)
+fd1356	kare-kare	Kare-kare (Filipin yer fıstıklı yahnisi)
+fd1357	mala dry pot	Mala soslu kuru tencere
+fd1358	Chaoshan beef hotpot	Chaoshan usulü dana etli hot pot
+fd1359	tomato hotpot	Domatesli hot pot
+fd1360	coconut water chicken hotpot	Hindistan cevizi suyunda tavuklu hot pot
+fd1361	chuanchuan hotpot skewers	Chuanchuan (şişte hot pot)
+fd1362	Guizhou sour soup fish	Guizhou usulü ekşi suda balık
+fd1363	mookata	Mookata (Tayland mangalı ve hot pot)
+fd1364	curry beef brisket	Körili dana döş
+fd1365	panang curry	Panang köri
+fd1366	Thai yellow curry	Tayland sarı körisi
+fd1367	chicken curry with potatoes	Patatesli tavuk köri
+fd1368	fish head curry	Balık başı körisi
+fd1369	shredded pork in sweet bean sauce	Tatlı fasulye soslu domuz eti şeritleri
+fd1370	guobaorou	Guobaorou (çıtır tatlı ekşi domuz eti)
+fd1371	moo shu pork	Mu shu domuz eti
+fd1372	Hunan stir-fried pork with chillies	Hunan usulü acı biberli domuz sote
+fd1373	crispy fried pork strips	Çıtır domuz eti şeritleri
+fd1374	sliced pork with garlic sauce	Sarımsak soslu domuz eti dilimleri
+fd1375	sliced beef and tripe in chilli oil	Acı biber yağında dana eti ve işkembe
+fd1376	soy-braised beef shank	Soya soslu dana incik
+fd1377	lamb stir-fried with scallions	Yeşil soğanlı kuzu sote
+fd1378	glass noodles with minced pork	Kıymalı cam erişte
+fd1379	pork with celery	Kerevizli domuz eti
+fd1380	beef in oyster sauce	İstiridye soslu dana eti
+fd1381	beef strips with black pepper	Karabiberli dana şeritleri
+fd1382	steamed ribs with black beans	Fermente siyah fasulyeli buharda kaburga
+fd1383	cola chicken wings	Kolalı tavuk kanat
+fd1384	soy sauce chicken	Soya soslu tavuk
+fd1385	Taiwanese popcorn chicken	Tayvan usulü çıtır tavuk lokmaları
+fd1386	Taiwanese fried chicken cutlet	Tayvan usulü tavuk şnitzel
+fd1387	dim sum chicken feet	Fermente siyah fasulyeli buharda tavuk ayağı
+fd1388	Nanjing salted duck	Nanjing tuzlu ördeği
+fd1389	crispy roast pork belly	Çıtır derili fırında domuz göbeği
+fd1390	stir-fried pork liver	Domuz ciğeri sote
+fd1391	soy-braised pork ribs	Soya soslu domuz kaburgası
+fd1392	Chinese salt-cured pork	Çin usulü tuzlanmış domuz eti
+fd1393	spicy braised duck neck	Baharatlı ördek boynu
+fd1394	shogayaki	Shogayaki (zencefilli domuz eti)
+fd1395	bulgogi	Bulgogi
+fd1396	samgyeopsal	Samgyeopsal (ızgara domuz göbeği)
+fd1397	jeyuk bokkeum	Jeyuk bokkeum (acılı domuz sote)
+fd1398	dakgalbi	Dakgalbi (acılı Kore tavuk sotesi)
+fd1399	bossam	Bossam (yaprağa sarılı haşlama domuz)
+fd1400	yangnyeom chicken	Yangnyeom tavuk (tatlı acılı Kore tavuğu)
+fd1401	soondae	Soondae (Kore kan sosisi)
+fd1402	cha lua	Cha lua (Vietnam domuz sucuğu)
+fd1403	pad kra pao	Pad kra pao (fesleğenli kıyma sote)
+fd1404	larb	Larb (Tayland kıyma salatası)
+fd1405	gai yang	Gai yang (Tayland ızgara tavuğu)
+fd1406	moo ping	Moo ping (Tayland domuz şiş)
+fd1407	ayam goreng	Ayam goreng (Endonezya kızarmış tavuğu)
+fd1408	ayam geprek	Ayam geprek (sambalda ezilmiş tavuk)
+fd1409	sisig	Sisig (Filipin kızgın sacda domuz)
+fd1410	longganisa	Longganisa (Filipin tatlı sosisi)
+fd1411	fish head with chopped chillies	Kıyılmış acı biberli balık başı
+fd1412	squirrel-shaped sweet and sour fish	Sincap biçimli tatlı ekşi balık
+fd1413	Chongqing grilled fish in chilli sauce	Chongqing usulü acılı ızgara balık
+fd1414	braised ribbonfish	Soya soslu kılkuyruk balığı
+fd1415	braised prawns in soy and sugar	Soya soslu şekerli karides
+fd1416	plain boiled prawns	Haşlanmış karides
+fd1417	salt and pepper prawns	Tuzlu biberli karides
+fd1418	mala crayfish	Mala soslu kerevit
+fd1419	steamed scallops with garlic and glass noodles	Sarımsaklı cam erişteli buharda deniz tarağı
+fd1420	crab with ginger and scallion	Zencefilli yeşil soğanlı yengeç
+fd1421	clams stir-fried with chilli	Acı biberli kum midyesi sote
+fd1422	oyster omelette	İstiridyeli omlet
+fd1423	tinned dace with black beans	Fermente siyah fasulyeli konserve dace balığı
+fd1424	minced prawn balls for hotpot	Hot pot için karides ezmesi
+fd1425	mackerel simmered in miso	Misoda pişmiş uskumru
+fd1426	Japanese fried oysters	Japon usulü kızarmış istiridye
+fd1427	ojingeo bokkeum	Ojingeo bokkeum (acılı kalamar sote)
+fd1428	ganjang gejang	Ganjang gejang (soya soslu çiğ yengeç)
+fd1429	ca kho to	Ca kho to (güveçte karamelize balık)
+fd1430	tod mun pla	Tod mun pla (Tayland balık köftesi)
+fd1431	crab in yellow curry sauce	Sarı köri soslu yengeç
+fd1432	otak-otak	Otak-otak (yaprakta ızgara balık ezmesi)
+fd1433	chilli crab	Singapur usulü acılı yengeç
+fd1434	cereal prawns	Tahıl gevrekli karides
+fd1435	sambal stingray	Sambal soslu ızgara vatoz
+fd1436	eggs with Chinese chives	Çin frenk soğanlı yumurta
+fd1437	bitter melon with eggs	Kudret narlı yumurta
+fd1438	shrimp with scrambled eggs	Karidesli çırpılmış yumurta
+fd1439	steamed egg with minced pork	Kıymalı buharda yumurta
+fd1440	cold tofu with scallions	Yeşil soğanlı soğuk tofu
+fd1441	cold tofu with century egg	Yüzyıl yumurtalı soğuk tofu
+fd1442	Hakka stuffed tofu	Hakka usulü tofu dolması
+fd1443	pressed tofu with green peppers	Yeşil biberli preslenmiş tofu
+fd1444	chawanmushi	Chawanmushi (Japon buharda yumurtası)
+fd1445	agedashi tofu	Agedashi tofu
+fd1446	khai jiao	Khai jiao (Tayland omleti)
+fd1447	tempe goreng	Tempe goreng (kızarmış tempeh)
+fd1448	blistered green peppers	Kabuğu yakılmış yeşil biber
+fd1449	braised aubergine in soy sauce	Soya soslu patlıcan
+fd1450	grilled aubergine with garlic	Sarımsaklı ızgara patlıcan
+fd1451	napa cabbage with vinegar	Sirkeli Çin lahanası sote
+fd1452	dry pot cauliflower	Kuru tencerede karnabahar
+fd1453	lettuce in oyster sauce	İstiridye soslu marul
+fd1454	baby cabbage in broth	Et suyunda bebek Çin lahanası
+fd1455	sweetcorn with pine nuts	Çam fıstıklı mısır
+fd1456	Buddha's delight	Buda'nın lezzeti (Çin sebze yemeği)
+fd1457	lotus root salad	Lotus kökü salatası
+fd1458	lotus root stuffed with sticky rice	Yapışkan pirinç dolgulu lotus kökü
+fd1459	peanuts in black vinegar	Siyah sirkeli yer fıstığı
+fd1460	houttuynia root salad	Houttuynia kökü salatası
+fd1461	fried lotus root sandwiches	Kızarmış kıymalı lotus kökü
+fd1462	kinpira gobo	Kinpira gobo (dulavrat otu sotesi)
+fd1463	gado-gado	Gado-gado (Endonezya fıstık soslu salatası)
+fd1464	rojak	Rojak (karides ezmeli meyve salatası)
+fd1465	water spinach with shrimp paste	Karides ezmeli su ıspanağı
+fd1466	yum woon sen	Yum woon sen (cam erişte salatası)
+fd1467	pinakbet	Pinakbet (Filipin sebze yemeği)
+fd1468	lamb skewers	Kuzu şiş
+fd1469	Dongbei grilled cold noodles	Dongbei usulü ızgara soğuk erişte
+fd1470	spicy crinkle-cut fried potatoes	Acılı tırtıklı patates kızartması
+fd1471	grilled gluten skewers	Izgara gluten şiş
+fd1472	deep-fried skewers	Kızarmış şiş
+fd1473	grilled oysters with garlic	Sarımsaklı ızgara istiridye
+fd1474	curry fish balls	Körili balık köftesi
+fd1475	beef offal with daikon	Daikonlu dana sakatatı
+fd1476	turnip cake	Daikon keki
+fd1477	Taiwanese sausage in sticky rice sausage	Pirinç sosisi içinde Tayvan sosisi
+fd1478	Wuhan doupi	Doupi (Wuhan pirinçli tofu yufkası)
+fd1479	Beijing offal stew with bread	Pekin usulü ekmekli sakatat yahnisi
+fd1480	kimchi pancake	Kimchili Kore krepi
+fd1481	haemul pajeon	Haemul pajeon (deniz ürünlü Kore krepi)
+fd1482	hotteok	Hotteok (Kore şekerli pankeki)
+fd1483	gyeran-ppang	Gyeran-ppang (Kore yumurtalı ekmeği)
+fd1484	banh xeo	Banh xeo (Vietnam krepi)
+fd1485	Singapore fried carrot cake	Singapur usulü kızarmış daikon keki
+fd1486	pempek	Pempek (Palembang balık keki)
+fd1487	turon	Turon (Filipin muzlu böreği)
+fd1488	balut	Balut (embriyolu ördek yumurtası)
+fd1489	fried dough twists	Mahua (kızarmış hamur burgusu)
+fd1490	crunchy coated peanuts	Çıtır kaplamalı yer fıstığı
+fd1491	spicy konjac strips	Acılı konjak şeritleri
+fd1492	kaki no tane	Kaki no tane (Japon pirinç çerezi)
+fd1493	salted egg fish skin	Tuzlu yumurta sarılı balık derisi
+fd1494	qingtuan	Qingtuan (yeşil pirinç topu)
+fd1495	sachima	Sachima (ballı hamur çıtırı)
+fd1496	Cantonese steamed brown sugar cake	Kanton usulü buharda esmer şekerli kek
+fd1497	osmanthus cake	Osmanthuslu pirinç keki
+fd1498	fried ciba with brown sugar	Esmer şekerli kızarmış ciba
+fd1499	snow skin mochi with cream	Kremalı mochi
+fd1500	pork mooncake	Domuz etli ay keki
+fd1501	snow skin mooncake	Kar kabuklu ay keki
+fd1502	taro pastry	Taro ezmeli çörek
+fd1503	daifuku	Daifuku
+fd1504	mitarashi dango	Mitarashi dango
+fd1505	warabi mochi	Warabi mochi
+fd1506	melon pan	Melon pan
+fd1507	imagawayaki	Imagawayaki
+fd1508	injeolmi	Injeolmi (Kore soya unlu pirinç keki)
+fd1509	yakgwa	Yakgwa (Kore ballı kurabiyesi)
+fd1510	khanom krok	Khanom krok (hindistan cevizli Tayland pankeki)
+fd1511	martabak manis	Martabak manis (tatlı Endonezya pankeki)
+fd1512	klepon	Klepon (palmiye şekerli pirinç topu)
+fd1513	kuih lapis	Kuih lapis (katlı pirinç tatlısı)
+fd1514	bibingka	Bibingka (Filipin pirinç keki)
+fd1515	ginger milk curd	Zencefilli süt muhallebisi
+fd1516	rice balls in sweet fermented rice	Tatlı fermente pirinçte pirinç topları
+fd1517	Sichuan ice jelly	Siçuan buz jölesi
+fd1518	sweet taro paste	Tatlı taro ezmesi
+fd1519	pear stewed with rock sugar	Kaya şekerli armut kompostosu
+fd1520	zenzai	Zenzai (pirinç kekli kırmızı fasulye tatlısı)
+fd1521	che	Che (Vietnam tatlı çorbası)
+fd1522	bananas in coconut milk	Hindistan cevizi sütünde muz
+fd1523	cendol	Cendol
+fd1524	bubur cha cha	Bubur cha cha
+fd1525	halo-halo	Halo-halo
+fd1526	ube halaya	Ube halaya (Filipin mor yam reçeli)
+fd1527	Valencia orange	Valensiya portakalı
+fd1528	Bingtang orange	Bingtang portakalı
+fd1529	Cara Cara orange	Cara Cara portakalı
+fd1530	Ehime jelly orange	Ehime jöle portakalı
+fd1531	ponkan	Ponkan mandalinası
+fd1532	Harumi mandarin	Harumi mandalinası
+fd1533	Murcott mandarin	Murcott mandalinası
+fd1534	Gonggan mandarin	Gonggan mandalinası
+fd1535	Nanfeng tangerine	Nanfeng mandalinası
+fd1536	canned mandarin segments	Konserve mandalina
+fd1537	mandarin juice	Mandalina suyu
+fd1538	orange squash	Portakal şurubu içeceği
+fd1539	marmalade	Portakal marmelatı
+fd1540	liquorice tangerine peel	Meyan köklü mandalina kabuğu
+fd1541	sweet lime (mosambi)	Tatlı misket limonu (mosambi)
+fd1542	Buddha's hand	Buda'nın eli
+fd1543	dried lemon slices	Kuru limon dilimi
+fd1544	honey-soaked lemon slices	Ballı limon dilimleri
+fd1545	lemon and rock sugar syrup	Kaya şekerli limon şurubu
+fd1546	calamansi	Kalamansi
+fd1547	shikuwasa	Shikuwasa (Okinawa limonu)
+fd1548	dried black lime (loomi)	Kuru siyah limon (loomi)
+fd1549	lime cordial	Misket limonu şurubu
+fd1550	nimbu pani	Hint usulü limonata (nimbu pani)
+fd1551	salted kumquat	Tuzlu kamkat
+fd1552	candied kumquat	Kamkat şekerlemesi
+fd1553	lime pickle	Hint usulü misket limonu turşusu
+fd1554	Shatian pomelo	Shatian pomelosu
+fd1555	red-fleshed pomelo	Kırmızı etli pomelo
+fd1556	wendan pomelo	Wendan pomelosu
+fd1557	Changshan huyou	Changshan huyou greyfurtu
+fd1558	kabosu	Kabosu
+fd1559	candied pomelo peel	Pomelo kabuğu şekerlemesi
+fd1560	pineberry	Beyaz çilek (pineberry)
+fd1561	Amaou strawberry	Amaou çileği
+fd1562	Benihoppe strawberry	Benihoppe çileği
+fd1563	golden raspberry	Sarı ahududu
+fd1564	whitecurrant	Beyaz frenk üzümü
+fd1565	strawberry juice	Çilek suyu
+fd1566	strawberry syrup	Çilek şurubu
+fd1567	raspberry syrup	Ahududu şurubu
+fd1568	redcurrant jelly	Kırmızı frenk üzümü jölesi
+fd1569	strawberry tanghulu	Çubukta şekerli çilek
+fd1570	chocolate-dipped strawberries	Çikolataya batırılmış çilek
+fd1571	bilberry	Çoban üzümü
+fd1572	aronia berry	Aronya
+fd1573	black raspberry	Siyah ahududu
+fd1574	white mulberry	Beyaz dut
+fd1575	black goji berry	Siyah goji meyvesi
+fd1576	blackcurrant jam	Siyah frenk üzümü reçeli
+fd1577	blueberry juice	Yaban mersini suyu
+fd1578	mulberry juice	Dut suyu
+fd1579	elderberry syrup	Mürver şurubu
+fd1580	amla	Amla (Hint bektaşi üzümü)
+fd1581	cornelian cherry	Kızılcık
+fd1582	guelder rose berry	Gilaburu
+fd1583	acerola	Acerola
+fd1584	pitanga	Pitanga
+fd1585	phalsa berry	Falsa meyvesi
+fd1586	oleaster fruit	İğde
+fd1587	raisin tree fruit	Hovenya meyvesi
+fd1588	akebia	Akebia
+fd1589	sea buckthorn juice	Yalancı iğde suyu
+fd1590	roxburgh rose juice	Kestane gülü suyu
+fd1591	yangmei juice	Yangmei suyu
+fd1592	omija tea	Omija çayı
+fd1593	amla murabba	Amla tatlısı (murabba)
+fd1594	Shine Muscat grape	Shine Muscat üzümü
+fd1595	Summer Black grape	Summer Black üzümü
+fd1596	Red Globe grape	Red Globe üzümü
+fd1597	Thompson Seedless grape	Sultaniye üzümü
+fd1598	black finger grape	Siyah parmak üzümü
+fd1599	Concord grape	Concord üzümü
+fd1600	mare's teat grape	Kısrak memesi üzümü
+fd1601	grape jelly	Üzüm jölesi
+fd1602	grape molasses	Üzüm pekmezi
+fd1603	frozen mixed berries	Dondurulmuş orman meyveleri
+fd1604	mors	Mors (Rus orman meyveli içeceği)
+fd1605	lingonberry jam	Kırmızı yaban mersini reçeli
+fd1606	cloudberry jam	Bataklık ahududusu reçeli
+fd1607	rosehip jam	Kuşburnu marmelatı
+fd1608	rote Grütze	Rote Grütze (Alman kırmızı meyve peltesi)
+fd1609	kissel	Kisel (Rus meyve peltesi)
+fd1610	varenye	Varenye (taneli Rus reçeli)
+fd1611	açaí bowl	Açaí kâsesi
+fd1612	Alphonso mango	Alphonso mangosu
+fd1613	Nam Dok Mai mango	Nam Dok Mai mangosu
+fd1614	Tainong mango	Tainong mangosu
+fd1615	Irwin mango	Irwin mangosu
+fd1616	Ataulfo mango	Ataulfo mangosu
+fd1617	golden pineapple	Altın ananas
+fd1618	snack pineapple	Elle koparılan ananas
+fd1619	Musang King durian	Musang King durianı
+fd1620	Monthong durian	Monthong durianı
+fd1621	cempedak	Çempedak
+fd1622	young jackfruit	Ham jak meyvesi
+fd1623	jackfruit seeds	Jak meyvesi çekirdeği
+fd1624	santol	Santol
+fd1625	star apple	Yıldız elması
+fd1626	ambarella	Ambarella
+fd1627	red dragon fruit	Kırmızı ejder meyvesi
+fd1628	yellow dragon fruit	Sarı ejder meyvesi
+fd1629	tamarillo	Tamarillo (ağaç domatesi)
+fd1630	sweet granadilla	Tatlı çarkıfelek (granadilla)
+fd1631	lulo (naranjilla)	Lulo
+fd1632	pepino melon	Pepino
+fd1633	mamey sapote	Mamey sapote
+fd1634	cherimoya	Peru çerimoyası
+fd1635	cupuaçu	Cupuaçu
+fd1636	cajá	Cajá
+fd1637	bael fruit	Bael meyvesi
+fd1638	peach palm fruit (pupunha)	Şeftali palmiyesi meyvesi (pupunha)
+fd1639	green papaya	Yeşil papaya
+fd1640	passion fruit juice	Çarkıfelek suyu
+fd1641	guava juice	Guava suyu
+fd1642	lychee juice	Liçi suyu
+fd1643	soursop juice	Dikenli anona suyu
+fd1644	papaya milk	Papayalı süt
+fd1645	avocado shake	Avokadolu milkshake
+fd1646	canned lychees	Konserve liçi
+fd1647	canned longans	Konserve longan
+fd1648	mango purée (aamras)	Mango püresi (aamras)
+fd1649	aam panna	Yeşil mango şerbeti (aam panna)
+fd1650	mango lassi	Mangolu lassi
+fd1651	young coconut	Taze hindistan cevizi
+fd1652	fresh coconut flesh	Taze hindistan cevizi eti
+fd1653	coconut milk powder	Hindistan cevizi sütü tozu
+fd1654	nata de coco	Nata de coco
+fd1655	coconut candy	Hindistan cevizli şekerleme
+fd1656	kaya jam	Kaya (hindistan cevizi reçeli)
+fd1657	toddy palm fruit	Toddy palmiyesi meyvesi
+fd1658	attap seeds	Nipa palmiyesi tohumu (attap)
+fd1659	cocada	Cocada (Brezilya hindistan cevizi tatlısı)
+fd1660	lady finger banana	Parmak muz
+fd1661	red banana	Kırmızı muz
+fd1662	apple banana	Elma muzu
+fd1663	pisang awak banana	Pisang awak muzu
+fd1664	plantain chips	Plantain cipsi
+fd1665	banana blossom	Muz çiçeği
+fd1666	yellow watermelon	Sarı karpuz
+fd1667	Bailan melon	Bailan kavunu
+fd1668	horn-shaped crisp melon	Boynuz biçimli çıtır kavun
+fd1669	Yubari melon	Yubari kavunu
+fd1670	Charentais melon	Charentais kavunu
+fd1671	Piel de Sapo melon	Piel de Sapo kavunu
+fd1672	kiwano	Kiwano (boynuzlu kavun)
+fd1673	melon soda	Kavunlu gazoz
+fd1674	pickled watermelon	Karpuz turşusu
+fd1675	winter melon tea	Kış kavunu çayı
+fd1676	durian paste sweet	Durian ezmesi şekerlemesi
+fd1677	jackfruit chips	Jak meyvesi cipsi
+fd1678	dried papaya	Kuru papaya
+fd1679	pineapple jam	Ananas reçeli
+fd1680	mango chutney	Mango çatnisi
+fd1681	mango pickle	Hint usulü mango turşusu
+fd1682	mango leather	Mango pestili
+fd1683	amchur	Kuru mango tozu (amchur)
+fd1684	tamarind paste	Demirhindi ezmesi
+fd1685	agua fresca	Meksika usulü meyveli su (agua fresca)
+fd1686	mango with chilli and salt	Acı biberli tuzlu mango
+fd1687	rujak	Rujak (Endonezya acılı meyve salatası)
+fd1688	guaraná soda	Guaranalı gazoz
+fd1689	eagle-beak peach	Kartal gagası şeftalisi
+fd1690	mirabelle plum	Mirabel eriği
+fd1691	greengage	Renklot eriği
+fd1692	damson	Damson eriği
+fd1693	Italian prune plum	İtalyan mürdüm eriği
+fd1694	Sanhua plum	Sanhua eriği
+fd1695	crisp green plum	Çıtır yeşil Çin eriği
+fd1696	cherry plum	Kiraz eriği
+fd1697	can erik (sour green plums)	Can eriği
+fd1698	Bing cherry	Bing kirazı
+fd1699	Rainier cherry	Rainier kirazı
+fd1700	Indian jujube (ber)	Hint hünnabı
+fd1701	peach gum	Şeftali ağacı sakızı
+fd1702	Red Delicious apple	Red Delicious elma
+fd1703	Golden Delicious apple	Golden elma
+fd1704	Cripps Pink apple	Pink Lady elma
+fd1705	Honeycrisp apple	Honeycrisp elma
+fd1706	Ralls Janet apple	Ralls Janet elma
+fd1707	Bramley apple	Bramley elma
+fd1708	Cox's Orange Pippin apple	Cox Orange Pippin elma
+fd1709	Antonovka apple	Antonovka elma
+fd1710	Ya pear	Ya armudu
+fd1711	Huangguan pear	Huangguan armudu
+fd1712	Nanguo pear	Nanguo armudu
+fd1713	nashi pear	Nashi armudu
+fd1714	Conference pear	Conference armudu
+fd1715	Bosc pear	Bosc armudu
+fd1716	frozen black pear	Dondurulmuş siyah armut
+fd1717	frozen persimmon	Dondurulmuş Trabzon hurması
+fd1718	tejocote	Tejocote (Meksika alıcı)
+fd1719	apple spritzer (Apfelschorle)	Sodalı elma suyu
+fd1720	hot spiced apple cider	Baharatlı sıcak elma suyu
+fd1721	apple butter	Elma marmelatı
+fd1722	soaked apples	Salamura elma
+fd1723	canned pears	Konserve armut
+fd1725	autumn pear syrup	Armut şurubu
+fd1726	quince paste (membrillo)	Ayva ezmesi (membrillo)
+fd1727	canned hawthorn	Konserve alıç
+fd1728	hawthorn juice	Alıç suyu
+fd1729	sugar-coated hawthorn balls	Şeker kaplı alıç topları
+fd1730	peach jam	Şeftali reçeli
+fd1731	cherry jam	Kiraz reçeli
+fd1732	plum butter (powidl)	Erik marmelatı (powidl)
+fd1733	sour cherry juice	Vişne suyu
+fd1734	apricot nectar	Kayısı nektarı
+fd1735	prune juice	Kuru erik suyu
+fd1736	green plum syrup (maesil)	Yeşil erik şurubu (maesil)
+fd1737	crunchy pickled green plum	Çıtır yeşil erik turşusu
+fd1738	maraschino cherries	Maraskino kirazı
+fd1739	canned apricots	Konserve kayısı
+fd1740	kompot	Rus kompostosu (kompot)
+fd1741	green raisin	Yeşil kuru üzüm
+fd1742	dried lychee	Kuru liçi
+fd1743	dried peach	Kuru şeftali
+fd1744	dried kiwi	Kuru kivi
+fd1745	dried Hami melon	Kuru Hami kavunu
+fd1746	candied cherry tomatoes	Çeri domates şekerlemesi
+fd1747	candied winter melon	Kış kavunu şekerlemesi
+fd1748	grape leather (pestil)	Üzüm pestili
+fd1749	churchkhela	Cevizli sucuk
+fd1750	fresh jujube	Taze hünnap
+fd1751	winter jujube	Kış hünnabı
+fd1752	Deglet Nour dates	Deglet Nour hurması
+fd1753	Ajwa dates	Acve hurması
+fd1754	fresh Barhi dates	Taze Barhi hurması
+fd1755	crispy dried jujube	Çıtır kuru hünnap
+fd1756	ejiao jujubes	Eşek derisi jelatinli hünnap
+fd1757	walnut-stuffed jujube	Cevizli hünnap
+fd1758	jujube tea	Hünnap çayı
+fd1759	date and walnut candy	Hünnaplı cevizli şekerleme
+fd1760	dried yangmei	Kuru yangmei
+fd1761	jiayingzi preserved plum	Jiayingzi (Çin tatlı kuru eriği)
+fd1762	tangerine peel plums	Mandalina kabuklu kuru erik
+fd1763	sugar-frosted preserved plum	Şeker kaplı tuzlu kuru erik
+fd1764	Chinese white olive	Çin zeytini
+fd1765	chamoy	Chamoy (Meksika acılı meyve sosu)
+fd1766	fig jam	İncir reçeli
+fd1767	mincemeat	Noel turtası içi (mincemeat)
+fd1768	pâtes de fruits	Fransız meyve jölesi şekerlemesi
+fd1769	pastila	Pastila (Rus elma şekerlemesi)
+fd1770	qamar al-din drink	Kamereddin şerbeti
+fd1771	Dunhuang dried apricot drink	Dunhuang usulü kuru kayısı içeceği
+fd1772	dried fruit kompot (uzvar)	Kuru meyve hoşafı (uzvar)
+fd1774	orange blossom water	Portakal çiçeği suyu
+fd1779	rosebud tea	Gül goncası çayı
+fd1782	cherry blossom tea	Kiraz çiçeği çayı
+fd1786	butterfly pea tea	Mavi kelebek sarmaşığı çayı
+fd1787	osmanthus tea	Osmanthus çayı
+fd1792	five-flower tea	Beş çiçek çayı
+fd1793	Chinese hickory nut	Çin hikori cevizi
+fd1794	black walnut	Kara ceviz
+fd1795	fresh walnut	Taze ceviz
+fd1796	green almonds	Çağla badem
+fd1797	sweet apricot kernels	Tatlı kayısı çekirdeği
+fd1798	candlenut	Kandil cevizi
+fd1799	olive kernels	Zeytin çekirdeği içi
+fd1800	acorn	Meşe palamudu
+fd1801	fox nuts	Dikenli nilüfer tohumu
+fd1802	roasted makhana	Makhana (patlatılmış nilüfer tohumu)
+fd1803	water caltrop	Göl kestanesi
+fd1804	carob	Keçiboynuzu
+fd1805	carob molasses	Keçiboynuzu pekmezi
+fd1806	tiger nuts	Yer bademi
+fd1807	salted pistachios	Tuzlu Antep fıstığı
+fd1808	salted almonds	Tuzlu badem
+fd1809	honey butter almonds	Ballı tereyağlı badem
+fd1810	sugar-roasted almonds	Şekerde kavrulmuş badem
+fd1811	candied walnuts	Şekerli ceviz
+fd1812	marrons glacés	Kestane şekeri
+fd1813	milk-flavoured macadamias	Süt aromalı makadamya
+fd1814	cashew butter	Kaju ezmesi
+fd1815	praline paste	Pralin ezmesi
+fd1816	orgeat	Badem şurubu (orgeat)
+fd1817	turrón	Turrón (İspanyol bademli nugası)
+fd1818	gianduja	Gianduja
+fd1819	fried peanuts	Yağda kızarmış yer fıstığı
+fd1820	five-spice peanuts	Beş baharatlı yer fıstığı
+fd1821	garlic peanuts	Sarımsaklı yer fıstığı
+fd1822	crunchy peanut butter	Parçacıklı fıstık ezmesi
+fd1823	peanut crisp candy	Çıtır yer fıstıklı şekerleme
+fd1824	paçoca	Paçoca (Brezilya yer fıstığı tatlısı)
+fd1825	mazapán de cacahuate	Mazapán (Meksika yer fıstığı ezmesi)
+fd1826	lupin beans	Acı bakla
+fd1827	roasted watermelon seeds	Kavrulmuş karpuz çekirdeği
+fd1828	five-spice sunflower seeds	Beş baharatlı ay çekirdeği
+fd1829	hemp seeds	Kenevir tohumu
+fd1830	perilla seeds	Perilla tohumu
+fd1831	basil seeds	Fesleğen tohumu
+fd1832	honey locust seeds	Gladiçya tohumu
+fd1833	pumpkin seed oil	Kabak çekirdeği yağı
+fd1834	sunflower halva	Ay çekirdeği helvası
+fd1835	kozinaki	Kozinaki (Gürcü çerez krokanı)
+fd1836	black sesame balls	Siyah susam topu
+fd1837	nut bar	Kuruyemiş barı
+fd1838	dukkah	Dukkah
+fd1839	walnut milk	Ceviz sütü
+fd1840	peanut milk	Yer fıstığı sütü
+fd1841	horchata de chufa	Yer bademi sütü (horchata)
+fd1842	short-grain japonica rice	Kısa taneli japonika pirinci
+fd1843	long-grain indica rice	Uzun taneli indika pirinci
+fd1844	Arborio rice	Arborio pirinci
+fd1845	red rice	Kırmızı pirinç
+fd1846	black glutinous rice	Siyah yapışkan pirinç
+fd1847	sprouted brown rice	Filizlenmiş esmer pirinç
+fd1848	wild rice	Yabani pirinç
+fd1849	flattened rice (poha)	Ezilmiş pirinç pulu
+fd1850	sorghum grain	Sorgum
+fd1851	glutinous millet	Yapışkan darı
+fd1852	finger millet	Parmak darı
+fd1853	pearl millet	İnci darı
+fd1854	highland barley	Tibet arpası
+fd1855	steel-cut oats	Çelik kesim yulaf
+fd1856	wheat berries	Aşurelik buğday
+fd1857	freekeh	Firik
+fd1858	wheat germ	Buğday ruşeymi
+fd1859	wheat bran	Buğday kepeği
+fd1860	cracked corn	Kırık mısır
+fd1861	hominy	Kabuksuz iri mısır (hominy)
+fd1862	bread flour	Ekmeklik un
+fd1863	cake flour	Kek unu
+fd1864	whole wheat flour	Tam buğday unu
+fd1865	self-raising flour	Kabartma tozlu un
+fd1866	rye flour	Çavdar unu
+fd1867	buckwheat flour	Karabuğday unu
+fd1868	oat flour	Yulaf unu
+fd1869	naked oat flour	Çıplak yulaf unu
+fd1870	rice flour	Pirinç unu
+fd1871	glutinous rice flour	Yapışkan pirinç unu
+fd1872	masa harina	Masa harina (tortilla unu)
+fd1873	cornstarch	Mısır nişastası
+fd1874	potato starch	Patates nişastası
+fd1875	sweet potato starch	Tatlı patates nişastası
+fd1876	tapioca starch	Tapyoka nişastası
+fd1877	wheat starch	Buğday nişastası
+fd1878	mung bean starch	Maş fasulyesi nişastası
+fd1879	kudzu starch	Kudzu nişastası
+fd1880	lotus root starch	Lotus kökü nişastası
+fd1881	water chestnut starch	Su kestanesi nişastası
+fd1882	sago pearls	Sago incisi
+fd1883	toasted rice powder	Kavrulmuş pirinç tozu
+fd1884	pancake mix	Pankek karışımı
+fd1885	tempura flour	Tempura unu
+fd1886	toasted flour gruel	Kavrulmuş un bulamacı
+fd1887	misugaru	Misugaru (Kore kavrulmuş tahıl tozu)
+fd1888	instant cereal drink	Hazır tahıl içeceği
+fd1889	bran flakes	Kepek gevreği
+fd1890	wheat biscuit cereal	Buğday bisküvisi gevreği
+fd1891	shredded wheat	Tel buğday gevreği
+fd1892	frosted corn flakes	Şekerli mısır gevreği
+fd1893	crisped rice cereal	Pirinç gevreği
+fd1894	honey oat rings	Ballı yulaf halkası
+fd1895	chocolate cereal	Çikolatalı gevrek
+fd1896	cinnamon squares cereal	Tarçınlı gevrek
+fd1897	multigrain bread	Çok tahıllı ekmek
+fd1898	pumpernickel	Pumpernickel (Alman çavdar ekmeği)
+fd1899	Borodinsky bread	Borodinski ekmeği
+fd1900	Irish soda bread	İrlanda sodalı ekmeği
+fd1901	hamburger bun	Hamburger ekmeği
+fd1902	hot dog bun	Sosisli sandviç ekmeği
+fd1903	kaiser roll	Kaiser ekmeği
+fd1904	rye crispbread	Çıtır çavdar ekmeği
+fd1905	pão francês	Brezilya usulü küçük baget (pão francês)
+fd1906	bolillo	Bolillo (Meksika ekmeği)
+fd1907	concha	Concha (Meksika tatlı çöreği)
+fd1908	challah	Hala ekmeği
+fd1909	matzo	Matza (hamursuz)
+fd1910	taralli	Taralli
+fd1911	salt butter roll	Tuzlu tereyağlı çörek
+fd1912	cream cheese garlic bread	Krem peynirli sarımsaklı ekmek
+fd1913	coconut bun	Hindistan cevizli çörek
+fd1914	panko	Panko
+fd1915	fried dough strands	Kızarmış hamur telleri (sanzi)
+fd1916	fried dough cake	Kızarmış yassı hamur
+fd1917	griddled cornmeal cake	Sacda mısır ekmeği
+fd1918	baiji flatbread bun	Baiji ekmeği
+fd1919	layered flatbread	Kat kat yassı ekmek
+fd1920	thin spring pancakes	İnce bahar yufkası
+fd1921	sticky rice roll with youtiao	Youtiaolu yapışkan pirinç rulosu
+fd1922	paratha	Paratha
+fd1923	aloo paratha	Patatesli paratha
+fd1924	makki roti	Makki roti (Hint mısır ekmeği)
+fd1925	idli	İdli
+fd1926	uttapam	Uttapam
+fd1927	appam	Appam
+fd1928	dhokla	Dhokla
+fd1929	papadum	Papadum
+fd1930	flour tortilla	Buğday unu tortillası
+fd1931	tostada	Tostada
+fd1932	taco shell	Taco kabuğu
+fd1933	arepa	Arepa
+fd1934	pupusa	Pupusa
+fd1935	gordita	Gordita
+fd1936	sopaipilla	Sopaipilla
+fd1937	piadina	Piadina
+fd1938	tarte flambée	Alsas usulü ince pizza (tarte flambée)
+fd1939	galette bretonne	Bröton karabuğday krepi
+fd1940	blini	Blini
+fd1941	oladyi	Oladi (kabarık Rus pankeki)
+fd1942	lahmacun	Lahmacun
+fd1943	gözleme	Gözleme
+fd1944	bazlama	Bazlama
+fd1945	poğaça	Poğaça
+fd1946	aish baladi	Mısır usulü pide (aish baladi)
+fd1947	manakish	Zahterli pide (menakiş)
+fd1948	saj bread	Sac ekmeği
+fd1949	khobz	Fas ekmeği (khobz)
+fd1950	msemen	Msemen (Fas katmeri)
+fd1951	pajeon	Pajeon (Kore yeşil soğanlı krepi)
+fd1952	bindaetteok	Bindaetteok (Kore maş fasulyeli krepi)
+fd1953	martabak	Martabak
+fd1954	brown sugar steamed triangles	Esmer şekerli buhar üçgeni
+fd1955	dumpling wrappers	Çin mantısı yufkası
+fd1956	wonton wrappers	Wonton yufkası
+fd1957	spring roll wrappers	Çin böreği yufkası
+fd1958	rice paper wrappers	Pirinç yufkası
+fd1959	Maultaschen	Maultaschen (Alman mantısı)
+fd1960	potato dumplings (Knödel)	Patates hamuru topu (Knödel)
+fd1961	Schupfnudeln	Schupfnudeln (parmak patates eriştesi)
+fd1962	taro cake	Taro keki
+fd1963	kirimochi	Kirimochi (kuru Japon pirinç keki)
+fd1964	ketupat	Ketupat
+fd1965	lontong	Lontong
+fd1966	rice with vermicelli	Şehriyeli pilav
+fd1967	koshari	Koşari
+fd1968	khichdi	Khichdi (Hint mercimekli lapası)
+fd1969	dried wheat noodles	Kuru buğday eriştesi
+fd1970	hand-rolled noodles	El açması erişte
+fd1971	yi mein	Yi mein
+fd1972	thin salted wheat vermicelli	Tuzlu ince buğday şehriyesi
+fd1974	cat's ear noodles	Kedi kulağı eriştesi
+fd1975	buckwheat pressed noodles	Preslenmiş karabuğday eriştesi
+fd1976	steamed oat noodle rolls	Buharda yulaf eriştesi ruloları
+fd1977	sweet potato noodles	Tatlı patates eriştesi
+fd1978	mung bean sheet jelly	Maş fasulyesi nişastası yaprağı
+fd1979	rice pin noodles	İğne pirinç eriştesi
+fd1980	jjolmyeon	Jjolmyeon (Kore lastik eriştesi)
+fd1981	sujebi	Sujebi (Kore hamur parçalı çorbası)
+fd1982	wholemeal pasta	Tam buğday makarnası
+fd1983	angel hair pasta	Melek saçı makarna
+fd1984	linguine	Linguine
+fd1985	tagliatelle	Tagliatelle
+fd1986	fettuccine	Fettuccine
+fd1987	bucatini	Bucatini
+fd1988	farfalle	Kelebek makarna
+fd1989	conchiglie	Deniz kabuğu makarna
+fd1990	orecchiette	Orecchiette
+fd1991	orzo	Arpa şehriye
+fd1992	rigatoni	Rigatoni
+fd1993	cannelloni	Cannelloni
+fd1994	fideos	Fideo (kısa İspanyol şehriyesi)
+fd1995	alphabet pasta	Harf şehriye
+fd1996	pearl couscous	İri taneli kuskus
+fd1997	grits	Grits (Amerikan mısır lapası)
+fd1998	pearl barley porridge	İnci arpa lapası
+fd1999	upma	Upma (Hint irmik lapası)
+fd2000	atole	Atole (Meksika mısır içeceği)
+fd2001	demerara sugar	Demerara şekeri
+fd2002	panela	Panela (ham kamış şekeri)
+fd2003	jaggery	Jaggery (Hint ham şekeri)
+fd2004	vanilla sugar	Vanilyalı şeker
+fd2005	corn syrup	Mısır şurubu
+fd2006	high-fructose corn syrup	Yüksek fruktozlu mısır şurubu
+fd2007	rice syrup	Pirinç şurubu
+fd2008	sugar beet syrup	Şeker pancarı şurubu
+fd2009	erythritol	Eritritol
+fd2010	xylitol	Ksilitol
+fd2011	stevia sweetener	Stevya
+fd2012	sugar sprinkles	Renkli pasta süsü
+fd2013	cookie dough	Kurabiye hamuru
+fd2014	pizza dough	Pizza hamuru
+fd2015	custard powder	Krem pastacı tozu
+fd2016	cream of tartar	Krem tartar
+fd2017	almond extract	Badem özütü
+fd2018	fresh yeast	Yaş maya
+fd2019	gram flour	Nohut unu
+fd2020	urad beans	Urad fasulyesi
+fd2021	soybean oil	Soya yağı
+fd2022	almond flour	Badem unu
+fd2023	corn oil	Mısır yağı
+fd2024	rice bran oil	Pirinç kepeği yağı
+fd2025	safflower oil	Aspir yağı
+fd2026	camellia oil	Kamelya yağı
+fd2027	linseed oil	Keten tohumu yağı
+fd2028	perilla oil	Perilla yağı
+fd2029	tahini sauce	Tahin sosu
+fd2030	furikake	Furikake (Japon pilav çeşnisi)
+fd2031	coconut cream	Hindistan cevizi kreması
+fd2032	coconut chutney	Hindistan cevizi çatnisi
+fd2033	Chinkiang vinegar	Zhenjiang siyah sirkesi
+fd2034	Japanese black vinegar	Japon siyah sirkesi
+fd2035	sushi vinegar	Suşi sirkesi
+fd2036	white wine vinegar	Beyaz şarap sirkesi
+fd2037	sherry vinegar	Şeri sirkesi
+fd2038	malt vinegar	Malt sirkesi
+fd2039	chopped salted chillies	Tuzlu kıyılmış acı biber
+fd2040	pickled jalapeños	Jalapeño turşusu
+fd2041	sweet pickle relish	Tatlı turşu ezmesi (relish)
+fd2042	piccalilli	Piccalilli (İngiliz hardallı turşusu)
+fd2043	tamari	Tamari
+fd2044	seasoned soy sauce for steamed fish	Buharda balık için soya sosu
+fd2045	kecap manis	Kecap manis (tatlı soya sosu)
+fd2046	thick soy paste	Koyu kıvamlı soya sosu
+fd2047	Korean soup soy sauce	Kore çorbalık soya sosu
+fd2048	mentsuyu	Mentsuyu (Japon erişte sosu)
+fd2049	red miso	Kırmızı miso
+fd2050	white miso	Beyaz miso
+fd2051	ssamjang	Ssamjang (Kore dürüm ezmesi)
+fd2052	cheonggukjang	Cheonggukjang (Kore fermente soyası)
+fd2053	chu hou paste	Chu hou sosu
+fd2054	red fermented bean curd	Kırmızı fermente tofu
+fd2055	Thai fermented soybean paste	Tayland fermente soya ezmesi
+fd2056	rice koji	Pirinç kojisi
+fd2057	shio koji	Shio koji (tuzlu koji)
+fd2058	red yeast rice	Kırmızı mayalı pirinç
+fd2059	sake lees	Sake tortusu
+fd2060	okonomiyaki sauce	Okonomiyaki sosu
+fd2061	tonkatsu sauce	Tonkatsu sosu
+fd2062	yakiniku sauce	Yakiniku sosu
+fd2063	seitan	Seitan
+fd2064	Japanese soy dressing	Japon usulü soyalı salata sosu
+fd2065	passata	Domates püresi (passata)
+fd2066	canned chopped tomatoes	Konserve doğranmış domates
+fd2067	pizza sauce	Pizza sosu
+fd2068	pico de gallo	Pico de gallo
+fd2069	salsa verde	Yeşil salsa
+fd2070	sofrito	Sofrito
+fd2071	Turkish pepper paste	Biber salçası
+fd2072	cocktail sauce	Kokteyl sosu
+fd2073	brown sauce	İngiliz kahverengi sosu
+fd2074	chimichurri	Chimichurri
+fd2075	green chutney	Yeşil çatni
+fd2076	ginger scallion sauce	Zencefilli yeşil soğan sosu
+fd2077	Italian seasoning	İtalyan baharat karışımı
+fd2078	Frankfurt green sauce	Frankfurt yeşil sosu
+fd2079	rémoulade	Remulad sos
+fd2080	chive flower paste	Çin frenk soğanı çiçeği ezmesi
+fd2081	dried fenugreek leaves	Kuru çemen yaprağı
+fd2082	Italian dressing	İtalyan salata sosu
+fd2083	ranch dressing	Ranch sos
+fd2084	blue cheese dressing	Küflü peynirli salata sosu
+fd2085	alfredo sauce	Alfredo sos
+fd2086	béarnaise sauce	Bearnez sos
+fd2087	demi-glace	Demi-glace sos
+fd2088	gravy granules	Hazır et sosu granülü
+fd2089	onion gravy	Soğanlı et sosu
+fd2090	dashi	Dashi (Japon balık suyu)
+fd2091	dried anchovy broth	Kuru hamsi suyu
+fd2092	fish stock	Balık suyu
+fd2093	abalone sauce	Deniz kulağı sosu
+fd2094	kala namak	Hint siyah tuzu (kala namak)
+fd2095	vegetarian oyster sauce	Vejetaryen istiridye sosu
+fd2096	mushroom seasoning powder	Mantar çeşnisi
+fd2097	ajwain	Ajwain (Hint kimyonu)
+fd2098	tsaoko	Tsaoko (iri Çin kakulesi)
+fd2099	braising spice bag	Çin usulü haşlama baharatı torbası
+fd2100	Aleppo pepper flakes	Halep biberi
+fd2101	ancho chilli	Ancho biberi
+fd2102	guajillo chilli	Guajillo biberi
+fd2103	Buffalo sauce	Buffalo sos
+fd2104	piri-piri sauce	Piri piri sosu
+fd2105	garlic chilli sauce	Sarımsaklı acı biber sosu
+fd2106	nam prik pao	Nam prik pao (Tayland kavrulmuş biber ezmesi)
+fd2107	enchilada sauce	Enchilada sosu
+fd2108	adjika	Acika
+fd2109	Sichuan pepper oil	Siçuan biberi yağı
+fd2110	mountain pepper (litsea)	Dağ biberi (litsea)
+fd2111	black pepper sauce	Karabiber sosu
+fd2112	lemon pepper	Limonlu karabiber
+fd2113	wholegrain mustard	Taneli hardal
+fd2114	honey mustard	Ballı hardal
+fd2115	Bavarian sweet mustard	Bavyera tatlı hardalı
+fd2116	karashi mustard	Karashi (Japon hardalı)
+fd2117	mustard powder	Hardal tozu
+fd2118	yellow curry paste	Sarı köri ezmesi
+fd2119	panang curry paste	Panang köri ezmesi
+fd2120	chaat masala	Chaat masala
+fd2121	sambar powder	Sambar baharatı
+fd2122	tandoori masala	Tandoori baharatı
+fd2123	panch phoron	Panch phoron (Bengal beş tohumu)
+fd2124	taco seasoning	Taco baharatı
+fd2125	Cajun seasoning	Cajun baharatı
+fd2126	barbecue skewer spice	Mangal şiş baharatı
+fd2127	annatto	Annatto
+fd2128	garlic salt	Sarımsaklı tuz
+fd2129	toum	Toum (Lübnan sarımsak sosu)
+fd2130	tamarind chutney	Demirhindi çatnisi
+fd2131	tkemali sauce	Tkemali (Gürcü erik sosu)
+fd2132	Japanese mayonnaise	Japon mayonezi
+fd2133	sirloin steak	Kontrfile biftek
+fd2134	T-bone steak	T-bone biftek
+fd2135	tomahawk steak	Tomahawk biftek
+fd2136	rump steak	But biftek
+fd2137	flank steak	Böğür biftek (flank)
+fd2138	skirt steak	Etek biftek (skirt)
+fd2139	picanha	Picanha
+fd2140	beef chuck	Dana gerdan
+fd2141	beef short ribs	Dana kısa kaburga
+fd2142	oxtail	Dana kuyruğu
+fd2143	beef cheek	Dana yanağı
+fd2144	minced beef	Dana kıyma
+fd2145	wagyu	Wagyu eti
+fd2146	buffalo meat	Manda eti
+fd2147	yak meat	Yak eti
+fd2148	horse meat	At eti
+fd2149	donkey meat	Eşek eti
+fd2150	kangaroo meat	Kanguru eti
+fd2151	mutton	Koyun eti
+fd2152	goat meat	Keçi eti
+fd2153	lamb shoulder	Kuzu kol
+fd2154	lamb spine	Kuzu omurgası
+fd2155	thin-sliced lamb rolls	İnce dilim kuzu eti ruloları
+fd2156	pork spare ribs	Domuz kaburgası
+fd2157	pork shoulder	Domuz kol eti
+fd2158	pork hock	Domuz incik
+fd2159	fresh pork leg	Domuz but
+fd2160	pork tenderloin	Domuz bonfile
+fd2161	pork jowl	Domuz gıdısı
+fd2162	minced pork	Domuz kıyması
+fd2163	black pig pork	Siyah domuz eti
+fd2164	pork back fat	Domuz sırt yağı
+fd2165	cooked ham	Pişmiş jambon
+fd2166	jamón serrano	Serrano jambonu
+fd2167	presunto	Presunto (Portekiz jambonu)
+fd2168	Xuanwei ham	Xuanwei jambonu
+fd2169	gammon	Gammon (çiğ salamura jambon)
+fd2170	honey-glazed ham	Bal kaplamalı jambon
+fd2171	turkey ham	Hindi jambonu
+fd2172	back bacon	Sırt bacon
+fd2173	turkey bacon	Hindi bacon
+fd2174	lardons	Küp doğranmış bacon
+fd2175	pancetta	Pancetta
+fd2176	guanciale	Guanciale
+fd2177	salo	Salo (tuzlanmış domuz yağı)
+fd2178	coppa	Coppa
+fd2179	bresaola	Bresaola
+fd2180	pastirma	Pastırma
+fd2181	carne seca	Carne seca (Brezilya kuru eti)
+fd2182	dendeng	Dendeng (Endonezya tatlı kuru eti)
+fd2183	beef floss	Didiklenmiş kuru dana eti
+fd2184	bratwurst	Bratwurst
+fd2185	Weisswurst	Weisswurst
+fd2186	Mettwurst	Mettwurst
+fd2187	bologna sausage	Bologna salamı
+fd2188	salsiccia	Salsiccia (İtalyan çiğ sosisi)
+fd2189	pepperoni	Pepperoni
+fd2190	saucisson sec	Fransız kuru sosisi (saucisson sec)
+fd2191	merguez	Merguez
+fd2192	andouillette	Andouillette
+fd2193	boudin blanc	Boudin blanc
+fd2194	salchichón	Salchichón
+fd2195	Mexican chorizo	Meksika chorizosu
+fd2196	chorizo criollo	Arjantin chorizosu
+fd2197	linguiça	Linguiça
+fd2198	doktorskaya sausage	Doktorskaya salamı
+fd2199	servelat	Servelat
+fd2200	kabanos	Kabanos
+fd2201	kielbasa	Kielbasa
+fd2202	sucuk	Sucuk
+fd2203	makanek	Makanek (Lübnan küçük sosisi)
+fd2204	British banger	İngiliz sosisi
+fd2205	breakfast sausage	Kahvaltı sosisi
+fd2206	andouille	Andouille
+fd2207	Harbin red sausage	Harbin kırmızı sosisi
+fd2208	Chinese ham sausage	Çin jambonlu sosisi
+fd2209	starch sausage	Nişasta sosisi
+fd2210	cocktail sausages	Kokteyl sosis
+fd2211	Taiwanese sausage	Tayvan sosisi
+fd2212	Sichuan mala sausage	Siçuan usulü mala sosisi
+fd2213	Cantonese liver sausage	Kanton usulü ciğer sosisi
+fd2214	sai ua	Sai ua (Kuzey Tayland sosisi)
+fd2215	naem	Naem (Tayland ekşi domuz sosisi)
+fd2216	sai krok Isan	Sai krok Isan (Tayland ekşi sosisi)
+fd2217	mu yo	Mu yo (Tayland domuz sucuğu)
+fd2218	chicken sausage	Tavuk sosis
+fd2219	kazy horse sausage	Kazı (at sucuğu)
+fd2220	chicken drumstick	Tavuk baget
+fd2221	chicken drumettes	Tavuk kanat kökü
+fd2222	minced chicken	Tavuk kıyması
+fd2223	free-range chicken	Köy tavuğu
+fd2224	yellow-feathered chicken	Sarı tüylü tavuk
+fd2225	silkie chicken	İpek tavuğu
+fd2226	stewing hen	Çorbalık tavuk
+fd2227	poussin	Yavru piliç
+fd2228	guinea fowl	Beç tavuğu
+fd2229	squab	Güvercin yavrusu
+fd2230	quail	Bıldırcın
+fd2231	duck leg	Ördek but
+fd2232	turkey leg	Hindi but
+fd2233	duck egg	Ördek yumurtası
+fd2234	goose egg	Kaz yumurtası
+fd2235	pigeon egg	Güvercin yumurtası
+fd2236	free-range egg	Köy yumurtası
+fd2237	Korean roasted eggs	Kore usulü fırınlanmış yumurta
+fd2238	pickled eggs	Yumurta turşusu
+fd2239	carton liquid egg	Sıvı yumurta
+fd2240	Nanjing pressed duck	Nanjing preslenmiş ördeği
+fd2241	soy-cured duck	Soya soslu kürlenmiş ördek
+fd2242	air-cured duck	Havada kurutulmuş ördek
+fd2243	ready-to-eat chicken breast	Yemeye hazır tavuk göğsü
+fd2244	canned chicken	Konserve tavuk
+fd2245	pig's heart	Domuz yüreği
+fd2246	pork stomach	Domuz işkembesi
+fd2247	pig's brain	Domuz beyni
+fd2248	pork tongue	Domuz dili
+fd2249	pork skin	Domuz derisi
+fd2250	pig's tail	Domuz kuyruğu
+fd2251	pig's head meat	Domuz kelle eti
+fd2252	pork leg bone	Domuz ilikli kemik
+fd2253	pork tendons	Domuz tendonu
+fd2254	caul fat	Domuz gömlek yağı
+fd2255	beef liver	Dana ciğeri
+fd2256	calf's liver	Süt danası ciğeri
+fd2257	beef heart	Dana yüreği
+fd2258	honeycomb tripe	Petekli işkembe
+fd2259	beef aorta	Dana aortu
+fd2260	beef small intestine	Dana ince bağırsağı
+fd2261	cow foot	Dana paça
+fd2262	sweetbreads	Uykuluk
+fd2263	lamb's liver	Kuzu ciğeri
+fd2264	lamb kidneys	Kuzu böbreği
+fd2265	lamb tripe	Kuzu işkembesi
+fd2266	lamb brains	Kuzu beyni
+fd2267	lamb trotters	Kuzu paça
+fd2268	lamb blood curd	Pıhtılaşmış kuzu kanı
+fd2269	duck blood curd	Pıhtılaşmış ördek kanı
+fd2270	duck gizzards	Ördek taşlığı
+fd2271	duck intestines	Ördek bağırsağı
+fd2272	duck tongues	Ördek dili
+fd2273	duck feet	Ördek ayağı
+fd2274	duck head	Ördek başı
+fd2275	duck liver	Ördek ciğeri
+fd2276	chicken neck	Tavuk boynu
+fd2277	chicken intestines	Tavuk bağırsağı
+fd2278	chicken tail	Tavuk kuyruğu
+fd2279	chicken giblets	Tavuk sakatatı
+fd2280	goose fat	Kaz yağı
+fd2281	beef suet	Dana böbrek yağı
+fd2282	lard scraps	Domuz yağı kıkırdağı
+fd2283	corned beef	Salamura dana eti (corned beef)
+fd2284	tinned corned beef	Konserve salamura dana eti
+fd2285	tushonka	Tuşonka (Rus konserve eti)
+fd2286	tinned braised pork	Konserve soslu domuz eti
+fd2287	rillettes	Rillettes
+fd2288	pâté de campagne	Köy usulü et ezmesi (pâté de campagne)
+fd2289	head cheese	Domuz kellesi söğüşü
+fd2290	liverwurst	Ciğer sosisi (liverwurst)
+fd2291	Leberkäse	Leberkäse
+fd2292	haggis	Haggis
+fd2293	pork pie	İngiliz domuz etli turta
+fd2294	kavurma	Kavurma
+fd2295	khlea	Khlea (Fas usulü kavurma)
+fd2296	kokoreç	Kokoreç
+fd2297	lamb intestines	Kuzu bağırsağı
+fd2298	buzhenina	Bujenina (Rus fırın domuz budu)
+fd2299	kholodets	Holodets (Rus et jölesi)
+fd2301	pig's blood rice cake	Domuz kanlı pirinç keki
+fd2302	Zhenjiang jellied pork	Zhenjiang jöleli domuz eti
+fd2303	beef balls	Çin usulü dana köftesi
+fd2304	chicken meatballs	Tavuk köftesi
+fd2305	burger patty	Hamburger köftesi
+fd2306	chashu	Chashu (Japon domuz rulosu)
+fd2307	cold cuts	Soğuk et tabağı
+fd2308	basashi	Basashi (çiğ at eti)
+fd2309	cow skin crackers	Çıtır dana derisi
+fd2310	cow skin	Dana derisi
+fd2311	pastrami	Pastrami
+fd2312	Texas smoked brisket	Teksas usulü tütsülenmiş dana döş
+fd2313	smoked chicken	Tütsülenmiş tavuk
+fd2314	smoked turkey	Tütsülenmiş hindi
+fd2315	smoked ham	Tütsülenmiş jambon
+fd2316	Black Forest ham	Kara Orman jambonu
+fd2317	speck	Speck
+fd2318	Kassler	Kassler
+fd2319	smoked ham hock	Tütsülenmiş domuz incik
+fd2320	smoked ribs	Tütsülenmiş kaburga
+fd2321	cured pork ribs	Kurutulmuş domuz kaburgası
+fd2322	smoked eggs	Tütsülenmiş yumurta
+fd2323	semi-skimmed milk	Yarım yağlı süt
+fd2324	raw milk	Çiğ süt
+fd2325	lactose-free milk	Laktozsuz süt
+fd2326	buffalo milk	Manda sütü
+fd2327	sheep's milk	Koyun sütü
+fd2328	yak milk	Yak sütü
+fd2329	baked milk	Rus usulü fırınlanmış süt
+fd2330	skimmed milk powder	Yağsız süt tozu
+fd2331	pressed milk tablets	Süt tableti
+fd2332	double cream	Koyu krema
+fd2333	single cream	Sıvı krema
+fd2334	crème fraîche	Crème fraîche
+fd2335	crema mexicana	Meksika ekşi kreması
+fd2336	smetana	Smetana (Rus ekşi kreması)
+fd2337	aerosol whipped cream	Sprey krem şanti
+fd2338	salted butter	Tuzlu tereyağı
+fd2339	cultured butter	Kültürlü tereyağı
+fd2340	garlic butter	Sarımsaklı tereyağı
+fd2341	malai	Malai (Hint kaymağı)
+fd2342	khoya	Khoya (koyulaştırılmış süt)
+fd2343	buffalo mozzarella	Manda mozzarellası
+fd2344	provolone	Provolone peyniri
+fd2345	fontina	Fontina peyniri
+fd2346	Asiago	Asiago peyniri
+fd2347	Comté	Comté peyniri
+fd2348	Reblochon	Reblochon peyniri
+fd2349	raclette cheese	Raclette peyniri
+fd2350	Mimolette	Mimolette peyniri
+fd2351	fromage blanc	Fromage blanc
+fd2352	petit-suisse	Petit-suisse
+fd2353	garlic and herb cheese	Sarımsaklı otlu peynir
+fd2354	Stilton	Stilton peyniri
+fd2355	Red Leicester	Red Leicester peyniri
+fd2356	Wensleydale	Wensleydale peyniri
+fd2357	Monterey Jack	Monterey Jack peyniri
+fd2358	pepper jack	Acı biberli Jack peyniri
+fd2359	cheese curds	Taze peynir topakları
+fd2360	cheese spread	Sürülebilir peynir
+fd2361	Limburger	Limburger peyniri
+fd2362	Butterkäse	Butterkäse peyniri
+fd2363	Edam	Edam peyniri
+fd2364	Maasdam	Maasdam peyniri
+fd2365	brunost	Brunost (Norveç kahverengi peyniri)
+fd2366	queso fresco	Queso fresco (Meksika taze peyniri)
+fd2367	cotija	Cotija peyniri
+fd2368	Oaxaca cheese	Oaxaca peyniri
+fd2369	panela cheese	Panela peyniri
+fd2370	Minas cheese	Minas peyniri
+fd2371	queijo coalho	Coalho peyniri
+fd2372	requeijão	Requeijão (Brezilya krem peyniri)
+fd2373	beyaz peynir	Beyaz peynir
+fd2374	kaşar	Kaşar peyniri
+fd2375	tulum cheese	Tulum peyniri
+fd2376	lor	Lor peyniri
+fd2377	Akkawi	Akkavi peyniri
+fd2378	Nabulsi	Nablus peyniri
+fd2379	Domiati	Dimyat peyniri
+fd2380	Rumi cheese	Rumi peyniri
+fd2381	tvorog	Tvorog (Rus loru)
+fd2382	Adyghe cheese	Çerkes peyniri
+fd2383	sulguni	Sulguni peyniri
+fd2384	bryndza	Bryndza peyniri
+fd2385	rushan	Rushan (Yunnan süt yelpazesi)
+fd2386	rubing	Rubing (Yunnan keçi peyniri)
+fd2387	chhena	Chhena (Hint taze loru)
+fd2388	set yoghurt	Kaymaklı yoğurt
+fd2389	vanilla yoghurt	Vanilyalı yoğurt
+fd2390	honey yoghurt	Ballı yoğurt
+fd2391	yoghurt with granola	Granolalı yoğurt
+fd2392	mishti doi	Mishti doi (Bengal tatlı yoğurdu)
+fd2393	ryazhenka	Ryazhenka (fırınlanmış ekşi süt)
+fd2394	laban	Laban (Arap ayranı)
+fd2395	chaas	Chaas (Hint ayranı)
+fd2396	Beijing milk curd	Pekin usulü süt muhallebisi
+fd2397	fried milk custard	Kızarmış süt muhallebisi
+fd2398	glazed curd bar	Çikolata kaplı lor barı
+fd2399	shrikhand	Shrikhand (safranlı tatlı yoğurt)
+fd2400	rabri	Rabri (Hint koyu sütlü tatlısı)
+fd2401	peda	Peda (Hint sütlü şekerlemesi)
+fd2402	pea milk	Bezelye sütü
+fd2403	hazelnut milk	Fındık sütü
+fd2404	black soya milk	Siyah soya sütü
+fd2405	plant-based whipping cream	Bitkisel krem şanti
+fd2406	vegan cheese	Vegan peynir
+fd2407	soya yoghurt	Soya yoğurdu
+fd2408	coconut yoghurt	Hindistan cevizi yoğurdu
+fd2409	onsen egg	Onsen yumurtası
+fd2410	tiger-skin eggs	Kaplan derisi yumurta
+fd2411	egg dumplings	Yumurta yufkalı mantı
+fd2412	egg tofu	Yumurta tofusu
+fd2413	gyeran-jjim	Gyeran-jjim (Kore buharda yumurtası)
+fd2414	ramen egg	Ramen yumurtası
+fd2415	devilled eggs	Şeytan yumurtası
+fd2416	egg salad	Yumurta salatası
+fd2417	frittata	Frittata
+fd2418	menemen	Menemen
+fd2419	huevos rancheros	Huevos rancheros
+fd2420	egg bhurji	Egg bhurji (Hint baharatlı çırpılmış yumurtası)
+fd2421	son-in-law eggs	Demirhindi soslu kızarmış yumurta
+fd2422	telur balado	Telur balado (sambal soslu yumurta)
+fd2423	egg foo young	Egg foo young (Çin omleti)
+fd2424	plant-based burger patty	Bitkisel burger köftesi
+fd2425	vegetarian sausage	Vejetaryen sosis
+fd2426	vegetarian ham	Vejetaryen jambon
+fd2427	mock duck	Vejetaryen ördek
+fd2428	plant-based nuggets	Bitkisel nugget
+fd2429	vegetarian floss	Vejetaryen didiklenmiş kuru et
+fd2430	textured soya protein	Soya kıyması
+fd2431	fried gluten puffs	Kızarmış gluten topu
+fd2432	pulled jackfruit	Didiklenmiş jak meyvesi
+fd2433	aburaage	Aburaage (kızarmış ince tofu)
+fd2434	smoked tofu	Tütsülenmiş tofu
+fd2435	oncom	Oncom (Endonezya fermente posası)
+fd2436	lemon rice	Limonlu pilav
+fd2437	curd rice	Yoğurtlu pilav
+fd2438	poha	Poha (Hint ezilmiş pirinç yemeği)
+fd2439	mujaddara	Müceddere
+fd2440	maqluba	Maklube
+fd2441	kabsa	Kebse
+fd2442	mandi	Mendi
+fd2443	mansaf	Mensef
+fd2444	tahdig	Tahdig (İran usulü çıtır dipli pilav)
+fd2445	sabzi polo	Otlu İran pilavı (sabzi polo)
+fd2446	chickpea pilaf	Nohutlu pilav
+fd2447	thieboudienne	Thieboudienne (Senegal balıklı pilavı)
+fd2448	beshbarmak	Beşbarmak
+fd2449	macarona bechamel	Mısır usulü beşamelli fırın makarna
+fd2450	navy-style macaroni	Rus usulü kıymalı makarna
+fd2451	chebureki	Çiğ börek
+fd2452	belyashi	Belyaş
+fd2453	cherry varenyky	Vişneli varenyky
+fd2454	kibbeh	İçli köfte
+fd2455	spinach fatayer	Ispanaklı fatayer
+fd2456	pastilla	Pastilla (Fas usulü güvercinli börek)
+fd2457	kachori	Kachori
+fd2458	bhatura	Bhatura
+fd2459	garlic naan	Sarımsaklı naan
+fd2460	masala dosa	Masala dosa
+fd2461	besan chilla	Nohut unlu krep (besan chilla)
+fd2462	kati roll	Kati roll
+fd2463	sfiha	Sfiha (Arap lahmacunu)
+fd2464	dürüm	Dürüm
+fd2465	balık ekmek	Balık ekmek
+fd2466	Ossetian pie	Osetya böreği
+fd2467	cheese blintzes	Peynirli blintz
+fd2468	banitsa	Banitsa
+fd2469	lángos	Lángos
+fd2470	zapiekanka	Zapiekanka
+fd2471	bublik	Bublik
+fd2472	injera	İnjera
+fd2473	Ugandan rolex	Rolex (Uganda yumurtalı dürümü)
+fd2474	bunny chow	Bunny chow
+fd2475	haleem	Haleem (keşkek)
+fd2476	pumpkin millet porridge	Balkabaklı darı lapası
+fd2477	ugali	Ugali
+fd2478	fufu	Fufu
+fd2479	pounded yam	Dövülmüş yam
+fd2480	garri	Garri (manyok irmiği)
+fd2481	attiéké	Attiéké (manyok kuskusu)
+fd2482	rasam	Rasam
+fd2483	thukpa	Thukpa (Tibet erişte çorbası)
+fd2484	molokhia	Mülhiye çorbası
+fd2485	tarhana soup	Tarhana çorbası
+fd2486	ezogelin soup	Ezogelin çorbası
+fd2487	ash reshteh	Aş reşte (İran erişteli ot çorbası)
+fd2488	khash	Haş (paça çorbası)
+fd2489	kharcho	Harço (Gürcü etli pirinç çorbası)
+fd2490	shurpa	Şurpa
+fd2491	solyanka	Solyanka
+fd2492	ukha	Uha (Rus balık çorbası)
+fd2493	rassolnik	Rassolnik (salatalık turşulu çorba)
+fd2494	okroshka	Okroşka (soğuk kvas çorbası)
+fd2495	cold beetroot soup	Soğuk pancar çorbası
+fd2496	sorrel soup	Kuzukulağı çorbası
+fd2497	sauerkraut soup	Lahana turşusu çorbası
+fd2498	żurek	Żurek (Polonya ekşi çavdar çorbası)
+fd2499	meatball soup	Köfte çorbası
+fd2500	tarator	Tarator (Bulgar cacığı)
+fd2501	milk noodle soup	Sütlü şehriye çorbası
+fd2502	egusi soup	Egusi çorbası
+fd2503	pepper soup	Batı Afrika biber çorbası
+fd2504	palm nut soup	Palmiye meyvesi çorbası
+fd2505	ful medames	Ful medames (Mısır bakla yemeği)
+fd2506	fatteh	Fette (yoğurtlu nohutlu ekmek)
+fd2507	couscous with lamb and vegetables	Kuzu etli sebzeli kuskus
+fd2508	kefta tagine	Köfteli tajin
+fd2509	ghormeh sabzi	Gorme sebzi (İran otlu et yemeği)
+fd2510	fesenjan	Fesencan (narlı cevizli tavuk)
+fd2511	abgoosht	Abguşt (İran etli nohut yahnisi)
+fd2512	kuru fasulye	Kuru fasulye
+fd2513	chakhokhbili	Çahohbili (Gürcü domatesli tavuğu)
+fd2514	lobio	Lobio (Gürcü fasulye yemeği)
+fd2515	beef stroganoff	Böf stroganof
+fd2516	pot-roasted beef with potatoes	Güveçte patatesli dana eti
+fd2517	bigos	Bigos (Polonya avcı yahnisi)
+fd2518	chicken paprikash	Paprikalı tavuk
+fd2519	stuffed cabbage rolls	Lahana sarması
+fd2520	doro wat	Doro wat (Etiyopya tavuk yahnisi)
+fd2521	shiro wat	Shiro wat (Etiyopya nohut ezmesi)
+fd2522	misir wat	Misir wat (Etiyopya acılı mercimeği)
+fd2523	chicken yassa	Yassa (limonlu soğanlı tavuk)
+fd2524	efo riro	Efo riro (Yoruba ıspanak yahnisi)
+fd2525	red red	Red red (palm yağlı börülce)
+fd2526	chakalaka	Chakalaka
+fd2527	rogan josh	Rogan josh
+fd2528	vindaloo	Vindaloo
+fd2529	dal makhani	Dal makhani
+fd2530	rajma	Rajma (fasulyeli köri)
+fd2531	sambar	Sambar
+fd2532	kadhi	Kadhi (yoğurtlu nohut unu körisi)
+fd2533	keema	Keema (kıymalı köri)
+fd2534	nihari	Nihari (ağır pişmiş dana incik körisi)
+fd2535	egg curry	Yumurtalı köri
+fd2536	prawn curry	Karidesli köri
+fd2537	matar paneer	Bezelyeli paneer körisi
+fd2538	paneer butter masala	Tereyağlı paneer masala
+fd2539	chicken karahi	Tavuk karahi
+fd2540	seekh kebab	Seekh kebap
+fd2541	chicken tikka	Tavuk tikka
+fd2542	chilli chicken	Hint-Çin usulü acılı tavuk
+fd2543	shish tawook	Şiş tavuk (Lübnan usulü)
+fd2544	joojeh kabab	Cüce kebap (İran usulü safranlı tavuk)
+fd2545	kabab koobideh	Kubide kebap
+fd2546	Adana kebab	Adana kebap
+fd2547	İskender kebab	İskender kebap
+fd2548	köfte	Izgara köfte
+fd2549	karnıyarık	Karnıyarık
+fd2550	moussaka	Musakka
+fd2551	musakhan	Musahhan (sumaklı soğanlı tavuk)
+fd2552	kotlety	Kotleta (Rus köftesi)
+fd2553	ćevapi	Çevapi (Balkan köftesi)
+fd2554	suya	Suya (yer fıstıklı Afrika şişi)
+fd2555	piri-piri chicken	Piri piri tavuk
+fd2556	nyama choma	Nyama choma (Kenya ızgara eti)
+fd2557	boerewors	Boerewors (Güney Afrika sosisi)
+fd2558	midye dolma	Midye dolma
+fd2559	vobla	Vobla (tuzlu kuru Rus balığı)
+fd2560	smoked sprats in oil	Yağda füme çaça balığı
+fd2561	dressed herring salad	Kürk altında ringa salatası
+fd2562	stuffed eggs	Yumurta dolması
+fd2563	baingan bharta	Baingan bharta (Hint köz patlıcan ezmesi)
+fd2564	bhindi masala	Bhindi masala (baharatlı bamya)
+fd2565	jeera aloo	Kimyonlu patates (jeera aloo)
+fd2566	gobi manchurian	Gobi manchurian (soslu kızarmış karnabahar)
+fd2567	fattoush	Fettuş
+fd2568	batata harra	Batata harra (acılı Lübnan patatesi)
+fd2569	green beans in olive oil	Zeytinyağlı taze fasulye
+fd2570	imam bayıldı	İmambayıldı
+fd2571	shepherd's salad	Çoban salatası
+fd2572	çiğ köfte	Çiğ köfte
+fd2573	zaalouk	Zaalouk (Fas patlıcan ezmesi)
+fd2574	vinegret	Vinegret (Rus pancar salatası)
+fd2575	mimosa salad	Mimoza salatası (balıklı yumurtalı)
+fd2576	crab stick salad	Yengeç çubuğu salatası
+fd2577	Korean-style carrot salad	Kore usulü havuç salatası
+fd2578	Shopska salad	Şopska salatası
+fd2579	eggplant caviar	Patlıcan havyarı
+fd2580	squash caviar	Kabak havyarı
+fd2581	sukuma wiki	Sukuma wiki (Kenya karalahana sotesi)
+fd2582	pakora	Pakora (Hint sebze kızartması)
+fd2583	aloo tikki	Aloo tikki (Hint patates köftesi)
+fd2584	vada pav	Vada pav (Hint patatesli sandviçi)
+fd2585	pav bhaji	Pav bhaji
+fd2586	chole bhature	Chole bhature
+fd2587	medu vada	Medu vada (mercimekli Hint halkası)
+fd2588	dahi vada	Dahi vada (yoğurtlu mercimek köftesi)
+fd2589	papdi chaat	Papdi chaat
+fd2590	paneer tikka	Paneer tikka
+fd2591	kottu roti	Kottu roti
+fd2592	hawawshi	Havavşi (Mısır etli pidesi)
+fd2593	kumpir	Kumpir
+fd2594	baursak	Bavırsak
+fd2595	syrniki	Sırniki (Rus peynirli pankeki)
+fd2596	akara	Akara (börülce köftesi)
+fd2597	moin moin	Moin moin (buharda börülce keki)
+fd2598	fried sweet plantain	Kızarmış tatlı plantain
+fd2599	puff-puff	Puff-puff (Batı Afrika lokması)
+fd2600	mandazi	Mandazi (Doğu Afrika çöreği)
+fd2601	sev	Sev (nohut unu çıtırı)
+fd2602	murukku	Murukku
+fd2603	chivda	Chivda (Hint çerez karışımı)
+fd2604	paan	Paan (betel yaprağı sarması)
+fd2605	sushki	Suşki (minik Rus halkası)
+fd2606	rye croutons	Sarımsaklı çavdar ekmeği çıtırı
+fd2607	chin chin	Chin chin (Batı Afrika hamur çerezi)
+fd2608	maamoul	Mamul (hurmalı kurabiye)
+fd2609	ghraybeh	Un kurabiyesi (gureybe)
+fd2610	basbousa	Revani (basbusa)
+fd2611	qatayef	Katayıf (Arap dolgulu tatlı krepi)
+fd2612	chebakia	Şebbakiye (Fas ballı susamlı tatlısı)
+fd2613	jalebi	Jalebi
+fd2614	lokma	Lokma
+fd2615	chak-chak	Çak çak
+fd2616	angel wings	Melek kanadı (pudra şekerli çıtır hamur)
+fd2617	bird's milk cake	Kuş sütü pastası
+fd2618	kartoshka cake	Kartoşka (Rus patates biçimli pastası)
+fd2619	pryanik	Pryanik (Rus ballı kurabiyesi)
+fd2620	vatrushka	Vatruşka (lor peynirli çörek)
+fd2621	tvorog zapekanka	Fırında tvorog keki (zapekanka)
+fd2622	sharlotka	Şarlotka (Rus elmalı keki)
+fd2623	oreshki	Oreşki (ceviz biçimli kurabiye)
+fd2624	kulich	Kuliç (Rus Paskalya çöreği)
+fd2625	pączki	Pączki (Polonya reçelli çöreği)
+fd2626	poppy seed roll	Haşhaşlı rulo
+fd2627	babka	Babka
+fd2628	chimney cake	Baca keki (kürtőskalács)
+fd2629	milk tart	Güney Afrika sütlü tartı
+fd2630	kulfi	Kulfi (Hint dondurması)
+fd2631	ras malai	Ras malai
+fd2632	gajar ka halwa	Havuç helvası (gajar halwa)
+fd2633	sooji halwa	Hint irmik helvası (sooji halwa)
+fd2634	muhallebi	Muhallebi
+fd2635	sütlaç	Fırın sütlaç
+fd2636	ashure	Aşure
+fd2637	dondurma	Maraş dondurması
+fd2638	umm ali	Ümmü Ali
+fd2639	paskha	Pasha (Rus Paskalya peynir tatlısı)
+fd2640	barfi	Barfi (Hint sütlü şekerlemesi)
+fd2641	kaju katli	Kaju katli (Hint kaju ezmesi)
+fd2642	besan laddu	Nohut unlu laddu
+fd2643	soan papdi	Soan papdi (Hint tel helvası)
+fd2644	pişmaniye	Pişmaniye
+fd2646	zefir	Zefir (Rus meyveli marshmallow)
+fd2647	krówki	Krówki (Polonya sütlü karameli)
+fd2648	sirene	Bulgar beyaz peyniri (sirene)
+fd2649	kashkaval	Kaşkaval peyniri
+fd2650	chechil	Çeçil peyniri
+fd2652	falooda	Falooda
+fd2653	turmeric milk	Zerdeçallı süt
+fd2654	sahlab	Salep
+fd2655	noon chai	Keşmir pembe çayı (noon chai)
+fd2656	Turkish tea	Türk çayı
+fd2657	Arabic coffee	Arap kahvesi
+fd2658	South Indian filter coffee	Güney Hindistan filtre kahvesi
+fd2661	lemon mint juice	Naneli limonata
+fd2662	West African ginger drink	Batı Afrika zencefil içeceği
+fd2663	sbiten	Sbiten (ballı baharatlı sıcak içecek)
+fd2664	fireweed tea	Yakı otu çayı
+fd2665	birch sap	Huş ağacı özsuyu
+fd2666	tarragon soda	Tarhunlu gazoz
+fd2667	boza	Boza
+fd2668	slivovitz	Erik rakısı (slivovitz)
+fd2669	şalgam	Şalgam suyu
+fd2670	pink pickled turnips	Pembe şalgam turşusu
+fd2671	pickled tomatoes	Domates turşusu
+fd2673	muhammara	Muhammara
+fd2674	zhug	Zhug (Yemen yeşil acı sosu)
+fd2675	baobab fruit	Baobap meyvesi
+fd2676	berbere	Berbere (Etiyopya baharatı)
+fd2677	chana dal	Chana dal (kırık nohut)
+fd2678	pigeon peas	Güvercin bezelyesi
+fd2679	egusi seeds	Egusi (kavun çekirdeği)
+fd2681	teff	Teff
+fd2682	vermicelli noodles	Tel şehriye
+fd2683	drumstick pods	Moringa kabuğu
+fd2684	bottle gourd	Su kabağı
+fd2685	jute leaves	Mülhiye yaprağı
+fd2686	grass carp	Ot sazanı
+fd2687	crucian carp	Havuz balığı
+fd2688	bighead carp	İri başlı sazan
+fd2689	mandarin fish	Çin mandalina balığı
+fd2690	Wuchang bream	Wuchang çapağı
+fd2691	snakehead fish	Yılanbaş balığı
+fd2692	ricefield eel	Pirinç tarlası yılan balığı
+fd2693	pomfret	Pomfret balığı
+fd2694	grouper	Orfoz
+fd2695	turbot	Kalkan
+fd2696	halibut	Halibut
+fd2697	plaice	Benekli pisi balığı
+fd2698	tongue sole	Çin dil balığı
+fd2699	Spanish mackerel	İspanyol uskumrusu
+fd2700	horse mackerel	İstavrit
+fd2701	yellowtail	Sarıkuyruk
+fd2702	skipjack tuna	Yazılı orkinos
+fd2703	red snapper	Kırmızı mercan balığı
+fd2704	grey mullet	Kefal
+fd2705	swordfish	Kılıç balığı
+fd2706	monkfish	Fener balığı
+fd2707	haddock	Mezgit (haddock)
+fd2708	Alaska pollock	Alaska mezgiti
+fd2709	hake	Berlam
+fd2710	black cod	Kara morina
+fd2711	capelin (shishamo)	Kapelin (shishamo)
+fd2712	milkfish	Süt balığı
+fd2713	pangasius	Pangasius
+fd2714	barramundi	Barramundi
+fd2715	rohu	Rohu sazanı
+fd2716	hilsa	Hilsa balığı
+fd2717	sturgeon	Mersin balığı
+fd2718	zander	Sudak
+fd2719	freshwater perch	Tatlı su levreği
+fd2720	smelt	Gümüş balığı
+fd2721	icefish	Çin buz balığı
+fd2722	gilt-head bream	Çipura
+fd2723	bluefish	Lüfer
+fd2724	Atlantic bonito	Palamut
+fd2725	stingray	İğneli vatoz
+fd2726	smoked eel	Tütsülenmiş yılan balığı
+fd2727	smoked mackerel	Tütsülenmiş uskumru
+fd2728	smoked trout	Tütsülenmiş alabalık
+fd2729	smoked sprats	Tütsülenmiş çaça balığı
+fd2730	gravlax	Gravlax (dereotlu kürlenmiş somon)
+fd2731	sardines in tomato sauce	Domates soslu sardalya
+fd2732	tinned mackerel	Konserve uskumru
+fd2733	tinned salmon	Konserve somon
+fd2735	tinned cod liver	Konserve morina ciğeri
+fd2737	salted cod roe (tarako)	Tarako (tuzlu morina yumurtası)
+fd2738	bottarga	Kefal havyarı (bottarga)
+fd2739	matjes herring	Matjes (Hollanda ringası)
+fd2740	salted herring	Tuzlu ringa balığı
+fd2742	stockfish	Kurutulmuş morina
+fd2743	dried pollock (hwangtae)	Kurutulmuş mezgit (hwangtae)
+fd2744	dried anchovies	Kuru hamsi
+fd2745	conger eel	Mığrı
+fd2746	mud carp	Çamur sazanı
+fd2747	sprat	Çaça balığı
+fd2748	anchovies in vinegar (boquerones)	Sirkeli hamsi (boquerones)
+fd2749	pla ra	Pla ra (Tayland fermente balık ezmesi)
+fd2750	anchovy paste	Ançüez ezmesi
+fd2751	chikuwa	Chikuwa (tüp balık keki)
+fd2752	kamaboko	Kamaboko (Japon balık keki)
+fd2753	fish sausage	Balık sosisi
+fd2754	Fuzhou stuffed fish balls	Fuzhou içli balık köftesi
+fd2755	crispy fried fish skin	Çıtır kızarmış balık derisi
+fd2756	fish crackers (kerupuk ikan)	Endonezya balık cipsi (kerupuk ikan)
+fd2757	tiger prawn	Kaplan karidesi
+fd2758	sweet shrimp (amaebi)	Tatlı karides (amaebi)
+fd2759	northern prawn	Kuzey karidesi
+fd2760	small river shrimp	Küçük nehir karidesi
+fd2761	giant river prawn	Dev nehir karidesi
+fd2762	brown shrimp	Kahverengi karides
+fd2763	langoustine	Norveç ıstakozu (langustin)
+fd2764	swimming crab	Yüzücü yengeç
+fd2765	mud crab	Çamur yengeci
+fd2766	brown crab	Pavurya
+fd2767	snow crab	Kar yengeci
+fd2768	soft-shell crab	Yumuşak kabuklu yengeç
+fd2769	blood cockles	Kanlı kum midyesi
+fd2770	freshwater clams	Tatlı su midyesi
+fd2771	pen shell scallop	Pina
+fd2772	surf clam	Kuzey istiridyesi (hokkigai)
+fd2773	whelk	Deniz salyangozu
+fd2774	babylon snail	Babil salyangozu
+fd2775	baby octopus	Bebek ahtapot
+fd2776	baby squid	Bebek kalamar
+fd2777	tiny dried shrimp	Minik kuru karides
+fd2778	dried cuttlefish	Kurutulmuş mürekkep balığı
+fd2779	salted fermented shrimp (saeujeot)	Saeujeot (Kore tuzlu fermente karidesi)
+fd2780	prawn balls	Karides köftesi
+fd2781	cuttlefish balls	Mürekkep balığı köftesi
+fd2783	sweet and sour fish	Tatlı ekşi balık
+fd2784	West Lake fish in vinegar sauce	Batı Gölü usulü sirke soslu balık
+fd2785	fish fillets in tomato broth	Domatesli suda balık filetosu
+fd2787	steamed hairy crab	Buharda tüylü Çin yengeci
+fd2788	drunken crab	Şarapta sarhoş yengeç
+fd2789	stir-fried squid	Kalamar sote
+fd2790	steamed egg with clams	Kum midyeli buharda yumurta
+fd2791	yusheng raw fish salad	Yusheng (Yeni Yıl çiğ balık salatası)
+fd2792	salt-grilled fish (shioyaki)	Tuzda ızgara balık (shioyaki)
+fd2793	teriyaki yellowtail	Teriyaki soslu sarıkuyruk
+fd2794	fish simmered in sweet soy (nitsuke)	Tatlı soya sosunda pişmiş balık (nitsuke)
+fd2795	breaded fried horse mackerel (aji fry)	Pane istavrit (aji fry)
+fd2797	spicy stir-fried octopus (nakji bokkeum)	Acılı ahtapot sote (nakji bokkeum)
+fd2798	spicy braised ribbonfish (galchi jorim)	Acılı kılkuyruk balığı yahnisi (galchi jorim)
+fd2799	grilled mackerel	Izgara uskumru
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	Kuru hamsi sote (myeolchi bokkeum)
+fd2801	stir-fried fish cake (eomuk bokkeum)	Balık keki sote (eomuk bokkeum)
+fd2803	pulpo a la gallega	Galiçya usulü ahtapot
+fd2804	fried small fish (pescaíto frito)	Küçük balık tava (pescaíto frito)
+fd2805	fish escabeche	Sirkeli kızarmış balık (escabeche)
+fd2806	aguachile	Aguachile (acılı limonlu çiğ karides)
+fd2807	Mexican shrimp cocktail	Meksika usulü karides kokteyli
+fd2808	grilled sardines	Izgara sardalya
+fd2809	moules marinières	Beyaz şaraplı midye
+fd2810	moules-frites	Patates kızartmalı midye
+fd2811	sole meunière	Tereyağlı dil balığı (meunière)
+fd2812	brandade	Brandade (tuzlu morina ezmesi)
+fd2813	fritto misto di mare	Karışık deniz ürünü tava
+fd2814	masala fish fry	Hint baharatlı balık tava
+fd2815	fish tikka	Balık tikka
+fd2816	masgouf	Mazguf (Irak ızgara sazanı)
+fd2817	ikan bakar	Ikan bakar (Endonezya ızgara balığı)
+fd2818	pepes ikan	Pepes ikan (muz yaprağında baharatlı balık)
+fd2819	pecel lele	Pecel lele (samballı kızarmış yayın balığı)
+fd2820	sambal prawns	Sambal soslu karides
+fd2821	Thai steamed fish with lime	Misket limonlu buharda Tayland balığı
+fd2823	yum talay	Yum talay (Tayland deniz ürünleri salatası)
+fd2824	bacalhau à Brás	Yumurtalı patatesli tuzlu morina (à Brás)
+fd2825	bacalhau com natas	Kremalı fırında tuzlu morina
+fd2827	fish in aspic (zalivnaya ryba)	Jöleli balık (zalivnaya)
+fd2828	fish cutlets (kotlety)	Rus usulü balık köftesi
+fd2829	herring in cream sauce	Krema soslu ringa balığı
+fd2831	fried mussels (midye tava)	Midye tava
+fd2832	fried anchovies (hamsi tava)	Hamsi tava
+fd2833	grilled octopus	Izgara ahtapot
+fd2834	salt-baked fish	Tuzda balık
+fd2835	shrimp casserole (karides güveç)	Karides güveç
+fd2836	fish pie	Balıklı patates püreli turta
+fd2837	potato fishcakes	Patatesli balık köftesi
+fd2838	prawn cocktail	Karides kokteyli
+fd2839	crab cakes	Yengeç köftesi
+fd2840	tuna salad	Ton balıklı salata
+fd2841	seafood boil	Baharatlı deniz ürünü haşlaması
+fd2842	spicy fish stew (maeuntang)	Maeuntang (acılı Kore balık çorbası)
+fd2843	dried pollock soup (bugeoguk)	Kurutulmuş mezgit çorbası (bugeoguk)
+fd2844	fish cake soup (eomuk tang)	Balık keki çorbası (eomuk tang)
+fd2845	miso soup with clams	Kum midyeli miso çorbası
+fd2846	moqueca	Moqueca (Brezilya balık yahnisi)
+fd2847	caldeirada	Caldeirada (Portekiz balık yahnisi)
+fd2848	fish tagine with chermoula	Çermulalı balık tajini
+fd2849	seafood hotpot	Deniz ürünlü hot pot
+fd2850	Bengali mustard fish curry	Bengal usulü hardallı balık körisi
+fd2851	asam pedas fish	Asam pedas (ekşi acılı balık)
+fd2852	maki rolls	Maki suşi
+fd2853	chirashi sushi	Chirashi suşi
+fd2854	California roll	California roll
+fd2855	tempura rice bowl (tendon)	Tendon (tempuralı pilav)
+fd2856	tuna mayonnaise rice ball	Ton balıklı mayonezli onigiri
+fd2857	raw fish bibimbap (hoedeopbap)	Çiğ balıklı bibimbap (hoedeopbap)
+fd2858	poke bowl	Poke kâsesi
+fd2859	prawn fried rice	Karidesli kızarmış pirinç
+fd2860	fried rice with salted fish and chicken	Tuzlu balıklı ve tavuklu kızarmış pirinç
+fd2861	black rice with squid ink (arroz negro)	Mürekkep balığı mürekkepli siyah pilav (arroz negro)
+fd2862	seafood risotto	Deniz ürünlü risotto
+fd2863	arroz de marisco	Portekiz deniz ürünlü pilavı
+fd2864	sayadieh	Sayadiye (Arap balıklı pilavı)
+fd2865	prawn biryani	Karidesli biryani
+fd2866	jambalaya	Jambalaya
+fd2867	prawn wonton noodles	Karidesli wontonlu erişte
+fd2868	fish ball noodles	Balık köfteli erişte
+fd2869	clam glass noodles	Kum midyeli cam erişte
+fd2871	clam knife-cut noodles (bajirak kalguksu)	Kum midyeli kalguksu (bajirak)
+fd2872	spaghetti with clams (vongole)	Kum midyeli spagetti (vongole)
+fd2873	seafood spaghetti	Deniz ürünlü spagetti
+fd2874	tuna pasta bake	Fırında ton balıklı makarna
+fd2875	fideuà	Fideuà (deniz ürünlü şehriye)
+fd2876	Spanish mackerel dumplings	İspanyol uskumrulu Çin mantısı
+fd2877	crab roe soup dumplings	Yengeç havyarlı çorbalı mantı
+fd2878	tuna sandwich	Ton balıklı sandviç
+fd2879	bagel with smoked salmon	Somon fümeli bagel
+fd2880	lobster roll	Istakozlu sandviç
+fd2881	herring sandwich (Fischbrötchen)	Ringa balıklı sandviç
+fd2882	fish tacos	Balıklı taco
+fd2883	tuna empanada	Ton balıklı empanada
+fd2884	rasstegai	Rasstegai (balıklı Rus böreği)
+fd2885	blini with caviar	Havyarlı blini
+fd2886	prawn toast	Karidesli kızarmış ekmek
+fd2888	griddled squid skewers	Sacda kalamar şiş
+fd2889	acarajé	Acarajé (karidesli börülce köftesi)
+fd2890	fish burger	Balık burger
+fd2891	garlic scapes	Sarımsak çiçek sapı
+fd2892	blanched garlic shoots	Sarı sarımsak filizi
+fd2893	Chinese chive flowers	Çin frenk soğanı çiçeği
+fd2894	rakkyo bulbs	Rakkyo soğanı
+fd2895	wild Chinese garlic	Yabani Çin sarımsağı
+fd2896	Mongolian chives	Moğol frenk soğanı
+fd2897	single-clove garlic	Tek diş sarımsak
+fd2898	black garlic	Siyah sarımsak
+fd2899	sweet onion	Tatlı soğan
+fd2900	ramps	Amerikan yabani pırasası (ramps)
+fd2901	calçots	Calçot (Katalan yeşil soğanı)
+fd2902	Shanghai bok choy	Şanghay bok choy
+fd2903	baby pak choi greens	Bebek bok choy
+fd2904	tatsoi	Tatsoi
+fd2905	purple choy sum	Mor choy sum
+fd2906	broccoli rabe	Rapini
+fd2907	baby mustard buds	Bebek hardal tomurcuğu
+fd2908	fresh mustard stem	Taze hardal sapı
+fd2909	root mustard	Hardal kökü
+fd2910	heading mustard	Baş hardal
+fd2911	pointed cabbage	Sivri lahana
+fd2912	savoy cabbage	Milano lahanası
+fd2913	spring greens	Bahar lahanası
+fd2914	collard greens	Karalahana
+fd2915	cavolo nero	Toskana kara lahanası (cavolo nero)
+fd2916	purple sprouting broccoli	Mor filizli brokoli
+fd2917	loose-curd cauliflower	Gevşek başlı karnabahar
+fd2918	mizuna	Mizuna
+fd2919	komatsuna	Komatsuna
+fd2920	radish greens	Turp yaprağı
+fd2921	green radish	Yeşil turp
+fd2922	watermelon radish	Karpuz turpu
+fd2923	chonggak radish	Chonggak turpu
+fd2924	swede	Rutabaga
+fd2925	radish sprouts	Turp filizi
+fd2926	broccoli sprouts	Brokoli filizi
+fd2927	wild rocket	Yabani roka
+fd2928	frozen broccoli	Dondurulmuş brokoli
+fd2929	eddoes	Küçük taro (eddo)
+fd2930	betel-nut taro	Lipu tarosu
+fd2931	ube	Ube (mor yam)
+fd2932	honey sweet potato	Ballı tatlı patates
+fd2933	white-fleshed sweet potato	Beyaz etli tatlı patates
+fd2934	waxy potato	Mumsu patates
+fd2935	purple potato	Mor patates
+fd2936	chuño	Chuño (And kurutulmuş patatesi)
+fd2937	instant mashed potato	Hazır patates püresi
+fd2938	frozen chips	Dondurulmuş patates kızartması
+fd2939	baby carrots	Bebek havuç
+fd2940	purple carrot	Mor havuç
+fd2941	arrowroot	Ararot
+fd2942	kudzu root	Kudzu kökü
+fd2943	yacon	Yakon
+fd2944	arracacha	Arracacha
+fd2945	oca	Oka
+fd2946	salsify	Teke sakalı
+fd2947	parsley root	Maydanoz kökü
+fd2948	lotus rootlets	Lotus filizi
+fd2949	Chinese artichoke	Çin enginarı
+fd2950	bellflower root	Çan çiçeği kökü (doraji)
+fd2951	yam bulbils	Yam yumrucuğu
+fd2952	dried Chinese yam slices	Kuru Çin yamı dilimi
+fd2953	dried shredded daikon	Tel tel kuru daikon
+fd2954	winter bamboo shoots	Kış bambu filizi
+fd2955	spring bamboo shoots	Bahar bambu filizi
+fd2956	dried bamboo shoots	Kuru bambu filizi
+fd2957	tinned bamboo shoots	Konserve bambu filizi
+fd2958	menma	Menma (ramen bambu filizi)
+fd2959	beefsteak tomato	Et domatesi
+fd2960	plum tomato	Erik domates
+fd2961	heirloom tomato	Ata tohumu domates
+fd2962	tinned tomatoes	Konserve domates
+fd2963	tomatillo	Tomatillo
+fd2964	yellow bell pepper	Sarı dolmalık biber
+fd2965	roasted peppers in a jar	Kavanozda közlenmiş biber
+fd2966	piquillo peppers	Piquillo biberi
+fd2967	long Chinese aubergine	Uzun Çin patlıcanı
+fd2968	round aubergine	Bostan patlıcanı
+fd2969	Thai eggplant	Tayland patlıcanı
+fd2970	pea eggplant	Bezelye patlıcanı
+fd2971	jiló	Jiló (Brezilya acı patlıcanı)
+fd2972	dried aubergine shells	Dolmalık kuru patlıcan
+fd2973	ridge gourd	Köşeli lif kabağı
+fd2974	snake gourd	Yılan kabağı
+fd2975	ivy gourd	Sarmaşık kabağı (tindora)
+fd2976	pointed gourd	Sivri kabak (parwal)
+fd2977	tinda	Tinda
+fd2978	white bitter melon	Beyaz kudret narı
+fd2979	kanpyo	Kanpyo (kuru su kabağı şeridi)
+fd2980	pattypan squash	Patisson kabağı
+fd2981	spaghetti squash	Spagetti kabağı
+fd2982	red kuri squash	Hokkaido kabağı
+fd2983	tinned pumpkin purée	Konserve balkabağı püresi
+fd2984	English cucumber	İngiliz salatalığı
+fd2985	northern Chinese field cucumber	Kuzey Çin tarla salatalığı
+fd2986	old cucumber	Olgun salatalık
+fd2987	snake melon	Acur
+fd2988	maxixe	Maxixe
+fd2989	waxy corn	Mumsu mısır
+fd2990	vacuum-packed corn cob	Vakumlu haşlanmış mısır
+fd2991	frozen sweetcorn	Dondurulmuş mısır
+fd2992	tinned hominy	Konserve kabuksuz mısır (hominy)
+fd2993	choclo	Choclo (iri taneli Peru mısırı)
+fd2994	frozen peas	Dondurulmuş bezelye
+fd2995	sugar snap peas	Şeker bezelyesi
+fd2996	haricots verts	İnce Fransız fasulyesi
+fd2997	wax beans	Sarı taze fasulye
+fd2998	romano beans	Yassı taze fasulye
+fd2999	northeast Chinese fat beans	Kuzeydoğu Çin yağlı fasulyesi
+fd3000	runner beans	Ateş çiçeği fasulyesi
+fd3001	tinned green beans	Konserve taze fasulye
+fd3002	dried long beans	Kuru börülce kabuğu
+fd3003	hyacinth beans	Lablab fasulyesi
+fd3004	winged beans	Kanatlı fasulye
+fd3005	romaine lettuce	Roma marulu
+fd3006	butterhead lettuce	Yağlı marul
+fd3007	little gem lettuce	Bebek marul (little gem)
+fd3008	lamb's lettuce	Kuzu gevreği
+fd3009	radicchio	Radicchio
+fd3010	Belgian endive	Belçika hindibası
+fd3011	escarole	Escarole
+fd3012	celtuce leaves	Sap marul yaprağı
+fd3013	dried celtuce stems	Kuru sap marul
+fd3014	ice plant	Buz otu
+fd3015	baby spinach	Bebek ıspanak
+fd3016	frozen spinach	Dondurulmuş ıspanak
+fd3017	beet greens	Pancar yaprağı
+fd3018	red amaranth	Kırmızı amarant yaprağı
+fd3019	Okinawan spinach	Okinawa ıspanağı
+fd3020	katuk	Katuk
+fd3021	cassava leaves	Manyok yaprağı
+fd3022	papaya leaves	Papaya yaprağı
+fd3023	taro leaves	Taro yaprağı
+fd3024	pumpkin vine tips	Balkabağı filizi
+fd3025	moringa leaves	Moringa yaprağı
+fd3026	fresh fenugreek leaves	Taze çemen yaprağı
+fd3027	gongura	Gongura
+fd3028	water snowflake stems	Su kar tanesi sapı
+fd3029	water shield	Su kalkanı (junsai)
+fd3030	cardoon	Kenger
+fd3031	Chinese celery	Çin kerevizi
+fd3032	water dropwort	Su kerevizi
+fd3033	seleng wormwood stems	Seleng pelini sapı
+fd3034	Nanking chrysanthemum leaves	Nanking kasımpatı yaprağı
+fd3035	bur clover greens	Taş yoncası
+fd3036	jambu	Jambu
+fd3037	white asparagus	Beyaz kuşkonmaz
+fd3038	samphire	Deniz börülcesi
+fd3039	agretti	Agretti
+fd3040	cattail shoots	Hasır otu filizi
+fd3041	fennel bulb	Rezene soğanı
+fd3042	artichoke hearts in oil	Yağda enginar kalbi
+fd3043	caperberries	Kapari meyvesi
+fd3044	black bean sprouts	Siyah fasulye filizi
+fd3045	alfalfa sprouts	Yonca filizi
+fd3046	peanut sprouts	Yer fıstığı filizi
+fd3047	microgreens	Mikro filiz
+fd3048	Kalamata olives	Kalamata zeytini
+fd3049	stuffed olives	Dolgulu zeytin
+fd3050	dried vegetable flakes	Kurutulmuş sebze karışımı
+fd3051	portobello mushroom	Portobello mantarı
+fd3052	chestnut mushroom	Kestane mantarı
+fd3053	phoenix oyster mushroom	Feniks istiridye mantarı
+fd3054	golden oyster mushroom	Altın istiridye mantarı
+fd3055	white beech mushroom	Beyaz kayın mantarı
+fd3056	seafood mushroom	Deniz ürünü mantarı
+fd3057	almond mushroom	Badem mantarı
+fd3058	honey mushroom	Bal mantarı
+fd3059	saffron milk cap	Kanlıca mantarı
+fd3060	bluing bolete	Mavileşen bolet mantarı
+fd3061	ganba fungus	Ganba mantarı
+fd3062	desert truffle	Domalan
+fd3063	cordyceps flowers	Kordiseps çiçeği
+fd3064	golden ear fungus	Altın kulak mantarı
+fd3065	nostoc	Nostok
+fd3066	fat choy	Fat choy (saç yosunu)
+fd3067	tinned mushrooms	Konserve mantar
+fd3068	crispy shiitake chips	Çıtır shiitake cipsi
+fd3069	lima beans	Lima fasulyesi
+fd3070	cannellini beans	Cannellini fasulyesi
+fd3071	navy beans	Küçük beyaz fasulye
+fd3072	pinto beans	Pinto fasulyesi
+fd3073	carioca beans	Carioca fasulyesi
+fd3074	borlotti beans	Barbunya
+fd3075	gigantes beans	Dev Yunan fasulyesi
+fd3076	black-eyed peas	Börülce
+fd3077	green lentils	Yeşil mercimek
+fd3078	Puy lentils	Puy mercimeği
+fd3079	dried peas	Kuru bezelye
+fd3080	split peas	Kırık bezelye
+fd3081	dried fava beans	Kuru bakla
+fd3082	mushy peas	İngiliz usulü bezelye ezmesi
+fd3083	refried beans	Meksika usulü fasulye ezmesi
+fd3084	baked beans in tomato sauce	Domates soslu fasulye
+fd3085	tinned chickpeas	Konserve nohut
+fd3086	tinned kidney beans	Konserve Meksika fasulyesi
+fd3087	tinned mixed beans	Konserve karışık fasulye
+fd3088	dried mixed beans	Kuru karışık fasulye
+fd3090	Indian aster greens	Hint yıldız çiçeği yaprağı
+fd3091	lamb's quarters	Sirken
+fd3092	sow thistle	Eşek marulu
+fd3093	cudweed	Pamuk otu
+fd3094	elm seeds	Karaağaç tohumu
+fd3096	mallow leaves	Ebegümeci
+fd3097	aralia shoots	Aralya sürgünü
+fd3098	fuki stalks	Fuki sapı
+fd3099	ostrich fern fiddleheads	Deve kuşu eğreltisi filizi
+fd3100	vegetable fern	Sebze eğreltisi
+fd3101	cha-om	Cha-om (akasya filizi)
+fd3102	gotu kola	Gotu kola
+fd3103	flat-leaf parsley	Düz yapraklı maydanoz
+fd3104	curly parsley	Kıvırcık maydanoz
+fd3105	dried oregano	Kuru İzmir kekiği
+fd3106	dried mint	Kuru nane
+fd3107	huacatay	Huacatay (Peru siyah nanesi)
+fd3108	holy basil	Kutsal fesleğen
+fd3109	lemon basil	Limon fesleğeni
+fd3110	rice paddy herb	Pirinç tarlası otu
+fd3111	mitsuba	Mitsuba (Japon maydanozu)
+fd3112	red shiso	Kırmızı shiso
+fd3113	wild betel leaf	Yabani betel yaprağı
+fd3114	betel leaf	Betel yaprağı
+fd3115	coriander root	Kişniş kökü
+fd3116	salam leaves	Endonezya defnesi (salam)
+fd3117	epazote	Epazote
+fd3118	hoja santa	Hoja santa
+fd3119	long green pepper	Çarliston biber
+fd3120	twisted green chilli	Kıvrık yeşil acı biber
+fd3121	Hangzhou pepper	Hangzhou biberi
+fd3122	thin long chilli	İnce uzun acı biber
+fd3123	shishito peppers	Shishito biberi
+fd3124	erjingtiao chilli	Erjingtiao biberi
+fd3125	jalapeño	Jalapeño
+fd3126	poblano	Poblano biberi
+fd3127	Scotch bonnet	Scotch bonnet biberi
+fd3128	ají amarillo	Ají amarillo biberi
+fd3129	pepperoncini	Pepperoncini
+fd3130	young ginger	Taze zencefil
+fd3131	myoga	Myoga (Japon zencefili)
+fd3132	fingerroot	Parmak kök (krachai)
+fd3133	fresh turmeric	Taze zerdeçal
+fd3134	suan cai	Suan cai (Çin lahanası turşusu)
+fd3135	pickled mustard greens	Hardal yaprağı turşusu
+fd3136	preserved root mustard	Tuzlu hardal kökü turşusu
+fd3137	Tianjin preserved cabbage	Tianjin tuzlu lahanası
+fd3138	Yibin yacai	Yibin hardal filizi turşusu (yacai)
+fd3139	preserved olive vegetable	Zeytinli hardal otu ezmesi
+fd3140	soy-pickled cucumber	Soya soslu salatalık turşusu
+fd3141	assorted soy pickles	Soya soslu karışık turşu
+fd3142	Sichuan pickled ginger	Siçuan usulü zencefil turşusu
+fd3143	pickled rakkyo	Rakkyo turşusu
+fd3144	beni shoga	Beni shoga (kırmızı zencefil turşusu)
+fd3145	fukujinzuke	Fukujinzuke (köri yanı Japon turşusu)
+fd3146	nukazuke	Nukazuke (pirinç kepeği turşusu)
+fd3147	asazuke	Asazuke (hafif Japon turşusu)
+fd3148	narazuke	Narazuke (sake tortusu turşusu)
+fd3149	cucumber kimchi	Salatalık kimchisi
+fd3150	green onion kimchi	Yeşil soğan kimchisi
+fd3151	white kimchi	Beyaz kimchi
+fd3152	dongchimi	Dongchimi (sulu turp kimchisi)
+fd3153	pickled perilla leaves	Perilla yaprağı turşusu
+fd3154	giardiniera	Giardiniera (İtalyan karışık turşusu)
+fd3155	bread and butter pickles	Tatlı salatalık turşusu dilimleri
+fd3156	lightly salted cucumbers	Az tuzlu salatalık turşusu
+fd3157	pickled beetroot	Pancar turşusu
+fd3158	pickled red cabbage	Kırmızı lahana turşusu
+fd3159	pickled turnips	Şalgam turşusu
+fd3160	pickled aubergine	Patlıcan turşusu
+fd3161	makdous	Makdus (yağda cevizli patlıcan)
+fd3162	brined vine leaves	Salamura asma yaprağı
+fd3163	curtido	Curtido (Salvador lahana turşusu)
+fd3164	acar	Acar (Endonezya karışık turşusu)
+fd3165	kelp knots	Kelp düğümü
+fd3166	wakame stems	Wakame sapı
+fd3167	mekabu	Mekabu (wakame kökü)
+fd3168	mozuku	Mozuku yosunu
+fd3169	aonori	Aonori (toz yeşil yosun)
+fd3170	dried green laver	Kuru yeşil deniz yosunu
+fd3171	arame	Arame yosunu
+fd3172	tengusa	Tengusa (agar yosunu)
+fd3173	eucheuma	Eucheuma yosunu
+fd3174	dulse	Dulse (kırmızı yosun)
+fd3175	shio kombu	Shio kombu (tuzlu kelp)
+fd3176	nori tsukudani	Nori tsukudani (soyalı nori ezmesi)
+fd3177	laverbread	Laverbread (Galler yosun ezmesi)
+fd3178	risotto alla milanese	Milano usulü risotto
+fd3179	mushroom risotto	Mantarlı risotto
+fd3180	Mexican red rice	Meksika kırmızı pilavı
+fd3181	arroz con pollo	Arroz con pollo (tavuklu pilav)
+fd3182	gallo pinto	Gallo pinto (siyah fasulyeli pilav)
+fd3183	cacio e pepe	Cacio e pepe
+fd3184	penne all'arrabbiata	Penne arrabbiata
+fd3185	amatriciana	Amatriciana
+fd3186	fettuccine Alfredo	Fettuccine Alfredo
+fd3187	spaghetti and meatballs	Köfteli spagetti
+fd3188	pasta alla Norma	Patlıcanlı makarna (alla Norma)
+fd3189	Käsespätzle	Käsespätzle (peynirli Alman eriştesi)
+fd3190	tinned spaghetti	Konserve spagetti
+fd3191	spaghetti alla puttanesca	Spagetti puttanesca
+fd3192	spinach and ricotta ravioli	Ispanaklı ricottalı ravioli
+fd3193	coxinha	Coxinha (Brezilya tavuklu kroketi)
+fd3194	pastel	Pastel (Brezilya böreği)
+fd3195	BLT sandwich	BLT sandviç
+fd3196	egg mayonnaise sandwich	Yumurtalı mayonezli sandviç
+fd3197	chicken sandwich	Tavuklu sandviç
+fd3198	turkey sandwich	Hindili sandviç
+fd3199	peanut butter and jelly sandwich	Fıstık ezmeli reçelli sandviç
+fd3200	Reuben sandwich	Reuben sandviç
+fd3201	Philly cheesesteak	Philly cheesesteak
+fd3202	submarine sandwich	Uzun sandviç (submarine)
+fd3203	panini	Panini
+fd3204	Cuban sandwich	Küba sandviçi
+fd3205	croque-monsieur	Croque-monsieur
+fd3206	bacon sandwich	Baconlı sandviç
+fd3207	breakfast muffin sandwich	İngiliz muffinli kahvaltı sandviçi
+fd3208	chicken wrap	Tavuklu dürüm
+fd3209	cheese on toast	Peynirli kızarmış ekmek
+fd3210	beans on toast	Domates soslu fasulyeli kızarmış ekmek
+fd3211	bruschetta	Bruschetta
+fd3212	pan con tomate	Domatesli ekmek (pan con tomate)
+fd3213	smørrebrød	Smørrebrød (Danimarka açık sandviçi)
+fd3214	bifana	Bifana (Portekiz domuzlu sandviçi)
+fd3215	choripán	Choripán
+fd3216	torta	Torta (Meksika sandviçi)
+fd3217	fajitas	Fajita
+fd3218	enchiladas	Enchilada
+fd3219	Brazilian tapioca crepe	Brezilya tapyoka krepi
+fd3220	Cornish pasty	Cornwall böreği (pasty)
+fd3221	steak and kidney pie	Etli ve böbrekli turta
+fd3222	chicken pot pie	Tavuklu turta
+fd3223	sausage roll	Sosisli milföy
+fd3224	Yorkshire pudding	Yorkshire pudingi
+fd3225	buttermilk biscuits	Yayık ayranlı Amerikan çöreği (biscuit)
+fd3226	tuna melt	Ton balıklı tost
+fd3227	pastrami on rye	Çavdar ekmeğinde pastrami
+fd3228	French dip sandwich	Et suyuna batırmalı rosto sandviçi
+fd3229	sloppy joe	Sloppy joe
+fd3230	po' boy	Po' boy
+fd3231	croque-madame	Croque-madame
+fd3232	chip butty	Patates kızartmalı sandviç
+fd3233	Welsh rarebit	Galler usulü peynirli ekmek
+fd3234	taquitos	Taquito
+fd3235	breakfast burrito	Kahvaltı burritosu
+fd3236	cachapa	Cachapa (Venezuela mısır krepi)
+fd3237	vol-au-vent	Vol-au-vent
+fd3238	oatcakes	İskoç yulaf bisküvisi
+fd3239	leek and potato soup	Patatesli pırasa çorbası
+fd3240	creamy salmon soup	Kremalı somon çorbası
+fd3241	broccoli cheese soup	Peynirli brokoli çorbası
+fd3242	carrot soup	Havuç çorbası
+fd3243	caldo verde	Caldo verde (Portekiz karalahana çorbası)
+fd3244	salmorejo	Salmorejo
+fd3245	tortilla soup	Tortilla çorbası
+fd3246	pozole	Pozole
+fd3247	black bean soup	Siyah fasulye çorbası
+fd3248	Scotch broth	İskoç usulü etli arpa çorbası
+fd3249	cream of asparagus soup	Kremalı kuşkonmaz çorbası
+fd3250	cauliflower soup	Karnabahar çorbası
+fd3251	pasta e fagioli	Makarnalı fasulye çorbası (pasta e fagioli)
+fd3252	tortellini in brodo	Et suyunda tortellini
+fd3253	ajiaco	Ajiaco (Kolombiya tavuklu patates çorbası)
+fd3254	beef and ale stew	Biralı dana yahni
+fd3255	pot roast	Tencerede dana rosto
+fd3256	gumbo	Gumbo
+fd3257	blanquette de veau	Beyaz soslu dana yahni (blanquette)
+fd3258	pot-au-feu	Pot-au-feu (Fransız haşlaması)
+fd3259	osso buco	Osso buco
+fd3260	chicken cacciatore	Avcı usulü tavuk (cacciatore)
+fd3261	sauerbraten	Sauerbraten (sirkeli Alman rostosu)
+fd3262	beef rouladen	Alman usulü dana sarma
+fd3263	fårikål	Fårikål (Norveç lahanalı kuzu yahnisi)
+fd3264	cocido madrileño	Cocido madrileño (Madrid nohut yahnisi)
+fd3265	fabada	Fabada (Asturya fasulye yahnisi)
+fd3266	birria	Birria (Meksika acılı et yahnisi)
+fd3267	ají de gallina	Ají de gallina (Peru kremalı tavuğu)
+fd3268	Lancashire hotpot	Lancashire usulü kuzulu patates güveci
+fd3269	sausage casserole	Sosis güveci
+fd3270	chicken and dumplings	Hamur toplu tavuk yahni
+fd3271	choucroute garnie	Choucroute garnie (etli lahana turşusu)
+fd3272	Tafelspitz	Tafelspitz (Viyana dana haşlaması)
+fd3273	locro	Locro (Arjantin mısır yahnisi)
+fd3274	full English breakfast	İngiliz kahvaltısı
+fd3275	shepherd's pie	Çoban turtası (patates püreli kuzu kıyma)
+fd3276	cottage pie	Patates püreli dana kıyma (cottage pie)
+fd3277	bangers and mash	Patates püreli sosis
+fd3278	toad in the hole	Yorkshire hamurunda sosis (toad in the hole)
+fd3279	beef Wellington	Wellington usulü bonfile
+fd3280	bacon and cabbage	Lahanalı bacon
+fd3281	steak frites	Patates kızartmalı biftek
+fd3282	cotoletta alla milanese	Milano usulü dana pirzola pane
+fd3283	chicken parmigiana	Parmesanlı tavuk (parmigiana)
+fd3284	Frikadellen	Frikadelle (Alman köftesi)
+fd3285	Zürcher Geschnetzeltes	Zürih usulü kremalı dana eti
+fd3286	Swedish meatballs	İsveç köftesi
+fd3287	flæskesteg	Flæskesteg (Danimarka çıtır domuz rostosu)
+fd3288	buffalo wings	Buffalo soslu kanat
+fd3289	stuffing	Ekmekli iç harcı
+fd3290	carnitas	Carnitas (Meksika didiklenmiş domuzu)
+fd3291	al pastor	Al pastor (Meksika ananaslı domuz döneri)
+fd3292	carne asada	Carne asada (Meksika ızgara dana eti)
+fd3293	asado	Asado (Arjantin mangalı)
+fd3294	lomo saltado	Lomo saltado (Peru dana sotesi)
+fd3295	pollo a la brasa	Pollo a la brasa (Peru kömürde tavuğu)
+fd3296	corned beef hash	Salamura dana etli patates kavurması
+fd3297	coronation chicken	Körili mayonezli soğuk tavuk
+fd3298	saltimbocca	Saltimbocca
+fd3299	Jägerschnitzel	Avcı usulü şnitzel
+fd3300	chicken-fried steak	Amerikan usulü pane biftek
+fd3301	biscuits and gravy	Et soslu Amerikan çöreği
+fd3302	chicken and waffles	Waffle ile kızarmış tavuk
+fd3303	pigs in blankets	Bacona sarılı minik sosis
+fd3304	ropa vieja	Ropa vieja (Küba didiklenmiş dana yemeği)
+fd3305	cordon bleu	Cordon bleu
+fd3306	rollmops	Rollmops (ringa turşusu rulosu)
+fd3307	bacon and eggs	Baconlı yumurta
+fd3308	ham and cheese omelette	Jambonlu peynirli omlet
+fd3309	chilaquiles	Chilaquiles
+fd3310	Cobb salad	Cobb salata
+fd3311	Waldorf salad	Waldorf salata
+fd3312	chicken salad	Tavuk salatası
+fd3313	grated carrot salad	Havuç salatası
+fd3314	German cucumber salad	Alman salatalık salatası
+fd3315	colcannon	Colcannon (lahanalı patates püresi)
+fd3316	braised red cabbage	Kırmızı lahana yemeği
+fd3317	creamed spinach	Kremalı ıspanak
+fd3318	crispy fried onions	Çıtır soğan
+fd3319	gratin dauphinois	Kremalı patates graten (dauphinois)
+fd3320	rösti	Rösti
+fd3321	Bratkartoffeln	Alman usulü tavada patates
+fd3322	patatas bravas	Patatas bravas
+fd3323	aubergine parmigiana	Parmesanlı patlıcan (parmigiana)
+fd3324	caponata	Caponata
+fd3325	tostones	Tostones (kızarmış ezme plantain)
+fd3326	farofa	Farofa (kavrulmuş manyok unu)
+fd3327	papa a la huancaína	Papa a la huancaína (Peru peynir soslu patatesi)
+fd3328	three-bean salad	Üç fasulyeli salata
+fd3329	celeriac remoulade	Remulad soslu kök kereviz salatası
+fd3330	panzanella	Panzanella (İtalyan ekmek salatası)
+fd3331	bubble and squeak	Bubble and squeak (lahanalı patates kızartması)
+fd3332	creamed corn	Kremalı mısır
+fd3333	green bean casserole	Fırında kremalı taze fasulye
+fd3334	sweet potato casserole	Fırında marshmallowlu tatlı patates
+fd3335	stuffed mushrooms	Mantar dolması
+fd3336	chiles rellenos	Chiles rellenos (Meksika biber dolması)
+fd3337	elote	Elote (Meksika soslu koçan mısırı)
+fd3338	mozzarella sticks	Mozzarella çubukları
+fd3339	raclette	Raclette (eritilmiş peynirli patates)
+fd3340	esquites	Esquites (Meksika bardak mısırı)
+fd3341	tequeños	Tequeño (Venezuela peynir çubuğu)
+fd3342	salchipapas	Sosisli patates kızartması
+fd3343	poutine	Poutine
+fd3344	chilli cheese fries	Acılı kıymalı peynirli patates kızartması
+fd3345	sweet potato fries	Tatlı patates kızartması
+fd3346	potato tots	Patates lokmaları (tater tots)
+fd3347	popcorn chicken	Çıtır tavuk lokmaları
+fd3348	veggie burger	Sebze burger
+fd3349	Hawaiian pizza	Hawaii pizza
+fd3350	quattro formaggi pizza	Dört peynirli pizza
+fd3351	mushroom pizza	Mantarlı pizza
+fd3352	deep-dish pizza	Chicago usulü derin pizza
+fd3353	chilli dog	Acılı kıymalı sosisli sandviç
+fd3354	salt and vinegar crisps	Tuzlu sirkeli cips
+fd3355	cheese and onion crisps	Peynirli soğanlı cips
+fd3356	sour cream and onion crisps	Ekşi kremalı soğanlı cips
+fd3357	pretzel sticks	Çubuk kraker
+fd3358	peanut puffs	Yer fıstıklı mısır çerezi
+fd3359	buttered popcorn	Tereyağlı patlamış mısır
+fd3360	honey roasted peanuts	Ballı kavrulmuş yer fıstığı
+fd3361	granola bar	Granola barı
+fd3362	crispy rice treats	Marshmallowlu patlamış pirinç karesi
+fd3363	Victoria sponge	Victoria keki
+fd3364	lemon drizzle cake	Limon şuruplu kek
+fd3365	coffee and walnut cake	Kahveli cevizli kek
+fd3366	Swiss roll	Rulo pasta
+fd3367	jam doughnut	Reçelli donut
+fd3368	mince pies	Noel turtacıkları (mince pie)
+fd3369	hot cross buns	Paskalya baharatlı çöreği (hot cross bun)
+fd3370	flapjack	İngiliz yulaf barı (flapjack)
+fd3371	apple crumble	Elmalı crumble
+fd3372	banoffee pie	Banoffee
+fd3373	jaffa cakes	Portakal jöleli çikolatalı kek (jaffa)
+fd3374	ginger biscuits	Zencefilli bisküvi
+fd3375	tarte tatin	Tarte tatin
+fd3376	galette des rois	Kral pastası (galette des rois)
+fd3377	yule log	Noel kütüğü pastası
+fd3378	opera cake	Opera pasta
+fd3379	clafoutis	Clafoutis (kirazlı Fransız tatlısı)
+fd3380	palmiers	Palmiye bisküvisi
+fd3381	almond croissant	Bademli kruvasan
+fd3382	Mont Blanc	Mont Blanc (kestaneli tatlı)
+fd3383	Sachertorte	Sacher pastası
+fd3384	Kaiserschmarrn	Kaiserschmarrn (Avusturya parça pankeki)
+fd3385	Vanillekipferl	Vanilyalı hilal kurabiyesi
+fd3386	Baumkuchen	Baumkuchen (ağaç halkası keki)
+fd3387	streusel cake	Alman usulü kırıntılı kek
+fd3388	lebkuchen	Lebkuchen (Alman zencefilli kurabiyesi)
+fd3389	cannoli	Cannoli
+fd3390	amaretti	Amaretti (acı badem kurabiyesi)
+fd3391	ladyfingers	Kedi dili bisküvi
+fd3392	roscón de reyes	Roscón de reyes (İspanyol kral çöreği)
+fd3393	Basque cheesecake	San Sebastian cheesecake
+fd3394	cardamom buns	Kakuleli çörek
+fd3395	semla	Semla (İsveç kremalı çöreği)
+fd3396	chocolate chip cookies	Damla çikolatalı kurabiye
+fd3397	oatmeal raisin cookies	Yulaflı üzümlü kurabiye
+fd3398	s'mores	S'more (marshmallowlu çikolatalı bisküvi)
+fd3399	graham crackers	Graham krakeri
+fd3400	chocolate muffin	Çikolatalı muffin
+fd3401	angel food cake	Melek keki
+fd3402	New York cheesecake	New York cheesecake
+fd3403	key lime pie	Misket limonlu turta (key lime pie)
+fd3404	blueberry pie	Yaban mersinli turta
+fd3405	butter tarts	Kanada tereyağlı tartı
+fd3406	alfajores	Alfajor
+fd3407	lamington	Lamington
+fd3408	pavlova	Pavlova
+fd3409	Anzac biscuits	Anzak bisküvisi
+fd3410	Bakewell tart	Bakewell tartı
+fd3411	treacle tart	Altın şuruplu tart (treacle)
+fd3412	fig rolls	İncirli bisküvi
+fd3413	pandoro	Pandoro
+fd3414	peanut butter cookies	Fıstık ezmeli kurabiye
+fd3415	snickerdoodles	Tarçınlı şekerli kurabiye (snickerdoodle)
+fd3416	pineapple upside-down cake	Ters yüz ananaslı kek
+fd3417	beignets	Beignet
+fd3418	pain aux raisins	Üzümlü rulo çörek
+fd3419	gugelhupf	Gugelhupf
+fd3420	sticky toffee pudding	Karamel soslu hurmalı kek (sticky toffee)
+fd3421	trifle	Trifle (İngiliz katlı kup tatlısı)
+fd3422	Eton mess	Eton mess
+fd3423	crema catalana	Katalan kreması (crema catalana)
+fd3424	passion fruit mousse	Çarkıfelekli mus
+fd3425	ice cream sandwich	Dondurmalı sandviç
+fd3426	mint chocolate chip ice cream	Naneli çikolata parçacıklı dondurma
+fd3427	rum and raisin ice cream	Romlu üzümlü dondurma
+fd3428	pistachio ice cream	Antep fıstıklı dondurma
+fd3429	coffee ice cream	Kahveli dondurma
+fd3430	île flottante	Yüzen ada (île flottante)
+fd3431	pears in red wine	Kırmızı şarapta armut
+fd3432	brigadeiro	Brigadeiro
+fd3433	peanut butter cups	Fıstık ezmeli çikolata kupası
+fd3434	chocolate peppermint creams	Nane kremalı çikolata
+fd3435	candy cane	Baston şeker
+fd3436	jelly beans	Fasulye jelibon (jelly beans)
+fd3437	salty liquorice	Tuzlu meyan şekeri
+fd3438	chocolate-coated raisins	Çikolata kaplı kuru üzüm
+fd3439	espresso macchiato	Espresso macchiato
+fd3440	cortado	Cortado
+fd3441	café au lait	Café au lait
+fd3442	iced latte	Buzlu latte
+fd3443	Irish coffee	İrlanda kahvesi
+fd3444	moka pot coffee	Moka pot kahvesi
+fd3445	chicory coffee	Hindiba kahvesi
+fd3446	pumpkin spice latte	Balkabağı baharatlı latte
+fd3447	Viennese coffee	Viyana kahvesi
+fd3448	ice cream float	Dondurmalı gazoz
+fd3449	Mexican horchata	Meksika horchatası (tarçınlı pirinç içeceği)
+fd3450	limeade	Misket limonlu limonata
+fd3451	grapefruit soda	Greyfurtlu gazoz
+fd3452	pink lemonade	Pembe limonata
+fd3453	cherry cola	Kirazlı kola
+fd3454	cream soda	Kremalı vanilyalı gazoz
+fd3455	ginger beer	Zencefil birası
+fd3456	root beer	Kök birası
+fd3457	iced peach tea	Şeftalili soğuk çay
+fd3458	English breakfast tea	İngiliz kahvaltı çayı
+fd3459	spritz	Spritz
+fd3460	mimosa cocktail	Mimosa
+fd3461	kir	Kir
+fd3462	tinto de verano	Gazozlu kırmızı şarap (tinto de verano)
+fd3463	Bellini	Bellini
+fd3464	English bitter	İngiliz bitter birası
+fd3465	porter	Porter
+fd3466	Kölsch	Kölsch
+fd3467	michelada	Michelada
+fd3468	Scotch whisky	İskoç viskisi
+fd3469	Irish whiskey	İrlanda viskisi
+fd3470	dark rum	Koyu rom
+fd3471	calvados	Calvados
+fd3472	akvavit	Akvavit
+fd3473	fruit schnapps	Schnapps
+fd3474	amaro	Amaro
+fd3475	limoncello	Limoncello
+fd3476	amaretto	Amaretto
+fd3477	coffee liqueur	Kahve likörü
+fd3478	triple sec	Triple sec
+fd3479	pastis	Pastis
+fd3480	dry martini	Dry martini
+fd3481	Negroni	Negroni
+fd3482	old fashioned	Old fashioned
+fd3483	Manhattan cocktail	Manhattan
+fd3484	whisky sour	Whisky sour
+fd3485	Moscow mule	Moscow mule
+fd3486	cosmopolitan	Cosmopolitan
+fd3487	Long Island iced tea	Long Island iced tea
+fd3488	Cuba libre	Cuba libre
+fd3489	espresso martini	Espresso martini
+fd3490	caipirinha	Caipirinha
+fd3491	pisco sour	Pisco sour
+fd3492	hot toddy	Sıcak viskili içki (hot toddy)
+fd3493	White Russian	White Russian

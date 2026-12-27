@@ -1,0 +1,46 @@
+{
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没有甜味”为内容的说法：酒里残糖少，或食物属于咸食一边而不是甜食一边。",
+   "en": "The absence of sweetness as a quality in its own right: little residual sugar in a drink, or food on the savoury side of the menu."
+  },
+  "words": [
+   "deu:trocken#2",
+   "deu:halbtrocken",
+   "deu:feinherb",
+   "deu:herzhaft"
+  ],
+  "why": "Supports the proposal already made under the same key by eng_a and fra_a. German has legal grades of dryness, an unregulated one (feinherb), and herzhaft as the standing opposite of süß in bakeries and on menus."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰镇也不加热，就是所处环境的温度。",
+   "en": "Neither chilled nor heated, at the temperature of the place."
+  },
+  "words": [
+   "deu:zimmerwarm",
+   "deu:chambrieren"
+  ],
+  "why": "Supports the proposal already made under the same key by spa_a and fra_a: a recipe word for butter and eggs and a loan verb for red wine."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够：缺盐、正好、过量。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point."
+  },
+  "words": [
+   "deu:versalzen",
+   "deu:nüchtern"
+  ],
+  "why": "Supports the proposal already made under the same key by spa_a. German names the overshoot with a verb of its own; its word for the shortfall, nüchtern, is dated."
+ }
+}

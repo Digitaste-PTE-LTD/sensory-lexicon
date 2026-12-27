@@ -1,0 +1,58 @@
+{
+ "cmn": {
+  "ax56.s2": {
+   "zh": "供给表里中国的生姜数值明显偏低，图鉴自身已弃用这一读数，这里按未知处理。",
+   "en": "The supply tables print an implausibly low ginger figure for China; the atlas itself dropped this reading, so exposure is treated as unknown."
+  },
+  "ax61.s6": {
+   "zh": "供给表里中国的茶叶数值与产销量不符，图鉴自身已弃用这一读数，这里按未知处理。",
+   "en": "The supply tables print a tea figure for China that does not match production and trade; the atlas itself dropped this reading, so exposure is treated as unknown."
+  },
+  "ax15": {
+   "zh": "温热感以生姜供给为代理，中国的数值不可靠，这里按未知处理。",
+   "en": "Warming is proxied by ginger supply, which is unreliable for China, so exposure is treated as unknown."
+  },
+  "ax01": {
+   "zh": "酸味以柠檬和青柠的供给为代理，不反映以醋和发酵酸为主的饮食，这里按未知处理。",
+   "en": "Sourness is proxied by lemon and lime supply, which misses a diet whose acids come from vinegar and ferments, so exposure is treated as unknown."
+  }
+ },
+ "*": {
+  "ax56.s2": {
+   "zh": "各国供给表对生姜的统计口径差别很大，读数不可靠，按未知处理。",
+   "en": "Supply tables count ginger very unevenly between countries, so exposure is treated as unknown."
+  },
+  "ax61.s6": {
+   "zh": "各国供给表对茶叶的统计口径差别很大（例如日本读数为零），读数不可靠，按未知处理。",
+   "en": "Supply tables count tea very unevenly between countries (Japan reads zero), so exposure is treated as unknown."
+  },
+  "ax15": {
+   "zh": "温热感以生姜供给为代理，读数不可靠，按未知处理。",
+   "en": "Warming is proxied by ginger supply, which is unreliable, so exposure is treated as unknown."
+  },
+  "ax01": {
+   "zh": "酸味以柠檬和青柠的供给为代理，漏掉了醋和发酵带来的酸，按未知处理。",
+   "en": "Sourness is proxied by lemon and lime supply, which misses vinegar and ferments, so exposure is treated as unknown."
+  }
+ },
+ "hin": {
+  "ax52.s5": {
+   "zh": "印度的供给表把多数蔬菜并入一个总项，这里的读数接近零，不可靠，按未知处理。",
+   "en": "Indian supply tables lump most vegetables together, so this near-zero reading is unreliable and exposure is treated as unknown."
+  }
+ },
+ "ind": {
+  "ax44.s2": {
+   "zh": "印尼日常大量用本地小青柠，供给表却接近零，读数不可靠，按未知处理。",
+   "en": "Indonesian cooking uses local limes daily, yet the supply table reads close to zero, so exposure is treated as unknown."
+  },
+  "ax44.s1": {
+   "zh": "供给表把柠檬和青柠合并统计，印尼的读数不可靠，按未知处理。",
+   "en": "The supply table counts lemons and limes together and its Indonesian reading is unreliable, so exposure is treated as unknown."
+  },
+  "ax57.s0": {
+   "zh": "石栗是印尼常用的调味坚果，供给表没有反映，按未知处理。",
+   "en": "Candlenut is an everyday seasoning nut in Indonesia that the supply table does not reflect, so exposure is treated as unknown."
+  }
+ }
+}

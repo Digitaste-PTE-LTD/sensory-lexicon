@@ -1,0 +1,152 @@
+{
+ "altroc": {
+  "cite": "Lussignoli M. Glossario del vino. Altroconsumo, 11 September 2024.",
+  "url": "https://www.altroconsumo.it/alimentazione/vino/speciali/parole-del-vino",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi15it": {
+  "cite": "Consiglio Oleicolo Internazionale. COI/T.20/Doc. n. 15/Rev. 11. Analisi sensoriale dell'olio di oliva: metodo per la valutazione organolettica dell'olio di oliva vergine, 2024.",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/10/COI-T20-Doc.-15-REV-11-2024-IT.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "coi4it": {
+  "cite": "Consiglio Oleicolo Internazionale. COI/T.20/Doc. n. 4/Rev. 1. Analisi sensoriale: vocabolario generale, 2007.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2022/10/COI-T20-Doc.4-REV1-2007-It.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "dissapore_choc": {
+  "cite": "Dissapore. Cioccolato: come degustarlo e fare l'analisi organolettica della tavoletta.",
+  "url": "https://www.dissapore.com/spesa/come-degustare-il-cioccolato-e-fare-unanalisi-organolettica/",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dmau": {
+  "cite": "De Mauro T. Il Nuovo De Mauro. Dizionario della lingua italiana, online edition, Internazionale.",
+  "url": "https://dizionario.internazionale.it/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "granapadano": {
+  "cite": "Consorzio Tutela Grana Padano. La degustazione del Grana Padano DOP: descrittori sensoriali.",
+  "url": "https://www.granapadano.it/public/file/LadegustazioneGranaPadanoDOP-19911.pdf",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "itwikt": {
+  "cite": "Wikizionario, il dizionario libero (Italian Wiktionary), consulted through the wiktextract extract at kaikki.org, version of 19 December 2026.",
+  "url": "https://it.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "linkiesta_deg": {
+  "cite": "Linkiesta. Osservo, annuso, assaggio, ricordo. Piccolo manuale per degustare senza pregiudizi, November 2023.",
+  "url": "https://www.linkiesta.it/2023/11/piccolo-manuale-degustatore-profano-vino/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "linkiesta_omel": {
+  "cite": "Linkiesta. Rompere le uova. Ode all'omelette, April 2021.",
+  "url": "https://www.linkiesta.it/2021/04/come-fare-omelette/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "linkiesta_torba": {
+  "cite": "Linkiesta. Cos'è la torba e come fa a finire nel whisky, December 2024.",
+  "url": "https://www.linkiesta.it/2024/12/cose-la-torba-e-come-fa-a-finire-nel-whisky/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "linkiesta_vino": {
+  "cite": "Linkiesta. Nervoso, magro, soffice, aggressivo. Il linguaggio del vino ha un lessico tutto suo, July 2021.",
+  "url": "https://www.linkiesta.it/2021/07/come-descrivere-scegliere-vino/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lucisano": {
+  "cite": "Il vocabolario del vino. Franco Lucisano Editore, Servizi e tecniche di enogastronomia, Sala e vendita, online supplement, 2012.",
+  "url": "https://online.scuola.zanichelli.it/enogastronomiasala/wp-content/uploads/Il%20vocabolario%20del%20vino.pdf",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lucisano_cuc": {
+  "cite": "La terminologia di cucina. Franco Lucisano Editore, Servizi e tecniche di enogastronomia, Sala e vendita, online supplement, 2012.",
+  "url": "https://online.scuola.zanichelli.it/enogastronomiasala/wp-content/uploads/Terminologia%20di%20cucina.pdf",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michelin_vino": {
+  "cite": "Guida Michelin. Piccolo lessico del vino, 14 December 2022.",
+  "url": "https://guide.michelin.com/it/it/notizia/wine/piccolo-lessico-del-vino",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mumac": {
+  "cite": "La degustazione del caffè, un viaggio tra i cinque sensi. Consorzio Promozione Caffè with MUMAC Academy (L. Morello), press document via EFA News.",
+  "url": "https://www.efanews.eu/resources/125449d1359eaf70b188e13a84340e48.pdf",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "odeuropa": {
+  "cite": "Menini S., Paccosi T., Tekiroğlu S. S., Tonelli S. Odeuropa multilingual taxonomy of olfactory terms, IT_taxonomy.tsv, v2. LREC 2022, 4030-4039.",
+  "url": "https://github.com/Odeuropa/multilingualTaxonomies",
+  "type": "published lexicon",
+  "licence": "CC BY 4.0"
+ },
+ "onaf_vezz": {
+  "cite": "Panel ONAF Roma (A. Tombolillo). Relazione degustazione verticale di formaggi Vezzena, 2020.",
+  "url": "https://www.onaf.it/uploads/public/15521_relazione-degustazione-verticale-di-formaggi-vezzena.pdf",
+  "type": "tasting report",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "scatti_grag": {
+  "cite": "Scatti di Gusto. Pasta di Gragnano: 8 marche migliori, 3 March 2022.",
+  "url": "https://www.scattidigusto.it/2022/03/03/pasta-di-gragnano-8-marche-migliori/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "siss6": {
+  "cite": "Atti del VI Convegno Nazionale della Società Italiana di Scienze Sensoriali. Proceedings hosted by the University of Florence.",
+  "url": "https://flore.unifi.it/retrieve/e398c37e-9966-179a-e053-3705fe0a4cff/Atti%20del%20VI%20Convegno%20Nazionale%20Societ%c3%83%26nbsp%3b%20Italiana%20di%20Scienze%20Sensoriali.pdf",
+  "type": "conference proceedings",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "slh2016": {
+  "cite": "Strik Lievers F., Huang C.-R. A Lexicon of Perception for the Identification of Synaesthetic Metaphors in Corpora. LREC 2016, appendix (Italian touch, taste and smell words).",
+  "url": "https://aclanthology.org/L16-1360.pdf",
+  "type": "published lexicon",
+  "licence": "open access, cited as a word list"
+ },
+ "tendance_cipr": {
+  "cite": "Tendance Parfums. Profumo cipriato (family page, Italian edition).",
+  "url": "https://www.tendance-parfums.com/it/parfum/familles/poudre",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tendance_esp": {
+  "cite": "Tendance Parfums. Profumo esperidato (family page, Italian edition).",
+  "url": "https://www.tendance-parfums.com/it/parfum/familles/hesperide",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "treccani": {
+  "cite": "Istituto della Enciclopedia Italiana. Vocabolario Treccani, online edition.",
+  "url": "https://www.treccani.it/vocabolario/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "unipd_wine": {
+  "cite": "Terminologia della degustazione (tasting sheet for visual, olfactory and gustatory examination of wine). Teaching handout hosted on S. De Marchi's page, Università di Padova.",
+  "url": "https://www.math.unipd.it/~demarchi/vino/terminologiadegustazione.pdf.gz",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_ita": {
+  "cite": "Compiler's judgement from general current Italian usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

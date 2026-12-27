@@ -1,0 +1,2097 @@
+item	kind	zh	en	sub	sub_zh	axis_zh	domain
+it0000	COMPOUND	蔗糖	sucrose	ax00.s0	糖	甜	taste
+it0001	COMPOUND	葡萄糖	glucose	ax00.s0	糖	甜	taste
+it0002	COMPOUND	果糖	fructose	ax00.s0	糖	甜	taste
+it0003	COMPOUND	乳糖	lactose	ax00.s0	糖	甜	taste
+it0004	COMPOUND	麦芽糖	maltose	ax00.s0	糖	甜	taste
+it0005	-	冰糖	rock sugar	ax00.s0	糖	甜	taste
+it0006	-	蜂蜜甜	honey sweet	ax00.s0	糖	甜	taste
+it0007	-	糖浆甜	syrupy sweet	ax00.s0	糖	甜	taste
+it0008	-	红糖甜	brown sugar sweet	ax00.s0	糖	甜	taste
+it0009	COMPOUND	赤藓糖醇	erythritol	ax00.s1	糖醇与甜味剂	甜	taste
+it0010	COMPOUND	木糖醇	xylitol	ax00.s1	糖醇与甜味剂	甜	taste
+it0011	COMPOUND	三氯蔗糖	sucralose	ax00.s1	糖醇与甜味剂	甜	taste
+it0012	COMPOUND	阿斯巴甜	aspartame	ax00.s1	糖醇与甜味剂	甜	taste
+it0013	COMPOUND	甜菊糖苷	steviol glycosides	ax00.s1	糖醇与甜味剂	甜	taste
+it0014	COMPOUND	罗汉果苷	mogroside	ax00.s1	糖醇与甜味剂	甜	taste
+it0015	COMPOUND	索马甜	thaumatin	ax00.s1	糖醇与甜味剂	甜	taste
+it0016	COMPOUND	甘草甜素	glycyrrhizin	ax00.s1	糖醇与甜味剂	甜	taste
+it0017	-	清甜	clean sweet	ax00.s2	甜的质地	甜	taste
+it0018	-	腻甜	cloying	ax00.s2	甜的质地	甜	taste
+it0019	-	回甘	lingering sweetness	ax00.s2	甜的质地	甜	taste
+it0020	-	焦甜	burnt sweet	ax00.s2	甜的质地	甜	taste
+it0021	-	奶甜	milky sweet	ax00.s2	甜的质地	甜	taste
+it0022	-	果甜	fruity sweet	ax00.s2	甜的质地	甜	taste
+it0023	-	微甜	faintly sweet	ax00.s2	甜的质地	甜	taste
+it0024	-	齁甜	sickly sweet	ax00.s2	甜的质地	甜	taste
+it0025	-	甜后苦	sweet then bitter	ax00.s2	甜的质地	甜	taste
+it0026	COMPOUND	柠檬酸	citric acid	ax01.s0	有机酸	酸	taste
+it0027	COMPOUND	苹果酸	malic acid	ax01.s0	有机酸	酸	taste
+it0028	COMPOUND	酒石酸	tartaric acid	ax01.s0	有机酸	酸	taste
+it0029	COMPOUND	乳酸	lactic acid	ax01.s0	有机酸	酸	taste
+it0030	COMPOUND	醋酸	acetic acid	ax01.s0	有机酸	酸	taste
+it0031	COMPOUND	磷酸	phosphoric acid	ax01.s0	有机酸	酸	taste
+it0032	COMPOUND	抗坏血酸	ascorbic acid	ax01.s0	有机酸	酸	taste
+it0033	COMPOUND	琥珀酸	succinic acid	ax01.s0	有机酸	酸	taste
+it0034	-	果酸	fruit acidity	ax01.s1	酸的来源	酸	taste
+it0035	-	醋酸感	vinegary	ax01.s1	酸的来源	酸	taste
+it0036	-	发酵酸	fermented sour	ax01.s1	酸的来源	酸	taste
+it0037	-	酸奶酸	yogurt sour	ax01.s1	酸的来源	酸	taste
+it0038	-	青涩酸	unripe sour	ax01.s1	酸的来源	酸	taste
+it0039	-	汽水酸	soda tang	ax01.s1	酸的来源	酸	taste
+it0040	-	泡菜酸	pickle sour	ax01.s1	酸的来源	酸	taste
+it0041	-	酸汤	sour broth	ax01.s1	酸的来源	酸	taste
+it0042	-	柠檬汁	lemon juice	ax01.s2	收紧与刺痛	酸	taste
+it0043	-	醋	vinegar	ax01.s2	收紧与刺痛	酸	taste
+it0044	-	酸糖	sour candy	ax01.s2	收紧与刺痛	酸	taste
+it0045	-	未熟青梅	unripe green plum	ax01.s2	收紧与刺痛	酸	taste
+it0046	-	倒牙	teeth-on-edge	ax01.s2	收紧与刺痛	酸	taste
+it0047	-	尖酸	sharp acidity	ax01.s3	酸的质地	酸	taste
+it0048	-	柔酸	soft acidity	ax01.s3	酸的质地	酸	taste
+it0049	-	回酸	lingering sour	ax01.s3	酸的质地	酸	taste
+it0050	-	酸爽	bracing	ax01.s3	酸的质地	酸	taste
+it0051	-	酸涩	sour and astringent	ax01.s3	酸的质地	酸	taste
+it0052	-	酸甜	sweet and sour	ax01.s3	酸的质地	酸	taste
+it0053	-	微酸	faintly sour	ax01.s3	酸的质地	酸	taste
+it0054	COMPOUND	奎宁	quinine	ax02.s0	苦味物质	苦	taste
+it0055	COMPOUND	咖啡因	caffeine	ax02.s0	苦味物质	苦	taste
+it0056	COMPOUND	PROP/PTC	PROP/PTC	ax02.s0	苦味物质	苦	taste
+it0057	COMPOUND	苯甲地那铵	denatonium	ax02.s0	苦味物质	苦	taste
+it0058	COMPOUND	啤酒花异α酸	hop iso-alpha acids	ax02.s0	苦味物质	苦	taste
+it0059	COMPOUND	柚皮苷	naringin	ax02.s0	苦味物质	苦	taste
+it0060	COMPOUND	硫代葡萄糖苷	glucosinolates	ax02.s0	苦味物质	苦	taste
+it0061	COMPOUND	儿茶素	catechins	ax02.s0	苦味物质	苦	taste
+it0062	COMPOUND	皂苷	saponins	ax02.s0	苦味物质	苦	taste
+it0063	COMPOUND	苦味肽	bitter peptides	ax02.s0	苦味物质	苦	taste
+it0064	COMPOUND	可可碱	theobromine	ax02.s0	苦味物质	苦	taste
+it0065	-	咖啡苦	coffee bitter	ax02.s1	苦的来源	苦	taste
+it0066	-	茶苦	tea bitter	ax02.s1	苦的来源	苦	taste
+it0067	-	黑巧苦	dark chocolate bitter	ax02.s1	苦的来源	苦	taste
+it0068	-	苦瓜	bitter melon	ax02.s1	苦的来源	苦	taste
+it0069	-	芝麻菜	arugula	ax02.s1	苦的来源	苦	taste
+it0070	-	西柚苦	grapefruit bitter	ax02.s1	苦的来源	苦	taste
+it0071	-	焦苦	burnt bitter	ax02.s1	苦的来源	苦	taste
+it0072	-	药苦	medicinal bitter	ax02.s1	苦的来源	苦	taste
+it0073	-	苦菊	endive bitter	ax02.s1	苦的来源	苦	taste
+it0074	-	橄榄苦	olive bitter	ax02.s1	苦的来源	苦	taste
+it0075	-	清苦	clean bitter	ax02.s2	苦的质地	苦	taste
+it0076	-	苦后回甘	bitter turning sweet	ax02.s2	苦的质地	苦	taste
+it0077	-	残留的苦	lingering bitter	ax02.s2	苦的质地	苦	taste
+it0078	-	刺苦	harsh bitter	ax02.s2	苦的质地	苦	taste
+it0079	-	微苦	faintly bitter	ax02.s2	苦的质地	苦	taste
+it0080	-	苦涩	bitter and astringent	ax02.s2	苦的质地	苦	taste
+it0081	-	舒服的苦	pleasant bitter	ax02.s2	苦的质地	苦	taste
+it0082	COMPOUND	氯化钠	sodium chloride	ax03.s0	盐	咸	taste
+it0083	COMPOUND	氯化钾	potassium chloride	ax03.s0	盐	咸	taste
+it0084	COMPOUND	氯化铵	ammonium chloride	ax03.s0	盐	咸	taste
+it0085	-	海盐	sea salt	ax03.s0	盐	咸	taste
+it0086	-	岩盐	rock salt	ax03.s0	盐	咸	taste
+it0087	-	盐之花	fleur de sel	ax03.s0	盐	咸	taste
+it0088	-	酱油盐	soy sauce salt	ax03.s0	盐	咸	taste
+it0089	-	竹盐	bamboo salt	ax03.s0	盐	咸	taste
+it0090	-	烟熏盐	smoked salt	ax03.s0	盐	咸	taste
+it0091	-	腌渍咸	brined	ax03.s1	咸的来源	咸	taste
+it0092	-	奶酪咸	cheese salt	ax03.s1	咸的来源	咸	taste
+it0093	-	火腿咸	cured salt	ax03.s1	咸的来源	咸	taste
+it0094	-	海味咸	sea-salty	ax03.s1	咸的来源	咸	taste
+it0095	-	零食咸	snack salt	ax03.s1	咸的来源	咸	taste
+it0096	-	蚝油咸	oyster sauce salt	ax03.s1	咸的来源	咸	taste
+it0097	-	咸蛋	salted egg	ax03.s1	咸的来源	咸	taste
+it0098	-	微咸	lightly salted	ax03.s2	咸的质地	咸	taste
+it0099	-	齁咸	oversalted	ax03.s2	咸的质地	咸	taste
+it0100	-	咸鲜	salty-savory	ax03.s2	咸的质地	咸	taste
+it0101	-	咸甜	salty-sweet	ax03.s2	咸的质地	咸	taste
+it0102	-	矿物感	mineral	ax03.s2	咸的质地	咸	taste
+it0103	-	咸香	salty-aromatic	ax03.s2	咸的质地	咸	taste
+it0104	-	回咸	lingering salt	ax03.s2	咸的质地	咸	taste
+it0105	COMPOUND	谷氨酸钠	monosodium glutamate	ax04.s0	鲜味物质	鲜	taste
+it0106	COMPOUND	天冬氨酸	aspartate	ax04.s0	鲜味物质	鲜	taste
+it0107	COMPOUND	肌苷酸 IMP	inosinate IMP	ax04.s0	鲜味物质	鲜	taste
+it0108	COMPOUND	鸟苷酸 GMP	guanylate GMP	ax04.s0	鲜味物质	鲜	taste
+it0109	-	酵母提取物	yeast extract	ax04.s0	鲜味物质	鲜	taste
+it0110	-	水解蛋白	hydrolyzed protein	ax04.s0	鲜味物质	鲜	taste
+it0111	-	昆布	kombu	ax04.s1	鲜的来源	鲜	taste
+it0112	-	番茄鲜	tomato umami	ax04.s1	鲜的来源	鲜	taste
+it0113	-	帕玛森鲜	Parmesan umami	ax04.s1	鲜的来源	鲜	taste
+it0114	-	鱼露	fish sauce	ax04.s1	鲜的来源	鲜	taste
+it0115	-	高汤鲜	broth umami	ax04.s1	鲜的来源	鲜	taste
+it0116	-	菌菇鲜	mushroom umami	ax04.s1	鲜的来源	鲜	taste
+it0117	-	鲣节	bonito flakes	ax04.s1	鲜的来源	鲜	taste
+it0118	-	熟成鲜	aged umami	ax04.s1	鲜的来源	鲜	taste
+it0119	-	鸡精	chicken bouillon	ax04.s1	鲜的来源	鲜	taste
+it0120	-	海鲜鲜	seafood umami	ax04.s1	鲜的来源	鲜	taste
+it0121	-	饱满	full-bodied	ax04.s2	鲜的质地	鲜	taste
+it0122	-	回味悠长	long finish	ax04.s2	鲜的质地	鲜	taste
+it0123	-	口水感	mouthwatering	ax04.s2	鲜的质地	鲜	taste
+it0124	-	厚度	body	ax04.s2	鲜的质地	鲜	taste
+it0125	-	鲜甜	umami-sweet	ax04.s2	鲜的质地	鲜	taste
+it0126	-	鲜咸	umami-salty	ax04.s2	鲜的质地	鲜	taste
+it0127	-	余韵	afterglow	ax04.s2	鲜的质地	鲜	taste
+it0128	COMPOUND	γ-谷氨酰肽	gamma-glutamyl peptides	ax05.s0	典型刺激	浓厚	taste
+it0129	COMPOUND	谷胱甘肽	glutathione	ax05.s0	典型刺激	浓厚	taste
+it0130	-	陈年奶酪	aged cheese	ax05.s0	典型刺激	浓厚	taste
+it0131	-	大蒜	garlic	ax05.s0	典型刺激	浓厚	taste
+it0132	-	扇贝	scallop	ax05.s0	典型刺激	浓厚	taste
+it0133	-	慢炖高汤	slow-simmered stock	ax05.s0	典型刺激	浓厚	taste
+it0134	COMPOUND	硫酸亚铁	ferrous sulfate	ax06.s0	典型刺激	金属	taste
+it0135	COMPOUND	硫酸铜	copper sulfate	ax06.s0	典型刺激	金属	taste
+it0136	-	血	blood	ax06.s0	典型刺激	金属	taste
+it0137	-	罐头	tin can	ax06.s0	典型刺激	金属	taste
+it0138	-	人工甜味剂余味	sweetener aftertaste	ax06.s0	典型刺激	金属	taste
+it0139	COMPOUND	麦芽糊精	maltodextrin	ax07.s0	典型刺激	淀粉	taste
+it0140	-	米饭	cooked rice	ax07.s0	典型刺激	淀粉	taste
+it0141	-	面包心	bread crumb	ax07.s0	典型刺激	淀粉	taste
+it0142	-	土豆	potato	ax07.s0	典型刺激	淀粉	taste
+it0143	-	馒头	steamed bun	ax07.s0	典型刺激	淀粉	taste
+it0144	COMPOUND	乳酸钙	calcium lactate	ax08.s0	典型刺激	钙	taste
+it0145	COMPOUND	氯化钙	calcium chloride	ax08.s0	典型刺激	钙	taste
+it0146	-	硬水	hard water	ax08.s0	典型刺激	钙	taste
+it0147	-	羽衣甘蓝	kale	ax08.s0	典型刺激	钙	taste
+it0148	-	菠菜	spinach	ax08.s0	典型刺激	钙	taste
+it0149	-	小苏打	baking soda	ax09.s0	典型刺激	碱	taste
+it0150	-	碱水面	alkaline noodles	ax09.s0	典型刺激	碱	taste
+it0151	-	皮蛋	century egg	ax09.s0	典型刺激	碱	taste
+it0152	-	肥皂感	soapy	ax09.s0	典型刺激	碱	taste
+it0153	-	碱水	lye water	ax09.s0	典型刺激	碱	taste
+it0154	COMPOUND	辣椒素	capsaicin	ax10.s0	辣的来源	辣	chem
+it0155	COMPOUND	二氢辣椒素	dihydrocapsaicin	ax10.s0	辣的来源	辣	chem
+it0156	COMPOUND	胡椒碱	piperine	ax10.s0	辣的来源	辣	chem
+it0157	COMPOUND	姜辣素	gingerol	ax10.s0	辣的来源	辣	chem
+it0158	COMPOUND	姜烯酚	shogaol	ax10.s0	辣的来源	辣	chem
+it0159	COMPOUND	大蒜素	allicin	ax10.s0	辣的来源	辣	chem
+it0160	-	高浓度乙醇	strong alcohol	ax10.s0	辣的来源	辣	chem
+it0161	-	辣椒辣	chili heat	ax10.s0	辣的来源	辣	chem
+it0162	-	胡椒辣	peppery heat	ax10.s0	辣的来源	辣	chem
+it0163	-	姜辣	ginger heat	ax10.s0	辣的来源	辣	chem
+it0164	-	蒜辣	garlic heat	ax10.s0	辣的来源	辣	chem
+it0165	-	微辣	mild heat	ax10.s1	辣度	辣	chem
+it0166	-	中辣	medium heat	ax10.s1	辣度	辣	chem
+it0167	-	重辣	hot	ax10.s1	辣度	辣	chem
+it0168	-	爆辣	fiery	ax10.s1	辣度	辣	chem
+it0169	-	史高维尔	Scoville	ax10.s1	辣度	辣	chem
+it0170	-	前冲辣	front heat	ax10.s2	辣的位置	辣	chem
+it0171	-	后劲辣	slow-building heat	ax10.s2	辣的位置	辣	chem
+it0172	-	烧喉	throat burn	ax10.s2	辣的位置	辣	chem
+it0173	-	唇辣	lip burn	ax10.s2	辣的位置	辣	chem
+it0174	-	舌尖辣	tongue-tip heat	ax10.s2	辣的位置	辣	chem
+it0175	-	辣出汗	sweat-inducing	ax10.s2	辣的位置	辣	chem
+it0176	COMPOUND	异硫氰酸烯丙酯	allyl isothiocyanate	ax11.s0	典型刺激	刺呛	chem
+it0177	-	芥末	mustard	ax11.s0	典型刺激	刺呛	chem
+it0178	-	山葵	wasabi	ax11.s0	典型刺激	刺呛	chem
+it0179	-	辣根	horseradish	ax11.s0	典型刺激	刺呛	chem
+it0180	COMPOUND	肉桂醛	cinnamaldehyde	ax11.s0	典型刺激	刺呛	chem
+it0181	COMPOUND	丙烯醛	acrolein	ax11.s0	典型刺激	刺呛	chem
+it0182	COMPOUND	洋葱硫化物	onion sulfides	ax11.s0	典型刺激	刺呛	chem
+it0183	-	生洋葱	raw onion	ax11.s0	典型刺激	刺呛	chem
+it0184	COMPOUND	羟基-α-山椒素	hydroxy-alpha-sanshool	ax12.s0	麻的来源	麻	chem
+it0185	COMPOUND	千日菊素	spilanthol	ax12.s0	麻的来源	麻	chem
+it0186	-	花椒麻	Sichuan pepper tingle	ax12.s0	麻的来源	麻	chem
+it0187	-	青花椒麻	green Sichuan pepper tingle	ax12.s0	麻的来源	麻	chem
+it0188	-	电刺花	electric daisy	ax12.s0	麻的来源	麻	chem
+it0189	-	山椒	sansho	ax12.s0	麻的来源	麻	chem
+it0190	-	麻辣	numbing-spicy	ax12.s0	麻的来源	麻	chem
+it0191	-	唇麻	lip tingling	ax12.s1	麻的质地	麻	chem
+it0192	-	舌麻	tongue tingling	ax12.s1	麻的质地	麻	chem
+it0193	-	电麻	electric tingle	ax12.s1	麻的质地	麻	chem
+it0194	-	微麻	light tingle	ax12.s1	麻的质地	麻	chem
+it0195	-	震颤感	vibrating	ax12.s1	麻的质地	麻	chem
+it0196	COMPOUND	丁香酚	eugenol	ax13.s0	典型刺激	麻木	chem
+it0197	-	丁香	clove	ax13.s0	典型刺激	麻木	chem
+it0198	COMPOUND	苯佐卡因	benzocaine	ax13.s0	典型刺激	麻木	chem
+it0199	COMPOUND	高剂量薄荷脑	high-dose menthol	ax13.s0	典型刺激	麻木	chem
+it0200	-	牙龈发麻	numb gums	ax13.s0	典型刺激	麻木	chem
+it0201	COMPOUND	薄荷醇	menthol	ax14.s0	清凉剂	清凉	chem
+it0202	COMPOUND	桉叶素	eucalyptol	ax14.s0	清凉剂	清凉	chem
+it0203	COMPOUND	WS-3	WS-3	ax14.s0	清凉剂	清凉	chem
+it0204	COMPOUND	WS-23	WS-23	ax14.s0	清凉剂	清凉	chem
+it0205	COMPOUND	冰片	borneol	ax14.s0	清凉剂	清凉	chem
+it0206	COMPOUND	木糖醇吸热	xylitol chill	ax14.s0	清凉剂	清凉	chem
+it0207	-	薄荷凉	minty cool	ax14.s0	清凉剂	清凉	chem
+it0208	-	桉树凉	eucalyptus cool	ax14.s0	清凉剂	清凉	chem
+it0209	-	凉舌	cool tongue	ax14.s1	清凉的质地	清凉	chem
+it0210	-	凉喉	cool throat	ax14.s1	清凉的质地	清凉	chem
+it0211	-	凉后回甜	cool then sweet	ax14.s1	清凉的质地	清凉	chem
+it0212	-	口香糖凉	gum cool	ax14.s1	清凉的质地	清凉	chem
+it0213	-	呼吸凉	cool breath	ax14.s1	清凉的质地	清凉	chem
+it0214	COMPOUND	香兰基丁醚	vanillyl butyl ether	ax15.s0	典型刺激	温热	chem
+it0215	-	低剂量肉桂	mild cinnamon	ax15.s0	典型刺激	温热	chem
+it0216	-	中浓度乙醇	moderate alcohol	ax15.s0	典型刺激	温热	chem
+it0217	-	低剂量姜	mild ginger	ax15.s0	典型刺激	温热	chem
+it0218	-	暖身	warming	ax15.s0	典型刺激	温热	chem
+it0219	COMPOUND	溶解二氧化碳	dissolved CO2	ax16.s0	气泡的来源	气泡	chem
+it0220	-	碳酸饮料	carbonated drink	ax16.s0	气泡的来源	气泡	chem
+it0221	-	气泡酒感	sparkling	ax16.s0	气泡的来源	气泡	chem
+it0222	-	汽水感	soda fizz	ax16.s0	气泡的来源	气泡	chem
+it0223	-	啤酒泡沫	beer foam	ax16.s0	气泡的来源	气泡	chem
+it0224	-	康普茶气泡	kombucha fizz	ax16.s0	气泡的来源	气泡	chem
+it0225	-	跳跳糖	popping candy	ax16.s0	气泡的来源	气泡	chem
+it0226	-	细气泡	fine bubbles	ax16.s1	气泡的质地	气泡	chem
+it0227	-	粗气泡	coarse bubbles	ax16.s1	气泡的质地	气泡	chem
+it0228	-	刺口	prickly	ax16.s1	气泡的质地	气泡	chem
+it0229	-	绵密泡沫	creamy mousse	ax16.s1	气泡的质地	气泡	chem
+it0230	-	微气泡	lightly sparkling	ax16.s1	气泡的质地	气泡	chem
+it0231	-	跑气	flat	ax16.s1	气泡的质地	气泡	chem
+it0232	-	冰镇	ice-cold	ax17.s0	冷的程度	冰	temp
+it0233	-	冷藏	chilled	ax17.s0	冷的程度	冰	temp
+it0234	-	凉	cool	ax17.s0	冷的程度	冰	temp
+it0235	-	冰牙	teeth-chilling	ax17.s0	冷的程度	冰	temp
+it0236	-	冻	frozen	ax17.s0	冷的程度	冰	temp
+it0237	-	冰块	ice cube	ax17.s1	冷的形态	冰	temp
+it0238	-	冰淇淋	ice cream	ax17.s1	冷的形态	冰	temp
+it0239	-	刨冰	shaved ice	ax17.s1	冷的形态	冰	temp
+it0240	-	冰水	ice water	ax17.s1	冷的形态	冰	temp
+it0241	-	碎冰	crushed ice	ax17.s1	冷的形态	冰	temp
+it0242	-	冰沙感	slushy	ax17.s1	冷的形态	冰	temp
+it0243	-	冷藏饮料	chilled drink	ax17.s1	冷的形态	冰	temp
+it0244	-	凉面	cold noodles	ax17.s1	冷的形态	冰	temp
+it0245	-	冷汤	cold soup	ax17.s1	冷的形态	冰	temp
+it0246	-	温	warm	ax18.s0	热的程度	热	temp
+it0247	-	热	hot	ax18.s0	热的程度	热	temp
+it0248	-	烫	scalding	ax18.s0	热的程度	热	temp
+it0249	-	温润	gently warm	ax18.s0	热的程度	热	temp
+it0250	-	热气腾腾	steaming	ax18.s0	热的程度	热	temp
+it0251	-	烫口	mouth-burning	ax18.s0	热的程度	热	temp
+it0252	-	热汤	hot soup	ax18.s1	热的形态	热	temp
+it0253	-	热茶	hot tea	ax18.s1	热的形态	热	temp
+it0254	-	刚出锅	fresh from the pan	ax18.s1	热的形态	热	temp
+it0255	-	温牛奶	warm milk	ax18.s1	热的形态	热	temp
+it0256	-	体温汤	body-temperature soup	ax18.s1	热的形态	热	temp
+it0257	-	温酒	warm wine	ax18.s1	热的形态	热	temp
+it0258	-	火锅	hot pot	ax18.s1	热的形态	热	temp
+it0259	-	刚烤的奶酪	just-baked cheese	ax18.s1	热的形态	热	temp
+it0260	-	余温	residual heat	ax18.s1	热的形态	热	temp
+it0261	-	黄油	butter	ax19.s0	脂的来源	脂	texture
+it0262	-	猪油	lard	ax19.s0	脂的来源	脂	texture
+it0263	-	橄榄油	olive oil	ax19.s0	脂的来源	脂	texture
+it0264	-	五花肉	pork belly	ax19.s0	脂的来源	脂	texture
+it0265	-	牛油果	avocado	ax19.s0	脂的来源	脂	texture
+it0266	-	动物脂	animal fat	ax19.s0	脂的来源	脂	texture
+it0267	-	坚果油	nut oil	ax19.s0	脂的来源	脂	texture
+it0268	COMPOUND	油酸	oleic acid	ax19.s1	脂肪味	脂	texture
+it0269	COMPOUND	亚油酸	linoleic acid	ax19.s1	脂肪味	脂	texture
+it0270	COMPOUND	亚麻酸	linolenic acid	ax19.s1	脂肪味	脂	texture
+it0271	-	氧化脂肪	oxidized fat	ax19.s1	脂肪味	脂	texture
+it0272	-	哈喇味	rancid	ax19.s1	脂肪味	脂	texture
+it0273	-	奶油	cream	ax19.s2	奶油感	脂	texture
+it0274	-	卡仕达	custard	ax19.s2	奶油感	脂	texture
+it0275	-	全脂奶	whole milk	ax19.s2	奶油感	脂	texture
+it0276	-	奶油感	creamy	ax19.s2	奶油感	脂	texture
+it0277	-	丝滑	velvety	ax19.s2	奶油感	脂	texture
+it0278	-	油润	oily	ax19.s3	脂的质地	脂	texture
+it0279	-	挂口	coating	ax19.s3	脂的质地	脂	texture
+it0280	-	绵长	lingering richness	ax19.s3	脂的质地	脂	texture
+it0281	-	肥腻	greasy	ax19.s3	脂的质地	脂	texture
+it0282	-	润	moistening	ax19.s3	脂的质地	脂	texture
+it0283	-	丰腴	unctuous	ax19.s3	脂的质地	脂	texture
+it0284	COMPOUND	单宁	tannin	ax20.s0	涩的来源	涩	texture
+it0285	-	红酒单宁	red wine tannin	ax20.s0	涩的来源	涩	texture
+it0286	-	浓茶儿茶素	tea catechins	ax20.s0	涩的来源	涩	texture
+it0287	-	未熟柿子	unripe persimmon	ax20.s0	涩的来源	涩	texture
+it0288	COMPOUND	明矾	alum	ax20.s0	涩的来源	涩	texture
+it0289	-	核桃皮	walnut skin	ax20.s0	涩的来源	涩	texture
+it0290	-	青香蕉涩	green banana astringency	ax20.s0	涩的来源	涩	texture
+it0291	-	粉涩	chalky tannin	ax20.s1	涩的质地	涩	texture
+it0292	-	收敛	puckering	ax20.s1	涩的质地	涩	texture
+it0293	-	丝滑单宁	silky tannin	ax20.s1	涩的质地	涩	texture
+it0294	-	粗涩	coarse tannin	ax20.s1	涩的质地	涩	texture
+it0295	-	微涩	faintly astringent	ax20.s1	涩的质地	涩	texture
+it0296	-	面粉	flour	ax21.s0	典型刺激	干	texture
+it0297	-	干面包	dry bread	ax21.s0	典型刺激	干	texture
+it0298	-	巧克力粉	cocoa powder	ax21.s0	典型刺激	干	texture
+it0299	-	高蛋白粉	protein powder	ax21.s0	典型刺激	干	texture
+it0300	-	干口	dry mouth	ax21.s0	典型刺激	干	texture
+it0301	-	西瓜	watermelon	ax22.s0	典型刺激	多汁	texture
+it0302	-	橙子	orange	ax22.s0	典型刺激	多汁	texture
+it0303	-	多汁牛排	juicy steak	ax22.s0	典型刺激	多汁	texture
+it0304	-	水蜜桃	honey peach	ax22.s0	典型刺激	多汁	texture
+it0305	-	番茄	tomato	ax22.s0	典型刺激	多汁	texture
+it0306	-	秋葵	okra	ax23.s0	典型刺激	滑	texture
+it0307	-	纳豆	natto	ax23.s0	典型刺激	滑	texture
+it0308	-	山药泥	grated yam	ax23.s0	典型刺激	滑	texture
+it0309	-	生蚝	oyster	ax23.s0	典型刺激	滑	texture
+it0310	-	海带	kelp	ax23.s0	典型刺激	滑	texture
+it0311	-	燕窝	bird’s nest	ax23.s0	典型刺激	滑	texture
+it0312	-	可可脂起霜	cocoa butter bloom	ax24.s0	典型刺激	蜡质	texture
+it0313	-	蜡质苹果皮	waxy apple skin	ax24.s0	典型刺激	蜡质	texture
+it0314	-	植脂末	non-dairy creamer	ax24.s0	典型刺激	蜡质	texture
+it0315	-	口红感	lipstick feel	ax24.s0	典型刺激	蜡质	texture
+it0316	-	钙片	calcium tablet	ax25.s0	典型刺激	粉感	texture
+it0317	-	蛋白粉	protein powder	ax25.s0	典型刺激	粉感	texture
+it0318	-	未化开的淀粉	raw starch	ax25.s0	典型刺激	粉感	texture
+it0319	-	抹茶粉	matcha powder	ax25.s0	典型刺激	粉感	texture
+it0320	-	豆腐	tofu	ax26.s0	典型刺激	硬度	texture
+it0321	-	布丁	pudding	ax26.s0	典型刺激	硬度	texture
+it0322	-	硬糖	hard candy	ax26.s0	典型刺激	硬度	texture
+it0323	-	坚果	nuts	ax26.s0	典型刺激	硬度	texture
+it0324	-	脆骨	cartilage	ax26.s0	典型刺激	硬度	texture
+it0325	-	薯片	potato chips	ax27.s0	典型刺激	脆	texture
+it0326	-	苏打饼	soda cracker	ax27.s0	典型刺激	脆	texture
+it0327	-	生苹果	raw apple	ax27.s0	典型刺激	脆	texture
+it0328	-	炸鸡皮	fried chicken skin	ax27.s0	典型刺激	脆	texture
+it0329	-	黄瓜	cucumber	ax27.s0	典型刺激	脆	texture
+it0330	-	酥皮	puff pastry	ax28.s0	典型刺激	酥	texture
+it0331	-	桃酥	Chinese shortbread	ax28.s0	典型刺激	酥	texture
+it0332	-	曲奇	cookie	ax28.s0	典型刺激	酥	texture
+it0333	-	牛角包	croissant	ax28.s0	典型刺激	酥	texture
+it0334	-	鱼丸	fish ball	ax29.s0	典型刺激	弹	texture
+it0335	-	牛筋丸	beef tendon ball	ax29.s0	典型刺激	弹	texture
+it0336	-	年糕	rice cake	ax29.s0	典型刺激	弹	texture
+it0337	-	QQ 糖	gummy candy	ax29.s0	典型刺激	弹	texture
+it0338	-	乌冬	udon	ax29.s0	典型刺激	弹	texture
+it0339	-	牛肉干	beef jerky	ax30.s0	典型刺激	韧	texture
+it0340	-	鱿鱼	squid	ax30.s0	典型刺激	韧	texture
+it0341	-	麻薯	mochi	ax30.s0	典型刺激	韧	texture
+it0342	-	贝果	bagel	ax30.s0	典型刺激	韧	texture
+it0343	-	牛轧糖	nougat	ax30.s0	典型刺激	韧	texture
+it0344	-	糯米	glutinous rice	ax31.s0	典型刺激	粘	texture
+it0345	-	花生酱	peanut butter	ax31.s0	典型刺激	粘	texture
+it0346	-	太妃糖	toffee	ax31.s0	典型刺激	粘	texture
+it0347	-	蜂蜜	honey	ax31.s0	典型刺激	粘	texture
+it0348	-	糍粑	ciba	ax31.s0	典型刺激	粘	texture
+it0349	-	水	water	ax32.s0	典型刺激	稠	texture
+it0350	-	牛奶	milk	ax32.s0	典型刺激	稠	texture
+it0351	-	糖浆	syrup	ax32.s0	典型刺激	稠	texture
+it0352	-	炼乳	condensed milk	ax32.s0	典型刺激	稠	texture
+it0353	-	芝麻酱	tahini	ax32.s0	典型刺激	稠	texture
+it0354	-	果冻	jelly	ax33.s0	典型刺激	胶	texture
+it0355	-	魔芋	konjac	ax33.s0	典型刺激	胶	texture
+it0356	-	仙草	grass jelly	ax33.s0	典型刺激	胶	texture
+it0357	-	龟苓膏	guilinggao	ax33.s0	典型刺激	胶	texture
+it0358	-	琼脂	agar	ax33.s0	典型刺激	胶	texture
+it0359	-	芹菜	celery	ax34.s0	典型刺激	纤维	texture
+it0360	-	牛腩	brisket	ax34.s0	典型刺激	纤维	texture
+it0361	-	菠萝	pineapple	ax34.s0	典型刺激	纤维	texture
+it0362	-	甘蔗	sugarcane	ax34.s0	典型刺激	纤维	texture
+it0363	-	芒果核	mango pit	ax34.s0	典型刺激	纤维	texture
+it0364	-	梨石细胞	pear stone cells	ax35.s0	典型刺激	颗粒	texture
+it0365	-	粗糖	coarse sugar	ax35.s0	典型刺激	颗粒	texture
+it0366	-	芝麻糊	sesame paste	ax35.s0	典型刺激	颗粒	texture
+it0367	-	豆沙起沙	sandy bean paste	ax35.s0	典型刺激	颗粒	texture
+it0368	-	粉质土豆	floury potato	ax36.s0	典型刺激	粉	texture
+it0369	-	熟栗子	cooked chestnut	ax36.s0	典型刺激	粉	texture
+it0370	-	面粉感苹果	mealy apple	ax36.s0	典型刺激	粉	texture
+it0371	-	煮豆	boiled beans	ax36.s0	典型刺激	粉	texture
+it0372	-	海绵蛋糕	sponge cake	ax37.s0	典型刺激	多孔	texture
+it0373	-	慕斯	mousse	ax37.s0	典型刺激	多孔	texture
+it0374	-	舒芙蕾	soufflé	ax37.s0	典型刺激	多孔	texture
+it0375	-	蛋白霜	meringue	ax37.s0	典型刺激	多孔	texture
+it0376	-	蓬松	fluffy	ax37.s0	典型刺激	多孔	texture
+it0377	-	丝绒浓汤	velouté	ax38.s0	典型刺激	细腻	texture
+it0378	-	奶油奶酪	cream cheese	ax38.s0	典型刺激	细腻	texture
+it0379	-	蛋黄酱	mayonnaise	ax38.s0	典型刺激	细腻	texture
+it0380	-	丝滑巧克力	silky chocolate	ax38.s0	典型刺激	细腻	texture
+it0381	-	巧克力	chocolate	ax39.s0	典型刺激	融化	texture
+it0382	-	肥肉	fatty pork	ax39.s0	典型刺激	融化	texture
+it0383	-	鹅肝	foie gras	ax39.s0	典型刺激	融化	texture
+it0384	-	入口即化	melt-in-the-mouth	ax39.s0	典型刺激	融化	texture
+it0385	-	棉花糖	cotton candy	ax40.s0	典型刺激	溶解	texture
+it0386	-	方糖	sugar cube	ax40.s0	典型刺激	溶解	texture
+it0387	-	速溶粉	instant powder	ax40.s0	典型刺激	溶解	texture
+it0388	-	糯米纸	edible rice paper	ax40.s0	典型刺激	溶解	texture
+it0389	-	爆珠	popping boba	ax41.s0	典型刺激	爆浆	texture
+it0390	-	鱼子	roe	ax41.s0	典型刺激	爆浆	texture
+it0391	-	小笼包	soup dumpling	ax41.s0	典型刺激	爆浆	texture
+it0392	-	葡萄	grape	ax41.s0	典型刺激	爆浆	texture
+it0393	-	爆浆芝士	molten cheese	ax41.s0	典型刺激	爆浆	texture
+it0394	-	马苏里拉	mozzarella	ax42.s0	典型刺激	拉丝	texture
+it0395	-	拔丝地瓜	candied sweet potato	ax42.s0	典型刺激	拉丝	texture
+it0396	-	麦芽糖浆	maltose syrup	ax42.s0	典型刺激	拉丝	texture
+it0397	-	年糕拉丝	stretched rice cake	ax42.s0	典型刺激	拉丝	texture
+it0398	-	糖浆余膜	syrup film	ax43.s0	典型刺激	残留	texture
+it0399	-	油膜余味	oil film	ax43.s0	典型刺激	残留	texture
+it0400	-	单宁后感	tannin aftertaste	ax43.s0	典型刺激	残留	texture
+it0401	-	浓汤挂口	soup coating	ax43.s0	典型刺激	残留	texture
+it0402	-	甜橙	sweet orange	ax44.s0	甜橙	柑橘	aroma
+it0403	-	血橙	blood orange	ax44.s0	甜橙	柑橘	aroma
+it0404	-	脐橙	navel orange	ax44.s0	甜橙	柑橘	aroma
+it0405	-	橘子	mandarin	ax44.s0	甜橙	柑橘	aroma
+it0406	-	砂糖橘	sugar tangerine	ax44.s0	甜橙	柑橘	aroma
+it0407	-	蜜柑	satsuma	ax44.s0	甜橙	柑橘	aroma
+it0408	-	小柑橘	clementine	ax44.s0	甜橙	柑橘	aroma
+it0409	-	青橘	green mandarin	ax44.s0	甜橙	柑橘	aroma
+it0410	-	橙皮	orange peel	ax44.s0	甜橙	柑橘	aroma
+it0411	-	橙皮白络	citrus pith	ax44.s0	甜橙	柑橘	aroma
+it0412	-	橙汁	orange juice	ax44.s0	甜橙	柑橘	aroma
+it0413	-	橙皮精油	orange oil	ax44.s0	甜橙	柑橘	aroma
+it0414	-	糖渍橙皮	candied orange peel	ax44.s0	甜橙	柑橘	aroma
+it0415	-	橙味软糖	orange gummy	ax44.s0	甜橙	柑橘	aroma
+it0416	-	橙汁汽水	orange soda	ax44.s0	甜橙	柑橘	aroma
+it0417	-	陈皮	aged tangerine peel	ax44.s0	甜橙	柑橘	aroma
+it0418	-	橘络	mandarin pith	ax44.s0	甜橙	柑橘	aroma
+it0419	-	柠檬	lemon	ax44.s1	柠檬	柑橘	aroma
+it0420	-	柠檬皮	lemon peel	ax44.s1	柠檬	柑橘	aroma
+it0421	-	柠檬汁	lemon juice	ax44.s1	柠檬	柑橘	aroma
+it0422	-	香水柠檬	citron	ax44.s1	柠檬	柑橘	aroma
+it0423	-	手指柠檬	finger lime	ax44.s1	柠檬	柑橘	aroma
+it0424	-	蜜柠	Meyer lemon	ax44.s1	柠檬	柑橘	aroma
+it0425	-	柠檬雪宝	lemon sorbet	ax44.s1	柠檬	柑橘	aroma
+it0426	-	柠檬糖	lemon drop candy	ax44.s1	柠檬	柑橘	aroma
+it0427	COMPOUND	柠檬醛	citral	ax44.s1	柠檬	柑橘	aroma
+it0428	-	柠檬味洗洁精	lemon dish soap	ax44.s1	柠檬	柑橘	aroma
+it0429	-	柠檬汽水	lemon-lime soda	ax44.s1	柠檬	柑橘	aroma
+it0430	-	柠檬蛋糕	lemon cake	ax44.s1	柠檬	柑橘	aroma
+it0431	-	柠檬凝乳	lemon curd	ax44.s1	柠檬	柑橘	aroma
+it0432	-	柠檬茶	lemon tea	ax44.s1	柠檬	柑橘	aroma
+it0433	-	青柠	lime	ax44.s2	青柠	柑橘	aroma
+it0434	-	青柠皮	lime zest	ax44.s2	青柠	柑橘	aroma
+it0435	-	青柠叶	kaffir lime leaf	ax44.s2	青柠	柑橘	aroma
+it0436	-	青柠汁	lime juice	ax44.s2	青柠	柑橘	aroma
+it0437	-	金桔	kumquat	ax44.s2	青柠	柑橘	aroma
+it0438	-	莫吉托	mojito	ax44.s2	青柠	柑橘	aroma
+it0439	-	西柚	grapefruit	ax44.s3	柚	柑橘	aroma
+it0440	-	粉红西柚	pink grapefruit	ax44.s3	柚	柑橘	aroma
+it0441	-	西柚皮	grapefruit peel	ax44.s3	柚	柑橘	aroma
+it0442	-	葡萄柚汁	grapefruit juice	ax44.s3	柚	柑橘	aroma
+it0443	-	柚子	pomelo	ax44.s3	柚	柑橘	aroma
+it0444	-	柚子皮	pomelo peel	ax44.s3	柚	柑橘	aroma
+it0445	-	日本柚子	yuzu	ax44.s3	柚	柑橘	aroma
+it0446	-	柚子茶	yuzu tea	ax44.s3	柚	柑橘	aroma
+it0447	-	酸橙	bitter orange	ax44.s3	柚	柑橘	aroma
+it0448	-	佛手柑	bergamot	ax44.s3	柚	柑橘	aroma
+it0449	-	日向夏	hyuganatsu	ax44.s3	柚	柑橘	aroma
+it0450	COMPOUND	柑橘烯	limonene	ax44.s4	柑橘周边	柑橘	aroma
+it0451	COMPOUND	橙花醛	sinensal	ax44.s4	柑橘周边	柑橘	aroma
+it0452	-	柑橘清洁剂	citrus cleaner	ax44.s4	柑橘周边	柑橘	aroma
+it0453	-	柑橘果醋	citrus vinegar	ax44.s4	柑橘周边	柑橘	aroma
+it0454	-	柑橘籽	citrus seed	ax44.s4	柑橘周边	柑橘	aroma
+it0455	-	柑橘糖	citrus hard candy	ax44.s4	柑橘周边	柑橘	aroma
+it0456	-	柑橘冰沙	citrus slush	ax44.s4	柑橘周边	柑橘	aroma
+it0457	-	柠檬香茅糖	lemongrass candy	ax44.s4	柑橘周边	柑橘	aroma
+it0458	-	草莓	strawberry	ax45.s0	红浆果	浆果	aroma
+it0459	-	野草莓	wild strawberry	ax45.s0	红浆果	浆果	aroma
+it0460	-	青草莓	green strawberry	ax45.s0	红浆果	浆果	aroma
+it0461	-	过熟草莓	overripe strawberry	ax45.s0	红浆果	浆果	aroma
+it0462	-	草莓酱	strawberry jam	ax45.s0	红浆果	浆果	aroma
+it0463	-	草莓糖	strawberry candy	ax45.s0	红浆果	浆果	aroma
+it0464	-	草莓奶昔	strawberry milkshake	ax45.s0	红浆果	浆果	aroma
+it0465	-	覆盆子	raspberry	ax45.s0	红浆果	浆果	aroma
+it0466	-	覆盆子酱	raspberry jam	ax45.s0	红浆果	浆果	aroma
+it0467	COMPOUND	覆盆子酮	raspberry ketone	ax45.s0	红浆果	浆果	aroma
+it0468	-	红醋栗	redcurrant	ax45.s0	红浆果	浆果	aroma
+it0469	-	蔓越莓	cranberry	ax45.s0	红浆果	浆果	aroma
+it0470	-	蔓越莓汁	cranberry juice	ax45.s0	红浆果	浆果	aroma
+it0471	-	红色水果糖	red fruit candy	ax45.s0	红浆果	浆果	aroma
+it0472	-	红色浆果果冻	red berry jelly	ax45.s0	红浆果	浆果	aroma
+it0473	-	浆果酱	mixed berry compote	ax45.s0	红浆果	浆果	aroma
+it0474	-	黑莓	blackberry	ax45.s1	黑浆果	浆果	aroma
+it0475	-	黑莓果酱	blackberry jam	ax45.s1	黑浆果	浆果	aroma
+it0476	-	黑醋栗	blackcurrant	ax45.s1	黑浆果	浆果	aroma
+it0477	-	黑醋栗芽	blackcurrant bud	ax45.s1	黑浆果	浆果	aroma
+it0478	-	黑醋栗饮料	blackcurrant cordial	ax45.s1	黑浆果	浆果	aroma
+it0479	-	黑加仑利口酒	cassis liqueur	ax45.s1	黑浆果	浆果	aroma
+it0480	-	蓝莓	blueberry	ax45.s1	黑浆果	浆果	aroma
+it0481	-	蓝莓酱	blueberry jam	ax45.s1	黑浆果	浆果	aroma
+it0482	-	桑葚	mulberry	ax45.s1	黑浆果	浆果	aroma
+it0483	-	接骨木果	elderberry	ax45.s1	黑浆果	浆果	aroma
+it0484	-	波森莓	boysenberry	ax45.s1	黑浆果	浆果	aroma
+it0485	-	罗甘莓	loganberry	ax45.s1	黑浆果	浆果	aroma
+it0486	-	蓝靛果	haskap	ax45.s2	野莓与其他	浆果	aroma
+it0487	-	沙棘	sea buckthorn	ax45.s2	野莓与其他	浆果	aroma
+it0488	-	枸杞	goji berry	ax45.s2	野莓与其他	浆果	aroma
+it0489	-	鹅莓	gooseberry	ax45.s2	野莓与其他	浆果	aroma
+it0490	-	云莓	cloudberry	ax45.s2	野莓与其他	浆果	aroma
+it0491	-	越橘	lingonberry	ax45.s2	野莓与其他	浆果	aroma
+it0492	-	花楸果	rowan berry	ax45.s2	野莓与其他	浆果	aroma
+it0493	-	五味子	schisandra	ax45.s2	野莓与其他	浆果	aroma
+it0494	-	杨梅	yangmei	ax45.s2	野莓与其他	浆果	aroma
+it0495	-	石榴	pomegranate	ax45.s2	野莓与其他	浆果	aroma
+it0496	-	石榴糖浆	grenadine	ax45.s2	野莓与其他	浆果	aroma
+it0497	-	葡萄	grape	ax45.s3	葡萄	浆果	aroma
+it0498	-	巨峰葡萄	Kyoho grape	ax45.s3	葡萄	浆果	aroma
+it0499	-	麝香葡萄	Muscat grape	ax45.s3	葡萄	浆果	aroma
+it0500	-	青葡萄	green grape	ax45.s3	葡萄	浆果	aroma
+it0501	-	葡萄皮	grape skin	ax45.s3	葡萄	浆果	aroma
+it0502	-	葡萄汁	grape juice	ax45.s3	葡萄	浆果	aroma
+it0503	-	葡萄味糖	grape candy	ax45.s3	葡萄	浆果	aroma
+it0504	-	葡萄籽	grape seed	ax45.s3	葡萄	浆果	aroma
+it0505	-	浆果利口酒	berry liqueur	ax45.s4	浆果加工	浆果	aroma
+it0506	-	浆果冰沙	berry smoothie	ax45.s4	浆果加工	浆果	aroma
+it0507	-	浆果酸奶	berry yogurt	ax45.s4	浆果加工	浆果	aroma
+it0508	-	浆果茶	berry tea	ax45.s4	浆果加工	浆果	aroma
+it0509	-	莓果冻干	freeze-dried berries	ax45.s4	浆果加工	浆果	aroma
+it0510	-	糖渍覆盆子	candied raspberry	ax45.s4	浆果加工	浆果	aroma
+it0511	-	菠萝	pineapple	ax46.s0	热带果	热带果	aroma
+it0512	-	熟菠萝	ripe pineapple	ax46.s0	热带果	热带果	aroma
+it0513	-	菠萝罐头	canned pineapple	ax46.s0	热带果	热带果	aroma
+it0514	-	菠萝汁	pineapple juice	ax46.s0	热带果	热带果	aroma
+it0515	-	芒果	mango	ax46.s0	热带果	热带果	aroma
+it0516	-	青芒果	green mango	ax46.s0	热带果	热带果	aroma
+it0517	-	芒果汁	mango juice	ax46.s0	热带果	热带果	aroma
+it0518	-	芒果冰沙	mango smoothie	ax46.s0	热带果	热带果	aroma
+it0519	-	木瓜	papaya	ax46.s0	热带果	热带果	aroma
+it0520	-	木瓜籽	papaya seed	ax46.s0	热带果	热带果	aroma
+it0521	-	番石榴	guava	ax46.s0	热带果	热带果	aroma
+it0522	-	红心番石榴	pink guava	ax46.s0	热带果	热带果	aroma
+it0523	-	番石榴酱	guava paste	ax46.s0	热带果	热带果	aroma
+it0524	-	百香果	passion fruit	ax46.s0	热带果	热带果	aroma
+it0525	-	百香果糖浆	passion fruit syrup	ax46.s0	热带果	热带果	aroma
+it0526	-	荔枝	lychee	ax46.s0	热带果	热带果	aroma
+it0527	-	荔枝汽水	lychee soda	ax46.s0	热带果	热带果	aroma
+it0528	-	龙眼	longan	ax46.s0	热带果	热带果	aroma
+it0529	-	红毛丹	rambutan	ax46.s0	热带果	热带果	aroma
+it0530	-	山竹	mangosteen	ax46.s0	热带果	热带果	aroma
+it0531	-	榴莲	durian	ax46.s0	热带果	热带果	aroma
+it0532	-	菠萝蜜	jackfruit	ax46.s0	热带果	热带果	aroma
+it0533	-	杨桃	starfruit	ax46.s0	热带果	热带果	aroma
+it0534	-	火龙果	dragon fruit	ax46.s0	热带果	热带果	aroma
+it0535	-	释迦	sugar apple	ax46.s0	热带果	热带果	aroma
+it0536	-	刺果番荔枝	soursop	ax46.s0	热带果	热带果	aroma
+it0537	-	蛇皮果	salak	ax46.s0	热带果	热带果	aroma
+it0538	-	莲雾	wax apple	ax46.s0	热带果	热带果	aroma
+it0539	-	人心果	sapodilla	ax46.s0	热带果	热带果	aroma
+it0540	-	黄皮	wampee	ax46.s0	热带果	热带果	aroma
+it0541	-	蛋黄果	canistel	ax46.s0	热带果	热带果	aroma
+it0542	-	猕猴桃	kiwi	ax46.s0	热带果	热带果	aroma
+it0543	-	黄金奇异果	golden kiwi	ax46.s0	热带果	热带果	aroma
+it0544	-	无花果	fresh fig	ax46.s0	热带果	热带果	aroma
+it0545	-	仙人掌果	prickly pear	ax46.s0	热带果	热带果	aroma
+it0546	-	罗望子	tamarind	ax46.s0	热带果	热带果	aroma
+it0547	-	诺丽果	noni	ax46.s0	热带果	热带果	aroma
+it0548	-	费约果	feijoa	ax46.s0	热带果	热带果	aroma
+it0549	-	面包果	breadfruit	ax46.s0	热带果	热带果	aroma
+it0550	-	牛油果	avocado	ax46.s0	热带果	热带果	aroma
+it0551	-	芭蕉	plantain	ax46.s0	热带果	热带果	aroma
+it0552	-	椰子	coconut	ax46.s1	椰子	热带果	aroma
+it0553	-	椰子水	coconut water	ax46.s1	椰子	热带果	aroma
+it0554	-	椰奶	coconut milk	ax46.s1	椰子	热带果	aroma
+it0555	-	烤椰子	toasted coconut	ax46.s1	椰子	热带果	aroma
+it0556	-	椰蓉	desiccated coconut	ax46.s1	椰子	热带果	aroma
+it0557	-	椰子油	coconut oil	ax46.s1	椰子	热带果	aroma
+it0558	-	椰林飘香	piña colada	ax46.s1	椰子	热带果	aroma
+it0559	COMPOUND	椰子内酯	coconut lactone	ax46.s1	椰子	热带果	aroma
+it0560	-	香蕉	banana	ax46.s2	香蕉	热带果	aroma
+it0561	-	熟香蕉	overripe banana	ax46.s2	香蕉	热带果	aroma
+it0562	-	青香蕉	green banana	ax46.s2	香蕉	热带果	aroma
+it0563	-	香蕉糖	banana candy	ax46.s2	香蕉	热带果	aroma
+it0564	-	香蕉皮	banana peel	ax46.s2	香蕉	热带果	aroma
+it0565	-	香蕉干	banana chips	ax46.s2	香蕉	热带果	aroma
+it0566	-	香蕉面包	banana bread	ax46.s2	香蕉	热带果	aroma
+it0567	COMPOUND	乙酸异戊酯	isoamyl acetate	ax46.s2	香蕉	热带果	aroma
+it0568	-	哈密瓜	cantaloupe	ax46.s3	瓜类	热带果	aroma
+it0569	-	蜜瓜	honeydew melon	ax46.s3	瓜类	热带果	aroma
+it0570	-	西瓜	watermelon	ax46.s3	瓜类	热带果	aroma
+it0571	-	西瓜皮	watermelon rind	ax46.s3	瓜类	热带果	aroma
+it0572	-	网纹瓜	muskmelon	ax46.s3	瓜类	热带果	aroma
+it0573	-	香瓜	oriental melon	ax46.s3	瓜类	热带果	aroma
+it0574	-	瓜藤	melon vine	ax46.s3	瓜类	热带果	aroma
+it0575	-	热带果汁	tropical fruit punch	ax46.s4	热带加工与化合物	热带果	aroma
+it0576	-	热带水果糖	tropical fruit candy	ax46.s4	热带加工与化合物	热带果	aroma
+it0577	-	菠萝干	dried pineapple	ax46.s4	热带加工与化合物	热带果	aroma
+it0578	-	芒果干	dried mango	ax46.s4	热带加工与化合物	热带果	aroma
+it0579	-	芒果布丁	mango pudding	ax46.s4	热带加工与化合物	热带果	aroma
+it0580	-	椰汁西米	coconut sago	ax46.s4	热带加工与化合物	热带果	aroma
+it0581	COMPOUND	己酸烯丙酯	allyl hexanoate	ax46.s4	热带加工与化合物	热带果	aroma
+it0582	COMPOUND	硫代薄荷酮	thiomenthone	ax46.s4	热带加工与化合物	热带果	aroma
+it0583	COMPOUND	百香果硫醇	passion fruit thiol	ax46.s4	热带加工与化合物	热带果	aroma
+it0584	-	桃子	peach	ax47.s0	核果	核果	aroma
+it0585	-	白桃	white peach	ax47.s0	核果	核果	aroma
+it0586	-	黄桃	yellow peach	ax47.s0	核果	核果	aroma
+it0587	-	水蜜桃	honey peach	ax47.s0	核果	核果	aroma
+it0588	-	桃皮	peach skin	ax47.s0	核果	核果	aroma
+it0589	-	桃子罐头	canned peach	ax47.s0	核果	核果	aroma
+it0590	-	蜜桃汽水	peach soda	ax47.s0	核果	核果	aroma
+it0591	-	桃子酸奶	peach yogurt	ax47.s0	核果	核果	aroma
+it0592	-	油桃	nectarine	ax47.s0	核果	核果	aroma
+it0593	-	杏	apricot	ax47.s0	核果	核果	aroma
+it0594	-	杏子酱	apricot jam	ax47.s0	核果	核果	aroma
+it0595	-	李子	plum	ax47.s0	核果	核果	aroma
+it0596	-	黑李	black plum	ax47.s0	核果	核果	aroma
+it0597	-	红李	red plum	ax47.s0	核果	核果	aroma
+it0598	-	青梅	green plum	ax47.s0	核果	核果	aroma
+it0599	-	梅子	ume	ax47.s0	核果	核果	aroma
+it0600	-	樱桃	cherry	ax47.s0	核果	核果	aroma
+it0601	-	黑樱桃	black cherry	ax47.s0	核果	核果	aroma
+it0602	-	酸樱桃	sour cherry	ax47.s0	核果	核果	aroma
+it0603	-	樱桃酒	kirsch	ax47.s0	核果	核果	aroma
+it0604	-	樱桃糖	cherry candy	ax47.s0	核果	核果	aroma
+it0605	-	樱桃核	cherry pit	ax47.s0	核果	核果	aroma
+it0606	-	枇杷	loquat	ax47.s0	核果	核果	aroma
+it0607	COMPOUND	γ-癸内酯	gamma-decalactone	ax47.s0	核果	核果	aroma
+it0608	COMPOUND	γ-十一内酯	gamma-undecalactone	ax47.s0	核果	核果	aroma
+it0609	-	苹果	apple	ax47.s1	仁果	核果	aroma
+it0610	-	青苹果	green apple	ax47.s1	仁果	核果	aroma
+it0611	-	红苹果	red apple	ax47.s1	仁果	核果	aroma
+it0612	-	熟苹果	ripe apple	ax47.s1	仁果	核果	aroma
+it0613	-	苹果皮	apple skin	ax47.s1	仁果	核果	aroma
+it0614	-	苹果汁	apple juice	ax47.s1	仁果	核果	aroma
+it0615	-	苹果泥	apple sauce	ax47.s1	仁果	核果	aroma
+it0616	-	烤苹果	baked apple	ax47.s1	仁果	核果	aroma
+it0617	-	苹果核	apple core	ax47.s1	仁果	核果	aroma
+it0618	-	梨	pear	ax47.s1	仁果	核果	aroma
+it0619	-	洋梨	Bartlett pear	ax47.s1	仁果	核果	aroma
+it0620	-	雪梨	snow pear	ax47.s1	仁果	核果	aroma
+it0621	-	梨汁	pear juice	ax47.s1	仁果	核果	aroma
+it0622	-	榅桲	quince	ax47.s1	仁果	核果	aroma
+it0623	-	山楂	hawthorn	ax47.s1	仁果	核果	aroma
+it0624	-	柿子	persimmon	ax47.s1	仁果	核果	aroma
+it0625	-	海棠果	crabapple	ax47.s1	仁果	核果	aroma
+it0626	COMPOUND	乙酸己酯	hexyl acetate	ax47.s1	仁果	核果	aroma
+it0627	-	苹果味糖	apple candy	ax47.s1	仁果	核果	aroma
+it0628	-	桃子派	peach cobbler	ax47.s2	核果加工	核果	aroma
+it0629	-	杏仁杏酱	apricot almond jam	ax47.s2	核果加工	核果	aroma
+it0630	-	李子酱	plum sauce	ax47.s2	核果加工	核果	aroma
+it0631	-	樱桃派	cherry pie	ax47.s2	核果加工	核果	aroma
+it0632	-	梅子糖	plum candy	ax47.s2	核果加工	核果	aroma
+it0633	-	果园	orchard	ax47.s2	核果加工	核果	aroma
+it0634	-	落果	fallen fruit	ax47.s2	核果加工	核果	aroma
+it0635	-	熟透的果肉	ripe pulp	ax47.s2	核果加工	核果	aroma
+it0636	-	果核	fruit pit	ax47.s2	核果加工	核果	aroma
+it0637	-	葡萄干	raisin	ax48.s0	葡萄干与果干	干果	aroma
+it0638	-	金葡萄干	golden raisin	ax48.s0	葡萄干与果干	干果	aroma
+it0639	-	黑加仑干	dried currant	ax48.s0	葡萄干与果干	干果	aroma
+it0640	-	西梅干	prune	ax48.s0	葡萄干与果干	干果	aroma
+it0641	-	无花果干	dried fig	ax48.s0	葡萄干与果干	干果	aroma
+it0642	-	杏干	dried apricot	ax48.s0	葡萄干与果干	干果	aroma
+it0643	-	蔓越莓干	dried cranberry	ax48.s0	葡萄干与果干	干果	aroma
+it0644	-	苹果干	dried apple	ax48.s0	葡萄干与果干	干果	aroma
+it0645	-	柿饼	dried persimmon	ax48.s0	葡萄干与果干	干果	aroma
+it0646	-	桑葚干	dried mulberry	ax48.s0	葡萄干与果干	干果	aroma
+it0647	-	蓝莓干	dried blueberry	ax48.s0	葡萄干与果干	干果	aroma
+it0648	-	樱桃干	dried cherry	ax48.s0	葡萄干与果干	干果	aroma
+it0649	-	糖渍樱桃	glacé cherry	ax48.s0	葡萄干与果干	干果	aroma
+it0650	-	果干混合	mixed dried fruit	ax48.s0	葡萄干与果干	干果	aroma
+it0651	-	果脯	candied fruit	ax48.s0	葡萄干与果干	干果	aroma
+it0652	-	红枣	red date	ax48.s1	枣类	干果	aroma
+it0653	-	黑枣	black date	ax48.s1	枣类	干果	aroma
+it0654	-	蜜枣	candied date	ax48.s1	枣类	干果	aroma
+it0655	-	椰枣	medjool date	ax48.s1	枣类	干果	aroma
+it0656	-	椰枣糖浆	date syrup	ax48.s1	枣类	干果	aroma
+it0657	-	枣泥	date paste	ax48.s1	枣类	干果	aroma
+it0658	-	桂圆干	dried longan	ax48.s1	枣类	干果	aroma
+it0659	-	话梅	salted dried plum	ax48.s2	梅与酸果干	干果	aroma
+it0660	-	乌梅	smoked dark plum	ax48.s2	梅与酸果干	干果	aroma
+it0661	-	乌梅汤	sour plum drink	ax48.s2	梅与酸果干	干果	aroma
+it0662	-	酸梅粉	sour plum powder	ax48.s2	梅与酸果干	干果	aroma
+it0663	-	山楂片	hawthorn flakes	ax48.s2	梅与酸果干	干果	aroma
+it0664	-	山楂糕	hawthorn cake	ax48.s2	梅与酸果干	干果	aroma
+it0665	-	果丹皮	hawthorn roll	ax48.s2	梅与酸果干	干果	aroma
+it0666	-	干玫瑰果	dried rosehip	ax48.s2	梅与酸果干	干果	aroma
+it0667	-	罗汉果	monk fruit	ax48.s2	梅与酸果干	干果	aroma
+it0668	-	果茶	dried fruit tea	ax48.s2	梅与酸果干	干果	aroma
+it0669	-	圣诞布丁	Christmas pudding	ax48.s3	干果烘焙与酒	干果	aroma
+it0670	-	果子蛋糕	fruitcake	ax48.s3	干果烘焙与酒	干果	aroma
+it0671	-	葡萄干面包	raisin bread	ax48.s3	干果烘焙与酒	干果	aroma
+it0672	-	果酱	jam	ax48.s3	干果烘焙与酒	干果	aroma
+it0673	-	陈年果香	aged fruit	ax48.s3	干果烘焙与酒	干果	aroma
+it0674	-	果渣	pomace	ax48.s3	干果烘焙与酒	干果	aroma
+it0675	-	雪莉果干香	sherried dried fruit	ax48.s3	干果烘焙与酒	干果	aroma
+it0676	-	晚收葡萄	late-harvest grape	ax48.s3	干果烘焙与酒	干果	aroma
+it0677	-	贵腐	botrytis	ax48.s3	干果烘焙与酒	干果	aroma
+it0678	-	葡萄干甜酒	raisin wine	ax48.s3	干果烘焙与酒	干果	aroma
+it0679	-	烤果干	toasted dried fruit	ax48.s3	干果烘焙与酒	干果	aroma
+it0680	-	果干坚果混合	trail mix	ax48.s3	干果烘焙与酒	干果	aroma
+it0681	-	苹果圈干	dried apple rings	ax48.s3	干果烘焙与酒	干果	aroma
+it0682	-	糖渍姜	candied ginger	ax48.s3	干果烘焙与酒	干果	aroma
+it0683	-	果脯皮	candied peel	ax48.s3	干果烘焙与酒	干果	aroma
+it0684	-	梅干	dried ume	ax48.s3	干果烘焙与酒	干果	aroma
+it0685	-	陈年水果酱	aged fruit chutney	ax48.s3	干果烘焙与酒	干果	aroma
+it0686	-	果酱蛋糕	jam tart	ax48.s3	干果烘焙与酒	干果	aroma
+it0687	-	茉莉	jasmine	ax49.s0	白花	花香	aroma
+it0688	-	栀子花	gardenia	ax49.s0	白花	花香	aroma
+it0689	-	晚香玉	tuberose	ax49.s0	白花	花香	aroma
+it0690	-	橙花	orange blossom	ax49.s0	白花	花香	aroma
+it0691	-	橙花油	neroli	ax49.s0	白花	花香	aroma
+it0692	-	白兰花	white champaca	ax49.s0	白花	花香	aroma
+it0693	-	玉兰花	magnolia	ax49.s0	白花	花香	aroma
+it0694	-	百合	lily	ax49.s0	白花	花香	aroma
+it0695	-	铃兰	lily of the valley	ax49.s0	白花	花香	aroma
+it0696	-	鸡蛋花	frangipani	ax49.s0	白花	花香	aroma
+it0697	-	依兰	ylang-ylang	ax49.s0	白花	花香	aroma
+it0698	-	夜来香	night-blooming jasmine	ax49.s0	白花	花香	aroma
+it0699	-	含笑花	michelia	ax49.s0	白花	花香	aroma
+it0700	-	水仙	narcissus	ax49.s0	白花	花香	aroma
+it0701	-	金银花	honeysuckle	ax49.s0	白花	花香	aroma
+it0702	-	洋槐花	black locust blossom	ax49.s0	白花	花香	aroma
+it0703	-	茉莉花茶	jasmine tea	ax49.s0	白花	花香	aroma
+it0704	-	小苍兰	freesia	ax49.s0	白花	花香	aroma
+it0705	-	山茶花	camellia	ax49.s0	白花	花香	aroma
+it0706	-	郁金香	tulip	ax49.s0	白花	花香	aroma
+it0707	-	兰花	orchid	ax49.s0	白花	花香	aroma
+it0708	-	香豌豆	sweet pea	ax49.s0	白花	花香	aroma
+it0709	-	木犀草	mignonette	ax49.s0	白花	花香	aroma
+it0710	-	天芥菜	heliotrope	ax49.s0	白花	花香	aroma
+it0711	-	玫瑰	rose	ax49.s1	玫瑰与粉色花	花香	aroma
+it0712	-	大马士革玫瑰	Damask rose	ax49.s1	玫瑰与粉色花	花香	aroma
+it0713	-	玫瑰水	rose water	ax49.s1	玫瑰与粉色花	花香	aroma
+it0714	-	玫瑰精油	rose otto	ax49.s1	玫瑰与粉色花	花香	aroma
+it0715	-	干玫瑰	dried rose petals	ax49.s1	玫瑰与粉色花	花香	aroma
+it0716	-	玫瑰糖	rose candy	ax49.s1	玫瑰与粉色花	花香	aroma
+it0717	-	玫瑰酱	rose jam	ax49.s1	玫瑰与粉色花	花香	aroma
+it0718	-	玫瑰天竺葵	rose geranium	ax49.s1	玫瑰与粉色花	花香	aroma
+it0719	-	蔷薇	wild rose	ax49.s1	玫瑰与粉色花	花香	aroma
+it0720	-	牡丹	peony	ax49.s1	玫瑰与粉色花	花香	aroma
+it0721	-	芍药	Chinese peony	ax49.s1	玫瑰与粉色花	花香	aroma
+it0722	-	樱花	cherry blossom	ax49.s1	玫瑰与粉色花	花香	aroma
+it0723	-	桃花	peach blossom	ax49.s1	玫瑰与粉色花	花香	aroma
+it0724	-	杏花	apricot blossom	ax49.s1	玫瑰与粉色花	花香	aroma
+it0725	-	苹果花	apple blossom	ax49.s1	玫瑰与粉色花	花香	aroma
+it0726	-	梨花	pear blossom	ax49.s1	玫瑰与粉色花	花香	aroma
+it0727	-	荷花	lotus	ax49.s1	玫瑰与粉色花	花香	aroma
+it0728	-	睡莲	water lily	ax49.s1	玫瑰与粉色花	花香	aroma
+it0729	-	薰衣草	lavender	ax49.s2	紫色与蓝色花	花香	aroma
+it0730	-	紫罗兰	violet	ax49.s2	紫色与蓝色花	花香	aroma
+it0731	-	紫罗兰糖	violet candy	ax49.s2	紫色与蓝色花	花香	aroma
+it0732	-	鸢尾	iris	ax49.s2	紫色与蓝色花	花香	aroma
+it0733	-	鸢尾根	orris root	ax49.s2	紫色与蓝色花	花香	aroma
+it0734	-	紫藤	wisteria	ax49.s2	紫色与蓝色花	花香	aroma
+it0735	-	丁香花	lilac	ax49.s2	紫色与蓝色花	花香	aroma
+it0736	-	风信子	hyacinth	ax49.s2	紫色与蓝色花	花香	aroma
+it0737	-	蓝铃花	bluebell	ax49.s2	紫色与蓝色花	花香	aroma
+it0738	-	三色堇	pansy	ax49.s2	紫色与蓝色花	花香	aroma
+it0739	-	桂花	osmanthus	ax49.s3	黄色与蜜香花	花香	aroma
+it0740	-	桂花蜜	osmanthus syrup	ax49.s3	黄色与蜜香花	花香	aroma
+it0741	-	金合欢	mimosa	ax49.s3	黄色与蜜香花	花香	aroma
+it0742	-	菩提花	linden blossom	ax49.s3	黄色与蜜香花	花香	aroma
+it0743	-	金盏花	calendula	ax49.s3	黄色与蜜香花	花香	aroma
+it0744	-	向日葵	sunflower	ax49.s3	黄色与蜜香花	花香	aroma
+it0745	-	油菜花	rapeseed blossom	ax49.s3	黄色与蜜香花	花香	aroma
+it0746	-	蜡梅	wintersweet	ax49.s3	黄色与蜜香花	花香	aroma
+it0747	-	蜂蜡	beeswax	ax49.s3	黄色与蜜香花	花香	aroma
+it0748	-	花蜜	nectar	ax49.s3	黄色与蜜香花	花香	aroma
+it0749	-	花粉	pollen	ax49.s3	黄色与蜜香花	花香	aroma
+it0750	-	康乃馨	carnation	ax49.s4	香料感花	花香	aroma
+it0751	-	天竺葵	geranium	ax49.s4	香料感花	花香	aroma
+it0752	-	菊花	chrysanthemum	ax49.s4	香料感花	花香	aroma
+it0753	-	野菊花	wild chrysanthemum	ax49.s4	香料感花	花香	aroma
+it0754	-	菊花茶	chrysanthemum tea	ax49.s4	香料感花	花香	aroma
+it0755	-	接骨木花	elderflower	ax49.s4	香料感花	花香	aroma
+it0756	-	山楂花	hawthorn blossom	ax49.s4	香料感花	花香	aroma
+it0757	-	木槿	hibiscus	ax49.s4	香料感花	花香	aroma
+it0758	-	洛神花	roselle	ax49.s4	香料感花	花香	aroma
+it0759	-	香水	perfume	ax49.s5	花香产品	花香	aroma
+it0760	-	花露水	floral toilet water	ax49.s5	花香产品	花香	aroma
+it0761	-	香皂	floral soap	ax49.s5	花香产品	花香	aroma
+it0762	-	洗发水	shampoo	ax49.s5	花香产品	花香	aroma
+it0763	-	婴儿爽身粉	baby powder	ax49.s5	花香产品	花香	aroma
+it0764	-	护手霜	hand cream	ax49.s5	花香产品	花香	aroma
+it0765	-	口红	lipstick	ax49.s5	花香产品	花香	aroma
+it0766	-	面霜	face cream	ax49.s5	花香产品	花香	aroma
+it0767	-	粉感花香	powdery floral	ax49.s5	花香产品	花香	aroma
+it0768	-	干花	potpourri	ax49.s5	花香产品	花香	aroma
+it0769	-	新鲜切花	fresh cut flowers	ax49.s5	花香产品	花香	aroma
+it0770	-	花店	flower shop	ax49.s5	花香产品	花香	aroma
+it0771	-	枯萎的花	wilted flowers	ax49.s5	花香产品	花香	aroma
+it0772	-	花瓶水	stale vase water	ax49.s5	花香产品	花香	aroma
+it0773	-	花园	flower garden	ax49.s5	花香产品	花香	aroma
+it0774	COMPOUND	芳樟醇	linalool	ax49.s6	花香化合物	花香	aroma
+it0775	COMPOUND	香叶醇	geraniol	ax49.s6	花香化合物	花香	aroma
+it0776	COMPOUND	苯乙醇	phenylethyl alcohol	ax49.s6	花香化合物	花香	aroma
+it0777	COMPOUND	香茅醇	citronellol	ax49.s6	花香化合物	花香	aroma
+it0778	COMPOUND	紫罗兰酮	ionone	ax49.s6	花香化合物	花香	aroma
+it0779	COMPOUND	顺式茉莉酮	cis-jasmone	ax49.s6	花香化合物	花香	aroma
+it0780	COMPOUND	乙酸苄酯	benzyl acetate	ax49.s6	花香化合物	花香	aroma
+it0781	COMPOUND	玫瑰醚	rose oxide	ax49.s6	花香化合物	花香	aroma
+it0782	COMPOUND	吲哚	indole	ax49.s6	花香化合物	花香	aroma
+it0783	COMPOUND	茉莉内酯	jasmine lactone	ax49.s6	花香化合物	花香	aroma
+it0784	COMPOUND	铃兰醛	lilial	ax49.s6	花香化合物	花香	aroma
+it0785	COMPOUND	羟基香茅醛	hydroxycitronellal	ax49.s6	花香化合物	花香	aroma
+it0786	-	新割草	fresh cut grass	ax50.s0	新鲜青草	青草	aroma
+it0787	-	青草	grass	ax50.s0	新鲜青草	青草	aroma
+it0788	-	湿草	wet grass	ax50.s0	新鲜青草	青草	aroma
+it0789	-	雨后青草	grass after rain	ax50.s0	新鲜青草	青草	aroma
+it0790	-	牧草	pasture	ax50.s0	新鲜青草	青草	aroma
+it0791	-	草坪	lawn	ax50.s0	新鲜青草	青草	aroma
+it0792	-	干草	hay	ax50.s0	新鲜青草	青草	aroma
+it0793	-	稻草	straw	ax50.s0	新鲜青草	青草	aroma
+it0794	-	麦秆	wheat straw	ax50.s0	新鲜青草	青草	aroma
+it0795	-	青麦	green wheat	ax50.s0	新鲜青草	青草	aroma
+it0796	-	三叶草	clover	ax50.s0	新鲜青草	青草	aroma
+it0797	-	露水	dew	ax50.s0	新鲜青草	青草	aroma
+it0798	-	春天的空气	spring air	ax50.s0	新鲜青草	青草	aroma
+it0799	-	绿叶	green leaf	ax50.s1	绿叶	青草	aroma
+it0800	-	嫩叶	young leaves	ax50.s1	绿叶	青草	aroma
+it0801	-	揉碎的叶子	crushed leaves	ax50.s1	绿叶	青草	aroma
+it0802	-	茎秆	green stem	ax50.s1	绿叶	青草	aroma
+it0803	-	叶绿素	chlorophyll	ax50.s1	绿叶	青草	aroma
+it0804	-	番茄叶	tomato leaf	ax50.s1	绿叶	青草	aroma
+it0805	-	番茄藤	tomato vine	ax50.s1	绿叶	青草	aroma
+it0806	-	无花果叶	fig leaf	ax50.s1	绿叶	青草	aroma
+it0807	-	葡萄叶	vine leaf	ax50.s1	绿叶	青草	aroma
+it0808	-	桑叶	mulberry leaf	ax50.s1	绿叶	青草	aroma
+it0809	-	竹叶	bamboo leaf	ax50.s1	绿叶	青草	aroma
+it0810	-	荷叶	lotus leaf	ax50.s1	绿叶	青草	aroma
+it0811	-	芭蕉叶	banana leaf	ax50.s1	绿叶	青草	aroma
+it0812	-	粽叶	bamboo wrapper leaf	ax50.s1	绿叶	青草	aroma
+it0813	-	蕨类	fern	ax50.s1	绿叶	青草	aroma
+it0814	-	荨麻	nettle	ax50.s1	绿叶	青草	aroma
+it0815	-	蒲公英叶	dandelion greens	ax50.s1	绿叶	青草	aroma
+it0816	-	绿植	houseplant	ax50.s1	绿叶	青草	aroma
+it0817	-	核桃青皮	green walnut husk	ax50.s1	绿叶	青草	aroma
+it0818	-	玉米须	corn silk	ax50.s1	绿叶	青草	aroma
+it0819	-	玉米叶	corn husk	ax50.s1	绿叶	青草	aroma
+it0820	-	甘蔗	sugarcane	ax50.s1	绿叶	青草	aroma
+it0821	-	青涩	green unripe	ax50.s2	青涩瓜果	青草	aroma
+it0822	-	未熟水果	unripe fruit	ax50.s2	青涩瓜果	青草	aroma
+it0823	-	青番茄	green tomato	ax50.s2	青涩瓜果	青草	aroma
+it0824	-	黄瓜	cucumber	ax50.s2	青涩瓜果	青草	aroma
+it0825	-	黄瓜皮	cucumber peel	ax50.s2	青涩瓜果	青草	aroma
+it0826	-	青豆荚	green pea pod	ax50.s2	青涩瓜果	青草	aroma
+it0827	-	豌豆苗	pea shoots	ax50.s2	青涩瓜果	青草	aroma
+it0828	-	嫩芽	sprouts	ax50.s2	青涩瓜果	青草	aroma
+it0829	-	青草汁	wheatgrass juice	ax50.s2	青涩瓜果	青草	aroma
+it0830	-	抹茶	matcha	ax50.s2	青涩瓜果	青草	aroma
+it0831	-	青草味橄榄油	grassy olive oil	ax50.s2	青涩瓜果	青草	aroma
+it0832	-	豆腥	beany green	ax50.s2	青涩瓜果	青草	aroma
+it0833	COMPOUND	叶醇	cis-3-hexenol	ax50.s3	青草化合物	青草	aroma
+it0834	COMPOUND	青叶醛	hexanal	ax50.s3	青草化合物	青草	aroma
+it0835	COMPOUND	反式-2-己烯醛	trans-2-hexenal	ax50.s3	青草化合物	青草	aroma
+it0836	COMPOUND	乙酸叶醇酯	cis-3-hexenyl acetate	ax50.s3	青草化合物	青草	aroma
+it0837	COMPOUND	紫罗兰叶醛	violet leaf aldehyde	ax50.s3	青草化合物	青草	aroma
+it0838	COMPOUND	青香醛	green aldehyde	ax50.s3	青草化合物	青草	aroma
+it0839	-	树篱	hedge	ax50.s4	其他青绿	青草	aroma
+it0840	-	修剪的灌木	trimmed shrub	ax50.s4	其他青绿	青草	aroma
+it0841	-	青橄榄叶	olive leaf	ax50.s4	其他青绿	青草	aroma
+it0842	-	芦荟	aloe vera	ax50.s4	其他青绿	青草	aroma
+it0843	-	仙人掌	cactus	ax50.s4	其他青绿	青草	aroma
+it0844	-	多肉植物	succulent	ax50.s4	其他青绿	青草	aroma
+it0845	-	青葡萄藤	green grapevine	ax50.s4	其他青绿	青草	aroma
+it0846	-	新鲜茶青	fresh tea leaf	ax50.s4	其他青绿	青草	aroma
+it0847	-	绿豆汤	mung bean soup	ax50.s4	其他青绿	青草	aroma
+it0848	-	豌豆汤	pea soup	ax50.s4	其他青绿	青草	aroma
+it0849	-	青椒籽	green pepper seed	ax50.s4	其他青绿	青草	aroma
+it0850	-	罗勒	basil	ax51.s0	地中海香草	草本	aroma
+it0851	-	泰国罗勒	Thai basil	ax51.s0	地中海香草	草本	aroma
+it0852	-	百里香	thyme	ax51.s0	地中海香草	草本	aroma
+it0853	-	柠檬百里香	lemon thyme	ax51.s0	地中海香草	草本	aroma
+it0854	-	迷迭香	rosemary	ax51.s0	地中海香草	草本	aroma
+it0855	-	牛至	oregano	ax51.s0	地中海香草	草本	aroma
+it0856	-	马郁兰	marjoram	ax51.s0	地中海香草	草本	aroma
+it0857	-	鼠尾草	sage	ax51.s0	地中海香草	草本	aroma
+it0858	-	月桂叶	bay leaf	ax51.s0	地中海香草	草本	aroma
+it0859	-	龙蒿	tarragon	ax51.s0	地中海香草	草本	aroma
+it0860	-	莳萝	dill	ax51.s0	地中海香草	草本	aroma
+it0861	-	欧芹	parsley	ax51.s0	地中海香草	草本	aroma
+it0862	-	细叶芹	chervil	ax51.s0	地中海香草	草本	aroma
+it0863	-	香菜	cilantro	ax51.s0	地中海香草	草本	aroma
+it0864	-	茴香叶	fennel fronds	ax51.s0	地中海香草	草本	aroma
+it0865	-	茴香	fennel	ax51.s0	地中海香草	草本	aroma
+it0866	-	牛膝草	hyssop	ax51.s0	地中海香草	草本	aroma
+it0867	-	香薄荷	savory	ax51.s0	地中海香草	草本	aroma
+it0868	-	芸香	rue	ax51.s0	地中海香草	草本	aroma
+it0869	-	琉璃苣	borage	ax51.s0	地中海香草	草本	aroma
+it0870	-	普罗旺斯香草	herbes de Provence	ax51.s0	地中海香草	草本	aroma
+it0871	-	干香草	dried herbs	ax51.s0	地中海香草	草本	aroma
+it0872	-	香草花园	herb garden	ax51.s0	地中海香草	草本	aroma
+it0873	-	薄荷	mint	ax51.s1	薄荷类	草本	aroma
+it0874	-	留兰香	spearmint	ax51.s1	薄荷类	草本	aroma
+it0875	-	胡椒薄荷	peppermint	ax51.s1	薄荷类	草本	aroma
+it0876	COMPOUND	薄荷醇	menthol	ax51.s1	薄荷类	草本	aroma
+it0877	-	冬青	wintergreen	ax51.s1	薄荷类	草本	aroma
+it0878	-	薄荷糖	mint candy	ax51.s1	薄荷类	草本	aroma
+it0879	-	薄荷茶	mint tea	ax51.s1	薄荷类	草本	aroma
+it0880	-	牙膏	toothpaste	ax51.s1	薄荷类	草本	aroma
+it0881	-	猫薄荷	catnip	ax51.s1	薄荷类	草本	aroma
+it0882	-	柠檬香蜂草	lemon balm	ax51.s1	薄荷类	草本	aroma
+it0883	-	紫苏	shiso	ax51.s2	亚洲香草	草本	aroma
+it0884	-	香茅	lemongrass	ax51.s2	亚洲香草	草本	aroma
+it0885	-	刺芫荽	culantro	ax51.s2	亚洲香草	草本	aroma
+it0886	-	越南薄荷	laksa leaf	ax51.s2	亚洲香草	草本	aroma
+it0887	-	咖喱叶	curry leaf	ax51.s2	亚洲香草	草本	aroma
+it0888	-	斑兰叶	pandan	ax51.s2	亚洲香草	草本	aroma
+it0889	-	艾草	mugwort	ax51.s2	亚洲香草	草本	aroma
+it0890	-	鱼腥草	houttuynia	ax51.s2	亚洲香草	草本	aroma
+it0891	-	藿香	Korean mint	ax51.s2	亚洲香草	草本	aroma
+it0892	-	清凉油	tiger balm	ax51.s2	亚洲香草	草本	aroma
+it0893	-	风油精	medicated oil	ax51.s2	亚洲香草	草本	aroma
+it0894	-	洋甘菊	chamomile	ax51.s3	药草与茶饮	草本	aroma
+it0895	-	甘草	licorice root	ax51.s3	药草与茶饮	草本	aroma
+it0896	-	人参	ginseng	ax51.s3	药草与茶饮	草本	aroma
+it0897	-	当归	dang gui	ax51.s3	药草与茶饮	草本	aroma
+it0898	-	黄芪	astragalus	ax51.s3	药草与茶饮	草本	aroma
+it0899	-	中药	Chinese herbal medicine	ax51.s3	药草与茶饮	草本	aroma
+it0900	-	中药铺	herbal pharmacy	ax51.s3	药草与茶饮	草本	aroma
+it0901	-	苦艾	wormwood	ax51.s3	药草与茶饮	草本	aroma
+it0902	-	马鞭草	verbena	ax51.s3	药草与茶饮	草本	aroma
+it0903	-	柠檬马鞭草	lemon verbena	ax51.s3	药草与茶饮	草本	aroma
+it0904	-	蓍草	yarrow	ax51.s3	药草与茶饮	草本	aroma
+it0905	COMPOUND	百里酚	thymol	ax51.s3	药草与茶饮	草本	aroma
+it0906	-	桉树	eucalyptus	ax51.s3	药草与茶饮	草本	aroma
+it0907	-	桉叶油	eucalyptus oil	ax51.s3	药草与茶饮	草本	aroma
+it0908	-	茶树油	tea tree oil	ax51.s3	药草与茶饮	草本	aroma
+it0909	-	樟脑	camphor	ax51.s3	药草与茶饮	草本	aroma
+it0910	-	草药茶	herbal tea	ax51.s3	药草与茶饮	草本	aroma
+it0911	-	凉茶	cooling herbal tea	ax51.s3	药草与茶饮	草本	aroma
+it0912	-	苦味药草	bitter herbs	ax51.s3	药草与茶饮	草本	aroma
+it0913	-	龙胆	gentian	ax51.s3	药草与茶饮	草本	aroma
+it0914	-	金鸡纳	cinchona	ax51.s3	药草与茶饮	草本	aroma
+it0915	-	奎宁水	tonic water	ax51.s3	药草与茶饮	草本	aroma
+it0916	-	苦精	bitters	ax51.s3	药草与茶饮	草本	aroma
+it0917	-	杜松子	juniper berry	ax51.s3	药草与茶饮	草本	aroma
+it0918	-	蒲公英根	dandelion root	ax51.s3	药草与茶饮	草本	aroma
+it0919	-	枸杞叶	goji leaf	ax51.s3	药草与茶饮	草本	aroma
+it0920	-	银杏叶	ginkgo leaf	ax51.s3	药草与茶饮	草本	aroma
+it0921	-	荆芥	schizonepeta	ax51.s3	药草与茶饮	草本	aroma
+it0922	-	香草黄油	herb butter	ax51.s4	草本加工	草本	aroma
+it0923	-	青酱	pesto	ax51.s4	草本加工	草本	aroma
+it0924	-	香草面包	herb bread	ax51.s4	草本加工	草本	aroma
+it0925	-	迷迭香烤土豆	rosemary potatoes	ax51.s4	草本加工	草本	aroma
+it0926	-	香草盐	herb salt	ax51.s4	草本加工	草本	aroma
+it0927	-	草本利口酒	herbal liqueur	ax51.s4	草本加工	草本	aroma
+it0928	-	查特酒	Chartreuse	ax51.s4	草本加工	草本	aroma
+it0929	-	草本漱口水	herbal mouthwash	ax51.s4	草本加工	草本	aroma
+it0930	-	草本洗发水	herbal shampoo	ax51.s4	草本加工	草本	aroma
+it0931	-	薄荷巧克力	mint chocolate	ax51.s4	草本加工	草本	aroma
+it0932	-	草本糖浆	herbal syrup	ax51.s4	草本加工	草本	aroma
+it0933	-	川贝枇杷膏	loquat syrup	ax51.s4	草本加工	草本	aroma
+it0934	-	百里香蜂蜜	thyme honey	ax51.s4	草本加工	草本	aroma
+it0935	-	百里香茶	thyme tea	ax51.s4	草本加工	草本	aroma
+it0936	-	草本精油	herbal essential oil	ax51.s4	草本加工	草本	aroma
+it0937	-	洋葱	onion	ax52.s0	葱蒜类	蔬菜	aroma
+it0938	-	生洋葱	raw onion	ax52.s0	葱蒜类	蔬菜	aroma
+it0939	-	炒洋葱	sautéed onion	ax52.s0	葱蒜类	蔬菜	aroma
+it0940	-	大蒜	garlic	ax52.s0	葱蒜类	蔬菜	aroma
+it0941	-	生蒜	raw garlic	ax52.s0	葱蒜类	蔬菜	aroma
+it0942	-	烤蒜	roasted garlic	ax52.s0	葱蒜类	蔬菜	aroma
+it0943	-	蒜油	garlic oil	ax52.s0	葱蒜类	蔬菜	aroma
+it0944	-	蒜苗	garlic sprouts	ax52.s0	葱蒜类	蔬菜	aroma
+it0945	-	韭菜	Chinese chives	ax52.s0	葱蒜类	蔬菜	aroma
+it0946	-	细香葱	chives	ax52.s0	葱蒜类	蔬菜	aroma
+it0947	-	大葱	scallion	ax52.s0	葱蒜类	蔬菜	aroma
+it0948	-	红葱头	shallot	ax52.s0	葱蒜类	蔬菜	aroma
+it0949	-	韭黄	yellow chives	ax52.s0	葱蒜类	蔬菜	aroma
+it0950	-	硫化物	sulfurous	ax52.s0	葱蒜类	蔬菜	aroma
+it0951	COMPOUND	二烯丙基二硫	diallyl disulfide	ax52.s0	葱蒜类	蔬菜	aroma
+it0952	-	洋葱汤	onion soup	ax52.s0	葱蒜类	蔬菜	aroma
+it0953	-	卷心菜	cabbage	ax52.s1	十字花科	蔬菜	aroma
+it0954	-	煮卷心菜	boiled cabbage	ax52.s1	十字花科	蔬菜	aroma
+it0955	-	西兰花	broccoli	ax52.s1	十字花科	蔬菜	aroma
+it0956	-	花椰菜	cauliflower	ax52.s1	十字花科	蔬菜	aroma
+it0957	-	抱子甘蓝	Brussels sprouts	ax52.s1	十字花科	蔬菜	aroma
+it0958	-	羽衣甘蓝	kale	ax52.s1	十字花科	蔬菜	aroma
+it0959	-	白菜	napa cabbage	ax52.s1	十字花科	蔬菜	aroma
+it0960	-	小白菜	bok choy	ax52.s1	十字花科	蔬菜	aroma
+it0961	-	芥菜	mustard greens	ax52.s1	十字花科	蔬菜	aroma
+it0962	-	芥蓝	Chinese broccoli	ax52.s1	十字花科	蔬菜	aroma
+it0963	-	油菜	yu choy	ax52.s1	十字花科	蔬菜	aroma
+it0964	-	萝卜	daikon	ax52.s1	十字花科	蔬菜	aroma
+it0965	-	樱桃萝卜	radish	ax52.s1	十字花科	蔬菜	aroma
+it0966	-	芜菁	turnip	ax52.s1	十字花科	蔬菜	aroma
+it0967	-	西洋菜	watercress	ax52.s1	十字花科	蔬菜	aroma
+it0968	-	芝麻菜	arugula	ax52.s1	十字花科	蔬菜	aroma
+it0969	-	胡萝卜	carrot	ax52.s2	根茎	蔬菜	aroma
+it0970	-	土豆	potato	ax52.s2	根茎	蔬菜	aroma
+it0971	-	生土豆	raw potato	ax52.s2	根茎	蔬菜	aroma
+it0972	-	煮土豆	boiled potato	ax52.s2	根茎	蔬菜	aroma
+it0973	-	薯泥	mashed potato	ax52.s2	根茎	蔬菜	aroma
+it0974	-	红薯	sweet potato	ax52.s2	根茎	蔬菜	aroma
+it0975	-	烤红薯	roasted sweet potato	ax52.s2	根茎	蔬菜	aroma
+it0976	-	芹菜根	celeriac	ax52.s2	根茎	蔬菜	aroma
+it0977	-	欧防风	parsnip	ax52.s2	根茎	蔬菜	aroma
+it0978	-	山药	yam	ax52.s2	根茎	蔬菜	aroma
+it0979	-	芋头	taro	ax52.s2	根茎	蔬菜	aroma
+it0980	-	莲藕	lotus root	ax52.s2	根茎	蔬菜	aroma
+it0981	-	竹笋	bamboo shoot	ax52.s2	根茎	蔬菜	aroma
+it0982	-	大黄	rhubarb	ax52.s2	根茎	蔬菜	aroma
+it0983	-	番茄	tomato	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0984	-	熟番茄	ripe tomato	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0985	-	番茄酱	tomato sauce	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0986	-	番茄糊	tomato paste	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0987	-	番茄干	sun-dried tomato	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0988	-	茄子	eggplant	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0989	-	烤茄子	roasted eggplant	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0990	-	青椒	green bell pepper	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0991	-	红甜椒	red bell pepper	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0992	-	烤甜椒	roasted bell pepper	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0993	COMPOUND	甲氧基吡嗪	methoxypyrazine	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0994	-	西葫芦	zucchini	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0995	-	南瓜	pumpkin	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0996	-	冬瓜	winter melon	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0997	-	苦瓜	bitter melon	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0998	-	丝瓜	luffa	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it0999	-	秋葵	okra	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1000	-	玉米	corn	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1001	-	甜玉米	sweet corn	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1002	-	煮玉米	boiled corn	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1003	-	罐头玉米	canned corn	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1004	-	豌豆	green peas	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1005	-	罐头豌豆	canned peas	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1006	-	蚕豆	fava bean	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1007	-	四季豆	green beans	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1008	-	毛豆	edamame	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1009	-	豆芽	bean sprouts	ax52.s3	茄果与瓜豆	蔬菜	aroma
+it1010	-	菠菜	spinach	ax52.s4	叶菜	蔬菜	aroma
+it1011	-	生菜	lettuce	ax52.s4	叶菜	蔬菜	aroma
+it1012	-	苦菊	endive	ax52.s4	叶菜	蔬菜	aroma
+it1013	-	菊苣	chicory	ax52.s4	叶菜	蔬菜	aroma
+it1014	-	芹菜	celery	ax52.s4	叶菜	蔬菜	aroma
+it1015	-	莴笋	celtuce	ax52.s4	叶菜	蔬菜	aroma
+it1016	-	空心菜	water spinach	ax52.s4	叶菜	蔬菜	aroma
+it1017	-	茼蒿	chrysanthemum greens	ax52.s4	叶菜	蔬菜	aroma
+it1018	-	香椿	toon shoots	ax52.s4	叶菜	蔬菜	aroma
+it1019	-	荠菜	shepherd's purse	ax52.s4	叶菜	蔬菜	aroma
+it1020	-	马齿苋	purslane	ax52.s4	叶菜	蔬菜	aroma
+it1021	-	苋菜	amaranth greens	ax52.s4	叶菜	蔬菜	aroma
+it1022	-	芦笋	asparagus	ax52.s5	其他蔬菜	蔬菜	aroma
+it1023	-	朝鲜蓟	artichoke	ax52.s5	其他蔬菜	蔬菜	aroma
+it1024	-	橄榄	green olive	ax52.s5	其他蔬菜	蔬菜	aroma
+it1025	-	黑橄榄	black olive	ax52.s5	其他蔬菜	蔬菜	aroma
+it1026	-	酸豆	caper	ax52.s5	其他蔬菜	蔬菜	aroma
+it1027	-	豆腐	tofu	ax52.s5	其他蔬菜	蔬菜	aroma
+it1028	-	蔬菜汤	vegetable broth	ax52.s5	其他蔬菜	蔬菜	aroma
+it1029	-	煮蔬菜	boiled vegetables	ax52.s5	其他蔬菜	蔬菜	aroma
+it1030	-	蔬菜汁	vegetable juice	ax52.s5	其他蔬菜	蔬菜	aroma
+it1031	-	罐头蔬菜	canned vegetables	ax52.s5	其他蔬菜	蔬菜	aroma
+it1032	-	烤蔬菜	roasted vegetables	ax52.s5	其他蔬菜	蔬菜	aroma
+it1033	-	蔬菜炖菜	vegetable stew	ax52.s5	其他蔬菜	蔬菜	aroma
+it1034	-	烂菜叶	rotting vegetables	ax52.s5	其他蔬菜	蔬菜	aroma
+it1035	-	菜市场	wet market	ax52.s5	其他蔬菜	蔬菜	aroma
+it1036	-	凉拌菜	cold dressed vegetables	ax52.s5	其他蔬菜	蔬菜	aroma
+it1037	-	蔬菜沙拉	garden salad	ax52.s5	其他蔬菜	蔬菜	aroma
+it1038	-	炒青菜	stir-fried greens	ax52.s5	其他蔬菜	蔬菜	aroma
+it1039	-	蘑菇	mushroom	ax53.s0	菌菇	菌菇泥土	aroma
+it1040	-	生蘑菇	raw mushroom	ax53.s0	菌菇	菌菇泥土	aroma
+it1041	-	炒蘑菇	sautéed mushroom	ax53.s0	菌菇	菌菇泥土	aroma
+it1042	-	香菇	shiitake	ax53.s0	菌菇	菌菇泥土	aroma
+it1043	-	干香菇	dried shiitake	ax53.s0	菌菇	菌菇泥土	aroma
+it1044	-	牛肝菌	porcini	ax53.s0	菌菇	菌菇泥土	aroma
+it1045	-	干牛肝菌	dried porcini	ax53.s0	菌菇	菌菇泥土	aroma
+it1046	-	松茸	matsutake	ax53.s0	菌菇	菌菇泥土	aroma
+it1047	-	鸡油菌	chanterelle	ax53.s0	菌菇	菌菇泥土	aroma
+it1048	-	羊肚菌	morel	ax53.s0	菌菇	菌菇泥土	aroma
+it1049	-	平菇	oyster mushroom	ax53.s0	菌菇	菌菇泥土	aroma
+it1050	-	金针菇	enoki	ax53.s0	菌菇	菌菇泥土	aroma
+it1051	-	木耳	wood ear	ax53.s0	菌菇	菌菇泥土	aroma
+it1052	-	银耳	snow fungus	ax53.s0	菌菇	菌菇泥土	aroma
+it1053	-	竹荪	bamboo fungus	ax53.s0	菌菇	菌菇泥土	aroma
+it1054	-	松露	truffle	ax53.s0	菌菇	菌菇泥土	aroma
+it1055	-	黑松露	black truffle	ax53.s0	菌菇	菌菇泥土	aroma
+it1056	-	白松露	white truffle	ax53.s0	菌菇	菌菇泥土	aroma
+it1057	-	松露油	truffle oil	ax53.s0	菌菇	菌菇泥土	aroma
+it1058	-	蘑菇汤	mushroom soup	ax53.s0	菌菇	菌菇泥土	aroma
+it1059	-	菌丝	mycelium	ax53.s0	菌菇	菌菇泥土	aroma
+it1060	COMPOUND	1-辛烯-3-醇	1-octen-3-ol	ax53.s0	菌菇	菌菇泥土	aroma
+it1061	-	泥土	soil	ax53.s1	泥土	菌菇泥土	aroma
+it1062	-	湿土	wet earth	ax53.s1	泥土	菌菇泥土	aroma
+it1063	-	雨后泥土	petrichor	ax53.s1	泥土	菌菇泥土	aroma
+it1064	COMPOUND	土臭素	geosmin	ax53.s1	泥土	菌菇泥土	aroma
+it1065	-	腐殖质	humus	ax53.s1	泥土	菌菇泥土	aroma
+it1066	-	落叶	fallen leaves	ax53.s1	泥土	菌菇泥土	aroma
+it1067	-	腐叶	leaf litter	ax53.s1	泥土	菌菇泥土	aroma
+it1068	-	森林地面	forest floor	ax53.s1	泥土	菌菇泥土	aroma
+it1069	-	苔藓	moss	ax53.s1	泥土	菌菇泥土	aroma
+it1070	-	地衣	lichen	ax53.s1	泥土	菌菇泥土	aroma
+it1071	-	泥炭	peat	ax53.s1	泥土	菌菇泥土	aroma
+it1072	-	沼泽	bog	ax53.s1	泥土	菌菇泥土	aroma
+it1073	-	泥浆	mud	ax53.s1	泥土	菌菇泥土	aroma
+it1074	-	池塘	pond water	ax53.s1	泥土	菌菇泥土	aroma
+it1075	-	黏土	clay	ax53.s1	泥土	菌菇泥土	aroma
+it1076	-	陶土	terracotta	ax53.s1	泥土	菌菇泥土	aroma
+it1077	-	湿水泥	wet concrete	ax53.s1	泥土	菌菇泥土	aroma
+it1078	-	灰尘	dust	ax53.s1	泥土	菌菇泥土	aroma
+it1079	-	蚯蚓	earthworm	ax53.s1	泥土	菌菇泥土	aroma
+it1080	-	盆栽土	potting soil	ax53.s1	泥土	菌菇泥土	aroma
+it1081	-	甜菜根	beetroot	ax53.s2	泥土根茎	菌菇泥土	aroma
+it1082	-	牛蒡	burdock root	ax53.s2	泥土根茎	菌菇泥土	aroma
+it1083	-	土豆皮	potato skin	ax53.s2	泥土根茎	菌菇泥土	aroma
+it1084	-	广藿香	patchouli	ax53.s2	泥土根茎	菌菇泥土	aroma
+it1085	-	岩兰草	vetiver	ax53.s2	泥土根茎	菌菇泥土	aroma
+it1086	-	普洱	pu-erh	ax53.s2	泥土根茎	菌菇泥土	aroma
+it1087	-	霉味	musty	ax53.s3	霉与陈	菌菇泥土	aroma
+it1088	-	发霉	mold	ax53.s3	霉与陈	菌菇泥土	aroma
+it1089	-	霉菌	mildew	ax53.s3	霉与陈	菌菇泥土	aroma
+it1090	-	软木塞味	corked	ax53.s3	霉与陈	菌菇泥土	aroma
+it1091	COMPOUND	三氯苯甲醚	TCA	ax53.s3	霉与陈	菌菇泥土	aroma
+it1092	-	潮湿的地下室	damp basement	ax53.s3	霉与陈	菌菇泥土	aroma
+it1093	-	地窖	cellar	ax53.s3	霉与陈	菌菇泥土	aroma
+it1094	-	酒窖	wine cellar	ax53.s3	霉与陈	菌菇泥土	aroma
+it1095	-	老房子	old house	ax53.s3	霉与陈	菌菇泥土	aroma
+it1096	-	阁楼	attic	ax53.s3	霉与陈	菌菇泥土	aroma
+it1097	-	地毯	carpet	ax53.s3	霉与陈	菌菇泥土	aroma
+it1098	-	潮湿衣物	damp laundry	ax53.s3	霉与陈	菌菇泥土	aroma
+it1099	-	霉变谷物	musty grain	ax53.s3	霉与陈	菌菇泥土	aroma
+it1100	-	潮湿纸板	damp cardboard	ax53.s3	霉与陈	菌菇泥土	aroma
+it1101	-	旧书	old books	ax53.s3	霉与陈	菌菇泥土	aroma
+it1102	-	旧纸	old paper	ax53.s3	霉与陈	菌菇泥土	aroma
+it1103	-	图书馆	library	ax53.s3	霉与陈	菌菇泥土	aroma
+it1104	-	洞穴	cave	ax53.s4	其他泥土	菌菇泥土	aroma
+it1105	-	矿井	mine shaft	ax53.s4	其他泥土	菌菇泥土	aroma
+it1106	-	雨林	rainforest	ax53.s4	其他泥土	菌菇泥土	aroma
+it1107	-	堆肥	compost	ax53.s4	其他泥土	菌菇泥土	aroma
+it1108	-	蘑菇棚	mushroom farm	ax53.s4	其他泥土	菌菇泥土	aroma
+it1109	-	松木	pine	ax54.s0	针叶与树脂	木质	aroma
+it1110	-	松针	pine needle	ax54.s0	针叶与树脂	木质	aroma
+it1111	-	松香	rosin	ax54.s0	针叶与树脂	木质	aroma
+it1112	-	松脂	pine resin	ax54.s0	针叶与树脂	木质	aroma
+it1113	-	松节油	turpentine	ax54.s0	针叶与树脂	木质	aroma
+it1114	-	松果	pine cone	ax54.s0	针叶与树脂	木质	aroma
+it1115	-	松花	pine pollen	ax54.s0	针叶与树脂	木质	aroma
+it1116	-	冷杉	fir	ax54.s0	针叶与树脂	木质	aroma
+it1117	-	云杉	spruce	ax54.s0	针叶与树脂	木质	aroma
+it1118	-	云杉芽	spruce tips	ax54.s0	针叶与树脂	木质	aroma
+it1119	-	雪松	cedar	ax54.s0	针叶与树脂	木质	aroma
+it1120	-	铅笔屑	pencil shavings	ax54.s0	针叶与树脂	木质	aroma
+it1121	-	柏木	cypress	ax54.s0	针叶与树脂	木质	aroma
+it1122	-	柏叶	cypress foliage	ax54.s0	针叶与树脂	木质	aroma
+it1123	-	刺柏	juniper wood	ax54.s0	针叶与树脂	木质	aroma
+it1124	-	杉木	Chinese fir	ax54.s0	针叶与树脂	木质	aroma
+it1125	-	圣诞树	Christmas tree	ax54.s0	针叶与树脂	木质	aroma
+it1126	-	树脂	resin	ax54.s0	针叶与树脂	木质	aroma
+it1127	-	琥珀	amber	ax54.s0	针叶与树脂	木质	aroma
+it1128	-	乳香	frankincense	ax54.s0	针叶与树脂	木质	aroma
+it1129	-	没药	myrrh	ax54.s0	针叶与树脂	木质	aroma
+it1130	-	安息香	benzoin	ax54.s0	针叶与树脂	木质	aroma
+it1131	-	秘鲁香脂	Peru balsam	ax54.s0	针叶与树脂	木质	aroma
+it1132	-	吐鲁香脂	tolu balsam	ax54.s0	针叶与树脂	木质	aroma
+it1133	-	劳丹脂	labdanum	ax54.s0	针叶与树脂	木质	aroma
+it1134	-	榄香脂	elemi	ax54.s0	针叶与树脂	木质	aroma
+it1135	-	木头	wood	ax54.s1	木材	木质	aroma
+it1136	-	新锯木	fresh-sawn wood	ax54.s1	木材	木质	aroma
+it1137	-	木屑	sawdust	ax54.s1	木材	木质	aroma
+it1138	-	木工房	carpentry shop	ax54.s1	木材	木质	aroma
+it1139	-	橡木	oak	ax54.s1	木材	木质	aroma
+it1140	-	新橡木桶	new oak barrel	ax54.s1	木材	木质	aroma
+it1141	-	烤橡木	toasted oak	ax54.s1	木材	木质	aroma
+it1142	-	法国橡木	French oak	ax54.s1	木材	木质	aroma
+it1143	-	美国橡木	American oak	ax54.s1	木材	木质	aroma
+it1144	-	胡桃木	walnut wood	ax54.s1	木材	木质	aroma
+it1145	-	樱桃木	cherry wood	ax54.s1	木材	木质	aroma
+it1146	-	桦木	birch	ax54.s1	木材	木质	aroma
+it1147	-	桦树皮	birch bark	ax54.s1	木材	木质	aroma
+it1148	-	檀香	sandalwood	ax54.s1	木材	木质	aroma
+it1149	-	沉香	agarwood	ax54.s1	木材	木质	aroma
+it1150	-	樟木	camphor wood	ax54.s1	木材	木质	aroma
+it1151	-	楠木	nanmu	ax54.s1	木材	木质	aroma
+it1152	-	柚木	teak	ax54.s1	木材	木质	aroma
+it1153	-	红木	rosewood	ax54.s1	木材	木质	aroma
+it1154	-	乌木	ebony	ax54.s1	木材	木质	aroma
+it1155	-	桃花心木	mahogany	ax54.s1	木材	木质	aroma
+it1156	-	枫木	maple wood	ax54.s1	木材	木质	aroma
+it1157	-	柳树	willow	ax54.s1	木材	木质	aroma
+it1158	-	竹子	bamboo	ax54.s1	木材	木质	aroma
+it1159	-	竹席	bamboo mat	ax54.s1	木材	木质	aroma
+it1160	-	藤条	rattan	ax54.s1	木材	木质	aroma
+it1161	-	软木	cork	ax54.s1	木材	木质	aroma
+it1162	-	树皮	bark	ax54.s1	木材	木质	aroma
+it1163	-	老木头	old wood	ax54.s1	木材	木质	aroma
+it1164	-	朽木	rotting wood	ax54.s1	木材	木质	aroma
+it1165	-	湿木	wet wood	ax54.s1	木材	木质	aroma
+it1166	-	漂流木	driftwood	ax54.s1	木材	木质	aroma
+it1167	-	干树枝	dry twigs	ax54.s1	木材	木质	aroma
+it1168	-	愈创木	guaiac wood	ax54.s2	木质香调	木质	aroma
+it1169	-	橡苔	oakmoss	ax54.s2	木质香调	木质	aroma
+it1170	COMPOUND	雪松醇	cedrol	ax54.s2	木质香调	木质	aroma
+it1171	COMPOUND	檀香醇	santalol	ax54.s2	木质香调	木质	aroma
+it1172	COMPOUND	α-蒎烯	alpha-pinene	ax54.s2	木质香调	木质	aroma
+it1173	-	皮革	leather	ax54.s3	皮革与材料	木质	aroma
+it1174	-	新皮革	new leather	ax54.s3	皮革与材料	木质	aroma
+it1175	-	皮革沙发	leather sofa	ax54.s3	皮革与材料	木质	aroma
+it1176	-	马鞍	saddle	ax54.s3	皮革与材料	木质	aroma
+it1177	-	雪茄盒	cigar box	ax54.s3	皮革与材料	木质	aroma
+it1178	-	木地板	wood floor	ax54.s3	皮革与材料	木质	aroma
+it1179	-	木蜡	wood wax	ax54.s3	皮革与材料	木质	aroma
+it1180	-	家具抛光剂	furniture polish	ax54.s3	皮革与材料	木质	aroma
+it1181	-	雪松衣柜	cedar closet	ax54.s3	皮革与材料	木质	aroma
+it1182	-	古董家具	antique furniture	ax54.s3	皮革与材料	木质	aroma
+it1183	-	纸张	paper	ax54.s3	皮革与材料	木质	aroma
+it1184	-	纸箱	cardboard	ax54.s3	皮革与材料	木质	aroma
+it1185	-	新书	new book	ax54.s3	皮革与材料	木质	aroma
+it1186	-	木浆	wood pulp	ax54.s3	皮革与材料	木质	aroma
+it1187	-	森林	forest	ax54.s4	其他木质	木质	aroma
+it1188	-	松林	pine forest	ax54.s4	其他木质	木质	aroma
+it1189	-	木柴堆	woodpile	ax54.s4	其他木质	木质	aroma
+it1190	-	锯木厂	sawmill	ax54.s4	其他木质	木质	aroma
+it1191	-	樱桃木烟	cherry wood smoke	ax54.s4	其他木质	木质	aroma
+it1192	-	木质茶	woody tea	ax54.s4	其他木质	木质	aroma
+it1193	-	木质白兰地	woody brandy	ax54.s4	其他木质	木质	aroma
+it1194	-	木质玫瑰	woody rose	ax54.s4	其他木质	木质	aroma
+it1195	-	肉桂	cinnamon	ax55.s0	肉桂与丁香	甜香料	aroma
+it1196	-	桂皮	cassia	ax55.s0	肉桂与丁香	甜香料	aroma
+it1197	-	锡兰肉桂	Ceylon cinnamon	ax55.s0	肉桂与丁香	甜香料	aroma
+it1198	-	肉桂糖	cinnamon sugar	ax55.s0	肉桂与丁香	甜香料	aroma
+it1199	COMPOUND	肉桂醛	cinnamaldehyde	ax55.s0	肉桂与丁香	甜香料	aroma
+it1200	-	丁香	clove	ax55.s0	肉桂与丁香	甜香料	aroma
+it1201	COMPOUND	丁香酚	eugenol	ax55.s0	肉桂与丁香	甜香料	aroma
+it1202	-	肉豆蔻	nutmeg	ax55.s0	肉桂与丁香	甜香料	aroma
+it1203	-	肉豆蔻皮	mace	ax55.s0	肉桂与丁香	甜香料	aroma
+it1204	-	多香果	allspice	ax55.s0	肉桂与丁香	甜香料	aroma
+it1205	-	小豆蔻	cardamom	ax55.s0	肉桂与丁香	甜香料	aroma
+it1206	-	黑豆蔻	black cardamom	ax55.s0	肉桂与丁香	甜香料	aroma
+it1207	-	八角	star anise	ax55.s1	茴香类	甜香料	aroma
+it1208	-	茴芹籽	aniseed	ax55.s1	茴香类	甜香料	aroma
+it1209	-	茴香籽	fennel seed	ax55.s1	茴香类	甜香料	aroma
+it1210	-	甘草糖	licorice candy	ax55.s1	茴香类	甜香料	aroma
+it1211	-	茴香酒	anise liqueur	ax55.s1	茴香类	甜香料	aroma
+it1212	-	葛缕子	caraway	ax55.s1	茴香类	甜香料	aroma
+it1213	-	莳萝籽	dill seed	ax55.s1	茴香类	甜香料	aroma
+it1214	-	芫荽籽	coriander seed	ax55.s1	茴香类	甜香料	aroma
+it1215	-	香草	vanilla	ax55.s2	香草类	甜香料	aroma
+it1216	-	香草荚	vanilla bean	ax55.s2	香草类	甜香料	aroma
+it1217	COMPOUND	香兰素	vanillin	ax55.s2	香草类	甜香料	aroma
+it1218	-	零陵香豆	tonka bean	ax55.s2	香草类	甜香料	aroma
+it1219	COMPOUND	香豆素	coumarin	ax55.s2	香草类	甜香料	aroma
+it1220	-	番红花	saffron	ax55.s2	香草类	甜香料	aroma
+it1221	-	姜饼香料	gingerbread spice	ax55.s3	香料组合	甜香料	aroma
+it1222	-	南瓜派香料	pumpkin spice	ax55.s3	香料组合	甜香料	aroma
+it1223	-	五香粉	five-spice	ax55.s3	香料组合	甜香料	aroma
+it1224	-	印度奶茶香料	chai spice	ax55.s3	香料组合	甜香料	aroma
+it1225	-	热红酒香料	mulled wine spice	ax55.s3	香料组合	甜香料	aroma
+it1226	-	圣诞香料	Christmas spices	ax55.s3	香料组合	甜香料	aroma
+it1227	-	印度香料	garam masala	ax55.s3	香料组合	甜香料	aroma
+it1228	-	摩洛哥香料	ras el hanout	ax55.s3	香料组合	甜香料	aroma
+it1229	-	中东七香	baharat	ax55.s3	香料组合	甜香料	aroma
+it1230	-	香料市场	spice market	ax55.s3	香料组合	甜香料	aroma
+it1231	-	香料柜	spice cabinet	ax55.s3	香料组合	甜香料	aroma
+it1232	-	肉桂苹果	cinnamon apple	ax55.s4	甜香料加工	甜香料	aroma
+it1233	-	香料蜂蜜	spiced honey	ax55.s4	甜香料加工	甜香料	aroma
+it1234	-	香料茶	spiced tea	ax55.s4	甜香料加工	甜香料	aroma
+it1235	-	香料朗姆	spiced rum	ax55.s4	甜香料加工	甜香料	aroma
+it1236	-	香料饼干	spice cookies	ax55.s4	甜香料加工	甜香料	aroma
+it1237	-	丁香橙	clove-studded orange	ax55.s4	甜香料加工	甜香料	aroma
+it1238	-	肉桂茶	cinnamon tea	ax55.s4	甜香料加工	甜香料	aroma
+it1239	-	豆蔻咖啡	cardamom coffee	ax55.s4	甜香料加工	甜香料	aroma
+it1240	-	香草奶昔	vanilla milkshake	ax55.s4	甜香料加工	甜香料	aroma
+it1241	-	香草拿铁	vanilla latte	ax55.s4	甜香料加工	甜香料	aroma
+it1242	-	肉桂吐司	cinnamon toast	ax55.s4	甜香料加工	甜香料	aroma
+it1243	-	辣椒	chili pepper	ax56.s0	辣椒	辛香料	aroma
+it1244	-	干辣椒	dried chili	ax56.s0	辣椒	辛香料	aroma
+it1245	-	辣椒粉	chili powder	ax56.s0	辣椒	辛香料	aroma
+it1246	-	红辣椒碎	red pepper flakes	ax56.s0	辣椒	辛香料	aroma
+it1247	-	烟熏辣椒	chipotle	ax56.s0	辣椒	辛香料	aroma
+it1248	-	烟熏红椒粉	smoked paprika	ax56.s0	辣椒	辛香料	aroma
+it1249	-	甜椒粉	paprika	ax56.s0	辣椒	辛香料	aroma
+it1250	-	卡宴辣椒	cayenne	ax56.s0	辣椒	辛香料	aroma
+it1251	-	哈瓦那辣椒	habanero	ax56.s0	辣椒	辛香料	aroma
+it1252	-	小米辣	bird's eye chili	ax56.s0	辣椒	辛香料	aroma
+it1253	-	青辣椒	green chili	ax56.s0	辣椒	辛香料	aroma
+it1254	-	辣椒油	chili oil	ax56.s0	辣椒	辛香料	aroma
+it1255	-	辣椒酱	hot sauce	ax56.s0	辣椒	辛香料	aroma
+it1256	COMPOUND	辣椒素	capsaicin	ax56.s0	辣椒	辛香料	aroma
+it1257	-	黑胡椒	black pepper	ax56.s1	胡椒	辛香料	aroma
+it1258	-	白胡椒	white pepper	ax56.s1	胡椒	辛香料	aroma
+it1259	-	绿胡椒	green peppercorn	ax56.s1	胡椒	辛香料	aroma
+it1260	-	粉红胡椒	pink peppercorn	ax56.s1	胡椒	辛香料	aroma
+it1261	-	长胡椒	long pepper	ax56.s1	胡椒	辛香料	aroma
+it1262	-	花椒	Sichuan pepper	ax56.s1	胡椒	辛香料	aroma
+it1263	-	青花椒	green Sichuan pepper	ax56.s1	胡椒	辛香料	aroma
+it1264	-	山椒	sansho	ax56.s1	胡椒	辛香料	aroma
+it1265	-	荜澄茄	cubeb	ax56.s1	胡椒	辛香料	aroma
+it1266	COMPOUND	胡椒烯	caryophyllene	ax56.s1	胡椒	辛香料	aroma
+it1267	-	生姜	ginger	ax56.s2	姜与根茎	辛香料	aroma
+it1268	-	干姜	dried ginger	ax56.s2	姜与根茎	辛香料	aroma
+it1269	-	姜糖	ginger candy	ax56.s2	姜与根茎	辛香料	aroma
+it1270	-	生姜茶	ginger tea	ax56.s2	姜与根茎	辛香料	aroma
+it1271	-	高良姜	galangal	ax56.s2	姜与根茎	辛香料	aroma
+it1272	-	姜黄	turmeric	ax56.s2	姜与根茎	辛香料	aroma
+it1273	-	山柰	sand ginger	ax56.s2	姜与根茎	辛香料	aroma
+it1274	-	辣根	horseradish	ax56.s2	姜与根茎	辛香料	aroma
+it1275	-	芥末	mustard	ax56.s2	姜与根茎	辛香料	aroma
+it1276	-	黄芥末	yellow mustard	ax56.s2	姜与根茎	辛香料	aroma
+it1277	-	第戎芥末	Dijon mustard	ax56.s2	姜与根茎	辛香料	aroma
+it1278	-	芥末籽	mustard seed	ax56.s2	姜与根茎	辛香料	aroma
+it1279	-	山葵	wasabi	ax56.s2	姜与根茎	辛香料	aroma
+it1280	-	芥子油	mustard oil	ax56.s2	姜与根茎	辛香料	aroma
+it1281	-	孜然	cumin	ax56.s3	种子香料	辛香料	aroma
+it1282	-	黑种草	nigella	ax56.s3	种子香料	辛香料	aroma
+it1283	-	葫芦巴	fenugreek	ax56.s3	种子香料	辛香料	aroma
+it1284	-	芹菜籽	celery seed	ax56.s3	种子香料	辛香料	aroma
+it1285	-	阿魏	asafoetida	ax56.s3	种子香料	辛香料	aroma
+it1286	-	咖喱粉	curry powder	ax56.s3	种子香料	辛香料	aroma
+it1287	-	咖喱	curry	ax56.s3	种子香料	辛香料	aroma
+it1288	-	红咖喱	red curry paste	ax56.s3	种子香料	辛香料	aroma
+it1289	-	绿咖喱	green curry paste	ax56.s3	种子香料	辛香料	aroma
+it1290	-	麻辣	mala	ax56.s3	种子香料	辛香料	aroma
+it1291	-	火锅底料	hotpot base	ax56.s3	种子香料	辛香料	aroma
+it1292	-	十三香	thirteen-spice	ax56.s3	种子香料	辛香料	aroma
+it1293	COMPOUND	氨	ammonia	ax56.s4	刺激性	辛香料	aroma
+it1294	-	辣根酱	horseradish sauce	ax56.s4	刺激性	辛香料	aroma
+it1295	-	椒盐	salt and pepper	ax56.s4	刺激性	辛香料	aroma
+it1296	-	辣椒粉酱	harissa	ax56.s4	刺激性	辛香料	aroma
+it1297	-	辣白菜粉	gochugaru	ax56.s4	刺激性	辛香料	aroma
+it1298	-	辣味花生	spicy peanuts	ax56.s4	刺激性	辛香料	aroma
+it1299	-	辣椒糖	chili candy	ax56.s4	刺激性	辛香料	aroma
+it1300	-	辣巧克力	chili chocolate	ax56.s4	刺激性	辛香料	aroma
+it1301	-	辣椒丝	chili threads	ax56.s4	刺激性	辛香料	aroma
+it1302	-	泡椒凤爪	pickled chili chicken feet	ax56.s4	刺激性	辛香料	aroma
+it1303	-	杏仁	almond	ax57.s0	树坚果	坚果	aroma
+it1304	-	烤杏仁	toasted almond	ax57.s0	树坚果	坚果	aroma
+it1305	-	苦杏仁	bitter almond	ax57.s0	树坚果	坚果	aroma
+it1306	COMPOUND	苯甲醛	benzaldehyde	ax57.s0	树坚果	坚果	aroma
+it1307	-	杏仁糖	marzipan	ax57.s0	树坚果	坚果	aroma
+it1308	-	杏仁奶	almond milk	ax57.s0	树坚果	坚果	aroma
+it1309	-	核桃	walnut	ax57.s0	树坚果	坚果	aroma
+it1310	-	榛子	hazelnut	ax57.s0	树坚果	坚果	aroma
+it1311	-	烤榛子	roasted hazelnut	ax57.s0	树坚果	坚果	aroma
+it1312	-	榛子酱	hazelnut spread	ax57.s0	树坚果	坚果	aroma
+it1313	-	腰果	cashew	ax57.s0	树坚果	坚果	aroma
+it1314	-	开心果	pistachio	ax57.s0	树坚果	坚果	aroma
+it1315	-	松子	pine nut	ax57.s0	树坚果	坚果	aroma
+it1316	-	夏威夷果	macadamia	ax57.s0	树坚果	坚果	aroma
+it1317	-	碧根果	pecan	ax57.s0	树坚果	坚果	aroma
+it1318	-	巴西坚果	Brazil nut	ax57.s0	树坚果	坚果	aroma
+it1319	-	栗子	chestnut	ax57.s0	树坚果	坚果	aroma
+it1320	-	烤栗子	roasted chestnut	ax57.s0	树坚果	坚果	aroma
+it1321	-	糖炒栗子	sugar-roasted chestnut	ax57.s0	树坚果	坚果	aroma
+it1322	-	栗子蓉	chestnut purée	ax57.s0	树坚果	坚果	aroma
+it1323	-	白果	ginkgo nut	ax57.s0	树坚果	坚果	aroma
+it1324	-	花生	peanut	ax57.s1	花生与豆类	坚果	aroma
+it1325	-	烤花生	roasted peanut	ax57.s1	花生与豆类	坚果	aroma
+it1326	-	花生酱	peanut butter	ax57.s1	花生与豆类	坚果	aroma
+it1327	-	花生壳	peanut shell	ax57.s1	花生与豆类	坚果	aroma
+it1328	-	花生糖	peanut brittle	ax57.s1	花生与豆类	坚果	aroma
+it1329	-	花生油	peanut oil	ax57.s1	花生与豆类	坚果	aroma
+it1330	-	黄豆	soybean	ax57.s1	花生与豆类	坚果	aroma
+it1331	-	烤黄豆	roasted soybean	ax57.s1	花生与豆类	坚果	aroma
+it1332	-	黄豆粉	kinako	ax57.s1	花生与豆类	坚果	aroma
+it1333	-	鹰嘴豆	chickpea	ax57.s1	花生与豆类	坚果	aroma
+it1334	-	扁豆	lentil	ax57.s1	花生与豆类	坚果	aroma
+it1335	-	红豆	red bean	ax57.s1	花生与豆类	坚果	aroma
+it1336	-	红豆沙	red bean paste	ax57.s1	花生与豆类	坚果	aroma
+it1337	-	绿豆	mung bean	ax57.s1	花生与豆类	坚果	aroma
+it1338	-	芝麻	sesame	ax57.s2	籽与油	坚果	aroma
+it1339	-	烤芝麻	toasted sesame	ax57.s2	籽与油	坚果	aroma
+it1340	-	黑芝麻	black sesame	ax57.s2	籽与油	坚果	aroma
+it1341	-	芝麻油	sesame oil	ax57.s2	籽与油	坚果	aroma
+it1342	-	芝麻酱	tahini	ax57.s2	籽与油	坚果	aroma
+it1343	-	瓜子	sunflower seeds	ax57.s2	籽与油	坚果	aroma
+it1344	-	南瓜子	pumpkin seeds	ax57.s2	籽与油	坚果	aroma
+it1345	-	罂粟籽	poppy seed	ax57.s2	籽与油	坚果	aroma
+it1346	-	亚麻籽	flaxseed	ax57.s2	籽与油	坚果	aroma
+it1347	-	核桃油	walnut oil	ax57.s2	籽与油	坚果	aroma
+it1348	-	菜籽油	rapeseed oil	ax57.s2	籽与油	坚果	aroma
+it1349	-	橄榄油	olive oil	ax57.s2	籽与油	坚果	aroma
+it1350	-	葵花籽油	sunflower oil	ax57.s2	籽与油	坚果	aroma
+it1351	-	生坚果	raw nuts	ax57.s3	坚果状态	坚果	aroma
+it1352	-	哈气的坚果	rancid nuts	ax57.s3	坚果状态	坚果	aroma
+it1353	-	坚果皮	nut skin	ax57.s3	坚果状态	坚果	aroma
+it1354	COMPOUND	吡嗪	pyrazine	ax57.s3	坚果状态	坚果	aroma
+it1355	-	坚果蛋糕	nut cake	ax57.s3	坚果状态	坚果	aroma
+it1356	-	坚果巧克力	nut chocolate	ax57.s3	坚果状态	坚果	aroma
+it1357	-	杏仁饼干	almond biscotti	ax57.s3	坚果状态	坚果	aroma
+it1358	-	花生汤	peanut soup	ax57.s3	坚果状态	坚果	aroma
+it1359	-	核桃酥	walnut pastry	ax57.s3	坚果状态	坚果	aroma
+it1360	-	芝麻糊	black sesame paste	ax57.s3	坚果状态	坚果	aroma
+it1361	-	坚果燕麦	nutty granola	ax57.s3	坚果状态	坚果	aroma
+it1362	-	面包	bread	ax58.s0	面包与谷物	烘焙	aroma
+it1363	-	面包皮	bread crust	ax58.s0	面包与谷物	烘焙	aroma
+it1364	-	烤面包	toast	ax58.s0	面包与谷物	烘焙	aroma
+it1365	-	法棍	baguette	ax58.s0	面包与谷物	烘焙	aroma
+it1366	-	全麦面包	whole wheat bread	ax58.s0	面包与谷物	烘焙	aroma
+it1367	-	黑麦面包	rye bread	ax58.s0	面包与谷物	烘焙	aroma
+it1368	-	馒头	steamed bun	ax58.s0	面包与谷物	烘焙	aroma
+it1369	-	面包店	bakery	ax58.s0	面包与谷物	烘焙	aroma
+it1370	-	面团	dough	ax58.s0	面包与谷物	烘焙	aroma
+it1371	-	饼干	biscuit	ax58.s0	面包与谷物	烘焙	aroma
+it1372	-	曲奇	cookie	ax58.s0	面包与谷物	烘焙	aroma
+it1373	-	苏打饼	cracker	ax58.s0	面包与谷物	烘焙	aroma
+it1374	-	华夫饼	waffle	ax58.s0	面包与谷物	烘焙	aroma
+it1375	-	煎饼	pancake	ax58.s0	面包与谷物	烘焙	aroma
+it1376	-	蛋糕	cake	ax58.s0	面包与谷物	烘焙	aroma
+it1377	-	海绵蛋糕	sponge cake	ax58.s0	面包与谷物	烘焙	aroma
+it1378	-	蛋挞	egg tart	ax58.s0	面包与谷物	烘焙	aroma
+it1379	-	牛角包	croissant	ax58.s0	面包与谷物	烘焙	aroma
+it1380	-	派皮	pie crust	ax58.s0	面包与谷物	烘焙	aroma
+it1381	-	苹果派	apple pie	ax58.s0	面包与谷物	烘焙	aroma
+it1382	-	肉桂卷	cinnamon roll	ax58.s0	面包与谷物	烘焙	aroma
+it1383	-	蓝莓松饼	blueberry muffin	ax58.s0	面包与谷物	烘焙	aroma
+it1384	-	玉米饼	tortilla	ax58.s0	面包与谷物	烘焙	aroma
+it1385	-	烙饼	flatbread	ax58.s0	面包与谷物	烘焙	aroma
+it1386	-	烧饼	sesame flatbread	ax58.s0	面包与谷物	烘焙	aroma
+it1387	-	油条	youtiao	ax58.s0	面包与谷物	烘焙	aroma
+it1388	-	米饭	cooked rice	ax58.s1	米与麦	烘焙	aroma
+it1389	-	锅巴	scorched rice	ax58.s1	米与麦	烘焙	aroma
+it1390	-	茉莉香米	jasmine rice	ax58.s1	米与麦	烘焙	aroma
+it1391	-	糯米	glutinous rice	ax58.s1	米与麦	烘焙	aroma
+it1392	-	爆米花	popcorn	ax58.s1	米与麦	烘焙	aroma
+it1393	-	麦片	oatmeal	ax58.s1	米与麦	烘焙	aroma
+it1394	-	燕麦粥	porridge	ax58.s1	米与麦	烘焙	aroma
+it1395	-	谷物	cereal	ax58.s1	米与麦	烘焙	aroma
+it1396	-	玉米片	cornflakes	ax58.s1	米与麦	烘焙	aroma
+it1397	-	米糠	rice bran	ax58.s1	米与麦	烘焙	aroma
+it1398	-	麦芽	malt	ax58.s1	米与麦	烘焙	aroma
+it1399	-	烘烤麦芽	toasted malt	ax58.s1	米与麦	烘焙	aroma
+it1400	COMPOUND	2-乙酰基吡咯啉	2-acetyl-1-pyrroline	ax58.s1	米与麦	烘焙	aroma
+it1401	-	小麦	wheat	ax58.s1	米与麦	烘焙	aroma
+it1402	-	面粉	flour	ax58.s1	米与麦	烘焙	aroma
+it1403	-	荞麦	buckwheat	ax58.s1	米与麦	烘焙	aroma
+it1404	-	荞麦面	soba	ax58.s1	米与麦	烘焙	aroma
+it1405	-	烤荞麦茶	roasted buckwheat tea	ax58.s1	米与麦	烘焙	aroma
+it1406	-	玄米茶	genmaicha	ax58.s1	米与麦	烘焙	aroma
+it1407	-	大麦茶	roasted barley tea	ax58.s1	米与麦	烘焙	aroma
+it1408	-	烤燕麦	toasted oats	ax58.s1	米与麦	烘焙	aroma
+it1409	-	烤玉米	roasted corn	ax58.s1	米与麦	烘焙	aroma
+it1410	-	焙茶	hojicha	ax58.s1	米与麦	烘焙	aroma
+it1411	-	咖啡	coffee	ax58.s2	咖啡与可可	烘焙	aroma
+it1412	-	烘焙咖啡豆	roasted coffee beans	ax58.s2	咖啡与可可	烘焙	aroma
+it1413	-	现磨咖啡	freshly ground coffee	ax58.s2	咖啡与可可	烘焙	aroma
+it1414	-	浓缩咖啡	espresso	ax58.s2	咖啡与可可	烘焙	aroma
+it1415	-	深烘咖啡	dark roast coffee	ax58.s2	咖啡与可可	烘焙	aroma
+it1416	-	浅烘咖啡	light roast coffee	ax58.s2	咖啡与可可	烘焙	aroma
+it1417	-	冷萃咖啡	cold brew	ax58.s2	咖啡与可可	烘焙	aroma
+it1418	-	速溶咖啡	instant coffee	ax58.s2	咖啡与可可	烘焙	aroma
+it1419	-	咖啡渣	coffee grounds	ax58.s2	咖啡与可可	烘焙	aroma
+it1420	-	咖啡馆	café	ax58.s2	咖啡与可可	烘焙	aroma
+it1421	-	可可	cocoa	ax58.s2	咖啡与可可	烘焙	aroma
+it1422	-	可可豆	cocoa bean	ax58.s2	咖啡与可可	烘焙	aroma
+it1423	-	巧克力	chocolate	ax58.s2	咖啡与可可	烘焙	aroma
+it1424	-	黑巧克力	dark chocolate	ax58.s2	咖啡与可可	烘焙	aroma
+it1425	-	牛奶巧克力	milk chocolate	ax58.s2	咖啡与可可	烘焙	aroma
+it1426	-	热巧克力	hot chocolate	ax58.s2	咖啡与可可	烘焙	aroma
+it1427	-	烤可可碎	cacao nibs	ax58.s2	咖啡与可可	烘焙	aroma
+it1428	-	披萨	pizza	ax58.s3	油炸与烘烤	烘焙	aroma
+it1429	-	烤土豆	baked potato	ax58.s3	油炸与烘烤	烘焙	aroma
+it1430	-	薯条	french fries	ax58.s3	油炸与烘烤	烘焙	aroma
+it1431	-	薯片	potato chips	ax58.s3	油炸与烘烤	烘焙	aroma
+it1432	-	炸物	fried food	ax58.s3	油炸与烘烤	烘焙	aroma
+it1433	-	油炸面团	fried dough	ax58.s3	油炸与烘烤	烘焙	aroma
+it1434	-	甜甜圈	doughnut	ax58.s3	油炸与烘烤	烘焙	aroma
+it1435	-	炸油	frying oil	ax58.s3	油炸与烘烤	烘焙	aroma
+it1436	-	热油	hot oil	ax58.s3	油炸与烘烤	烘焙	aroma
+it1437	-	烤箱	hot oven	ax58.s3	油炸与烘烤	烘焙	aroma
+it1438	-	月饼	mooncake	ax58.s4	糕点	烘焙	aroma
+it1439	-	桃酥	Chinese shortbread	ax58.s4	糕点	烘焙	aroma
+it1440	-	蛋卷	egg roll wafer	ax58.s4	糕点	烘焙	aroma
+it1441	-	威化	wafer	ax58.s4	糕点	烘焙	aroma
+it1442	-	司康	scone	ax58.s4	糕点	烘焙	aroma
+it1443	-	黄油饼干	butter cookie	ax58.s4	糕点	烘焙	aroma
+it1444	-	姜饼	gingerbread	ax58.s4	糕点	烘焙	aroma
+it1445	-	布朗尼	brownie	ax58.s4	糕点	烘焙	aroma
+it1446	-	椒盐卷饼	pretzel	ax58.s4	糕点	烘焙	aroma
+it1447	-	百吉饼	bagel	ax58.s4	糕点	烘焙	aroma
+it1448	-	英式松饼	English muffin	ax58.s4	糕点	烘焙	aroma
+it1449	-	烤饼	crumpet	ax58.s4	糕点	烘焙	aroma
+it1450	-	蛋白酥	meringue	ax58.s4	糕点	烘焙	aroma
+it1451	-	马卡龙	macaron	ax58.s4	糕点	烘焙	aroma
+it1452	-	芝麻球	sesame ball	ax58.s4	糕点	烘焙	aroma
+it1453	-	煎饺	fried dumpling	ax58.s4	糕点	烘焙	aroma
+it1454	-	烤包子	baked bun	ax58.s4	糕点	烘焙	aroma
+it1455	-	葱油饼	scallion pancake	ax58.s4	糕点	烘焙	aroma
+it1456	-	焦糖	caramel	ax59.s0	焦糖	焦糖	aroma
+it1457	-	淡焦糖	light caramel	ax59.s0	焦糖	焦糖	aroma
+it1458	-	深焦糖	dark caramel	ax59.s0	焦糖	焦糖	aroma
+it1459	-	焦糖化糖	caramelized sugar	ax59.s0	焦糖	焦糖	aroma
+it1460	-	焦糖酱	caramel sauce	ax59.s0	焦糖	焦糖	aroma
+it1461	-	太妃糖	toffee	ax59.s0	焦糖	焦糖	aroma
+it1462	-	奶油硬糖	butterscotch	ax59.s0	焦糖	焦糖	aroma
+it1463	-	牛轧糖	nougat	ax59.s0	焦糖	焦糖	aroma
+it1464	-	烤布蕾	crème brûlée	ax59.s0	焦糖	焦糖	aroma
+it1465	-	烤糖	burnt sugar	ax59.s0	焦糖	焦糖	aroma
+it1466	-	红糖	brown sugar	ax59.s1	糖与糖浆	焦糖	aroma
+it1467	-	黑糖	muscovado	ax59.s1	糖与糖浆	焦糖	aroma
+it1468	-	枫糖浆	maple syrup	ax59.s1	糖与糖浆	焦糖	aroma
+it1469	-	枫糖	maple sugar	ax59.s1	糖与糖浆	焦糖	aroma
+it1470	-	糖蜜	molasses	ax59.s1	糖与糖浆	焦糖	aroma
+it1471	-	糖浆	syrup	ax59.s1	糖与糖浆	焦糖	aroma
+it1472	-	黄金糖浆	golden syrup	ax59.s1	糖与糖浆	焦糖	aroma
+it1473	-	麦芽糖	maltose	ax59.s1	糖与糖浆	焦糖	aroma
+it1474	-	蔗糖	cane sugar	ax59.s1	糖与糖浆	焦糖	aroma
+it1475	-	甘蔗汁	sugarcane juice	ax59.s1	糖与糖浆	焦糖	aroma
+it1476	-	椰糖	palm sugar	ax59.s1	糖与糖浆	焦糖	aroma
+it1477	-	糖厂	sugar refinery	ax59.s1	糖与糖浆	焦糖	aroma
+it1478	-	黑糖珍珠	brown sugar boba	ax59.s1	糖与糖浆	焦糖	aroma
+it1479	-	糖霜	icing	ax59.s1	糖与糖浆	焦糖	aroma
+it1480	-	蜜汁	glaze	ax59.s1	糖与糖浆	焦糖	aroma
+it1481	-	蜂蜜	honey	ax59.s2	蜂蜜	焦糖	aroma
+it1482	-	荞麦蜜	buckwheat honey	ax59.s2	蜂蜜	焦糖	aroma
+it1483	-	洋槐蜜	acacia honey	ax59.s2	蜂蜜	焦糖	aroma
+it1484	-	蜂巢	honeycomb	ax59.s2	蜂蜜	焦糖	aroma
+it1485	-	蜂蜜酒	mead	ax59.s2	蜂蜜	焦糖	aroma
+it1486	-	蜂蜜蛋糕	honey cake	ax59.s2	蜂蜜	焦糖	aroma
+it1487	-	龙眼蜜	longan honey	ax59.s2	蜂蜜	焦糖	aroma
+it1488	-	麦卢卡蜂蜜	manuka honey	ax59.s2	蜂蜜	焦糖	aroma
+it1489	-	糖果	candy	ax59.s3	糖果	焦糖	aroma
+it1490	-	硬糖	hard candy	ax59.s3	糖果	焦糖	aroma
+it1491	-	棉花糖	cotton candy	ax59.s3	糖果	焦糖	aroma
+it1492	-	棉花软糖	marshmallow	ax59.s3	糖果	焦糖	aroma
+it1493	-	烤棉花糖	toasted marshmallow	ax59.s3	糖果	焦糖	aroma
+it1494	-	软糖	gummy candy	ax59.s3	糖果	焦糖	aroma
+it1495	-	牛奶糖	milk candy	ax59.s3	糖果	焦糖	aroma
+it1496	-	糖葫芦	candied hawthorn	ax59.s3	糖果	焦糖	aroma
+it1497	-	糖渍坚果	candied nuts	ax59.s3	糖果	焦糖	aroma
+it1498	-	太妃苹果	toffee apple	ax59.s3	糖果	焦糖	aroma
+it1499	-	拉糖	pulled sugar	ax59.s3	糖果	焦糖	aroma
+it1500	-	龙须糖	dragon beard candy	ax59.s3	糖果	焦糖	aroma
+it1501	-	焦糖爆米花	caramel popcorn	ax59.s4	焦糖化食物	焦糖	aroma
+it1502	-	焦糖洋葱	caramelized onion	ax59.s4	焦糖化食物	焦糖	aroma
+it1503	-	焦糖香蕉	caramelized banana	ax59.s4	焦糖化食物	焦糖	aroma
+it1504	-	烤菠萝	grilled pineapple	ax59.s4	焦糖化食物	焦糖	aroma
+it1505	-	焦糖苹果	caramel apple	ax59.s4	焦糖化食物	焦糖	aroma
+it1506	-	拔丝地瓜	candied sweet potato	ax59.s4	焦糖化食物	焦糖	aroma
+it1507	-	烤胡萝卜	roasted carrot	ax59.s4	焦糖化食物	焦糖	aroma
+it1508	-	烤南瓜	roasted pumpkin	ax59.s4	焦糖化食物	焦糖	aroma
+it1509	-	焦糖奶茶	caramel milk tea	ax59.s4	焦糖化食物	焦糖	aroma
+it1510	-	焦糖玛奇朵	caramel macchiato	ax59.s4	焦糖化食物	焦糖	aroma
+it1511	COMPOUND	麦芽酚	maltol	ax59.s5	焦糖化合物	焦糖	aroma
+it1512	COMPOUND	乙基麦芽酚	ethyl maltol	ax59.s5	焦糖化合物	焦糖	aroma
+it1513	COMPOUND	呋喃酮	furaneol	ax59.s5	焦糖化合物	焦糖	aroma
+it1514	COMPOUND	葫芦巴内酯	sotolon	ax59.s5	焦糖化合物	焦糖	aroma
+it1515	COMPOUND	草莓呋喃酮	strawberry furanone	ax59.s5	焦糖化合物	焦糖	aroma
+it1516	-	牛奶	milk	ax60.s0	奶与奶油	奶香	aroma
+it1517	-	热牛奶	warm milk	ax60.s0	奶与奶油	奶香	aroma
+it1518	-	煮沸牛奶	scalded milk	ax60.s0	奶与奶油	奶香	aroma
+it1519	-	奶粉	milk powder	ax60.s0	奶与奶油	奶香	aroma
+it1520	-	炼乳	condensed milk	ax60.s0	奶与奶油	奶香	aroma
+it1521	-	淡奶	evaporated milk	ax60.s0	奶与奶油	奶香	aroma
+it1522	-	奶油	cream	ax60.s0	奶与奶油	奶香	aroma
+it1523	-	鲜奶油	whipped cream	ax60.s0	奶与奶油	奶香	aroma
+it1524	-	酸奶油	sour cream	ax60.s0	奶与奶油	奶香	aroma
+it1525	-	黄油	butter	ax60.s0	奶与奶油	奶香	aroma
+it1526	-	融化黄油	melted butter	ax60.s0	奶与奶油	奶香	aroma
+it1527	-	焦化黄油	brown butter	ax60.s0	奶与奶油	奶香	aroma
+it1528	-	酥油	ghee	ax60.s0	奶与奶油	奶香	aroma
+it1529	COMPOUND	双乙酰	diacetyl	ax60.s0	奶与奶油	奶香	aroma
+it1530	-	乳脂	milk fat	ax60.s0	奶与奶油	奶香	aroma
+it1531	-	奶皮	milk skin	ax60.s0	奶与奶油	奶香	aroma
+it1532	COMPOUND	乳酸	lactic	ax60.s0	奶与奶油	奶香	aroma
+it1533	-	羊奶	goat milk	ax60.s0	奶与奶油	奶香	aroma
+it1534	-	母乳	breast milk	ax60.s0	奶与奶油	奶香	aroma
+it1535	-	婴儿配方奶	infant formula	ax60.s0	奶与奶油	奶香	aroma
+it1536	-	奶酪	cheese	ax60.s1	奶酪	奶香	aroma
+it1537	-	新鲜奶酪	fresh cheese	ax60.s1	奶酪	奶香	aroma
+it1538	-	切达	cheddar	ax60.s1	奶酪	奶香	aroma
+it1539	-	帕玛森	Parmesan	ax60.s1	奶酪	奶香	aroma
+it1540	-	布里	Brie	ax60.s1	奶酪	奶香	aroma
+it1541	-	卡门贝尔	Camembert	ax60.s1	奶酪	奶香	aroma
+it1542	-	蓝纹奶酪	blue cheese	ax60.s1	奶酪	奶香	aroma
+it1543	-	羊奶酪	goat cheese	ax60.s1	奶酪	奶香	aroma
+it1544	-	绵羊奶酪	sheep cheese	ax60.s1	奶酪	奶香	aroma
+it1545	-	马苏里拉	mozzarella	ax60.s1	奶酪	奶香	aroma
+it1546	-	奶油奶酪	cream cheese	ax60.s1	奶酪	奶香	aroma
+it1547	-	瑞士奶酪	Swiss cheese	ax60.s1	奶酪	奶香	aroma
+it1548	-	洗浸奶酪	washed-rind cheese	ax60.s1	奶酪	奶香	aroma
+it1549	-	臭奶酪	stinky cheese	ax60.s1	奶酪	奶香	aroma
+it1550	-	奶酪皮	cheese rind	ax60.s1	奶酪	奶香	aroma
+it1551	-	融化奶酪	melted cheese	ax60.s1	奶酪	奶香	aroma
+it1552	-	焗奶酪	baked cheese	ax60.s1	奶酪	奶香	aroma
+it1553	-	芝士蛋糕	cheesecake	ax60.s1	奶酪	奶香	aroma
+it1554	-	奶酪火锅	fondue	ax60.s1	奶酪	奶香	aroma
+it1555	-	奶豆腐	dried milk curd	ax60.s1	奶酪	奶香	aroma
+it1556	-	酸奶	yogurt	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1557	-	果味酸奶	fruit yogurt	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1558	-	开菲尔	kefir	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1559	-	酪乳	buttermilk	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1560	-	乳清	whey	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1561	-	马奶酒	kumis	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1562	-	酸败牛奶	sour milk	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1563	-	变质牛奶	spoiled milk	ax60.s2	酸奶与发酵乳	奶香	aroma
+it1564	-	奶昔	milkshake	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1565	-	冰淇淋	ice cream	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1566	-	香草冰淇淋	vanilla ice cream	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1567	-	奶茶	milk tea	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1568	-	拿铁	latte	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1569	-	卡仕达	custard	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1570	-	蛋奶布丁	custard pudding	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1571	-	奶油蛋糕	cream cake	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1572	-	奶油泡芙	cream puff	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1573	-	香草奶油	vanilla cream	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1574	-	奶油汤	cream soup	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1575	-	白酱	béchamel	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1576	-	酥油茶	butter tea	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1577	-	双皮奶	milk pudding	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1578	-	奶油意面	creamy pasta	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1579	-	奶瓶	baby bottle	ax60.s3	奶制甜品与饮品	奶香	aroma
+it1580	-	豆浆	soy milk	ax60.s4	植物奶	奶香	aroma
+it1581	-	燕麦奶	oat milk	ax60.s4	植物奶	奶香	aroma
+it1582	-	米浆	rice milk	ax60.s4	植物奶	奶香	aroma
+it1583	-	腰果奶	cashew milk	ax60.s4	植物奶	奶香	aroma
+it1584	-	葡萄酒	wine	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1585	-	红葡萄酒	red wine	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1586	-	白葡萄酒	white wine	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1587	-	气泡酒	sparkling wine	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1588	-	香槟	champagne	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1589	-	酒泥	lees	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1590	-	陈年葡萄酒	aged wine	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1591	-	雪莉	sherry	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1592	-	波特酒	port	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1593	-	马德拉	Madeira	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1594	-	味美思	vermouth	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1595	-	苹果酒	cider	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1596	-	梨酒	perry	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1597	-	梅酒	umeshu	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1598	-	果酒	fruit wine	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1599	-	酒香酵母	Brettanomyces	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1600	-	挥发酸	volatile acidity	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1601	COMPOUND	酒精	ethanol	ax61.s0	葡萄酒与果酒	发酵	aroma
+it1602	-	米酒	rice wine	ax61.s1	米酒与白酒	发酵	aroma
+it1603	-	黄酒	Shaoxing wine	ax61.s1	米酒与白酒	发酵	aroma
+it1604	-	清酒	sake	ax61.s1	米酒与白酒	发酵	aroma
+it1605	-	醪糟	sweet fermented rice	ax61.s1	米酒与白酒	发酵	aroma
+it1606	-	马格利	makgeolli	ax61.s1	米酒与白酒	发酵	aroma
+it1607	-	白酒	baijiu	ax61.s1	米酒与白酒	发酵	aroma
+it1608	-	酱香型白酒	sauce-aroma baijiu	ax61.s1	米酒与白酒	发酵	aroma
+it1609	-	浓香型白酒	strong-aroma baijiu	ax61.s1	米酒与白酒	发酵	aroma
+it1610	-	清香型白酒	light-aroma baijiu	ax61.s1	米酒与白酒	发酵	aroma
+it1611	-	高粱酒	sorghum spirit	ax61.s1	米酒与白酒	发酵	aroma
+it1612	-	烧酒	shochu	ax61.s1	米酒与白酒	发酵	aroma
+it1613	-	威士忌	whisky	ax61.s2	烈酒	发酵	aroma
+it1614	-	波本	bourbon	ax61.s2	烈酒	发酵	aroma
+it1615	-	朗姆酒	rum	ax61.s2	烈酒	发酵	aroma
+it1616	-	白兰地	brandy	ax61.s2	烈酒	发酵	aroma
+it1617	-	干邑	cognac	ax61.s2	烈酒	发酵	aroma
+it1618	-	金酒	gin	ax61.s2	烈酒	发酵	aroma
+it1619	-	伏特加	vodka	ax61.s2	烈酒	发酵	aroma
+it1620	-	龙舌兰	tequila	ax61.s2	烈酒	发酵	aroma
+it1621	-	利口酒	liqueur	ax61.s2	烈酒	发酵	aroma
+it1622	-	消毒酒精	rubbing alcohol	ax61.s2	烈酒	发酵	aroma
+it1623	-	酒厂	distillery	ax61.s2	烈酒	发酵	aroma
+it1624	-	酒吧	bar	ax61.s2	烈酒	发酵	aroma
+it1625	-	啤酒	beer	ax61.s3	啤酒与酵母	发酵	aroma
+it1626	-	拉格	lager	ax61.s3	啤酒与酵母	发酵	aroma
+it1627	-	艾尔	ale	ax61.s3	啤酒与酵母	发酵	aroma
+it1628	-	IPA	IPA	ax61.s3	啤酒与酵母	发酵	aroma
+it1629	-	世涛	stout	ax61.s3	啤酒与酵母	发酵	aroma
+it1630	-	小麦啤酒	wheat beer	ax61.s3	啤酒与酵母	发酵	aroma
+it1631	-	酸啤	sour beer	ax61.s3	啤酒与酵母	发酵	aroma
+it1632	-	啤酒花	hops	ax61.s3	啤酒与酵母	发酵	aroma
+it1633	-	酵母	yeast	ax61.s3	啤酒与酵母	发酵	aroma
+it1634	-	面包酵母	baker's yeast	ax61.s3	啤酒与酵母	发酵	aroma
+it1635	-	啤酒酵母	brewer's yeast	ax61.s3	啤酒与酵母	发酵	aroma
+it1636	-	酵母浸膏	yeast extract	ax61.s3	啤酒与酵母	发酵	aroma
+it1637	-	酸面团	sourdough	ax61.s3	啤酒与酵母	发酵	aroma
+it1638	-	发面	rising dough	ax61.s3	啤酒与酵母	发酵	aroma
+it1639	-	酒糟	spent grain	ax61.s3	啤酒与酵母	发酵	aroma
+it1640	-	格瓦斯	kvass	ax61.s3	啤酒与酵母	发酵	aroma
+it1641	-	酿酒厂	brewery	ax61.s3	啤酒与酵母	发酵	aroma
+it1642	-	醋	vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1643	-	白醋	white vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1644	-	米醋	rice vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1645	-	陈醋	aged black vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1646	-	香醋	balsamic vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1647	-	苹果醋	apple cider vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1648	-	红酒醋	red wine vinegar	ax61.s4	醋与腌渍	发酵	aroma
+it1649	COMPOUND	醋酸	acetic acid	ax61.s4	醋与腌渍	发酵	aroma
+it1650	-	酸菜	sauerkraut	ax61.s4	醋与腌渍	发酵	aroma
+it1651	-	泡菜	kimchi	ax61.s4	醋与腌渍	发酵	aroma
+it1652	-	酸黄瓜	pickles	ax61.s4	醋与腌渍	发酵	aroma
+it1653	-	泡椒	pickled chili	ax61.s4	醋与腌渍	发酵	aroma
+it1654	-	酸笋	fermented bamboo shoot	ax61.s4	醋与腌渍	发酵	aroma
+it1655	-	酸豆角	pickled long beans	ax61.s4	醋与腌渍	发酵	aroma
+it1656	-	梅干菜	preserved mustard greens	ax61.s4	醋与腌渍	发酵	aroma
+it1657	-	榨菜	zha cai	ax61.s4	醋与腌渍	发酵	aroma
+it1658	-	萝卜干	dried radish pickle	ax61.s4	醋与腌渍	发酵	aroma
+it1659	-	酸汤	sour broth	ax61.s4	醋与腌渍	发酵	aroma
+it1660	-	康普茶	kombucha	ax61.s4	醋与腌渍	发酵	aroma
+it1661	-	酱油	soy sauce	ax61.s5	豆与酱	发酵	aroma
+it1662	-	生抽	light soy sauce	ax61.s5	豆与酱	发酵	aroma
+it1663	-	老抽	dark soy sauce	ax61.s5	豆与酱	发酵	aroma
+it1664	-	味噌	miso	ax61.s5	豆与酱	发酵	aroma
+it1665	-	豆瓣酱	doubanjiang	ax61.s5	豆与酱	发酵	aroma
+it1666	-	豆豉	fermented black beans	ax61.s5	豆与酱	发酵	aroma
+it1667	-	腐乳	fermented tofu	ax61.s5	豆与酱	发酵	aroma
+it1668	-	臭豆腐	stinky tofu	ax61.s5	豆与酱	发酵	aroma
+it1669	-	纳豆	natto	ax61.s5	豆与酱	发酵	aroma
+it1670	-	天贝	tempeh	ax61.s5	豆与酱	发酵	aroma
+it1671	-	甜面酱	sweet bean paste	ax61.s5	豆与酱	发酵	aroma
+it1672	-	黄酱	yellow soybean paste	ax61.s5	豆与酱	发酵	aroma
+it1673	-	绿茶	green tea	ax61.s6	茶	发酵	aroma
+it1674	-	红茶	black tea	ax61.s6	茶	发酵	aroma
+it1675	-	乌龙茶	oolong	ax61.s6	茶	发酵	aroma
+it1676	-	铁观音	Tieguanyin	ax61.s6	茶	发酵	aroma
+it1677	-	岩茶	rock oolong	ax61.s6	茶	发酵	aroma
+it1678	-	白茶	white tea	ax61.s6	茶	发酵	aroma
+it1679	-	黑茶	dark tea	ax61.s6	茶	发酵	aroma
+it1680	-	伯爵茶	Earl Grey	ax61.s6	茶	发酵	aroma
+it1681	-	马黛茶	yerba mate	ax61.s6	茶	发酵	aroma
+it1682	-	陈年老茶	aged tea	ax61.s6	茶	发酵	aroma
+it1683	-	茶叶蛋	tea egg	ax61.s6	茶	发酵	aroma
+it1684	COMPOUND	乙酸乙酯	ethyl acetate	ax61.s7	溶剂与还原	发酵	aroma
+it1685	-	指甲油	nail polish	ax61.s7	溶剂与还原	发酵	aroma
+it1686	COMPOUND	溶剂	solvent	ax61.s7	溶剂与还原	发酵	aroma
+it1687	COMPOUND	丙酮	acetone	ax61.s7	溶剂与还原	发酵	aroma
+it1688	COMPOUND	乙醛	acetaldehyde	ax61.s7	溶剂与还原	发酵	aroma
+it1689	COMPOUND	硫化氢	hydrogen sulfide	ax61.s7	溶剂与还原	发酵	aroma
+it1690	-	臭鸡蛋	rotten egg	ax61.s7	溶剂与还原	发酵	aroma
+it1691	-	还原味	reductive	ax61.s7	溶剂与还原	发酵	aroma
+it1692	COMPOUND	二甲基硫醚	dimethyl sulfide	ax61.s7	溶剂与还原	发酵	aroma
+it1693	-	馊味	sour-spoiled	ax61.s8	腐败	发酵	aroma
+it1694	-	馊饭	spoiled rice	ax61.s8	腐败	发酵	aroma
+it1695	-	变质食物	spoiled food	ax61.s8	腐败	发酵	aroma
+it1696	-	垃圾桶	garbage	ax61.s8	腐败	发酵	aroma
+it1697	-	厨余	food waste	ax61.s8	腐败	发酵	aroma
+it1698	-	腐败水果	rotting fruit	ax61.s8	腐败	发酵	aroma
+it1699	COMPOUND	丁酸	butyric acid	ax61.s8	腐败	发酵	aroma
+it1700	-	呕吐物	vomit	ax61.s8	腐败	发酵	aroma
+it1701	-	发酵面糊	fermented batter	ax61.s8	腐败	发酵	aroma
+it1702	-	醪液	mash	ax61.s8	腐败	发酵	aroma
+it1703	-	牛肉	beef	ax62.s0	红肉	肉香	aroma
+it1704	-	生牛肉	raw beef	ax62.s0	红肉	肉香	aroma
+it1705	-	烤牛肉	roast beef	ax62.s0	红肉	肉香	aroma
+it1706	-	牛排	steak	ax62.s0	红肉	肉香	aroma
+it1707	-	煎牛排	seared steak	ax62.s0	红肉	肉香	aroma
+it1708	-	牛肉汤	beef broth	ax62.s0	红肉	肉香	aroma
+it1709	-	牛油	beef tallow	ax62.s0	红肉	肉香	aroma
+it1710	-	牛肉干	beef jerky	ax62.s0	红肉	肉香	aroma
+it1711	-	羊肉	lamb	ax62.s0	红肉	肉香	aroma
+it1712	-	羊膻	gamey mutton	ax62.s0	红肉	肉香	aroma
+it1713	-	烤羊肉	grilled lamb	ax62.s0	红肉	肉香	aroma
+it1714	-	猪肉	pork	ax62.s0	红肉	肉香	aroma
+it1715	-	烤猪肉	roast pork	ax62.s0	红肉	肉香	aroma
+it1716	-	猪油	lard	ax62.s0	红肉	肉香	aroma
+it1717	-	五花肉	pork belly	ax62.s0	红肉	肉香	aroma
+it1718	-	培根	bacon	ax62.s0	红肉	肉香	aroma
+it1719	-	火腿	ham	ax62.s0	红肉	肉香	aroma
+it1720	-	金华火腿	Jinhua ham	ax62.s0	红肉	肉香	aroma
+it1721	-	伊比利亚火腿	jamón ibérico	ax62.s0	红肉	肉香	aroma
+it1722	-	香肠	sausage	ax62.s0	红肉	肉香	aroma
+it1723	-	腊肠	Chinese sausage	ax62.s0	红肉	肉香	aroma
+it1724	-	萨拉米	salami	ax62.s0	红肉	肉香	aroma
+it1725	-	肉松	pork floss	ax62.s0	红肉	肉香	aroma
+it1726	-	肉脯	dried meat slices	ax62.s0	红肉	肉香	aroma
+it1727	-	鹿肉	venison	ax62.s0	红肉	肉香	aroma
+it1728	-	野味	game	ax62.s0	红肉	肉香	aroma
+it1729	-	鸡肉	chicken	ax62.s1	禽与蛋	肉香	aroma
+it1730	-	烤鸡	roast chicken	ax62.s1	禽与蛋	肉香	aroma
+it1731	-	鸡汤	chicken soup	ax62.s1	禽与蛋	肉香	aroma
+it1732	-	鸡皮	chicken skin	ax62.s1	禽与蛋	肉香	aroma
+it1733	-	炸鸡	fried chicken	ax62.s1	禽与蛋	肉香	aroma
+it1734	-	鸭肉	duck	ax62.s1	禽与蛋	肉香	aroma
+it1735	-	烤鸭	roast duck	ax62.s1	禽与蛋	肉香	aroma
+it1736	-	鹅肝	foie gras	ax62.s1	禽与蛋	肉香	aroma
+it1737	-	蛋	egg	ax62.s1	禽与蛋	肉香	aroma
+it1738	-	煮鸡蛋	boiled egg	ax62.s1	禽与蛋	肉香	aroma
+it1739	-	煎蛋	fried egg	ax62.s1	禽与蛋	肉香	aroma
+it1740	-	蛋黄	egg yolk	ax62.s1	禽与蛋	肉香	aroma
+it1741	-	咸蛋	salted egg	ax62.s1	禽与蛋	肉香	aroma
+it1742	-	皮蛋	century egg	ax62.s1	禽与蛋	肉香	aroma
+it1743	-	内脏	offal	ax62.s2	内脏与骨	肉香	aroma
+it1744	-	肝	liver	ax62.s2	内脏与骨	肉香	aroma
+it1745	-	血	blood	ax62.s2	内脏与骨	肉香	aroma
+it1746	-	骨头	bone	ax62.s2	内脏与骨	肉香	aroma
+it1747	-	骨汤	bone broth	ax62.s2	内脏与骨	肉香	aroma
+it1748	-	高汤	stock	ax62.s2	内脏与骨	肉香	aroma
+it1749	-	肉汁	gravy	ax62.s2	内脏与骨	肉香	aroma
+it1750	-	卤水	braising liquid	ax62.s3	烹饪肉类	肉香	aroma
+it1751	-	卤肉	braised pork	ax62.s3	烹饪肉类	肉香	aroma
+it1752	-	红烧肉	red-braised pork	ax62.s3	烹饪肉类	肉香	aroma
+it1753	-	炖肉	stewed meat	ax62.s3	烹饪肉类	肉香	aroma
+it1754	-	肉馅	minced meat	ax62.s3	烹饪肉类	肉香	aroma
+it1755	-	汉堡	hamburger	ax62.s3	烹饪肉类	肉香	aroma
+it1756	-	烧烤	barbecue	ax62.s3	烹饪肉类	肉香	aroma
+it1757	-	烤串	kebab	ax62.s3	烹饪肉类	肉香	aroma
+it1758	-	生肉	raw meat	ax62.s3	烹饪肉类	肉香	aroma
+it1759	-	腐肉	rotting meat	ax62.s3	烹饪肉类	肉香	aroma
+it1760	-	动物脂肪	animal fat	ax62.s3	烹饪肉类	肉香	aroma
+it1761	-	肉店	butcher shop	ax62.s3	烹饪肉类	肉香	aroma
+it1762	-	鸡精	chicken bouillon	ax62.s3	烹饪肉类	肉香	aroma
+it1763	COMPOUND	2-甲基-3-呋喃硫醇	2-methyl-3-furanthiol	ax62.s3	烹饪肉类	肉香	aroma
+it1764	-	狗	dog	ax62.s4	动物	肉香	aroma
+it1765	-	湿狗	wet dog	ax62.s4	动物	肉香	aroma
+it1766	-	猫	cat	ax62.s4	动物	肉香	aroma
+it1767	-	猫尿	cat urine	ax62.s4	动物	肉香	aroma
+it1768	-	马	horse	ax62.s4	动物	肉香	aroma
+it1769	-	马厩	stable	ax62.s4	动物	肉香	aroma
+it1770	-	牛棚	barn	ax62.s4	动物	肉香	aroma
+it1771	-	农场	farm	ax62.s4	动物	肉香	aroma
+it1772	-	鸡舍	chicken coop	ax62.s4	动物	肉香	aroma
+it1773	-	动物园	zoo	ax62.s4	动物	肉香	aroma
+it1774	-	宠物店	pet shop	ax62.s4	动物	肉香	aroma
+it1775	-	羊毛	wool	ax62.s4	动物	肉香	aroma
+it1776	-	羊毛脂	lanolin	ax62.s4	动物	肉香	aroma
+it1777	-	皮毛	fur	ax62.s4	动物	肉香	aroma
+it1778	-	麝香	musk	ax62.s4	动物	肉香	aroma
+it1779	-	灵猫	civet	ax62.s4	动物	肉香	aroma
+it1780	-	海狸香	castoreum	ax62.s4	动物	肉香	aroma
+it1781	-	龙涎香	ambergris	ax62.s4	动物	肉香	aroma
+it1782	-	粪肥	manure	ax62.s4	动物	肉香	aroma
+it1783	COMPOUND	3-甲基吲哚	skatole	ax62.s4	动物	肉香	aroma
+it1784	COMPOUND	异戊酸	isovaleric acid	ax62.s4	动物	肉香	aroma
+it1785	-	汗	sweat	ax62.s5	体味	肉香	aroma
+it1786	-	体味	body odor	ax62.s5	体味	肉香	aroma
+it1787	-	皮肤	skin	ax62.s5	体味	肉香	aroma
+it1788	-	头发	hair	ax62.s5	体味	肉香	aroma
+it1789	-	口气	breath	ax62.s5	体味	肉香	aroma
+it1790	-	脚臭	foot odor	ax62.s5	体味	肉香	aroma
+it1791	-	尿	urine	ax62.s5	体味	肉香	aroma
+it1792	-	粪便	feces	ax62.s5	体味	肉香	aroma
+it1793	-	婴儿	baby smell	ax62.s5	体味	肉香	aroma
+it1794	-	尿布	diaper	ax62.s5	体味	肉香	aroma
+it1795	-	旧衣服	worn clothes	ax62.s5	体味	肉香	aroma
+it1796	-	睡过的床	slept-in bed	ax62.s5	体味	肉香	aroma
+it1797	-	烟	smoke	ax63.s0	烟与火	烟熏	aroma
+it1798	-	木烟	wood smoke	ax63.s0	烟与火	烟熏	aroma
+it1799	-	篝火	campfire	ax63.s0	烟与火	烟熏	aroma
+it1800	-	壁炉	fireplace	ax63.s0	烟与火	烟熏	aroma
+it1801	-	烧柴	burning wood	ax63.s0	烟与火	烟熏	aroma
+it1802	-	烟囱	chimney	ax63.s0	烟与火	烟熏	aroma
+it1803	-	灰烬	ash	ax63.s0	烟与火	烟熏	aroma
+it1804	-	烟灰	cigarette ash	ax63.s0	烟与火	烟熏	aroma
+it1805	-	木炭	charcoal	ax63.s0	烟与火	烟熏	aroma
+it1806	-	炭火	charcoal fire	ax63.s0	烟与火	烟熏	aroma
+it1807	-	焦糊	burnt	ax63.s0	烟与火	烟熏	aroma
+it1808	-	焦木	charred wood	ax63.s0	烟与火	烟熏	aroma
+it1809	-	焦油	tar	ax63.s0	烟与火	烟熏	aroma
+it1810	-	沥青	asphalt	ax63.s0	烟与火	烟熏	aroma
+it1811	-	焦炭	coke	ax63.s0	烟与火	烟熏	aroma
+it1812	-	煤	coal	ax63.s0	烟与火	烟熏	aroma
+it1813	-	煤烟	coal smoke	ax63.s0	烟与火	烟熏	aroma
+it1814	-	山火	wildfire	ax63.s0	烟与火	烟熏	aroma
+it1815	-	烧草	burning grass	ax63.s0	烟与火	烟熏	aroma
+it1816	-	烧叶子	burning leaves	ax63.s0	烟与火	烟熏	aroma
+it1817	-	烧稻草	burning straw	ax63.s0	烟与火	烟熏	aroma
+it1818	COMPOUND	愈创木酚	guaiacol	ax63.s0	烟与火	烟熏	aroma
+it1819	-	烟熏液	liquid smoke	ax63.s1	烟熏食物	烟熏	aroma
+it1820	-	烟熏肉	smoked meat	ax63.s1	烟熏食物	烟熏	aroma
+it1821	-	腊肉	smoked cured pork	ax63.s1	烟熏食物	烟熏	aroma
+it1822	-	熏鱼	smoked fish	ax63.s1	烟熏食物	烟熏	aroma
+it1823	-	烟熏三文鱼	smoked salmon	ax63.s1	烟熏食物	烟熏	aroma
+it1824	-	熏奶酪	smoked cheese	ax63.s1	烟熏食物	烟熏	aroma
+it1825	-	烟熏茶	lapsang souchong	ax63.s1	烟熏食物	烟熏	aroma
+it1826	-	泥煤威士忌	peaty whisky	ax63.s1	烟熏食物	烟熏	aroma
+it1827	-	泥煤烟	peat smoke	ax63.s1	烟熏食物	烟熏	aroma
+it1828	-	梅斯卡尔	mezcal	ax63.s1	烟熏食物	烟熏	aroma
+it1829	-	烟熏盐	smoked salt	ax63.s1	烟熏食物	烟熏	aroma
+it1830	-	烟熏鸭	tea-smoked duck	ax63.s1	烟熏食物	烟熏	aroma
+it1831	-	烟熏杏仁	smoked almonds	ax63.s1	烟熏食物	烟熏	aroma
+it1832	-	烟熏枫糖	smoked maple	ax63.s1	烟熏食物	烟熏	aroma
+it1833	-	烟熏橄榄油	smoked olive oil	ax63.s1	烟熏食物	烟熏	aroma
+it1834	-	烟草	tobacco	ax63.s2	烟草	烟熏	aroma
+it1835	-	雪茄	cigar	ax63.s2	烟草	烟熏	aroma
+it1836	-	烟斗	pipe tobacco	ax63.s2	烟草	烟熏	aroma
+it1837	-	香烟	cigarette	ax63.s2	烟草	烟熏	aroma
+it1838	-	烟蒂	cigarette butt	ax63.s2	烟草	烟熏	aroma
+it1839	-	二手烟	secondhand smoke	ax63.s2	烟草	烟熏	aroma
+it1840	-	烟灰缸	ashtray	ax63.s2	烟草	烟熏	aroma
+it1841	-	电子烟	vape	ax63.s2	烟草	烟熏	aroma
+it1842	-	大麻	cannabis	ax63.s2	烟草	烟熏	aroma
+it1843	-	烧香	incense	ax63.s3	香与蜡	烟熏	aroma
+it1844	-	线香	joss stick	ax63.s3	香与蜡	烟熏	aroma
+it1845	-	藏香	Tibetan incense	ax63.s3	香与蜡	烟熏	aroma
+it1846	-	寺庙	temple	ax63.s3	香与蜡	烟熏	aroma
+it1847	-	蜡烛	candle	ax63.s3	香与蜡	烟熏	aroma
+it1848	-	吹灭的蜡烛	snuffed candle	ax63.s3	香与蜡	烟熏	aroma
+it1849	-	火柴	match	ax63.s3	香与蜡	烟熏	aroma
+it1850	-	火药	gunpowder	ax63.s3	香与蜡	烟熏	aroma
+it1851	-	烟花	fireworks	ax63.s3	香与蜡	烟熏	aroma
+it1852	-	鞭炮	firecrackers	ax63.s3	香与蜡	烟熏	aroma
+it1853	-	硫磺	sulfur	ax63.s3	香与蜡	烟熏	aroma
+it1854	-	焊接	welding	ax63.s4	工业烟	烟熏	aroma
+it1855	-	烧焦的橡胶	burnt rubber	ax63.s4	工业烟	烟熏	aroma
+it1856	-	轮胎	tire rubber	ax63.s4	工业烟	烟熏	aroma
+it1857	-	橡胶	rubber	ax63.s4	工业烟	烟熏	aroma
+it1858	-	烧塑料	burning plastic	ax63.s4	工业烟	烟熏	aroma
+it1859	-	电线烧焦	burnt wiring	ax63.s4	工业烟	烟熏	aroma
+it1860	-	烧焦的头发	burnt hair	ax63.s4	工业烟	烟熏	aroma
+it1861	-	柴油尾气	diesel exhaust	ax63.s4	工业烟	烟熏	aroma
+it1862	-	汽车尾气	car exhaust	ax63.s4	工业烟	烟熏	aroma
+it1863	-	蒸汽机车	steam locomotive	ax63.s4	工业烟	烟熏	aroma
+it1864	-	烧垃圾	burning trash	ax63.s4	工业烟	烟熏	aroma
+it1865	-	烤箱清洁剂	oven cleaner	ax63.s4	工业烟	烟熏	aroma
+it1866	-	烧焦的咖啡	burnt coffee	ax63.s4	工业烟	烟熏	aroma
+it1867	-	烧焦的烤面包	burnt toast	ax63.s4	工业烟	烟熏	aroma
+it1868	-	海洋	ocean	ax64.s0	海洋	海洋	aroma
+it1869	-	海风	sea breeze	ax64.s0	海洋	海洋	aroma
+it1870	-	海水	seawater	ax64.s0	海洋	海洋	aroma
+it1871	-	海盐	sea salt	ax64.s0	海洋	海洋	aroma
+it1872	-	海滩	beach	ax64.s0	海洋	海洋	aroma
+it1873	-	退潮	low tide	ax64.s0	海洋	海洋	aroma
+it1874	-	海藻	seaweed	ax64.s0	海洋	海洋	aroma
+it1875	-	紫菜	nori	ax64.s0	海洋	海洋	aroma
+it1876	-	海带	kelp	ax64.s0	海洋	海洋	aroma
+it1877	-	裙带菜	wakame	ax64.s0	海洋	海洋	aroma
+it1878	-	碘	iodine	ax64.s0	海洋	海洋	aroma
+it1879	-	碘酒	iodine tincture	ax64.s0	海洋	海洋	aroma
+it1880	COMPOUND	溴酚	bromophenol	ax64.s0	海洋	海洋	aroma
+it1881	-	潮湿空气	humid air	ax64.s0	海洋	海洋	aroma
+it1882	-	雾	fog	ax64.s0	海洋	海洋	aroma
+it1883	-	雨水	rain	ax64.s0	海洋	海洋	aroma
+it1884	-	雪	snow	ax64.s0	海洋	海洋	aroma
+it1885	-	冰	ice	ax64.s0	海洋	海洋	aroma
+it1886	-	湖水	lake water	ax64.s0	海洋	海洋	aroma
+it1887	-	河泥	river mud	ax64.s0	海洋	海洋	aroma
+it1888	-	游泳池	swimming pool	ax64.s0	海洋	海洋	aroma
+it1889	COMPOUND	氯	chlorine	ax64.s0	海洋	海洋	aroma
+it1890	-	漂白水	bleach	ax64.s0	海洋	海洋	aroma
+it1891	-	鱼	fish	ax64.s1	鱼	海洋	aroma
+it1892	-	生鱼	raw fish	ax64.s1	鱼	海洋	aroma
+it1893	-	鱼腥	fishy	ax64.s1	鱼	海洋	aroma
+it1894	-	三文鱼	salmon	ax64.s1	鱼	海洋	aroma
+it1895	-	金枪鱼	tuna	ax64.s1	鱼	海洋	aroma
+it1896	-	沙丁鱼	sardine	ax64.s1	鱼	海洋	aroma
+it1897	-	鳀鱼	anchovy	ax64.s1	鱼	海洋	aroma
+it1898	-	鲭鱼	mackerel	ax64.s1	鱼	海洋	aroma
+it1899	-	鳗鱼	eel	ax64.s1	鱼	海洋	aroma
+it1900	-	烤鱼	grilled fish	ax64.s1	鱼	海洋	aroma
+it1901	-	煮鱼	poached fish	ax64.s1	鱼	海洋	aroma
+it1902	-	鱼汤	fish soup	ax64.s1	鱼	海洋	aroma
+it1903	-	鱼露	fish sauce	ax64.s1	鱼	海洋	aroma
+it1904	-	鱼干	dried fish	ax64.s1	鱼	海洋	aroma
+it1905	-	咸鱼	salted fish	ax64.s1	鱼	海洋	aroma
+it1906	-	鱼子	fish roe	ax64.s1	鱼	海洋	aroma
+it1907	-	鱼子酱	caviar	ax64.s1	鱼	海洋	aroma
+it1908	-	明太子	mentaiko	ax64.s1	鱼	海洋	aroma
+it1909	-	鱼油	fish oil	ax64.s1	鱼	海洋	aroma
+it1910	COMPOUND	三甲胺	trimethylamine	ax64.s1	鱼	海洋	aroma
+it1911	-	腌鱼	fermented fish	ax64.s1	鱼	海洋	aroma
+it1912	-	臭鱼	rotten fish	ax64.s1	鱼	海洋	aroma
+it1913	-	淡水鱼	freshwater fish	ax64.s1	鱼	海洋	aroma
+it1914	-	池塘鱼腥	pond fish	ax64.s1	鱼	海洋	aroma
+it1915	-	寿司	sushi	ax64.s1	鱼	海洋	aroma
+it1916	-	鱼丸	fish ball	ax64.s1	鱼	海洋	aroma
+it1917	-	虾	shrimp	ax64.s2	甲壳与贝	海洋	aroma
+it1918	-	烤虾	grilled shrimp	ax64.s2	甲壳与贝	海洋	aroma
+it1919	-	虾米	dried shrimp	ax64.s2	甲壳与贝	海洋	aroma
+it1920	-	虾酱	shrimp paste	ax64.s2	甲壳与贝	海洋	aroma
+it1921	-	蟹	crab	ax64.s2	甲壳与贝	海洋	aroma
+it1922	-	蟹黄	crab roe	ax64.s2	甲壳与贝	海洋	aroma
+it1923	-	龙虾	lobster	ax64.s2	甲壳与贝	海洋	aroma
+it1924	-	贝类	shellfish	ax64.s2	甲壳与贝	海洋	aroma
+it1925	-	生蚝	oyster	ax64.s2	甲壳与贝	海洋	aroma
+it1926	-	蚝油	oyster sauce	ax64.s2	甲壳与贝	海洋	aroma
+it1927	-	蛤蜊	clam	ax64.s2	甲壳与贝	海洋	aroma
+it1928	-	扇贝	scallop	ax64.s2	甲壳与贝	海洋	aroma
+it1929	-	青口	mussel	ax64.s2	甲壳与贝	海洋	aroma
+it1930	-	鱿鱼	squid	ax64.s2	甲壳与贝	海洋	aroma
+it1931	-	烤鱿鱼	grilled squid	ax64.s2	甲壳与贝	海洋	aroma
+it1932	-	章鱼	octopus	ax64.s2	甲壳与贝	海洋	aroma
+it1933	-	海胆	sea urchin	ax64.s2	甲壳与贝	海洋	aroma
+it1934	-	海参	sea cucumber	ax64.s2	甲壳与贝	海洋	aroma
+it1935	-	海鲜市场	seafood market	ax64.s2	甲壳与贝	海洋	aroma
+it1936	-	渔港	fishing harbor	ax64.s2	甲壳与贝	海洋	aroma
+it1937	-	海鲜汤	seafood bisque	ax64.s2	甲壳与贝	海洋	aroma
+it1938	-	燧石	flint	ax64.s3	矿物	海洋	aroma
+it1939	-	打火石	struck flint	ax64.s3	矿物	海洋	aroma
+it1940	-	湿石头	wet stone	ax64.s3	矿物	海洋	aroma
+it1941	-	鹅卵石	pebbles	ax64.s3	矿物	海洋	aroma
+it1942	-	粉笔	chalk	ax64.s3	矿物	海洋	aroma
+it1943	-	石灰	lime mineral	ax64.s3	矿物	海洋	aroma
+it1944	-	石板	slate	ax64.s3	矿物	海洋	aroma
+it1945	-	花岗岩	granite	ax64.s3	矿物	海洋	aroma
+it1946	-	盐	salt	ax64.s3	矿物	海洋	aroma
+it1947	-	铁	iron	ax64.s3	矿物	海洋	aroma
+it1948	-	铜	copper	ax64.s3	矿物	海洋	aroma
+it1949	-	硬币	coins	ax64.s3	矿物	海洋	aroma
+it1950	-	铁锈	rust	ax64.s3	矿物	海洋	aroma
+it1951	-	温泉	hot spring	ax64.s3	矿物	海洋	aroma
+it1952	-	硫磺泉	sulfur spring	ax64.s3	矿物	海洋	aroma
+it1953	-	矿泉水	mineral water	ax64.s3	矿物	海洋	aroma
+it1954	-	气泡水	sparkling water	ax64.s3	矿物	海洋	aroma
+it1955	-	臭氧	ozone	ax64.s3	矿物	海洋	aroma
+it1956	-	雷雨	thunderstorm air	ax64.s3	矿物	海洋	aroma
+it1957	-	汽油	petrol	ax64.s4	石油与化学	海洋	aroma
+it1958	-	煤油	kerosene	ax64.s4	石油与化学	海洋	aroma
+it1959	-	柴油	diesel	ax64.s4	石油与化学	海洋	aroma
+it1960	-	石油	crude oil	ax64.s4	石油与化学	海洋	aroma
+it1961	-	机油	motor oil	ax64.s4	石油与化学	海洋	aroma
+it1962	-	加油站	gas station	ax64.s4	石油与化学	海洋	aroma
+it1963	COMPOUND	TDN	TDN petrol note	ax64.s4	石油与化学	海洋	aroma
+it1964	-	塑料	plastic	ax64.s4	石油与化学	海洋	aroma
+it1965	-	油漆	paint	ax64.s4	石油与化学	海洋	aroma
+it1966	-	胶水	glue	ax64.s4	石油与化学	海洋	aroma
+it1967	-	马克笔	marker pen	ax64.s4	石油与化学	海洋	aroma
+it1968	-	清洁剂	detergent	ax64.s4	石油与化学	海洋	aroma
+it1969	-	洗衣液	laundry detergent	ax64.s4	石油与化学	海洋	aroma
+it1970	-	肥皂	soap	ax64.s4	石油与化学	海洋	aroma
+it1971	-	消毒水	disinfectant	ax64.s4	石油与化学	海洋	aroma
+it1972	-	医院	hospital	ax64.s4	石油与化学	海洋	aroma
+it1973	-	新车	new car	ax64.s4	石油与化学	海洋	aroma
+it1974	-	电子设备发热	warm electronics	ax64.s4	石油与化学	海洋	aroma
+it1975	-	空调	air conditioning	ax64.s4	石油与化学	海洋	aroma
+it1976	-	地铁	subway	ax64.s4	石油与化学	海洋	aroma
+it1977	-	蜡笔	crayon	ax64.s4	石油与化学	海洋	aroma
+it1978	-	蜡	wax	ax64.s4	石油与化学	海洋	aroma
+it1979	-	石蜡	paraffin	ax64.s4	石油与化学	海洋	aroma
+it1980	-	凡士林	petroleum jelly	ax64.s4	石油与化学	海洋	aroma
+it1981	-	电池	battery	ax64.s4	石油与化学	海洋	aroma
+it1982	COMPOUND	甲醛	formaldehyde	ax64.s4	石油与化学	海洋	aroma
+it1983	-	新家具	new furniture	ax64.s4	石油与化学	海洋	aroma
+it1984	-	打印机	printer toner	ax64.s4	石油与化学	海洋	aroma
+it1985	-	油墨	ink	ax64.s4	石油与化学	海洋	aroma
+it1986	-	报纸	newspaper	ax64.s4	石油与化学	海洋	aroma
+it1987	-	樟脑丸	mothballs	ax64.s4	石油与化学	海洋	aroma
+itx071	COMPOUND	橄榄苦苷	Oleuropein	ax02.s0	苦味物质	苦	taste
+itx072	COMPOUND	乙酸松油酯	alpha-Terpinyl acetate	ax55.s0	肉桂与丁香	甜香料	aroma
+itx073	COMPOUND	香芹酮	Carvone	ax51.s1	薄荷类	草本	aroma
+itx074	COMPOUND	香芹酚	Carvacrol	ax51.s0	地中海香草	草本	aroma
+itx075	COMPOUND	2-(2-苯乙基)色酮类	2-(2-Phenylethyl)chromones	ax54.s1	木材	木质	aroma
+itx076	COMPOUND	藏红花醛	Safranal	ax55.s2	香草类	甜香料	aroma
+itx077	COMPOUND	橄榄油刺激醛	Oleocanthal	ax10.s2	辣的位置	辣	chem
+itx078	COMPOUND	月桂烯	Myrcene	ax61.s3	啤酒与酵母	发酵	aroma
+itx079	COMPOUND	葫芦素	Cucurbitacins	ax02.s0	苦味物质	苦	taste
+itx001	COMPOUND	己酸乙酯	Ethyl hexanoate	ax61.s1	米酒与白酒	发酵	aroma
+itx002	COMPOUND	乳酸乙酯	Ethyl lactate	ax61.s1	米酒与白酒	发酵	aroma
+itx003	COMPOUND	3-甲硫基丙醇	Methionol (3-methylthio-1-propanol)	ax61.s1	米酒与白酒	发酵	aroma
+itx004	COMPOUND	β-大马士酮	beta-Damascenone	ax47.s2	核果加工	核果	aroma
+itx005	COMPOUND	2-甲基异莰醇	2-Methylisoborneol (MIB)	ax53.s1	泥土	菌菇泥土	aroma
+itx006	COMPOUND	4-乙基辛酸	4-Ethyloctanoic acid	ax62.s4	动物	肉香	aroma
+itx007	COMPOUND	4-甲基辛酸	4-Methyloctanoic acid	ax62.s4	动物	肉香	aroma
+itx008	COMPOUND	雄烯酮	Androstenone	ax62.s4	动物	肉香	aroma
+itx009	COMPOUND	对甲酚	p-Cresol	ax62.s4	动物	肉香	aroma
+itx010	COMPOUND	麝香酮	Muscone	ax62.s4	动物	肉香	aroma
+itx011	COMPOUND	灵猫酮	Civetone	ax62.s4	动物	肉香	aroma
+itx012	COMPOUND	降龙涎香醚	Ambroxide	ax62.s4	动物	肉香	aroma
+itx013	COMPOUND	12-甲基十三醛	12-Methyltridecanal	ax62.s0	红肉	肉香	aroma
+itx014	COMPOUND	反式-4,5-环氧-(E)-2-癸烯醛	trans-4,5-Epoxy-(E)-2-decenal	ax62.s2	内脏与骨	肉香	aroma
+itx015	COMPOUND	甲硫醇	Methanethiol	ax61.s7	溶剂与还原	发酵	aroma
+itx016	COMPOUND	二甲基三硫	Dimethyl trisulfide	ax61.s7	溶剂与还原	发酵	aroma
+itx017	COMPOUND	尸胺	Cadaverine	ax61.s8	腐败	发酵	aroma
+itx018	COMPOUND	2-糠硫醇	2-Furfurylthiol	ax58.s2	咖啡与可可	烘焙	aroma
+itx019	COMPOUND	2,4-癸二烯醛	(E,E)-2,4-Decadienal	ax58.s3	油炸与烘烤	烘焙	aroma
+itx020	COMPOUND	3-甲基丁醛	3-Methylbutanal	ax58.s1	米与麦	烘焙	aroma
+itx021	COMPOUND	反式-2-壬烯醛	(E)-2-Nonenal	ax53.s3	霉与陈	菌菇泥土	aroma
+itx022	COMPOUND	1,2,3-三甲氧基苯	1,2,3-Trimethoxybenzene	ax53.s3	霉与陈	菌菇泥土	aroma
+itx023	COMPOUND	香菇精	Lenthionine	ax53.s0	菌菇	菌菇泥土	aroma
+itx024	COMPOUND	橙花叔醇	Nerolidol	ax49.s6	花香化合物	花香	aroma
+itx025	COMPOUND	表茉莉酮酸甲酯	(Z)-Methyl epijasmonate	ax49.s6	花香化合物	花香	aroma
+itx026	COMPOUND	洋茉莉醛	Heliotropin (piperonal)	ax49.s5	花香产品	花香	aroma
+itx027	COMPOUND	鸢尾酮	Irone	ax49.s2	紫色与蓝色花	花香	aroma
+itx028	COMPOUND	苯乙醛	Phenylacetaldehyde	ax59.s2	蜂蜜	焦糖	aroma
+itx029	COMPOUND	邻氨基苯甲酸甲酯	Methyl anthranilate	ax45.s3	葡萄	浆果	aroma
+itx030	COMPOUND	δ-癸内酯	delta-Decalactone	ax60.s0	奶与奶油	奶香	aroma
+itx031	COMPOUND	顺-3-己烯醛	(Z)-3-Hexenal	ax50.s3	青草化合物	青草	aroma
+itx032	COMPOUND	藁本内酯	Ligustilide	ax51.s3	药草与茶饮	草本	aroma
+itx033	COMPOUND	樟脑（化合物）	Camphor (compound)	ax51.s3	药草与茶饮	草本	aroma
+itx034	COMPOUND	枯茗醛	Cuminaldehyde	ax56.s3	种子香料	辛香料	aroma
+itx035	COMPOUND	乙酸芳樟酯	Linalyl acetate	ax56.s1	胡椒	辛香料	aroma
+itx036	COMPOUND	反式茴香脑	trans-Anethole	ax55.s1	茴香类	甜香料	aroma
+itx037	COMPOUND	榛子酮	Filbertone	ax57.s0	树坚果	坚果	aroma
+itx038	COMPOUND	二丙基二硫	Dipropyl disulfide	ax52.s0	葱蒜类	蔬菜	aroma
+itx039	COMPOUND	橡木内酯	Oak lactone (whisky lactone)	ax54.s1	木材	木质	aroma
+itx040	COMPOUND	长叶烯	Longifolene	ax54.s0	针叶与树脂	木质	aroma
+itx041	COMPOUND	橡苔酯	Evernyl (methyl atratate)	ax54.s2	木质香调	木质	aroma
+itx042	COMPOUND	4-乙基愈创木酚	4-Ethylguaiacol	ax63.s0	烟与火	烟熏	aroma
+itx043	COMPOUND	酱油酮	HEMF (homofuraneol)	ax61.s5	豆与酱	发酵	aroma
+itx044	COMPOUND	二氧化硫	Sulfur dioxide	ax63.s3	香与蜡	烟熏	aroma
+itx045	COMPOUND	苄硫醇	Benzyl mercaptan (phenylmethanethiol)	ax64.s3	矿物	海洋	aroma
+itx046	COMPOUND	茶氨酸	L-Theanine	ax04.s0	鲜味物质	鲜	taste
+itx047	COMPOUND	甘氨酸	Glycine	ax00.s1	糖醇与甜味剂	甜	taste
+itx048	COMPOUND	丙氨酸	L-Alanine	ax00.s1	糖醇与甜味剂	甜	taste
+itx049	COMPOUND	糖精	Saccharin	ax00.s1	糖醇与甜味剂	甜	taste
+itx050	COMPOUND	安赛蜜	Acesulfame K	ax00.s1	糖醇与甜味剂	甜	taste
+itx051	COMPOUND	苯基茚满类	Phenylindanes	ax02.s0	苦味物质	苦	taste
+itx052	COMPOUND	倍半萜内酯（莴苣苦素等）	Sesquiterpene lactones (lactucin, lactucopicrin)	ax02.s0	苦味物质	苦	taste
+itx053	COMPOUND	葫芦烷型三萜（苦瓜素类）	Cucurbitane triterpenoids (momordicine IV, charantoside B)	ax02.s0	苦味物质	苦	taste
+itx054	COMPOUND	小檗碱（黄连素）	Berberine	ax02.s0	苦味物质	苦	taste
+itx055	COMPOUND	硫酸镁	Magnesium sulfate	ax02.s0	苦味物质	苦	taste
+itx056	COMPOUND	茶褐素	Theabrownin	ax05.s0	典型刺激	浓厚	taste
+itx057	COMPOUND	1-辛烯-3-酮	1-Octen-3-one	ax06.s0	典型刺激	金属	taste
+itx058	COMPOUND	碳酸钠（食用碱）	Sodium carbonate	ax09.s0	典型刺激	碱	taste
+itx059	COMPOUND	黄酮醇糖苷	Flavonol glycosides	ax20.s0	涩的来源	涩	texture
+itx060	COMPOUND	面筋蛋白	Gluten	ax30.s0	典型刺激	韧	texture
+itx061	COMPOUND	支链淀粉	Amylopectin	ax31.s0	典型刺激	粘	texture
+itx062	COMPOUND	明胶（胶原蛋白）	Gelatin (from collagen)	ax33.s0	典型刺激	胶	texture
+itx063	COMPOUND	3-甲基-2-己烯酸	3-Methyl-2-hexenoic acid	ax62.s5	体味	肉香	aroma
+itx064	COMPOUND	直链淀粉	Amylose	ax26.s0	典型刺激	硬度	texture
+itx065	COMPOUND	肌球蛋白	Myosin	ax29.s0	典型刺激	弹	texture
+itx066	COMPOUND	草酸钙针晶	Calcium oxalate raphides	ax11.s0	典型刺激	刺呛	chem
+itx067	COMPOUND	菠萝蛋白酶	Bromelain	ax11.s0	典型刺激	刺呛	chem
+itx068	COMPOUND	4-乙基苯酚	4-Ethylphenol	ax62.s4	动物	肉香	aroma
+itx069	COMPOUND	2-乙酰基四氢吡啶	2-Acetyltetrahydropyridine	ax62.s4	动物	肉香	aroma
+itx070	COMPOUND	己酸	Hexanoic acid	ax61.s8	腐败	发酵	aroma
+itx080	COMPOUND	莎草薁酮	Rotundone	ax56.s1	胡椒	辛香料	aroma
+itx081	COMPOUND	3-甲基-2-丁烯-1-硫醇	3-Methyl-2-butene-1-thiol (MBT)	ax61.s7	溶剂与还原	发酵	aroma
+itx082	COMPOUND	甲硫基丙醛	Methional	ax58.s1	米与麦	烘焙	aroma
+itx083	COMPOUND	草酸	Oxalic acid	ax20.s0	涩的来源	涩	texture
+itx084	COMPOUND	异戊醇	Isoamyl alcohol (3-methyl-1-butanol)	ax61.s2	烈酒	发酵	aroma
+itx085	COMPOUND	2-乙氧基-3,5-己二烯	2-Ethoxy-3,5-hexadiene	ax49.s4	香料感花	花香	aroma
+itx086	COMPOUND	酪氨酸结晶	Tyrosine crystals	ax35.s0	典型刺激	颗粒	texture
+itx087	COMPOUND	乙酸龙脑酯	Bornyl acetate	ax54.s0	针叶与树脂	木质	aroma
+itx088	COMPOUND	木质素	Lignin	ax34.s0	典型刺激	纤维	texture
+itx089	COMPOUND	黏液多糖	Mucilage (plant polysaccharides)	ax23.s0	典型刺激	滑	texture
+itx090	COMPOUND	4-巯基-4-甲基-2-戊酮（4MMP）	4-Mercapto-4-methylpentan-2-one (4MMP)	ax45.s1	黑浆果	浆果	aroma
+itx091	COMPOUND	4-乙烯基愈创木酚	4-Vinylguaiacol	ax55.s0	肉桂与丁香	甜香料	aroma
+itx092	COMPOUND	西瓜酮（海洋酮）	Calone	ax64.s0	海洋	海洋	aroma
+itx093	COMPOUND	果胶	Pectin	ax33.s0	典型刺激	胶	texture
+itx094	COMPOUND	2,4-二硫杂戊烷	2,4-Dithiapentane (bis(methylthio)methane)	ax53.s0	菌菇	菌菇泥土	aroma
+itx095	COMPOUND	异丁基喹啉	Isobutylquinoline	ax54.s3	皮革与材料	木质	aroma
+itx096	COMPOUND	苯乙基甲醚	2-Phenylethyl methyl ether	ax49.s6	花香化合物	花香	aroma
+itx097	COMPOUND	β-岩兰草酮	beta-Vetivone	ax53.s2	泥土根茎	菌菇泥土	aroma
+itx098	COMPOUND	1,2,4-三硫杂环戊烷	1,2,4-Trithiolane	ax52.s3	茄果与瓜豆	蔬菜	aroma
+itx099	COMPOUND	2-异丁基噻唑	2-Isobutylthiazole	ax50.s1	绿叶	青草	aroma
+itx100	COMPOUND	(E,Z)-2,6-壬二烯醛	(E,Z)-2,6-Nonadienal	ax50.s2	青涩瓜果	青草	aroma
+itx101	COMPOUND	2-庚酮	2-Heptanone	ax60.s1	奶酪	奶香	aroma
+itx102	COMPOUND	尿黑酸	Homogentisic acid	ax02.s0	苦味物质	苦	taste
+itx103	COMPOUND	聚谷氨酸	Poly-gamma-glutamic acid	ax42.s0	典型刺激	拉丝	texture
+itx104	COMPOUND	2,5-二甲基吡嗪	2,5-Dimethylpyrazine	ax61.s5	豆与酱	发酵	aroma
+itx106	COMPOUND	萘	Naphthalene	ax64.s4	石油与化学	海洋	aroma
+itx107	COMPOUND	槟榔碱	Arecoline	ax15.s0	典型刺激	温热	chem
+itx108	COMPOUND	薯蓣碱	Dioscorine	ax02.s0	苦味物质	苦	taste
+itx109	COMPOUND	葡甘露聚糖	Glucomannan	ax33.s0	典型刺激	胶	texture

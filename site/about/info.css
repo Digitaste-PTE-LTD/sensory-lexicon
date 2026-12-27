@@ -1,0 +1,25 @@
+/* the information text, shown in a panel of the atlas and on its own page (about/) */
+.info{--i-dim:rgba(var(--irgb),.74);--i-soft:rgba(var(--irgb),.64);--i-f:'NR','NS','ZQ',Georgia,'Songti SC','Noto Serif CJK SC',serif;--i-b:'NB','NS','ZQ',Georgia,'Songti SC','Noto Serif CJK SC',serif;
+ color:var(--ink);font:400 14px/1.75 var(--i-b);text-align:start;overflow-wrap:break-word}
+.info:is(:lang(zh-CN),:lang(ja)){--i-f:'ZQP','NR','NS','ZQ',Georgia,'Songti SC',serif;--i-b:'ZQP','NB','NS','ZQ',Georgia,'Songti SC',serif}
+.info *{box-sizing:border-box}
+.info h1{font:300 26px/1.3 var(--i-f);margin:0 0 13px;text-wrap:balance}
+.info h2{font:400 18px/1.4 var(--i-f);margin:0 0 10px;text-wrap:balance}
+.info h3{font:400 14px/1.5 var(--i-b);margin:26px 0 4px;color:var(--i-soft)}
+.info:is(:lang(zh-CN),:lang(ja)) :is(h1,h2){letter-spacing:.05em}
+.info section{padding-top:48px}
+.info p{margin:0 0 13px;color:var(--i-dim);text-wrap:pretty}.info .ld{color:var(--ink)}
+.info ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.info li{padding:10px 0;border-bottom:1px solid var(--rule);text-wrap:pretty}
+.info li b{font-weight:400;color:var(--ink)}.info li{color:var(--i-dim)}
+.info a{color:inherit;text-underline-offset:.22em;text-decoration-color:rgba(var(--irgb),.4)}.info a:hover{text-decoration-color:currentColor}
+.info .bt{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.info .btn,.info .cp{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:1px solid var(--ink);border-radius:0;background:none;color:var(--ink);font:400 14px/1.3 var(--i-b);text-decoration:none;cursor:pointer;transition:background 377ms cubic-bezier(.4,0,.2,1),color 377ms cubic-bezier(.4,0,.2,1)}
+.info .btn:hover,.info .cp:hover{background:var(--ink);color:var(--bg)}
+.info .btn.pri{background:var(--ink);color:var(--bg)}.info .btn.pri:hover{background:none;color:var(--ink)}
+.info .box{display:flex;align-items:flex-start;gap:13px;border:1px solid var(--rule);padding:13px}
+.info .box div{flex:1;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:13px;padding-top:6px}
+.info .box+.box{margin-top:8px}.info .cp{flex:none;border-color:var(--rule);padding:6px 13px;font-size:13px}
+.info .ft{margin-top:55px;padding:13px 0 34px;border-top:1px solid var(--rule);font-size:13px;color:var(--i-soft)}
+.info :focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@media (max-width:480px){.info .box{flex-direction:column;gap:8px}.info .box div{padding-top:0}.info .cp{align-self:flex-start}}

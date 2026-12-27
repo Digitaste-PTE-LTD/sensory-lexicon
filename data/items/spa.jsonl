@@ -1,0 +1,259 @@
+{"id": "spa:dulce", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0544", "rel": "said_of"}]}
+{"id": "spa:dulzor", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0984", "rel": "said_of"}, {"id": "it0969", "rel": "said_of"}]}
+{"id": "spa:dulzón", "items": [{"id": "it0024", "rel": "names"}, {"id": "it0561", "rel": "said_of"}, {"id": "it0985", "rel": "said_of"}, {"id": "it0461", "rel": "said_of"}]}
+{"id": "spa:azucarado", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0386", "rel": "names"}, {"id": "it1474", "rel": "names"}, {"id": "it0220", "rel": "said_of"}, {"id": "it1395", "rel": "said_of"}]}
+{"id": "spa:almibarado", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0007", "rel": "names"}, {"id": "it0351", "rel": "names"}, {"id": "it1471", "rel": "names"}, {"id": "it0589", "rel": "said_of"}]}
+{"id": "spa:empalagoso", "items": [{"id": "it0018", "rel": "names"}, {"id": "it0024", "rel": "names"}, {"id": "it1571", "rel": "said_of"}, {"id": "it1520", "rel": "said_of"}, {"id": "it1307", "rel": "said_of"}]}
+{"id": "spa:empalagar", "items": [{"id": "it0018", "rel": "names"}, {"id": "it1520", "rel": "said_of"}, {"id": "it1571", "rel": "said_of"}, {"id": "it1450", "rel": "said_of"}]}
+{"id": "spa:hostigoso", "items": [{"id": "it0018", "rel": "names"}, {"id": "it0024", "rel": "names"}, {"id": "it1520", "rel": "said_of"}, {"id": "it1571", "rel": "said_of"}]}
+{"id": "spa:goloso", "items": [{"id": "it0002", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0676", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "spa:abocado", "items": [{"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0023", "rel": "names"}, {"id": "it1591", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "spa:seco#2", "items": [{"id": "it1591", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "spa:agridulce", "items": [{"id": "it0052", "rel": "names"}, {"id": "it0630", "rel": "said_of"}, {"id": "it0546", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "spa:ácido", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0042", "rel": "names"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0610", "rel": "said_of"}, {"id": "it0524", "rel": "said_of"}]}
+{"id": "spa:acidez", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0031", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0985", "rel": "said_of"}]}
+{"id": "spa:agrio", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0036", "rel": "names"}, {"id": "it1562", "rel": "names"}, {"id": "it1524", "rel": "said_of"}, {"id": "it0447", "rel": "said_of"}]}
+{"id": "spa:acidulado", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0053", "rel": "names"}, {"id": "it0044", "rel": "said_of"}, {"id": "it0426", "rel": "said_of"}, {"id": "it1490", "rel": "said_of"}]}
+{"id": "spa:avinagrado", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it1649", "rel": "cause"}, {"id": "it1684", "rel": "cause"}, {"id": "it0035", "rel": "names"}, {"id": "it1642", "rel": "names"}, {"id": "it1600", "rel": "names"}, {"id": "it1660", "rel": "said_of"}]}
+{"id": "spa:acedo", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1693", "rel": "names"}, {"id": "it0036", "rel": "names"}, {"id": "it0045", "rel": "said_of"}]}
+{"id": "spa:vivo", "items": [{"id": "it0028", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "spa:picado", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it1684", "rel": "cause"}, {"id": "it1600", "rel": "names"}, {"id": "it1642", "rel": "names"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "spa:dentera", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0046", "rel": "names"}, {"id": "it0042", "rel": "said_of"}, {"id": "it0045", "rel": "said_of"}, {"id": "it0598", "rel": "said_of"}]}
+{"id": "spa:destemplarse", "items": [{"id": "it0046", "rel": "names"}, {"id": "it0235", "rel": "names"}, {"id": "it0516", "rel": "said_of"}, {"id": "it0546", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}]}
+{"id": "spa:verde", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0821", "rel": "names"}, {"id": "it0038", "rel": "names"}, {"id": "it0562", "rel": "said_of"}, {"id": "it0516", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:amargo", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0054", "rel": "cause"}, {"id": "it0058", "rel": "cause"}, {"id": "itx051", "rel": "cause"}, {"id": "it0065", "rel": "names"}, {"id": "it1594", "rel": "said_of"}, {"id": "it0067", "rel": "said_of"}]}
+{"id": "spa:amargor", "items": [{"id": "it0058", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0059", "rel": "cause"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0439", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "spa:amargoso", "items": [{"id": "it0059", "rel": "cause"}, {"id": "it0079", "rel": "names"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0068", "rel": "said_of"}, {"id": "it1012", "rel": "said_of"}]}
+{"id": "spa:amargo como la hiel", "items": [{"id": "it0078", "rel": "names"}, {"id": "it0074", "rel": "said_of"}, {"id": "it1305", "rel": "said_of"}, {"id": "it0912", "rel": "said_of"}]}
+{"id": "spa:cimarrón", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0062", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it1681", "rel": "names"}]}
+{"id": "spa:salado", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0088", "rel": "said_of"}, {"id": "it1897", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}, {"id": "it0095", "rel": "said_of"}]}
+{"id": "spa:soso", "items": [{"id": "it0142", "rel": "said_of"}, {"id": "it1335", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "spa:desabrido", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it0570", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}]}
+{"id": "spa:insípido", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0994", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "spa:insulso", "items": [{"id": "it1029", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "spa:simple", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1731", "rel": "said_of"}]}
+{"id": "spa:salobre", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1870", "rel": "names"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "spa:salino", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0083", "rel": "cause"}, {"id": "it0094", "rel": "names"}, {"id": "it1870", "rel": "names"}, {"id": "it1591", "rel": "said_of"}, {"id": "it1925", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "spa:punto de sal", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1753", "rel": "said_of"}, {"id": "it0245", "rel": "said_of"}]}
+{"id": "spa:umami", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it1721", "rel": "said_of"}, {"id": "it0113", "rel": "said_of"}, {"id": "it0987", "rel": "said_of"}]}
+{"id": "spa:sustancioso", "items": [{"id": "it0107", "rel": "cause"}, {"id": "itx062", "rel": "cause"}, {"id": "it1747", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}, {"id": "it0115", "rel": "names"}]}
+{"id": "spa:sápido", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0120", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it0115", "rel": "names"}]}
+{"id": "spa:metálico", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0135", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it0137", "rel": "names"}, {"id": "it0136", "rel": "said_of"}, {"id": "it0138", "rel": "said_of"}]}
+{"id": "spa:agua gorda", "items": [{"id": "it0146", "rel": "names"}]}
+{"id": "spa:agua delgada", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1953", "rel": "said_of"}]}
+{"id": "spa:jabonoso", "items": [{"id": "itx058", "rel": "cause"}, {"id": "it0152", "rel": "names"}, {"id": "it1970", "rel": "names"}, {"id": "it0863", "rel": "said_of"}, {"id": "it0149", "rel": "said_of"}]}
+{"id": "spa:picante", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}]}
+{"id": "spa:picante#2", "items": [{"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it0831", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:picar", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1251", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "spa:picor", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0159", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it1250", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}]}
+{"id": "spa:picoso", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1245", "rel": "said_of"}, {"id": "it0515", "rel": "said_of"}]}
+{"id": "spa:enchiloso", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1251", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1299", "rel": "said_of"}]}
+{"id": "spa:enchilarse", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0251", "rel": "names"}, {"id": "it1251", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "spa:bravo", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0167", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1251", "rel": "said_of"}, {"id": "it1252", "rel": "said_of"}]}
+{"id": "spa:picón", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "spa:arder", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0159", "rel": "cause"}, {"id": "it1251", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it0160", "rel": "said_of"}]}
+{"id": "spa:raspar", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1615", "rel": "said_of"}, {"id": "it0160", "rel": "said_of"}]}
+{"id": "spa:subirse a la nariz", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0177", "rel": "said_of"}, {"id": "it0178", "rel": "said_of"}, {"id": "it0179", "rel": "said_of"}]}
+{"id": "spa:escaldarse", "items": [{"id": "itx067", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0251", "rel": "names"}, {"id": "it0511", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0546", "rel": "said_of"}]}
+{"id": "spa:hormigueo", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0185", "rel": "cause"}, {"id": "it0201", "rel": "cause"}, {"id": "it0192", "rel": "names"}, {"id": "it1262", "rel": "said_of"}, {"id": "it0188", "rel": "said_of"}]}
+{"id": "spa:cosquilleo", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0185", "rel": "cause"}, {"id": "it0194", "rel": "names"}, {"id": "it0225", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "spa:adormecer", "items": [{"id": "it0196", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0199", "rel": "cause"}, {"id": "it1262", "rel": "said_of"}, {"id": "it1200", "rel": "said_of"}]}
+{"id": "spa:refrescante", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0201", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it0245", "rel": "said_of"}, {"id": "it0438", "rel": "said_of"}, {"id": "it0758", "rel": "said_of"}]}
+{"id": "spa:mentolado", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0212", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:cálido", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it0216", "rel": "names"}, {"id": "it1616", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}]}
+{"id": "spa:con gas", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0220", "rel": "names"}, {"id": "it1954", "rel": "names"}, {"id": "it0429", "rel": "said_of"}]}
+{"id": "spa:espumoso#2", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it1587", "rel": "names"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "spa:aguja", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it0228", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "spa:desbravarse", "items": [{"id": "it0231", "rel": "names"}, {"id": "it0220", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "spa:frío", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0232", "rel": "names"}, {"id": "it0245", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "spa:helado", "items": [{"id": "it0232", "rel": "names"}, {"id": "it0236", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0553", "rel": "said_of"}]}
+{"id": "spa:fresco", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0234", "rel": "names"}, {"id": "it1537", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "spa:templado", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0249", "rel": "names"}, {"id": "it0255", "rel": "said_of"}]}
+{"id": "spa:tibio", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "spa:bombo", "items": [{"id": "it0246", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "spa:caliente", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "spa:hirviendo", "items": [{"id": "it0248", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "spa:estar pelando", "items": [{"id": "it0248", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1575", "rel": "said_of"}]}
+{"id": "spa:quemarse", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0248", "rel": "names"}, {"id": "it1428", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}]}
+{"id": "spa:al tiempo", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "spa:del tiempo", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1953", "rel": "said_of"}, {"id": "it0412", "rel": "said_of"}]}
+{"id": "spa:vestida de novia", "items": [{"id": "it0232", "rel": "names"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "spa:recalentado", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "spa:recién hecho", "items": [{"id": "it0254", "rel": "names"}, {"id": "it1384", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "spa:sabor", "items": []}
+{"id": "spa:gusto", "items": []}
+{"id": "spa:sazón", "items": []}
+{"id": "spa:sabroso", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0115", "rel": "said_of"}, {"id": "it1721", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "spa:rico", "items": []}
+{"id": "spa:para chuparse los dedos", "items": [{"id": "it1756", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}]}
+{"id": "spa:no saber a nada", "items": [{"id": "it0983", "rel": "said_of"}, {"id": "it0458", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "spa:feo", "items": [{"id": "it1562", "rel": "said_of"}, {"id": "it0899", "rel": "said_of"}]}
+{"id": "spa:intenso", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it0831", "rel": "said_of"}]}
+{"id": "spa:fuerte", "items": [{"id": "it0160", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "spa:suave#2", "items": [{"id": "it1540", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}]}
+{"id": "spa:delicado", "items": [{"id": "it1022", "rel": "said_of"}, {"id": "it1220", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}]}
+{"id": "spa:flojo", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "spa:cargado", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "spa:aguachirle", "items": [{"id": "it0349", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1418", "rel": "said_of"}]}
+{"id": "spa:lavado", "items": [{"id": "it1681", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "spa:cuerpo", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0124", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}]}
+{"id": "spa:redondo", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "spa:equilibrado", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:complejo", "items": [{"id": "it1828", "rel": "said_of"}, {"id": "it1591", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "spa:plano", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1413", "rel": "said_of"}]}
+{"id": "spa:ataque", "items": []}
+{"id": "spa:retrogusto", "items": [{"id": "it0127", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1828", "rel": "said_of"}]}
+{"id": "spa:regusto", "items": [{"id": "it0077", "rel": "names"}, {"id": "it1023", "rel": "said_of"}, {"id": "it0067", "rel": "said_of"}, {"id": "it0138", "rel": "said_of"}]}
+{"id": "spa:dejo", "items": []}
+{"id": "spa:resabio", "items": [{"id": "it0078", "rel": "names"}, {"id": "it1352", "rel": "said_of"}, {"id": "it1090", "rel": "said_of"}]}
+{"id": "spa:largo", "items": [{"id": "it0127", "rel": "names"}, {"id": "it0122", "rel": "names"}, {"id": "it1591", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}]}
+{"id": "spa:curado", "items": [{"id": "it1539", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "spa:añejo", "items": [{"id": "it1514", "rel": "cause"}, {"id": "itx039", "rel": "cause"}, {"id": "it1590", "rel": "said_of"}, {"id": "it1620", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}, {"id": "it0130", "rel": "said_of"}]}
+{"id": "spa:reposado", "items": [{"id": "itx039", "rel": "cause"}, {"id": "it1217", "rel": "cause"}, {"id": "it1620", "rel": "said_of"}, {"id": "it1828", "rel": "said_of"}]}
+{"id": "spa:abrir el apetito", "items": [{"id": "it0123", "rel": "names"}, {"id": "it1594", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "spa:entrar solo", "items": [{"id": "it1625", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "spa:pesado", "items": [{"id": "it0382", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "spa:contundente", "items": [{"id": "it0360", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}, {"id": "it0371", "rel": "said_of"}]}
+{"id": "spa:casero", "items": [{"id": "it1731", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "spa:exquisito", "items": [{"id": "it1923", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}]}
+{"id": "spa:asqueroso", "items": [{"id": "it1562", "rel": "said_of"}, {"id": "it1088", "rel": "said_of"}, {"id": "it1695", "rel": "said_of"}]}
+{"id": "spa:crujiente", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}, {"id": "it1431", "rel": "said_of"}]}
+{"id": "spa:crocante", "items": [{"id": "it0325", "rel": "names"}, {"id": "it1396", "rel": "said_of"}, {"id": "it1431", "rel": "said_of"}]}
+{"id": "spa:curruscante", "items": [{"id": "it1363", "rel": "said_of"}, {"id": "it1364", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}]}
+{"id": "spa:crispy", "items": [{"id": "it1733", "rel": "said_of"}, {"id": "it0328", "rel": "names"}, {"id": "it0939", "rel": "said_of"}]}
+{"id": "spa:quebradizo", "items": [{"id": "it1328", "rel": "said_of"}, {"id": "it0326", "rel": "said_of"}, {"id": "it1380", "rel": "said_of"}]}
+{"id": "spa:crujir", "items": [{"id": "it1363", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}]}
+{"id": "spa:rechinar", "items": [{"id": "it1537", "rel": "said_of"}, {"id": "it1555", "rel": "said_of"}]}
+{"id": "spa:duro", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}]}
+{"id": "spa:blando", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0561", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "spa:suave", "items": [{"id": "it0377", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}, {"id": "it1540", "rel": "said_of"}]}
+{"id": "spa:tierno", "items": [{"id": "it1711", "rel": "said_of"}, {"id": "it1004", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "spa:firme", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "spa:correoso", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}]}
+{"id": "spa:zapatero", "items": [{"id": "it1430", "rel": "said_of"}, {"id": "it1333", "rel": "said_of"}]}
+{"id": "spa:zapatudo", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "spa:revenido", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}]}
+{"id": "spa:gomoso", "items": [{"id": "it0337", "rel": "names"}, {"id": "it0340", "rel": "said_of"}, {"id": "it1857", "rel": "said_of"}]}
+{"id": "spa:chicloso", "items": [{"id": "it0337", "rel": "names"}, {"id": "it1445", "rel": "said_of"}, {"id": "it1461", "rel": "said_of"}, {"id": "it0343", "rel": "said_of"}]}
+{"id": "spa:melcochudo", "items": [{"id": "it0346", "rel": "names"}, {"id": "it1461", "rel": "names"}, {"id": "it0343", "rel": "said_of"}, {"id": "it0566", "rel": "said_of"}]}
+{"id": "spa:ligoso", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1370", "rel": "names"}]}
+{"id": "spa:elástico", "items": [{"id": "itx060", "rel": "cause"}, {"id": "itx065", "rel": "cause"}, {"id": "it0334", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}]}
+{"id": "spa:pegajoso", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it1460", "rel": "said_of"}, {"id": "it0347", "rel": "said_of"}]}
+{"id": "spa:apelmazado", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}]}
+{"id": "spa:mazacotudo", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}]}
+{"id": "spa:suelto", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "spa:graneado", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "spa:pasado", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it0561", "rel": "said_of"}]}
+{"id": "spa:al dente", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}]}
+{"id": "spa:en su punto", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}, {"id": "it0265", "rel": "said_of"}]}
+{"id": "spa:pastoso", "items": [{"id": "it1322", "rel": "said_of"}, {"id": "it0371", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}, {"id": "it0345", "rel": "said_of"}]}
+{"id": "spa:harinoso", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it0368", "rel": "names"}, {"id": "it0370", "rel": "names"}, {"id": "it0371", "rel": "said_of"}, {"id": "it0369", "rel": "said_of"}]}
+{"id": "spa:arenoso", "items": [{"id": "it0364", "rel": "names"}, {"id": "it0368", "rel": "said_of"}, {"id": "it0365", "rel": "said_of"}]}
+{"id": "spa:granuloso", "items": [{"id": "it0365", "rel": "names"}, {"id": "it0364", "rel": "said_of"}, {"id": "it0130", "rel": "said_of"}]}
+{"id": "spa:grumoso", "items": [{"id": "it1575", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}]}
+{"id": "spa:pulverulento", "items": [{"id": "it0296", "rel": "names"}, {"id": "it1740", "rel": "said_of"}, {"id": "it1479", "rel": "said_of"}, {"id": "it0298", "rel": "said_of"}]}
+{"id": "spa:cremoso", "items": [{"id": "it0276", "rel": "names"}, {"id": "it0273", "rel": "names"}, {"id": "it0265", "rel": "said_of"}, {"id": "it1575", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}]}
+{"id": "spa:untuoso", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it0283", "rel": "names"}, {"id": "it0279", "rel": "names"}, {"id": "it1721", "rel": "said_of"}, {"id": "it0263", "rel": "said_of"}, {"id": "it1746", "rel": "said_of"}]}
+{"id": "spa:mantecoso", "items": [{"id": "it0261", "rel": "names"}, {"id": "it0265", "rel": "said_of"}, {"id": "it1540", "rel": "said_of"}, {"id": "it0332", "rel": "said_of"}]}
+{"id": "spa:meloso", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "spa:sedoso", "items": [{"id": "it0293", "rel": "names"}, {"id": "it0380", "rel": "said_of"}, {"id": "it0377", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "spa:aterciopelado", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0293", "rel": "names"}, {"id": "it0377", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:áspero", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0294", "rel": "names"}, {"id": "it0287", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "spa:astringente", "items": [{"id": "it0284", "rel": "cause"}, {"id": "itx059", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0287", "rel": "names"}, {"id": "it0285", "rel": "names"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "spa:seco", "items": [{"id": "it0297", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "spa:jugoso", "items": [{"id": "it0303", "rel": "names"}, {"id": "it0302", "rel": "names"}, {"id": "it0305", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}]}
+{"id": "spa:húmedo", "items": [{"id": "it0282", "rel": "names"}, {"id": "it1445", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "spa:aguado", "items": [{"id": "it0349", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "spa:aguachento", "items": [{"id": "it0349", "rel": "names"}, {"id": "it0983", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}]}
+{"id": "spa:chirle", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "spa:caldoso", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}]}
+{"id": "spa:espeso", "items": [{"id": "it0353", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it0352", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "spa:ligero", "items": [{"id": "it0373", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:viscoso", "items": [{"id": "it0347", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}, {"id": "it0352", "rel": "said_of"}]}
+{"id": "spa:baboso", "items": [{"id": "it0306", "rel": "names"}, {"id": "it0843", "rel": "said_of"}, {"id": "it0842", "rel": "said_of"}]}
+{"id": "spa:gelatinoso", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0354", "rel": "names"}, {"id": "it0358", "rel": "said_of"}, {"id": "it1570", "rel": "said_of"}]}
+{"id": "spa:cuajado", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it1570", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}]}
+{"id": "spa:aflanado", "items": [{"id": "it0321", "rel": "names"}, {"id": "it1570", "rel": "names"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "spa:esponjoso", "items": [{"id": "it0372", "rel": "names"}, {"id": "it0376", "rel": "names"}, {"id": "it1375", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}]}
+{"id": "spa:espumoso", "items": [{"id": "it0373", "rel": "said_of"}, {"id": "it0223", "rel": "said_of"}, {"id": "it0229", "rel": "names"}, {"id": "it1523", "rel": "said_of"}]}
+{"id": "spa:fofo", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}]}
+{"id": "spa:denso", "items": [{"id": "it1445", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1322", "rel": "said_of"}]}
+{"id": "spa:desmenuzable", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "spa:hojaldrado", "items": [{"id": "it0330", "rel": "names"}, {"id": "it0333", "rel": "names"}, {"id": "it1379", "rel": "said_of"}]}
+{"id": "spa:fibroso", "items": [{"id": "it0359", "rel": "names"}, {"id": "it0363", "rel": "said_of"}, {"id": "it1022", "rel": "said_of"}, {"id": "it0361", "rel": "said_of"}]}
+{"id": "spa:estropajoso", "items": [{"id": "it1022", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}]}
+{"id": "spa:hacer hebra", "items": [{"id": "it0394", "rel": "names"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "spa:acorchado", "items": [{"id": "it0402", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}, {"id": "it0370", "rel": "said_of"}]}
+{"id": "spa:prieto", "items": [{"id": "it1923", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it0600", "rel": "said_of"}]}
+{"id": "spa:carnoso", "items": [{"id": "it0991", "rel": "said_of"}, {"id": "it0984", "rel": "said_of"}, {"id": "it0600", "rel": "said_of"}]}
+{"id": "spa:deshacerse en la boca", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0381", "rel": "said_of"}, {"id": "it0375", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}]}
+{"id": "spa:grasiento", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it0281", "rel": "names"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1718", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}]}
+{"id": "spa:grasoso", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "spa:ceroso", "items": [{"id": "it0312", "rel": "names"}, {"id": "it0313", "rel": "names"}, {"id": "it1978", "rel": "names"}, {"id": "it0970", "rel": "said_of"}]}
+{"id": "spa:crujiente por fuera y tierno por dentro", "items": [{"id": "it1365", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}]}
+{"id": "spa:hacerse bola", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "spa:estallar en la boca", "items": [{"id": "it0390", "rel": "names"}, {"id": "it0389", "rel": "names"}, {"id": "it1906", "rel": "said_of"}, {"id": "it0392", "rel": "said_of"}]}
+{"id": "spa:como una suela", "items": [{"id": "it1173", "rel": "names"}, {"id": "it0339", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "spa:olor", "items": []}
+{"id": "spa:aroma", "items": []}
+{"id": "spa:fragancia", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0780", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0687", "rel": "said_of"}, {"id": "it0690", "rel": "said_of"}, {"id": "it0711", "rel": "said_of"}]}
+{"id": "spa:fragante", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0711", "rel": "said_of"}, {"id": "it0854", "rel": "said_of"}, {"id": "it0572", "rel": "said_of"}]}
+{"id": "spa:buqué", "items": [{"id": "it1514", "rel": "cause"}, {"id": "itx004", "rel": "cause"}, {"id": "it1590", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "spa:oler", "items": []}
+{"id": "spa:apestar", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1696", "rel": "said_of"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}]}
+{"id": "spa:hedor", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "spa:peste", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1562", "rel": "said_of"}, {"id": "it1790", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "spa:tufo", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1789", "rel": "names"}, {"id": "it1435", "rel": "names"}, {"id": "it1839", "rel": "said_of"}]}
+{"id": "spa:hediondo", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "itx017", "rel": "cause"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1690", "rel": "said_of"}]}
+{"id": "spa:fétido", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx017", "rel": "cause"}, {"id": "it1690", "rel": "names"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1074", "rel": "said_of"}]}
+{"id": "spa:penetrante", "items": [{"id": "it0951", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it1542", "rel": "said_of"}, {"id": "it0940", "rel": "said_of"}, {"id": "it0729", "rel": "said_of"}]}
+{"id": "spa:oler que alimenta", "items": [{"id": "it1763", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1753", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it0940", "rel": "said_of"}]}
+{"id": "spa:choquía", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1737", "rel": "names"}, {"id": "it1893", "rel": "names"}, {"id": "it1098", "rel": "said_of"}]}
+{"id": "spa:husmo", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1718", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "spa:berrinche", "items": [{"id": "it1293", "rel": "cause"}, {"id": "itx006", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "it1791", "rel": "names"}, {"id": "it1770", "rel": "said_of"}]}
+{"id": "spa:catinga", "items": [{"id": "itx007", "rel": "cause"}, {"id": "itx063", "rel": "cause"}, {"id": "itx008", "rel": "cause"}, {"id": "it1728", "rel": "names"}, {"id": "it1712", "rel": "names"}, {"id": "it1786", "rel": "said_of"}]}
+{"id": "spa:grajo", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1786", "rel": "names"}, {"id": "it1785", "rel": "names"}, {"id": "it1795", "rel": "said_of"}]}
+{"id": "spa:sobaquina", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1786", "rel": "names"}, {"id": "it1785", "rel": "names"}, {"id": "it1795", "rel": "said_of"}]}
+{"id": "spa:pecueca", "items": [{"id": "it1784", "rel": "cause"}, {"id": "it1790", "rel": "names"}, {"id": "it1548", "rel": "said_of"}]}
+{"id": "spa:chotuno", "items": [{"id": "itx006", "rel": "cause"}, {"id": "itx007", "rel": "cause"}, {"id": "it1533", "rel": "names"}, {"id": "it1543", "rel": "said_of"}, {"id": "it1770", "rel": "said_of"}]}
+{"id": "spa:oler a tigre", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1784", "rel": "cause"}, {"id": "it1786", "rel": "names"}, {"id": "it1785", "rel": "names"}, {"id": "it1796", "rel": "said_of"}]}
+{"id": "spa:almizclado", "items": [{"id": "itx010", "rel": "cause"}, {"id": "itx011", "rel": "cause"}, {"id": "it1778", "rel": "names"}, {"id": "it0572", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "spa:animal", "items": [{"id": "itx068", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "it1783", "rel": "cause"}, {"id": "it1173", "rel": "names"}, {"id": "it1769", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}]}
+{"id": "spa:rancio", "items": [{"id": "it0834", "rel": "cause"}, {"id": "itx021", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "names"}, {"id": "it0271", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "spa:podrido", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1690", "rel": "names"}, {"id": "it1698", "rel": "names"}, {"id": "it1759", "rel": "names"}, {"id": "it1034", "rel": "said_of"}]}
+{"id": "spa:avinado", "items": [{"id": "it1684", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it1584", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "spa:atrojado", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it1701", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:borras", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it1589", "rel": "names"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:olor a humedad", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1091", "rel": "cause"}, {"id": "it1092", "rel": "names"}, {"id": "it1089", "rel": "names"}, {"id": "it1098", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:olor a cerrado", "items": [{"id": "it1095", "rel": "names"}, {"id": "it1087", "rel": "names"}, {"id": "it1796", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "spa:coquera", "items": [{"id": "it1093", "rel": "names"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "spa:cala", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "spa:acorchado#2", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1090", "rel": "names"}, {"id": "it1100", "rel": "names"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "spa:reducido", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1691", "rel": "names"}, {"id": "it1849", "rel": "names"}, {"id": "it1738", "rel": "names"}, {"id": "it1857", "rel": "names"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:frutado", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0835", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0831", "rel": "names"}, {"id": "it1349", "rel": "names"}, {"id": "it1024", "rel": "names"}]}
+{"id": "spa:afrutado", "items": [{"id": "it0567", "rel": "cause"}, {"id": "it0626", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it0609", "rel": "names"}, {"id": "it0465", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "spa:floral", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0687", "rel": "names"}, {"id": "it0690", "rel": "names"}, {"id": "it0711", "rel": "names"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "spa:cítrico", "items": [{"id": "it0427", "rel": "cause"}, {"id": "it0450", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0419", "rel": "names"}, {"id": "it0433", "rel": "names"}, {"id": "it0420", "rel": "said_of"}, {"id": "it1618", "rel": "said_of"}]}
+{"id": "spa:herbáceo", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0993", "rel": "cause"}, {"id": "it0786", "rel": "names"}, {"id": "it0831", "rel": "said_of"}, {"id": "it0990", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "spa:balsámico", "items": [{"id": "it0202", "rel": "cause"}, {"id": "it1172", "rel": "cause"}, {"id": "itx033", "rel": "cause"}, {"id": "it0906", "rel": "names"}, {"id": "it1126", "rel": "names"}, {"id": "it0854", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:especiado", "items": [{"id": "it1201", "rel": "cause"}, {"id": "it1199", "rel": "cause"}, {"id": "it1230", "rel": "names"}, {"id": "it1225", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:mineral", "items": [{"id": "itx045", "rel": "cause"}, {"id": "it1938", "rel": "names"}, {"id": "it1940", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1828", "rel": "said_of"}]}
+{"id": "spa:amaderado", "items": [{"id": "itx039", "rel": "cause"}, {"id": "it1172", "rel": "cause"}, {"id": "it1135", "rel": "names"}, {"id": "it1139", "rel": "names"}, {"id": "it1615", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "spa:terroso", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1061", "rel": "names"}, {"id": "it1081", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}, {"id": "it1828", "rel": "said_of"}]}
+{"id": "spa:ahumado", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1797", "rel": "names"}, {"id": "it1798", "rel": "names"}, {"id": "it1248", "rel": "said_of"}, {"id": "it1823", "rel": "said_of"}, {"id": "it1828", "rel": "said_of"}]}
+{"id": "spa:tatemado", "items": [{"id": "it1354", "rel": "cause"}, {"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1253", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}]}
+{"id": "spa:tostado", "items": [{"id": "it1354", "rel": "cause"}, {"id": "itx020", "rel": "cause"}, {"id": "it1400", "rel": "cause"}, {"id": "it1364", "rel": "names"}, {"id": "it1304", "rel": "names"}, {"id": "it1412", "rel": "names"}]}
+{"id": "spa:torrefacto", "items": [{"id": "itx018", "rel": "cause"}, {"id": "it1818", "rel": "cause"}, {"id": "it1465", "rel": "names"}, {"id": "it1412", "rel": "names"}, {"id": "it1415", "rel": "said_of"}]}
+{"id": "spa:empireumático", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx018", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1141", "rel": "names"}, {"id": "it1807", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}]}
+{"id": "spa:chamusquina", "items": [{"id": "it1860", "rel": "names"}, {"id": "it1807", "rel": "names"}, {"id": "it1732", "rel": "said_of"}]}
+{"id": "spa:quemado", "items": [{"id": "it0181", "rel": "cause"}, {"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1389", "rel": "names"}, {"id": "it1867", "rel": "names"}, {"id": "it1518", "rel": "said_of"}]}
+{"id": "spa:avainillado", "items": [{"id": "it1217", "rel": "cause"}, {"id": "it1215", "rel": "names"}, {"id": "it1216", "rel": "names"}, {"id": "it1615", "rel": "said_of"}, {"id": "it1140", "rel": "said_of"}]}
+{"id": "spa:anisado", "items": [{"id": "itx036", "rel": "cause"}, {"id": "it1208", "rel": "names"}, {"id": "it1207", "rel": "names"}, {"id": "it0865", "rel": "names"}, {"id": "it1211", "rel": "said_of"}]}
+{"id": "spa:almendrado", "items": [{"id": "it1306", "rel": "cause"}, {"id": "it1303", "rel": "names"}, {"id": "it1304", "rel": "names"}, {"id": "it1591", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "spa:láctico", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it1532", "rel": "cause"}, {"id": "it1529", "rel": "cause"}, {"id": "it1556", "rel": "names"}, {"id": "it1537", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "spa:petricor", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1063", "rel": "names"}, {"id": "it1883", "rel": "names"}, {"id": "it1062", "rel": "said_of"}, {"id": "it1828", "rel": "said_of"}]}
+{"id": "spa:aliáceo", "items": [{"id": "it0951", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it0940", "rel": "names"}, {"id": "it0937", "rel": "names"}, {"id": "it0941", "rel": "names"}]}
+{"id": "spa:sotobosque", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1060", "rel": "cause"}, {"id": "it1068", "rel": "names"}, {"id": "it1065", "rel": "names"}, {"id": "it1067", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1054", "rel": "said_of"}]}
+{"id": "spa:yodado", "items": [{"id": "it1880", "rel": "cause"}, {"id": "it1878", "rel": "names"}, {"id": "it1925", "rel": "said_of"}, {"id": "it1933", "rel": "said_of"}, {"id": "it1924", "rel": "said_of"}]}
+{"id": "spa:punzante", "items": [{"id": "it1688", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it1591", "rel": "names"}]}
+{"id": "spa:pasificado", "items": [{"id": "it1514", "rel": "cause"}, {"id": "itx004", "rel": "cause"}, {"id": "it0637", "rel": "names"}, {"id": "it0641", "rel": "names"}, {"id": "it0678", "rel": "said_of"}, {"id": "it1591", "rel": "said_of"}]}

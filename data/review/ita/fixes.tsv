@@ -1,0 +1,58 @@
+card	ita:squilibrato	ex	Il vino è squilibrato: l'alcol copre tutto il resto.	example used another word (sbilanciata), not the headword
+card	ita:duro come una suola	ex	La bistecca era dura come una suola, l'ho lasciata nel piatto.	example did not contain the phrase
+card	ita:alla diavola	ex	Stasera faccio il pollo alla diavola, con tanto pepe e peperoncino.	example said 'una diavola' (the pizza), not 'alla diavola'
+card	ita:ritorno	def	Aroma che riaffiora in bocca, per via retronasale, a fine assaggio.	'dal retronasale' is not idiomatic; the set phrase is 'per via retronasale'
+food	it0088	name	Sale alla salsa di soia	'salato' is an adjective here; not a name for a salt
+food	it0153	name	Acqua di lisciva	'acqua alcalina' is alkaline drinking water in Italian; recipes say acqua di lisciva
+food	it0382	name	Carne di maiale grassa	meant pork fat, not fatty pork meat
+food	it0389	name	Popping boba	literal description; shops and recipes say popping boba
+food	it0403	name	Arancia rossa	sanguinella is one cultivar; the general name is arancia rossa, already used for the juice
+food	it0532	name	Jackfruit	all other entries in the file say jackfruit; also the usual commercial name
+food	it0566	name	Banana bread	literal translation; Italians use the English name
+food	it1222	name	Spezie per torta di zucca	read as spices for seasoning pumpkin; it is the pumpkin pie mix
+food	fd0074	name	Baozi agli azuki	fagioli rossi are kidney beans in this file; the bean is azuki
+food	fd0515	name	Ghiaccio grattato con azuki	fagioli rossi are kidney beans in this file; the bean is azuki
+food	fd0660	name	Salsa dolce al peperoncino	meant a sauce of mild chillies; it is the sauce that is sweet
+food	fd1122	name	Gelatina di mele cotogne	cotognata is the firm paste, already used for membrillo
+food	fd1346	name	Buddha salta il muro	spelling made consistent with the other Buddha entries
+food	fd1574	name	Mora di gelso bianco	gelso is first of all the tree; the file calls the fruit mora di gelso
+food	fd1581	name	Corniola	corniolo is the tree; the fruit is the corniola
+food	fd2247	name	Cervella di maiale	as food the word is cervella, as in the lamb entry
+food	fd2281	name	Grasso di rognone di manzo	sugna is pork fat
+food	fd2450	name	Makarony po-flotski (pasta russa con carne macinata)	alla marinara suggests seafood or tomato and garlic; the dish is pasta with minced meat
+food	fd3446	name	Pumpkin spice latte	read as milk with pumpkin; the drink keeps its English name, like matcha latte
+food	fd4872	name	Bagiya (ravioli di riso della Mithila)	introductions
+food	fd4911	name	Ulava charu (zuppa di macrotiloma dell’Andhra)	introductions
+food	fd0799	name	Foglie di patata dolce saltate	introductions
+food	it0257	name	Vino caldo	introductions
+food	it0535	name	Pomo cannella	introductions
+food	fd0727	name	Annona reticolata	introductions
+food	it0657	name	Pasta di giuggiole o di datteri	introductions
+food	it0899	name	Rimedi della medicina cinese	introductions
+food	fd0792	name	Lattuga cinese a foglia lunga	introductions
+food	fd1163	name	Germogli di felce aquilina	introductions
+food	fd2959	name	Pomodoro da carne	introductions
+food	fd3035	name	Erba medica selvatica	introductions
+food	it0944	name	Aglio fresco	introductions
+food	it1450	name	Meringhe	introductions
+food	it1039	name	Fungo	introductions
+food	it1480	name	Glassa lucida	introductions
+food	it1518	name	Latte scottato	introductions
+food	fd1801	name	Semi di euryale	introductions
+food	it1544	name	Formaggio di pecora	introductions
+food	fd0879	name	Pecorino	introductions
+food	fd0315	name	Tortino di pesce asiatico	introductions
+food	fd3867	name	Crocchetta di yautía e banana verde	introductions
+food	fd0399	name	Pannocchia di mais	introductions
+food	it1570	name	Budino all’uovo	introductions
+food	fd0514	name	Granita da bere	introductions
+food	fd0424	name	Pizza al salame piccante	introductions
+food	it1461	name	Toffee	introductions
+food	it0720	name	Peonia arborea	introductions
+food	it0721	name	Peonia erbacea	introductions
+food	it1532	name	Acido lattico	introductions
+food	it0337	name	Caramella gommosa QQ	introductions
+food	it0188	name	Fiore di acmella	introductions
+food	it1119	name	Legno di cedro	introductions
+food	fd0194	name	Pancetta di maiale con foglie di senape conservate	introductions
+food	fd0287	name	Pesce con foglie di senape in salamoia	introductions

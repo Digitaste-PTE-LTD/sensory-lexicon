@@ -1,0 +1,12 @@
+{
+ "xhc": {"cite": "中国社会科学院语言研究所词典编辑室. 现代汉语词典（第7版）. 商务印书馆, 2016.", "url": "", "type": "dictionary", "licence": "copyrighted, cited as reference only"},
+ "gbt10221": {"cite": "GB/T 10221-2021 感官分析 术语. 国家市场监督管理总局, 国家标准化管理委员会, 2021.", "url": "https://openstd.samr.gov.cn/", "type": "standard", "licence": "national standard, cited as reference only"},
+ "iso5492": {"cite": "ISO 5492:2008 Sensory analysis. Vocabulary. International Organization for Standardization.", "url": "https://www.iso.org/standard/38051.html", "type": "standard", "licence": "copyrighted, cited as reference only"},
+ "gbt14487": {"cite": "GB/T 14487-2017 茶叶感官审评术语. 国家质量监督检验检疫总局, 国家标准化管理委员会, 2017.", "url": "https://openstd.samr.gov.cn/", "type": "standard", "licence": "national standard, cited as reference only"},
+ "gbt33405": {"cite": "GB/T 33405-2016 白酒感官品评术语. 国家质量监督检验检疫总局, 国家标准化管理委员会, 2016.", "url": "https://openstd.samr.gov.cn/", "type": "standard", "licence": "national standard, cited as reference only"},
+ "moe": {"cite": "中華民國教育部. 重編國語辭典修訂本.", "url": "https://dict.revised.moe.edu.tw/", "type": "dictionary", "licence": "CC BY-ND 3.0 TW"},
+ "zdic": {"cite": "汉典.", "url": "https://www.zdic.net/", "type": "dictionary", "licence": "cited as reference only"},
+ "cedict": {"cite": "CC-CEDICT. MDBG.", "url": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict", "type": "dictionary", "licence": "CC BY-SA 4.0"},
+ "wiktionary": {"cite": "Wiktionary, the free dictionary.", "url": "https://www.wiktionary.org/", "type": "dictionary", "licence": "CC BY-SA 4.0"},
+ "did": {"cite": "Digitaste. The shape of a sense: 65 sensory axes and 1988 descriptors.", "url": "https://digitasteid.com/", "type": "dataset", "licence": "Digitaste"}
+}

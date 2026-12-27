@@ -1,0 +1,61 @@
+{
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没有甜味”为内容的说法：酒里残糖少，或者面点属于咸口一边。",
+   "en": "The absence of sweetness as a quality in its own right: little sugar left in a wine, or a pie on the savoury side of the divide. Same key and concept as the English proposal."
+  },
+  "words": [
+   "rus:сухой#2",
+   "rus:полусладкий",
+   "rus:брют",
+   "rus:несладкий"
+  ],
+  "why": "Supports the proposal already made for English, French and Hindi. Russian grades wine by it, and with no cover term for savoury it sorts all baking by a negative, несладкий."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. Same key and concept as the Spanish proposal."
+  },
+  "words": [
+   "rus:недосоленный",
+   "rus:пересоленный",
+   "rus:пресный",
+   "rus:по вкусу"
+  ],
+  "why": "Russian builds both faults with prefixes on the verb to salt (недо-, пере-) and has a proverb weighing one against the other; the salty anchors only describe salt that is present."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰镇也不加热，就是室内的温度。",
+   "en": "Neither chilled nor heated. Same key and concept as the Spanish proposal."
+  },
+  "words": [
+   "rus:комнатной температуры"
+  ],
+  "why": "Supports the existing proposal: a fixed phrase in recipes and when ordering water."
+ },
+ "water-taste": {
+  "domain": "taste",
+  "zh": "水的味道",
+  "en": "Taste of water",
+  "desc": {
+   "zh": "水本身好不好喝：淡水与咸水、硬水与软水。",
+   "en": "How water itself tastes: fresh against salt, hard against soft. Same key and concept as the Arabic proposal."
+  },
+  "words": [
+   "rus:пресная вода",
+   "rus:жёсткая вода"
+  ],
+  "why": "Пресный is a complaint about food but plain fact, even a blessing, about water; the salty and calcium anchors cannot show that."
+ }
+}

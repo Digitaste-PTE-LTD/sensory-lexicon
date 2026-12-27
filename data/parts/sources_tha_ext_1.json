@@ -1,0 +1,98 @@
+{
+ "rid": {
+  "cite": "สำนักงานราชบัณฑิตยสภา. พจนานุกรม ฉบับราชบัณฑิตยสถาน พ.ศ. ๒๕๕๔ (Dictionary of the Royal Institute, 2011 edition), online version.",
+  "url": "https://dictionary.orst.go.th/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wongnai_rev": {
+  "cite": "Wongnai. Wongnai reviews: 46,203 Thai restaurant reviews released as an open corpus (train and test splits), searched for each headword, December 2026.",
+  "url": "https://huggingface.co/datasets/Wongnai/wongnai_reviews",
+  "type": "corpus",
+  "licence": "LGPL-3.0; used for attestation only, no review text reproduced"
+ },
+ "miyamoto2012": {
+  "cite": "宮本マラシー (Miyamoto Marasri). タイ語における味の評価表現 (Evaluative words for taste in Thai). 大阪大学世界言語研究センター論集 7, 55-73, 2012.",
+  "url": "https://hdl.handle.net/11094/8282",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "phasukit2000": {
+  "cite": "อัญชลิกา ผาสุขกิจ. การศึกษาคำเรียกรสในภาษาไทยถิ่น (An ethnosemantic study of taste terms in Thai dialects). MA thesis, Department of Linguistics, Chulalongkorn University, 2000.",
+  "url": "https://cuir.car.chula.ac.th/handle/123456789/72160",
+  "type": "thesis",
+  "licence": "cited as reference only"
+ },
+ "rakwongwan2007": {
+  "cite": "กัณฑิมา รักวงษ์วาน. การศึกษาคำเรียกสัมผัสและคำแสดงทัศนคติเกี่ยวกับสัมผัสในภาษาไทยตามแนวอรรถศาสตร์ชาติพันธุ์ (An ethnosemantic study of touch terms in Thai). MA thesis, Department of Linguistics, Chulalongkorn University, 2007.",
+  "url": "https://digital.car.chula.ac.th/chulaetd/24670",
+  "type": "thesis",
+  "licence": "cited as reference only"
+ },
+ "gotoknow_north": {
+  "cite": "GotoKnow. Post 220284: list of Northern Thai words and expressions with standard Thai meanings.",
+  "url": "https://www.gotoknow.org/posts/220284",
+  "type": "glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sanook_north": {
+  "cite": "Sanook Campus. รวมศัพท์ภาษาเหนือ ตัวอย่างประโยคภาษาเหนือ (Northern Thai vocabulary with example sentences).",
+  "url": "https://www.sanook.com/campus/1392241/",
+  "type": "glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nespresso_th": {
+  "cite": "Nespresso Thailand. การคั่วกาแฟคืออะไร ระดับการคั่วกาแฟมีผลต่อรสชาติกาแฟอย่างไร (Roast levels and coffee flavour, Thai edition).",
+  "url": "https://www.nespresso.com/th/th/nespresso-coffee-talk/coffee-roast-levels",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "durian_phtnet": {
+  "cite": "Postharvest Technology Innovation Center, Thailand. Durian postharvest guide (Thai, PDF), 2023 upload.",
+  "url": "https://phtnet.agri.cmu.ac.th/wp-content/uploads/2023/08/durian.pdf",
+  "type": "technical guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mangosteen_chan": {
+  "cite": "Chanthaburi provincial agriculture office, Ministry of Agriculture and Cooperatives. Article on glassy flesh and latex exudation in mangosteen (Thai).",
+  "url": "https://www.opsmoac.go.th/chanthaburi-article_prov-files-441491791796",
+  "type": "technical article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jttam_taste": {
+  "cite": "Journal of Thai Traditional and Alternative Medicine. Article on the principal drug tastes (ยารสประธาน: ร้อน เย็น สุขุม) of Thai remedies.",
+  "url": "https://he01.tci-thaijo.org/index.php/JTTAM/article/download/241895/164539",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "rama_food": {
+  "cite": "Nutrition unit, Faculty of Medicine Ramathibodi Hospital, Mahidol University. Food booklet with a section on hot- and cool-taste foods (Thai, PDF).",
+  "url": "https://www.rama.mahidol.ac.th/nutrition/sites/default/files/public/doc/book.pdf",
+  "type": "booklet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bkkbiz_cool": {
+  "cite": "Bangkok Biz News (กรุงเทพธุรกิจ). Health article on cooling foods (อาหารฤทธิ์เย็น) and the fire element.",
+  "url": "https://www.bangkokbiznews.com/health/well-being/1063310",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dailynews_nonenal": {
+  "cite": "Daily News (เดลินิวส์). Article on the smell of ageing skin (กลิ่นคนแก่) and nonenal.",
+  "url": "https://www.dailynews.co.th/news/5836687/",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "line_lamut": {
+  "cite": "LINE Today. Thai article on sapodilla (ละมุด) quoting the joke about sapodilla smell and drinkers.",
+  "url": "https://today.line.me/th/v2/article/8nRxrqk",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_tha": {
+  "cite": "Compiler’s judgement from general current Thai usage (menus, recipes, everyday speech), December 2026. Used where a sense or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "ax51": {
+  "status": "word",
+  "words": [
+   "hin:पिपरमिंट"
+  ],
+  "note": "Only the mint corner has a settled word; other herbs are still named by pattern (X kī k͟huśbū)."
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "hin:पिपरमिंट"
+  ],
+  "note": "Old loan for peppermint, its crystals and sweets, and their cool taste. Fresh mint stays with the pattern pudīne kī k͟huśbū."
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "hin:लहसुनी"
+  ],
+  "note": "Garlicky, a fixed dish and menu word. Onion has no counterpart: pyāz kī bū."
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "hin:दूधिया",
+   "hin:चीज़ी"
+  ],
+  "note": "dūdhiyā for milky, cīzī for Western cheese; ghee and curd are still named by pattern."
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "hin:चीज़ी"
+  ],
+  "note": "Recent loan for melted Western cheese; paneer keeps the pattern panīr kī gandh."
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "hin:अचारी"
+  ],
+  "note": "Pickle-spiced, a settled dish word; vinegar itself is still sirke kī gandh."
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "hin:खरायँध"
+  ],
+  "note": "Dictionary word for the reek of urine; sweat, feet and breath go by pattern (pasīne kī badbū)."
+ }
+}

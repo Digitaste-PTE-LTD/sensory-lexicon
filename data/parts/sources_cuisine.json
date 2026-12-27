@@ -1,0 +1,11 @@
+{
+ "ccpsd": {"cite": "《川菜烹饪事典》. 重庆出版社, 1985（初版归纳 23 种味型，修订版增列茄汁味，合为 24 种）. 未直接查阅原书，味型名单及版本情况据 fm24 转述，各味型用料据 ifeng24 核对。", "url": "", "type": "reference book", "licence": "copyrighted, cited as reference only"},
+ "fm24": {"cite": "陈怡然. 川菜馆首开“24味型”宴，“成都名宴”创建与推介走进“许家艺创菜”. 封面新闻，人民号转载, 2020-09-22.", "url": "https://www.peopleapp.com/rmharticle/30019510031", "type": "news article", "licence": "copyrighted, cited as reference only"},
+ "ifeng24": {"cite": "一文详解川菜24味型，典型菜肴传承（含详细代表菜）. 凤凰网.", "url": "https://i.ifeng.com/c/863J1nkiX6V", "type": "web article", "licence": "copyrighted, cited as reference only"},
+ "tspfa": {"cite": "T/SPFA（征求意见稿）川菜复合味型 麻辣味型. 四川省调味品协会, 2025.", "url": "https://www.ttbz.org.cn/upload/file/20250909/6389303178640869393074747.doc", "type": "group standard (draft)", "licence": "cited as reference only"},
+ "byt_qian": {"cite": "刘智强. 酸辣苦怪：黔味很“前卫”. 半月谈，凤凰网转载, 2026-09-14.", "url": "https://news.ifeng.com/c/8wPm5BZvutE", "type": "news article", "licence": "copyrighted, cited as reference only"},
+ "hx_gui": {"cite": "卫奕奕. 一条臭鳜鱼，为什么能成为徽菜代表？. 三个料理人，虎嗅转载, 2022-06-14.", "url": "https://www.huxiu.com/article/580024.html", "type": "web article", "licence": "copyrighted, cited as reference only"},
+ "gz_yue": {"cite": "Guangzhou cuisine. Guangzhou International, The People's Government of Guangzhou Municipality.", "url": "https://www.gz.gov.cn/guangzhouinternational/visitors/whattodine/guangzhoucuisine", "type": "government web page", "licence": "copyrighted, cited as reference only"},
+ "lsbw": {"cite": "《吕氏春秋·本味》. 战国末年（约公元前 239 年）.", "url": "", "type": "classical text", "licence": "public domain"},
+ "compiler": {"cite": "Compiler's synthesis (cuisine agent): written from common usage in Chinese menus, cookbooks and food writing; no single published source consulted. Cards that rest on this key alone are marked conf medium.", "url": "", "type": "editorial", "licence": "this dataset"}
+}

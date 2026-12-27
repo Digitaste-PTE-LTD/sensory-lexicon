@@ -1,0 +1,1265 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "ind:berlemak",
+   "ind:berminyak",
+   "ind:lemak"
+  ],
+  "note": "fat in the flesh, oil on the surface, and the liked richness of coconut milk (part A)"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "named by the material: rasa mentega, minyak kelapa, santan"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "ind:tengik",
+   "ind:pedar"
+  ],
+  "note": "oxidised fat only; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "ind:creamy"
+  ],
+  "note": "English loan; older praise for coconut milk is gurih or kental"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "ind:berminyak",
+   "ind:enek"
+  ],
+  "note": "oily film, and the surfeit it causes (part A)"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "ind:sepat",
+   "ind:kelat"
+  ],
+  "note": "both in part A; Indonesian treats astringency as a taste"
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "ind:kelat",
+   "ind:sepat"
+  ],
+  "note": "typical examples are unripe snake fruit, banana and betel nut"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "ind:sepat"
+  ],
+  "note": "one word for all grades; no vocabulary for kinds of tannin"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "ind:kering",
+   "ind:garing",
+   "ind:seret"
+  ],
+  "note": "the food, its dry crispness, and the throat"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "ind:kering",
+   "ind:seret"
+  ],
+  "note": "seret is the usual complaint about dry yolk, bread or sweet potato"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "ind:juicy",
+   "ind:berair"
+  ],
+  "note": "the loan has taken over for meat"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "ind:berair",
+   "ind:juicy"
+  ],
+  "note": "fruit is berair or segar, meat is juicy"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "ind:berlendir",
+   "ind:licin"
+  ],
+  "note": "slime against mere slickness; kesat names its removal"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "ind:berlendir",
+   "ind:licin"
+  ],
+  "note": "okra and Malabar spinach; sugar palm fruit for licin"
+ },
+ "ax24": {
+  "status": "none",
+  "words": [],
+  "note": "berlilin only says that fruit has been waxed; no word for a waxy bite"
+ },
+ "ax24.s0": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax25": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: masih terasa tepungnya, seperti kapur"
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: terasa tepung, seperti kapur"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "ind:keras",
+   "ind:lunak",
+   "ind:lembek",
+   "ind:empuk"
+  ],
+  "note": "a graded set with a separate word for soft gone wrong"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "ind:keras",
+   "ind:lunak",
+   "ind:lembek",
+   "ind:lembut",
+   "ind:tulang lunak"
+  ],
+  "note": "tulang lunak is a menu term for bones cooked edible"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "ind:renyah",
+   "ind:garing",
+   "ind:krispi",
+   "ind:mersik",
+   "ind:krenyes"
+  ],
+  "note": "moist or dry crisp, dry crisp, battered, bone-dry"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "ind:renyah",
+   "ind:garing",
+   "ind:kres"
+  ],
+  "note": "raw cucumber can be renyah and kres but not garing"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "ind:ngeprul",
+   "ind:berlapis"
+  ],
+  "note": "crumbly shortness and layering are separate words; no one word for flaky pastry"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "ind:ngeprul",
+   "ind:berlapis"
+  ],
+  "note": "pineapple tarts; lapis legit and puff pastry"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "ind:kenyal",
+   "ind:membal"
+  ],
+  "note": "kenyal also covers chewy"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "ind:kenyal"
+  ],
+  "note": "meatballs, tapioca balls, jelly"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "ind:kenyal",
+   "ind:liat",
+   "ind:alot",
+   "ind:ulet",
+   "ind:chewy"
+  ],
+  "note": "liked, disliked, everyday complaint, dough strength, baking loan"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "ind:kenyal",
+   "ind:alot",
+   "ind:chewy"
+  ],
+  "note": "squid and old meat are alot or liat"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "ind:lengket"
+  ],
+  "note": "kalis names dough that no longer sticks"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "ind:lengket",
+   "ind:pulen",
+   "ind:legit"
+  ],
+  "note": "pulen is the mild cling prized in plain rice; legit is in part A"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "ind:kental",
+   "ind:encer",
+   "ind:pekat"
+  ],
+  "note": "pekat and medok are in part A"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "ind:kental",
+   "ind:encer"
+  ],
+  "note": "first-press and second-press coconut milk are the standard pair"
+ },
+ "ax33": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: seperti jeli, seperti agar-agar; otherwise kenyal"
+ },
+ "ax33.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "named by the food: agar-agar, jeli, cincau, kolang-kaling"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "ind:berserat",
+   "ind:sepah"
+  ],
+  "note": "sepah is the fibre itself once chewed out"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "ind:berserat"
+  ],
+  "note": "mango, pineapple, woody stalks"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "ind:berpasir",
+   "ind:masir",
+   "ind:kasar"
+  ],
+  "note": "the same sand image splits into a fault and a merit"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "ind:masir",
+   "ind:berpasir"
+  ],
+  "note": "snake fruit and salted egg yolk against gritty biscuits"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "ind:mempur",
+   "ind:masir"
+  ],
+  "note": "mempur is Javanese and used of cassava"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "ind:mempur",
+   "ind:merekah"
+  ],
+  "note": "merekah is the splitting that announces a mealy tuber or bean"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "ind:mengembang",
+   "ind:fluffy",
+   "ind:bersarang",
+   "ind:kopong"
+  ],
+  "note": "bersarang names the upright tunnels of bika ambon and cucur"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "ind:mengembang",
+   "ind:fluffy",
+   "ind:bersarang"
+  ],
+  "note": "risen cakes; bantat when they fail"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "ind:halus",
+   "ind:lembut"
+  ],
+  "note": "fine without grain, and fine plus soft"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "ind:lembut",
+   "ind:halus"
+  ],
+  "note": "porridge, pudding, spice paste"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "ind:lumer",
+   "ind:meleleh"
+  ],
+  "note": "state and process"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "ind:lumer di mulut",
+   "ind:lumer"
+  ],
+  "note": "fixed phrase"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "ind:larut"
+  ],
+  "note": "general verb for dissolving, not a tasting term"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "ind:larut"
+  ],
+  "note": "sugar, instant powder; candy floss is said to be lumer"
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "ind:pecah di mulut"
+  ],
+  "note": "phrase; no one-word equivalent of burst-in-the-mouth"
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "ind:pecah di mulut",
+   "ind:lumer"
+  ],
+  "note": "klepon and popping boba; molten cheese is lumer"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "ind:mulur"
+  ],
+  "note": "stretch in cheese; ulet for dough"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "ind:mulur"
+  ],
+  "note": "mozzarella is the usual example"
+ },
+ "ax43": {
+  "status": "unsure",
+  "words": [],
+  "note": "no settled word found for a film left in the mouth; speakers say it sticks (menempel) to tongue or palate"
+ },
+ "ax43.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "described with berminyak or lengket plus the place"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "Mandarin shuang has no counterpart; renyah and segar divide the ground"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "ind:empuk",
+   "ind:alot",
+   "ind:setengah matang",
+   "ind:mengkal",
+   "ind:lodoh"
+  ],
+  "note": "tender to tough, half-cooked, half-ripe, overcooked"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "ind:padat",
+   "ind:gembur",
+   "ind:pera",
+   "ind:berderai",
+   "ind:kersai",
+   "ind:bantat",
+   "ind:kompak",
+   "ind:fudgy",
+   "ind:menggumpal"
+  ],
+  "note": "rice has its own set for loose grains"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "ind:lembap",
+   "ind:moist",
+   "ind:nyemek"
+  ],
+  "note": "nyemek is for noodles cooked down until just saucy"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "ind:melempem"
+  ],
+  "note": "dedicated word; layu is the fresh-vegetable counterpart"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "ind:sepah",
+   "ind:ampas"
+  ],
+  "note": "nouns for the residue; no adjective for leaving none"
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "ind:seret"
+  ],
+  "note": "names the difficulty only; no settled word for going down easily"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "ind:renyah di luar lembut di dalam"
+  ],
+  "note": "set phrase with changeable slots"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "ind:kriuk",
+   "ind:krenyes",
+   "ind:kres"
+  ],
+  "note": "sound words used as texture words, often doubled"
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "ind:sengir"
+  ],
+  "note": "part A; smell and taste of citrus peel. The fruits are named by source: aroma jeruk"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma jeruk"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma lemon"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma jeruk nipis, daun jeruk; lime leaf is a kitchen basic yet has no adjective"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma jeruk bali"
+ },
+ "ax44.s4": {
+  "status": "word",
+  "words": [
+   "ind:sengir"
+  ],
+  "note": "part A; peel oil"
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma stroberi; coffee talk uses the broad loan fruity"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma stroberi"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma bluberi, mostly in product flavours"
+ },
+ "ax45.s2": {
+  "status": "none",
+  "words": [],
+  "note": "fruits mostly not local; no expression found"
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma anggur"
+ },
+ "ax45.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma or bau plus fruit; durian is described as menyengat"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma nangka, nanas, mangga, bau durian"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma santan, wangi kelapa sangrai; its richness is lemak or gurih (part A)"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma pisang"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma melon"
+ },
+ "ax46.s4": {
+  "status": "none",
+  "words": [],
+  "note": "product names only"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma apel, persik; fruits mostly imported"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma persik"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma apel"
+ },
+ "ax47.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kismis, kurma"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kismis"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kurma"
+ },
+ "ax48.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma asam jawa, asam kandis"
+ },
+ "ax48.s3": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "ind:harum",
+   "ind:wangi",
+   "ind:floral"
+  ],
+  "note": "harum leans to flowers; floral is a coffee and perfume loan"
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "ind:wangi melati",
+   "ind:teh wangi"
+  ],
+  "note": "jasmine is the default flower, and a ghost sign in folklore; others by pattern: kenanga, sedap malam, cempaka"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: wangi mawar"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: wangi lavender"
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: wangi plus flower"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: wangi plus flower"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "ind:minyak wangi"
+  ],
+  "note": "other products by pattern: wangi sabun, bau bedak"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names used by specialists only"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "ind:langu"
+  ],
+  "note": "covers raw plant smell; cut grass by pattern: bau rumput"
+ },
+ "ax50.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau rumput, bau jerami"
+ },
+ "ax50.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma daun; langu when unwelcome"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "ind:langu"
+  ],
+  "note": "raw, green and beany in one word"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names used by specialists only"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau plus plant"
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma plus herb"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kemangi for lemon basil; Mediterranean herbs by loan name"
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma mint; the cooling is semriwing (part A)"
+ },
+ "ax51.s2": {
+  "status": "word",
+  "words": [
+   "ind:pandan wangi"
+  ],
+  "note": "others by pattern: serai, daun jeruk, daun salam, kecombrang"
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau jamu, bau minyak kayu putih, a very familiar household smell"
+ },
+ "ax51.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "ind:langu"
+  ],
+  "note": "raw vegetable smell only; cooked vegetables by pattern"
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "ind:langu"
+  ],
+  "note": "undercooked garlic and shallot; fried shallot is just wangi or harum"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau kol, bau lobak"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau singkong; langu for raw cassava"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau petai, bau jengkol; the after-smell is pengar"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau plus leaf; langu for cassava leaf"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau rebung"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "ind:apak",
+   "ind:bau tanah",
+   "ind:earthy",
+   "ind:petrikor"
+  ],
+  "note": "damp and earth are kept apart"
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma jamur"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "ind:bau tanah",
+   "ind:petrikor",
+   "ind:earthy"
+  ],
+  "note": "plain, literary and coffee-trade words"
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "ind:earthy"
+  ],
+  "note": "Sumatran coffee; roots by pattern"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "ind:apak",
+   "ind:berjamur",
+   "ind:pengap"
+  ],
+  "note": "smell, visible mould, stale air"
+ },
+ "ax53.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax54": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: wangi kayu, cendana, gaharu"
+ },
+ "ax54.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: wangi pinus, kapur barus"
+ },
+ "ax54.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau kayu; cendana and gaharu are valued scents named by the wood"
+ },
+ "ax54.s2": {
+  "status": "none",
+  "words": [],
+  "note": "perfumers name the material"
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau kulit"
+ },
+ "ax54.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma rempah; kaya rempah (part A) praises spicing in general"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kayu manis, cengkih, pala"
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma adas, pekak"
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma vanili"
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "ind:kaya rempah"
+  ],
+  "note": "part A; spice blends in general, no blend named"
+ },
+ "ax55.s4": {
+  "status": "none",
+  "words": [],
+  "note": "product names only"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "ind:menusuk hidung",
+   "ind:sengak",
+   "ind:pengar",
+   "ind:menyengat"
+  ],
+  "note": "words for the sting; the spices go by source"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau cabai; the choking fumes of frying chilli are nyegrak (part A)"
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma merica, lada"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma jahe, kencur, lengkuas; bau kencur is mainly an idiom"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma jintan, ketumbar"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "ind:menusuk hidung",
+   "ind:sengak",
+   "ind:pengar",
+   "ind:menyengat",
+   "ind:nyegrak"
+  ],
+  "note": "nyegrak and menyengat are in part A"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "ind:nutty"
+  ],
+  "note": "coffee loan; kacang covers peanut, bean and nut"
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kacang almon, mete, kemiri"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kacang sangrai; raw soya is langu"
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma wijen"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "ind:tengik"
+  ],
+  "note": "rancid nuts; raw nuts are langu"
+ },
+ "ax58": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma sangrai, panggang, bakar, named by the cooking act"
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma roti"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "ind:pandan wangi",
+   "ind:wangi"
+  ],
+  "note": "pandan wangi names a fragrant rice; scorched rice is sangit"
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kopi, cokelat"
+ },
+ "ax58.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma gorengan, bakaran"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma kue"
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma karamel"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma karamel"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma gula merah, gula aren"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma madu"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma permen"
+ },
+ "ax59.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names used by specialists only"
+ },
+ "ax60": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma susu"
+ },
+ "ax60.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma susu, mentega"
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma keju"
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma yoghurt; spoiled milk is basi"
+ },
+ "ax60.s3": {
+  "status": "none",
+  "words": [],
+  "note": "product names only"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "raw soya milk is langu; otherwise by source"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "ind:semangit",
+   "ind:bosok",
+   "ind:busuk",
+   "ind:basi"
+  ],
+  "note": "wanted over-fermentation has its own words"
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma anggur"
+ },
+ "ax61.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau tapai, bau tuak"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau alkohol"
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau ragi"
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau cuka; sour smells borrow the taste words asam and kecut"
+ },
+ "ax61.s5": {
+  "status": "word",
+  "words": [
+   "ind:semangit",
+   "ind:bosok"
+  ],
+  "note": "overripe tempeh; shrimp paste, oncom and tauco by source"
+ },
+ "ax61.s6": {
+  "status": "word",
+  "words": [
+   "ind:teh wangi"
+  ],
+  "note": "jasmine-scented tea only; plain tea by source"
+ },
+ "ax61.s7": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau telur busuk, bau tiner; ammonia is pengar or menyengat"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "ind:basi",
+   "ind:busuk",
+   "ind:bacin",
+   "ind:bosok"
+  ],
+  "note": "cooked food, rot, rotten fish; basi is in part A"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "ind:perengus",
+   "ind:anyir",
+   "ind:amis"
+  ],
+  "note": "no word for good meat smell beyond wangi, gurih or by source"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "ind:perengus"
+  ],
+  "note": "goat and sheep; beef by source"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "ind:amis"
+  ],
+  "note": "raw egg and poultry"
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "ind:anyir"
+  ],
+  "note": "blood and liver"
+ },
+ "ax62.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: aroma sate, wangi daging bakar"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "ind:perengus"
+  ],
+  "note": "other animals by pattern: bau kandang"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "ind:bau badan",
+   "ind:bau ketek",
+   "ind:burket",
+   "ind:bau mulut",
+   "ind:bau matahari",
+   "ind:pesing"
+  ],
+  "note": "unusually full set"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "ind:sangit",
+   "ind:gosong",
+   "ind:hangus",
+   "ind:smoky"
+  ],
+  "note": "scorch, char, formal char, and praise by loan"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "ind:sangit",
+   "ind:gosong",
+   "ind:hangus"
+  ],
+  "note": "smoke as such is bau asap"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "ind:smoky"
+  ],
+  "note": "loan for praise; native bau asap is unflattering"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau rokok, bau tembakau"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "ind:bau kemenyan"
+  ],
+  "note": "tied to ritual and spirits"
+ },
+ "ax63.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau karet terbakar, bau asap knalpot"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "ind:amis",
+   "ind:anyir"
+  ],
+  "note": "fish; the sea itself by source"
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau laut"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "ind:amis",
+   "ind:anyir",
+   "ind:bacin"
+  ],
+  "note": "raw, sharper, rotten"
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "ind:amis"
+  ],
+  "note": "same word as for fish; shrimp paste by source: bau terasi"
+ },
+ "ax64.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau besi, bau karat, bau belerang"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern: bau bensin, minyak tanah, cat; bau asing is the quality-control term for taint"
+ }
+}

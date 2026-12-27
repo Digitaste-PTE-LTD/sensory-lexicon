@@ -1,0 +1,122 @@
+{
+ "dle": {
+  "cite": "Real Academia Española y Asociación de Academias de la Lengua Española. Diccionario de la lengua española, 23.ª ed., versión en línea.",
+  "url": "https://dle.rae.es/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ncsiso5492": {
+  "cite": "NC ISO 5492:2012. Análisis sensorial. Vocabulario (Spanish-language national adoption of ISO 5492:2008). Oficina Nacional de Normalización, Cuba, 2012.",
+  "url": "https://ftp.isdi.co.cu/Biblioteca/BIBLIOTECA%20UNIVERSITARIA%20DEL%20ISDI/COLECCION%20DIGITAL%20DE%20NORMAS%20CUBANAS/2012/NC%20ISO%205492%20a2012%2028p%20wmi.pdf",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "coi15": {
+  "cite": "Consejo Oleícola Internacional. COI/T.20/Doc. n.º 15/Rev. 11. Análisis sensorial del aceite de oliva: método de valoración organoléptica del aceite de oliva virgen, 2024.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2024/10/COI-T20-Doc.-15-REV-11-2024-ES.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "vinetur": {
+  "cite": "Vinetur. De la A a la Z: términos para hablar del sabor del vino, 2019.",
+  "url": "https://www.vinetur.com/2019070850491/de-la-a-a-la-z-terminos-para-hablar-del-sabor-del-vino.html",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nom070": {
+  "cite": "NOM-070-SCFI-2016, Bebidas alcohólicas. Mezcal. Especificaciones. Diario Oficial de la Federación, México, 2017.",
+  "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5472787",
+  "type": "standard",
+  "licence": "official publication"
+ },
+ "cenicafe": {
+  "cite": "Puerta Quintero, G. I. Los catadores de café. Avances Técnicos Cenicafé 381. Centro Nacional de Investigaciones de Café, Colombia, 2009.",
+  "url": "https://cenicafe.org/es/publications/avt0381.pdf",
+  "type": "technical bulletin",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "unamg": {
+  "cite": "UNAM Global. El chile en México: identidad, gastronomía y lenguaje.",
+  "url": "https://unamglobal.unam.mx/global_revista/chile-mexico-identidad-gastronomia-lenguaje/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "matador": {
+  "cite": "Matador Network en español. 7 expresiones para saber si tu comida mexicana pica o no pica.",
+  "url": "https://matadornetwork.com/es/7-expresiones-para-saber-si-tu-comida-mexicana-pica-o-no-pica/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "spanishdict": {
+  "cite": "SpanishDict (Curiosity Media). Entries enchiloso, hostigoso.",
+  "url": "https://www.spanishdict.com/translate/enchiloso",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gobcan": {
+  "cite": "Gobierno de Canarias, Consejería de Educación (Medusa wiki). Mojo rojo.",
+  "url": "https://www3.gobiernodecanarias.org/medusa/wiki/index.php?title=Mojo_rojo",
+  "type": "educational web page",
+  "licence": "see site for terms"
+ },
+ "dap": {
+  "cite": "Directo al Paladar. Cómo hacer salsa brava, para acompañar patatas y mucho más.",
+  "url": "https://www.directoalpaladar.com/curso-de-cocina/como-hacer-salsa-brava-para-acompanar-patatas-mucho-19-recetas-que-le-van-cine",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "excelsior": {
+  "cite": "Excélsior. ¿La piña te deja la lengua ardiendo? Descubre por qué pasa y cómo evitarlo.",
+  "url": "https://www.excelsior.com.mx/estilo-de-vida/por-que-pina-escalda-lengua-y-como-evitarlo",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infoviajera": {
+  "cite": "Infoviajera. «Agua del tiempo» le dicen en España (article and readers' comments).",
+  "url": "https://www.infoviajera.com/?p=134643",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "caribsp": {
+  "cite": "Caribbean Spanish 101. Vestida de novia.",
+  "url": "https://caribbeanspanish101.com/topic/vestida-de-novia/",
+  "type": "web glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cuyo": {
+  "cite": "Diario de Cuyo. Cómo evitar que se lave el mate, 2025.",
+  "url": "https://www.diariodecuyo.com.ar/tendencia/como-evitar-que-se-lave-el-mate-1715401.html",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "inpi_yuc": {
+  "cite": "Gobierno de México. Platillo sabio: cocina yucateca.",
+  "url": "https://www.gob.mx/cms/uploads/attachment/file/677756/PLATILLO_SABIO_COCINA_YUCATECA.pdf",
+  "type": "government publication",
+  "licence": "see site for terms"
+ },
+ "moles_oax": {
+  "cite": "Matador Network en español. Deliciosos secretos de los moles de Oaxaca.",
+  "url": "https://matadornetwork.com/es/deliciosos-secretos-moles-de-oaxaca/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "subturismo": {
+  "cite": "Subsecretaría de Turismo, Chile. Catálogo de preparaciones de la gastronomía chilena.",
+  "url": "https://www.subturismo.gob.cl/wp-content/uploads/2024/05/catalogo-de-preparaciones-de-la-gastronomia-chilena.pdf",
+  "type": "government publication",
+  "licence": "see site for terms"
+ },
+ "usage_spa": {
+  "cite": "Compiler's judgement from general current Spanish usage (menus, food media, everyday speech), December 2026. Used where a word or regional nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "compiler_spa": {
+  "cite": "Compiler's synthesis (Spanish cuisines): written from general knowledge of Spanish-language food culture; no single published source consulted. Cards that rest on this key alone are marked conf medium.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

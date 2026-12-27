@@ -1,0 +1,115 @@
+ax44.s0	柑橘 / 甜橙	Citrus fruit / Sweet Orange
+ax44.s1	柑橘 / 柠檬	Citrus fruit / Lemon
+ax44.s2	柑橘 / 青柠	Citrus fruit / Lime
+ax44.s3	柑橘 / 柚	Citrus fruit / Grapefruit & Pomelo
+ax44.s4	柑橘 / 柑橘周边	Citrus fruit / Citrus-adjacent
+ax45.s0	浆果 / 红浆果	Berries / Red Berries
+ax45.s1	浆果 / 黑浆果	Berries / Black Berries
+ax45.s2	浆果 / 野莓与其他	Berries / Wild & Other Berries
+ax45.s3	浆果 / 葡萄	Berries / Grape
+ax45.s4	浆果 / 浆果加工	Berries / Berry Processed
+ax46.s0	热带水果 / 热带果	Tropical fruit / Tropical Fruit
+ax46.s1	热带水果 / 椰子	Tropical fruit / Coconut
+ax46.s2	热带水果 / 香蕉	Tropical fruit / Banana
+ax46.s3	热带水果 / 瓜类	Tropical fruit / Melon
+ax46.s4	热带水果 / 热带加工与化合物	Tropical fruit / Tropical Processed & Compounds
+ax47.s0	核果与仁果 / 核果	Stone and pome fruit / Stone Fruit
+ax47.s1	核果与仁果 / 仁果	Stone and pome fruit / Pome Fruit
+ax47.s2	核果与仁果 / 核果加工	Stone and pome fruit / Stone Fruit Processed
+ax48.s0	果干 / 葡萄干与果干	Dried fruit / Raisins & Dried Fruit
+ax48.s1	果干 / 枣类	Dried fruit / Dates & Jujube
+ax48.s2	果干 / 梅与酸果干	Dried fruit / Dried Sour Fruit
+ax48.s3	果干 / 干果烘焙与酒	Dried fruit / Dried Fruit In Baking & Wine
+ax49.s0	花 / 白花	Flowers / White Florals
+ax49.s1	花 / 玫瑰与粉色花	Flowers / Rose & Pink Florals
+ax49.s2	花 / 紫色与蓝色花	Flowers / Purple & Blue Florals
+ax49.s3	花 / 黄色与蜜香花	Flowers / Yellow & Honeyed Florals
+ax49.s4	花 / 香料感花	Flowers / Spicy Florals
+ax49.s5	花 / 花香产品	Flowers / Floral Products
+ax50.s1	青草与绿叶 / 绿叶	Grass and green leaves / Green Leaves
+ax50.s2	青草与绿叶 / 青涩瓜果	Grass and green leaves / Green & Unripe
+ax50.s4	青草与绿叶 / 其他青绿	Grass and green leaves / Other Green
+ax51.s0	香草与药草 / 地中海香草	Herbs / Mediterranean Herbs
+ax51.s1	香草与药草 / 薄荷类	Herbs / Mints
+ax51.s2	香草与药草 / 亚洲香草	Herbs / Asian Herbs
+ax51.s3	香草与药草 / 药草与茶饮	Herbs / Medicinal Herbs & Tisanes
+ax51.s4	香草与药草 / 草本加工	Herbs / Herbal Products
+ax52.s0	蔬菜 / 葱蒜类	Vegetables / Alliums
+ax52.s1	蔬菜 / 十字花科	Vegetables / Brassicas
+ax52.s2	蔬菜 / 根茎	Vegetables / Roots & Tubers
+ax52.s3	蔬菜 / 茄果与瓜豆	Vegetables / Fruiting Vegetables & Legumes
+ax52.s4	蔬菜 / 叶菜	Vegetables / Leafy Greens
+ax52.s5	蔬菜 / 其他蔬菜	Vegetables / Other Vegetables
+ax53.s0	菌菇与泥土 / 菌菇	Mushrooms and earth / Mushrooms
+ax53.s2	菌菇与泥土 / 泥土根茎	Mushrooms and earth / Earthy Roots
+ax55.s0	甜香料 / 肉桂与丁香	Sweet spices / Cinnamon & Clove
+ax55.s1	甜香料 / 茴香类	Sweet spices / Anise Family
+ax55.s2	甜香料 / 香草类	Sweet spices / Vanilla
+ax55.s3	甜香料 / 香料组合	Sweet spices / Spice Blends
+ax55.s4	甜香料 / 甜香料加工	Sweet spices / Sweet Spice Products
+ax56.s0	辛香料 / 辣椒	Hot spices / Chili
+ax56.s1	辛香料 / 胡椒	Hot spices / Pepper
+ax56.s2	辛香料 / 姜与根茎	Hot spices / Ginger & Rhizomes
+ax56.s3	辛香料 / 种子香料	Hot spices / Seed Spices
+ax56.s4	辛香料 / 刺激性	Hot spices / Sharp & Pungent
+ax57.s0	坚果与籽 / 树坚果	Nuts and seeds / Tree Nuts
+ax57.s1	坚果与籽 / 花生与豆类	Nuts and seeds / Peanuts & Legumes
+ax57.s2	坚果与籽 / 籽与油	Nuts and seeds / Seeds & Oils
+ax57.s3	坚果与籽 / 坚果状态	Nuts and seeds / Nut States
+ax58.s0	谷物与烘焙 / 面包与谷物	Grains and baking / Bread & Grains
+ax58.s1	谷物与烘焙 / 米与麦	Grains and baking / Rice & Cereals
+ax58.s2	谷物与烘焙 / 咖啡与可可	Grains and baking / Coffee & Cocoa
+ax58.s3	谷物与烘焙 / 油炸与烘烤	Grains and baking / Fried & Roasted
+ax58.s4	谷物与烘焙 / 糕点	Grains and baking / Pastry
+ax59.s0	糖与焦糖 / 焦糖	Sugar and caramel / Caramel
+ax59.s1	糖与焦糖 / 糖与糖浆	Sugar and caramel / Sugar & Syrup
+ax59.s2	糖与焦糖 / 蜂蜜	Sugar and caramel / Honey
+ax59.s3	糖与焦糖 / 糖果	Sugar and caramel / Candy
+ax59.s4	糖与焦糖 / 焦糖化食物	Sugar and caramel / Caramelized Foods
+ax60.s0	奶与奶制品 / 奶与奶油	Milk and dairy / Milk & Cream
+ax60.s1	奶与奶制品 / 奶酪	Milk and dairy / Cheese
+ax60.s2	奶与奶制品 / 酸奶与发酵乳	Milk and dairy / Yogurt & Cultured
+ax60.s3	奶与奶制品 / 奶制甜品与饮品	Milk and dairy / Dairy Desserts & Drinks
+ax60.s4	奶与奶制品 / 植物奶	Milk and dairy / Plant Milks
+ax61.s0	发酵食品与酒 / 葡萄酒与果酒	Fermented foods and alcohol / Wine & Fruit Ferments
+ax61.s1	发酵食品与酒 / 米酒与白酒	Fermented foods and alcohol / Rice Wine & Baijiu
+ax61.s2	发酵食品与酒 / 烈酒	Fermented foods and alcohol / Spirits
+ax61.s3	发酵食品与酒 / 啤酒与酵母	Fermented foods and alcohol / Beer & Yeast
+ax61.s4	发酵食品与酒 / 醋与腌渍	Fermented foods and alcohol / Vinegar & Pickles
+ax61.s5	发酵食品与酒 / 豆与酱	Fermented foods and alcohol / Soy & Bean Ferments
+ax61.s6	发酵食品与酒 / 茶	Fermented foods and alcohol / Tea
+ax61.s8	发酵食品与酒 / 腐败	Fermented foods and alcohol / Spoiled
+ax62.s0	肉、蛋与动物 / 红肉	Meat, eggs and animals / Red Meat
+ax62.s1	肉、蛋与动物 / 禽与蛋	Meat, eggs and animals / Poultry & Eggs
+ax62.s2	肉、蛋与动物 / 内脏与骨	Meat, eggs and animals / Offal & Bone
+ax62.s3	肉、蛋与动物 / 烹饪肉类	Meat, eggs and animals / Cooked Meat
+ax63.s1	烟与熏制 / 烟熏食物	Smoke and smoked foods / Smoked Foods
+ax64.s0	海味与矿物 / 海洋	Sea and minerals / Sea
+ax64.s1	海味与矿物 / 鱼	Sea and minerals / Fish
+ax64.s2	海味与矿物 / 甲壳与贝	Sea and minerals / Shellfish
+ax64.s3	海味与矿物 / 矿物	Sea and minerals / Mineral
+ax95.s0	主食 / 米饭类	Staples / Rice dishes
+ax95.s1	主食 / 面条与意面	Staples / Noodles and pasta
+ax95.s2	主食 / 饺子与包子	Staples / Dumplings and buns
+ax95.s3	主食 / 饼与三明治	Staples / Breads, wraps and sandwiches
+ax95.s4	主食 / 粥与糊	Staples / Porridges
+ax96.s0	汤、炖菜与火锅 / 汤	Soups and stews / Soups
+ax96.s1	汤、炖菜与火锅 / 炖菜与煲	Soups and stews / Stews and braises
+ax96.s2	汤、炖菜与火锅 / 火锅与锅物	Soups and stews / Hotpot
+ax96.s3	汤、炖菜与火锅 / 咖喱	Soups and stews / Curries
+ax97.s0	菜肴 / 肉菜	Dishes / Meat dishes
+ax97.s1	菜肴 / 鱼与海鲜菜	Dishes / Fish and seafood dishes
+ax97.s2	菜肴 / 蛋与豆腐	Dishes / Egg and tofu dishes
+ax97.s3	菜肴 / 蔬菜菜与沙拉	Dishes / Vegetable dishes and salads
+ax98.s0	小吃与快餐 / 街头小吃	Snacks and fast food / Street food
+ax98.s1	小吃与快餐 / 快餐	Snacks and fast food / Fast food
+ax98.s2	小吃与快餐 / 零食	Snacks and fast food / Packaged snacks
+ax99.s0	甜点与糖果 / 蛋糕与点心	Desserts and sweets / Cakes and pastries
+ax99.s1	甜点与糖果 / 布丁与冰品	Desserts and sweets / Puddings and frozen desserts
+ax99.s2	甜点与糖果 / 糖果与巧克力	Desserts and sweets / Sweets and chocolate
+ax100.s0	饮料 / 水与软饮	Drinks / Water and soft drinks
+ax100.s1	饮料 / 茶饮	Drinks / Tea drinks
+ax100.s2	饮料 / 咖啡饮品	Drinks / Coffee drinks
+ax100.s3	饮料 / 酒	Drinks / Alcoholic drinks
+ax101.s0	酱料与调味 / 酱与汁	Sauces and seasonings / Sauces
+ax101.s1	酱料与调味 / 调味料与配料	Sauces and seasonings / Seasonings and ingredients

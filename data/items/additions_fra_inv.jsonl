@@ -1,0 +1,4 @@
+{"key": "new:propionic-acid", "sub": "ax61.s8", "zh": "丙酸", "en": "Propionic acid", "why": "Marker of zapatera spoilage of table olives (de Castro et al. 2018, Metabolites 8, 73, PMC6316098, read) and product of propionic fermentation in Emmental; key shared with additions_spa_inv"}
+{"key": "new:cyclohexanecarboxylic-acid", "sub": "ax61.s8", "zh": "环己烷甲酸", "en": "Cyclohexanecarboxylic acid", "why": "Main compound linked to the zapatera off-odour of table olives; Metabolites 8, 73 (2018), PMC6316098, read"}
+{"key": "new:pyridine", "sub": "ax63.s0", "zh": "吡啶", "en": "Pyridine", "why": "Gives the pyridinique note its name in the Versailles coffee glossary (read); formed from trigonelline in dark roasting, textbook knowledge"}
+{"key": "new:phenol", "sub": "ax64.s4", "zh": "苯酚", "en": "Phenol (carbolic acid)", "why": "Disinfectant and medicine smell; key shared with additions_eng_inv, textbook knowledge here"}

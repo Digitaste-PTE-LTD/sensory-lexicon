@@ -1,0 +1,31 @@
+{
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "饮料既不冰镇也不加热，就是所处环境的温度。点水、点酒时这是和“冰的”并列的一个选项。",
+   "en": "A drink neither chilled nor heated, at the temperature of the place. When ordering, it is a choice in its own right beside cold."
+  },
+  "words": [
+   "spa:al tiempo",
+   "spa:del tiempo"
+  ],
+  "why": "The temperature anchors cover degrees of cold and degrees of hot; neither has a place for the unchilled state that every waiter asks about, and Spanish has a different fixed phrase for it in each region."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够：缺盐、正好、过量。说的是调味的度，不是咸味的种类。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. It judges the seasoning, not a kind of saltiness."
+  },
+  "words": [
+   "spa:soso",
+   "spa:simple",
+   "spa:punto de sal"
+  ],
+  "why": "Existing salty subfamilies describe salt that is present (lightly salted, oversalted, mineral). The most frequent complaint at a Spanish table, too little salt, has its own adjectives and no anchor; mapping it to general blandness loses the cause."
+ }
+}

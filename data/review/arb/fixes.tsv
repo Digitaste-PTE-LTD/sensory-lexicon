@@ -1,0 +1,107 @@
+card	arb:باسل#2	note	أصل المعنى الشجاعة والعبوس، فكأن الحموضة هنا عابسة الوجه. وقد هُجر هذا المعنى، والكلمة اليوم في دارجة بلاد المغرب تعني قليل الطعم.	the living 'bland' sense is Maghrebi, as the example on the other card (الماكلة، بنّة) shows
+card	arb:بنية	def	مجموع خصائص المنتج من صلابة وانسياب وتركيب كما يدركها الفم عند التذوق.	'خصائص المنتج الصلبة' is a calque that reads as 'the solid properties'
+card	arb:ممذقر	def	لبن تقطع فصارت خثارته ناحية وماؤه ناحية.	gender agreement: خثارة is feminine
+card	arb:زلق	note	لفظ عام أكثر ما يقال في الأرضيات والسمك والصابون. أما وصف ملمس الطعام به فمن التوسّع في المعنى.	clumsy research remark, not a sentence for readers
+card	arb:منعنع	gloss	فيه نعناع منعش	'an added refreshing herb' does not say which herb
+food	it0245	name	شوربة باردة	same word as the 78 other soups in the file (شوربة)
+food	it0252	name	شوربة ساخنة	same word as the 78 other soups in the file (شوربة)
+food	it0377	name	شوربة الفيلوتيه	same word as the 78 other soups in the file (شوربة)
+food	it0847	name	شوربة الماش	same word as the 78 other soups in the file (شوربة)
+food	it0848	name	شوربة البازلاء	same word as the 78 other soups in the file (شوربة)
+food	it0952	name	شوربة البصل	same word as the 78 other soups in the file (شوربة)
+food	it1058	name	شوربة الفطر	same word as the 78 other soups in the file (شوربة)
+food	it1358	name	شوربة الفول السوداني	same word as the 78 other soups in the file (شوربة)
+food	it1574	name	شوربة كريمية	same word as the 78 other soups in the file (شوربة)
+food	it1731	name	شوربة الدجاج	same word as the 78 other soups in the file (شوربة)
+food	it1902	name	شوربة السمك	same word as the 78 other soups in the file (شوربة)
+food	it1937	name	شوربة ثمار البحر الكريمية	same word as the 78 other soups in the file (شوربة)
+food	fd2490	name	شوربة آسيا الوسطى بالضأن	spelling شوربة as in the rest of the file
+food	it0430	name	كيك الليمون	same word as the other Western cakes in the file (كيك)
+food	it0670	name	كيك الفواكه	same word as the other Western cakes in the file (كيك)
+food	it1355	name	كيك المكسرات	same word as the other Western cakes in the file (كيك)
+food	it1376	name	كيك	same word as the other Western cakes in the file (كيك)
+food	it1377	name	كيك إسفنجي	same word as the other Western cakes in the file (كيك)
+food	it1486	name	كيك العسل	same word as the other Western cakes in the file (كيك)
+food	it1571	name	كيك بالكريمة	same word as the other Western cakes in the file (كيك)
+food	fd0484	name	كيك إسفنجي بالبخار	same word as the other Western cakes in the file (كيك)
+food	it1438	name	كعك القمر	same form as the other mooncakes (كعك القمر)
+food	it0996	name	قرع شمعي	winter melon is قرع شمعي (wax gourd); قرع شتوي means winter squash
+food	fd0482	name	فطيرة القرع الشمعي الصينية	winter melon is قرع شمعي (wax gourd); قرع شتوي means winter squash
+food	fd1017	name	شوربة القرع الشمعي	winter melon is قرع شمعي (wax gourd); قرع شتوي means winter squash
+food	fd1316	name	شوربة القرع الشمعي بكرات اللحم	winter melon is قرع شمعي (wax gourd); قرع شتوي means winter squash
+food	fd1675	name	شاي القرع الشمعي	winter melon is قرع شمعي (wax gourd); قرع شتوي means winter squash
+food	fd1747	name	قرع شمعي مسكّر	winter melon is قرع شمعي (wax gourd); قرع شتوي means winter squash
+food	it0391	name	زلابية صينية بالشوربة	زلابية alone is a fried sweet; also حساء to شوربة
+food	fd2877	name	زلابية صينية بالشوربة وبيض السلطعون	matches the soup dumpling entry
+food	it1453	name	زلابية صينية مقلية	زلابية مقلية is the Arab fried sweet, another food
+food	it0303	name	شريحة لحم كثيرة العصارة	عصارية is not used for juicy; كثير العصارة is the card headword
+food	it0327	name	تفاح طازج	نيّئ is not said of fruit eaten fresh
+food	it0393	name	جبن ذائب	molten cheese is ذائب; جبن سائل is a liquid cheese product
+food	it0524	name	باشن فروت	usual name, and the one used in the other entries
+food	it0525	name	شراب الباشن فروت	usual name, and the one used in the other entries
+food	it0628	name	كوبلر الخوخ	فطيرة الخوخ is peach pie
+food	it0685	name	شاتني فواكه معتّق	spelling شاتني as in the other chutneys
+food	it0945	name	ثوم معمّر صيني	same name as in the four other Chinese chive entries; كرّاث is leek here
+food	it0949	name	ثوم معمّر صيني أصفر	same name as in the four other Chinese chive entries
+food	it0960	name	باك تشوي	spelling as in the other bok choy entries
+food	it1234	name	شاي بالتوابل	متبّل is seasoned or marinated, not said of tea
+food	it1291	name	خلطة مرق القدر الساخن	أساس القدر is a literal translation (foundation of the pot)
+food	it1375	name	بان كيك	everyday name, and the one used in the other pancake entries
+food	it1427	name	حبوب كاكاو مجروشة	كسارة reads as crusher or nutcracker
+food	it1540	name	جبن البري	بري alone reads as wild
+food	it1639	name	ثفل الشعير	grounds are ثفل, as elsewhere in the file
+food	fd1070	name	ثفل الصويا	grounds are ثفل, as elsewhere in the file
+food	it1652	name	خيار مخلل	natural order; مخللات الخيار is not said
+food	it1719	name	جامبون	as in the other ham entries; not all ham is cured leg
+food	it1721	name	خامون إيبيريكو	Spanish j, as in خامون سيرانو
+food	it1749	name	صلصة مرق اللحم	صلصة اللحم is meat sauce; matches the other gravy entries
+food	it1898	name	إسقمري	same word as the four other mackerel entries
+food	fd0170	name	شوربة الزبادي	yogurt is زبادي in this file; لبن is milk in Egypt
+food	fd0180	name	طاجين	Moroccan dish, as in the other tagine entries
+food	fd0556	name	مشروب غازي	صودا alone is soda water for many speakers
+food	fd1099	name	كيك بثلاثة أنواع من الحليب	the word order was ungrammatical
+food	fd1447	name	تيمبيه مقلي	spelling as in the tempeh entry
+food	fd1610	name	مربى روسي بحبات الفاكهة	مربى is masculine
+food	fd1687	name	روجاك الفواكه الإندونيسي	rujak is a fruit salad, not a sauce
+food	fd1735	name	عصير البرقوق المجفف	prune is برقوق مجفف in this file
+food	fd1825	name	مرصبان الفول السوداني المكسيكي	spelling as in the marzipan entry
+food	fd2282	name	قطع دهن الخنزير المقرمشة	حثالة means dregs or scum
+food	fd2437	name	أرز هندي بالزبادي	أرز باللبن is rice pudding in Egypt, another food
+food	fd2537	name	ماتار بانير	مطر reads as rain
+food	fd2880	name	ساندويتش الكركند	lobster is كركند in this file
+food	fd3043	name	ثمر الكَبَر	caper is كَبَر in this file
+food	fd3373	name	كيك يافا	named after Jaffa, which is يافا; جافا is Java
+food	fd0799	name	أوراق البطاطا الحلوة المقلية	introductions
+food	it0337	name	حلوى كيو كيو المطاطية	introductions
+food	fd1823	name	حلوى الفول السوداني الصينية المورّقة	introductions
+food	it1532	name	حمض اللاكتيك	introductions
+food	it0757	name	كركديه الزينة	introductions
+food	it1021	name	الأمارانث	introductions
+food	it0948	name	شالوت	introductions
+food	it0852	name	زعتر أوروبي	introductions
+food	fd3690	name	إنسيبويادو	introductions
+food	fd3661	name	مانغو دومينيكاني من موز الطبخ	introductions
+food	fd1908	name	خبز الحلا	introductions
+food	fd4834	name	سوي (أرز دبق فيتنامي)	introductions
+food	fd3502	name	أيويا	introductions
+food	fd0254	name	أسياخ دجاج	introductions
+food	fd4938	name	باستيل الدجاج الفلبيني	introductions
+food	it1450	name	ميرينغ مخبوز	introductions
+food	fd1102	name	غريبة إسكتلندية (شورتبريد)	introductions
+food	fd5023	name	غوجيا (معجّنات هندية مقلية)	introductions
+food	it1360	name	شوربة السمسم الأسود الحلوة	introductions
+food	it1572	name	شو بالكريمة	introductions
+food	fd0482	name	كعكة الزوجة	introductions
+food	fd2621	name	زابيكانكا الجبن	introductions
+food	it1666	name	فول صويا أسود مخمّر	introductions
+food	fd3044	name	براعم فول الصويا الأسود	introductions
+food	it1054	name	كمأة أوروبية	introductions
+food	fd3062	name	كمأة الصحراء	introductions
+food	fd0863	name	قشطة متخثرة إنجليزية	introductions
+food	it1736	name	كبد الإوز أو البط	introductions
+food	fd3041	name	بصلة الشمر	introductions
+food	fd4757	name	لحم الكابياء	introductions
+food	fd2737	name	بيض البلوق المملح (تاراكو)	introductions
+food	fd0710	name	دهن نباتي صلب (شورتنينغ)	introductions
+food	fd0650	name	أيولي	introductions
+food	fd0970	name	خمر النخيل (تودي)	introductions

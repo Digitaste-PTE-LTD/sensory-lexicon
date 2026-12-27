@@ -1,0 +1,86 @@
+{
+ "nrib2006": {
+  "cite": "宇都宮仁, 磯谷敦子, 岩田博, 中野成美. 清酒の官能評価分析における香味に関する品質評価用語及び標準見本. 酒類総合研究所報告 第178号, 2006. [Flavor terminology and reference standards for sensory analysis of sake.]",
+  "url": "https://www.nrib.go.jp/data/pdf/seikoumihou.pdf",
+  "type": "standard term system",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nrib_sake_origin": {
+  "cite": "酒類総合研究所. 清酒のにおいとその由来について. 2011年初版, 2026年8月改訂. [Odours of sake and where they come from.]",
+  "url": "https://www.nrib.go.jp/data/pdf/seikoumisan.pdf",
+  "type": "technical guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nrib_shochu": {
+  "cite": "酒類総合研究所. 本格焼酎・泡盛フレーバーホイール（日本語版）. [Flavour wheel for honkaku shochu and awamori.]",
+  "url": "https://www.nrib.go.jp/data/shokoumi.html",
+  "type": "standard term system",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nrib_shochu_origin": {
+  "cite": "酒類総合研究所. 本格焼酎・泡盛の香りとその由来について, 2023. [Odours of shochu and awamori and where they come from.]",
+  "url": "https://www.nrib.go.jp/data/pdf/shokoumisan_jp.pdf",
+  "type": "technical guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "utsunomiya2012": {
+  "cite": "宇都宮仁. フレーバーホイール: 専門パネルによる官能特性表現. 化学と生物 50(12): 897-903, 2012. (Table 2 reprints the 1957 survey of sake odour words.)",
+  "url": "https://www.jstage.jst.go.jp/article/kagakutoseibutsu/50/12/50_897/_pdf",
+  "type": "journal review",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "oishi2017": {
+  "cite": "大石雅志. フレーバーホイールは香味表現の道しるべ. 生物工学会誌 95(3): 144, 2017. (Prints the beer flavour wheel of the BCOJ 官能評価法, 2002.)",
+  "url": "https://www.sbj.or.jp/wp-content/uploads/file/sbj/9503/9503_biomedia_5.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "miyamoto2019": {
+  "cite": "宮本宗周. 言葉を大切にする分析法，それが官能評価だ. 生物工学会誌 97(7): 434, 2019.",
+  "url": "https://www.sbj.or.jp/wp-content/uploads/file/sbj/9707/9707_biomedia_5.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kikkoman2017": {
+  "cite": "キッコーマン株式会社. しょうゆの香りや味の特徴を「フレーバーホイール」として体系化. News Release no.17041, 2017.",
+  "url": "https://kyodonewsprwire.jp/prwfile/release/M103831/201707183753/_prw_PR1fl_MmRZR4kO.pdf",
+  "type": "press release with flavour wheel",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hatakeyama2023": {
+  "cite": "Hatakeyama S., Kawaguchi T., Yamaguchi T., et al. A milk coffee flavor lexicon developed based on the perceptions of Japanese consumers and its application to check-all-that-apply questions. Food Science and Technology Research 29(3): 197-209, 2023.",
+  "url": "https://www.jstage.jst.go.jp/article/fstr/29/3/29_FSTR-D-22-00176/_pdf",
+  "type": "journal article",
+  "licence": "open access article; cited as reference only"
+ },
+ "ito1987": {
+  "cite": "伊藤幸一. 現代日本語における基礎味覚語彙の認識的体系序説: 言語人類学的視点を求める. 法政大学教養部紀要 人文科学編 62: 1-24, 1987.",
+  "url": "https://doi.org/10.15002/00005508",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wlsp": {
+  "cite": "国立国語研究所. 分類語彙表 増補改訂版データベース (Word List by Semantic Principles).",
+  "url": "https://github.com/masayu-a/WLSP",
+  "type": "thesaurus",
+  "licence": "see the licence of the database; cited as reference only"
+ },
+ "bmft2025": {
+  "cite": "BMFT. シズルワードの2025年ランキング. NEWSCAST press release, 2025-08-22.",
+  "url": "https://newscast.jp/smart/news/7989645",
+  "type": "consumer survey",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "weblio_sake": {
+  "cite": "日本酒用語集, 火落ちの項. Weblio 辞書. Accessed 2026-12-24.",
+  "url": "https://www.weblio.jp/content/%E7%81%AB%E8%90%BD%E3%81%A1",
+  "type": "glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "weblio_shochu": {
+  "cite": "焼酎・泡盛用語集, 末垂れの項. Weblio 辞書. Accessed 2026-12-24.",
+  "url": "https://www.weblio.jp/content/%E6%9C%AB%E5%9E%82%E3%82%8C",
+  "type": "glossary",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

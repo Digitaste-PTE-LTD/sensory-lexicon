@@ -1,0 +1,62 @@
+{
+"cui:ita:calabrese": {
+"group": "Cucine regionali italiane",
+"region": "Calabria",
+"desc": "La cucina più piccante d’Italia. Il peperoncino entra nei salumi, nei formaggi e perfino nelle confetture, e si appende a seccare alla finestra. La ’nduja, morbida da spalmare, si scioglie in olio rosso appena tocca la padella calda. Le cipolle rosse di Tropea, invece, sono dolci e si mangiano crude. A dare profondità ci pensano il pesce azzurro conservato, il pecorino stagionato e i pomodori secchi."
+},
+"cui:ita:emiliano-romagnola": {
+"group": "Cucine regionali italiane",
+"region": "Emilia-Romagna",
+"desc": "La tavola più ricca d’Italia. Parmigiano e prosciutto li fa il tempo, il ragù il fuoco lento; la sfoglia all’uovo si tira a mano e i tortellini ripieni di carne vanno in un brodo limpido. Per sgrassare la bocca si beve Lambrusco, un rosso appena frizzante. L’aceto balsamico tradizionale di Modena, dolce e acido insieme, si usa a gocce."
+},
+"cui:ita:ligure": {
+"group": "Cucine regionali italiane",
+"region": "Liguria, Genova",
+"desc": "Molte erbe e mano leggera con i grassi. Basilico, pinoli, formaggio e aglio si pestano a crudo nel pesto, che non va mai cotto. L’olio locale è delicato, non pizzica in gola e non copre né il pesce né le verdure. Farinata sottile di ceci e focaccia morbida, unta d’olio e sale, si mangiano per strada. Le erbe selvatiche, un po’ amare, riempiono i ravioli."
+},
+"cui:ita:lombarda": {
+"group": "Cucine regionali italiane",
+"region": "Lombardia, Milano",
+"desc": "Terra di burro, riso e formaggi, con poco olio d’oliva. Il risotto allo zafferano, morbido e all’onda, accompagna l’ossobuco. Il gorgonzola è dolce o piccante, e in negozio bisogna dire quale si vuole. La mostarda di Cremona è lucida e dolce, poi punge il naso fino alle lacrime: si mangia con i bolliti, per sgrassare."
+},
+"cui:ita:napoletana": {
+"group": "Cucine regionali italiane",
+"region": "Campania, Napoli",
+"desc": "Pomodoro, basilico e mozzarella fanno metà del lavoro. La pizza ha la base sottile e il cornicione morbido, cuoce in pochi istanti a fuoco altissimo e si mangia subito. Il ragù della domenica sobbolle per gran parte del giorno, e l’ultimo sugo si raccoglie con il pane. I fritti di strada si mangiano per sfizio più che per fame. I friarielli, appena amari, vanno con la salsiccia; il caffè è corto, forte e bollente."
+},
+"cui:ita:piemontese": {
+"group": "Cucine regionali italiane",
+"region": "Piemonte",
+"desc": "Cucina d’autunno e d’inverno, profonda e sostanziosa. Il tartufo bianco si affetta crudo sui tajarin all’uovo. Acciughe e aglio si sciolgono nella bagna cauda, dove si intingono verdure crude un po’ amare. Il manzo si brasa nel Barolo. I rossi sono i più discussi del Paese: il Nebbiolo con i suoi tannini e il finale lungo, la Barbera acida e vivace. Qui è nato il cioccolato alla nocciola."
+},
+"cui:ita:pugliese": {
+"group": "Cucine regionali italiane",
+"region": "Puglia",
+"desc": "È la regione italiana che produce più olio d’oliva, amaro e piccante in gola. Le verdure sono protagoniste: cime di rapa con le orecchiette, purè di fave secche con la cicoria selvatica lessa. La ricotta fermentata per mesi brucia in bocca senza un grammo di peperoncino, e la chiamano «ascuante». Il pesce e i frutti di mare si mangiano spesso crudi, e una fetta di pane a crosta dura con il pomodoro è già un pasto."
+},
+"cui:ita:romana": {
+"group": "Cucine regionali italiane",
+"region": "Lazio, Roma",
+"desc": "Sapida, diretta, generosa di grasso. Pecorino, guanciale e pepe nero reggono le paste più famose, e il sugo di pomodoro e peperoncino si chiama «all’arrabbiata». Le verdure tendono all’amaro: puntarelle con acciughe e aglio, carciofi fritti o stufati. Le costolette d’agnello si mangiano a scottadito, appena tolte dalla brace. E quando manca il sale, un romano dice «sciapo»."
+},
+"cui:ita:sarda": {
+"group": "Cucine regionali italiane",
+"region": "Sardegna",
+"desc": "Un’isola di pastori. Il pecorino va dal fresco allo stagionato, che è salato e piccante. Il porcetto arrostisce finché la cotenna scrocchia, poi riposa sul mirto. Il pane carasau, sottile come carta, dura mesi. La bottarga di muggine si grattugia sulla pasta: salata, marina, un po’ amara. Sulle seadas, sfoglie fritte ripiene di formaggio, si versa l’amaro miele di corbezzolo, e dolce e amaro si incontrano."
+},
+"cui:ita:siciliana": {
+"group": "Cucine regionali italiane",
+"region": "Sicilia",
+"desc": "La patria dell’agrodolce: zucchero e aceto nella caponata, uvetta e pinoli nella pasta con le sarde, traccia dei secoli arabi. Acciughe, capperi e sale marino danno sapidità; gli arancini sono croccanti fuori e morbidi dentro. I dolci sono dolcissimi, a base di ricotta e mandorle, e d’estate la colazione può essere una granita al limone o al caffè."
+},
+"cui:ita:toscana": {
+"group": "Cucine regionali italiane",
+"region": "Toscana",
+"desc": "Il pane si fa senza sale, «sciocco» come si dice qui, e mette in risalto il prosciutto salato e i sughi robusti. Quello raffermo diventa pappa al pomodoro e ribollita. L’olio nuovo, amaro e piccante in gola, si versa a crudo. La bistecca, alta, cuoce sulla brace e resta rossa all’interno. Il vino è il Chianti, di buona acidità e tannino deciso."
+},
+"cui:ita:veneta": {
+"group": "Cucine regionali italiane",
+"region": "Veneto, Venezia",
+"desc": "Il pesce di laguna sa di acqua salmastra. Le sarde si friggono e poi riposano con cipolla, aceto e uvetta, in saor, fino a diventare agrodolci. D’inverno il radicchio di Treviso, appena amaro, va alla griglia o nel risotto, che deve essere all’onda. La sera si sta in piedi al banco con un Prosecco e qualche cicchetto."
+}
+}

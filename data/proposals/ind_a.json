@@ -1,0 +1,142 @@
+{
+ "savoury-rich": {
+  "domain": "taste",
+  "zh": "咸香浓郁",
+  "en": "Savour of salt, fat and broth together",
+  "desc": {
+   "zh": "盐、油脂或椰奶、鲜味物质合在一起才成立的可口。单有咸、单有鲜或单有油都不算，炸物、椰奶饭、花生酱和肉汤共有这一味。",
+   "en": "The savour that exists only when salt, fat or coconut milk and umami arrive together. Salt alone, umami alone or fat alone does not count; fried food, coconut rice, peanut sauce and broth all share it."
+  },
+  "words": [
+   "ind:gurih",
+   "ind:lemak"
+  ],
+  "why": "Gurih is the central praise word of Indonesian cooking. Umami covers only its glutamate side, fatty sits under texture, and salty-savoury leaves out the richness, so any single mapping misstates it."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否合适",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "一道菜的盐是不够、正好还是过头。判断的是调味，不是哪一种咸。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. It judges the seasoning, not a kind of saltiness."
+  },
+  "words": [
+   "ind:cemplang",
+   "ind:tawar",
+   "ind:pas",
+   "ind:keasinan"
+  ],
+  "why": "Same key and concept as the Spanish, Hindi and Korean proposals. Indonesian has a word for each point of the scale."
+ },
+ "water-taste": {
+  "domain": "taste",
+  "zh": "水的味道",
+  "en": "Taste of water",
+  "desc": {
+   "zh": "水本身的味道：不含盐的淡水、半咸不淡的海边井水、河口的咸水。",
+   "en": "How water itself tastes: salt-free, faintly brackish from a coastal well, or brackish at a river mouth."
+  },
+  "words": [
+   "ind:air tawar",
+   "ind:anta",
+   "ind:payau"
+  ],
+  "why": "Same key and concept as the Arabic and Hindi proposals. An island country grades its wells by taste."
+ },
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "把“不加糖”本身当作一种味道来点单。",
+   "en": "Absence of sweetness as a quality in its own right, here a choice made when ordering tea or coffee."
+  },
+  "words": [
+   "ind:tawar#2",
+   "ind:pahit#2"
+  ],
+  "why": "Same key and concept as the English and Hindi proposals. Tea without sugar is tawar, coffee without sugar is pahit; neither word measures blandness or bitterness in this use."
+ },
+ "acrid-egumi": {
+  "domain": "chem",
+  "zh": "刺喉的麻痒",
+  "en": "Acrid throat-catch",
+  "desc": {
+   "zh": "没处理好的芋头、魔芋、菠萝在舌头和喉咙里留下的刺痒。",
+   "en": "The itch and prick that undertreated taro, yam or pineapple leaves in mouth and throat."
+  },
+  "words": [
+   "ind:gatal",
+   "ind:lidas"
+  ],
+  "why": "Same key and concept as the Japanese, Hindi and Korean proposals."
+ },
+ "clean-cloying": {
+  "domain": "whole",
+  "zh": "清爽与腻",
+  "en": "Clean versus cloying",
+  "desc": {
+   "zh": "吃完嘴里是清爽，还是被油、椰奶和糖缠住。",
+   "en": "Whether a food leaves the mouth clean and light or whether fat, coconut milk and sugar outstay their welcome."
+  },
+  "words": [
+   "ind:segar",
+   "ind:enek",
+   "ind:giung"
+  ],
+  "why": "Same key and concept as the Japanese and Korean proposals. Enek and segar are the everyday poles for rich coconut and fried food."
+ },
+ "thermal-nature": {
+  "domain": "whole",
+  "zh": "食物的热性与凉性",
+  "en": "Heating or cooling nature",
+  "desc": {
+   "zh": "食物吃下去让身体上火还是降火，与上桌温度和辣度无关。",
+   "en": "Whether a food heats or cools the body after it is eaten, whatever its serving temperature or chilli heat."
+  },
+  "words": [
+   "ind:panas dalam"
+  ],
+  "why": "Same key and concept as the Hindi proposal. Only the harmful result has a settled noun in Indonesian."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰也不加热，与室内温度相同。",
+   "en": "Neither chilled nor heated, at the temperature of the room."
+  },
+  "words": [
+   "ind:suhu ruang"
+  ],
+  "why": "Same key and concept as the Spanish and Hindi proposals. A recipe term here; when water is served, speakers say biasa, ordinary."
+ },
+ "body-relief": {
+  "domain": "whole",
+  "zh": "吃后身体的松快",
+  "en": "Bodily relief after eating",
+  "desc": {
+   "zh": "喝下热汤、姜茶或润喉糖后喉咙、鼻子和胸口的通畅。",
+   "en": "The clearing of throat, nose and chest that a hot broth, ginger drink or lozenge brings."
+  },
+  "words": [
+   "ind:plong"
+  ],
+  "why": "Same key and concept as the Korean proposal. It names an opening, not coolness or taste."
+ },
+ "tangy-spiced": {
+  "domain": "whole",
+  "zh": "酸甜咸辣俱全",
+  "en": "Tangy, hot and salty at once",
+  "desc": {
+   "zh": "酸、甜、咸、辣同时涌上来，热闹而让人还想吃。",
+   "en": "Sour, sweet, salty and sometimes hot arriving together in one lively mouthful."
+  },
+  "words": [
+   "ind:nano-nano"
+  ],
+  "why": "Same key and concept as the Hindi proposal. The taste of rujak, and the reason a sweet's brand name became an adjective."
+ }
+}

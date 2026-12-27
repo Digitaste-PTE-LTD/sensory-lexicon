@@ -1,0 +1,9 @@
+{"key": "new:oleuropein", "sub": "ax02.s0", "zh": "橄榄苦苷", "en": "Oleuropein", "why": "main bitter secoiridoid of raw olives, and with its breakdown products of olive oil and mill water; standard olive chemistry, source not separately looked up"}
+{"key": "new:terpinyl-acetate", "sub": "ax55.s0", "zh": "乙酸松油酯", "en": "alpha-Terpinyl acetate", "why": "with 1,8-cineole one of the two main components of green cardamom oil; standard spice chemistry, PubMed search returned papers on it (36276529, 39213971), not read"}
+{"key": "new:carvone", "sub": "ax51.s1", "zh": "香芹酮", "en": "Carvone", "why": "(R)-carvone gives spearmint, the mint of Arab tea, its smell; standard flavour chemistry, source not separately looked up"}
+{"key": "new:carvacrol", "sub": "ax51.s0", "zh": "香芹酚", "en": "Carvacrol", "why": "with thymol the character phenol of za'atar plants (Origanum, Thymbra, Thymus); standard flavour chemistry, source not separately looked up"}
+{"key": "new:phenylethylchromones", "sub": "ax54.s1", "zh": "2-(2-苯乙基)色酮类", "en": "2-(2-Phenylethyl)chromones", "why": "marker compounds of agarwood resin, released and broken down when it is heated as incense; PMC6269921 and PMC6278519 (titles seen, not read)"}
+{"key": "new:safranal", "sub": "ax55.s2", "zh": "藏红花醛", "en": "Safranal", "why": "main odorant of dried saffron, formed from picrocrocin; same key as in additions_hin"}
+{"key": "new:oleocanthal", "sub": "ax10.s2", "zh": "橄榄油刺激醛", "en": "Oleocanthal", "why": "throat sting of fresh olive oil (ladhʿa); same key as in the Spanish additions"}
+{"key": "new:myrcene", "sub": "ax61.s3", "zh": "月桂烯", "en": "Myrcene", "why": "with alpha-pinene a main volatile of mastic resin; standard, same key as used by another language"}
+{"key": "new:cucurbitacins", "sub": "ax02.s0", "zh": "葫芦素", "en": "Cucurbitacins", "why": "bitter principle of colocynth (ʿalqam) and of bitter cucumbers; standard, same key as used by another language"}

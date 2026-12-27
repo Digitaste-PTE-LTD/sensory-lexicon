@@ -1,0 +1,1322 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "spa:untuoso",
+   "spa:mantecoso",
+   "spa:grasiento",
+   "spa:grasoso"
+  ],
+  "note": "good and bad fat kept apart; grasiento in Spain, grasoso in the Americas"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor or olor a mantequilla, a manteca, a aceite; aceitoso is the matching adjective"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "spa:rancio"
+  ],
+  "note": "oxidised fat only; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "spa:cremoso",
+   "spa:mantecoso",
+   "spa:meloso"
+  ],
+  "note": "cremoso is the most cited texture word in the survey"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "spa:untuoso",
+   "spa:grasiento",
+   "spa:grasoso",
+   "spa:meloso"
+  ],
+  "note": "untuoso favourable, grasiento and grasoso unfavourable"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "spa:astringente",
+   "spa:áspero"
+  ],
+  "note": "astringente is technical; everyday speech uses áspero or dejar la boca seca"
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "named by the food: like unripe persimmon (caqui), strong tea, a hueso or a raspón in wine"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "spa:áspero",
+   "spa:aterciopelado",
+   "spa:sedoso"
+  ],
+  "note": "wine vocabulary for coarse and soft tannin; tánico also exists"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "spa:seco",
+   "spa:acorchado",
+   "spa:estropajoso"
+  ],
+  "note": "seco is general, the others are kinds of dry food"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "spa:seco",
+   "spa:pulverulento"
+  ],
+  "note": "dry powder and dry crumb both fall under seco"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "spa:jugoso"
+  ],
+  "note": "also used of an omelette left runny"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "spa:jugoso"
+  ],
+  "note": "same word for fruit and meat"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "spa:baboso"
+  ],
+  "note": "always a complaint; no favourable word for slipperiness"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "spa:baboso"
+  ],
+  "note": "nopal cactus and okra are the local exemplars"
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "spa:ceroso"
+  ],
+  "note": "also a cooking class of potato"
+ },
+ "ax24.s0": {
+  "status": "word",
+  "words": [
+   "spa:ceroso"
+  ],
+  "note": "poor chocolate, waxed fruit"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "spa:pulverulento"
+  ],
+  "note": "technical; everyday speech says seco or compares with chalk (tiza)"
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "spa:pulverulento"
+  ],
+  "note": "also como tiza, como polvo, sabor a tiza"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "spa:duro",
+   "spa:blando",
+   "spa:firme",
+   "spa:suave",
+   "spa:fofo",
+   "spa:aguado"
+  ],
+  "note": "full scale; aguado means soft only in part of the Americas"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "spa:duro",
+   "spa:blando",
+   "spa:firme"
+  ],
+  "note": "general scale words"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "spa:crujiente",
+   "spa:crocante",
+   "spa:curruscante",
+   "spa:crispy"
+  ],
+  "note": "split by region, not by crisp against crunchy"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "spa:crujiente",
+   "spa:crocante"
+  ],
+  "note": "both serve raw apple and fried food"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "spa:hojaldrado",
+   "spa:quebradizo",
+   "spa:desmenuzable"
+  ],
+  "note": "no single word for short, fat-rich crumble; layers, brittleness and crumbling are named separately"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "spa:hojaldrado",
+   "spa:desmenuzable"
+  ],
+  "note": "from puff pastry, and crumbling in general"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "spa:elástico",
+   "spa:gomoso",
+   "spa:ligoso"
+  ],
+  "note": "elástico neutral, gomoso a fault; no everyday praise of bounce"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "spa:gomoso",
+   "spa:elástico"
+  ],
+  "note": "overcooked squid and gummy sweets are the local exemplars"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "spa:correoso",
+   "spa:chicloso",
+   "spa:melcochudo",
+   "spa:ligoso"
+  ],
+  "note": "mostly faults except in sweets and dough; no plain neutral word for pleasantly chewy"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "spa:correoso",
+   "spa:chicloso"
+  ],
+  "note": "old meat and toffee"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "spa:pegajoso",
+   "spa:chicloso",
+   "spa:mazacotudo",
+   "spa:pastoso"
+  ],
+  "note": "pegajoso general, the rest are kinds"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "spa:pegajoso",
+   "spa:melcochudo"
+  ],
+  "note": "rice, caramel, pulled cane taffy"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "spa:espeso",
+   "spa:ligero",
+   "spa:viscoso",
+   "spa:aguado",
+   "spa:aguachento",
+   "spa:chirle",
+   "spa:caldoso"
+  ],
+  "note": "thin end richer than thick end, especially in the Americas"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "spa:espeso",
+   "spa:aguado",
+   "spa:chirle"
+  ],
+  "note": "same words"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "spa:gelatinoso",
+   "spa:cuajado",
+   "spa:aflanado"
+  ],
+  "note": "aflanado only in Uruguay"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "spa:gelatinoso",
+   "spa:aflanado"
+  ],
+  "note": "gelatine, set egg and flan are the local exemplars"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "spa:fibroso",
+   "spa:estropajoso"
+  ],
+  "note": "fibroso neutral, estropajoso scornful"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "spa:fibroso"
+  ],
+  "note": "asparagus ends, celery, mango"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "spa:arenoso",
+   "spa:granuloso",
+   "spa:grumoso"
+  ],
+  "note": "graded by particle size"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "spa:arenoso",
+   "spa:granuloso"
+  ],
+  "note": "the standard gives pear as an example of arenoso"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "spa:harinoso",
+   "spa:arenoso"
+  ],
+  "note": "arenoso is praise for potato and cassava in much of South and Central America"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "spa:harinoso",
+   "spa:arenoso"
+  ],
+  "note": "floury potato, beans, old apple"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "spa:esponjoso",
+   "spa:espumoso"
+  ],
+  "note": "solid crumb against foam"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "spa:esponjoso"
+  ],
+  "note": "sponge cake"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "spa:suave",
+   "spa:sedoso",
+   "spa:aterciopelado",
+   "spa:cremoso"
+  ],
+  "note": "suave leans to soft in the Americas"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "spa:sedoso",
+   "spa:aterciopelado",
+   "spa:cremoso"
+  ],
+  "note": "soups, chocolate, wine"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "spa:deshacerse en la boca"
+  ],
+  "note": "phrase only; fundente is used of chocolate and cheese as a product word"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "spa:deshacerse en la boca"
+  ],
+  "note": "slow-cooked meat, foie gras, chocolate"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "spa:deshacerse en la boca"
+  ],
+  "note": "same phrase as melting; no separate everyday word for dissolving"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "spa:deshacerse en la boca"
+  ],
+  "note": "meringue, candyfloss"
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "spa:estallar en la boca"
+  ],
+  "note": "phrase; no adjective found"
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "spa:estallar en la boca"
+  ],
+  "note": "roe, cherry tomato, spherified olive"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "spa:hacer hebra"
+  ],
+  "note": "phrase, mainly Mexico; Spain says hacer hilos"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "spa:hacer hebra"
+  ],
+  "note": "Oaxaca cheese, called queso de hebra"
+ },
+ "ax43": {
+  "status": "unsure",
+  "words": [
+   "spa:untuoso"
+  ],
+  "note": "the coating film is implied in untuoso and grasiento, and tasting talk has persistente for flavour; no settled word for the residue itself was confirmed"
+ },
+ "ax43.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "dejar una película en la boca is a free description; not confirmed as settled"
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [
+   "spa:cítrico"
+  ],
+  "note": "one adjective for the family; single fruits by olor a limón, a naranja, a lima"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a naranja, a mandarina, a azahar for the blossom"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a limón; no common adjective"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a lima; in much of the Americas limón is itself the small green lime"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a pomelo or a toronja, by region"
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [
+   "spa:cítrico"
+  ],
+  "note": "cítrico or the fruit name"
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [
+   "spa:afrutado"
+  ],
+  "note": "frutos rojos, frutos negros as tasting groups; no berry adjective"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "aroma a frutos rojos, a fresa or frutilla, a frambuesa"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "aroma a frutos negros, a mora, a grosella"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "by fruit name only"
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "aroma a uva; amoscatelado is a wine-trade term from the muscat grape"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "aroma a mermelada, a licor de mora; compotado not checked"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [
+   "spa:afrutado"
+  ],
+  "note": "fruta tropical as a tasting group"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a piña, a mango, a guayaba, a maracuyá"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a coco"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a plátano or a banana, by region"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a melón, a sandía"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [
+   "spa:afrutado"
+  ],
+  "note": "fruta de hueso, fruta blanca as tasting groups"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a melocotón or a durazno, a albaricoque, a cereza"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a manzana, a pera, a membrillo"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a compota, a mermelada"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [
+   "spa:pasificado"
+  ],
+  "note": "from pasa, raisin; other dried fruit by name"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:pasificado"
+  ],
+  "note": "olor a pasas, a ciruela pasa, a higo seco, a orejones"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a dátil; jujube is not part of the common vocabulary"
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found for salted or sour dried fruit; Mexican chamoy and tamarind sweets are named as foods, not as a smell"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [
+   "spa:pasificado"
+  ],
+  "note": "sherry and sweet-wine vocabulary"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "spa:fragancia",
+   "spa:fragante",
+   "spa:floral"
+  ],
+  "note": "fragancia is a dedicated word for sweet scent, floral is the source-based tasting term"
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a jazmín, a azahar, a nardo"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a rosas"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a lavanda, a violeta"
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a miel, a flor de acacia"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a clavel, a geranio; geranio is also a named wine fault"
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a colonia, a jabón, a perfume"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50": {
+  "status": "source_only",
+  "words": [
+   "spa:herbáceo"
+  ],
+  "note": "herbáceo from hierba; verde in part A covers unripeness"
+ },
+ "ax50.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:herbáceo"
+  ],
+  "note": "olor a hierba recién cortada, a heno, a paja"
+ },
+ "ax50.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "in olive oil tasting: hoja de olivo, higuera, tomatera"
+ },
+ "ax50.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:frutado"
+  ],
+  "note": "frutado verde in olive oil; olor a tomate verde, a pepino"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by plant name only"
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [
+   "spa:herbáceo",
+   "spa:balsámico"
+  ],
+  "note": "herbal and balsámico, plus the herb by name"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a romero, a tomillo, a orégano, a cilantro; monte bajo in wine"
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "mentolado is carded in part A; otherwise olor a menta, a hierbabuena"
+ },
+ "ax51.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; the herbs are little known and are named one by one"
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [
+   "spa:balsámico"
+  ],
+  "note": "also olor a eucalipto, a manzanilla, a medicina"
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "vegetal as a tasting term, otherwise olor a plus the vegetable"
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:aliáceo"
+  ],
+  "note": "aliáceo is learned; kitchen speech says olor a ajo, a cebolla"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a col, a repollo, a coliflor"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a patata or papa, a zanahoria"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a pimiento, a tomate, a maíz"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a espinaca, a acelga"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a aceituna, a alcachofa, a verdura cocida"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "spa:terroso",
+   "spa:petricor",
+   "spa:sotobosque",
+   "spa:olor a humedad"
+  ],
+  "note": "petricor is recent and bookish"
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a setas, a champiñón, a trufa; huitlacoche by name in Mexico"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "spa:petricor",
+   "spa:terroso",
+   "spa:sotobosque"
+  ],
+  "note": "everyday speech says olor a tierra mojada"
+ },
+ "ax53.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:terroso"
+  ],
+  "note": "beetroot is the usual example"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "spa:olor a cerrado",
+   "spa:olor a humedad",
+   "spa:coquera",
+   "spa:acorchado#2"
+  ],
+  "note": "enmohecido and mohoso also exist"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a cueva, a compost"
+ },
+ "ax54": {
+  "status": "source_only",
+  "words": [
+   "spa:amaderado"
+  ],
+  "note": "amaderado from madera"
+ },
+ "ax54.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:balsámico"
+  ],
+  "note": "olor a pino, a resina"
+ },
+ "ax54.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a roble, a cedro, a leña"
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:amaderado"
+  ],
+  "note": "perfumery term"
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [
+   "spa:animal"
+  ],
+  "note": "olor a cuero, a papel, a lápiz"
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a bosque, a leñera"
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [
+   "spa:especiado"
+  ],
+  "note": "from especia; sweet and pungent spices not separated"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a canela, a clavo, a nuez moscada"
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [
+   "spa:anisado"
+  ],
+  "note": "from anís"
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:avainillado"
+  ],
+  "note": "from vainilla"
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a pan de jengibre, a curry; no fixed native blend name"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax56": {
+  "status": "source_only",
+  "words": [
+   "spa:especiado"
+  ],
+  "note": "especiado covers both spice families"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a chile, a pimentón, a ají, by region; tatemado describes the char, not the chilli"
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a pimienta"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a jengibre, a mostaza"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a comino"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "spa:penetrante"
+  ],
+  "note": "strength only; amoniacal is the source term for ammonia in cheese"
+ },
+ "ax57": {
+  "status": "source_only",
+  "words": [
+   "spa:almendrado"
+  ],
+  "note": "frutos secos is the tasting group, central to ham and sherry"
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:almendrado"
+  ],
+  "note": "avellanado, almendrado; olor a nuez, a castaña"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a cacahuete or maní, by region"
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:frutado"
+  ],
+  "note": "frutado for olive oil; olor a sésamo or ajonjolí"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "spa:rancio"
+  ],
+  "note": "stale nuts; toasted nuts take tostado"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "spa:tostado",
+   "spa:empireumático"
+  ],
+  "note": "general heat words"
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a pan recién hecho, a masa; aromas de panadería in sherry"
+ },
+ "ax58.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a arroz, a maíz tostado; the smell of nixtamal and masa is named by the food"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "spa:torrefacto"
+  ],
+  "note": "coffee roasted with sugar; plain coffee and cocoa by olor a café, a cacao"
+ },
+ "ax58.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a fritura, a fritanga"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a bizcocho, a galleta"
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a caramelo; acaramelado exists as an adjective from the source"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a caramelo, a azúcar quemado; torrefacto touches it in coffee"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a melaza, a panela, a piloncillo, a papelón, by country"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a miel; meloso means honey-like but is a texture word in cooking"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a chuche, a golosina, a algodón de azúcar"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by food name only"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax60": {
+  "status": "source_only",
+  "words": [
+   "spa:láctico"
+  ],
+  "note": "láctico and lácteo from milk"
+ },
+ "ax60.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:láctico"
+  ],
+  "note": "olor a leche, a nata, a mantequilla"
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a queso; amoniacal for overripe rind"
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:láctico"
+  ],
+  "note": "olor a yogur, a cuajada, a suero"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a horchata, a soja"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "spa:atrojado",
+   "spa:buqué",
+   "spa:punzante",
+   "spa:reducido"
+  ],
+  "note": "rich in wine and olive oil, thin elsewhere"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "spa:buqué",
+   "spa:punzante",
+   "spa:avinado"
+  ],
+  "note": "wine trade; punzante for fino sherry"
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; rice spirits are outside the traditional diet"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a alcohol, a ron, a aguardiente"
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a levadura, a cerveza, a masa madre"
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "avinagrado is carded in part A; olor a vinagre, a escabeche"
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression beyond olor a salsa de soja; soy ferments are recent imports"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a té, a yerba mate"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "spa:reducido",
+   "spa:punzante"
+  ],
+  "note": "olor a huevos podridos, a pegamento, a quitaesmalte in everyday terms"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "spa:podrido",
+   "spa:atrojado",
+   "spa:borras",
+   "spa:cala",
+   "spa:hedor",
+   "spa:hediondo",
+   "spa:fétido"
+  ],
+  "note": "strongest abstract area of the aroma vocabulary"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "spa:chotuno",
+   "spa:catinga",
+   "spa:berrinche",
+   "spa:husmo"
+  ],
+  "note": "dedicated words cluster on off-smells; pleasant meat smell only by source"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "spa:catinga",
+   "spa:chotuno"
+  ],
+  "note": "goat and game; ham is described as curado, in part A"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "spa:choquía"
+  ],
+  "note": "egg residue, Mexico only; elsewhere olor a huevo"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a sangre, a hígado, a caldo; no general equivalent of raw blood smell"
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "spa:husmo"
+  ],
+  "note": "meat on the turn; roast meat by olor a asado, a parrilla"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "spa:berrinche",
+   "spa:catinga",
+   "spa:chotuno",
+   "spa:animal"
+  ],
+  "note": "regional words do not travel between countries"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "spa:grajo",
+   "spa:sobaquina",
+   "spa:pecueca",
+   "spa:oler a tigre",
+   "spa:berrinche"
+  ],
+  "note": "very rich, with a different armpit and foot word in each region"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "spa:ahumado",
+   "spa:quemado",
+   "spa:chamusquina",
+   "spa:tatemado"
+  ],
+  "note": "deliberate and accidental burning kept apart"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "spa:quemado",
+   "spa:tatemado",
+   "spa:chamusquina"
+  ],
+  "note": "olor a humo, a leña, a brasa for smoke itself"
+ },
+ "ax63.s1": {
+  "status": "source_only",
+  "words": [
+   "spa:ahumado"
+  ],
+  "note": "from humo"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a tabaco, a puro, a cigarro"
+ },
+ "ax63.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a incienso, a vela, a copal in Mexico and Central America"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "spa:chamusquina"
+  ],
+  "note": "singed hair and cloth; olor a goma quemada for rubber"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "spa:yodado",
+   "spa:mineral",
+   "spa:choquía"
+  ],
+  "note": "choquía for fish residue, Mexico; the rest are source terms"
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [
+   "spa:yodado"
+  ],
+  "note": "olor a mar, a algas, a marisma"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "spa:choquía"
+  ],
+  "note": "only Mexico, and only as residue; elsewhere olor a pescado, with no abstract word for fishiness"
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [
+   "spa:yodado"
+  ],
+  "note": "olor a marisco"
+ },
+ "ax64.s3": {
+  "status": "source_only",
+  "words": [
+   "spa:mineral"
+  ],
+  "note": "olor a piedra mojada, a tiza, a pedernal"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "olor a gasolina, a petróleo, a barniz; jabonoso is in part A"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "no word for a clean, brisk bite; crujiente and fresco come nearest and miss it"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "spa:tierno",
+   "spa:pasado",
+   "spa:al dente",
+   "spa:en su punto",
+   "spa:como una suela"
+  ],
+  "note": "punto, the right moment, organises the whole area"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "spa:suelto",
+   "spa:graneado",
+   "spa:apelmazado",
+   "spa:mazacotudo",
+   "spa:prieto",
+   "spa:denso",
+   "spa:grumoso"
+  ],
+  "note": "rice drives this vocabulary"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "spa:húmedo"
+  ],
+  "note": "mostly cake; jugoso for meat"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "spa:revenido",
+   "spa:zapatudo",
+   "spa:zapatero",
+   "spa:correoso"
+  ],
+  "note": "dedicated words in Spain and Cuba"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "spa:estropajoso",
+   "spa:hacerse bola"
+  ],
+  "note": "both negative; no word that praises leaving no residue"
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "spa:hacerse bola"
+  ],
+  "note": "entrar solo, in part A, covers what goes down easily"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "spa:crujiente por fuera y tierno por dentro"
+  ],
+  "note": "phrase only; no compound word"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "spa:crujir",
+   "spa:rechinar",
+   "spa:curruscante"
+  ],
+  "note": "verbs for crack and squeak"
+ }
+}

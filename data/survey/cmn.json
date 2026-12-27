@@ -1,0 +1,37 @@
+{
+ "lang": "cmn",
+ "sources": [
+  {
+   "n": 1759,
+   "what": "sense words of modern Chinese: vision 1203, hearing 253, touch 154, taste 85, smell 64",
+   "authors": "Liu, Strik Lievers, Huang",
+   "url": "https://ira.lib.polyu.edu.hk/handle/10397/68555",
+   "list": "not printed in full"
+  },
+  {
+   "n": 199,
+   "what": "synaesthetic adjectives: touch 73, taste 21, smell 2",
+   "authors": "Zhao, Xiong, Huang 2019",
+   "url": "https://ira.lib.polyu.edu.hk/handle/10397/87595",
+   "list": "partial"
+  },
+  {
+   "n": 144,
+   "what": "texture terms (317 collected)",
+   "authors": "Hayakawa et al. 2004",
+   "list": "open, in data/lists/hayakawa144_pinyin.txt (pinyin)"
+  },
+  {
+   "n": 537,
+   "what": "sauce-aroma baijiu descriptors from 121 papers and 96 standards",
+   "title": "食品科学 2024 45(5)",
+   "list": "partial"
+  },
+  {
+   "n": 602,
+   "what": "terms incl. methods",
+   "title": "食品感官分析词典 2015",
+   "list": "book"
+  }
+ ]
+}

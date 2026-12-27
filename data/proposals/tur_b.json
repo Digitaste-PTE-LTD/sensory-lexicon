@@ -1,0 +1,31 @@
+{
+ "grain-wetness": {
+  "domain": "texture",
+  "zh": "饭与面团的干湿",
+  "en": "Wetness of cooked rice and dough",
+  "desc": {
+   "zh": "米饭和面团水放得多还是少：粒粒分明、恰到好处，还是软烂成团。它由煮和揉时的水量决定，与汤汁的稠度、糕点的湿润都不是一回事。",
+   "en": "How much water went into cooked rice or dough: every grain separate, just right, or wet and pasted together. It is set in the cooking or kneading, and is neither the thickness of a liquid nor the moistness of a cake."
+  },
+  "words": [
+   "tur:tane tane",
+   "tur:lapa"
+  ],
+  "why": "Same key as the Korean part B proposal, which it supports. Tane tane against lapa is how every Turkish pilaf is judged; ax74 covers cohesion in general and misses the water and the grain."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的扩散与留驻",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样到来、怎样留下：一阵阵飘散，一股股涌出，或渗进衣物久久不去。",
+   "en": "How a smell arrives and how it stays: spreading in light waves, billowing out thick and warm, or sinking into cloth and hair."
+  },
+  "words": [
+   "tur:burcu burcu",
+   "tur:buram buram",
+   "tur:sinmek"
+  ],
+  "why": "Same key as the Arabic, Hindi and Korean part B proposals, which it supports. Turkish has two reduplicated adverbs that differ by density and liking, and a verb for a smell that will not leave. ax65 holds strength only."
+ }
+}

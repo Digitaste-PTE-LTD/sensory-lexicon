@@ -1,0 +1,230 @@
+{
+ "gilardoni2007": {
+  "cite": "Gilardoni S. Descrivere il vino: analisi semantico-lessicale di una terminologia specialistica. L'Analisi linguistica e letteraria 15 (2007), 25-46.",
+  "url": "https://analisilinguisticaeletteraria.eu/index.php/ojs/article/download/434/370/703",
+  "type": "linguistic study",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "giavelli2017": {
+  "cite": "Giavelli. DeepL: la nuova frontiera della traduzione. Uno studio basato sulla traduzione del sito della Cantina di Cesena (with a wine glossary built on AIS and Hellrigl). Degree thesis, Università di Bologna, a.a. 2016/2017.",
+  "url": "https://amslaurea.unibo.it/id/eprint/15177/1/Tesi%20Giavelli.pdf",
+  "type": "thesis glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "piombino2021": {
+  "cite": "Piombino P., Pittari E., Arapitsas P., Curioni A., Gerbi V., Parpinello G. P., Ugliano M., Moio L. Effetti delle interazioni multisensoriali sulla percezione del vino rosso. Infowine, rivista internet di viticoltura ed enologia, 2021, n. 12/1.",
+  "url": "https://openpub.fmach.it/retrieve/e1dbfeac-0d2d-4ac9-e053-1705fe0a1c61/06%202021%20Infowine.pdf",
+  "type": "sensory study",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bianchi2022": {
+  "cite": "Bianchi I. et al. Testing Australian standard consumers' understanding of the language used to describe wine (title shortened; quotes the original Italian terms in part). Journal of Sensory Studies, 2022.",
+  "url": "https://iris.univr.it/retrieve/e14ff6e6-0bc5-0209-e053-6605fe0ad24c/Journal%20of%20Sensory%20Studies%20-%202022%20-%20Bianchi%20-%20Testing%20Australian%20standard%20consumers%20%20understanding%20of%20the%20language%20used%20to.pdf",
+  "type": "consumer study",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "morucci2019": {
+  "cite": "Morucci P., Bottini R., Crepaldi D. Augmented Modality Exclusivity Norms for Concrete and Abstract Italian Property Words. Journal of Cognition 2(1), 42, 2019. Words and ratings read in the NoRaRe archive (norare-cldf v2.0), which holds part of the list.",
+  "url": "https://doi.org/10.5334/joc.88",
+  "type": "modality norms",
+  "licence": "CC BY 4.0 (NoRaRe copy)"
+ },
+ "univpm2020": {
+  "cite": "Ricci V. Percezione sensoriale del comportamento reologico degli alimenti. Degree thesis, Università Politecnica delle Marche, a.a. 2019-2020.",
+  "url": "https://tesi.univpm.it/retrieve/5f734a55-7baf-47f1-9282-09c2717c93fc/Percezione%20sensoriale%20del%20comportamento%20reologico%20degli%20alimenti.pdf",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rossi2023": {
+  "cite": "Rossi L. Consumer sensory study of cheese from cows fed aromatic herbs (title shortened). Degree thesis, Università di Padova, a.a. 2022-2023.",
+  "url": "https://thesis.unipd.it/retrieve/8dab4a25-8283-4a6e-9b91-63ef1b224b57/Luca_Rossi.pdf",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "distefano2013": {
+  "cite": "Di Stefano R. Gli aromi dei Moscati con particolare riferimento a quelli del Moscato Giallo. Accademia Italiana della Vite e del Vino, proceedings, 2013.",
+  "url": "https://www.aivv.it/download/atti/r053_1309_1055_distefano.pdf",
+  "type": "oenology paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bonera2014": {
+  "cite": "Bonera A. Variazione del profilo aromatico in uve Moscato giallo sottoposte a vendemmie differite ed appassimenti. Master's thesis, Università di Padova, a.a. 2013-2014.",
+  "url": "https://thesis.unipd.it/retrieve/98617995-7457-4781-a74d-62fd761c8c01/Bonera_Alberto.pdf",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "assoenologi_luce": {
+  "cite": "Fracassetti D., Limbo S., Tirelli A. Il gusto di luce nel vino bianco: meccanismi di formazione e prevenzione. L'Enologo, n. 11, November 2017.",
+  "url": "https://assoenologi.it/wp-content/uploads/2023/11/gusto_di_luce_novembre2017.pdf",
+  "type": "oenology paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_caffe": {
+  "cite": "Dissapore. Caffè: come degustarlo e riconoscere una tazzina di scarsa qualità, 26 May 2020.",
+  "url": "https://www.dissapore.com/bere/caffe-come-degustarlo/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_naturali": {
+  "cite": "Dissapore. 6 difetti dei vini naturali che ci piacciono, 26 March 2023.",
+  "url": "https://www.dissapore.com/bere/6-difetti-dei-vini-naturali-che-ci-piacciono/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_vespa": {
+  "cite": "Dissapore. Come sono i vini di Bruno Vespa? Recensione, 5 February 2025.",
+  "url": "https://www.dissapore.com/bere/come-sono-i-vini-di-bruno-vespa-recensione/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_maroni": {
+  "cite": "Dissapore. Luca Maroni e quel metodo à l’ancienne, 25 March 2025.",
+  "url": "https://www.dissapore.com/bere/luca-maroni-e-quel-metodo-a-lancienne-per-cui-i-migliori-vini-italiani-sono-quelli-del-supermercato/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_nolow": {
+  "cite": "Dissapore. Non solo vino dealcolato: le bevande no/low alcol da provare nel 2025, 28 April 2025.",
+  "url": "https://www.dissapore.com/bere/non-solo-vino-dealcolato-le-bevande-no-low-alcol-da-provare-nel-2025/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_amarone": {
+  "cite": "Dissapore. Amarone della Valpolicella: nouvelle vague vs muscolari anni ’90, 19 June 2019.",
+  "url": "https://www.dissapore.com/bere/vino/amarone-della-valpolicella-nouvelle-vague-vs-muscolari-anni-90/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_pordenone": {
+  "cite": "Dissapore. Cos’è il Biscotto Pordenone e chi lo produce, 26 February 2026.",
+  "url": "https://www.dissapore.com/cucina/cose-il-biscotto-pordenone-e-chi-lo-produce/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_planetaria": {
+  "cite": "Dissapore. Robot da cucina o planetaria: quale scegliere davvero?, 14 May 2016.",
+  "url": "https://www.dissapore.com/cucina/planetaria-robot-da-cucina-quale-comprare/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_birre": {
+  "cite": "Dissapore. Un altro Natale si sta pericolosamente avvicinando: avete pensato alle birre?, 10 December 2013.",
+  "url": "https://www.dissapore.com/grande-notizia/le-migliori-birre-di-natale-del-2013/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_krapfen": {
+  "cite": "Dissapore. Cos’è il margherino, krapfen veneziano a marchio registrato, 22 April 2025.",
+  "url": "https://www.dissapore.com/locali/cose-il-margherino-krapfen-veneziano-a-marchio-registrato-che-si-e-fatto-oggetto-di-culto/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_treviso": {
+  "cite": "Dissapore. Gelateria Dassie a Treviso, recensione, 17 May 2025.",
+  "url": "https://www.dissapore.com/locali/gelateria-dassie-a-treviso-recensione/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_granite": {
+  "cite": "Dissapore. Granite a Palermo: le migliori del 2019, 10 August 2019.",
+  "url": "https://www.dissapore.com/locali/granite-a-palermo-le-migliori-del-2019/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_pasticcerie": {
+  "cite": "Dissapore. Le 10 migliori pasticcerie di Genova, 5 November 2026.",
+  "url": "https://www.dissapore.com/locali/le-10-migliori-pasticcerie-di-genova/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_kfc": {
+  "cite": "Dissapore. KFC lancia in Italia il suo kebab, 25 March 2026.",
+  "url": "https://www.dissapore.com/notizie/kfc-lancia-in-italia-il-suo-kebab-a-945-euro/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_masterchef": {
+  "cite": "Dissapore. Masterchef Italia 15: i top e i flop della puntata con Ciccio Sultano, 16 January 2026.",
+  "url": "https://www.dissapore.com/notizie/masterchef-italia-15-i-top-e-i-flop-della-puntata-con-ciccio-sultano/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_fuba": {
+  "cite": "Dissapore. Fuba a Rimini, recensione, 26 February 2026.",
+  "url": "https://www.dissapore.com/ristoranti/fuba-a-rimini-recensione/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_po": {
+  "cite": "Dissapore. I ristoranti della settimana: carta stampata, 21 November 2015.",
+  "url": "https://www.dissapore.com/ristoranti/recensioni-ristoranti-16-22-novembre-2015/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_astice": {
+  "cite": "Dissapore. Quali sono le differenze tra astice e aragosta e come riconoscerli, 25 December 2024.",
+  "url": "https://www.dissapore.com/spesa/astice-aragosta-differenze-come-riconoscerli/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_tortellini": {
+  "cite": "Dissapore. I migliori tortellini del supermercato: la nostra classifica, 30 December 2025.",
+  "url": "https://www.dissapore.com/spesa/classifica-tortellini-supermercato-2026/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_hummus": {
+  "cite": "Dissapore. Hummus del supermercato: prova d’assaggio, 1 July 2022.",
+  "url": "https://www.dissapore.com/spesa/hummus-del-supermercato-prova-dassaggio/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_panettoni26": {
+  "cite": "Dissapore. I 30 migliori panettoni del 2026 secondo Dissapore, 2 December 2026.",
+  "url": "https://www.dissapore.com/spesa/i-30-migliori-panettoni-del-2026-secondo-dissapore/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "diss_tirosina": {
+  "cite": "Dissapore. Da 18 a 40 mesi: come la stagionatura cambia il Parmigiano Reggiano, 3 May 2018.",
+  "url": "https://www.dissapore.com/spesa/parmigiano-reggiano-18-40-mesi-come-cambia-con-la-stagionatura/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gustoblog_cheesecake": {
+  "cite": "Gustoblog. Torta panna cotta, 23 May 2024.",
+  "url": "https://www.gustoblog.it/2024/05/23/torta-panna-cotta/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gustoblog_sformato": {
+  "cite": "Gustoblog. Sformato di zucca, 9 October 2024.",
+  "url": "https://www.gustoblog.it/2024/10/09/sformato-di-zucca-la-ricetta-perfetta-come-contorno-o-antipasto/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gustoblog_autunno": {
+  "cite": "Gustoblog. Ricette autunnali: dolci e piatti stagionali, 17 October 2026.",
+  "url": "https://www.gustoblog.it/2026/10/17/ricette-autunnali-dolci-piatti-stagionali/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gustoblog_cotto": {
+  "cite": "Gustoblog. Perché il prosciutto cotto diventa grigio, 1 November 2026.",
+  "url": "https://www.gustoblog.it/2026/11/01/prosciutto-cotto-colore-grigio-naturale/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gustoblog_caviale": {
+  "cite": "Gustoblog. Caviale a pochi euro per le feste: come riconoscere il vero dal falso, 14 December 2026.",
+  "url": "https://www.gustoblog.it/2026/12/14/caviale-falso-etichetta-riconoscere/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gustoblog_frittelle": {
+  "cite": "Gustoblog. Frittelle di polenta dolce, 23 December 2026.",
+  "url": "https://www.gustoblog.it/2026/12/23/frittelle-polenta-dolce-ricetta/",
+  "type": "food journalism, usage evidence",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

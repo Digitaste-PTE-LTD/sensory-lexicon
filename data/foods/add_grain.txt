@@ -1,0 +1,354 @@
+@ax58.s1
+粳米/short-grain japonica rice:st,sk,sw
+籼米/long-grain indica rice:st,gr
+意大利米/Arborio rice:st,vi
+红米/red rice:nut,ch
+血糯米/black glutinous rice:sk,nut
+发芽糙米/sprouted brown rice:nut,ch
+野米/wild rice:ch,nut,earth
+压扁米片/flattened rice (poha):st,ch=籼米
+高粱米/sorghum grain:st,ch,as
+大黄米/glutinous millet:sk,sw
+龙爪稷/finger millet:earth,gr
+珍珠粟/pearl millet:earth,gr
+青稞/highland barley:ch,nut
+钢切燕麦/steel-cut oats:ch,nut
+麦仁/wheat berries:ch,nut
+烟熏青麦/freekeh:smoke,ch,green
+小麦胚芽/wheat germ:nut,gr
+麦麸/wheat bran:fib,dryt
+玉米碴/cracked corn:st,gr,sw
+去皮大玉米粒/hominy:st,ch,veg
+高筋面粉/bread flour:st,mepow
+低筋面粉/cake flour:st,mepow
+全麦粉/whole wheat flour:nut,mepow
+自发粉/self-raising flour:st,mepow=低筋面粉,泡打粉
+黑麦粉/rye flour:earth,mepow
+荞麦粉/buckwheat flour:earth,bi,mepow
+燕麦粉/oat flour:nut,mepow
+莜麦粉/naked oat flour:nut,mepow
+粘米粉/rice flour:st,mepow
+糯米粉/glutinous rice flour:st,sk,mepow
+玉米饼粉/masa harina:veg,alk,mepow
+玉米淀粉/cornstarch:st,mepow
+土豆淀粉/potato starch:st,mepow
+红薯淀粉/sweet potato starch:st,mepow
+木薯淀粉/tapioca starch:st,mepow
+小麦淀粉/wheat starch:st,mepow
+绿豆淀粉/mung bean starch:st,mepow
+葛根粉/kudzu starch:st,sm,mepow
+藕粉/lotus root starch:st,sm,sw=莲藕
+马蹄粉/water chestnut starch:st,mepow
+西米/sago pearls:st,ch,sl
+炒米碎/toasted rice powder:nut,gr,bake=糯米
+煎饼预拌粉/pancake mix:sw,mepow=面粉,泡打粉,白砂糖
+天妇罗粉/tempura flour:st,mepow=低筋面粉,玉米淀粉
+油茶面/toasted flour gruel:nut,vi,hot=面粉,芝麻
+韩式炒谷粉/misugaru:nut,mepow=珍珠大麦,黄豆粉,糯米
+速溶麦片饮/instant cereal drink:sw,dairy,vi=麦片,奶粉,白砂糖
+麦麸片/bran flakes:cr,nut=麦麸
+压缩小麦块/wheat biscuit cereal:bake,dryt=小麦
+碎麦丝块/shredded wheat:fib,cr=小麦
+糖霜玉米片/frosted corn flakes:sw,cr=玉米片,白砂糖
+脆米谷物/crisped rice cereal:cr,ai=粳米
+蜂蜜燕麦圈/honey oat rings:sw,cr=燕麦粉,蜂蜜
+巧克力谷物球/chocolate cereal:sw,cr,bake=玉米面,巧克力粉
+肉桂谷物片/cinnamon squares cereal:sw,cr,swsp=小麦,肉桂糖
+@ax58.s0
+多谷物面包/multigrain bread:nut,ch=全麦粉,瓜子,亚麻籽
+粗黑麦面包/pumpernickel:so,earth,ch=黑麦粉
+博罗季诺黑面包/Borodinsky bread:so,sw,spice=黑麦粉,芫荽籽,糖蜜
+爱尔兰苏打面包/Irish soda bread:bake,so=面粉,酪乳,小苏打
+汉堡胚/hamburger bun:sw,ai=高筋面粉,黄油
+热狗面包/hot dog bun:sw,ai=高筋面粉,黄油
+凯撒圆面包/kaiser roll:bake,cr=高筋面粉
+黑麦薄脆饼/rye crispbread:cr,dryt=黑麦粉
+巴西小法包/pão francês:cr,ai=高筋面粉,酵母
+墨西哥船形面包/bolillo:cr,ai=高筋面粉,酵母
+墨西哥贝壳面包/concha:sw,ai,bake=高筋面粉,白砂糖,黄油
+犹太辫子面包/challah:sw,ai=高筋面粉,蛋
+无酵饼/matzo:cr,dryt=面粉
+意式咸脆圈/taralli:cr,sa=面粉,橄榄油,白葡萄酒
+日式盐面包/salt butter roll:sa,fa,bake=高筋面粉,黄油,盐
+咖喱面包/curry bread:spice,cr,fa=高筋面粉,咖喱,面包糠
+蜜瓜包/melon pan:sw,cr,ai=高筋面粉,黄油,白砂糖
+炒面面包/yakisoba bun:sa,so,st=面包,炒面
+韩式鸡蛋面包/Korean egg bread:sw,sa,ai=面粉,蛋
+韩式奶酪蒜香包/cream cheese garlic bread:dairy,sw,fa=面包,奶油奶酪,大蒜
+椰蓉面包/coconut bun:sw,trop=高筋面粉,椰蓉
+日式面包糠/panko:cr,ai=白面包
+麻花/fried dough twists:cr,sw=面粉,白砂糖
+馓子/fried dough strands:cr,sa=面粉,芝麻
+油饼/fried dough cake:fa,ch=面粉
+@ax95.s3
+窝窝头/steamed cornmeal bun:veg,gr=玉米面,黄豆粉
+贴饼子/griddled cornmeal cake:veg,cr=玉米面
+白吉馍/baiji flatbread bun:ch,bake=面粉
+锅盔/guokui flatbread:cr,bake,sa=面粉,花椒
+千层饼/layered flatbread:fl,sa=面粉,葱花
+春饼/thin spring pancakes:st,ch=面粉
+酱香饼/savoury sauce flatbread:um,ho,cr=面粉,豆瓣酱,孜然
+鸡蛋灌饼/egg-filled flatbread:sa,fl=面粉,蛋,甜面酱
+糯米包油条/sticky rice roll with youtiao:sk,cr,sa=糯米饭,油条,榨菜
+咖椰吐司/kaya toast:sw,trop,fa=烤面包,咖椰酱,黄油
+印度千层饼/paratha:fl,fa=全麦粉,酥油
+土豆馅印度饼/aloo paratha:spice,st,fa=全麦粉,土豆,孜然
+印度玉米饼/makki roti:veg,gr=玉米面,酥油
+蒸米豆糕/idli:so,ai,st=籼米,黑吉豆
+厚米豆煎饼/uttapam:so,st,veg=籼米,黑吉豆,洋葱
+椰香米煎饼/appam:so,ai,trop=籼米,椰奶
+蒸鹰嘴豆糕/dhokla:so,ai,spice=鹰嘴豆粉,酸奶,芥末籽
+印度豆面脆饼/papadum:cr,sa,spice=黑吉豆,孜然
+小麦粉薄饼/flour tortilla:st,ch=面粉,猪油
+玉米脆饼托斯塔达/tostada:cr,veg=玉米饼
+玉米脆壳/taco shell:cr,veg=玉米饼粉
+玉米厚饼阿瑞巴/arepa:veg,st,cr=玉米面,奶酪
+夹馅玉米饼普普萨/pupusa:veg,dairy,ch=玉米饼粉,奶酪,芸豆
+墨西哥厚玉米饼/gordita:veg,st,fa=玉米饼粉,猪油
+智利炸南瓜饼/sopaipilla:fa,sw,ch=面粉,南瓜
+意式薄饼/piadina:st,ch=面粉,猪油
+阿尔萨斯火焰薄饼/tarte flambée:cr,dairy,smoke=面粉,酸奶油,培根,洋葱
+布列塔尼荞麦饼/galette bretonne:earth,cr=荞麦粉,盐
+俄式布林薄饼/blini:dairy,st=面粉,牛奶,蛋
+酸奶油厚煎饼/oladyi:ai,so,sw=面粉,开菲尔,蛋
+土耳其肉末薄饼/lahmacun:meat,spice,cr=面粉,肉馅,番茄,洋葱
+土耳其夹馅薄饼/gözleme:dairy,ch=面粉,菲达奶酪,菠菜
+土耳其厚圆饼/bazlama:ai,ch=面粉,酸奶
+土耳其小咸包/poğaça:ai,dairy,sa=面粉,酸奶,菲达奶酪
+埃及全麦饼/aish baladi:bake,ch,nut=全麦粉,麦麸
+扎塔尔烤饼/manakish:herb,so,fa=面粉,扎塔尔,橄榄油
+铁板薄饼/saj bread:st,bake=面粉
+摩洛哥圆面包/khobz:bake,ch=面粉,粗麦粉
+摩洛哥方形油酥饼/msemen:fl,fa=面粉,粗麦粉,黄油
+韩式红糖煎饼/hotteok:sw,ch,swsp=糯米粉,红糖,肉桂
+韩式葱煎饼/pajeon:sa,cr,veg=面粉,大葱
+韩式泡菜煎饼/kimchi pancake:ho,so,cr=面粉,泡菜
+绿豆煎饼/bindaetteok:nut,cr,sa=绿豆,泡菜
+印尼蛋煎饼马塔巴/martabak:fa,meat,spice=面粉,蛋,肉馅
+印尼甜厚煎饼/martabak manis:sw,ai,nut=面粉,花生,巧克力,炼乳
+@ax95.s2
+奶黄包/custard buns:sw,dairy,sm=面粉,蛋黄,奶粉
+糖三角/brown sugar steamed triangles:sw,ai=面粉,红糖
+韭菜盒子/Chinese chive pockets:sa,veg,cr=面粉,韭菜,蛋
+饺子皮/dumpling wrappers:st,ch=面粉
+馄饨皮/wonton wrappers:st,sl=面粉,蛋
+春卷皮/spring roll wrappers:st,cr=面粉
+越南米纸/rice paper wrappers:st,ch,sl=粘米粉,木薯淀粉
+施瓦本大饺子/Maultaschen:meat,st,hot=面粉,肉馅,菠菜
+土豆丸子/potato dumplings (Knödel):st,sp,hot=土豆,土豆淀粉
+手指土豆面/Schupfnudeln:st,cr=土豆,面粉
+@ax95.s0
+萝卜糕/turnip cake:st,um,cr=粘米粉,萝卜,腊肠
+芋头糕/taro cake:st,um=粘米粉,芋头,虾米
+日式方年糕/kirimochi:sk,ch,st=糯米
+印尼椰叶米粽/ketupat:st,sp=粳米
+印尼蕉叶米卷/lontong:st,green=粳米,芭蕉叶
+米饭细面抓饭/rice with vermicelli:st,fa,nut=籼米,黄油,短细面
+库莎丽/koshari:st,so,spice=米饭,通心粉,扁豆,番茄酱
+印度豆米粥饭/khichdi:st,spice,fa=籼米,绿豆,酥油,姜黄
+@ax95.s1
+挂面/dried wheat noodles:st,sm=面粉
+手擀面/hand-rolled noodles:st,ch=面粉
+伊面/yi mein:sp,fa=面粉,蛋
+面线/thin salted wheat vermicelli:sa,sl=面粉,盐
+裤带面/biangbiang noodles:ho,ch,sa=面粉,辣椒粉,醋
+烩面/Henan braised noodles:um,ch,hot=面粉,羊肉
+猫耳朵面/cat's ear noodles:ch,st=面粉
+饸饹面/buckwheat pressed noodles:ch,earth=荞麦粉
+莜面卷/steamed oat noodle rolls:nut,ch=莜麦粉
+红薯粉条/sweet potato noodles:ch,sl=红薯淀粉
+粉皮/mung bean sheet jelly:sl,ge=绿豆淀粉
+米苔目/rice pin noodles:sl,sp=粘米粉
+韩式刀切面/kalguksu:ch,um,hot=面粉,蛤蜊
+韩式筋面/jjolmyeon:ch,ho,sw=面粉,韩式辣酱
+手揪面片汤/sujebi:ch,um,hot=面粉,土豆,干鳀鱼高汤
+全麦意面/wholemeal pasta:nut,ch=全麦粉
+天使细面/angel hair pasta:st,sm=粗麦粉
+扁细意面/linguine:st,sl=粗麦粉
+宽扁蛋面/tagliatelle:st,ch=面粉,蛋
+费图奇尼宽面/fettuccine:st,ch=面粉,蛋
+空心细面/bucatini:st,ch=粗麦粉
+蝴蝶面/farfalle:st,ch=粗麦粉
+贝壳面/conchiglie:st,ch=粗麦粉
+小耳朵面/orecchiette:st,ch=粗麦粉
+米粒面/orzo:st,sl=粗麦粉
+粗纹管面/rigatoni:st,ch=粗麦粉
+大管面卷/cannelloni:st,dairy,hot=粗麦粉,里科塔,番茄酱
+短细面/fideos:st,nut=粗麦粉
+字母面/alphabet pasta:st,sl=粗麦粉
+珍珠古斯米/pearl couscous:st,ch=面粉
+@ax95.s4
+玉米粗粒粥/grits:veg,gr,hot=玉米碴,黄油
+珍珠大麦粥/pearl barley porridge:st,ch=珍珠大麦,黄油
+地瓜粥/sweet potato congee:sw,st,hot=粳米,红薯
+印度粗麦咸粥/upma:sa,spice,gr=粗麦粉,芥末籽,咖喱叶
+玉米甜饮粥/atole:sw,veg,vi=玉米饼粉,粗制蔗糖块,肉桂
+@ax59.s1
+德麦拉拉蔗糖/demerara sugar:sw,cr,cara=甘蔗
+粗制蔗糖块/panela:sw,cara=甘蔗汁
+印度粗糖/jaggery:sw,cara,earth=甘蔗汁
+香草糖/vanilla sugar:sw,swsp=白砂糖,香草
+玉米糖浆/corn syrup:sw,vi,sk=玉米淀粉
+果葡糖浆/high-fructose corn syrup:sw=玉米淀粉
+大米糖浆/rice syrup:sw,vi,sk=粳米
+甜菜糖浆/sugar beet syrup:sw,vi,earth
+葡萄糖蜜/grape molasses (pekmez):sw,vi,dry=葡萄汁
+角豆糖蜜/carob molasses:sw,vi,bake
+赤藓糖醇/erythritol:sw,cool
+木糖醇/xylitol:sw,cool
+甜菊糖/stevia sweetener:sw,bi
+彩色糖针/sugar sprinkles:sw,cr=白砂糖
+@ax58.s4
+曲奇面团/cookie dough:sw,fa,gr=面粉,黄油,白砂糖
+披萨面团/pizza dough:st,ferm,ch=高筋面粉,酵母
+卡仕达粉/custard powder:sw,swsp,mepow=玉米淀粉,香草
+塔塔粉/cream of tartar:so,mepow
+杏仁香精/almond extract:nut,bi
+@ax61.s3
+鲜酵母/fresh yeast:ferm,um
+@ax57.s1
+鹰嘴豆粉/gram flour:nut,mepow=鹰嘴豆
+黑吉豆/urad beans:earth,st
+大豆油/soybean oil:fa=黄豆
+@ax57.s0
+杏仁粉/almond flour:nut,fa,mepow=杏仁
+@ax57.s2
+玉米油/corn oil:fa,veg=玉米
+米糠油/rice bran oil:fa,nut=米糠
+红花籽油/safflower oil:fa
+茶籽油/camellia oil:fa,green
+亚麻籽油/linseed oil:fa,bi,nut=亚麻籽
+南瓜籽油/pumpkin seed oil:fa,nut,bake=南瓜子
+紫苏籽油/perilla oil:fa,nut,herb
+埃及坚果香料碎/dukkah:nut,spice,cr=榛子,芝麻,芫荽籽,孜然
+芝麻酱汁/tahini sauce:nut,so,sm=芝麻酱,柠檬汁,大蒜
+日式拌饭料/furikake:sa,um,sea=紫菜,芝麻,鲣节
+@ax46.s1
+椰浆/coconut cream:fa,trop,sw=椰子
+咖椰酱/kaya jam:sw,trop,sm=椰奶,蛋,斑兰叶
+印度椰子酱/coconut chutney:trop,ho,sm=椰子,青辣椒,芥末籽
+@ax49.s5
+橙花水/orange blossom water:flower,ci,bi
+@ax61.s4
+镇江香醋/Chinkiang vinegar:so,um,ferm=糯米
+日本黑醋/Japanese black vinegar:so,um=糙米饭
+寿司醋/sushi vinegar:so,sw,sa=米醋,白砂糖,盐
+白葡萄酒醋/white wine vinegar:so,ferm=白葡萄酒
+雪莉醋/sherry vinegar:so,nut,wood=雪莉
+麦芽醋/malt vinegar:so,bake=麦芽
+剁椒/chopped salted chillies:ho,sa,so=辣椒,盐,大蒜
+腌墨西哥辣椒/pickled jalapeños:ho,so,cr=青辣椒,白醋
+甜酸黄瓜碎/sweet pickle relish:sw,so,cr=酸黄瓜,白砂糖
+英式芥末腌菜/piccalilli:so,ho,cr=花椰菜,芥末,姜黄
+印度芒果泡菜/mango pickle:so,ho,sa=青芒果,芥子油,辣椒粉
+@ax61.s5
+溜酱油/tamari:um,sa=黄豆
+蒸鱼豉油/seasoned soy sauce for steamed fish:um,sw,sa=生抽,冰糖
+印尼甜酱油/kecap manis:sw,um,vi=酱油,椰糖
+酱油膏/thick soy paste:um,sw,vi=酱油,糯米粉
+韩式汤酱油/Korean soup soy sauce:sa,um=黄豆
+日式面汁/mentsuyu:um,sw,sa=酱油,味醂,鲣节
+红味噌/red miso:um,sa,ferm=黄豆,米曲
+白味噌/white miso:sw,um,sm=黄豆,米曲
+包饭酱/ssamjang:um,ho,sa=大酱,韩式辣酱,芝麻油
+清国酱/cheonggukjang:ferm,um=黄豆
+柱侯酱/chu hou paste:um,sw,sa=黄豆,大蒜,芝麻
+南乳/red fermented bean curd:sa,um,sw=豆腐,红曲米
+泰式黄豆酱/Thai fermented soybean paste:sa,um=黄豆
+米曲/rice koji:sw,ferm=粳米
+盐曲/shio koji:sa,um,ferm=米曲,盐
+红曲米/red yeast rice:ferm,earth=籼米
+酒粕/sake lees:ferm,sw,um=粳米
+大阪烧酱/okonomiyaki sauce:sw,so,vi=番茄沙司,伍斯特酱
+炸猪排酱/tonkatsu sauce:sw,so,vi=伍斯特酱,苹果
+日式烤肉酱/yakiniku sauce:sw,um,sa=酱油,芝麻,苹果
+面筋/seitan:ch,um=高筋面粉
+和风沙拉汁/Japanese soy dressing:so,um,sa=酱油,米醋,芝麻油
+@ax52.s3
+番茄泥/passata:um,so,sm=番茄
+番茄碎罐头/canned chopped tomatoes:so,um,ju=番茄
+披萨酱/pizza sauce:um,so,herb=番茄泥,牛至
+鲜番茄莎莎/pico de gallo:so,ho,ju=番茄,洋葱,青辣椒,香菜
+绿番茄莎莎/salsa verde:so,ho,herb=青番茄,青辣椒,香菜
+西式番茄洋葱底料/sofrito:um,sw,fa=洋葱,番茄,大蒜,橄榄油
+土耳其红椒膏/Turkish pepper paste:um,sa,vi=红甜椒,盐
+鸡尾酒虾酱/cocktail sauce:so,sw,ho=番茄沙司,辣根
+棕酱/brown sauce:so,sw,spice=番茄,罗望子,醋
+@ax51.s4
+奇米丘里酱/chimichurri:herb,so,fa=欧芹,大蒜,牛至,红酒醋
+印度薄荷香菜酱/green chutney:herb,ho,so=香菜,薄荷,青辣椒
+葱姜蓉/ginger scallion sauce:sa,fa,ho=大葱,生姜,花生油
+意式综合香草/Italian seasoning:herb=牛至,罗勒,百里香
+法兰克福绿酱/Frankfurt green sauce:herb,so,dairy=欧芹,细香葱,酸奶油
+雷莫拉酱/rémoulade:fa,so,herb=蛋黄酱,酸豆,小酸黄瓜
+韭菜花酱/chive flower paste:sa,veg,ho=韭菜,盐
+干葫芦巴叶/dried fenugreek leaves:herb,bi,nut
+意式油醋沙拉汁/Italian dressing:so,herb,fa=橄榄油,红酒醋,牛至
+@ax60.s3
+牧场沙拉酱/ranch dressing:dairy,herb,sa=酪乳,蛋黄酱,莳萝
+蓝纹奶酪沙拉酱/blue cheese dressing:dairy,sa,so=蓝纹奶酪,酸奶油
+阿尔弗雷多酱/alfredo sauce:dairy,fa,sm=奶油,黄油,帕玛森
+法式伯那西酱/béarnaise sauce:fa,herb,so=蛋黄,黄油,龙蒿
+@ax62.s2
+法式褐酱/demi-glace:um,vi,meat=骨头,洋葱
+速溶肉汁粉/gravy granules:sa,um,meat
+洋葱肉汁/onion gravy:um,sw,vi=洋葱,牛肉汤,面粉
+@ax64.s0
+日式出汁/dashi:um,sea,smoke=昆布,鲣节
+干鳀鱼高汤/dried anchovy broth:um,sea=鳀鱼,昆布
+鱼高汤/fish stock:um,sea=鱼,洋葱
+鲍汁/abalone sauce:um,sea,vi=鲍鱼,蚝油
+@ax64.s3
+印度黑盐/kala namak:sa,alk
+@ax53.s0
+素蚝油/vegetarian oyster sauce:um,sw,vi=香菇,酱油
+蘑菇调味精/mushroom seasoning powder:um,sa,earth=香菇,盐
+@ax55.s1
+印度藏茴香/ajwain:herb,ho,bi
+@ax55.s3
+草果/tsaoko:smoke,swsp
+中式卤料包/braising spice bag:swsp,spice=八角,桂皮,草果,月桂叶
+@ax56.s0
+土耳其辣椒碎/Aleppo pepper flakes:ho,sa,dry
+安乔辣椒/ancho chilli:ho,dry,sw
+瓜希柳辣椒/guajillo chilli:ho,berry
+布法罗辣酱/Buffalo sauce:ho,so,fa=辣椒酱,黄油
+霹雳霹雳辣酱/piri-piri sauce:ho,so,ci=小米辣,大蒜,柠檬汁
+蒜蓉辣酱/garlic chilli sauce:ho,sa,um=辣椒,大蒜
+泰式辣椒膏/nam prik pao:ho,sw,um=干辣椒,红葱头,虾米,罗望子
+恩奇拉达红酱/enchilada sauce:ho,spice,so=瓜希柳辣椒,番茄
+格鲁吉亚辣酱/adjika:ho,sa,herb=红辣椒碎,大蒜,葫芦巴
+@ax56.s1
+花椒油/Sichuan pepper oil:ti,fa=花椒,菜籽油
+木姜子/mountain pepper (litsea):ci,ti,herb
+黑椒汁/black pepper sauce:ho,um,vi=黑胡椒,洋葱,黄油
+柠檬胡椒粉/lemon pepper:ci,ho,sa=黑胡椒,柠檬皮
+@ax56.s2
+颗粒芥末酱/wholegrain mustard:ho,so,gr=芥末籽,醋
+蜂蜜芥末酱/honey mustard:sw,ho,so=黄芥末,蜂蜜
+巴伐利亚甜芥末/Bavarian sweet mustard:sw,ho,gr=芥末籽,红糖
+日式黄芥末/karashi mustard:ho,bi=芥末籽
+芥末粉/mustard powder:ho,bi,mepow=芥末籽
+黄咖喱酱/yellow curry paste:spice,ho=姜黄,香茅,红葱头
+帕能咖喱酱/panang curry paste:spice,nut,ho=干辣椒,花生,香茅
+@ax56.s3
+恰特玛莎拉/chaat masala:so,sa,spice=孜然,青芒果粉,印度黑盐
+青芒果粉/dried mango powder (amchur):so,trop=青芒果
+桑巴汤粉/sambar powder:spice,ho=芫荽籽,干辣椒,葫芦巴
+坦都里香料/tandoori masala:spice,ho=孜然,芫荽籽,辣椒粉
+孟加拉五籽香料/panch phoron:spice,bi=葫芦巴,黑种草,孜然,茴香籽
+塔可调味粉/taco seasoning:spice,sa,ho=辣椒粉,孜然,蒜粉
+卡真香料/Cajun seasoning:ho,herb,sa=甜椒粉,卡宴辣椒,蒜粉
+烧烤撒料/barbecue skewer spice:spice,ho,sa=孜然,辣椒粉,芝麻
+胭脂树籽/annatto:earth,spice
+@ax52.s0
+蒜盐/garlic salt:sa,veg=蒜粉,盐
+黎巴嫩蒜泥酱/toum:ho,fa,sm=大蒜,柠檬汁
+@ax46.s0
+罗望子酱/tamarind paste:so,sw=罗望子
+罗望子甜酸酱/tamarind chutney:so,sw,spice=罗望子,椰枣,印度粗糖
+芒果酸辣酱/mango chutney:sw,so,spice=芒果,醋,生姜
+@ax47.s2
+格鲁吉亚酸梅酱/tkemali sauce:so,herb,pome=李子,大蒜,芫荽籽
+@ax62.s1
+日式蛋黄酱/Japanese mayonnaise:fa,um,so=蛋黄,米醋,普通食用油

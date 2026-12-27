@@ -1,0 +1,242 @@
+{
+ "jmdict": {
+  "cite": "JMdict, Japanese-Multilingual Dictionary. Electronic Dictionary Research and Development Group (EDRDG). Downloaded 2026-12-24; used to check that headwords and senses are attested.",
+  "url": "https://www.edrdg.org/jmdict/j_jmdict.html",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "laj": {
+  "cite": "国立国語研究所. 日本言語地図解説 各図の説明 1. 大蔵省印刷局, 1966. (37 to 41: sweet, bland, salty, hot, sour.)",
+  "url": "https://repository.ninjal.ac.jp/record/1567/files/kkrep_030_laj_1b_sv.pdf",
+  "type": "linguistic atlas",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kim2018": {
+  "cite": "金容美. 味覚を表現する形容詞の意味構造と語彙体系. 博士論文, 中央大学大学院文学研究科, 2018 (year from the PDF metadata).",
+  "url": "https://chuo-u.repo.nii.ac.jp/record/10574/files/LEDK00122_zenbun_KIM.pdf",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "matsuo2014": {
+  "cite": "松尾章子. 食べ物のおいしさを表すことばに関する研究. 博士論文, 2014. (Counts words of deliciousness in the manga Oishinbo.)",
+  "url": "https://kpu.repo.nii.ac.jp/record/76/files/2014_G43_Matsuo.pdf",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tachibana2023": {
+  "cite": "立花伸一. テキストマイニングを用いた味覚表現の意図理解に関する研究. 博士論文, 筑波大学, 2023.",
+  "url": "https://tsukuba.repo.nii.ac.jp/record/2008109/files/DA010779.pdf",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jsai2016": {
+  "cite": "福本淳一. 日本酒の味表現の分析. 第30回人工知能学会全国大会, 3M4-OS-20b-3, 2016.",
+  "url": "https://www.ai-gakkai.or.jp/jsai2016/webprogram/2016/pdf/409.pdf",
+  "type": "conference paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "osawa2019": {
+  "cite": "大澤由実. 現代日本におけるうま味の認識とその構築. 国立民族学博物館研究報告 44(2): 379-405, 2019.",
+  "url": "https://doi.org/10.15021/00009452",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nta_tasting": {
+  "cite": "国税庁. 酒類販売管理研修モデルテキスト（令和8年版）, きき酒用語.",
+  "url": "https://www.nta.go.jp/taxes/sake/hambai/moderutekisuto/pdf/r08_07_07.pdf",
+  "type": "government training text",
+  "licence": "cited as reference only"
+ },
+ "nta_awamori": {
+  "cite": "沖縄国税事務所. 泡盛の香味に関する品質評価用語体系表 第2版, 2025.",
+  "url": "https://www.nta.go.jp/about/organization/okinawa/sake/flavor_wheel/pdf/17.pdf",
+  "type": "sensory vocabulary",
+  "licence": "cited as reference only"
+ },
+ "nta_abc": {
+  "cite": "東京国税局. 日本酒（清酒）に関するもの: 日本酒の温度による呼び方.",
+  "url": "https://www.nta.go.jp/about/organization/tokyo/sake/abc/abc-sake.htm",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "nta_beer": {
+  "cite": "東京国税局. テーマ07 ビールについて学ぼう！ ビールの味って？？, 2023.",
+  "url": "https://www.nta.go.jp/about/organization/tokyo/sake/seminar/r5/2305/taste.htm",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "naro_tea": {
+  "cite": "山口優一. 日本茶の品質評価の現状と展望. 野菜茶業研究所 (NARO), pp. 129 ff. (Tables 1, 2 and 4: tea judging terms.)",
+  "url": "https://www.naro.go.jp/PUBLICITY_REPORT/publication/archive/files/vt_s_3_5-2.pdf",
+  "type": "research review",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nadaken": {
+  "cite": "灘酒研究会. Kiki-zake yōgo（きき酒用語）.",
+  "url": "https://nada-ken.com/main/en/?p=373",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nippon_sake": {
+  "cite": "nippon.com. 日本酒ガイド記事 gu002004.",
+  "url": "https://www.nippon.com/ja/guide-to-japan/gu002004/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ajinomoto_umami": {
+  "cite": "味の素株式会社. うま味について.",
+  "url": "https://www.ajinomoto.co.jp/company/jp/rd/our_innovation/umami/about_umami/",
+  "type": "company web page",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "takara": {
+  "cite": "宝酒造 業務用調味料. 苦味とえぐみを持つ食材と、その抑え方.",
+  "url": "https://chomiryo.takarashuzo.co.jp/knowledge/detail/85",
+  "type": "company web page",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "alic2022": {
+  "cite": "宇都宮由佳. 山口・九州地方における甘いしょうゆの歴史としょうゆと砂糖の関係. 砂糖類・でん粉情報 2022年9月号, 農畜産業振興機構.",
+  "url": "https://www.alic.go.jp/content/001249652.pdf",
+  "type": "research report",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kikkoman2016": {
+  "cite": "キッコーマン国際食文化研究センター. FOOD CULTURE No.26 特集 しょうゆと郷土料理, 2016.",
+  "url": "https://www.kikkoman.com/jp/kiifc/publication/foodculture/pdf/no26_j.pdf",
+  "type": "research magazine",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "keihan_miso": {
+  "cite": "京阪グループ. 京都ツウのススメ 第211回 京都と味噌, 2026.",
+  "url": "https://www.keihan.co.jp/navi/kyoto_tsu/tsu202603.html",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "funjapan_kyoto": {
+  "cite": "秋山香織. 京都弁とは別物？京ことばの特徴と例文一覧. FUN! JAPAN, 2025.",
+  "url": "https://www.fun-japan.jp/jp/articles/14126",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "serai_okinawa": {
+  "cite": "鳥居美砂. 真夏の島野菜「モーウイ」を使った沖縄伝統のイリチー料理. サライ.jp, 2017.",
+  "url": "https://serai.jp/gourmet/235017",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "macaroni2019": {
+  "cite": "muccinpurin. 話題のシビ辛を家で！カルディ「花椒塩」. macaroni.",
+  "url": "https://macaro-ni.jp/73041",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aichinow": {
+  "cite": "愛知県. 名古屋ならではの味を満喫. Aichi Now.",
+  "url": "https://aichinow.pref.aichi.jp/omotenashiaichi/column_detail/6/",
+  "type": "government web page",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mlit_shojin": {
+  "cite": "観光庁多言語解説文データベース. Shōjin ryōri (Temple cuisine), R2-01279.",
+  "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01279.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "delish_kaiseki": {
+  "cite": "デリッシュキッチン. 懐石料理とは？会席料理や割烹料理との違いや歴史を徹底解説, 2025 update.",
+  "url": "https://delishkitchen.tv/articles/954",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "goodluck_kaiseki": {
+  "cite": "GOOD LUCK TRIP編集部. 日本の伝統料理「懐石料理」とは？, 2026 update.",
+  "url": "https://www.gltjp.com/ja/article/item/20750/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "compiler_ja": {
+  "cite": "Compiler's judgement (Japanese, part A): general usage in Japanese menus, cookbooks and packaging; no single published source consulted for the point it supports.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ },
+ "maff_tokyo": {
+  "cite": "農林水産省. うちの郷土料理 東京都.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/tokyo.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_kyoto": {
+  "cite": "農林水産省. うちの郷土料理 京都府.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/kyoto.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_osaka": {
+  "cite": "農林水産省. うちの郷土料理 大阪府.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/osaka.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_aichi": {
+  "cite": "農林水産省. うちの郷土料理 愛知県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/aichi.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_hokkaido": {
+  "cite": "農林水産省. うちの郷土料理 北海道.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/hokkaido.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_okinawa": {
+  "cite": "農林水産省. うちの郷土料理 沖縄県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/okinawa.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_kagawa": {
+  "cite": "農林水産省. うちの郷土料理 香川県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/kagawa.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_fukuoka": {
+  "cite": "農林水産省. うちの郷土料理 福岡県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/fukuoka.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_akita": {
+  "cite": "農林水産省. うちの郷土料理 秋田県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/akita.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_kochi": {
+  "cite": "農林水産省. うちの郷土料理 高知県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/kochi.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_nagasaki": {
+  "cite": "農林水産省. うちの郷土料理 長崎県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/nagasaki.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_kagoshima": {
+  "cite": "農林水産省. うちの郷土料理 鹿児島県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/kagoshima.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ },
+ "maff_ishikawa": {
+  "cite": "農林水産省. うちの郷土料理 石川県.",
+  "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/area_stories/ishikawa.html",
+  "type": "government web page",
+  "licence": "cited as reference only"
+ }
+}

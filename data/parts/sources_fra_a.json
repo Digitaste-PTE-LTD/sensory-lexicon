@@ -1,0 +1,134 @@
+{
+ "tlfi": {
+  "cite": "ATILF (CNRS, Université de Lorraine). Trésor de la langue française informatisé, consulted through CNRTL.",
+  "url": "https://www.cnrtl.fr/definition/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "larousse": {
+  "cite": "Larousse. Dictionnaire de français, online version.",
+  "url": "https://www.larousse.fr/dictionnaires/francais/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wiktfr": {
+  "cite": "Wiktionnaire, le dictionnaire libre (French-language Wiktionary).",
+  "url": "https://fr.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "hachette_vin": {
+  "cite": "Guide Hachette des Vins. Les mots du vin : le glossaire, online version.",
+  "url": "https://www.hachette-vins.com/tout-sur-le-vin/glossaire-vins/",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "iso5492fr92": {
+  "cite": "ISO 5492:1992 (E/F). Sensory analysis, vocabulary / Analyse sensorielle, vocabulaire (bilingual first edition; superseded by ISO 5492:2008).",
+  "url": "https://cdn.standards.iteh.ai/samples/11533/afab8070f1164ff183c16d4d06322ef2/ISO-5492-1992.pdf",
+  "type": "standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gdt": {
+  "cite": "Office québécois de la langue française. Grand dictionnaire terminologique (Vitrine linguistique): entries goût, saveur âcre, goût métallique, crème sure, lait sur, boisson gazeuse.",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/",
+  "type": "terminology database",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bdlp": {
+  "cite": "Base de données lexicographiques panfrancophone (BDLP): bases Belgique (goûter 01, 02; goût), La Réunion (goûté; cari; massalé), Louisiane (goûtable), Québec (ragoûtant), Suisse (tiède).",
+  "url": "https://www.bdlp.org/",
+  "type": "dictionary database",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi2011_fr": {
+  "cite": "Conseil oléicole international. COI/T.20/Doc. nº 15/Rév. 4. Analyse sensorielle de l'huile d'olive, méthode d'évaluation organoleptique de l'huile d'olive vierge, 2011.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2022/10/COI-T20-Doc.-15-REV-4-2011Fr.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "gaultmillau_oil": {
+  "cite": "Gault&Millau. Tout comprendre au langage de l'huile d'olive.",
+  "url": "https://fr.gaultmillau.com/fr/news/tout-comprendre-au-langage-de-l-huile-d-olive",
+  "type": "web glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "graindexpert": {
+  "cite": "Grain d'Expert. Glossaire du café.",
+  "url": "https://graindexpert.fr/glossaire/",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idealwine": {
+  "cite": "iDealwine. Les 10 expressions indispensables de la dégustation.",
+  "url": "https://www.idealwine.net/les-10-expressions-indispensables-de-la-degustation",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lalanguefrancaise": {
+  "cite": "La langue française. Dictionnaire: écœurant.",
+  "url": "https://www.lalanguefrancaise.com/dictionnaire/definition/ecoeurant",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "quebeccite": {
+  "cite": "Québec Cité (tourism office of Québec City). Expressions québécoises; 9 spécialités culinaires québécoises.",
+  "url": "https://www.quebec-cite.com/fr/restaurants-quebec/specialites-quebecoises",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "thelocal": {
+  "cite": "The Local France. French expression of the day: Jus de chaussette, 15 December 2020.",
+  "url": "https://www.thelocal.fr/20201215/french-expression-of-the-day-jus-de-chaussette",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "slate_paon": {
+  "cite": "Nau J.-Y. Paon (queue de). Slate.fr.",
+  "url": "https://www.slate.fr/story/26523/vin-queue-de-paon",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "expressio": {
+  "cite": "Expressio, Reverso. Un goût de revenez-y.",
+  "url": "https://www.expressio.fr/expressions/un-gout-de-revenez-y",
+  "type": "web dictionary of idioms",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "quechoisir_beurre": {
+  "cite": "UFC-Que Choisir. Guide d'achat: beurre.",
+  "url": "https://www.quechoisir.org/guide-d-achat-beurre-n7235/",
+  "type": "consumer guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "colmar": {
+  "cite": "Office de tourisme de Colmar. Alsatian gastronomy.",
+  "url": "https://tourisme-colmar.com/en/eat-drink/to-eat-gastronomy/gastronomie-alsacienne",
+  "type": "web page",
+  "licence": "see site for terms"
+ },
+ "unesco_attieke": {
+  "cite": "UNESCO. Attiéké, Representative List of the Intangible Cultural Heritage of Humanity (Côte d'Ivoire).",
+  "url": "https://ich.unesco.org/fr/RL/02086",
+  "type": "web page",
+  "licence": "see site for terms"
+ },
+ "wpfr": {
+  "cite": "Wikipédia, l'encyclopédie libre. Articles Cuisine provençale, normande, bretonne, bourguignonne, gasconne, antillaise, réunionnaise, belge, québécoise, ivoirienne.",
+  "url": "https://fr.wikipedia.org/",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "usage_fra": {
+  "cite": "Compiler's judgement from general current French usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "compiler_fra": {
+  "cite": "Compiler's synthesis (cuisines of the French-speaking world): sensory description written from general knowledge; the opened reference pages cover dishes and ingredients only.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

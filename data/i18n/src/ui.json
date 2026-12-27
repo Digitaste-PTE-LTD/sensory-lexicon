@@ -1,0 +1,918 @@
+{
+ "ab": {
+  "en": "Information",
+  "zh": "信息"
+ },
+ "srcUse": {
+  "en": "The editor’s judgement from everyday usage, with no dictionary or paper behind it.",
+  "zh": "编者根据日常用例判断，没有词典或论文依据。"
+ },
+ "srcCorp": {
+  "en": "Checked in public recipe and review corpora to confirm that people use it.",
+  "zh": "在公开的菜谱和点评语料里查过，确认有人这样用。"
+ },
+ "title": {
+  "en": "Atlas of sensory words",
+  "zh": "感官词语图鉴"
+ },
+ "sub": {
+  "en": "Flavour is the base. See how each language names it, where a word exists and where none does.",
+  "zh": "以风味为底，看每种语言怎样给它命名，哪里有词，哪里没有。"
+ },
+ "subLang": {
+  "en": "Language is the base. See how its words are built, then follow a word to the flavours it names.",
+  "zh": "以语言为底，看它的词怎样构成，再顺着词找到风味。"
+ },
+ "loading": {
+  "en": "Loading the lexicon",
+  "zh": "正在载入词库"
+ },
+ "err": {
+  "en": "did not load",
+  "zh": "没有载入"
+ },
+ "noGL": {
+  "en": "This device cannot draw the 3D view. WebGL is needed.",
+  "zh": "这台设备无法显示三维图，需要 WebGL。"
+ },
+ "hint": {
+  "en": "Drag to orbit, pinch to zoom, tap a node",
+  "zh": "拖动旋转，双指缩放，点击节点"
+ },
+ "hintW": {
+  "en": "Drag to orbit, scroll to zoom, click a node",
+  "zh": "拖动旋转，滚轮缩放，点击节点"
+ },
+ "disc": {
+  "en": "Mappings are editorial judgements and open to correction",
+  "zh": "词义对应为编者判断，欢迎指正"
+ },
+ "pause": {
+  "en": "Pause motion",
+  "zh": "暂停转动"
+ },
+ "resume": {
+  "en": "Resume motion",
+  "zh": "继续转动"
+ },
+ "search": {
+  "en": "Search",
+  "zh": "搜索"
+ },
+ "ph": {
+  "en": "Word, romanization, English gloss, flavour or cuisine",
+  "zh": "词语、拼音、英文释义、风味或菜系"
+ },
+ "none": {
+  "en": "No match",
+  "zh": "没有匹配的条目"
+ },
+ "closeS": {
+  "en": "Close search",
+  "zh": "关闭搜索"
+ },
+ "langTo": {
+  "en": "Interface language",
+  "zh": "界面语言"
+ },
+ "close": {
+  "en": "Close",
+  "zh": "关闭"
+ },
+ "back2": {
+  "en": "Back to overview",
+  "zh": "返回全景"
+ },
+ "clear": {
+  "en": "Clear filters",
+  "zh": "清除筛选"
+ },
+ "layers": {
+  "en": "Layers",
+  "zh": "图层"
+ },
+ "lgCount": {
+  "en": "links",
+  "zh": "连线条数"
+ },
+ "lgHint": {
+  "en": "Click a layer to show or hide it.",
+  "zh": "点击可显示或隐藏该图层。"
+ },
+ "tax": {
+  "en": "Taxonomy",
+  "zh": "体系"
+ },
+ "itm": {
+  "en": "Items",
+  "zh": "条目"
+ },
+ "map": {
+  "en": "Flavour",
+  "zh": "风味"
+ },
+ "rel": {
+  "en": "Word relations",
+  "zh": "词间"
+ },
+ "cui": {
+  "en": "Cuisine",
+  "zh": "菜系"
+ },
+ "itmD": {
+  "en": "Each word linked to concrete things: the compound that causes the sensation, the source it names, the food it is said of.",
+  "zh": "每个词连到具体的东西：引起这种感觉的化合物、它所指的来源、常用它形容的食物。"
+ },
+ "names": {
+  "en": "Names",
+  "zh": "所指"
+ },
+ "cause": {
+  "en": "Caused by",
+  "zh": "成因"
+ },
+ "said_of": {
+  "en": "Said of",
+  "zh": "常形容"
+ },
+ "kCmp": {
+  "en": "Compound",
+  "zh": "化合物"
+ },
+ "gCmp": {
+  "en": "Compounds",
+  "zh": "化合物"
+ },
+ "gSrc": {
+  "en": "Sources and foods",
+  "zh": "来源与食物"
+ },
+ "gFl": {
+  "en": "Flavours",
+  "zh": "风味"
+ },
+ "gRel": {
+  "en": "Related words",
+  "zh": "相关的词"
+ },
+ "gW": {
+  "en": "Words for it",
+  "zh": "用到它的词"
+ },
+ "gW2": {
+  "en": "Words for the same group",
+  "zh": "同类里的词"
+ },
+ "gIn": {
+  "en": "Belongs to",
+  "zh": "所属"
+ },
+ "gMore": {
+  "en": "{n} more in the entry on the right",
+  "zh": "另有 {n} 个，见右侧词条"
+ },
+ "gMoreP": {
+  "en": "{n} more in the entry below",
+  "zh": "另有 {n} 个，见下方词条"
+ },
+ "hItm": {
+  "en": "What it is linked to",
+  "zh": "具体连到什么"
+ },
+ "taxD": {
+  "en": "Flavour sources and stimuli: {dom} domains, {ax} axes, {sub} subfamilies and {it} sources.",
+  "zh": "风味来源与刺激：{dom} 个感官域、{ax} 个风味轴、{sub} 个子类和 {it} 个来源。"
+ },
+ "mapD": {
+  "en": "Each word linked to the flavours it names: exact, close, broader, narrower or related.",
+  "zh": "每个词连到它所命名的风味，关系分为等同、接近、更宽、更窄和相关。"
+ },
+ "relD": {
+  "en": "How words relate and how alike their descriptions are. The brighter the line, the closer the two words.",
+  "zh": "词与词的关系和描述的相似程度。线越亮，两个词说的越接近。"
+ },
+ "cuiD": {
+  "en": "Each cuisine linked to the words it relies on. Signature words are drawn brighter.",
+  "zh": "每个菜系连到它常用的词，标志性的词连线更亮。"
+ },
+ "flv": {
+  "en": "Flavour similarity",
+  "zh": "风味相似"
+ },
+ "flvD": {
+  "en": "Two sources that languages describe with the same or like words. The brighter the line, the more alike.",
+  "zh": "两种来源在各语言里被同样或相近的词形容。线越亮越像。"
+ },
+ "sim": {
+  "en": "Similar",
+  "zh": "相似"
+ },
+ "hSim": {
+  "en": "Most similar flavours",
+  "zh": "最相近的风味"
+ },
+ "simBoth": {
+  "en": "{n} words in common",
+  "zh": "共用 {n} 个词"
+ },
+ "hRelS": {
+  "en": "similarity",
+  "zh": "相似度"
+ },
+ "fMod": {
+  "en": "Sense",
+  "zh": "感官"
+ },
+ "fEq": {
+  "en": "English equivalent",
+  "zh": "英语对应"
+ },
+ "fView": {
+  "en": "View",
+  "zh": "视图"
+ },
+ "vWords": {
+  "en": "Flavour",
+  "zh": "风味"
+ },
+ "vLang": {
+  "en": "Language",
+  "zh": "语言"
+ },
+ "vGaps": {
+  "en": "Gaps",
+  "zh": "空缺"
+ },
+ "fGap": {
+  "en": "Exposure and naming",
+  "zh": "暴露与命名"
+ },
+ "all": {
+  "en": "All",
+  "zh": "全部"
+ },
+ "taste": {
+  "en": "Taste",
+  "zh": "味觉"
+ },
+ "chem": {
+  "en": "Chemesthesis",
+  "zh": "化学感觉"
+ },
+ "temp": {
+  "en": "Temperature",
+  "zh": "温度"
+ },
+ "texture": {
+  "en": "Texture",
+  "zh": "质地"
+ },
+ "aroma": {
+  "en": "Aroma",
+  "zh": "香气"
+ },
+ "overall": {
+  "en": "Overall",
+  "zh": "综合"
+ },
+ "eqAll": {
+  "en": "All",
+  "zh": "全部"
+ },
+ "eqPartial": {
+  "en": "Partial",
+  "zh": "部分对应"
+ },
+ "eqNone": {
+  "en": "No equivalent",
+  "zh": "无对应"
+ },
+ "total": {
+  "en": "{l} sensory words",
+  "zh": "个{l}感官词语"
+ },
+ "totNone": {
+  "en": "of {n} {l} words have no English equivalent",
+  "zh": "个{l}词语没有英语对应词，全部共 {n} 个"
+ },
+ "totPartial": {
+  "en": "of {n} {l} words have only a partial English equivalent",
+  "zh": "个{l}词语只有部分对应的英语词，全部共 {n} 个"
+ },
+ "totFil": {
+  "en": "of {n} words match the filters",
+  "zh": "个词符合当前筛选，全部共 {n} 个"
+ },
+ "totGap": {
+  "en": "{l}: {c}",
+  "zh": "{l}：{c}"
+ },
+ "lxTitle": {
+  "en": "Language",
+  "zh": "语言"
+ },
+ "planned": {
+  "en": "In preparation",
+  "zh": "待编"
+ },
+ "batch2": {
+  "en": "Second batch",
+  "zh": "第二批"
+ },
+ "words": {
+  "en": "words",
+  "zh": "词"
+ },
+ "cuisines": {
+  "en": "cuisines",
+  "zh": "菜系"
+ },
+ "kRoot": {
+  "en": "Flavour sources and stimuli",
+  "zh": "风味来源与刺激"
+ },
+ "kDom": {
+  "en": "Domain",
+  "zh": "感官域"
+ },
+ "kAx": {
+  "en": "Axis",
+  "zh": "风味轴"
+ },
+ "kSub": {
+  "en": "Subfamily",
+  "zh": "子类"
+ },
+ "kIt": {
+  "en": "Source",
+  "zh": "来源"
+ },
+ "kCui": {
+  "en": "Cuisine",
+  "zh": "菜系"
+ },
+ "kGrp": {
+  "en": "How the word is built",
+  "zh": "构词方式"
+ },
+ "kLang": {
+  "en": "Language",
+  "zh": "语言"
+ },
+ "nOf": {
+  "en": "{n} words",
+  "zh": "{n} 个词"
+ },
+ "openL": {
+  "en": "Open this language",
+  "zh": "打开这种语言"
+ },
+ "howAbstract": {
+  "en": "Dedicated word",
+  "zh": "专门的词"
+ },
+ "howSource": {
+  "en": "Named by source",
+  "zh": "借来源命名"
+ },
+ "howCompound": {
+  "en": "Compound",
+  "zh": "复合词"
+ },
+ "howBorrowed": {
+  "en": "Loanword",
+  "zh": "外来词"
+ },
+ "howIdeophone": {
+  "en": "Sound-symbolic",
+  "zh": "拟声拟态"
+ },
+ "howPhrase": {
+  "en": "Phrase",
+  "zh": "短语"
+ },
+ "howMetaphor": {
+  "en": "Carried over from another sense",
+  "zh": "借自别的感觉"
+ },
+ "addedBy": {
+  "en": "Added from {l}",
+  "zh": "由{l}补充"
+ },
+ "addedN": {
+  "en": "Added from {n} languages",
+  "zh": "由 {n} 种语言共同补充"
+ },
+ "hExp": {
+  "en": "Exposure",
+  "zh": "暴露"
+ },
+ "unknown": {
+  "en": "Unknown",
+  "zh": "未知"
+ },
+ "expCredit": {
+  "en": "Exposure data: ",
+  "zh": "暴露数据："
+ },
+ "expName": {
+  "en": "Global sensory atlas",
+  "zh": "全球感官图鉴"
+ },
+ "expRange": {
+  "en": "Range across {n} flavour regions: {lo} to {hi}",
+  "zh": "各风味区 {lo} 至 {hi}（{n} 个风味区）"
+ },
+ "sal": {
+  "en": "Texture wording",
+  "zh": "质地用词"
+ },
+ "howMix": {
+  "en": "How it is named",
+  "zh": "命名方式"
+ },
+ "expRow": {
+  "en": "Exposure",
+  "zh": "暴露"
+ },
+ "adj": {
+  "en": "Adjective",
+  "zh": "形容词"
+ },
+ "noun": {
+  "en": "Noun",
+  "zh": "名词"
+ },
+ "verb": {
+  "en": "Verb",
+  "zh": "动词"
+ },
+ "ideophone": {
+  "en": "Ideophone",
+  "zh": "拟态词"
+ },
+ "phrase": {
+  "en": "Phrase",
+  "zh": "短语"
+ },
+ "term": {
+  "en": "Term",
+  "zh": "术语"
+ },
+ "everyday": {
+  "en": "Everyday",
+  "zh": "日常用语"
+ },
+ "professional": {
+  "en": "Professional",
+  "zh": "专业用语"
+ },
+ "literary": {
+  "en": "Literary",
+  "zh": "书面语"
+ },
+ "colloquial": {
+  "en": "Colloquial",
+  "zh": "口语"
+ },
+ "internet": {
+  "en": "Internet slang",
+  "zh": "网络用语"
+ },
+ "regional": {
+  "en": "Regional",
+  "zh": "方言"
+ },
+ "exact": {
+  "en": "Exact",
+  "zh": "等同"
+ },
+ "close2": {
+  "en": "Close",
+  "zh": "接近"
+ },
+ "broader": {
+  "en": "Broader",
+  "zh": "更宽"
+ },
+ "narrower": {
+  "en": "Narrower",
+  "zh": "更窄"
+ },
+ "related": {
+  "en": "Related",
+  "zh": "相关"
+ },
+ "syn": {
+  "en": "Synonym",
+  "zh": "近义"
+ },
+ "ant": {
+  "en": "Antonym",
+  "zh": "反义"
+ },
+ "scale": {
+  "en": "Same scale",
+  "zh": "程度相邻"
+ },
+ "comp": {
+  "en": "Contains",
+  "zh": "含有"
+ },
+ "compIn": {
+  "en": "Part of",
+  "zh": "用于复合词"
+ },
+ "cf": {
+  "en": "See also",
+  "zh": "参见"
+ },
+ "signature": {
+  "en": "Signature",
+  "zh": "标志性"
+ },
+ "common": {
+  "en": "Common",
+  "zh": "常用"
+ },
+ "vPlus": {
+  "en": "Positive",
+  "zh": "褒义"
+ },
+ "vMinus": {
+  "en": "Negative",
+  "zh": "贬义"
+ },
+ "vZero": {
+  "en": "Neutral",
+  "zh": "中性"
+ },
+ "vBoth": {
+  "en": "Positive or negative",
+  "zh": "褒贬皆可"
+ },
+ "general": {
+  "en": "General",
+  "zh": "通用"
+ },
+ "tea": {
+  "en": "Tea",
+  "zh": "茶"
+ },
+ "baijiu": {
+  "en": "Baijiu",
+  "zh": "白酒"
+ },
+ "wine": {
+  "en": "Wine",
+  "zh": "葡萄酒"
+ },
+ "coffee": {
+  "en": "Coffee",
+  "zh": "咖啡"
+ },
+ "cooking": {
+  "en": "Cooking",
+  "zh": "烹饪"
+ },
+ "sake": {
+  "en": "Sake",
+  "zh": "清酒"
+ },
+ "beer": {
+  "en": "Beer",
+  "zh": "啤酒"
+ },
+ "oil": {
+  "en": "Olive oil",
+  "zh": "橄榄油"
+ },
+ "spirits": {
+  "en": "Spirits",
+  "zh": "烈酒"
+ },
+ "chocolate": {
+  "en": "Chocolate",
+  "zh": "巧克力"
+ },
+ "cheese": {
+  "en": "Cheese",
+  "zh": "奶酪"
+ },
+ "ham": {
+  "en": "Ham",
+  "zh": "火腿"
+ },
+ "perfume": {
+  "en": "Perfume",
+  "zh": "香水"
+ },
+ "honey": {
+  "en": "Honey",
+  "zh": "蜂蜜"
+ },
+ "bread": {
+  "en": "Bread",
+  "zh": "面包"
+ },
+ "meat": {
+  "en": "Meat",
+  "zh": "肉类"
+ },
+ "dates": {
+  "en": "Dates",
+  "zh": "椰枣"
+ },
+ "chilli": {
+  "en": "Chilli",
+  "zh": "辣椒"
+ },
+ "eqFull": {
+  "en": "English has a plain equivalent.",
+  "zh": "英语有直接对应的词。"
+ },
+ "eqPartialV": {
+  "en": "Partial: the closest English word loses real nuance.",
+  "zh": "只有部分对应：最接近的英语词丢失了一些含义。"
+ },
+ "eqNoneV": {
+  "en": "No equivalent: English needs a paraphrase.",
+  "zh": "英语没有对应的词，需要用一句话解释。"
+ },
+ "tFull": {
+  "en": "English equivalent",
+  "zh": "有英语对应"
+ },
+ "tPartial": {
+  "en": "Partial in English",
+  "zh": "英语部分对应"
+ },
+ "tNone": {
+  "en": "No English equivalent",
+  "zh": "英语无对应"
+ },
+ "lit": {
+  "en": "Literally",
+  "zh": "字面义"
+ },
+ "reg": {
+  "en": "Register",
+  "zh": "语域"
+ },
+ "val": {
+  "en": "Valence",
+  "zh": "褒贬"
+ },
+ "use": {
+  "en": "Used in",
+  "zh": "使用场合"
+ },
+ "region": {
+  "en": "Region",
+  "zh": "地区"
+ },
+ "alt": {
+  "en": "Also written",
+  "zh": "亦作"
+ },
+ "hAnch": {
+  "en": "Mapped flavours",
+  "zh": "对应的风味"
+ },
+ "hEn": {
+  "en": "In English",
+  "zh": "英语里怎么说"
+ },
+ "hFoods": {
+  "en": "Typical foods",
+  "zh": "典型食物"
+ },
+ "hEx": {
+  "en": "Example",
+  "zh": "例句"
+ },
+ "hNote": {
+  "en": "Note",
+  "zh": "说明"
+ },
+ "hRel": {
+  "en": "Related words",
+  "zh": "相关词语"
+ },
+ "hCui": {
+  "en": "Cuisines that use it",
+  "zh": "使用这个词的菜系"
+ },
+ "hSrc": {
+  "en": "References",
+  "zh": "参考文献"
+ },
+ "confHigh": {
+  "en": "Dictionary sense",
+  "zh": "词典义项"
+ },
+ "confMedium": {
+  "en": "Editorial judgement",
+  "zh": "编者判断"
+ },
+ "mech": {
+  "en": "Mechanism",
+  "zh": "机制"
+ },
+ "domain": {
+  "en": "Domain",
+  "zh": "感官域"
+ },
+ "group": {
+  "en": "Group",
+  "zh": "分组"
+ },
+ "axis": {
+  "en": "Axis",
+  "zh": "风味轴"
+ },
+ "subf": {
+  "en": "Subfamily",
+  "zh": "子类"
+ },
+ "en": {
+  "en": "English name",
+  "zh": "英文名"
+ },
+ "hUp": {
+  "en": "Belongs to",
+  "zh": "所属"
+ },
+ "hWords": {
+  "en": "Words mapped here",
+  "zh": "对应到这里的词"
+ },
+ "hSubs": {
+  "en": "Subfamilies",
+  "zh": "子类"
+ },
+ "hItems": {
+  "en": "Sources",
+  "zh": "来源"
+ },
+ "hAxes": {
+  "en": "Axes",
+  "zh": "风味轴"
+ },
+ "noWords": {
+  "en": "No {l} word is mapped here yet.",
+  "zh": "{l}词库里暂时没有对应到这里的词。"
+ },
+ "motto": {
+  "en": "Motto",
+  "zh": "口诀"
+ },
+ "hSig": {
+  "en": "Signature words",
+  "zh": "标志性的词"
+ },
+ "hCom": {
+  "en": "Common words",
+  "zh": "常用的词"
+ },
+ "hDish": {
+  "en": "Dishes",
+  "zh": "代表菜"
+ },
+ "hSense": {
+  "en": "Related flavours",
+  "zh": "相关风味"
+ },
+ "nWords": {
+  "en": "Words",
+  "zh": "词"
+ },
+ "nMap": {
+  "en": "Mapping",
+  "zh": "对应"
+ },
+ "nRel": {
+  "en": "Relations",
+  "zh": "词间"
+ },
+ "nCui": {
+  "en": "Cuisines",
+  "zh": "菜系"
+ },
+ "nSub": {
+  "en": "Subfamilies",
+  "zh": "子类"
+ },
+ "nIt": {
+  "en": "Sources",
+  "zh": "来源"
+ },
+ "nAx": {
+  "en": "Axes",
+  "zh": "风味轴"
+ },
+ "nDish": {
+  "en": "Dishes",
+  "zh": "代表菜"
+ },
+ "skin": {
+  "en": "Switch light and dark ground",
+  "zh": "切换深浅底色"
+ },
+ "aOpen": {
+  "en": "Ask the atlas",
+  "zh": "问词库"
+ },
+ "aTitle": {
+  "en": "Ask the atlas",
+  "zh": "问词库"
+ },
+ "aNew": {
+  "en": "Start over",
+  "zh": "重新开始"
+ },
+ "aSend": {
+  "en": "Send",
+  "zh": "发送"
+ },
+ "aTry": {
+  "en": "Try asking",
+  "zh": "试着问"
+ },
+ "aPh": {
+  "en": "Ask the atlas, e.g. how do languages name an earthy smell?",
+  "zh": "问词库，比如：泥土的腥味在各种语言里怎么说？"
+ },
+ "aDisc": {
+  "en": "Answers are written by AI from the lexicon and can be wrong; the entries are the record.",
+  "zh": "回答由 AI 查词库后生成，可能有误；以词条为准。"
+ },
+ "aLead": {
+  "en": "Look for words in your own words. The answer takes you to the words and flavours it talks about, and changes language when it needs to.",
+  "zh": "用你的话来找词。回答会带你到图上相关的词和风味，需要时切换语言。"
+ },
+ "aS1": {
+  "en": "Which Chinese words have no English equivalent?",
+  "zh": "哪些中文词是英语里没有的？"
+ },
+ "aS2": {
+  "en": "Do Japanese and Korean have a word for the Chinese fishy smell, 腥?",
+  "zh": "「腥」在日语和韩语里有对应的词吗？"
+ },
+ "aS3": {
+  "en": "Which languages have a word of their own for the smell of banana?",
+  "zh": "香蕉的气味，哪些语言有专门的词？"
+ },
+ "aShow": {
+  "en": "Opened on the graph",
+  "zh": "已在图上打开"
+ },
+ "aOpenCard": {
+  "en": "See the entry",
+  "zh": "看词条"
+ },
+ "aBusy": {
+  "en": "Looking through the lexicon",
+  "zh": "正在查词库"
+ },
+ "aErrCfg": {
+  "en": "Ask the atlas is not connected to a model here. Use search, or click a word on the graph.",
+  "zh": "问词库还没有连上模型。可以先用右上角的搜索，或直接点图上的词。"
+ },
+ "aErrRate": {
+  "en": "Too many questions in a short time. Try again in a moment.",
+  "zh": "提问太频繁了，请稍后再试。"
+ },
+ "aErrNet": {
+  "en": "No answer came back this time. Please try again.",
+  "zh": "这次没有拿到回答，请再试一次。"
+ },
+ "aFound": {
+  "en": "Found on the graph:",
+  "zh": "在图上找到："
+ },
+ "via": {
+  "en": "via",
+  "zh": "经由"
+ },
+ "sep": {
+  "en": ", ",
+  "zh": "，"
+ },
+ "sep2": {
+  "en": ", ",
+  "zh": "、"
+ },
+ "colon": {
+  "en": ": ",
+  "zh": "："
+ },
+ "open": {
+  "en": "Open",
+  "zh": "打开"
+ },
+ "link": {
+  "en": "Link",
+  "zh": "链接"
+ }
+}

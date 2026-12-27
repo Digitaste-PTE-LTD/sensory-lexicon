@@ -1,0 +1,28 @@
+{
+ "note": "Cards kept because people say them, but formed freely from the source, so they do not count as a settled word for the flavour.",
+ "ids": [
+  "cmn:菌香",
+  "cmn:葱香",
+  "cmn:蒜香",
+  "cmn:姜香",
+  "cmn:竹香",
+  "cmn:粽叶香",
+  "cmn:饭香",
+  "cmn:麦香",
+  "cmn:面香",
+  "cmn:醋香",
+  "cmn:咖喱味",
+  "cmn:孜然味",
+  "cmn:木姜子味",
+  "cmn:酸菜味",
+  "cmn:酸笋味"
+ ],
+ "not_naming": {
+  "note": "Cards mapped to the flavour although the word names something else (a colour, smell in general).",
+  "ids": [
+   "cmn:糖色",
+   "eng:smell",
+   "ind:bau kencur"
+  ]
+ }
+}

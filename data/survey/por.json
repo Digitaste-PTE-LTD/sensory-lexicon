@@ -1,0 +1,102 @@
+{
+ "lang": "por",
+ "best_overall": {
+  "n": null,
+  "what": "No count of general Portuguese taste, smell or texture words was found. The one large count is for wine: 1,054 sensory descriptors in 26 reference works",
+  "source": null
+ },
+ "sources": [
+  {
+   "n": 1054,
+   "what": "wine sensory descriptors in 26 glossaries, dictionaries and lexicons: gustatory 478, olfactory 271, visual 164, several senses 97, no single sense 44",
+   "kind": "domain",
+   "method": "entries of 26 works merged (9,521 entries, 3,833 different descriptors), then tagged by sense",
+   "authors": "author not visible on the pages read (doctoral thesis, Universidade NOVA de Lisboa)",
+   "year": null,
+   "title": "title not visible; thesis proposing DEASE, a dictionary of wine-tasting descriptors in Portuguese",
+   "venue": "doctoral thesis, https://run.unl.pt/handle/10362/169338",
+   "url": "https://run.unl.pt/bitstreams/aec4a19a-8206-4fc2-b415-c46fc796254c/download",
+   "read": "full",
+   "list": "not printed",
+   "list_url": "",
+   "note": "Read through a page-extraction tool, not line by line. The five parts sum to 1,054. The thesis's own split by word class (571 nouns, 461 adjectives, 14 verbs) sums to 1,046. 235 descriptors occur in only one work. Complete list not seen in the parts read. Year not visible; corpora run 2012 to 2021."
+  },
+  {
+   "n": 416,
+   "what": "candidate headwords for the same dictionary from real tasting notes: 219 nouns, 171 adjectives, 26 verbs (plus 2 loanwords)",
+   "kind": "domain",
+   "method": "corpus of 21,495 tasting notes, 780,585 tokens; lemmas with more than 100 occurrences, then selected",
+   "authors": "same thesis",
+   "year": null,
+   "title": "same thesis, chapter 5",
+   "venue": "doctoral thesis, Universidade NOVA de Lisboa",
+   "url": "https://run.unl.pt/bitstreams/aec4a19a-8206-4fc2-b415-c46fc796254c/download",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://run.unl.pt/bitstreams/aec4a19a-8206-4fc2-b415-c46fc796254c/download",
+   "note": "Read through a page-extraction tool, not line by line. The three lists are printed in sections 5.2.1 to 5.2.3 (pp. 160-188). 416 is the sum of the three. Not all are sense words; loanwords given as 3 in section 5.2.4 and 2 in the conclusion."
+  },
+  {
+   "n": 24,
+   "what": "aroma and odour descriptors for roasted coffee named in the Brazilian industry protocol",
+   "kind": "domain",
+   "method": "industry protocol",
+   "authors": "ABIC",
+   "year": 2026,
+   "title": "Cartilha Protocolo Brasileiro de Avaliação de Cafés Torrados",
+   "venue": "ABIC, Brazil",
+   "url": "https://www.abic.com.br/wp-content/uploads/2026/08/Cartilha-Protocolo-Brasileiro-de-Avaliacao-de-Cafes-Torrados-2026.pdf",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://www.abic.com.br/wp-content/uploads/2026/08/Cartilha-Protocolo-Brasileiro-de-Avaliacao-de-Cafes-Torrados-2026.pdf",
+   "note": "Counted from the text with synonym groups as one; not stated by ABIC."
+  },
+  {
+   "n": 7,
+   "what": "coffee attributes defined in a descriptive-analysis manual, plus 10 aroma groups",
+   "kind": "domain",
+   "method": "expert manual",
+   "authors": "Nascimento, M. O.; Celestino, S. M. C.; Oliveira, L. L.",
+   "year": 2023,
+   "title": "Manual de análise sensorial descritiva de café",
+   "venue": "Embrapa Cerrados, Documentos 405",
+   "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1156137/1/Doc-405-Sonia.pdf",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1156137/1/Doc-405-Sonia.pdf",
+   "note": "Tables 4 and 6."
+  },
+  {
+   "n": null,
+   "what": "standard sensory-analysis vocabulary; no term count seen for this language edition",
+   "kind": "standard",
+   "method": "committee standard",
+   "authors": "ISO",
+   "year": 2008,
+   "title": "ISO 5492:2008 Sensory analysis - Vocabulary (national edition)",
+   "venue": "ISO / national body",
+   "url": "https://www.target.com.br/produtos/normas-tecnicas/43435/nbriso5492-analise-sensorial-vocabulario",
+   "read": "citing",
+   "list": "paywalled",
+   "list_url": "",
+   "note": "ABNT NBR ISO 5492 exists as the Brazilian edition, sold by ABNT; the sales page could not be read."
+  }
+ ],
+ "our_count": 260,
+ "advice": "Use the printed candidate lists of the NOVA thesis (171 adjectives first, then nouns), keeping only words that also work for food, and the ABIC coffee words for Brazil. Texture has no published Portuguese list: build it from dictionaries and check against the Spanish terms of Antmann et al. Judgement, not a published figure: 400 to 500 entries, with Portugal and Brazil tagged.",
+ "searched": [
+  "Portuguese modality / sensorimotor norms (European and Brazilian)",
+  "Portuguese sensory experience ratings",
+  "termos textura alimentos português",
+  "texture vocabulary Brazilian consumers",
+  "léxico sensorial português cheiros sabores",
+  "léxico do olfato, substantivos olfativos",
+  "campo lexical do gosto, adjetivos de sabor",
+  "adjetivos sensoriais sinestesia",
+  "DEASE / descritores vinho",
+  "descritores café cachaça queijo",
+  "roda de aromas café",
+  "ABNT NBR ISO 5492",
+  "No Portuguese modality norms, texture count or general smell/taste inventory was found"
+ ]
+}

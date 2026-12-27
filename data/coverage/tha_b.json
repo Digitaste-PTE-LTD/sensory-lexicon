@@ -1,0 +1,1270 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "tha:เลี่ยน",
+   "tha:มัน",
+   "tha:อมน้ำมัน",
+   "tha:เยิ้ม"
+  ],
+  "note": "too much fat is lian, pleasant fat is man (both part A); this part adds oil-logged and oozing"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "หอม, กลิ่น or รส plus the fat: หอมเนย, กลิ่นน้ำมัน"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "tha:หืน"
+  ],
+  "note": "oxidised fat only; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "tha:ครีมมี่"
+  ],
+  "note": "a loan; native speech splits it between มัน (rich) and เนียน (smooth)"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "tha:เยิ้ม",
+   "tha:อมน้ำมัน",
+   "tha:เลี่ยน"
+  ]
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "tha:ฝาด"
+  ],
+  "note": "a taste word in Thai, so the card is in part A"
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "named by comparison: like green banana, betel nut, strong tea"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "tha:ฝาด",
+   "tha:เฝื่อน",
+   "tha:ขื่น"
+  ],
+  "note": "harsher kinds of astringency have their own words (part A); สาก adds roughness on the tongue"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "tha:แห้ง",
+   "tha:ฝืดคอ",
+   "tha:สาก",
+   "tha:หมาด"
+  ]
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "tha:แห้ง",
+   "tha:ฝืดคอ",
+   "tha:สาก",
+   "tha:หมาด"
+  ]
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "tha:ฉ่ำ",
+   "tha:ชุ่มฉ่ำ"
+  ]
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "tha:ฉ่ำ",
+   "tha:ชุ่มฉ่ำ"
+  ]
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "tha:ลื่น",
+   "tha:เมือก"
+  ],
+  "note": "slick surface versus slime"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "tha:ลื่น",
+   "tha:เมือก"
+  ],
+  "note": "slick surface versus slime"
+ },
+ "ax24": {
+  "status": "none",
+  "words": [],
+  "note": "no settled word found for a fat film that will not melt; เทียนไข (candle wax) and ขี้ผึ้ง (beeswax) do not occur as mouthfeel words in 46,203 restaurant reviews"
+ },
+ "ax24.s0": {
+  "status": "none",
+  "words": [],
+  "note": "no settled word found for a fat film that will not melt; เทียนไข (candle wax) and ขี้ผึ้ง (beeswax) do not occur as mouthfeel words in 46,203 restaurant reviews"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "tha:แป้ง ๆ"
+  ],
+  "note": "flour or starch felt in the mouth; no separate word for chalky"
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "tha:แป้ง ๆ"
+  ],
+  "note": "flour or starch felt in the mouth; no separate word for chalky"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "tha:แข็ง",
+   "tha:กระด้าง",
+   "tha:แข็งโป๊ก",
+   "tha:นิ่ม",
+   "tha:นุ่ม",
+   "tha:นุ่มนิ่ม"
+  ]
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "tha:แข็ง",
+   "tha:กระด้าง",
+   "tha:แข็งโป๊ก",
+   "tha:นิ่ม",
+   "tha:นุ่ม",
+   "tha:นุ่มนิ่ม"
+  ]
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "tha:กรอบ",
+   "tha:กรุบ",
+   "tha:กรุบกรอบ",
+   "tha:บางกรอบ",
+   "tha:เปราะ"
+  ],
+  "note": "one basic word for wet and dry crispness; sound words divide it further"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "tha:กรอบ",
+   "tha:กรุบ",
+   "tha:กรุบกรอบ",
+   "tha:บางกรอบ",
+   "tha:เปราะ"
+  ],
+  "note": "one basic word for wet and dry crispness; sound words divide it further"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "tha:กรอบร่วน",
+   "tha:บางกรอบ"
+  ],
+  "note": "no single word for short or flaky; built from crisp plus crumbly"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "tha:กรอบร่วน",
+   "tha:บางกรอบ"
+  ],
+  "note": "no single word for short or flaky; built from crisp plus crumbly"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "tha:เด้ง",
+   "tha:เด้งดึ๋ง",
+   "tha:สู้ฟัน",
+   "tha:หยุ่น"
+  ]
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "tha:เด้ง",
+   "tha:เด้งดึ๋ง",
+   "tha:สู้ฟัน",
+   "tha:หยุ่น"
+  ]
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "tha:เหนียว",
+   "tha:หนึบ",
+   "tha:เหนียวหนึบ",
+   "tha:เหนียวนุ่ม",
+   "tha:หนึบหนับ",
+   "tha:หนุบหนับ"
+  ],
+  "note": "the richest texture field in this part"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "tha:เหนียว",
+   "tha:หนึบ",
+   "tha:เหนียวหนึบ",
+   "tha:เหนียวนุ่ม",
+   "tha:หนึบหนับ",
+   "tha:หนุบหนับ"
+  ],
+  "note": "the richest texture field in this part"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "tha:เหนียว",
+   "tha:เหนอะหนะ",
+   "tha:ติดฟัน",
+   "tha:หนับ",
+   "tha:เหนียวหนึบ"
+  ],
+  "note": "เหนียว is both tough and sticky"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "tha:เหนียว",
+   "tha:เหนอะหนะ",
+   "tha:ติดฟัน",
+   "tha:หนับ",
+   "tha:เหนียวหนึบ"
+  ],
+  "note": "เหนียว is both tough and sticky"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "tha:ข้น",
+   "tha:ข้นคลั่ก",
+   "tha:หนืด",
+   "tha:เหลว"
+  ]
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "tha:ข้น",
+   "tha:ข้นคลั่ก",
+   "tha:หนืด",
+   "tha:เหลว"
+  ]
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "tha:เป็นวุ้น",
+   "tha:เด้งดึ๋ง"
+  ],
+  "note": "likened to agar jelly"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "tha:เป็นวุ้น",
+   "tha:เด้งดึ๋ง"
+  ],
+  "note": "likened to agar jelly"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "tha:เสี้ยน",
+   "tha:แก่"
+  ]
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "tha:เสี้ยน",
+   "tha:แก่"
+  ]
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "tha:หยาบ",
+   "tha:เนื้อทราย",
+   "tha:ละเอียด"
+  ]
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "tha:หยาบ",
+   "tha:เนื้อทราย",
+   "tha:ละเอียด"
+  ]
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "tha:ซุย",
+   "tha:ร่วน"
+  ]
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "tha:ซุย",
+   "tha:ร่วน"
+  ]
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "tha:ฟู",
+   "tha:นุ่มฟู",
+   "tha:ปุย"
+  ]
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "tha:ฟู",
+   "tha:นุ่มฟู",
+   "tha:ปุย"
+  ]
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "tha:เนียน",
+   "tha:ละเอียด",
+   "tha:ละมุน",
+   "tha:ละมุนลิ้น"
+  ]
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "tha:เนียน",
+   "tha:ละเอียด",
+   "tha:ละมุน",
+   "tha:ละมุนลิ้น"
+  ]
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "tha:ละลายในปาก"
+  ],
+  "note": "a phrase; the verb covers both melting and dissolving"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "tha:ละลายในปาก"
+  ],
+  "note": "a phrase; the verb covers both melting and dissolving"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "tha:ละลายในปาก"
+  ],
+  "note": "same phrase as melting; Thai does not separate the two"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "tha:ละลายในปาก"
+  ],
+  "note": "same phrase as melting; Thai does not separate the two"
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "tha:แตกในปาก",
+   "tha:ลาวา",
+   "tha:เยิ้ม"
+  ]
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "tha:แตกในปาก",
+   "tha:ลาวา",
+   "tha:เยิ้ม"
+  ]
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "tha:ยืด"
+  ]
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "tha:ยืด"
+  ]
+ },
+ "ax43": {
+  "status": "unsure",
+  "words": [],
+  "note": "ติดลิ้น and ติดปลายลิ้น are common but seem to name a lingering taste, not a film; no settled word for the film itself was confirmed"
+ },
+ "ax43.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "ติดลิ้น and ติดปลายลิ้น are common but seem to name a lingering taste, not a film; no settled word for the film itself was confirmed"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "the clean bite of very fresh prawns or squid is shared between กรอบ and กรุบ; no word singles it out"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "tha:นุ่ม",
+   "tha:เปื่อย",
+   "tha:ยุ่ย",
+   "tha:เละ",
+   "tha:อ่อน",
+   "tha:แก่",
+   "tha:งอม",
+   "tha:ตากบ",
+   "tha:เป็นไต",
+   "tha:ยางมะตูม"
+  ],
+  "note": "young versus old produce and stages of stewing are finely graded"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "tha:แน่น",
+   "tha:ร่วน",
+   "tha:ฟุ",
+   "tha:ฟ่าม",
+   "tha:เรียงเม็ด",
+   "tha:เป็นก้อน"
+  ]
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "tha:ชุ่ม",
+   "tha:ฉ่ำ",
+   "tha:แฉะ",
+   "tha:หมาด",
+   "tha:ขลุกขลิก"
+  ]
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "tha:แฉะ",
+   "tha:เหี่ยว"
+  ],
+  "note": "crispness lost through wet or through wilting; a cracker gone soft is นิ่ม or เหนียว"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "tha:กาก",
+   "tha:ชาน",
+   "tha:เสี้ยน"
+  ]
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "tha:คล่องคอ",
+   "tha:ฝืดคอ"
+  ],
+  "note": "a matched pair"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "tha:กรอบนอกนุ่มใน"
+  ],
+  "note": "fixed four-syllable phrase"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "tha:กรุบ",
+   "tha:กรุบกรอบ",
+   "tha:กร้วม",
+   "tha:กร๊วบ"
+  ]
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นส้ม"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมมะนาว, กลิ่นเลมอน; มะนาว covers lime and lemon"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมมะนาว, กลิ่นใบมะกรูด"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source, from the fruit name ส้มโอ; not met in the review corpus"
+ },
+ "ax44.s4": {
+  "status": "none",
+  "words": [],
+  "note": "compounds and cleaners have no Thai smell word"
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source; most berries are imports with English names"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นสตรอว์เบอร์รี"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source, with English fruit names"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source, from local fruit names such as มะเม่า or หม่อน; none is settled as a smell word"
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นองุ่น, mainly of sweets and drinks"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นมะม่วง, กลิ่นทุเรียน"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมกะทิ, กลิ่นมะพร้าว; หอมมัน is the nearest quality word"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นกล้วย, หอมกล้วย"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นเมลอน"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นพีช"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นแอปเปิล"
+ },
+ "ax47.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นลูกเกด"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source, from พุทราจีน; rare"
+ },
+ "ax48.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นบ๊วย"
+ },
+ "ax48.s3": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "tha:หอมหวน",
+   "tha:หอมเย็น"
+  ],
+  "note": "two qualities typical of flowers"
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "tha:หอมเย็น",
+   "tha:น้ำลอยดอกมะลิ"
+  ],
+  "note": "jasmine is the reference flower"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นกุหลาบ"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นลาเวนเดอร์"
+ },
+ "ax49.s3": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นนมแมว"
+  ],
+  "note": "one local flower essence; otherwise by source"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source, from เก๊กฮวย (chrysanthemum)"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "tha:สุคนธ์",
+   "tha:อบร่ำ",
+   "tha:กลิ่นควันเทียน"
+  ],
+  "note": "traditional scented preparations"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเขียว"
+  ],
+  "note": "one word, always unfavourable; pleasant green smells are only หอม"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเขียว"
+  ],
+  "note": "one word, always unfavourable; pleasant green smells are only หอม"
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเขียว"
+  ],
+  "note": "one word, always unfavourable; pleasant green smells are only หอม"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเขียว"
+  ],
+  "note": "one word, always unfavourable; pleasant green smells are only หอม"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นใบเตย"
+  ],
+  "note": "otherwise by source"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมโหระพา, หอมกะเพรา; the everyday basils are Thai ones and often called ฉุน"
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นมินต์, กลิ่นสะระแหน่"
+ },
+ "ax51.s2": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นใบเตย"
+  ],
+  "note": "others by the pattern: หอมตะไคร้, หอมใบมะกรูด"
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมสมุนไพร, กลิ่นยาจีน"
+ },
+ "ax51.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเขียว"
+  ],
+  "note": "one word, always unfavourable; pleasant green smells are only หอม"
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมกระเทียม, หอมกระเทียมเจียว; raw alliums are typical examples of ฉุน"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source, though raw kale is a typical example of เหม็นเขียว"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax52.s4": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเขียว"
+  ],
+  "note": "one word, always unfavourable; pleasant green smells are only หอม"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นไอดิน",
+   "tha:กลิ่นโคลน",
+   "tha:อับ"
+  ]
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมเห็ด, กลิ่นทรัฟเฟิล"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นไอดิน",
+   "tha:กลิ่นโคลน"
+  ],
+  "note": "pleasant on the ground, unpleasant in fish"
+ },
+ "ax53.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "tha:อับ",
+   "tha:อับชื้น"
+  ]
+ },
+ "ax53.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax54": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นไม้; hardly used of food"
+ },
+ "ax54.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "pine and resin are known as materials; no settled smell expression confirmed"
+ },
+ "ax54.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นไม้"
+ },
+ "ax54.s2": {
+  "status": "none",
+  "words": [],
+  "note": "chemical and perfumery names only"
+ },
+ "ax54.s3": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found for food or drink"
+ },
+ "ax54.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นเครื่องเทศ"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมอบเชย"
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมพะโล้ names the star anise stew as a whole"
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นวานิลลา"
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมเครื่องเทศ, กลิ่นพะโล้"
+ },
+ "ax55.s4": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "tha:ฉุน"
+  ],
+  "note": "a pungency word for any strong spice"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมพริก, กลิ่นพริก"
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมพริกไทย"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมขิง, กลิ่นข่า"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมเครื่องแกง for curry paste, กลิ่นเครื่องเทศ"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "tha:ฉุน"
+  ]
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "tha:หอมมัน"
+  ],
+  "note": "shared by nuts, sesame and coconut cream"
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นอัลมอนด์"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมถั่ว"
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมงา"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "tha:หืน"
+  ],
+  "note": "rancid nuts"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "tha:หอมกรุ่น",
+   "tha:หอมฉุย",
+   "tha:กลิ่นกระทะ"
+  ]
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นขนมปัง"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นข้าวใหม่",
+   "tha:หอมข้าวคั่ว"
+  ]
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมกาแฟ"
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นกระทะ",
+   "tha:หอมไหม้"
+  ]
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source; หอมเนย is what is usually said of pastry"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "tha:หอมหวาน"
+  ],
+  "note": "a general sweet smell; particular ones by source"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมคาราเมล"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมน้ำตาล"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมน้ำผึ้ง"
+ },
+ "ax59.s3": {
+  "status": "unsure",
+  "words": [],
+  "note": "กลิ่นลูกอม is possible but was not confirmed"
+ },
+ "ax59.s4": {
+  "status": "unsure",
+  "words": [],
+  "note": "only หอมคาราเมล confirmed; nothing separate for caramelised foods"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเนย"
+  ],
+  "note": "favourable use is by the pattern หอมเนย, หอมนม"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นเนย"
+  ],
+  "note": "favourable use is by the pattern หอมเนย, หอมนม"
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมชีส, กลิ่นชีส"
+ },
+ "ax60.s2": {
+  "status": "word",
+  "words": [
+   "tha:บูด"
+  ],
+  "note": "spoiled milk; yoghurt is named by source"
+ },
+ "ax60.s3": {
+  "status": "none",
+  "words": [],
+  "note": "named dish by dish; no settled expression"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นถั่ว, กลิ่นเต้าหู้"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "tha:บูด",
+   "tha:เหม็นเปรี้ยว"
+  ],
+  "note": "only spoiling has its own words; wanted ferments are named by source"
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นไวน์"
+ },
+ "ax61.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นเหล้าจีน"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นเหล้า; strong ones are ฉุน"
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นเบียร์"
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นน้ำส้มสายชู, กลิ่นเปรี้ยว"
+ },
+ "ax61.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นปลาร้า, กลิ่นกะปิ, กลิ่นซอส"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมชา"
+ },
+ "ax61.s7": {
+  "status": "none",
+  "words": [],
+  "note": "no settled everyday expression found"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "tha:บูด",
+   "tha:เน่า",
+   "tha:โอ่",
+   "tha:เหม็นเปรี้ยว",
+   "tha:ตุ",
+   "tha:สาง"
+  ],
+  "note": "stages of going off: ตุ and โอ่, then เหม็นเปรี้ยว, บูด, เน่า"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "tha:คาว",
+   "tha:สาบ"
+  ]
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "tha:คาว",
+   "tha:สาบ"
+  ],
+  "note": "raw red meat; gaminess is สาบ"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "tha:คาว"
+  ],
+  "note": "raw egg; cooked poultry by source"
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "tha:คาว"
+  ],
+  "note": "blood is the second commonest example speakers give"
+ },
+ "ax62.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมเนื้อ, กลิ่นย่าง"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "tha:สาบ",
+   "tha:สาง"
+  ]
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "tha:สาบ",
+   "tha:ขี้เต่า",
+   "tha:เหม็นเปรี้ยว"
+  ]
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นไหม้",
+   "tha:หอมไหม้",
+   "tha:รมควัน",
+   "tha:กลิ่นควันเทียน"
+  ]
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "tha:เหม็นไหม้",
+   "tha:หอมไหม้",
+   "tha:กลิ่นกระทะ"
+  ]
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "tha:รมควัน"
+  ]
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นบุหรี่, เหม็นบุหรี่"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นควันเทียน",
+   "tha:อบร่ำ"
+  ]
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "tha:ขิว"
+  ],
+  "note": "Isan only, for singed and acrid burning; standard Thai by source"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "tha:คาว"
+  ]
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นทะเล, กลิ่นสาหร่าย"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "tha:คาว",
+   "tha:ดับคาว",
+   "tha:ตุ",
+   "tha:กลิ่นโคลน"
+  ]
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: หอมกุ้ง, กลิ่นปู; the raw note is คาว"
+ },
+ "ax64.s3": {
+  "status": "none",
+  "words": [],
+  "note": "กลิ่นสนิม and กลิ่นเหล็ก do not occur in the review corpus; no word for a stony or mineral smell found"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "กลิ่น or หอม plus the source: กลิ่นแก๊ส, กลิ่นน้ำมัน"
+ }
+}

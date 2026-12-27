@@ -1,0 +1,26 @@
+{
+ "mukhassas_inv": {
+  "cite": "ابن سيده (d. 1066). المخصص، تحقيق خليل إبراهم جفال، دار إحياء التراث العربي، 1996. Chapters on food, meat, bread, honey, milk, the taste and spoiling of water, tainted skins, faults of grain, wine, ripening and taste of dates, sweet and foul smells, roughness and smoothness. المكتبة الشاملة, online pages between 307 and 1285, opened 2026-12-24: about 55 pages read through, about 80 more searched for taste and smell words.",
+  "url": "https://shamela.ws/book/3590",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "coi4_ar": {
+  "cite": "المجلس الدولي للزيتون. COI/T.20/Doc. No 4/Rev. 1 (September 2007), Arabic version. التحليل الحسي: المفردات الأساسية العامة.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2025/03/T20-4-rev.1-2007-AR-rev.pdf",
+  "type": "standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi_hedonic_ar": {
+  "cite": "المجلس الدولي للزيتون. COI/GHTH/Doc. No 1 (July 2025), Arabic version. إرشادات لتذوق زيت الزيتون البكر الممتاز مع المتعة.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2026/02/IOC-Guide-for-hedonistic-tasting-AR.pdf",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sohag_pom": {
+  "cite": "كلية الزراعة، جامعة سوهاج. الرمان. Lecture notes on pomegranate growing and varieties, 2020. In Arabic.",
+  "url": "https://agri.sohag-univ.edu.eg/main/wp-content/uploads/2020/04/%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D9%86.pdf",
+  "type": "lecture notes",
+  "licence": "cited as reference only"
+ }
+}

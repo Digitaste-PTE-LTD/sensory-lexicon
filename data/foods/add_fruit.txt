@@ -1,0 +1,352 @@
+@ax44.s0
+夏橙/Valencia orange:sw,so,ju
+冰糖橙/Bingtang orange:sw,ju,ci
+红肉脐橙/Cara Cara orange:sw,ju,ci
+爱媛果冻橙/Ehime jelly orange:sw,ju,sm
+椪柑/ponkan:sw,ju,ci
+耙耙柑/Harumi mandarin:sw,ju,ci
+茂谷柑/Murcott mandarin:sw,ju,ci
+贡柑/Gonggan mandarin:sw,ju,ci
+南丰蜜橘/Nanfeng tangerine:sw,ju,ci
+橘子罐头/canned mandarin segments:sw,ju,ci=橘子,白砂糖
+橘子汁/mandarin juice:sw,so,ci=橘子
+橙味浓缩饮/orange squash:sw,so,ci=橙汁,白砂糖
+橘子果酱/marmalade:sw,bi,ci=酸橙,白砂糖
+九制陈皮/liquorice tangerine peel:sa,sw,ci=陈皮,甘草,盐
+@ax44.s1
+甜柠檬/sweet lime (mosambi):sw,ju,ci
+佛手/Buddha's hand:ci,flower,bi
+柠檬干/dried lemon slices:so,bi,ci=柠檬
+蜂蜜柠檬片/honey-soaked lemon slices:so,sw,ci=柠檬,蜂蜜
+柠檬膏/lemon and rock sugar syrup:so,sw,ci=柠檬,冰糖,陈皮
+@ax44.s2
+四季橘/calamansi:so,ju,ci
+扁实柠檬/shikuwasa:so,bi,ci
+黑柠檬/dried black lime (loomi):so,bi,ferm=青柠
+青柠浓浆/lime cordial:so,sw,ci=青柠汁,白砂糖
+印度青柠水/nimbu pani:so,sa,ci=青柠汁,盐,白砂糖
+咸柑橘/salted kumquat:sa,so,ci=金桔,盐
+糖渍金桔/candied kumquat:sw,ci,ch=金桔,白砂糖
+印度腌青柠/lime pickle:sa,so,ho=青柠,盐,辣椒粉,芥子油
+@ax44.s3
+沙田柚/Shatian pomelo:sw,ci,cr
+红心蜜柚/red-fleshed pomelo:sw,ju,ci
+文旦柚/wendan pomelo:sw,ju,ci
+胡柚/Changshan huyou:so,bi,ju
+臭橙/kabosu:so,ju,ci
+糖渍柚子皮/candied pomelo peel:sw,bi,ch=柚子皮,白砂糖
+@ax45.s0
+白草莓/pineberry:sw,berry,ju
+甘王草莓/Amaou strawberry:sw,ju,berry
+红颜草莓/Benihoppe strawberry:sw,ju,berry
+黄树莓/golden raspberry:sw,berry,ju
+白醋栗/whitecurrant:so,ju,berry
+草莓汁/strawberry juice:sw,so,berry=草莓
+草莓糖浆/strawberry syrup:sw,berry,vi=草莓,白砂糖
+覆盆子糖浆/raspberry syrup:sw,so,berry=覆盆子,白砂糖
+红醋栗果冻酱/redcurrant jelly:sw,so,berry=红醋栗,白砂糖
+草莓糖葫芦/strawberry tanghulu:sw,cr,berry=草莓,冰糖
+巧克力草莓/chocolate-dipped strawberries:sw,ju,berry=草莓,巧克力
+@ax45.s1
+欧洲越橘/bilberry:so,as,berry
+野樱莓/aronia berry:as,so,berry
+黑树莓/black raspberry:sw,so,berry
+白桑葚/white mulberry:sw,ju,berry
+黑枸杞/black goji berry:sw,as,berry
+黑加仑果酱/blackcurrant jam:sw,so,berry=黑醋栗,白砂糖
+蓝莓汁/blueberry juice:sw,so,berry=蓝莓
+桑葚汁/mulberry juice:sw,berry,ju=桑葚
+接骨木果糖浆/elderberry syrup:sw,as,berry=接骨木果,白砂糖
+@ax45.s2
+印度醋栗/amla:so,as,bi
+山茱萸果/cornelian cherry:so,as,berry
+欧洲荚蒾果/guelder rose berry:bi,so,as
+西印度樱桃/acerola:so,ju,berry
+苏里南樱桃/pitanga:so,sw,berry
+法尔沙果/phalsa berry:so,as,berry
+沙枣/oleaster fruit:mepow,sw,as
+拐枣/raisin tree fruit:sw,as,dry
+八月瓜/akebia:sw,sl,sm
+沙棘汁/sea buckthorn juice:so,as,fa=沙棘
+刺梨汁/roxburgh rose juice:so,as,berry=刺梨
+杨梅汁/yangmei juice:so,sw,berry=杨梅,冰糖
+五味子茶/omija tea:so,sw,as=五味子,蜂蜜
+印度醋栗蜜饯/amla murabba:sw,so,as=印度醋栗,白砂糖
+@ax45.s3
+阳光玫瑰葡萄/Shine Muscat grape:sw,cr,flower
+夏黑葡萄/Summer Black grape:sw,ju,berry
+红提/Red Globe grape:sw,ju,cr
+无籽白葡萄/Thompson Seedless grape:sw,ju,cr
+蓝宝石葡萄/black finger grape:sw,cr,ju
+康科德葡萄/Concord grape:sw,berry,sl
+马奶子葡萄/mare's teat grape:sw,ju,cr
+葡萄果冻酱/grape jelly:sw,berry,ge=葡萄汁,白砂糖
+葡萄糖蜜/grape molasses:sw,cara,vi=葡萄汁
+@ax45.s4
+冷冻混合莓果/frozen mixed berries:cold,so,berry=覆盆子,黑莓,蓝莓
+莓果饮/mors:so,sw,berry=蔓越莓,越橘,白砂糖
+越橘酱/lingonberry jam:so,sw,berry=越橘,白砂糖
+云莓酱/cloudberry jam:sw,so,berry=云莓,白砂糖
+玫瑰果酱/rosehip jam:sw,so,berry=干玫瑰果,白砂糖
+红莓羹/rote Grütze:so,sw,berry=红醋栗,覆盆子,淀粉
+俄式果羹/kissel:sw,so,vi=蔓越莓,淀粉,白砂糖
+俄式整果果酱/varenye:sw,berry,vi=草莓,白砂糖
+巴西莓碗/açaí bowl:sw,cold,berry=巴西莓,香蕉,烤燕麦片
+@ax46.s0
+阿方索芒果/Alphonso mango:sw,trop,sm
+水仙芒/Nam Dok Mai mango:sw,trop,ju
+台农芒果/Tainong mango:sw,trop,ju
+爱文芒果/Irwin mango:sw,trop,ju
+阿陶尔福芒果/Ataulfo mango:sw,trop,sm
+金钻凤梨/golden pineapple:sw,ju,trop
+手撕菠萝/snack pineapple:sw,trop,fib
+猫山王榴莲/Musang King durian:sw,bi,trop
+金枕榴莲/Monthong durian:sw,sm,trop
+尖蜜拉/cempedak:sw,trop,sk
+青菠萝蜜/young jackfruit:fib,veg,st
+菠萝蜜籽/jackfruit seeds:st,mepow,nut
+山陀儿/santol:so,as,trop
+牛奶果/star apple:sw,ju,sm
+沙梨橄榄/ambarella:so,cr,green
+红心火龙果/red dragon fruit:sw,ju,earth
+黄皮火龙果/yellow dragon fruit:sw,ju,trop
+树番茄/tamarillo:so,bi,ju
+甜百香果/sweet granadilla:sw,ju,trop
+奎东茄/lulo (naranjilla):so,ju,ci
+人参果/pepino melon:sw,ju,cr
+曼密果/mamey sapote:sw,sm,dry
+秘鲁番荔枝/cherimoya:sw,trop,sm
+古布阿苏果/cupuaçu:so,trop,fa
+卡雅果/cajá:so,ju,trop
+木橘/bael fruit:sw,as,trop
+桃棕果/peach palm fruit (pupunha):st,fa,mepow
+青木瓜/green papaya:cr,green,ju
+百香果汁/passion fruit juice:so,sw,trop=百香果,白砂糖
+番石榴汁/guava juice:sw,trop,gr=番石榴,白砂糖
+荔枝汁/lychee juice:sw,flower,trop=荔枝
+刺果番荔枝汁/soursop juice:sw,so,trop=刺果番荔枝,白砂糖
+木瓜牛奶/papaya milk:sw,dairy,trop=木瓜,牛奶
+牛油果奶昔/avocado shake:sw,fa,sm=牛油果,炼乳,巧克力淋酱
+荔枝罐头/canned lychees:sw,ju,flower=荔枝,白砂糖
+龙眼罐头/canned longans:sw,ju,trop=龙眼,白砂糖
+芒果果泥/mango purée (aamras):sw,sm,trop=芒果
+青芒果饮/aam panna:so,sa,spice=青芒果,孜然,盐
+芒果拉西/mango lassi:sw,so,trop=芒果,酸奶
+@ax46.s1
+椰青/young coconut:sw,ju,trop
+椰子肉/fresh coconut flesh:fa,cr,nut
+椰浆粉/coconut milk powder:fa,trop,mepow=椰奶
+椰果/nata de coco:ch,sw,ju=椰子水
+椰子糖/coconut candy:sw,trop,ch=椰奶,麦芽糖
+咖椰酱/kaya jam:sw,fa,trop=椰奶,蛋,斑兰叶
+糖棕果/toddy palm fruit:sw,ge,ju
+亚答子/attap seeds:ch,sw,ge
+巴西椰子糖/cocada:sw,trop,ch=椰蓉,白砂糖
+@ax46.s2
+小米蕉/lady finger banana:sw,trop,sk
+红皮香蕉/red banana:sw,trop,sm
+苹果蕉/apple banana:sw,so,trop
+粉蕉/pisang awak banana:sw,sk,trop
+芭蕉脆片/plantain chips:sa,cr,st=芭蕉
+香蕉花/banana blossom:as,veg,fib
+@ax46.s3
+黄瓤西瓜/yellow watermelon:sw,ju,cr
+白兰瓜/Bailan melon:sw,ju,trop
+羊角蜜/horn-shaped crisp melon:sw,cr,ju
+夕张蜜瓜/Yubari melon:sw,ju,mel
+夏朗德甜瓜/Charentais melon:sw,ju,trop
+蛤蟆皮甜瓜/Piel de Sapo melon:sw,ju,cr
+刺角瓜/kiwano:so,ju,green
+蜜瓜汽水/melon soda:sw,fizz,trop=苏打水,白砂糖
+腌西瓜/pickled watermelon:sa,so,ju=西瓜,盐
+冬瓜茶/winter melon tea:sw,cara,cold=冬瓜,红糖
+@ax46.s4
+榴莲糕/durian paste sweet:sw,trop,sk=榴莲,白砂糖
+菠萝蜜脆片/jackfruit chips:sw,cr,trop=菠萝蜜
+木瓜干/dried papaya:sw,ch,trop=木瓜,白砂糖
+菠萝酱/pineapple jam:sw,so,trop=菠萝,白砂糖
+芒果酸辣酱/mango chutney:sw,so,spice=芒果,醋,白砂糖,生姜
+印度腌芒果/mango pickle:sa,so,ho=青芒果,芥子油,辣椒粉,盐
+芒果果皮糕/mango leather:sw,so,ch=芒果
+青芒果粉/amchur:so,mepow,trop=青芒果
+罗望子膏/tamarind paste:so,sw,vi=罗望子
+墨西哥鲜果水/agua fresca:sw,ju,cold=西瓜,水,白砂糖
+辣盐芒果/mango with chilli and salt:so,ho,sa=青芒果,辣椒粉,盐
+印尼水果拌酱/rujak:sw,so,ho=青芒果,菠萝,椰糖,罗望子
+瓜拉纳汽水/guaraná soda:sw,fizz,berry=苏打水,白砂糖
+@ax47.s0
+鹰嘴桃/eagle-beak peach:sw,cr,pome
+米拉贝尔李/mirabelle plum:sw,ju,pome
+青皮甜李/greengage:sw,ju,pome
+达姆森李/damson:so,as,pome
+西梅/Italian prune plum:sw,so,pome
+三华李/Sanhua plum:so,sw,cr
+青脆李/crisp green plum:so,cr,ju
+樱桃李/cherry plum:so,ju,pome
+土耳其青李/can erik (sour green plums):so,cr,as
+车厘子/Bing cherry:sw,ju,cr
+黄樱桃/Rainier cherry:sw,ju,pome
+青枣/Indian jujube (ber):sw,cr,ju
+桃胶/peach gum:ge,ch,sl
+@ax47.s1
+蛇果/Red Delicious apple:sw,mepow,pome
+金冠苹果/Golden Delicious apple:sw,pome,me
+粉红女士苹果/Cripps Pink apple:so,sw,cr
+蜜脆苹果/Honeycrisp apple:sw,cr,ju
+国光苹果/Ralls Janet apple:so,sw,cr
+布拉姆利苹果/Bramley apple:so,pome,ju
+考克斯苹果/Cox's Orange Pippin apple:sw,so,pome
+安东诺夫卡苹果/Antonovka apple:so,pome,ju
+鸭梨/Ya pear:sw,ju,cr
+皇冠梨/Huangguan pear:sw,ju,cr
+南果梨/Nanguo pear:sw,ju,pome
+日本梨/nashi pear:sw,ju,cr
+康佛伦斯梨/Conference pear:sw,ju,pome
+博斯克梨/Bosc pear:sw,gr,pome
+冻梨/frozen black pear:sw,so,cold=梨
+冻柿子/frozen persimmon:sw,cold,mel=柿子
+墨西哥山楂/tejocote:so,sw,me
+苹果气泡饮/apple spritzer (Apfelschorle):fizz,sw,pome=苹果汁,气泡水
+热苹果汁/hot spiced apple cider:hot,sw,swsp=苹果汁,肉桂,丁香
+苹果黄油酱/apple butter:sw,swsp,cara=苹果,肉桂,红糖
+俄式浸苹果/soaked apples:so,sa,ferm=苹果,盐,蜂蜜
+梨罐头/canned pears:sw,ju,gr=梨,白砂糖
+冰糖炖雪梨/stewed pear with rock sugar:sw,hot,pome=雪梨,冰糖
+秋梨膏/autumn pear syrup:sw,vi,cara=梨,蜂蜜
+榅桲膏/quince paste (membrillo):sw,pome,gr=榅桲,白砂糖
+山楂罐头/canned hawthorn:sw,so,me=山楂,白砂糖
+山楂汁/hawthorn juice:so,sw,pome=山楂,冰糖
+糖霜山楂球/sugar-coated hawthorn balls:sw,so,cr=山楂,白砂糖
+@ax47.s2
+桃子果酱/peach jam:sw,pome,vi=桃子,白砂糖
+樱桃果酱/cherry jam:sw,so,pome=樱桃,白砂糖
+李子膏/plum butter (powidl):sw,so,dry=西梅
+酸樱桃汁/sour cherry juice:so,sw,as=酸樱桃,白砂糖
+杏汁/apricot nectar:sw,pome,vi=杏,白砂糖
+西梅汁/prune juice:sw,dry,vi=西梅干
+青梅糖浆/green plum syrup (maesil):so,sw,pome=青梅,白砂糖
+脆青梅/crunchy pickled green plum:so,sw,cr=青梅,白砂糖,盐
+酒渍樱桃/maraschino cherries:sw,pome,nut=樱桃,白砂糖
+杏子罐头/canned apricots:sw,ju,pome=杏,白砂糖
+俄式煮果水/kompot:sw,ju,pome=樱桃,苹果,白砂糖
+@ax48.s0
+绿葡萄干/green raisin:sw,ch,dry=青葡萄
+荔枝干/dried lychee:sw,ch,dry=荔枝
+桃干/dried peach:sw,ch,pome=桃子
+猕猴桃干/dried kiwi:sw,so,ch=猕猴桃,白砂糖
+哈密瓜干/dried Hami melon:sw,ch,dry=哈密瓜
+圣女果干/candied cherry tomatoes:sw,so,ch=樱桃番茄,白砂糖
+冬瓜糖/candied winter melon:sw,cr,ju=冬瓜,白砂糖
+葡萄果皮卷/grape leather (pestil):sw,so,ch=葡萄汁,淀粉
+核桃葡萄糖串/churchkhela:sw,ch,nut=核桃,葡萄汁,面粉
+@ax48.s1
+鲜枣/fresh jujube:sw,cr,pome
+冬枣/winter jujube:sw,cr,ju
+德格莱特椰枣/Deglet Nour dates:sw,ch,cara
+阿治瓦椰枣/Ajwa dates:sw,ch,cara
+鲜椰枣/fresh Barhi dates:sw,cr,as
+脆枣/crispy dried jujube:sw,cr,dry=红枣
+阿胶枣/ejiao jujubes:sw,sk,ch=红枣,麦芽糖
+枣夹核桃/walnut-stuffed jujube:sw,ch,nut=红枣,核桃
+红枣茶/jujube tea:sw,hot,dry=红枣,蜂蜜
+南枣核桃糕/date and walnut candy:sw,ch,nut=红枣,核桃,麦芽糖
+@ax48.s2
+杨梅干/dried yangmei:so,sw,sa=杨梅,白砂糖,盐
+加应子/jiayingzi preserved plum:sw,so,sa=李子,甘草,白砂糖
+陈皮梅/tangerine peel plums:sw,so,ci=梅子,陈皮,白砂糖
+雪花梅/sugar-frosted preserved plum:sw,sa,so=梅子,白砂糖,盐
+青橄榄/Chinese white olive:as,bi,green
+墨西哥酸辣梅酱/chamoy:so,ho,sa=梅子,辣椒粉,盐,青柠汁
+@ax48.s3
+无花果酱/fig jam:sw,gr,dry=无花果,白砂糖
+百果馅/mincemeat:sw,swsp,dry=葡萄干,苹果,果脯皮,白兰地
+法式水果软糖/pâtes de fruits:sw,so,ch=果泥,白砂糖
+苹果棉花糕/pastila:sw,so,ai=苹果泥,蛋白,白砂糖
+阿拉伯杏饮/qamar al-din drink:sw,so,pome=杏脯,水,白砂糖
+杏皮水/Dunhuang dried apricot drink:sw,so,cold=杏干,冰糖
+干果煮水/dried fruit kompot (uzvar):sw,dry,smoke=苹果干,西梅干,蜂蜜
+@ax49.s0
+茉莉花/jasmine flowers:flower,bi
+槐花/black locust blossom:sw,flower,green
+金银花/honeysuckle:bi,sw,flower
+橙花水/orange blossom water:flower,ci,bi
+霸王花/dried night-blooming cereus:sl,veg,sw
+夜来香花/Tonkin jasmine flowers:sw,flower,green
+田菁花/sesbania flowers:sw,green,cr
+@ax49.s1
+玫瑰花瓣/rose petals:flower,as
+玫瑰花茶/rosebud tea:flower,hot,as=玫瑰花瓣
+玫瑰糖浆/rose syrup:sw,flower,vi=玫瑰花瓣,白砂糖
+盐渍樱花/salted cherry blossoms:sa,flower,so=盐
+樱花茶/cherry blossom tea:sa,flower,hot=盐渍樱花
+糖渍洛神花/candied roselle:sw,so,ch=洛神花,白砂糖
+木棉花/dried kapok flower:sl,earth
+@ax49.s2
+蝶豆花/butterfly pea flower:green,earth
+蝶豆花茶/butterfly pea tea:green,cold,earth=蝶豆花
+@ax49.s3
+桂花茶/osmanthus tea:flower,pome,hot=桂花
+桂花糕/osmanthus cake:sw,flower,sk=桂花,糯米,白砂糖
+@ax49.s4
+旱金莲/nasturtium flowers:ho,green
+火炬姜花/torch ginger flower:so,ho,flower
+食用菊花瓣/edible chrysanthemum petals:bi,flower,cr
+@ax49.s5
+接骨木花糖浆/elderflower cordial:sw,flower,ci=接骨木花,柠檬,白砂糖
+五花茶/five-flower tea:sw,bi,flower=金银花,菊花,木棉花
+@ax57.s0
+山核桃/Chinese hickory nut:fa,nut,bi
+黑核桃/black walnut:bi,nut,earth
+鲜核桃/fresh walnut:cr,nut,sw
+青杏仁/green almonds:so,cr,green
+南杏仁/sweet apricot kernels:sw,nut,mepow
+石栗/candlenut:fa,nut,waxy
+橄榄仁/olive kernels:fa,nut,cr
+橡子/acorn:as,st,bi
+芡实/fox nuts:st,mepow,ch
+印度爆芡实/roasted makhana:ai,cr,sa=芡实,酥油,盐
+菱角/water caltrop:st,mepow,nut
+角豆/carob:sw,cara,dry
+角豆糖浆/carob molasses:sw,cara,vi=角豆
+虎坚果/tiger nuts:sw,ch,nut
+盐焗开心果/salted pistachios:sa,nut,cr=开心果,盐
+盐焗杏仁/salted almonds:sa,nut,cr=杏仁,盐
+蜂蜜黄油杏仁/honey butter almonds:sw,sa,fa=杏仁,蜂蜜,黄油
+糖炒杏仁/sugar-roasted almonds:sw,cr,swsp=杏仁,白砂糖,肉桂
+琥珀核桃/candied walnuts:sw,cr,nut=核桃,白砂糖
+糖渍栗子/marrons glacés:sw,mepow,nut=栗子,白砂糖
+奶香夏威夷果/milk-flavoured macadamias:sw,fa,dairy=夏威夷果,黄油
+腰果酱/cashew butter:fa,nut,sm=腰果
+果仁糖酱/praline paste:sw,nut,cara=榛子,杏仁,白砂糖
+杏仁糖浆/orgeat:sw,nut,flower=杏仁,白砂糖,橙花水
+西班牙杏仁糖/turrón:sw,nut,cr=杏仁,蜂蜜,蛋白
+榛子巧克力块/gianduja:sw,nut,mel=榛子,可可,白砂糖
+@ax57.s1
+油炸花生米/fried peanuts:sa,cr,nut=花生,盐
+五香花生/five-spice peanuts:sa,nut,spice=花生,八角,盐
+蒜香花生/garlic peanuts:sa,nut,cr=花生,大蒜,盐
+鱼皮花生/coated peanuts:sa,cr,nut=花生,面粉,酱油
+老醋花生/peanuts in black vinegar:so,nut,cr=花生,陈醋
+颗粒花生酱/crunchy peanut butter:fa,nut,cr=花生
+花生酥/peanut crisp candy:sw,fl,nut=花生,麦芽糖
+巴西花生糖/paçoca:sw,nut,mepow=花生,白砂糖,盐
+墨西哥花生糖/mazapán de cacahuate:sw,nut,mepow=花生,糖粉
+羽扇豆/lupin beans:sa,bi,waxy
+@ax57.s2
+黑瓜子/roasted watermelon seeds:sa,nut,cr=盐
+五香瓜子/five-spice sunflower seeds:sa,spice,nut=瓜子,八角,盐
+火麻仁/hemp seeds:nut,fa,green
+紫苏籽/perilla seeds:nut,herb,cr
+罗勒籽/basil seeds:ge,sl,cr
+皂角米/honey locust seeds:ge,sk,sl
+南瓜子油/pumpkin seed oil:nut,fa,green=南瓜子
+葵花籽哈尔瓦/sunflower halva:sw,nut,fl=瓜子,白砂糖
+瓜子糖/kozinaki:sw,cr,nut=瓜子,蜂蜜
+黑芝麻丸/black sesame balls:sw,nut,ch=黑芝麻,蜂蜜
+@ax57.s3
+坚果棒/nut bar:sw,ch,nut=花生,杏仁,蜂蜜
+杜卡/dukkah:sa,nut,spice=榛子,芝麻,芫荽籽,孜然
+@ax60.s4
+核桃露/walnut milk:sw,nut,sm=核桃,水,白砂糖
+花生露/peanut milk:sw,nut,sm=花生,水,白砂糖
+油莎豆奶/horchata de chufa:sw,cold,nut=虎坚果,水,白砂糖

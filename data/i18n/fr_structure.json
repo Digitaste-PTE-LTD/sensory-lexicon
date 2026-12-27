@@ -1,0 +1,1221 @@
+{
+"taste": {
+"n": "Goût",
+"desc": "Saveurs de base et saveurs candidates perçues directement par les récepteurs de la langue."
+},
+"chem": {
+"n": "Chimesthésie",
+"desc": "Brûlure, picotement, fraîcheur et pétillant : les sensations d’irritation transmises par le nerf trijumeau."
+},
+"temp": {
+"n": "Température",
+"desc": "Le froid et le chaud des aliments en bouche."
+},
+"texture": {
+"n": "Texture et sensation en bouche",
+"desc": "Sensations mécaniques, de surface et de changement de phase ressenties en mordant, en mâchant et en avalant."
+},
+"aroma": {
+"n": "Arôme",
+"desc": "Vingt et une familles d’odeurs perçues par voie orthonasale et par voie rétronasale."
+},
+"whole": {
+"n": "Flaveur globale",
+"desc": "Ni un goût, ni une odeur, ni une texture en particulier, mais la force, la structure, le déroulement et l’effet d’une flaveur dans son ensemble."
+},
+"ax00": {
+"n": "Sucré",
+"desc": "Le signal du sucre et de l’énergie ; le premier plaisir que la langue apprend. Les nouveau-nés lui sourient ; c’est la saveur qui demande le moins d’apprentissage.",
+"group": "Saveurs à récepteur",
+"mech": "Hétérodimère TAS1R2/TAS1R3"
+},
+"ax01": {
+"n": "Acide",
+"desc": "Le picotement de l’acidité, indice d’un aliment vert, fermenté ou frais. Il peut rafraîchir ou mettre en garde, selon la concentration et ce qui l’accompagne.",
+"group": "Saveurs à récepteur",
+"mech": "Canal à protons OTOP1"
+},
+"ax02": {
+"n": "Amer",
+"desc": "Redouté à la naissance, apprivoisé plus tard ; la note de fond du café et du thé. La plupart des gens n’apprennent à l’aimer qu’à l’âge adulte, et chacun apprend le sien.",
+"group": "Saveurs à récepteur",
+"mech": "Famille TAS2R (environ 25 récepteurs)"
+},
+"ax03": {
+"n": "Salé",
+"desc": "Le goût des minéraux et des électrolytes ; il pousse toutes les autres saveurs en avant. Trop peu, c’est plat ; trop, il couvre tout ; le point juste est étroit.",
+"group": "Saveurs à récepteur",
+"mech": "ENaC (Na+) et voie insensible à l’amiloride (K+, NH4+)"
+},
+"ax04": {
+"n": "Umami",
+"desc": "La plénitude du glutamate et des nucléotides ; le goût du bouillon et de la maturation. Il donne envie d’une autre bouchée ; c’est la dernière poussée avant la satiété.",
+"group": "Saveurs à récepteur",
+"mech": "Hétérodimère TAS1R1/TAS1R3 avec synergie des nucléotides"
+},
+"ax05": {
+"n": "Kokumi",
+"desc": "Pas une saveur en soi, mais la sensation qui rend les autres saveurs plus épaisses, plus longues et plus rondes. L’industrie japonaise de la fermentation l’a nommé la première ; le mot décrit une épaisseur plutôt qu’un goût.",
+"group": "Saveurs candidates",
+"mech": "Récepteur sensible au calcium CaSR"
+},
+"ax06": {
+"n": "Métallique",
+"desc": "La note de sang et de boîte de conserve que donnent les ions fer et cuivre. La plupart des gens ne l’aiment pas, mais le boudin noir et certains vins rouges en font un style.",
+"group": "Saveurs candidates",
+"mech": "Ions Fe2+/Cu2+ et oxydation des lipides par voie rétronasale"
+},
+"ax07": {
+"n": "Amylacé",
+"desc": "Les malto-oligosaccharides que l’amylase salivaire détache en bouche ; le goût du riz et de la mie de pain. La théorie occidentale du goût l’a longtemps ignoré ; les tables d’Asie l’ont toujours connu.",
+"group": "Saveurs candidates",
+"mech": "Malto-oligosaccharides libérés en bouche par l’α-amylase salivaire"
+},
+"ax08": {
+"n": "Calcium",
+"desc": "Le calcium de l’eau dure et des légumes à feuilles vert foncé ; légèrement amer, légèrement asséchant. On débat encore de savoir s’il compte comme une saveur, mais la langue distingue clairement l’eau dure de l’eau douce.",
+"group": "Saveurs candidates",
+"mech": "CaSR / TAS1R3"
+},
+"ax09": {
+"n": "Alcalin",
+"desc": "La sensation glissante et savonneuse d’un pH élevé ; les nouilles alcalines et l’œuf de cent ans. Elle ressemble plutôt à un avertissement tactile : ce n’est pas le pH qu’un aliment devrait avoir.",
+"group": "Saveurs candidates",
+"mech": "Indéterminé (stimulus à pH élevé)"
+},
+"ax10": {
+"n": "Piquant",
+"desc": "La brûlure de la capsaïcine, transmise par les récepteurs de la douleur et non par le goût. C’est une douleur, et l’être humain a appris à la rechercher.",
+"group": "Chimesthésie",
+"mech": "TRPV1"
+},
+"ax11": {
+"n": "Piquant qui monte au nez",
+"desc": "L’irritation qui file dans le nez ; la moutarde, le wasabi et l’oignon cru. Elle passe d’un trait de la bouche au nez et se dissipe en quelques secondes.",
+"group": "Chimesthésie",
+"mech": "TRPA1"
+},
+"ax12": {
+"n": "Picotement",
+"desc": "Le frémissement du poivre du Sichuan, une illusion tactile proche de 50 hertz. Il donne aux lèvres l’impression d’être parcourues d’un faible courant.",
+"group": "Chimesthésie",
+"mech": "Inhibition de KCNK3/9/18 et TRPA1/TRPV1"
+},
+"ax13": {
+"n": "Engourdissement",
+"desc": "Une sensation qui s’émousse ; le clou de girofle et le menthol à forte dose. Les dentistes comme le clou de girofle s’en servent pour faire sortir un moment les sensations de scène.",
+"group": "Chimesthésie",
+"mech": "Blocage des canaux sodiques"
+},
+"ax14": {
+"n": "Fraîcheur",
+"desc": "Le menthol trompe le récepteur du froid ; la température ne change pas, la fraîcheur arrive. C’est l’une des illusions les plus courantes en bouche.",
+"group": "Chimesthésie",
+"mech": "TRPM8"
+},
+"ax15": {
+"n": "Chaleur douce",
+"desc": "Une chaleur sans brûlure ; la cannelle, le gingembre et l’alcool à faible dose. C’est la note de fond commune à l’alcool et aux épices d’hiver.",
+"group": "Chimesthésie",
+"mech": "TRPV3 et TRPV1 faible"
+},
+"ax16": {
+"n": "Pétillant",
+"desc": "Le dioxyde de carbone qui pique la langue ; une acidité que l’on sent au toucher plutôt qu’au goût. C’est un triple stimulus : toucher, acidité et son.",
+"group": "Chimesthésie",
+"mech": "Le CO2 devient acide carbonique sous l’action de l’anhydrase carbonique ; TRPA1 et bulles mécaniques"
+},
+"ax17": {
+"n": "Glacé",
+"desc": "La basse température elle-même ; elle resserre les arômes et ralentit le sucré. Elle atténue le sucré et l’amer, et c’est pourquoi les boissons glacées contiennent souvent plus de sucre.",
+"group": "Température",
+"mech": "TRPM8 et TRPA1 (en dessous de 10 °C)"
+},
+"ax18": {
+"n": "Chaud",
+"desc": "La haute température elle-même ; elle chasse les composés volatils et amplifie les arômes. Elle rend l’arôme plus sonore et le piquant plus piquant.",
+"group": "Température",
+"mech": "TRPV1 (au-dessus de 43 °C)"
+},
+"ax19": {
+"n": "Gras",
+"desc": "L’enrobage et la longueur des matières grasses, proposées récemment comme sixième saveur. Sans lui, beaucoup d’aliments ne sont plus que des squelettes.",
+"group": "Surface et lubrification",
+"mech": "Film lipidique et faible friction ; CD36 / GPR120 / GPR40"
+},
+"ax20": {
+"n": "Astringent",
+"desc": "La sécheresse et la prise des tanins qui se lient aux protéines de la salive. Ce n’est pas un goût, mais une hausse soudaine de la friction en bouche.",
+"group": "Surface et lubrification",
+"mech": "Les tanins précipitent les protéines salivaires ; la friction augmente"
+},
+"ax21": {
+"n": "Asséchant",
+"desc": "Une sécheresse qui absorbe la salive ; la farine et le pain sec. Elle pousse vers le verre d’eau et le bol de soupe.",
+"group": "Surface et lubrification",
+"mech": "Absorbe la salive ; faible activité de l’eau"
+},
+"ax22": {
+"n": "Juteux",
+"desc": "Du liquide dès la première bouchée ; la pastèque et la pêche juteuse. C’est la preuve la plus directe de la fraîcheur.",
+"group": "Surface et lubrification",
+"mech": "Quantité de liquide libérée à la mastication"
+},
+"ax23": {
+"n": "Glissant",
+"desc": "Le glissant des mucilages ; le gombo, le natto et l’huître. Certaines cultures le tiennent pour précieux, d’autres le trouvent déplaisant.",
+"group": "Surface et lubrification",
+"mech": "Mucilage de polysaccharides ; friction très faible"
+},
+"ax24": {
+"n": "Cireux",
+"desc": "Un film gras qui ne fond pas ; le beurre de cacao blanchi et les peaux de fruits cireuses. On le prend souvent, à tort, pour un signe de vieillissement ou de mauvaise qualité.",
+"group": "Surface et lubrification",
+"mech": "Film lipidique à point de fusion élevé"
+},
+"ax25": {
+"n": "Crayeux",
+"desc": "Une poudre insoluble qui empâte la bouche ; le comprimé de calcium et le matcha. Il fait paraître les liquides mal mélangés et les solides mal cuits.",
+"group": "Surface et lubrification",
+"mech": "Microparticules insolubles qui tapissent la bouche"
+},
+"ax26": {
+"n": "Dureté",
+"desc": "Du tofu au bonbon dur, la force que demande la morsure. C’est le premier jugement de la mâchoire ; il décide de la suite de la mastication.",
+"group": "Mécanique",
+"mech": "Résistance à la compression"
+},
+"ax27": {
+"n": "Croquant et croustillant",
+"desc": "Ce qui casse avec un bruit ; les chips et la pomme crue. Le son en fait la moitié ; avec un casque sur les oreilles, les chips ne croustillent plus.",
+"group": "Mécanique",
+"mech": "Rupture fragile avec retour acoustique"
+},
+"ax28": {
+"n": "Friable et feuilleté",
+"desc": "Des couches et des miettes qui se défont au moindre contact ; la pâte feuilletée et le sablé. Matière grasse et farine en couches séparées : tout s’effondre à la première bouchée.",
+"group": "Mécanique",
+"mech": "Rupture à faible cohésion"
+},
+"ax29": {
+"n": "Élastique",
+"desc": "Ce qui repousse quand on appuie ; la boulette de poisson et le gâteau de riz. C’est l’un des mots clés du goût est-asiatique pour les textures ; c’est ce que veut dire Q.",
+"group": "Mécanique",
+"mech": "Module d’élasticité"
+},
+"ax30": {
+"n": "Masticable",
+"desc": "Ce qu’il faut mâcher longtemps ; le bœuf séché et le mochi. Il allonge le repas et, avec lui, la libération de la flaveur.",
+"group": "Mécanique",
+"mech": "Travail de mastication"
+},
+"ax31": {
+"n": "Collant",
+"desc": "Ce qui colle aux dents et au palais ; le beurre de cacahuète et le caramel au beurre. Plus on mâche, plus il se remarque ; c’est la texture dont on se défait le plus mal.",
+"group": "Mécanique",
+"mech": "Adhésivité"
+},
+"ax32": {
+"n": "Viscosité",
+"desc": "De l’eau au tahini, la lenteur avec laquelle le liquide coule. Elle ralentit l’arrivée de la flaveur sur la langue.",
+"group": "Mécanique",
+"mech": "Viscosité des fluides"
+},
+"ax33": {
+"n": "Gélifié",
+"desc": "De l’eau prise en masse ; la gelée et le konjac. Il donne une forme à l’eau et presque aucun goût.",
+"group": "Mécanique",
+"mech": "Force du gel"
+},
+"ax34": {
+"n": "Fibreux",
+"desc": "Des fibres que l’on sent sous la dent ; le céleri et la poitrine de bœuf. Un rappel que cette chose a été vivante.",
+"group": "Mécanique",
+"mech": "Géométrie : faisceaux de fibres"
+},
+"ax35": {
+"n": "Granuleux",
+"desc": "Des particules sableuses ; les grains de la poire et la pâte de haricots sableuse. À bonne dose, c’est un style ; en excès, c’est de la rugosité.",
+"group": "Mécanique",
+"mech": "Géométrie : taille et dureté des particules"
+},
+"ax36": {
+"n": "Farineux",
+"desc": "Tendre et friable ; la pomme de terre farineuse et la châtaigne cuite. L’eau est partie, l’amidon est resté.",
+"group": "Mécanique",
+"mech": "Géométrie : fines particules peu liées"
+},
+"ax37": {
+"n": "Aéré",
+"desc": "Plein d’air ; la génoise et le soufflé. L’air est son ingrédient principal et la source de sa légèreté.",
+"group": "Mécanique",
+"mech": "Fraction volumique de gaz"
+},
+"ax38": {
+"n": "Lisse",
+"desc": "Aucune particule perceptible ; le velouté et le chocolat soyeux. La cuisine française y voit une preuve de technique.",
+"group": "Mécanique",
+"mech": "Aucune particule perceptible"
+},
+"ax39": {
+"n": "Fondant",
+"desc": "Ce qui passe du solide au liquide en bouche ; le chocolat et le foie gras. Le beurre de cacao fond juste en dessous de la température du corps, et ce n’est pas un hasard.",
+"group": "Changement de phase et dynamique",
+"mech": "Passage du solide au liquide près de la température du corps"
+},
+"ax40": {
+"n": "Qui se dissout",
+"desc": "Ce qui se dissout dans la salive ; la barbe à papa et les poudres instantanées. Le sucré arrive alors vite et repart tôt.",
+"group": "Changement de phase et dynamique",
+"mech": "Solide qui se dissout dans la salive"
+},
+"ax41": {
+"n": "Qui éclate en bouche",
+"desc": "On perce une membrane et le liquide jaillit. La surprise est inscrite dans la structure même de l’aliment.",
+"group": "Changement de phase et dynamique",
+"mech": "Une membrane se rompt et libère du liquide"
+},
+"ax42": {
+"n": "Filant",
+"desc": "Ce qui s’étire en fils ; la mozzarella et la patate douce caramélisée. C’est un spectacle, que l’on regarde avant de manger.",
+"group": "Changement de phase et dynamique",
+"mech": "Étirement de protéines ou de sucre fondus"
+},
+"ax43": {
+"n": "Persistant",
+"desc": "Le film qui reste en bouche après la déglutition. Il décide si la bouchée suivante sera une envie ou une lassitude.",
+"group": "Changement de phase et dynamique",
+"mech": "Durée pendant laquelle le résidu reste en bouche"
+},
+"ax44": {
+"n": "Agrumes",
+"desc": "Le zeste et le jus de l’orange, du citron et du pomelo ; vifs et vite évanouis. Le limonène en est la charpente ; presque toute sensation de fraîcheur commence ici."
+},
+"ax45": {
+"n": "Baies",
+"desc": "Les petits fruits, de la fraise au cassis ; sucrés avec une pointe d’acidité. Le passage entre le fruit et la fleur, souvent avec un bord vert et une touche acide."
+},
+"ax46": {
+"n": "Fruits tropicaux",
+"desc": "Ananas, mangue et noix de coco ; le sucré des esters et la douceur du lait. Les composés soufrés et les lactones les rendent plus mûrs et plus lourds que les fruits tempérés."
+},
+"ax47": {
+"n": "Fruits à noyau et à pépins",
+"desc": "Pêche, abricot, pomme et poire ; le velours des lactones. Du fruit vert au fruit trop mûr, il ne se passe que quelques jours ; c’est la famille d’arômes la plus soumise au temps."
+},
+"ax48": {
+"n": "Fruits secs",
+"desc": "Le fruit concentré une fois l’eau partie ; raisin sec, datte et prune salée. Le temps et l’oxydation réécrivent le fruit frais en notes de miel, de thé et de bois."
+},
+"ax49": {
+"n": "Floral",
+"desc": "Du jasmin à la rose et à la lavande ; la langue que les fleurs parlent aux pollinisateurs. Une même fleur peut être suave à une concentration et étourdissante à une autre."
+},
+"ax50": {
+"n": "Vert",
+"desc": "L’herbe coupée et les feuilles froissées ; la fraîcheur vive des aldéhydes et alcools en C6. Ce sont les molécules qu’une plante libère quand on la blesse ; l’être humain y lit la fraîcheur."
+},
+"ax51": {
+"n": "Herbes aromatiques",
+"desc": "Basilic, menthe et camomille ; l’amertume nette des herbes et des simples. L’étagère qui sépare la cuisine de la pharmacie."
+},
+"ax52": {
+"n": "Légumes",
+"desc": "Alliacées, crucifères, tomate et racines ; la note de fond des plats cuisinés. Crus, ils sont soufrés et tranchants ; cuits, ils deviennent doux et savoureux."
+},
+"ax53": {
+"n": "Champignon et terre",
+"desc": "Champignon, terre mouillée et moisi ; la géosmine qui rappelle la pluie. Le seuil de la géosmine est extrêmement bas ; quelques molécules suffisent à faire revenir une averse."
+},
+"ax54": {
+"n": "Boisé",
+"desc": "Résine de pin, fût de chêne et cuir ; sec et durable. L’odeur de la résine et des tanins ; le vieillissement et la barrique y puisent tous deux."
+},
+"ax55": {
+"n": "Épices douces",
+"desc": "Cannelle, clou de girofle, vanille et anis ; les épices chaudes. Elles ne sont pas sucrées en elles-mêmes ; elles ont seulement passé trop de temps à table avec le sucre."
+},
+"ax56": {
+"n": "Épices piquantes",
+"desc": "Piment, poivre, gingembre et cumin ; les épices qui ont du mordant. Elles apportent le toucher avec l’odeur ; le nez et le nerf trijumeau travaillent ensemble."
+},
+"ax57": {
+"n": "Fruits à coque",
+"desc": "Amande, cacahuète et sésame ; la note de pyrazine du grillé. Fades quand ils sont crus, ils doivent leur caractère à la torréfaction et à ses pyrazines."
+},
+"ax58": {
+"n": "Cuit et torréfié",
+"desc": "Pain, riz, café et friture ; ce que produit la réaction de Maillard. Le sucre rencontre l’acide aminé à haute température ; c’est l’un des premiers arômes que l’humanité ait domestiqués."
+},
+"ax59": {
+"n": "Caramel",
+"desc": "L’arôme brun du sucre chauffé ; miel, érable et caramel au beurre. Du sucre et du feu suffisent ; c’est l’arôme sucré le plus simple et le plus universel."
+},
+"ax60": {
+"n": "Lacté",
+"desc": "Lait, crème et fromage ; l’odeur des matières grasses et de l’acide lactique. Du frais au fermenté et à l’affiné, une même matière première traverse trois mondes."
+},
+"ax61": {
+"n": "Fermenté",
+"desc": "Vin, vinaigre, sauce soja et thé ; des arômes réécrits par les microbes. La décomposition, apprivoisée en saveur."
+},
+"ax62": {
+"n": "Carné",
+"desc": "Rôti, bouillon et animal ; de l’appétit à l’odeur corporelle. Graisse, sang et réaction de Maillard réunis ; c’est aussi la famille qui bascule le plus facilement dans le dégoût."
+},
+"ax63": {
+"n": "Fumé",
+"desc": "Fumée de bois, tabac, encens et brûlé ; ce que la combustion laisse derrière elle. L’odeur des phénols ; à la fois conservation et mémoire."
+},
+"ax64": {
+"n": "Marin et minéral",
+"desc": "Brise de mer, poisson, silex et essence ; le salin et le minéral. Les bromophénols et le sulfure de diméthyle rappellent le rivage ; le minéral et l’essence viennent de la roche et du vieillissement."
+},
+"ax65": {
+"n": "Intensité",
+"desc": "La force d’un goût ou d’un arôme, du fade à l’intense. Beaucoup de langues s’arrêtent à « faible » et « fort » ; le mandarin possède à chaque extrémité une série de mots finement gradués."
+},
+"ax66": {
+"n": "Corps et rondeur",
+"desc": "Le poids et les angles d’une flaveur en bouche : pleine et non maigre, ronde et non agressive. Proche du kokumi, mais il s’agit de la sensation d’ensemble ; se dit surtout du thé, des alcools et des bouillons."
+},
+"ax67": {
+"n": "Équilibre et étagement",
+"desc": "Si les saveurs d’un aliment s’accordent entre elles, et si elles se déploient couche après couche."
+},
+"ax68": {
+"n": "Déroulement dans le temps",
+"desc": "La façon dont une flaveur change avec le temps : à l’attaque, après la déglutition, et ce qui reste dans la bouche et la gorge. Des mots comme huigan et houyun désignent ce parcours."
+},
+"ax69": {
+"n": "Effet sur le repas",
+"desc": "Ce qu’une flaveur fait à l’acte de manger : elle ouvre l’appétit, fait passer le riz, coupe le gras, imprègne l’aliment. Ces mots nomment le résultat, non la sensation."
+},
+"ax70": {
+"n": "Termes généraux et appréciation",
+"desc": "Les termes génériques du goût et de l’odeur, et les mots qui séparent seulement l’agréable du désagréable sans désigner de source, comme xiang et chou."
+},
+"ax71": {
+"n": "Vieillissement",
+"desc": "La flaveur qu’apportent la garde et la maturation, bienvenue comme arôme d’évolution ou malvenue comme goût de vieux."
+},
+"ax72": {
+"n": "Mordant net et frais",
+"desc": "Une morsure franche et nette, qui ne colle ni ne traîne. Ni croquant ni glissant, mais la fraîcheur que les deux peuvent partager ; l’anglais n’a pas de mot pour cela.",
+"group": "Ajoutés par les langues"
+},
+"ax73": {
+"n": "Tendreté et cuisson",
+"desc": "La ligne qui va du tendre au coriace, fixée par l’humidité, les fibres et le degré de cuisson ; plus que la seule dureté.",
+"group": "Ajoutés par les langues"
+},
+"ax74": {
+"n": "Densité et cohésion",
+"desc": "À quel point un aliment se tient : compact et dense à un bout, lâche ou en paquets à l’autre.",
+"group": "Ajoutés par les langues"
+},
+"ax75": {
+"n": "Moelleux humide",
+"desc": "L’humidité agréable d’un aliment qui n’est pas sec sans pour autant rendre de jus.",
+"group": "Ajoutés par les langues"
+},
+"ax76": {
+"n": "Croustillant perdu",
+"desc": "Ce qui arrive à un aliment croustillant qui prend l’humidité ou attend trop longtemps : il devient coriace ou mou.",
+"group": "Ajoutés par les langues"
+},
+"ax77": {
+"n": "Résidu de mastication",
+"desc": "S’il reste ou non des fibres et des débris en bouche à la fin de la mastication. N’en laisser aucun est un éloge, en laisser beaucoup est un défaut.",
+"group": "Ajoutés par les langues"
+},
+"ax78": {
+"n": "Facilité à avaler",
+"desc": "Si l’aliment descend sans effort ou s’il reste en travers de la gorge.",
+"group": "Ajoutés par les langues"
+},
+"ax79": {
+"n": "Contraste en une bouchée",
+"desc": "Un extérieur et un intérieur de textures opposées, ressentis ensemble en une bouchée. Le mandarin les nomme par des expressions de quatre caractères.",
+"group": "Ajoutés par les langues"
+},
+"ax80": {
+"n": "Bruit de la morsure",
+"desc": "Le bruit que l’on fait en mordant et en mâchant ; le mandarin emploie directement les onomatopées comme mots de texture.",
+"group": "Ajoutés par les langues"
+},
+"ax81": {
+"n": "Dosage du sel",
+"desc": "Si le sel manque, tombe juste ou dépasse la mesure, avec les nuances que l’on aime de part et d’autre. On juge ici l’assaisonnement, non une sorte de salé.",
+"group": "Ajoutés par les langues"
+},
+"ax82": {
+"n": "Non sucré",
+"desc": "L’absence de sucré comme qualité à part entière : un vin où il reste peu de sucre, un café non sucré, une tourte salée.",
+"group": "Ajoutés par les langues"
+},
+"ax83": {
+"n": "Goût de l’eau",
+"desc": "Le goût de l’eau elle-même, de l’eau fraîche et pure à l’eau dure, à l’eau saumâtre et à la saumure qui tourne à l’amer.",
+"group": "Ajoutés par les langues"
+},
+"ax84": {
+"n": "Température ambiante",
+"desc": "Ni rafraîchi ni chauffé. Quand on commande de l’eau ou du vin, c’est un choix à part entière, à côté du froid.",
+"group": "Ajoutés par les langues"
+},
+"ax85": {
+"n": "Âcreté qui prend à la gorge",
+"desc": "La dureté des pousses de bambou, du taro ou des herbes sauvages mal préparés : amère et asséchante, avec un picotement sur la langue et une accroche dans la gorge.",
+"group": "Ajoutés par les langues"
+},
+"ax86": {
+"n": "Gonflé dans le liquide",
+"desc": "Ce qui arrive aux nouilles, au pain ou à la pâte laissés dans un liquide : ils gonflent, se relâchent et perdent leur tenue.",
+"group": "Ajoutés par les langues"
+},
+"ax87": {
+"n": "Termes généraux de texture",
+"desc": "Les termes génériques de la texture, parfois répartis entre dents, langue et bouche. Ils ne disent pas de quelle texture il s’agit.",
+"group": "Ajoutés par les langues"
+},
+"ax88": {
+"n": "Humidité du riz et de la pâte",
+"desc": "La quantité d’eau passée dans le riz cuit ou la pâte : trop sec et ferme, juste bien, ou trop mouillé et pâteux.",
+"group": "Ajoutés par les langues"
+},
+"ax89": {
+"n": "Odeur animale crue",
+"desc": "L’odeur commune au poisson, à la volaille, à la viande, à l’œuf et au sang crus, que le cuisinier s’efforce d’éliminer. La base la sépare selon la source ; ces langues la traitent comme une seule.",
+"group": "Ajoutés par les langues"
+},
+"ax90": {
+"n": "Diffusion et persistance d’une odeur",
+"desc": "Comment une odeur arrive, se répand et demeure : un filet dans la brise, une bouffée au visage, une pièce entière emplie.",
+"group": "Ajoutés par les langues"
+},
+"ax91": {
+"n": "Net ou écœurant",
+"desc": "Si un aliment laisse la bouche nette et légère, ou si le gras, le sucre et l’assaisonnement s’attardent plus qu’on ne le voudrait. Ce n’est ni l’intensité ni simplement la quantité de gras.",
+"group": "Ajoutés par les langues"
+},
+"ax92": {
+"n": "Acide, piquant et salé à la fois",
+"desc": "L’acide, le piquant, le salé et les épices arrivent ensemble, au point que l’on claque des lèvres et qu’on en redemande. C’est un profil de flaveur complet, non une saveur isolée.",
+"group": "Ajoutés par les langues"
+},
+"ax93": {
+"n": "Soulagement du corps",
+"desc": "La détente de la poitrine et de l’estomac qu’apporte un aliment, le plus souvent un bouillon chaud, une fois avalé. C’est la réponse du corps.",
+"group": "Ajoutés par les langues"
+},
+"ax94": {
+"n": "Nature chaude ou froide des aliments",
+"desc": "Dans la conception locale, le fait qu’un aliment réchauffe ou rafraîchisse le corps après le repas, quels que soient sa température et son piquant. C’est une croyance alimentaire, non une mesure.",
+"group": "Ajoutés par les langues"
+},
+"ax00.s0": {
+"n": "Sucres",
+"desc": "Saccharose, fructose et glucose ; le sucré lui-même."
+},
+"ax00.s1": {
+"n": "Polyols et édulcorants",
+"desc": "Des molécules qui activent le récepteur du sucré sans être des sucres."
+},
+"ax00.s2": {
+"n": "Qualités du sucré",
+"desc": "Du sucré net à l’écœurant ; les directions que peut prendre le sucré."
+},
+"ax01.s0": {
+"n": "Acides organiques",
+"desc": "Citrique, malique et lactique ; les molécules de l’acidité."
+},
+"ax01.s1": {
+"n": "Sources d’acidité",
+"desc": "Fruit, vinaigre et fermentation ; d’où vient l’acidité."
+},
+"ax01.s2": {
+"n": "Resserrement acide",
+"desc": "Une forte acidité qui resserre les muqueuses ; contrairement à l’astringence, la friction n’augmente pas."
+},
+"ax01.s3": {
+"n": "Qualités de l’acidité",
+"desc": "Vive, douce, persistante ; le contour d’une acidité."
+},
+"ax02.s0": {
+"n": "Composés amers",
+"desc": "Quinine, caféine et tanins ; les molécules de l’amertume."
+},
+"ax02.s1": {
+"n": "Sources d’amertume",
+"desc": "Café, thé, chocolat noir et margose."
+},
+"ax02.s2": {
+"n": "Qualités de l’amertume",
+"desc": "Nette, qui vire au doux, persistante ; où va l’amertume."
+},
+"ax03.s0": {
+"n": "Sels",
+"desc": "Chlorure de sodium, chlorure de potassium, sel de mer et fleur de sel."
+},
+"ax03.s1": {
+"n": "Sources de salé",
+"desc": "Saumure, charcuterie et fromage."
+},
+"ax03.s2": {
+"n": "Qualités du salé",
+"desc": "Du légèrement salé au trop salé ; le salé avec l’umami, le salé avec le sucré."
+},
+"ax04.s0": {
+"n": "Composés umami",
+"desc": "Glutamate monosodique, inosinate et guanylate ; les molécules de l’umami."
+},
+"ax04.s1": {
+"n": "Sources d’umami",
+"desc": "Kombu, tomate, parmesan, sauce de poisson et maturation."
+},
+"ax04.s2": {
+"n": "Qualités de l’umami",
+"desc": "Plein, qui fait saliver, long en bouche."
+},
+"ax05.s0": {
+"n": "Stimuli types",
+"desc": "Peptides γ-glutamyles et glutathion ; fromage affiné, noix de Saint-Jacques et bouillon longuement mijoté."
+},
+"ax06.s0": {
+"n": "Stimuli types",
+"desc": "Sulfate ferreux, sulfate de cuivre, sang, boîte de conserve et arrière-goût d’édulcorant."
+},
+"ax07.s0": {
+"n": "Stimuli types",
+"desc": "Maltodextrine, riz cuit, mie de pain et pomme de terre."
+},
+"ax08.s0": {
+"n": "Stimuli types",
+"desc": "Lactate de calcium, chlorure de calcium, eau dure, chou kale et épinard."
+},
+"ax09.s0": {
+"n": "Stimuli types",
+"desc": "Bicarbonate de soude, nouilles alcalines, œuf de cent ans et sensation savonneuse."
+},
+"ax10.s0": {
+"n": "Sources de piquant",
+"desc": "Capsaïcine, pipérine, gingérol, allicine et alcool fort."
+},
+"ax10.s1": {
+"n": "Degrés de piquant",
+"desc": "Du doux au brûlant."
+},
+"ax10.s2": {
+"n": "Où ça brûle",
+"desc": "D’emblée, à retardement, dans la gorge, sur les lèvres."
+},
+"ax11.s0": {
+"n": "Stimuli types",
+"desc": "Isothiocyanate d’allyle, cinnamaldéhyde, acroléine et composés soufrés de l’oignon."
+},
+"ax12.s0": {
+"n": "Sources de picotement",
+"desc": "Poivre du Sichuan, brède mafane et sanshool."
+},
+"ax12.s1": {
+"n": "Qualités du picotement",
+"desc": "Sur les lèvres, sur la langue, électrique."
+},
+"ax13.s0": {
+"n": "Stimuli types",
+"desc": "Eugénol, benzocaïne et menthol à forte dose."
+},
+"ax14.s0": {
+"n": "Agents rafraîchissants",
+"desc": "Menthol, eucalyptol, WS-3, WS-23 et bornéol."
+},
+"ax14.s1": {
+"n": "Qualités de la fraîcheur",
+"desc": "Langue fraîche, gorge fraîche, fraîcheur puis douceur."
+},
+"ax15.s0": {
+"n": "Stimuli types",
+"desc": "Éther butylique de vanillyle, cannelle à faible dose, alcool modéré et gingembre à faible dose."
+},
+"ax16.s0": {
+"n": "Sources de pétillant",
+"desc": "Boissons gazeuses, vin effervescent, bière et sucre pétillant."
+},
+"ax16.s1": {
+"n": "Qualités du pétillant",
+"desc": "Fin, grossier, piquant, crémeux."
+},
+"ax17.s0": {
+"n": "Degrés de froid",
+"desc": "Glacé, réfrigéré, frais."
+},
+"ax17.s1": {
+"n": "Formes du froid",
+"desc": "Glaçon, glace pilée, boissons froides et nouilles froides."
+},
+"ax18.s0": {
+"n": "Degrés de chaud",
+"desc": "Tiède, chaud, brûlant."
+},
+"ax18.s1": {
+"n": "Formes du chaud",
+"desc": "Soupe chaude, thé chaud, lait tiède, fondue chinoise."
+},
+"ax19.s0": {
+"n": "Sources de gras",
+"desc": "Beurre, saindoux, huile d’olive, poitrine de porc et avocat."
+},
+"ax19.s1": {
+"n": "Oléogustus",
+"desc": "Le goût des acides gras libres eux-mêmes ; acide oléique, acide linoléique et graisse oxydée."
+},
+"ax19.s2": {
+"n": "Crémeux",
+"desc": "Matière grasse, viscosité et émulsion fine réunies."
+},
+"ax19.s3": {
+"n": "Qualités du gras",
+"desc": "Huileux, enrobant, persistant, lourd."
+},
+"ax20.s0": {
+"n": "Sources d’astringence",
+"desc": "Tanins du vin rouge, catéchines du thé, kaki vert, alun et peau de noix."
+},
+"ax20.s1": {
+"n": "Qualités de l’astringence",
+"desc": "Tanins crayeux, resserrants, soyeux."
+},
+"ax21.s0": {
+"n": "Stimuli types",
+"desc": "Farine, pain sec, cacao en poudre et protéines en poudre."
+},
+"ax22.s0": {
+"n": "Stimuli types",
+"desc": "Pastèque, orange, steak juteux, pêche juteuse et tomate."
+},
+"ax23.s0": {
+"n": "Stimuli types",
+"desc": "Gombo, natto, igname râpée, huître, laminaire et nid d’hirondelle."
+},
+"ax24.s0": {
+"n": "Stimuli types",
+"desc": "Blanchiment du beurre de cacao, peau de pomme cireuse, crème végétale en poudre et sensation de rouge à lèvres."
+},
+"ax25.s0": {
+"n": "Stimuli types",
+"desc": "Comprimé de calcium, protéines en poudre, amidon cru et matcha en poudre."
+},
+"ax26.s0": {
+"n": "Stimuli types",
+"desc": "Tofu et flan pour le mou ; bonbon dur et fruits à coque pour le dur."
+},
+"ax27.s0": {
+"n": "Stimuli types",
+"desc": "Chips, cracker, pomme crue, peau de poulet frite et concombre."
+},
+"ax28.s0": {
+"n": "Stimuli types",
+"desc": "Pâte feuilletée, sablé chinois, cookie et croissant."
+},
+"ax29.s0": {
+"n": "Stimuli types",
+"desc": "Boulette de poisson, boulette de tendon de bœuf, gâteau de riz, bonbon gélifié et udon."
+},
+"ax30.s0": {
+"n": "Stimuli types",
+"desc": "Bœuf séché, calmar, mochi, bagel et nougat."
+},
+"ax31.s0": {
+"n": "Stimuli types",
+"desc": "Riz gluant, beurre de cacahuète, caramel au beurre et miel."
+},
+"ax32.s0": {
+"n": "Stimuli types",
+"desc": "Eau, lait, sirop, lait concentré et tahini."
+},
+"ax33.s0": {
+"n": "Stimuli types",
+"desc": "Gelée, konjac, gelée d’herbe, guilinggao et agar-agar."
+},
+"ax34.s0": {
+"n": "Stimuli types",
+"desc": "Céleri, poitrine de bœuf, ananas, canne à sucre et noyau de mangue."
+},
+"ax35.s0": {
+"n": "Stimuli types",
+"desc": "Cellules pierreuses de la poire, sucre grossier, crème de sésame et pâte de haricots sableuse."
+},
+"ax36.s0": {
+"n": "Stimuli types",
+"desc": "Pomme de terre farineuse, châtaigne cuite, pomme farineuse et haricots bouillis."
+},
+"ax37.s0": {
+"n": "Stimuli types",
+"desc": "Génoise, mousse, soufflé et meringue."
+},
+"ax38.s0": {
+"n": "Stimuli types",
+"desc": "Velouté, fromage à tartiner, mayonnaise et chocolat soyeux."
+},
+"ax39.s0": {
+"n": "Stimuli types",
+"desc": "Chocolat, gras de porc et foie gras."
+},
+"ax40.s0": {
+"n": "Stimuli types",
+"desc": "Barbe à papa, morceau de sucre, poudre instantanée et papier de riz comestible."
+},
+"ax41.s0": {
+"n": "Stimuli types",
+"desc": "Perles éclatantes, œufs de poisson, ravioli à la soupe, raisin et fromage coulant."
+},
+"ax42.s0": {
+"n": "Stimuli types",
+"desc": "Mozzarella, patate douce caramélisée, sirop de maltose et gâteau de riz."
+},
+"ax43.s0": {
+"n": "Stimuli types",
+"desc": "Film de sirop, film d’huile, arrière-goût de tanin et soupe qui nappe la bouche."
+},
+"ax44.s0": {
+"n": "Orange douce",
+"desc": "La chair de l’orange et de la mandarine ; plus sucrée qu’acide."
+},
+"ax44.s1": {
+"n": "Citron",
+"desc": "L’éclat vif et acide du zeste et du jus de citron."
+},
+"ax44.s2": {
+"n": "Citron vert",
+"desc": "Plus vert et plus amer que le citron."
+},
+"ax44.s3": {
+"n": "Pamplemousse et pomelo",
+"desc": "Le pamplemousse et le pomelo ; les gros agrumes à la pointe amère."
+},
+"ax44.s4": {
+"n": "Autour des agrumes",
+"desc": "Le limonène et les produits parfumés aux agrumes."
+},
+"ax45.s0": {
+"n": "Fruits rouges",
+"desc": "Fraise, framboise et cerise ; la douceur rouge."
+},
+"ax45.s1": {
+"n": "Fruits noirs",
+"desc": "Mûre, cassis et myrtille ; plus profonds et plus sombres."
+},
+"ax45.s2": {
+"n": "Baies sauvages et autres",
+"desc": "Argousier, goji et airelle rouge ; les baies sauvages plus rares."
+},
+"ax45.s3": {
+"n": "Raisin",
+"desc": "Du raisin vert au muscat."
+},
+"ax45.s4": {
+"n": "Baies transformées",
+"desc": "Les baies devenues liqueurs, confitures et boissons."
+},
+"ax46.s0": {
+"n": "Fruits tropicaux",
+"desc": "Ananas, mangue et fruit de la passion ; une douceur menée par les esters."
+},
+"ax46.s1": {
+"n": "Noix de coco",
+"desc": "La note lactonique et crémeuse de la chair et du lait de coco."
+},
+"ax46.s2": {
+"n": "Banane",
+"desc": "La note de banane de l’acétate d’isoamyle, verte et mûre."
+},
+"ax46.s3": {
+"n": "Melon",
+"desc": "Cantaloup et pastèque ; une douceur légère et aqueuse."
+},
+"ax46.s4": {
+"n": "Fruits tropicaux transformés et composés",
+"desc": "Fruits tropicaux séchés, desserts et molécules qui les imitent."
+},
+"ax47.s0": {
+"n": "Fruits à noyau",
+"desc": "Pêche, abricot, prune et cerise ; les fruits veloutés à noyau."
+},
+"ax47.s1": {
+"n": "Fruits à pépins",
+"desc": "Pomme, poire et coing ; les fruits croquants à pépins."
+},
+"ax47.s2": {
+"n": "Fruits à noyau transformés",
+"desc": "Tartes, confitures et odeur de verger."
+},
+"ax48.s0": {
+"n": "Raisins secs et fruits séchés",
+"desc": "Raisin, figue et abricot concentrés par le séchage."
+},
+"ax48.s1": {
+"n": "Dattes et jujubes",
+"desc": "La douceur miellée du jujube, de la datte et du longane séché."
+},
+"ax48.s2": {
+"n": "Fruits séchés acides",
+"desc": "Prune salée, prune fumée et aubépine ; les fruits séchés acides et salés."
+},
+"ax48.s3": {
+"n": "Fruits secs en pâtisserie et dans le vin",
+"desc": "Cake aux fruits, xérès et arôme de fruit évolué."
+},
+"ax49.s0": {
+"n": "Fleurs blanches",
+"desc": "Jasmin, gardénia et fleur d’oranger ; les fleurs blanches capiteuses."
+},
+"ax49.s1": {
+"n": "Rose et fleurs roses",
+"desc": "La rose, son eau, son huile et ses confiseries."
+},
+"ax49.s2": {
+"n": "Fleurs violettes et bleues",
+"desc": "Lavande, violette et iris ; les florales fraîches et poudrées."
+},
+"ax49.s3": {
+"n": "Fleurs jaunes et miellées",
+"desc": "Osmanthe, tilleul et mimosa ; des fleurs où il y a du miel."
+},
+"ax49.s4": {
+"n": "Fleurs épicées",
+"desc": "Œillet, géranium et chrysanthème ; des fleurs à la pointe épicée."
+},
+"ax49.s5": {
+"n": "Produits floraux",
+"desc": "Les fleurs que l’on trouve dans le parfum, le savon et le talc."
+},
+"ax49.s6": {
+"n": "Composés floraux",
+"desc": "Linalol, géraniol et les autres molécules qui construisent une note florale."
+},
+"ax50.s0": {
+"n": "Herbe fraîche",
+"desc": "L’herbe fraîchement coupée et le foin."
+},
+"ax50.s1": {
+"n": "Feuilles vertes",
+"desc": "Le vert des feuilles et des tiges froissées."
+},
+"ax50.s2": {
+"n": "Vert et pas mûr",
+"desc": "Concombre, tomate verte et fruit pas mûr."
+},
+"ax50.s3": {
+"n": "Composés verts",
+"desc": "cis-3-hexénol et hexanal ; les molécules du vert."
+},
+"ax50.s4": {
+"n": "Autres notes vertes",
+"desc": "Haie, aloès et plantes grasses ; d’autres verts végétaux."
+},
+"ax51.s0": {
+"n": "Herbes méditerranéennes",
+"desc": "Basilic, thym et romarin ; les herbes de la cuisine."
+},
+"ax51.s1": {
+"n": "Menthes",
+"desc": "La menthe et la fraîcheur du menthol."
+},
+"ax51.s2": {
+"n": "Herbes d’Asie",
+"desc": "Shiso, citronnelle et pandan ; les herbes des cuisines d’Asie."
+},
+"ax51.s3": {
+"n": "Plantes médicinales et tisanes",
+"desc": "Racine de réglisse, ginseng et odeur de l’herboristerie chinoise."
+},
+"ax51.s4": {
+"n": "Produits aux herbes",
+"desc": "Pesto, beurre aux herbes et liqueur de plantes."
+},
+"ax52.s0": {
+"n": "Alliacées",
+"desc": "Oignon, ail et ciboulette ; le piquant soufré."
+},
+"ax52.s1": {
+"n": "Crucifères",
+"desc": "Chou, brocoli et moutarde brune ; le soufre des crucifères."
+},
+"ax52.s2": {
+"n": "Racines et tubercules",
+"desc": "Carotte, pomme de terre et patate douce ; la douceur qui pousse sous terre."
+},
+"ax52.s3": {
+"n": "Légumes-fruits et légumineuses",
+"desc": "Tomate, aubergine, poivron et haricots."
+},
+"ax52.s4": {
+"n": "Légumes-feuilles",
+"desc": "Épinard, laitue et céleri ; les légumes à feuilles vertes."
+},
+"ax52.s5": {
+"n": "Autres légumes",
+"desc": "Asperge, olive, tofu et bouillon de légumes."
+},
+"ax53.s0": {
+"n": "Champignons",
+"desc": "Du champignon frais au cèpe séché et à la truffe."
+},
+"ax53.s1": {
+"n": "Terre et sol",
+"desc": "Terre mouillée, humus et géosmine de la pluie."
+},
+"ax53.s2": {
+"n": "Racines terreuses",
+"desc": "Betterave, patchouli et vétiver ; la terre dans les racines."
+},
+"ax53.s3": {
+"n": "Moisi et vieux",
+"desc": "Moisi, goût de bouchon et cave."
+},
+"ax53.s4": {
+"n": "Autres notes terreuses",
+"desc": "Grotte, forêt tropicale et compost."
+},
+"ax54.s0": {
+"n": "Conifères et résines",
+"desc": "Aiguille de pin, résine et cyprès ; l’odeur des conifères."
+},
+"ax54.s1": {
+"n": "Bois",
+"desc": "Bois fraîchement scié, fût de chêne et cèdre."
+},
+"ax54.s2": {
+"n": "Notes boisées",
+"desc": "Gaïac, mousse de chêne et santalol ; les bois du parfumeur."
+},
+"ax54.s3": {
+"n": "Cuir et matériaux",
+"desc": "Cuir, selle et boîte à cigares."
+},
+"ax54.s4": {
+"n": "Autres notes boisées",
+"desc": "Forêt, tas de bois et scierie."
+},
+"ax55.s0": {
+"n": "Cannelle et clou de girofle",
+"desc": "La chaleur du cinnamaldéhyde et de l’eugénol."
+},
+"ax55.s1": {
+"n": "Famille de l’anis",
+"desc": "Badiane, graine de fenouil et réglisse ; doux et épicés."
+},
+"ax55.s2": {
+"n": "Vanille",
+"desc": "Gousse de vanille, fève tonka et safran."
+},
+"ax55.s3": {
+"n": "Mélanges d’épices",
+"desc": "Pain d’épices, cinq-épices et mélanges pour vin chaud."
+},
+"ax55.s4": {
+"n": "Produits aux épices douces",
+"desc": "Pomme à la cannelle, thé aux épices et biscuits aux épices."
+},
+"ax56.s0": {
+"n": "Piment",
+"desc": "Du piment frais au paprika fumé."
+},
+"ax56.s1": {
+"n": "Poivre",
+"desc": "Poivre noir et blanc, et le frémissement du poivre du Sichuan."
+},
+"ax56.s2": {
+"n": "Gingembre et rhizomes",
+"desc": "Gingembre, galanga et curcuma."
+},
+"ax56.s3": {
+"n": "Épices en graines",
+"desc": "Cumin, fenugrec et curry en poudre."
+},
+"ax56.s4": {
+"n": "Âcre et irritant",
+"desc": "Ammoniac, raifort et piquant qui prend au nez."
+},
+"ax57.s0": {
+"n": "Fruits à coque",
+"desc": "Amande, noix, noisette et pistache."
+},
+"ax57.s1": {
+"n": "Cacahuète et légumineuses",
+"desc": "Cacahuète, beurre de cacahuète et soja."
+},
+"ax57.s2": {
+"n": "Graines et huiles",
+"desc": "Sésame, graine de tournesol et les huiles qu’on en tire."
+},
+"ax57.s3": {
+"n": "États des fruits à coque",
+"desc": "Cru, grillé, rance ; les états d’un fruit à coque."
+},
+"ax58.s0": {
+"n": "Pain et céréales",
+"desc": "Croûte de pain, pain grillé et petit pain vapeur."
+},
+"ax58.s1": {
+"n": "Riz et grains",
+"desc": "Riz cuit, riz grillé du fond de la marmite, pop-corn et flocons d’avoine."
+},
+"ax58.s2": {
+"n": "Café et cacao",
+"desc": "Café torréfié, expresso et cacao."
+},
+"ax58.s3": {
+"n": "Frit et rôti",
+"desc": "Frites, fritures et pizza."
+},
+"ax58.s4": {
+"n": "Pâtisserie",
+"desc": "Gâteau de lune, scone, biscuit au beurre et pain d’épices."
+},
+"ax59.s0": {
+"n": "Caramel",
+"desc": "Du caramel blond au caramel brun, caramel au beurre et butterscotch."
+},
+"ax59.s1": {
+"n": "Sucre et sirop",
+"desc": "Sucre roux, sirop d’érable et mélasse."
+},
+"ax59.s2": {
+"n": "Miel",
+"desc": "Miel, rayon de miel et hydromel."
+},
+"ax59.s3": {
+"n": "Bonbons",
+"desc": "Bonbon dur, guimauve et bonbons gélifiés."
+},
+"ax59.s4": {
+"n": "Aliments caramélisés",
+"desc": "Oignon caramélisé, ananas grillé et patate douce caramélisée."
+},
+"ax59.s5": {
+"n": "Composés du caramel",
+"desc": "Maltol et furanéol ; les molécules du caramel."
+},
+"ax60.s0": {
+"n": "Lait et crème",
+"desc": "Lait, lait en poudre, lait concentré et crème."
+},
+"ax60.s1": {
+"n": "Fromage",
+"desc": "Du fromage frais aux bleus et aux pâtes dures affinées."
+},
+"ax60.s2": {
+"n": "Yaourt et laits fermentés",
+"desc": "Yaourt, kéfir et babeurre ; la note lactique."
+},
+"ax60.s3": {
+"n": "Desserts et boissons lactés",
+"desc": "Glace, thé au lait, latte et crème anglaise."
+},
+"ax60.s4": {
+"n": "Laits végétaux",
+"desc": "Lait de soja, lait d’avoine et lait de cajou."
+},
+"ax61.s0": {
+"n": "Vin et fruits fermentés",
+"desc": "Vin rouge et blanc, champagne et lies."
+},
+"ax61.s1": {
+"n": "Vin de riz et baijiu",
+"desc": "Vin de Shaoxing, saké et les types aromatiques du baijiu."
+},
+"ax61.s2": {
+"n": "Spiritueux",
+"desc": "Whisky, rhum, brandy et gin."
+},
+"ax61.s3": {
+"n": "Bière et levure",
+"desc": "Lager, IPA, stout et levure."
+},
+"ax61.s4": {
+"n": "Vinaigre et légumes marinés",
+"desc": "Vinaigres, kimchi et cornichons."
+},
+"ax61.s5": {
+"n": "Ferments de soja et de haricots",
+"desc": "Sauce soja, miso, haricots noirs fermentés et tofu fermenté."
+},
+"ax61.s6": {
+"n": "Thé",
+"desc": "Thé vert, oolong, thé noir et thé sombre."
+},
+"ax61.s7": {
+"n": "Solvant et réduction",
+"desc": "Acétate d’éthyle, acétone et sulfure d’hydrogène ; la fermentation qui a dérapé."
+},
+"ax61.s8": {
+"n": "Avarié",
+"desc": "Aliment tourné, pourriture et acide butyrique."
+},
+"ax62.s0": {
+"n": "Viande rouge",
+"desc": "Bœuf, agneau et porc, du cru au rôti."
+},
+"ax62.s1": {
+"n": "Volaille et œufs",
+"desc": "Poulet, canard et œuf."
+},
+"ax62.s2": {
+"n": "Abats et os",
+"desc": "Foie, sang, bouillon d’os et jus de viande."
+},
+"ax62.s3": {
+"n": "Viande cuisinée",
+"desc": "Braisée, mijotée à la sauce soja, en ragoût et au barbecue."
+},
+"ax62.s4": {
+"n": "Animal",
+"desc": "Chien, chat, cheval et étable ; les notes animales."
+},
+"ax62.s5": {
+"n": "Corps",
+"desc": "Sueur, peau, cheveux et haleine."
+},
+"ax63.s0": {
+"n": "Fumée et feu",
+"desc": "Fumée de bois, feu de camp et cendre."
+},
+"ax63.s1": {
+"n": "Aliments fumés",
+"desc": "Porc fumé, poisson fumé et lapsang souchong."
+},
+"ax63.s2": {
+"n": "Tabac",
+"desc": "Cigare, pipe et cigarette."
+},
+"ax63.s3": {
+"n": "Encens et bougie",
+"desc": "Bâton d’encens, temple et bougie soufflée."
+},
+"ax63.s4": {
+"n": "Fumée industrielle",
+"desc": "Soudure, caoutchouc brûlé et plastique qui brûle."
+},
+"ax64.s0": {
+"n": "Mer",
+"desc": "Brise de mer, eau de mer, algues et marée basse."
+},
+"ax64.s1": {
+"n": "Poisson",
+"desc": "Poisson cru, odeur de poisson et les poissons eux-mêmes."
+},
+"ax64.s2": {
+"n": "Crustacés et coquillages",
+"desc": "Crevette, crabe, huître et pâte de crevettes."
+},
+"ax64.s3": {
+"n": "Minéral",
+"desc": "Silex, pierre mouillée et craie."
+},
+"ax64.s4": {
+"n": "Pétrole et chimie",
+"desc": "Essence, kérosène et la note pétrolée du TDN."
+}
+}

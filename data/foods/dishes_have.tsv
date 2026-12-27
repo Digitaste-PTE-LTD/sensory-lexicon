@@ -1,0 +1,1140 @@
+fd0001	糙米饭	brown rice
+fd0002	炒饭	fried rice
+fd0003	蛋炒饭	egg fried rice
+fd0004	寿司饭	sushi rice
+fd0005	饭团	rice ball
+fd0006	盖饭	rice bowl with topping
+fd0007	咖喱饭	curry rice
+fd0008	拌饭	bibimbap
+fd0009	煲仔饭	claypot rice
+fd0010	海南鸡饭	Hainanese chicken rice
+fd0011	椰浆饭	coconut rice (nasi lemak)
+fd0012	印度香饭	biryani
+fd0013	抓饭	pilaf
+fd0014	西班牙海鲜饭	paella
+fd0015	意式烩饭	risotto
+fd0016	糯米饭	sticky rice
+fd0017	八宝饭	eight-treasure rice
+fd0018	粽子	zongzi
+fd0019	紫米饭	black rice
+fd0020	杂粮饭	mixed-grain rice
+fd0021	黄姜饭	turmeric rice
+fd0022	藏红花饭	saffron rice
+fd0023	豆饭	rice and beans
+fd0024	番茄饭	tomato rice (jollof)
+fd0025	茶泡饭	rice with tea (ochazuke)
+fd0026	隔夜饭	day-old rice
+fd0027	年糕片	sliced rice cake
+fd0028	酿葡萄叶	stuffed vine leaves
+fd0029	饭包	rice in a leaf parcel
+fd0030	面条	wheat noodles
+fd0031	拉面	ramen
+fd0032	兰州拉面	hand-pulled beef noodles
+fd0033	牛肉面	beef noodle soup
+fd0034	刀削面	knife-cut noodles
+fd0035	炸酱面	noodles with soybean paste
+fd0036	担担面	dandan noodles
+fd0037	热干面	hot dry noodles
+fd0038	冷面	Korean cold noodles
+fd0039	炒面	fried noodles
+fd0040	方便面	instant noodles
+fd0041	米粉	rice noodles
+fd0042	米线	rice vermicelli
+fd0043	河粉	flat rice noodles
+fd0044	越南河粉	pho
+fd0045	泰式炒粉	pad thai
+fd0046	叻沙	laksa
+fd0047	粉丝	glass noodles
+fd0048	素面	somen noodles
+fd0049	荞麦冷面	cold soba
+fd0050	酸辣粉	hot and sour noodles
+fd0051	螺蛳粉	river snail noodles
+fd0052	意大利面	spaghetti
+fd0053	通心粉	macaroni
+fd0054	千层面	lasagne
+fd0055	番茄意面	pasta with tomato sauce
+fd0056	肉酱面	spaghetti bolognese
+fd0057	奶油培根面	carbonara
+fd0058	青酱意面	pasta with pesto
+fd0059	蒜油意面	garlic and oil pasta
+fd0060	奶酪通心粉	macaroni cheese
+fd0061	意式馄饨	tortellini
+fd0062	方饺	ravioli
+fd0063	土豆团子	gnocchi
+fd0064	古斯米	couscous
+fd0065	鸡蛋面	egg noodles
+fd0066	德式面疙瘩	spätzle
+fd0067	饺子	dumplings
+fd0069	蒸饺	steamed dumplings
+fd0070	馄饨	wonton
+fd0071	生煎包	pan-fried pork buns
+fd0072	包子	steamed stuffed buns
+fd0073	叉烧包	barbecue pork buns
+fd0074	豆沙包	red bean buns
+fd0075	花卷	steamed twisted rolls
+fd0076	烧卖	shumai
+fd0077	虾饺	prawn dumplings
+fd0078	肠粉	rice noodle rolls
+fd0079	俄式饺子	pelmeni
+fd0080	波兰饺子	pierogi
+fd0081	格鲁吉亚汤包	khinkali
+fd0082	土耳其小饺子	manti
+fd0083	尼泊尔蒸饺	momo
+fd0084	咖喱角	samosa
+fd0085	馅饼	empanada
+fd0086	粉蒸玉米粽	tamales
+fd0087	春卷	spring rolls
+fd0088	夏卷	fresh summer rolls
+fd0089	皮罗什基	piroshki
+fd0090	白面包	white bread
+fd0092	酸面包	sourdough bread
+fd0093	布里欧修	brioche
+fd0094	恰巴塔	ciabatta
+fd0095	佛卡夏	focaccia
+fd0096	皮塔饼	pita
+fd0097	馕	naan
+fd0098	印度薄饼	chapati
+fd0099	飞饼	roti canai
+fd0100	多萨饼	dosa
+fd0101	墨西哥卷饼	tacos
+fd0102	墨西哥大卷	burrito
+fd0103	奶酪薄饼	quesadilla
+fd0104	煎饼果子	jianbing
+fd0105	手抓饼	flaky scallion pancake
+fd0106	肉夹馍	roujiamo
+fd0107	三明治	sandwich
+fd0108	火腿三明治	ham sandwich
+fd0109	奶酪三明治	grilled cheese sandwich
+fd0110	法棍三明治	baguette sandwich
+fd0111	越南法包	banh mi
+fd0112	俱乐部三明治	club sandwich
+fd0113	牛油果吐司	avocado toast
+fd0114	蒜香面包	garlic bread
+fd0115	玉米面包	cornbread
+fd0116	面包干	rusks
+fd0117	面包糠	breadcrumbs
+fd0118	面包丁	croutons
+fd0119	发面饼	leavened flatbread
+fd0120	煎蛋饼	savoury egg crepe
+fd0121	可丽饼	crepes
+fd0122	法式吐司	French toast
+fd0123	英式茶点三明治	tea sandwiches
+fd0124	披萨饺	calzone
+fd0125	土耳其披萨	pide
+fd0126	土耳其面包圈	simit
+fd0127	白粥	plain rice porridge
+fd0128	皮蛋瘦肉粥	century egg and pork congee
+fd0129	小米粥	millet porridge
+fd0130	八宝粥	eight-treasure porridge
+fd0131	绿豆粥	mung bean porridge
+fd0132	玉米粥	maize porridge
+fd0133	玉米糊	polenta
+fd0134	粗麦粥	semolina porridge
+fd0135	荞麦粥	buckwheat kasha
+fd0136	米糊	ground rice gruel
+fd0137	牛奶燕麦	oatmeal with milk
+fd0138	隔夜燕麦	overnight oats
+fd0139	什锦麦片	muesli
+fd0140	烤燕麦片	granola
+fd0141	早餐谷物片	breakfast cereal
+fd0142	藏式糌粑	tsampa
+fd0143	清汤	clear broth
+fd0144	番茄蛋汤	tomato and egg soup
+fd0145	紫菜蛋花汤	seaweed egg soup
+fd0146	酸辣汤	hot and sour soup
+fd0147	味噌汤	miso soup
+fd0148	玉米浓汤	sweetcorn soup
+fd0149	南瓜汤	pumpkin soup
+fd0150	蘑菇浓汤	cream of mushroom soup
+fd0151	番茄汤	tomato soup
+fd0152	土豆汤	potato soup
+fd0153	西班牙冷汤	gazpacho
+fd0154	罗宋汤	borscht
+fd0155	蛤蜊浓汤	clam chowder
+fd0156	海鲜浓汤	bisque
+fd0157	法式鱼汤	bouillabaisse
+fd0158	冬阴功	tom yum
+fd0159	椰汁鸡汤	coconut chicken soup
+fd0160	蔬菜通心粉汤	minestrone
+fd0161	扁豆汤	lentil soup
+fd0162	豆子汤	bean soup
+fd0163	排骨汤	pork rib soup
+fd0164	牛尾汤	oxtail soup
+fd0165	参鸡汤	ginseng chicken soup
+fd0166	牛杂汤	tripe soup
+fd0167	羊肉汤	mutton soup
+fd0168	鱼头汤	fish head soup
+fd0169	哈利拉汤	harira
+fd0170	酸奶汤	yoghurt soup
+fd0171	面片汤	soup with dough pieces
+fd0172	洋葱奶酪汤	French onion soup with cheese
+fd0173	炖牛肉	beef stew
+fd0174	红酒炖牛肉	beef bourguignon
+fd0175	古拉什	goulash
+fd0176	红烧牛腩	braised beef brisket
+fd0177	土豆炖牛肉	beef and potato stew
+fd0178	小鸡炖蘑菇	chicken and mushroom stew
+fd0179	红酒炖鸡	coq au vin
+fd0180	塔吉锅	tagine
+fd0181	砂锅豆腐	tofu in clay pot
+fd0182	大酱汤	doenjang jjigae
+fd0183	泡菜锅	kimchi stew
+fd0184	部队锅	army stew
+fd0185	嫩豆腐锅	soft tofu stew
+fd0186	寿喜锅	sukiyaki
+fd0187	关东煮	oden
+fd0188	白豆焖肉	cassoulet
+fd0189	黑豆炖肉	feijoada
+fd0190	辣肉酱豆	chilli con carne
+fd0191	爱尔兰炖羊肉	Irish stew
+fd0192	普罗旺斯炖菜	ratatouille
+fd0193	东北乱炖	mixed vegetable stew
+fd0194	梅菜扣肉	pork belly with preserved greens
+fd0195	粉蒸肉	steamed pork with rice flour
+fd0196	狮子头	braised pork meatballs
+fd0197	炖豆子	stewed beans
+fd0198	鹰嘴豆炖菜	chickpea stew
+fd0199	木薯叶炖菜	cassava leaf stew
+fd0200	花生炖菜	groundnut stew
+fd0201	砂锅炖菜	casserole
+fd0202	清汤火锅	clear-broth hotpot
+fd0203	麻辣火锅	mala hotpot
+fd0204	麻辣烫	malatang
+fd0205	涮羊肉	lamb hotpot
+fd0206	涮涮锅	shabu-shabu
+fd0207	冒菜	maocai
+fd0208	日式咖喱	Japanese curry
+fd0209	印度黄油鸡	butter chicken
+fd0210	玛莎拉鸡	chicken tikka masala
+fd0211	绿咖喱鸡	green curry with chicken
+fd0212	红咖喱牛肉	red curry with beef
+fd0213	马萨曼咖喱	massaman curry
+fd0214	仁当牛肉	rendang
+fd0215	扁豆咖喱	dal
+fd0216	菠菜奶酪咖喱	palak paneer
+fd0217	鹰嘴豆咖喱	chana masala
+fd0218	鱼咖喱	fish curry
+fd0219	土豆花菜咖喱	aloo gobi
+fd0220	糖醋排骨	sweet and sour ribs
+fd0221	糖醋肉	sweet and sour pork
+fd0222	回锅肉	twice-cooked pork
+fd0223	鱼香肉丝	shredded pork in garlic sauce
+fd0224	宫保鸡丁	kung pao chicken
+fd0225	辣子鸡	chicken with dried chillies
+fd0226	三杯鸡	three-cup chicken
+fd0227	白切鸡	poached chicken
+fd0228	盐焗鸡	salt-baked chicken
+fd0229	口水鸡	chicken in chilli oil
+fd0230	叉烧	char siu
+fd0231	北京烤鸭	Peking duck
+fd0232	东坡肉	Dongpo pork
+fd0233	青椒肉丝	pork with green peppers
+fd0234	孜然羊肉	cumin lamb
+fd0235	水煮牛肉	beef in chilli broth
+fd0236	铁板牛肉	sizzling beef
+fd0237	炸猪排	tonkatsu
+fd0238	维也纳炸肉排	schnitzel
+fd0239	肉丸	meatballs
+fd0240	肉饼	meat loaf
+fd0241	汉堡排	hamburg steak
+fd0242	照烧鸡	teriyaki chicken
+fd0243	炸鸡块	fried chicken pieces
+fd0244	唐扬鸡	karaage
+fd0245	烤肉	Korean barbecue
+fd0246	排骨	grilled ribs
+fd0247	烤羊排	lamb chops
+fd0248	猪排	pork chop
+fd0249	烤羊腿	roast leg of lamb
+fd0250	烤乳猪	roast suckling pig
+fd0251	德式烤猪肘	roast pork knuckle
+fd0252	土耳其烤肉	doner kebab
+fd0253	沙威玛	shawarma
+fd0254	烤鸡肉串	chicken skewers
+fd0255	沙嗲	satay
+fd0256	坦都里烤鸡	tandoori chicken
+fd0257	柠檬鸡	lemon chicken
+fd0258	猪蹄	pig's trotters
+fd0259	鸡爪	chicken feet
+fd0260	牛舌	beef tongue
+fd0261	毛肚	tripe
+fd0262	猪耳朵	pig's ears
+fd0263	鸡胸肉	chicken breast
+fd0264	鸡腿	chicken thigh
+fd0265	鸡翅	chicken wings
+fd0266	火鸡	turkey
+fd0267	鹅肉	goose
+fd0268	兔肉	rabbit
+fd0269	小牛肉	veal
+fd0270	雪花牛肉	marbled beef
+fd0271	牛腱	beef shank
+fd0272	牛筋	beef tendon
+fd0273	鸭胸	duck breast
+fd0274	生牛肉片	beef carpaccio
+fd0275	鞑靼牛肉	steak tartare
+fd0276	血肠	blood sausage
+fd0277	肝酱	liver pâté
+fd0278	午餐肉	luncheon meat
+fd0279	意大利熏火腿	prosciutto
+fd0280	意式肉肠	mortadella
+fd0281	西班牙辣肠	chorizo
+fd0282	热狗肠	frankfurter
+fd0283	烤箱烤肉	Sunday roast
+fd0284	驼肉	camel meat
+fd0285	清蒸鱼	steamed fish
+fd0286	红烧鱼	braised fish in soy sauce
+fd0287	酸菜鱼	fish with pickled mustard greens
+fd0288	水煮鱼	fish in chilli oil
+fd0289	烤鳗鱼	grilled eel
+fd0290	生鱼片	sashimi
+fd0291	天妇罗	tempura
+fd0292	炸鱼薯条	fish and chips
+fd0293	酸橘汁腌鱼	ceviche
+fd0294	煎三文鱼	pan-fried salmon
+fd0295	鳕鱼	cod
+fd0296	腌鳕鱼	salt cod
+fd0297	鲷鱼	sea bream
+fd0298	鲈鱼	sea bass
+fd0299	鳎鱼	sole
+fd0300	鲤鱼	carp
+fd0301	鲶鱼	catfish
+fd0302	鳟鱼	trout
+fd0303	鲱鱼	herring
+fd0304	罐头金枪鱼	tinned tuna
+fd0305	炸虾	fried prawns
+fd0306	蒜蓉虾	garlic prawns
+fd0307	小龙虾	crayfish
+fd0308	虾仁	shelled prawns
+fd0309	螃蟹肉	crab meat
+fd0310	炸鱿鱼圈	fried squid rings
+fd0311	墨鱼	cuttlefish
+fd0312	海蜇	jellyfish
+fd0313	鲍鱼	abalone
+fd0314	田螺	river snails
+fd0315	鱼糕	fish cake
+fd0316	蟹棒	crab sticks
+fd0317	鱼豆腐	fish tofu
+fd0318	三文鱼籽	salmon roe
+fd0319	奶油青口	mussels in cream
+fd0320	蒜香蛤蜊	clams with garlic
+fd0321	鱼片	fish fillet
+fd0322	炸鱼条	fish fingers
+fd0323	鱼鳔	fish maw
+fd0324	虾片	prawn crackers
+fd0325	鱼松	fish floss
+fd0326	鱼皮	fish skin
+fd0327	溏心蛋	soft-boiled egg
+fd0329	炒蛋	scrambled eggs
+fd0330	煎蛋卷	omelette
+fd0331	蒸蛋羹	steamed egg custard
+fd0332	水波蛋	poached egg
+fd0333	番茄炒蛋	tomatoes and scrambled eggs
+fd0334	北非蛋	shakshuka
+fd0335	玉子烧	rolled omelette
+fd0336	班尼迪克蛋	eggs Benedict
+fd0337	卤蛋	soy-braised egg
+fd0338	蛋白	egg white
+fd0339	鹌鹑蛋	quail eggs
+fd0340	西班牙土豆蛋饼	tortilla española
+fd0341	麻婆豆腐	mapo tofu
+fd0342	家常豆腐	home-style fried tofu
+fd0343	嫩豆腐	silken tofu
+fd0344	老豆腐	firm tofu
+fd0345	炸豆腐	fried tofu
+fd0346	冻豆腐	frozen tofu
+fd0347	豆腐干	pressed tofu
+fd0348	腐竹	dried tofu skin
+fd0349	豆腐脑	tofu pudding
+fd0350	素鸡	vegetarian chicken
+fd0351	烤麸	braised wheat gluten
+fd0352	素肉	plant-based meat
+fd0353	蒜蓉青菜	greens with garlic
+fd0354	干煸四季豆	dry-fried green beans
+fd0355	地三鲜	fried potato, aubergine and pepper
+fd0356	鱼香茄子	aubergine in garlic sauce
+fd0357	醋溜土豆丝	shredded potato with vinegar
+fd0358	手撕包菜	hand-torn cabbage
+fd0359	拍黄瓜	smashed cucumber salad
+fd0360	凉拌木耳	wood ear salad
+fd0361	凉拌海带丝	seaweed salad
+fd0362	凯撒沙拉	Caesar salad
+fd0363	希腊沙拉	Greek salad
+fd0364	土豆沙拉	potato salad
+fd0365	尼斯沙拉	salade niçoise
+fd0366	塔布勒沙拉	tabbouleh
+fd0367	卷心菜沙拉	coleslaw
+fd0368	卡普里沙拉	caprese salad
+fd0369	青木瓜沙拉	green papaya salad
+fd0370	水果沙拉	fruit salad
+fd0371	烤土豆片	roast potatoes
+fd0372	土豆饼	hash browns
+fd0373	可乐饼	croquettes
+fd0374	焗菜	gratin
+fd0375	烤茄子泥	baba ghanoush
+fd0376	酿甜椒	stuffed peppers
+fd0377	炸蔬菜饼	vegetable fritters
+fd0378	酿西葫芦	stuffed courgettes
+fd0379	焯青菜	blanched greens
+fd0380	油焖笋	braised bamboo shoots
+fd0381	清炒豆芽	stir-fried bean sprouts
+fd0382	煮西兰花	boiled broccoli
+fd0383	烤芦笋	grilled asparagus
+fd0384	白灼菜心	blanched choy sum
+fd0385	小菜拼盘	banchan side dishes
+fd0386	凉拌菠菜	spinach with sesame
+fd0387	炖白菜	stewed cabbage
+fd0388	酸菜炖菜	braised sauerkraut
+fd0389	章鱼小丸子	takoyaki
+fd0390	大阪烧	okonomiyaki
+fd0391	鲷鱼烧	taiyaki
+fd0392	炒年糕	tteokbokki
+fd0393	紫菜包饭	gimbap
+fd0394	鸡蛋仔	egg waffle
+fd0395	臭豆腐干	fried stinky tofu
+fd0396	凉皮	cold skin noodles
+fd0397	羊肉泡馍	mutton soup with bread
+fd0398	肉串	meat skewers
+fd0399	烤玉米棒	corn on the cob
+fd0400	糖画	sugar painting
+fd0401	炸糕	fried rice cake
+fd0402	驴打滚	rolling donkey rice cake
+fd0403	炸鹰嘴豆丸	falafel
+fd0404	鹰嘴豆泥	hummus
+fd0405	油炸奶酪	fried cheese
+fd0406	吉事果	churros
+fd0407	阿兰奇尼	arancini
+fd0408	奶酪面包球	cheese bread (pão de queijo)
+fd0409	炸香蕉	fried banana
+fd0410	卡萨瓦薯条	cassava chips
+fd0411	帕尼普里	pani puri
+fd0412	洋葱炸饼	onion bhaji
+fd0413	辣炒田螺	spicy snails
+fd0414	玉米片配奶酪	nachos
+fd0415	德国咖喱香肠	currywurst
+fd0416	苏格兰蛋	Scotch egg
+fd0417	烤栗子串	roast chestnuts on the street
+fd0418	牛肉汉堡	beef burger
+fd0419	芝士汉堡	cheeseburger
+fd0420	热狗	hot dog
+fd0421	鸡块	chicken nuggets
+fd0422	洋葱圈	onion rings
+fd0423	奶酪薯条	fries with cheese
+fd0424	意式辣香肠披萨	pepperoni pizza
+fd0425	玛格丽特披萨	margherita pizza
+fd0426	炸鸡汉堡	fried chicken burger
+fd0427	玉米热狗	corn dog
+fd0428	冷冻披萨	frozen pizza
+fd0429	便当	bento lunch box
+fd0430	飞机餐	airline meal
+fd0431	食堂饭	canteen food
+fd0432	原味薯片	salted crisps
+fd0433	烧烤味薯片	barbecue crisps
+fd0434	玉米脆片	corn chips
+fd0435	虾条	prawn sticks
+fd0436	膨化零食	puffed snacks
+fd0437	米饼	rice crackers
+fd0438	米花糖	puffed rice squares
+fd0439	海苔	seaweed snack
+fd0440	辣条	spicy gluten strips
+fd0441	咸饼干	salted crackers
+fd0442	奶酪饼干	cheese crackers
+fd0443	混合坚果	mixed nuts
+fd0444	盐焗腰果	salted cashews
+fd0445	能量棒	energy bar
+fd0446	蛋白棒	protein bar
+fd0447	锅巴零食	crispy rice snack
+fd0448	咸味爆米花	salted popcorn
+fd0449	甜爆米花	sweet popcorn
+fd0450	猪皮脆片	pork crackling
+fd0451	鱿鱼丝	shredded dried squid
+fd0452	果蔬脆片	vegetable crisps
+fd0453	夹心饼干	sandwich biscuits
+fd0454	巧克力饼干	chocolate biscuits
+fd0455	消化饼干	digestive biscuits
+fd0456	燕麦饼干	oat biscuits
+fd0457	威化巧克力	chocolate wafer bar
+fd0458	话梅糖	salted plum sweets
+fd0459	巧克力蛋糕	chocolate cake
+fd0460	戚风蛋糕	chiffon cake
+fd0461	磅蛋糕	pound cake
+fd0462	胡萝卜蛋糕	carrot cake
+fd0463	红丝绒蛋糕	red velvet cake
+fd0464	提拉米苏	tiramisu
+fd0465	黑森林蛋糕	Black Forest cake
+fd0466	草莓蛋糕	strawberry shortcake
+fd0467	纸杯蛋糕	cupcakes
+fd0468	千层酥	mille-feuille
+fd0469	闪电泡芙	éclairs
+fd0470	水果挞	fruit tart
+fd0471	柠檬挞	lemon tart
+fd0472	巧克力可颂	pain au chocolat
+fd0473	丹麦酥	Danish pastry
+fd0474	果馅卷	apple strudel
+fd0475	玛德琳	madeleines
+fd0476	费南雪	financiers
+fd0477	华夫饼配奶油	waffles with cream
+fd0478	舒芙蕾松饼	soufflé pancakes
+fd0479	铜锣烧	dorayaki
+fd0480	绿豆糕	mung bean cake
+fd0481	凤梨酥	pineapple cake
+fd0482	老婆饼	sweetheart cake
+fd0483	蛋黄酥	egg yolk pastry
+fd0484	发糕	steamed sponge cake
+fd0485	年糕糖	sweet rice cake
+fd0486	果仁蜜饼	baklava
+fd0487	库纳法	kunafa
+fd0488	哈尔瓦	halva
+fd0489	朗姆巴巴	rum baba
+fd0490	意式圣诞面包	panettone
+fd0491	史多伦	stollen
+fd0492	香蕉蛋糕	banana cake
+fd0493	芝士挞	cheese tart
+fd0494	奶油面包	cream bun
+fd0495	菠萝包	pineapple bun
+fd0496	红豆面包	red bean bread
+fd0497	柠檬派	lemon meringue pie
+fd0498	南瓜派	pumpkin pie
+fd0499	山核桃派	pecan pie
+fd0500	米布丁	rice pudding
+fd0501	焦糖布丁	crème caramel
+fd0502	奶冻	panna cotta
+fd0503	巧克力慕斯	chocolate mousse
+fd0504	巧克力布丁	chocolate pudding
+fd0505	面包布丁	bread pudding
+fd0506	蛋奶酒	eggnog
+fd0507	雪葩	sorbet
+fd0508	意式冰淇淋	gelato
+fd0509	巧克力冰淇淋	chocolate ice cream
+fd0510	草莓冰淇淋	strawberry ice cream
+fd0511	抹茶冰淇淋	matcha ice cream
+fd0512	冰棍	ice lolly
+fd0513	雪糕	ice cream bar
+fd0514	冰沙	slush
+fd0515	红豆冰	shaved ice with red beans
+fd0516	绵绵冰	milk shaved ice
+fd0517	圣代	sundae
+fd0518	冻酸奶	frozen yoghurt
+fd0519	杏仁豆腐	almond jelly
+fd0520	椰奶冻	coconut jelly
+fd0521	杨枝甘露	mango pomelo sago
+fd0522	芒果糯米饭	mango sticky rice
+fd0523	汤圆	glutinous rice balls in syrup
+fd0524	芋圆	taro balls
+fd0525	红豆汤	red bean soup
+fd0526	银耳羹	snow fungus soup
+fd0527	豆花	sweet tofu pudding
+fd0528	凉粉	starch jelly
+fd0529	羊羹	yokan
+fd0530	玫瑰炸奶球	gulab jamun
+fd0531	奶渣球	rasgulla
+fd0532	糖水水果	fruit in syrup
+fd0533	白巧克力	white chocolate
+fd0534	松露巧克力	chocolate truffles
+fd0535	夹心巧克力	filled chocolates
+fd0536	巧克力酱	chocolate spread
+fd0537	口香糖	chewing gum
+fd0538	泡泡糖	bubble gum
+fd0539	水果硬糖	fruit drops
+fd0540	小熊软糖	gummy bears
+fd0542	奶糖	milk sweets
+fd0543	咸焦糖	salted caramel
+fd0544	芝麻糖	sesame brittle
+fd0545	土耳其软糖	Turkish delight
+fd0546	软糖方	fudge
+fd0547	糖衣杏仁	sugared almonds
+fd0548	喉糖	throat lozenges
+fd0549	酸味软糖	sour gummies
+fd0550	棒棒糖	lollipop
+fd0551	果冻糖	jelly sweets
+fd0552	饮用水	drinking water
+fd0553	自来水	tap water
+fd0554	瓶装水	bottled water
+fd0555	苏打水	soda water
+fd0556	汽水	fizzy drink
+fd0557	可乐	cola
+fd0558	无糖可乐	diet cola
+fd0559	姜汁汽水	ginger ale
+fd0560	能量饮料	energy drink
+fd0561	运动饮料	sports drink
+fd0562	柠檬水	lemonade
+fd0563	果汁	fruit juice
+fd0564	番茄汁	tomato juice
+fd0565	胡萝卜汁	carrot juice
+fd0566	蔬果汁	green juice
+fd0567	冰沙饮	smoothie
+fd0568	杏仁露	almond drink
+fd0569	玉米汁	sweetcorn drink
+fd0570	椰子汁	coconut milk drink
+fd0571	酸奶饮料	yoghurt drink
+fd0572	乳酸菌饮料	fermented milk drink
+fd0573	拉西	lassi
+fd0574	咸酸奶饮	ayran
+fd0575	麦芽饮	malted milk drink
+fd0576	巧克力奶	chocolate milk
+fd0577	草莓牛奶	strawberry milk
+fd0578	蛋白粉饮	protein shake
+fd0579	草本茶饮	iced herbal drink
+fd0580	罗望子饮	tamarind drink
+fd0581	洛神花茶	hibiscus tea
+fd0583	醪糟汤	sweet fermented rice soup
+fd0584	浓茶	strong tea
+fd0585	淡茶	weak tea
+fd0586	冰茶	iced tea
+fd0587	煎茶	sencha
+fd0588	玉露	gyokuro
+fd0589	龙井	Longjing tea
+fd0590	碧螺春	Biluochun tea
+fd0592	大吉岭茶	Darjeeling tea
+fd0593	阿萨姆茶	Assam tea
+fd0594	锡兰茶	Ceylon tea
+fd0595	奶绿	green tea with milk
+fd0596	珍珠奶茶	bubble tea
+fd0597	泰式奶茶	Thai iced tea
+fd0598	印度奶茶	masala chai
+fd0599	英式奶茶	English tea with milk
+fd0600	柠檬冰茶	iced lemon tea
+fd0601	水果茶	fruit tea
+fd0602	抹茶拿铁	matcha latte
+fd0603	摩洛哥薄荷茶	Moroccan mint tea
+fd0604	蜂蜜柚子茶	honey citron tea
+fd0605	路易波士茶	rooibos
+fd0607	黑咖啡	black coffee
+fd0608	手冲咖啡	filter coffee
+fd0609	美式咖啡	americano
+fd0610	卡布奇诺	cappuccino
+fd0611	摩卡咖啡	mocha
+fd0612	澳白	flat white
+fd0613	冰咖啡	iced coffee
+fd0614	土耳其咖啡	Turkish coffee
+fd0615	越南冰咖啡	Vietnamese iced coffee
+fd0616	阿芙佳朵	affogato
+fd0617	三合一咖啡	three-in-one coffee
+fd0618	无咖啡因咖啡	decaf coffee
+fd0619	桃红葡萄酒	rosé wine
+fd0620	干白	dry white wine
+fd0621	甜酒	sweet wine
+fd0622	普罗塞克	prosecco
+fd0623	加强酒	fortified wine
+fd0624	热红酒	mulled wine
+fd0625	桑格利亚	sangria
+fd0626	鸡尾酒	cocktail
+fd0627	金汤力	gin and tonic
+fd0628	玛格丽特	margarita
+fd0629	血腥玛丽	Bloody Mary
+fd0630	苦味开胃酒	bitter aperitif
+fd0631	皮尔森	pilsner
+fd0632	黑啤	dark beer
+fd0633	生啤	draught beer
+fd0634	无醇啤酒	alcohol-free beer
+fd0635	果味啤酒	fruit beer
+fd0636	气泡酒饮	hard seltzer
+fd0637	青稞酒	highland barley spirit
+fd0638	茴香烈酒	raki and ouzo
+fd0639	卡莎萨	cachaça
+fd0640	皮斯科	pisco
+fd0641	格拉帕	grappa
+fd0642	苦艾酒	absinthe
+fd0643	爱尔兰奶油酒	Irish cream liqueur
+fd0644	起泡苹果酒	sparkling cider
+fd0645	番茄沙司	ketchup
+fd0646	番茄罗勒酱	tomato and basil sauce
+fd0647	肉酱	meat sauce
+fd0649	荷兰酱	hollandaise
+fd0650	蒜泥蛋黄酱	aioli
+fd0651	塔塔酱	tartare sauce
+fd0652	千岛酱	Thousand Island dressing
+fd0653	凯撒酱	Caesar dressing
+fd0654	油醋汁	vinaigrette
+fd0655	烧烤酱	barbecue sauce
+fd0656	照烧酱	teriyaki sauce
+fd0657	伍斯特酱	Worcestershire sauce
+fd0658	辣椒醋酱	hot pepper vinegar sauce
+fd0659	是拉差	sriracha
+fd0660	甜辣酱	sweet chilli sauce
+fd0661	韩式辣酱	gochujang
+fd0662	大酱	doenjang
+fd0663	油辣椒	chilli crisp
+fd0664	桑巴酱	sambal
+fd0665	牛油果酱	guacamole
+fd0666	莎莎酱	salsa
+fd0667	酸辣酱	chutney
+fd0668	薄荷酱	mint sauce
+fd0669	酸奶黄瓜酱	tzatziki
+fd0670	芝麻沙拉酱	sesame dressing
+fd0671	花生蘸酱	peanut sauce
+fd0672	海鲜酱	hoisin sauce
+fd0673	沙茶酱	shacha sauce
+fd0674	XO酱	XO sauce
+fd0675	柚子醋	ponzu
+fd0676	鱼子蛋黄酱	mentaiko mayonnaise
+fd0677	奶酪酱	cheese sauce
+fd0678	蔓越莓酱	cranberry sauce
+fd0679	焦糖牛奶酱	dulce de leche
+fd0680	果酱抹面包	bread and jam
+fd0681	榛子巧克力酱	hazelnut chocolate spread
+fd0682	酵母酱	yeast extract spread
+fd0683	橄榄酱	tapenade
+fd0684	奶油奶酪酱	cream cheese dip
+fd0685	白砂糖	granulated sugar
+fd0686	糖粉	icing sugar
+fd0687	食盐	table salt
+fd0688	粗盐	coarse sea salt
+fd0689	味精	monosodium glutamate
+fd0690	浓汤宝	stock cube
+fd0691	咖喱块	curry roux block
+fd0692	葱油	scallion oil
+fd0693	姜汁	ginger juice
+fd0694	料酒	cooking wine
+fd0695	味醂	mirin
+fd0696	柠檬皮屑	lemon zest
+fd0697	香草精	vanilla extract
+fd0698	泡打粉	baking powder
+fd0699	淀粉	starch
+fd0700	酵母粉	dried yeast
+fd0701	明胶	gelatine
+fd0702	代糖	artificial sweetener
+fd0703	七味粉	shichimi
+fd0704	五香盐	spiced salt
+fd0705	扎塔尔	za'atar
+fd0706	盐肤木	sumac
+fd0707	普通食用油	cooking oil
+fd0708	棕榈油	palm oil
+fd0709	人造黄油	margarine
+fd0710	植物起酥油	vegetable shortening
+fd0711	鸡油	chicken fat
+fd0712	鸭油	duck fat
+fd0713	腌姜片	pickled ginger
+fd0714	腌洋葱	pickled onions
+fd0715	咸菜	salted pickled vegetables
+fd0716	腌黄萝卜	pickled daikon (takuan)
+fd0717	鱼子蘸酱	taramasalata
+fd0718	酵母薄片	nutritional yeast
+fd0719	木薯粉	cassava flour
+fd0720	珍珠粉圆	tapioca pearls
+fd0934	长相思	Sauvignon Blanc
+fd0935	霞多丽	Chardonnay
+fd0936	雷司令	Riesling
+fd0937	赤霞珠	Cabernet Sauvignon
+fd0938	梅洛	Merlot
+fd0939	黑皮诺	Pinot Noir
+fd0940	西拉	Syrah
+fd0941	琼瑶浆	Gewürztraminer
+fd0942	夏布利	Chablis
+fd0943	里奥哈	Rioja
+fd0944	巴罗洛	Barolo
+fd0945	苏玳甜酒	Sauternes
+fd0946	卡瓦酒	cava
+fd0947	克雷芒	crémant
+fd0948	博若莱	Beaujolais
+fd0949	果子利口酒	fruit liqueur
+fd0950	精酿啤酒	craft beer
+fd0951	淡啤酒	light lager
+fd0952	淡色艾尔	pale ale
+fd0953	米烧酒	rice spirit
+fd0954	自酿酒	home-made spirit
+fd0955	蛋黄酒	advocaat
+fd0956	单一麦芽威士忌	single malt whisky
+fd0957	黛绮莉	daiquiri
+fd0958	柠檬啤酒	shandy
+fd0959	泉水	spring water
+fd0960	井水	well water
+fd0961	开水	boiled water
+fd0962	气泡矿泉水	sparkling mineral water
+fd0963	果味汽水	fruit soda
+fd0964	石榴汁	pomegranate juice
+fd0965	桃汁	peach juice
+fd0966	西瓜汁	watermelon juice
+fd0967	芦荟饮料	aloe drink
+fd0968	烧仙草	grass jelly drink
+fd0969	香蕉牛奶	banana milk
+fd0970	椰棕汁	palm toddy
+fd0971	精品咖啡	speciality coffee
+fd0972	日晒咖啡	natural-process coffee
+fd0973	水洗咖啡	washed coffee
+fd0974	过萃咖啡	over-extracted coffee
+fd0975	拿铁玛奇朵	latte macchiato
+fd0976	法压壶咖啡	French press coffee
+fd0977	咖啡胶囊	capsule coffee
+fd0978	罗布斯塔咖啡	robusta coffee
+fd0979	阿拉比卡咖啡	arabica coffee
+fd0980	剩饭	leftover rice
+fd0981	什锦饭	rice cooked with mixed ingredients
+fd0982	竹筒饭	bamboo rice
+fd0983	羊肉饭	lamb with rice
+fd0984	古斯米沙拉	couscous salad
+fd0985	米饭沙拉	rice salad
+fd0986	宽粉	wide starch noodles
+fd0987	汤面	noodle soup
+fd0988	清汤面	plain noodles in broth
+fd0989	鸡汤面	chicken noodle soup
+fd0990	螺旋意面	fusilli
+fd0991	笔管面	penne
+fd0992	意面沙拉	pasta salad
+fd0993	粗面条	udon-style thick noodles
+fd0995	炸馄饨	fried wontons
+fd0996	白玉团子	rice flour dumplings
+fd0997	面包丸子	bread dumplings
+fd0998	炸饺	deep-fried dumplings
+fd0999	酸奶油水饺	varenyky
+fd1000	小圆面包	bread rolls
+fd1001	面包棒	breadsticks
+fd1002	乡村面包	country bread
+fd1003	牛奶面包	milk bread
+fd1004	炸油饼	puri
+fd1005	印度烤饼	roti
+fd1006	薄脆面饼	lavash
+fd1007	奶酪馅饼	khachapuri
+fd1008	酥皮肉派	meat pie
+fd1009	博雷克	börek
+fd1010	洛林咸派	quiche
+fd1011	咸味煎饼	savoury pancake
+fd1012	土豆煎饼	potato pancakes
+fd1013	蔬菜清汤	vegetable soup
+fd1014	白菜汤	cabbage soup
+fd1015	牛肉清汤	beef consommé
+fd1016	罐头汤	tinned soup
+fd1017	冬瓜汤	winter melon soup
+fd1019	奶油鸡汤	cream of chicken soup
+fd1020	豆芽汤	bean sprout soup
+fd1021	秋葵炖菜	okra stew
+fd1022	扁豆炖菜	lentil stew
+fd1023	奶油炖菜	cream stew
+fd1024	炖牛脸肉	braised ox cheek
+fd1025	炖羊腿	braised lamb shank
+fd1026	莫莱鸡	chicken in mole
+fd1027	三杯炖鸡	braised chicken with potatoes
+fd1028	椰汁咖喱	coconut curry
+fd1029	山羊咖喱	goat curry
+fd1030	科尔玛	korma
+fd1031	菲力牛排	fillet steak
+fd1032	肋眼牛排	ribeye steak
+fd1033	胡椒牛排	pepper steak
+fd1034	手撕猪肉	pulled pork
+fd1035	油封鸭	duck confit
+fd1036	烤鹅	roast goose
+fd1037	火鸡胸	turkey breast
+fd1038	猪大肠	pork intestines
+fd1039	鸡软骨	chicken cartilage
+fd1040	野猪肉	wild boar
+fd1041	野鸡	pheasant
+fd1042	野兔	hare
+fd1043	野鸭	wild duck
+fd1044	肉冻	aspic
+fd1045	基辅鸡	chicken Kiev
+fd1046	烤香肠	grilled sausage
+fd1047	恩杜亚	'nduja
+fd1048	腌肉	marinated meat
+fd1049	瘦肉	lean pork
+fd1050	牛里脊	beef tenderloin
+fd1051	猪梅花	pork neck
+fd1052	鸡柳	chicken tenders
+fd1053	贡丸	pork balls
+fd1054	金枪鱼腩	fatty tuna
+fd1055	飞鱼籽	flying fish roe
+fd1056	煮鳕鱼	poached cod
+fd1057	鳐鱼	skate
+fd1058	泥鳅	loach
+fd1059	河鱼	river fish
+fd1060	腌鳀鱼	salted anchovies
+fd1061	油浸金枪鱼	tuna in oil
+fd1062	炸鳕鱼球	salt cod fritters
+fd1063	海鲜拼盘	seafood platter
+fd1064	醉虾	drunken shrimp
+fd1065	煎鱼	pan-fried fish
+fd1066	咸蛋黄	salted egg yolk
+fd1067	生鸡蛋	raw egg
+fd1068	滑蛋	soft scrambled eggs
+fd1069	流心蛋黄	runny egg yolk
+fd1070	豆渣	soya pulp
+fd1071	奶酪煎蛋	cheese omelette
+fd1072	番茄沙拉	tomato salad
+fd1073	奥利维耶沙拉	Olivier salad
+fd1074	奶酪土豆泥	aligot
+fd1075	炸茄子	fried aubergine
+fd1076	炸木薯	fried cassava
+fd1077	焗花菜	cauliflower cheese
+fd1078	蒸红薯	steamed sweet potato
+fd1079	蒸南瓜	steamed pumpkin
+fd1080	蒸土豆	steamed potato
+fd1081	腌菜拼盘	pickled vegetable plate
+fd1082	薯角	potato wedges
+fd1083	帕德龙青椒	Padrón peppers
+fd1084	酸奶蘸酱	raita
+fd1085	烤海鲜串	grilled skewered seafood
+fd1086	灌肠	fried starch sausage
+fd1087	辣炸鸡	spicy fried chicken
+fd1088	印度脆米小吃	bhel puri
+fd1089	玉米球	cheese puffs
+fd1090	海盐饼干	salted biscuits
+fd1091	槟榔	betel nut
+fd1092	瓜子仁	roasted sunflower seeds
+fd1093	无糖口香糖	sugar-free gum
+fd1094	谷物巧克力	chocolate with puffed cereal
+fd1095	葡式蛋挞	Portuguese custard tart
+fd1096	可露丽	canelés
+fd1098	熔岩巧克力蛋糕	molten chocolate cake
+fd1099	三奶蛋糕	tres leches cake
+fd1100	日式芝士蛋糕	Japanese cheesecake
+fd1101	酸奶蛋糕	yoghurt cake
+fd1102	酥饼干	shortbread
+fd1103	软曲奇	soft cookies
+fd1104	斑斓糕	pandan layer cake
+fd1105	木薯糕	cassava cake
+fd1106	小点心	petits fours
+fd1107	焦糖饼干	speculaas
+fd1108	奶油裱花	buttercream
+fd1109	翻糖	fondant icing
+fd1110	巧克力甘纳许	chocolate ganache
+fd1111	薄饼皮	filo pastry
+fd1112	酥油派皮	shortcrust pastry
+fd1113	牛奶饼干	milk biscuits
+fd1114	凉糕	chilled rice cake
+fd1115	水果果冻	fruit jelly
+fd1116	果泥	fruit compote
+fd1117	意式冰沙	granita
+fd1118	奇亚籽布丁	chia pudding
+fd1119	香蕉船	banana split
+fd1120	椰子冰淇淋	coconut ice cream
+fd1121	木薯布丁	tapioca pudding
+fd1122	榅桲果冻	quince jelly
+fd1123	寒天	agar jelly
+fd1124	酒心巧克力	liqueur chocolates
+fd1125	朗姆酒球	rum balls
+fd1126	蜂窝脆糖	cinder toffee
+fd1127	罗望子糖	tamarind sweets
+fd1128	草莓味糖	strawberry sweets
+fd1129	夹心硬糖	filled boiled sweets
+fd1130	代可可脂巧克力	compound chocolate
+fd1131	汽水粉糖	sherbet powder
+fd1132	杏仁巧克力	chocolate-coated almonds
+fd1133	辣酱	chilli sauce
+fd1134	沙拉酱	salad dressing
+fd1135	糖醋汁	sweet and sour sauce
+fd1136	奶油酱	cream sauce
+fd1137	黄油酱汁	butter sauce
+fd1138	红椒酱	ajvar
+fd1139	巧克力淋酱	chocolate sauce
+fd1140	树莓酱汁	raspberry coulis
+fd1141	腌料	marinade
+fd1142	杏仁酱	almond butter
+fd1143	咖喱番茄酱	curry ketchup
+fd1144	哈瓦那辣椒酱	habanero sauce
+fd1145	蘸料	dipping sauce
+fd1146	莫莱酱	mole sauce
+fd1147	墨鱼汁酱	squid ink sauce
+fd1148	蒜粉	garlic powder
+fd1149	洋葱粉	onion powder
+fd1150	腌黄瓜汁	pickle brine
+fd1151	红葱酥	fried shallots
+fd1152	炸蒜酥	fried garlic
+fd1153	鳄梨油	avocado oil
+fd1154	榛子油	hazelnut oil
+fd1155	羊尾油	lamb tail fat
+fd1156	青葡萄汁	verjuice
+fd1157	泡椒水	pickled chilli brine
+fd1158	喜马拉雅粉盐	Himalayan salt
+fd1159	细盐	fine salt
+it0505	浆果利口酒	berry liqueur
+it0506	浆果冰沙	berry smoothie
+it0507	浆果酸奶	berry yogurt
+it0508	浆果茶	berry tea
+it0509	莓果冻干	freeze-dried berries
+it0510	糖渍覆盆子	candied raspberry
+it0575	热带果汁	tropical fruit punch
+it0576	热带水果糖	tropical fruit candy
+it0577	菠萝干	dried pineapple
+it0578	芒果干	dried mango
+it0579	芒果布丁	mango pudding
+it0580	椰汁西米	coconut sago
+it0628	桃子派	peach cobbler
+it0629	杏仁杏酱	apricot almond jam
+it0630	李子酱	plum sauce
+it0631	樱桃派	cherry pie
+it0632	梅子糖	plum candy
+it0635	熟透的果肉	ripe pulp
+it0669	圣诞布丁	Christmas pudding
+it0670	果子蛋糕	fruitcake
+it0671	葡萄干面包	raisin bread
+it0672	果酱	jam
+it0674	果渣	pomace
+it0676	晚收葡萄	late-harvest grape
+it0677	贵腐	botrytis
+it0678	葡萄干甜酒	raisin wine
+it0679	烤果干	toasted dried fruit
+it0680	果干坚果混合	trail mix
+it0681	苹果圈干	dried apple rings
+it0682	糖渍姜	candied ginger
+it0683	果脯皮	candied peel
+it0684	梅干	dried ume
+it0685	陈年水果酱	aged fruit chutney
+it0686	果酱蛋糕	jam tart
+it0922	香草黄油	herb butter
+it0923	青酱	pesto
+it0924	香草面包	herb bread
+it0925	迷迭香烤土豆	rosemary potatoes
+it0926	香草盐	herb salt
+it0927	草本利口酒	herbal liqueur
+it0928	查特酒	Chartreuse
+it0931	薄荷巧克力	mint chocolate
+it0932	草本糖浆	herbal syrup
+it0933	川贝枇杷膏	loquat syrup
+it0934	百里香蜂蜜	thyme honey
+it0935	百里香茶	thyme tea
+it1232	肉桂苹果	cinnamon apple
+it1233	香料蜂蜜	spiced honey
+it1234	香料茶	spiced tea
+it1235	香料朗姆	spiced rum
+it1236	香料饼干	spice cookies
+it1237	丁香橙	clove-studded orange
+it1238	肉桂茶	cinnamon tea
+it1239	豆蔻咖啡	cardamom coffee
+it1240	香草奶昔	vanilla milkshake
+it1241	香草拿铁	vanilla latte
+it1242	肉桂吐司	cinnamon toast
+it1351	生坚果	raw nuts
+it1352	哈气的坚果	rancid nuts
+it1353	坚果皮	nut skin
+it1355	坚果蛋糕	nut cake
+it1356	坚果巧克力	nut chocolate
+it1357	杏仁饼干	almond biscotti
+it1358	花生汤	peanut soup
+it1359	核桃酥	walnut pastry
+it1360	芝麻糊	black sesame paste
+it1361	坚果燕麦	nutty granola
+it1362	面包	bread
+it1363	面包皮	bread crust
+it1364	烤面包	toast
+it1365	法棍	baguette
+it1366	全麦面包	whole wheat bread
+it1367	黑麦面包	rye bread
+it1368	馒头	steamed bun
+it1370	面团	dough
+it1371	饼干	biscuit
+it1372	曲奇	cookie
+it1373	苏打饼	cracker
+it1374	华夫饼	waffle
+it1375	煎饼	pancake
+it1376	蛋糕	cake
+it1377	海绵蛋糕	sponge cake
+it1378	蛋挞	egg tart
+it1379	牛角包	croissant
+it1380	派皮	pie crust
+it1381	苹果派	apple pie
+it1382	肉桂卷	cinnamon roll
+it1383	蓝莓松饼	blueberry muffin
+it1384	玉米饼	tortilla
+it1385	烙饼	flatbread
+it1386	烧饼	sesame flatbread
+it1387	油条	youtiao
+it1428	披萨	pizza
+it1429	烤土豆	baked potato
+it1430	薯条	french fries
+it1431	薯片	potato chips
+it1432	炸物	fried food
+it1433	油炸面团	fried dough
+it1434	甜甜圈	doughnut
+it1435	炸油	frying oil
+it1438	月饼	mooncake
+it1439	桃酥	Chinese shortbread
+it1440	蛋卷	egg roll wafer
+it1441	威化	wafer
+it1442	司康	scone
+it1443	黄油饼干	butter cookie
+it1444	姜饼	gingerbread
+it1445	布朗尼	brownie
+it1446	椒盐卷饼	pretzel
+it1447	百吉饼	bagel
+it1448	英式松饼	English muffin
+it1449	烤饼	crumpet
+it1450	蛋白酥	meringue
+it1451	马卡龙	macaron
+it1452	芝麻球	sesame ball
+it1453	煎饺	fried dumpling
+it1454	烤包子	baked bun
+it1455	葱油饼	scallion pancake
+it1489	糖果	candy
+it1490	硬糖	hard candy
+it1491	棉花糖	cotton candy
+it1492	棉花软糖	marshmallow
+it1493	烤棉花糖	toasted marshmallow
+it1494	软糖	gummy candy
+it1495	牛奶糖	milk candy
+it1496	糖葫芦	candied hawthorn
+it1497	糖渍坚果	candied nuts
+it1498	太妃苹果	toffee apple
+it1499	拉糖	pulled sugar
+it1500	龙须糖	dragon beard candy
+it1501	焦糖爆米花	caramel popcorn
+it1502	焦糖洋葱	caramelized onion
+it1503	焦糖香蕉	caramelized banana
+it1504	烤菠萝	grilled pineapple
+it1505	焦糖苹果	caramel apple
+it1506	拔丝地瓜	candied sweet potato
+it1507	烤胡萝卜	roasted carrot
+it1508	烤南瓜	roasted pumpkin
+it1509	焦糖奶茶	caramel milk tea
+it1510	焦糖玛奇朵	caramel macchiato
+it1564	奶昔	milkshake
+it1565	冰淇淋	ice cream
+it1566	香草冰淇淋	vanilla ice cream
+it1567	奶茶	milk tea
+it1568	拿铁	latte
+it1569	卡仕达	custard
+it1570	蛋奶布丁	custard pudding
+it1571	奶油蛋糕	cream cake
+it1572	奶油泡芙	cream puff
+it1573	香草奶油	vanilla cream
+it1574	奶油汤	cream soup
+it1575	白酱	béchamel
+it1576	酥油茶	butter tea
+it1577	双皮奶	milk pudding
+it1578	奶油意面	creamy pasta
+it1642	醋	vinegar
+it1643	白醋	white vinegar
+it1644	米醋	rice vinegar
+it1645	陈醋	aged black vinegar
+it1646	香醋	balsamic vinegar
+it1647	苹果醋	apple cider vinegar
+it1648	红酒醋	red wine vinegar
+it1650	酸菜	sauerkraut
+it1651	泡菜	kimchi
+it1652	酸黄瓜	pickles
+it1653	泡椒	pickled chili
+it1654	酸笋	fermented bamboo shoot
+it1655	酸豆角	pickled long beans
+it1656	梅干菜	preserved mustard greens
+it1657	榨菜	zha cai
+it1658	萝卜干	dried radish pickle
+it1659	酸汤	sour broth
+it1660	康普茶	kombucha
+it1661	酱油	soy sauce
+it1662	生抽	light soy sauce
+it1663	老抽	dark soy sauce
+it1664	味噌	miso
+it1665	豆瓣酱	doubanjiang
+it1666	豆豉	fermented black beans
+it1667	腐乳	fermented tofu
+it1668	臭豆腐	stinky tofu
+it1669	纳豆	natto
+it1670	天贝	tempeh
+it1671	甜面酱	sweet bean paste
+it1672	黄酱	yellow soybean paste
+it1750	卤水	braising liquid
+it1751	卤肉	braised pork
+it1752	红烧肉	red-braised pork
+it1753	炖肉	stewed meat
+it1754	肉馅	minced meat
+it1755	汉堡	hamburger
+it1756	烧烤	barbecue
+it1757	烤串	kebab
+it1758	生肉	raw meat
+it1760	动物脂肪	animal fat
+it1762	鸡精	chicken bouillon
+fd0890	雪菜	pickled snow vegetable
+fd0891	小酸黄瓜	gherkins
+fd0892	腌萝卜	pickled radish
+fd0893	萝卜泡菜	radish kimchi
+fd0894	腌柠檬	preserved lemon
+fd0895	醋腌鲱鱼	pickled herring
+fd0896	梅干腌	umeboshi
+fd0897	糖蒜	sweet pickled garlic
+fd0898	白菜泡菜	cabbage kimchi

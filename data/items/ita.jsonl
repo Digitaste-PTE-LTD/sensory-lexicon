@@ -1,0 +1,261 @@
+{"id": "ita:a scottadito", "items": [{"id": "it0254", "rel": "names"}, {"id": "it1713", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "ita:a temperatura ambiente", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}]}
+{"id": "ita:abboccato", "items": [{"id": "it0023", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1357", "rel": "said_of"}]}
+{"id": "ita:acerbo", "items": [{"id": "it0038", "rel": "names"}, {"id": "it0822", "rel": "names"}, {"id": "it0284", "rel": "cause"}, {"id": "it0624", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:acidità", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}, {"id": "it0985", "rel": "said_of"}]}
+{"id": "ita:acido", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0419", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1562", "rel": "said_of"}]}
+{"id": "ita:acidulo", "items": [{"id": "it0053", "rel": "names"}, {"id": "it0029", "rel": "cause"}, {"id": "it1543", "rel": "said_of"}, {"id": "it0468", "rel": "said_of"}, {"id": "it1559", "rel": "said_of"}]}
+{"id": "ita:acqua dura", "items": [{"id": "it0146", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "ita:acquolina in bocca", "items": [{"id": "it0123", "rel": "names"}, {"id": "it1705", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it0939", "rel": "said_of"}]}
+{"id": "ita:acquoso", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it0994", "rel": "said_of"}]}
+{"id": "ita:addormentare la bocca", "items": [{"id": "it0196", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0198", "rel": "cause"}, {"id": "it0197", "rel": "said_of"}, {"id": "it0186", "rel": "said_of"}]}
+{"id": "ita:affumicato", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1820", "rel": "names"}, {"id": "it1824", "rel": "said_of"}, {"id": "it1823", "rel": "said_of"}]}
+{"id": "ita:afrore", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1784", "rel": "cause"}, {"id": "it1785", "rel": "names"}, {"id": "it1786", "rel": "said_of"}, {"id": "it0674", "rel": "said_of"}]}
+{"id": "ita:agliaceo", "items": [{"id": "it0951", "rel": "cause"}, {"id": "new:2-4-dithiapentane", "rel": "cause"}, {"id": "it0940", "rel": "names"}, {"id": "it1056", "rel": "said_of"}]}
+{"id": "ita:agro", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0042", "rel": "names"}, {"id": "it0043", "rel": "names"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0447", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "ita:agrodolce", "items": [{"id": "it0052", "rel": "names"}, {"id": "it0030", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0988", "rel": "said_of"}, {"id": "it0937", "rel": "said_of"}, {"id": "it0995", "rel": "said_of"}]}
+{"id": "ita:agrumato", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0427", "rel": "cause"}, {"id": "it0420", "rel": "names"}, {"id": "it0410", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:al chiodo", "items": [{"id": "itx060", "rel": "cause"}, {"id": "itx064", "rel": "cause"}]}
+{"id": "ita:al dente", "items": [{"id": "itx064", "rel": "cause"}, {"id": "itx060", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}]}
+{"id": "ita:al sangue", "items": [{"id": "it0303", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}, {"id": "it1704", "rel": "said_of"}]}
+{"id": "ita:all'agro", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0421", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "ita:all'arrabbiata", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1243", "rel": "names"}, {"id": "it0168", "rel": "names"}, {"id": "it0985", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}]}
+{"id": "ita:all'onda", "items": [{"id": "it1388", "rel": "said_of"}]}
+{"id": "ita:allappare", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0287", "rel": "said_of"}, {"id": "it1023", "rel": "said_of"}]}
+{"id": "ita:allegare i denti", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0046", "rel": "names"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0500", "rel": "said_of"}, {"id": "it0419", "rel": "said_of"}]}
+{"id": "ita:alveolato", "items": [{"id": "it1637", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ita:amabile", "items": [{"id": "it0023", "rel": "names"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0686", "rel": "said_of"}]}
+{"id": "ita:amaricante", "items": [{"id": "it0054", "rel": "cause"}, {"id": "it0913", "rel": "names"}, {"id": "it0914", "rel": "names"}, {"id": "it0916", "rel": "said_of"}, {"id": "it0447", "rel": "said_of"}]}
+{"id": "ita:amaro", "items": [{"id": "it0055", "rel": "cause"}, {"id": "itx052", "rel": "cause"}, {"id": "new:oleuropein", "rel": "cause"}, {"id": "it0054", "rel": "cause"}, {"id": "it1013", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1023", "rel": "said_of"}, {"id": "it0074", "rel": "names"}]}
+{"id": "ita:amaro come il fiele", "items": [{"id": "it0078", "rel": "names"}, {"id": "it0072", "rel": "said_of"}, {"id": "it1013", "rel": "said_of"}, {"id": "it0065", "rel": "said_of"}]}
+{"id": "ita:amaro#2", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1421", "rel": "said_of"}]}
+{"id": "ita:amarognolo", "items": [{"id": "itx052", "rel": "cause"}, {"id": "it0060", "rel": "cause"}, {"id": "it0079", "rel": "names"}, {"id": "it0069", "rel": "said_of"}, {"id": "it1012", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:ammandorlato", "items": [{"id": "it1305", "rel": "names"}, {"id": "it0080", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:animale", "items": [{"id": "itx068", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "it1783", "rel": "cause"}, {"id": "it1777", "rel": "names"}, {"id": "it1544", "rel": "said_of"}]}
+{"id": "ita:annacquato", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ita:annusare", "items": [{"id": "it0568", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "ita:appiccicoso", "items": [{"id": "it0347", "rel": "said_of"}, {"id": "it0002", "rel": "cause"}, {"id": "it1463", "rel": "said_of"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0346", "rel": "said_of"}]}
+{"id": "ita:arioso", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1637", "rel": "said_of"}]}
+{"id": "ita:armonico", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ita:aroma", "items": []}
+{"id": "ita:aromatico", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0499", "rel": "said_of"}, {"id": "it0858", "rel": "said_of"}, {"id": "it0854", "rel": "said_of"}]}
+{"id": "ita:asciutto", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it0300", "rel": "names"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "ita:ascuante", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it1544", "rel": "said_of"}]}
+{"id": "ita:asprigno", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0053", "rel": "names"}, {"id": "it0610", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0459", "rel": "said_of"}]}
+{"id": "ita:aspro", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0051", "rel": "names"}, {"id": "it0045", "rel": "names"}, {"id": "it0598", "rel": "said_of"}, {"id": "it0500", "rel": "said_of"}]}
+{"id": "ita:astringente", "items": [{"id": "it0284", "rel": "cause"}, {"id": "itx059", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0622", "rel": "said_of"}]}
+{"id": "ita:attaccaticcio", "items": [{"id": "it1518", "rel": "names"}, {"id": "it1334", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "ita:avvinato", "items": [{"id": "it1649", "rel": "cause"}, {"id": "it1684", "rel": "cause"}, {"id": "it0035", "rel": "names"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:balsamico", "items": [{"id": "it0202", "rel": "cause"}, {"id": "it0906", "rel": "names"}, {"id": "it1126", "rel": "names"}, {"id": "it0927", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:bazzotto", "items": [{"id": "it1738", "rel": "said_of"}, {"id": "it1740", "rel": "said_of"}]}
+{"id": "ita:beverino", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:bollente", "items": [{"id": "it0248", "rel": "names"}, {"id": "it1414", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "ita:bollicine", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0226", "rel": "names"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "ita:bouquet", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "ita:brodaglia", "items": [{"id": "it1028", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ita:brodoso", "items": [{"id": "it1927", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "ita:bruciare", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1243", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "ita:bruciaticcio", "items": [{"id": "it1354", "rel": "cause"}, {"id": "it1818", "rel": "cause"}, {"id": "it0992", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "ita:bruciato", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1518", "rel": "said_of"}, {"id": "it1866", "rel": "said_of"}]}
+{"id": "ita:brusco", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0610", "rel": "said_of"}]}
+{"id": "ita:buono", "items": []}
+{"id": "ita:burroso", "items": [{"id": "it0261", "rel": "names"}, {"id": "it1529", "rel": "cause"}, {"id": "it1443", "rel": "said_of"}, {"id": "it0265", "rel": "said_of"}, {"id": "it1379", "rel": "said_of"}]}
+{"id": "ita:caldo", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}]}
+{"id": "ita:caldo#2", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0216", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0678", "rel": "said_of"}]}
+{"id": "ita:caprino", "items": [{"id": "itx006", "rel": "cause"}, {"id": "itx007", "rel": "cause"}, {"id": "itx070", "rel": "cause"}, {"id": "it1543", "rel": "said_of"}, {"id": "it1533", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "ita:carnoso", "items": [{"id": "it0991", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "ita:cattivo", "items": []}
+{"id": "ita:ceroso", "items": [{"id": "it0312", "rel": "said_of"}, {"id": "it0313", "rel": "said_of"}, {"id": "it0381", "rel": "said_of"}]}
+{"id": "ita:chiuso", "items": [{"id": "it1095", "rel": "names"}, {"id": "it1181", "rel": "said_of"}, {"id": "it1092", "rel": "said_of"}]}
+{"id": "ita:colloso", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0973", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ita:compatto", "items": [{"id": "it1536", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "ita:complesso", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ita:consistenza", "items": []}
+{"id": "ita:coriaceo", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it1932", "rel": "said_of"}, {"id": "it0339", "rel": "said_of"}]}
+{"id": "ita:corposo", "items": [{"id": "it0124", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "ita:corto", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ita:cremoso", "items": [{"id": "it0276", "rel": "names"}, {"id": "it0273", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}]}
+{"id": "ita:croccante", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it0864", "rel": "said_of"}]}
+{"id": "ita:croccante fuori e morbido dentro", "items": [{"id": "it1385", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}, {"id": "it0925", "rel": "said_of"}]}
+{"id": "ita:crosta di pane", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1363", "rel": "names"}, {"id": "it1588", "rel": "said_of"}, {"id": "it1589", "rel": "said_of"}]}
+{"id": "ita:crosticina", "items": [{"id": "itx019", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1552", "rel": "said_of"}, {"id": "it0925", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}]}
+{"id": "ita:delicato", "items": [{"id": "it1537", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:denso", "items": [{"id": "it0352", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it1334", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}]}
+{"id": "ita:diaccio", "items": [{"id": "it0232", "rel": "names"}, {"id": "it0349", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:dolce", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0544", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "ita:dolce di sale", "items": [{"id": "it0098", "rel": "names"}, {"id": "it1719", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}]}
+{"id": "ita:dolce#2", "items": [{"id": "it1542", "rel": "said_of"}, {"id": "it1724", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}, {"id": "it0165", "rel": "said_of"}]}
+{"id": "ita:dolciastro", "items": [{"id": "it0024", "rel": "names"}, {"id": "it0970", "rel": "said_of"}, {"id": "it0932", "rel": "said_of"}]}
+{"id": "ita:duro", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}]}
+{"id": "ita:elastico", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it0394", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}]}
+{"id": "ita:empireumatico", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx018", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1415", "rel": "said_of"}, {"id": "it1826", "rel": "said_of"}]}
+{"id": "ita:equilibrato", "items": [{"id": "it1349", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "ita:erbaceo", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0993", "rel": "cause"}, {"id": "it0787", "rel": "names"}, {"id": "it0831", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:erborinato", "items": [{"id": "new:2-heptanone", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1542", "rel": "names"}]}
+{"id": "ita:etereo", "items": [{"id": "it1684", "rel": "cause"}, {"id": "it1688", "rel": "cause"}, {"id": "it1685", "rel": "names"}, {"id": "it1590", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "ita:fare la scarpetta", "items": [{"id": "it0985", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}, {"id": "it1929", "rel": "said_of"}]}
+{"id": "ita:farinoso", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it0369", "rel": "said_of"}, {"id": "it0370", "rel": "said_of"}, {"id": "it0296", "rel": "said_of"}]}
+{"id": "ita:fermo", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:fetore", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "ita:fibroso", "items": [{"id": "it0359", "rel": "said_of"}, {"id": "it0361", "rel": "said_of"}, {"id": "it1022", "rel": "said_of"}]}
+{"id": "ita:filante", "items": [{"id": "it0394", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}]}
+{"id": "ita:floreale", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0781", "rel": "cause"}, {"id": "it0769", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:fondente", "items": [{"id": "it1424", "rel": "said_of"}, {"id": "it0381", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "ita:formicolio", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0185", "rel": "cause"}, {"id": "it0192", "rel": "names"}, {"id": "it0186", "rel": "said_of"}, {"id": "it0188", "rel": "said_of"}]}
+{"id": "ita:forte", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}, {"id": "it0940", "rel": "said_of"}]}
+{"id": "ita:foxy", "items": [{"id": "itx029", "rel": "cause"}, {"id": "it0498", "rel": "said_of"}, {"id": "it0502", "rel": "said_of"}]}
+{"id": "ita:fragrante", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it1369", "rel": "names"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "ita:fragranza", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it1362", "rel": "said_of"}, {"id": "it0448", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:franco", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0499", "rel": "said_of"}]}
+{"id": "ita:freddo", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0243", "rel": "said_of"}, {"id": "it1417", "rel": "said_of"}, {"id": "it1705", "rel": "said_of"}]}
+{"id": "ita:freschino", "items": [{"id": "it1737", "rel": "said_of"}, {"id": "it1892", "rel": "said_of"}, {"id": "it1893", "rel": "names"}]}
+{"id": "ita:fresco", "items": [{"id": "it0234", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0570", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "ita:fresco#2", "items": [{"id": "it0028", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "ita:friabile", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1380", "rel": "said_of"}]}
+{"id": "ita:frizzante", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0221", "rel": "names"}, {"id": "it1954", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "ita:frollo", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1728", "rel": "said_of"}, {"id": "it0686", "rel": "said_of"}]}
+{"id": "ita:fruttato", "items": [{"id": "it0835", "rel": "cause"}, {"id": "it0567", "rel": "cause"}, {"id": "it0833", "rel": "cause"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0831", "rel": "names"}]}
+{"id": "ita:gassato", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0220", "rel": "names"}, {"id": "it1954", "rel": "said_of"}]}
+{"id": "ita:gelatinoso", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0354", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it0324", "rel": "said_of"}]}
+{"id": "ita:genuino", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1737", "rel": "said_of"}]}
+{"id": "ita:gessoso", "items": [{"id": "it0316", "rel": "said_of"}, {"id": "it0318", "rel": "said_of"}, {"id": "it1543", "rel": "said_of"}]}
+{"id": "ita:ghiacciato", "items": [{"id": "it0232", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1621", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "ita:giusto di sale", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0985", "rel": "said_of"}]}
+{"id": "ita:goloso", "items": [{"id": "it1312", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}, {"id": "it1571", "rel": "said_of"}]}
+{"id": "ita:gommoso", "items": [{"id": "it0337", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}, {"id": "it1494", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "ita:goudron", "items": [{"id": "it1809", "rel": "names"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "ita:granuloso", "items": [{"id": "it0364", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "ita:grasso", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it0266", "rel": "names"}, {"id": "it1722", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "ita:grumoso", "items": [{"id": "it1575", "rel": "said_of"}, {"id": "it0274", "rel": "said_of"}]}
+{"id": "ita:gusto", "items": []}
+{"id": "ita:gustoso", "items": [{"id": "it1705", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}]}
+{"id": "ita:impastare la bocca", "items": [{"id": "it0345", "rel": "said_of"}, {"id": "it1326", "rel": "said_of"}, {"id": "it1571", "rel": "said_of"}]}
+{"id": "ita:in bianco", "items": [{"id": "it1525", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}]}
+{"id": "ita:inebriante", "items": [{"id": "it0782", "rel": "cause"}, {"id": "it0780", "rel": "cause"}, {"id": "it0687", "rel": "names"}, {"id": "it0690", "rel": "names"}, {"id": "it1056", "rel": "said_of"}]}
+{"id": "ita:insaporire", "items": [{"id": "it0871", "rel": "said_of"}, {"id": "it0939", "rel": "said_of"}]}
+{"id": "ita:insipido", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ita:intenso", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:lattico", "items": [{"id": "it1529", "rel": "cause"}, {"id": "it1532", "rel": "cause"}, {"id": "itx030", "rel": "cause"}, {"id": "it1516", "rel": "names"}, {"id": "it1545", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}]}
+{"id": "ita:leccarsi i baffi", "items": [{"id": "it1705", "rel": "said_of"}]}
+{"id": "ita:legare i denti", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0290", "rel": "said_of"}]}
+{"id": "ita:leggero", "items": [{"id": "it1901", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:legnoso", "items": [{"id": "it1022", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}, {"id": "it0864", "rel": "said_of"}]}
+{"id": "ita:legnoso#2", "items": [{"id": "itx039", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1140", "rel": "names"}, {"id": "it1141", "rel": "names"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "ita:lezzo", "items": [{"id": "it1737", "rel": "said_of"}, {"id": "it1892", "rel": "said_of"}, {"id": "it1758", "rel": "said_of"}]}
+{"id": "ita:liscio", "items": [{"id": "it0973", "rel": "said_of"}, {"id": "it1575", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}]}
+{"id": "ita:liscio#2", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "ita:lungo", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "ita:mantecato", "items": [{"id": "it1905", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}]}
+{"id": "ita:mappazzone", "items": []}
+{"id": "ita:marcio", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx017", "rel": "cause"}, {"id": "it1690", "rel": "names"}, {"id": "it1698", "rel": "names"}, {"id": "it1912", "rel": "said_of"}]}
+{"id": "ita:mentolato", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0212", "rel": "said_of"}, {"id": "it0213", "rel": "said_of"}]}
+{"id": "ita:metallico", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0135", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it0137", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it0136", "rel": "said_of"}]}
+{"id": "ita:minerale", "items": [{"id": "itx045", "rel": "cause"}, {"id": "it1938", "rel": "names"}, {"id": "it1940", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "ita:molle", "items": [{"id": "it1536", "rel": "said_of"}, {"id": "it0635", "rel": "said_of"}, {"id": "it0824", "rel": "said_of"}]}
+{"id": "ita:morbido", "items": [{"id": "it1379", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "ita:morchia", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it1589", "rel": "names"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:moscio", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}]}
+{"id": "ita:mosso", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:muffa", "items": [{"id": "itx005", "rel": "cause"}, {"id": "it1064", "rel": "cause"}, {"id": "it1060", "rel": "cause"}, {"id": "it1088", "rel": "names"}, {"id": "it1089", "rel": "names"}, {"id": "it1092", "rel": "said_of"}]}
+{"id": "ita:muschiato", "items": [{"id": "itx010", "rel": "cause"}, {"id": "it1778", "rel": "names"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "ita:non sapere di niente", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0458", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ita:odore", "items": []}
+{"id": "ita:olezzo", "items": [{"id": "it1549", "rel": "said_of"}, {"id": "it0711", "rel": "said_of"}]}
+{"id": "ita:ossidato", "items": [{"id": "it1688", "rel": "cause"}, {"id": "it1514", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0609", "rel": "said_of"}]}
+{"id": "ita:pastoso", "items": [{"id": "it0345", "rel": "said_of"}, {"id": "it0678", "rel": "said_of"}, {"id": "it1322", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:persistente", "items": [{"id": "it0122", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "ita:pesante", "items": [{"id": "it1432", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "ita:petricore", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1063", "rel": "names"}, {"id": "it0789", "rel": "names"}, {"id": "it1062", "rel": "names"}]}
+{"id": "ita:piatto", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0985", "rel": "said_of"}]}
+{"id": "ita:piccante", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1243", "rel": "names"}, {"id": "it0161", "rel": "names"}, {"id": "it0162", "rel": "names"}]}
+{"id": "ita:piccante#2", "items": [{"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it0263", "rel": "said_of"}]}
+{"id": "ita:piccante#3", "items": [{"id": "it0165", "rel": "names"}, {"id": "it1542", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}, {"id": "it1724", "rel": "said_of"}]}
+{"id": "ita:pizzicare", "items": [{"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "ita:pizzichino", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0165", "rel": "names"}, {"id": "it1724", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}]}
+{"id": "ita:pizzicore", "items": [{"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0178", "rel": "said_of"}, {"id": "it0183", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}]}
+{"id": "ita:profumare", "items": [{"id": "it0420", "rel": "said_of"}, {"id": "it0858", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "ita:profumo", "items": []}
+{"id": "ita:pulire la bocca", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it1587", "rel": "said_of"}, {"id": "it0425", "rel": "said_of"}]}
+{"id": "ita:pungente", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it1649", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it1642", "rel": "said_of"}, {"id": "it1274", "rel": "said_of"}]}
+{"id": "ita:puzza", "items": [{"id": "it1689", "rel": "cause"}, {"id": "it1910", "rel": "cause"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "ita:puzzare", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1098", "rel": "said_of"}, {"id": "it1563", "rel": "said_of"}]}
+{"id": "ita:raffermo", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "itx061", "rel": "cause"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ita:rancido", "items": [{"id": "it0834", "rel": "cause"}, {"id": "itx019", "rel": "cause"}, {"id": "it0271", "rel": "names"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:raschiare la gola", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0160", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0272", "rel": "said_of"}]}
+{"id": "ita:resinoso", "items": [{"id": "it1172", "rel": "cause"}, {"id": "it1126", "rel": "names"}, {"id": "it1112", "rel": "names"}, {"id": "it0854", "rel": "said_of"}, {"id": "it1110", "rel": "said_of"}]}
+{"id": "ita:retrogusto", "items": [{"id": "it0400", "rel": "names"}, {"id": "it0138", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1023", "rel": "said_of"}]}
+{"id": "ita:ridotto", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1691", "rel": "names"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:rifarsi la bocca", "items": [{"id": "it1424", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "ita:rinfrescante", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0425", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0879", "rel": "said_of"}]}
+{"id": "ita:riscaldato", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "ita:riscaldo", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "ita:ristretto", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "ita:rotondo", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ita:sabbioso", "items": [{"id": "it0367", "rel": "said_of"}, {"id": "it0365", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}, {"id": "it1927", "rel": "said_of"}]}
+{"id": "ita:salamoia", "items": [{"id": "it0099", "rel": "names"}, {"id": "it0091", "rel": "names"}, {"id": "it0082", "rel": "cause"}, {"id": "it1905", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "ita:salato", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1897", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "ita:salmastro", "items": [{"id": "it0094", "rel": "names"}, {"id": "it0082", "rel": "cause"}, {"id": "it1870", "rel": "names"}, {"id": "it1925", "rel": "said_of"}, {"id": "it1927", "rel": "said_of"}, {"id": "it1886", "rel": "said_of"}]}
+{"id": "ita:sapere di", "items": []}
+{"id": "ita:sapere di tappo", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1090", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "ita:sapido", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0100", "rel": "names"}, {"id": "it0102", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1929", "rel": "said_of"}]}
+{"id": "ita:sapore", "items": []}
+{"id": "ita:saporito", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it1728", "rel": "said_of"}, {"id": "it0984", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "ita:saporito#2", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0104", "rel": "names"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1705", "rel": "said_of"}]}
+{"id": "ita:scaldare", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it1616", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it0257", "rel": "said_of"}]}
+{"id": "ita:schifoso", "items": []}
+{"id": "ita:sciacquabudella", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "ita:sciapo", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it0956", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "ita:sciocco", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "ita:sciogliersi in bocca", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0382", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}, {"id": "it0375", "rel": "said_of"}]}
+{"id": "ita:scioglievole", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0381", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}]}
+{"id": "ita:scipito", "items": [{"id": "it1028", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "ita:scottare", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "ita:scotto", "items": [{"id": "it1388", "rel": "said_of"}]}
+{"id": "ita:scrocchiare", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}]}
+{"id": "ita:scrocchiarella", "items": [{"id": "it1428", "rel": "said_of"}, {"id": "it0326", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "ita:secco#2", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1594", "rel": "said_of"}]}
+{"id": "ita:selvatico", "items": [{"id": "it1728", "rel": "names"}, {"id": "it1727", "rel": "said_of"}, {"id": "it1712", "rel": "said_of"}]}
+{"id": "ita:sentore", "items": []}
+{"id": "ita:sfatto", "items": [{"id": "it0544", "rel": "said_of"}, {"id": "it1502", "rel": "said_of"}, {"id": "it0634", "rel": "said_of"}]}
+{"id": "ita:sfizioso", "items": [{"id": "it1432", "rel": "said_of"}]}
+{"id": "ita:sfogliato", "items": [{"id": "it0330", "rel": "said_of"}, {"id": "it0333", "rel": "said_of"}, {"id": "it1379", "rel": "said_of"}]}
+{"id": "ita:sgasato", "items": [{"id": "it0231", "rel": "names"}, {"id": "it0220", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "ita:sgranato", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ita:sgranocchiare", "items": [{"id": "it0969", "rel": "said_of"}, {"id": "it1304", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}]}
+{"id": "ita:sodo", "items": [{"id": "it1738", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "ita:soffice", "items": [{"id": "it0376", "rel": "names"}, {"id": "it0372", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "ita:solubile", "items": [{"id": "it0384", "rel": "names"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1543", "rel": "said_of"}, {"id": "it0375", "rel": "said_of"}]}
+{"id": "ita:sottobosco", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1060", "rel": "cause"}, {"id": "it1068", "rel": "names"}, {"id": "it1067", "rel": "names"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "ita:speziato", "items": [{"id": "it1201", "rel": "cause"}, {"id": "it1199", "rel": "cause"}, {"id": "new:rotundone", "rel": "cause"}, {"id": "it1225", "rel": "said_of"}, {"id": "it1226", "rel": "said_of"}]}
+{"id": "ita:sposarsi", "items": [{"id": "it0618", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "ita:spumoso", "items": [{"id": "it0373", "rel": "said_of"}, {"id": "it0223", "rel": "names"}, {"id": "it1568", "rel": "said_of"}]}
+{"id": "ita:spunto", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it1684", "rel": "cause"}, {"id": "it1600", "rel": "names"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1642", "rel": "said_of"}]}
+{"id": "ita:squisito", "items": [{"id": "it1054", "rel": "said_of"}]}
+{"id": "ita:stagionato", "items": [{"id": "it0130", "rel": "names"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "ita:stantio", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it1353", "rel": "names"}, {"id": "it1372", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}]}
+{"id": "ita:stopposo", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}, {"id": "it0418", "rel": "said_of"}]}
+{"id": "ita:strinato", "items": [{"id": "it1860", "rel": "names"}, {"id": "it1732", "rel": "said_of"}]}
+{"id": "ita:struttura", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}]}
+{"id": "ita:stucchevole", "items": [{"id": "it0018", "rel": "names"}, {"id": "it1571", "rel": "said_of"}, {"id": "it1479", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "ita:stuzzicante", "items": [{"id": "it1024", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "ita:succoso", "items": [{"id": "it0302", "rel": "said_of"}, {"id": "it0304", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}]}
+{"id": "ita:tanfo", "items": [{"id": "it1087", "rel": "names"}, {"id": "it1092", "rel": "said_of"}, {"id": "it1096", "rel": "said_of"}]}
+{"id": "ita:tannico", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0285", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0289", "rel": "said_of"}]}
+{"id": "ita:tenero", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it1004", "rel": "said_of"}, {"id": "it1023", "rel": "said_of"}]}
+{"id": "ita:tiepido", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it1932", "rel": "said_of"}]}
+{"id": "ita:tiglioso", "items": [{"id": "it0360", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "ita:tornare su", "items": [{"id": "it0991", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it0824", "rel": "said_of"}]}
+{"id": "ita:tostato", "items": [{"id": "it1354", "rel": "cause"}, {"id": "itx018", "rel": "cause"}, {"id": "itx037", "rel": "cause"}, {"id": "it1311", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1407", "rel": "said_of"}]}
+{"id": "ita:umami", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0113", "rel": "names"}, {"id": "it0112", "rel": "names"}, {"id": "it0987", "rel": "said_of"}, {"id": "it1897", "rel": "said_of"}, {"id": "it1045", "rel": "said_of"}]}
+{"id": "ita:umido", "items": [{"id": "it1376", "rel": "said_of"}, {"id": "it0282", "rel": "said_of"}]}
+{"id": "ita:una tira l'altra", "items": [{"id": "it0600", "rel": "said_of"}, {"id": "it1431", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "ita:unto", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1430", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "ita:untuoso", "items": [{"id": "it0283", "rel": "names"}, {"id": "it0279", "rel": "names"}, {"id": "it1542", "rel": "said_of"}, {"id": "it1746", "rel": "said_of"}]}
+{"id": "ita:vanigliato", "items": [{"id": "it1217", "rel": "cause"}, {"id": "it1215", "rel": "names"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1140", "rel": "said_of"}]}
+{"id": "ita:vellutato", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0377", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}, {"id": "it1575", "rel": "said_of"}, {"id": "it0293", "rel": "said_of"}]}
+{"id": "ita:vinoso", "items": [{"id": "it1702", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0502", "rel": "said_of"}]}
+{"id": "ita:viscido", "items": [{"id": "it0306", "rel": "said_of"}, {"id": "it0311", "rel": "said_of"}, {"id": "it1899", "rel": "said_of"}]}
+{"id": "ita:viscoso", "items": [{"id": "it0351", "rel": "said_of"}, {"id": "it0678", "rel": "said_of"}, {"id": "it1470", "rel": "said_of"}]}
+{"id": "ita:vivace", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "ita:zaffata", "items": [{"id": "itx016", "rel": "cause"}, {"id": "it0951", "rel": "cause"}, {"id": "it0954", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it1690", "rel": "said_of"}]}
+{"id": "ita:zuccheroso", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1474", "rel": "names"}, {"id": "it1434", "rel": "said_of"}, {"id": "it1395", "rel": "said_of"}, {"id": "it0497", "rel": "said_of"}]}

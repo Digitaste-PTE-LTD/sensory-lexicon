@@ -1,0 +1,224 @@
+{
+ "kbbi": {
+  "cite": "Badan Pengembangan dan Pembinaan Bahasa. Kamus Besar Bahasa Indonesia (KBBI VI Daring), Kementerian Pendidikan Dasar dan Menengah.",
+  "url": "https://kbbi.kemendikdasmen.go.id/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kbbi4": {
+  "cite": "Pusat Bahasa. Kamus Besar Bahasa Indonesia, edisi keempat, consulted through the online mirror kbbi.web.id and a public data export of the same edition.",
+  "url": "https://kbbi.web.id/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tesa": {
+  "cite": "Badan Pengembangan dan Pembinaan Bahasa. Tesaurus Tematis Bahasa Indonesia, 2016.",
+  "url": "https://tesaurus.kemendikdasmen.go.id/tematis/",
+  "type": "thesaurus",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ktb": {
+  "cite": "Miharti, T., Kurniawati and Algozi, D. E. A. (compilers); Hardaniwati, M. et al. (editors). Kamus Tata Boga. Badan Pengembangan Bahasa dan Perbukuan, Jakarta, 2019.",
+  "url": "https://badanbahasa.kemdikbud.go.id/lamanbahasa/sites/default/files/Kamus%20Tata%20Boga.pdf",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idn_jawa": {
+  "cite": "IDN Times. 10 sebutan cita rasa dalam bahasa Jawa, ada sepo dan anyep.",
+  "url": "https://www.idntimes.com/life/education/10-sebutan-cita-rasa-dalam-bahasa-jawa-ada-sepo-dan-anyep-01-p276n-zhgmdb/amp",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_jogja": {
+  "cite": "Primasari, P. G. 5 kuliner Jogja buat yang nggak suka manis. Terminal Mojok.",
+  "url": "https://mojok.co/terminal/5-kuliner-jogja-buat-yang-nggak-suka-manis/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_sunda": {
+  "cite": "Mojok. Orang Sunda muak sama kuliner Jogja.",
+  "url": "https://mojok.co/liputan/kuliner/orang-sunda-muak-sama-kuliner-jogja/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_indomie": {
+  "cite": "Terminal Mojok. 3 varian Indomie paling pedas yang bikin nangis.",
+  "url": "https://mojok.co/terminal/3-varian-indomie-paling-pedas-yang-bikin-nangis/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_gaga": {
+  "cite": "Terminal Mojok. Mi instan Gaga Habanero, pedasnya nggak kira-kira, rasanya tetap juara.",
+  "url": "https://mojok.co/terminal/mi-instan-gaga-habanero-pedasnya-nggak-kira-kira-rasanya-tetap-juara/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_overrated": {
+  "cite": "Terminal Mojok. Semoga tren makanan pedas overrated segera berakhir.",
+  "url": "https://mojok.co/terminal/semoga-tren-makanan-pedas-overrated-segera-berakhir/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_davos": {
+  "cite": "Terminal Mojok. Davos, permen legenda penuh khasiat.",
+  "url": "https://mojok.co/terminal/davos-permen-legenda-penuh-khasiat/amp/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_kopi": {
+  "cite": "Terminal Mojok. 29 istilah soal kopi yang sering muncul di coffee shop.",
+  "url": "https://mojok.co/terminal/29-istilah-soal-kopi-yang-sering-muncul-di-coffee-shop/amp/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_teh": {
+  "cite": "Mojok. Rahasia racikan teh angkringan, cita rasa khas tepi jalan.",
+  "url": "https://mojok.co/susul/rahasia-racikan-teh-angkringan-cita-rasa-khas-tepi-jalan/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mojok_martabak": {
+  "cite": "Andyanto. Martabak manis porsi jumbo: sedikit enaknya, banyak eneknya. Terminal Mojok.",
+  "url": "https://mojok.co/terminal/martabak-manis-porsi-jumbo-sedikit-enaknya-banyak-eneknya/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gnfi_arsik": {
+  "cite": "Aditiya, I. M. Menyantap arsik, kuliner khas Batak dengan campuran andaliman yang menggetarkan lidah. Good News From Indonesia, 2021.",
+  "url": "https://www.goodnewsfromindonesia.id/indonesiana/wisata/menyantap-arsik-kuliner-khas-batak-dengan-campuran-andaliman-yang-menggetarkan-lidah",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gnfi_huhhah": {
+  "cite": "Hananto, A. Huh hah! Sambal-sambal khas Indonesia. Good News From Indonesia, 2015.",
+  "url": "https://www.goodnewsfromindonesia.id/2015/06/02/huh-hah-sambal-sambal-khas-indonesia",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gnfi_pliek": {
+  "cite": "Good News From Indonesia. Kuah pliek u, kuliner legendaris khas Aceh kaya rempah, 2025.",
+  "url": "https://www.goodnewsfromindonesia.id/2025/03/07/kuah-pliek-u-kuliner-legendaris-khas-aceh-kaya-rempah",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "merdeka_andaliman": {
+  "cite": "Merdeka.com. Mengenal andaliman, bumbu rempah khas Batak yang populer.",
+  "url": "https://www.merdeka.com/sumut/mengenal-andaliman-bumbu-rempah-khas-batak-yang-populer.html",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "klikdokter": {
+  "cite": "KlikDokter. Pengertian raphides dalam nanas dan talas.",
+  "url": "https://www.klikdokter.com/gaya-hidup/sehat-bugar/pengertian-raphides-dalam-nanas-dan-talas",
+  "type": "health article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hellosehat_pd": {
+  "cite": "Hello Sehat. Daftar makanan penyebab panas dalam yang perlu Anda waspadai.",
+  "url": "https://hellosehat.com/tht/tenggorokan/makanan-penyebab-panas-dalam/",
+  "type": "health article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "antara_dawet": {
+  "cite": "Antara Jatim. Segarnya es dawet mocaf Mr Te Jember.",
+  "url": "https://jatim.antaranews.com/berita/155476/segarnya-es-dawet-mocaf-mr-te-jember",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "liputan_dawet": {
+  "cite": "Liputan6. Segarnya es dawet Bogem.",
+  "url": "https://www.liputan6.com/lifestyle/read/2366924/segarnya-es-dawet-bogem",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "liputan_makanan": {
+  "cite": "Ardyanto, F. 40 masakan Nusantara dari seluruh daerah yang menggugah selera. Liputan6, 2021.",
+  "url": "https://www.liputan6.com/hot/read/4465824/40-masakan-nusantara-dari-seluruh-daerah-yang-menggugah-selera",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "liputan_sambal": {
+  "cite": "Liputan6. Cerita akhir pekan: kenapa mayoritas orang Indonesia suka sambal, 2019.",
+  "url": "https://www.liputan6.com/lifestyle/read/4089706/cerita-akhir-pekan-kenapa-mayoritas-orang-indonesia-suka-sambal",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kontan_goyang": {
+  "cite": "Firlana, F. Lidah bergoyang di Rumah Makan Goyang Lidah Morowali. MomsMoney Kontan, 2023.",
+  "url": "https://momsmoney.kontan.co.id/news/lidah-bergoyang-di-rumah-makan-goyang-lidah-morowali",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jawapos_rawon2": {
+  "cite": "Nugroho, S. A. (ed.). Cita rasa Nusantara! Resep rawon khas Jawa Timur yang selalu jadi favorit. Jawa Pos.",
+  "url": "https://www.jawapos.com/kuliner/016714759/cita-rasa-nusantara-resep-rawon-khas-jawa-timur-yang-selalu-jadi-favorit",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "saraswati": {
+  "cite": "Saraswati, P. Jangan blendrang: the flavor that gets better. Dapur Saraswati, 2021.",
+  "url": "https://dapursaraswati.substack.com/p/jangan-blendrang-the-flavor-that",
+  "type": "newsletter article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "detik_38": {
+  "cite": "detikEdu. 38 makanan tradisional khas Indonesia patut dicoba saat Lebaran, 2023.",
+  "url": "https://www.detik.com/edu/detikpedia/d-6661127/38-makanan-tradisonal-khas-indonesia-patut-dicoba-saat-lebaran",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gramedia_mendunia": {
+  "cite": "Gramedia. Makanan khas Indonesia yang mendunia.",
+  "url": "https://www.gramedia.com/best-seller/makanan-khas-indonesia-yang-mendunia/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wijaya2019": {
+  "cite": "Wijaya, S. Indonesian food culture mapping: a starter contribution to promote Indonesian culinary tourism. Journal of Ethnic Foods 6, 9, 2019.",
+  "url": "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-019-0009-3",
+  "type": "journal article",
+  "licence": "open access, CC BY 4.0"
+ },
+ "kebud_wongso": {
+  "cite": "Kementerian Pendidikan dan Kebudayaan. A wealth of taste in traditional regional cuisines (2), after Flavors of Indonesia: William Wongso's culinary wonders, 2016.",
+  "url": "https://kebudayaan.kemdikbud.go.id/ditwdb/a-wealth-of-taste-in-traditional-regional-cuisines-2",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "compiler_ind": {
+  "cite": "Compiler's judgement (Indonesian, part A): general usage in Indonesian menus, recipes, packaging and food talk; no single published source consulted for the point it supports.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ },
+ "wiki_minahasa": {
+  "cite": "Wikipedia contributors. Minahasan cuisine. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Minahasan_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_banjar": {
+  "cite": "Wikipedia contributors. Banjar cuisine. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Banjar_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_coto": {
+  "cite": "Wikipedia contributors. Coto makassar. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Coto_makassar",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_pempek": {
+  "cite": "Wikipedia contributors. Pempek. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Pempek",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_taliwang": {
+  "cite": "Wikipedia contributors. Ayam taliwang. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Ayam_taliwang",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ }
+}

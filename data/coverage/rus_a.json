@@ -1,0 +1,505 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "rus:сладкий"
+  ],
+  "note": "the fond diminutive сладенький is common but was left without a card"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "rus:сахарный"
+  ],
+  "note": "only of watermelon and melon; медовый, карамельный are free source words"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "привкус сахарозаменителя, лакрицы; no taste word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "rus:сладковатый",
+   "rus:приторный",
+   "rus:слащавый",
+   "rus:полусладкий"
+  ],
+  "note": "faint and excessive sweetness well named; no word for sweetness that returns after bitterness, and clean light sweetness only by phrase"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "rus:кислый",
+   "rus:кислотность",
+   "rus:кислить"
+  ],
+  "note": ""
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "лимонная, яблочная, молочная кислотность in coffee and wine notes, built on the acid"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "rus:кислый",
+   "rus:квашеный",
+   "rus:мочёный",
+   "rus:прокиснуть"
+  ],
+  "note": "fermented and spoiled sour have separate words; vinegar only as уксусный"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "rus:оскомина",
+   "rus:скулы сводит",
+   "rus:вырви глаз",
+   "rus:кислятина"
+  ],
+  "note": "rich: one noun and two fixed phrases"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "rus:кислинка",
+   "rus:кисловатый",
+   "rus:кисленький",
+   "rus:кисло-сладкий"
+  ],
+  "note": ""
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "rus:горький",
+   "rus:горчить"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; хинин and кофеин only name compounds"
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "rus:горький как полынь",
+   "rus:чифирь"
+  ],
+  "note": "wormwood as the fixed measure of bitter; otherwise горечь кофе, грейпфрута by pattern"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "rus:горчинка",
+   "rus:горьковатый",
+   "rus:горчить",
+   "rus:горький как полынь"
+  ],
+  "note": "no word for bitterness turning sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "rus:солёный",
+   "rus:солёненький"
+  ],
+  "note": ""
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "kinds of salt are named (морская, каменная, четверговая) and give no taste word"
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "rus:солёный",
+   "rus:малосольный"
+  ],
+  "note": "солёный itself names brine-cured food; sea salt only as морской привкус"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "rus:солоноватый",
+   "rus:малосольный",
+   "rus:пересоленный"
+  ],
+  "note": "no settled word for salty-savoury"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "rus:умами"
+  ],
+  "note": "loanword of professionals; no everyday word for the taste"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "глутамат, усилитель вкуса name the additive"
+ },
+ "ax04.s1": {
+  "status": "word",
+  "words": [
+   "rus:наваристый"
+  ],
+  "note": "broth only; mushroom, cheese and fish by вкус грибов, сыра"
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "checked; наваристый and насыщенный touch it without being limited to umami"
+ },
+ "ax05": {
+  "status": "unsure",
+  "words": [
+   "rus:наваристый"
+  ],
+  "note": "nearest everyday word, about boiled-out richness of broth; whether speakers mean kokumi by it is not established"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word tied to a stimulus"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "rus:металлический"
+  ],
+  "note": ""
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "rus:железистый"
+  ],
+  "note": "iron-bearing water; otherwise отдаёт железом, кровью, жестянкой"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "no taste word; мучнистый, in part B, is texture"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "привкус крахмала, муки, said as a fault"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "rus:жёсткая вода"
+  ],
+  "note": "through water only"
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "rus:жёсткая вода"
+  ],
+  "note": ""
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "rus:щелочной",
+   "rus:мыльный"
+  ],
+  "note": "technical term and a likeness to soap"
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "rus:мыльный"
+  ],
+  "note": "baking soda only as привкус соды, a common complaint about baking"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "rus:острый",
+   "rus:жгучий"
+  ],
+  "note": ""
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "rus:перчёный",
+   "rus:горлодёр",
+   "rus:крепкий"
+  ],
+  "note": "chilli, garlic and ginger heat have no words of their own"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "rus:пикантный",
+   "rus:злой",
+   "rus:жгучий"
+  ],
+  "note": "a rough scale; finer grades use adverbs"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "rus:горлодёр",
+   "rus:першить",
+   "rus:вырви глаз",
+   "rus:забористый"
+  ],
+  "note": "throat only; no words for lip or tongue-tip heat"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "rus:злой",
+   "rus:ядрёный",
+   "rus:шибать в нос",
+   "rus:едкий"
+  ],
+  "note": "well filled: the mustard, horseradish and kvass end of the kitchen"
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "rus:горлодёр"
+  ],
+  "note": "otherwise named by the plant: хрен, горчица"
+ },
+ "ax12": {
+  "status": "source_only",
+  "words": [],
+  "note": "no native word; сычуаньский перец is described with неметь, покалывание, or щиплет"
+ },
+ "ax12.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; the plants that cause it are not traditional"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "rus:покалывание",
+   "rus:неметь"
+  ],
+  "note": "general words of bodily feeling, lately extended to Sichuan pepper"
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "rus:неметь"
+  ],
+  "note": "verb"
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word tied to clove or another stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "rus:холодок",
+   "rus:освежающий"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "rus:ментоловый"
+  ],
+  "note": ""
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "rus:холодок"
+  ],
+  "note": ""
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "rus:согревающий"
+  ],
+  "note": ""
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "rus:согревающий",
+   "rus:пряный",
+   "rus:хмельной"
+  ],
+  "note": ""
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "rus:шипучий"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "rus:шипучий",
+   "rus:игристый",
+   "rus:газированный",
+   "rus:брют"
+  ],
+  "note": ""
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "rus:выдохнуться",
+   "rus:покалывание",
+   "rus:щипать",
+   "rus:ядрёный"
+  ],
+  "note": "no single adjective for very fine bubbles"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "rus:холодный",
+   "rus:ледяной"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "rus:ледяной",
+   "rus:прохладный",
+   "rus:студёный",
+   "rus:зубы ломит"
+  ],
+  "note": ""
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "rus:холодный"
+  ],
+  "note": "холодное, холодные закуски as a class of dish; frozen forms are product names"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "rus:горячий"
+  ],
+  "note": ""
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "rus:тёплый",
+   "rus:тепловатый",
+   "rus:обжигающий",
+   "rus:парной"
+  ],
+  "note": ""
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "rus:с пылу с жару",
+   "rus:кипяток",
+   "rus:остыть"
+  ],
+  "note": ""
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "rus:пресный",
+   "rus:крепкий",
+   "rus:жидкий#2",
+   "rus:спитой",
+   "rus:безвкусный",
+   "rus:насыщенный",
+   "rus:чифирь",
+   "rus:ядрёный",
+   "rus:водянистый",
+   "rus:забористый"
+  ],
+  "note": "weakness of drinks and soup finely graded"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "rus:мягкий#2",
+   "rus:округлый",
+   "rus:полнотелый",
+   "rus:наваристый",
+   "rus:резкий"
+  ],
+  "note": ""
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "rus:гармоничный",
+   "rus:разлаженный",
+   "rus:суточный"
+  ],
+  "note": "mostly tasters' language; at table всё в меру"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "rus:послевкусие",
+   "rus:привкус"
+  ],
+  "note": "stages after swallowing only by adjectives on послевкусие"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "rus:слюнки текут",
+   "rus:сытный",
+   "rus:приесться",
+   "rus:освежающий",
+   "rus:тяжёлый",
+   "rus:лёгкий",
+   "rus:пустой"
+  ],
+  "note": "no single word for soaking up flavour (пропитаться is general) or for going well with drink"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "rus:вкус",
+   "rus:вкусный",
+   "rus:вкуснятина",
+   "rus:смачный",
+   "rus:пальчики оближешь",
+   "rus:отдавать",
+   "rus:бурда",
+   "rus:привкус"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "rus:выдержанный",
+   "rus:лежалый",
+   "rus:суточный",
+   "rus:выдохнуться"
+  ],
+  "note": "good and bad ageing have separate words"
+ }
+}

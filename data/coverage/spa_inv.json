@@ -1,0 +1,132 @@
+{
+ "ax01.s0": {
+  "status": "word",
+  "words": [
+   "spa:málico"
+  ],
+  "note": "málico is a cupping label for apple-like acidity; cítrico, láctico, acético label the others"
+ },
+ "ax04.s0": {
+  "status": "word",
+  "words": [
+   "spa:potenciador del sabor"
+  ],
+  "note": "fixed name of the additive class, printed on labels; not a taste word"
+ },
+ "ax05": {
+  "status": "word",
+  "words": [
+   "spa:kokumi"
+  ],
+  "note": "recent Japanese loan, used in Spanish ham assessment only"
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "spa:herrumbre",
+   "spa:ferroso"
+  ],
+  "note": "herrumbre names the taste of iron by itself; ferroso from mezcal tasters"
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "spa:película aceitosa"
+  ],
+  "note": "scored attribute of the IRTA ham profile"
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "spa:frutos rojos",
+   "spa:frutas del bosque"
+  ],
+  "note": "fixed tasting groups, no single adjective"
+ },
+ "ax45.s0": {
+  "status": "word",
+  "words": [
+   "spa:frutos rojos"
+  ],
+  "note": "fixed tasting group"
+ },
+ "ax45.s2": {
+  "status": "word",
+  "words": [
+   "spa:frutas del bosque"
+  ],
+  "note": "headword of the olive council list; covers dark berries too"
+ },
+ "ax48": {
+  "status": "word",
+  "words": [
+   "spa:fruta marrón"
+  ],
+  "note": "cacao trade only; everyday speech still names the fruit"
+ },
+ "ax48.s0": {
+  "status": "word",
+  "words": [
+   "spa:fruta marrón",
+   "spa:pasificado"
+  ],
+  "note": "cacao and wine trade terms"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "spa:heno-madera"
+  ],
+  "note": "official olive oil defect, hay with wood; fresh grass itself is still olor a hierba"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "spa:herbal"
+  ],
+  "note": "settled adjective, distinct from herbáceo"
+ },
+ "ax53.s4": {
+  "status": "word",
+  "words": [
+   "spa:cueva"
+  ],
+  "note": "attribute of cave-ripened blue cheeses"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "spa:frutos secos"
+  ],
+  "note": "fixed tasting group for nuts"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "spa:malteado",
+   "spa:amiláceo"
+  ],
+  "note": "amiláceo is a honey taster's word"
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "spa:cuajo"
+  ],
+  "note": "only the rennet note of cheese; no word for offal or blood smell as such"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "spa:sahumar"
+  ],
+  "note": "verb for scenting with aromatic smoke; the smell itself is olor a incienso"
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "spa:mariscoso"
+  ],
+  "note": "regional: Ecuador and Panama"
+ }
+}

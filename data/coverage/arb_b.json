@@ -1,0 +1,1233 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "arb:دسم",
+   "arb:كريمي",
+   "arb:قشدي"
+  ],
+  "note": "Dasim (rich, fatty) is the everyday word; its main card is in part A."
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Fats are named by source: ṭaʿm al-samna (ghee), al-zubda (butter), liyya (tail fat)."
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "arb:زنخ"
+  ],
+  "note": "Only the turned, rancid side has a word, and it is tied to fat in the oldest dictionaries. Fresh fatty-acid taste has none."
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "arb:كريمي",
+   "arb:قشدي"
+  ],
+  "note": "The loan krīmī is winning over the native qishdī."
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "arb:دسم"
+  ],
+  "note": "Dasim covers praise and complaint alike. Colloquial muzayyit (oily) and mudhin (greasy) also exist; no cards written."
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "arb:عفص",
+   "arb:قابض"
+  ],
+  "note": "Two old words graded by strength: qābiḍ milder, ʿafiṣ harsher. Everyday speech often just says it dries the mouth."
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "arb:عفص",
+   "arb:خلال"
+  ],
+  "note": "ʿAfiṣ comes from the oak gall, itself a tannin source; unripe dates are the everyday example."
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "arb:قابض",
+   "arb:عفص"
+  ],
+  "note": "No inherited words for fine, silky or chalky tannin; coffee texts translate from English."
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "arb:ناشف",
+   "arb:جاف",
+   "arb:يابس"
+  ],
+  "note": "Three words: lacking moisture or sauce, formal dry, and dried hard."
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "arb:ناشف",
+   "arb:يابس"
+  ]
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "arb:جوسي",
+   "arb:كثير العصارة"
+  ],
+  "note": "No single inherited adjective is in use. People say full of juice, or borrow English juicy. A real gap in the native vocabulary."
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "arb:كثير العصارة",
+   "arb:جوسي"
+  ],
+  "note": "Phrase and loan only."
+ },
+ "ax23": {
+  "status": "source_only",
+  "words": [
+   "arb:مخاطي"
+  ],
+  "note": "Only slimy (mukhāṭī, from mucus) for okra and jute leaves, and as a fault. Zaliq (slippery) is said of floors, not of food."
+ },
+ "ax23.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:مخاطي"
+  ],
+  "note": "Okra and mulukhiyah are the only common stimuli."
+ },
+ "ax24": {
+  "status": "source_only",
+  "words": [],
+  "note": "Shamʿī (waxy, from wax) exists for skins, cheese and coatings; not settled as an eating quality."
+ },
+ "ax24.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: shamʿī."
+ },
+ "ax25": {
+  "status": "source_only",
+  "words": [],
+  "note": "Ṭabāshīrī (chalky, from chalk) and būdra (powder) are used ad hoc for milk powder, tablets and tannin."
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ṭabāshīrī, mithl al-ṭaḥīn (like flour)."
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "arb:صلب",
+   "arb:قاسي",
+   "arb:لين",
+   "arb:رخو",
+   "arb:يابس"
+  ],
+  "note": "Full scale from slack to solid."
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "arb:صلب",
+   "arb:لين"
+  ]
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "arb:مقرمش",
+   "arb:مقرقش",
+   "arb:يقسب"
+  ],
+  "note": "Dry crispness only. The wet snap of raw cucumber or apple has no settled word of its own and is usually called fresh (ṭāza, ṭarī)."
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "arb:مقرمش",
+   "arb:مقرقش"
+  ]
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "arb:هش",
+   "arb:مورق",
+   "arb:متفتت"
+  ],
+  "note": "Hashsh for short and crumbly, muwarraq for layered."
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "arb:هش",
+   "arb:مورق"
+  ]
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "arb:مرن",
+   "arb:زي الملبن"
+  ],
+  "note": "Thin. Marin is said of dough rather than of eating; bouncy food is compared to Turkish delight. No prized springy texture as in East Asia."
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "arb:زي الملبن"
+  ],
+  "note": "By comparison only."
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "arb:مثل العلكة",
+   "arb:مطاطي"
+  ],
+  "note": "Mostly complaints. No positive word for a pleasant chew was found."
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "arb:مثل العلكة",
+   "arb:مطاطي"
+  ]
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "arb:لزج",
+   "arb:دبق"
+  ],
+  "note": "Also colloquial mlazziʾ, sticking."
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "arb:لزج",
+   "arb:دبق"
+  ]
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "arb:كثيف",
+   "arb:مائي",
+   "arb:لزج"
+  ],
+  "note": "Also ghalīẓ and samīk (thick), thaqīl (heavy) and khafīf (light) in part A."
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "arb:كثيف",
+   "arb:مائي"
+  ]
+ },
+ "ax33": {
+  "status": "source_only",
+  "words": [
+   "arb:هلامي"
+  ],
+  "note": "A written, technical word from hulām (aspic). Speech says like jelly."
+ },
+ "ax33.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:هلامي"
+  ],
+  "note": "Pattern: mithl al-jelly."
+ },
+ "ax34": {
+  "status": "source_only",
+  "words": [
+   "arb:ليفي"
+  ],
+  "note": "From līf, palm fibre. Common enough for mango and celery."
+ },
+ "ax34.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:ليفي"
+  ]
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "arb:خشن",
+   "arb:مرمل",
+   "arb:محبب"
+  ],
+  "note": "Mirammil is praise in Egyptian semolina cake and ghee; coffee tasters use ramlī (sandy) as a fault."
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "arb:مرمل",
+   "arb:محبب",
+   "arb:خشن"
+  ]
+ },
+ "ax36": {
+  "status": "unsure",
+  "words": [
+   "arb:مرمل"
+  ],
+  "note": "No settled word was found for floury potato or mealy apple; sandy or like flour is said ad hoc. A native reviewer should check Levantine and Gulf usage."
+ },
+ "ax36.s0": {
+  "status": "unsure",
+  "words": []
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "arb:منفوش",
+   "arb:إسفنجي"
+  ],
+  "note": "Opposite: maktūm, dense and not risen."
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "arb:إسفنجي",
+   "arb:منفوش"
+  ]
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "arb:ناعم",
+   "arb:مخملي"
+  ],
+  "note": "Nāʿim covers smooth, fine and soft together. Salis (flowing) appears in coffee texts."
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "arb:ناعم",
+   "arb:مخملي"
+  ]
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "arb:يذوب في الفم",
+   "arb:دايب",
+   "arb:سايح"
+  ]
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "arb:يذوب في الفم",
+   "arb:دايب"
+  ]
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "arb:يذوب في الفم"
+  ],
+  "note": "Arabic does not separate melting from dissolving: the same verb dhāba serves sugar and butter."
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "arb:يذوب في الفم"
+  ],
+  "note": "Cotton candy is itself named after girls' hair (ghazl al-banāt), not after its texture."
+ },
+ "ax41": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word for liquid bursting from a skin. Descriptions use yanfajir fī al-fam (explodes in the mouth) in recent food media."
+ },
+ "ax41.s0": {
+  "status": "none",
+  "words": []
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "arb:يمط"
+  ],
+  "note": "The verb stretch, said mainly of cheese in kunafa."
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "arb:يمط"
+  ]
+ },
+ "ax43": {
+  "status": "source_only",
+  "words": [],
+  "note": "No word for oral film. The oil leaflet from Morocco speaks of a feeling of sticking to the mouth. Aftertaste terms are in part A."
+ },
+ "ax43.s0": {
+  "status": "none",
+  "words": []
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [],
+  "note": "Perfumers and coffee tasters say ḥamḍī or ḥamḍiyyāt (citrus fruits). Named as rāʾiḥat X (smell of X) or by the relational ending -ī; no abstract word."
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rāʾiḥat al-burtuqāl. Orange peel has its own noun only as an ingredient."
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "laymūnī, rāʾiḥat al-laymūn. In Morocco and Lebanon laymūn may mean orange."
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Dried lime (lūmī, noomi basra) is a distinct Gulf and Iraqi smell but is only named by its source."
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Bitter orange is nāranj; its blossom has its own word, zahr."
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [
+   "arb:فاكهي"
+  ],
+  "note": "Fruity in general: fākihī, professional. Berries as a group (tūt) are named after mulberry."
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Tūt is mulberry, the one long familiar berry."
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pomegranate and jujube are named by source."
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named as rāʾiḥat X (smell of X) or by the relational ending -ī; no abstract word."
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Mango, guava and tamarind by source."
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "jōz al-hind, nut of India."
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "The scented melon shammām is named from the verb to smell, so the fruit carries the smell word rather than the reverse."
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [
+   "arb:فاكهي"
+  ],
+  "note": "Only the general fākihī."
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Quince (safarjal) is prized for its smell but has no smell word of its own."
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [
+   "arb:محلب"
+  ],
+  "note": "Mahlab, ground cherry kernel, is a settled kitchen smell."
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named as rāʾiḥat X (smell of X) or by the relational ending -ī; no abstract word."
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [
+   "arb:رطب#2",
+   "arb:خلال",
+   "arb:قسب"
+  ],
+  "note": "Date stages are lexicalised for texture and sweetness, not for smell; the smell of dates is only rāʾiḥat al-tamr."
+ },
+ "ax48.s2": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "arb:شذا",
+   "arb:عبير",
+   "arb:أريج",
+   "arb:فاغية",
+   "arb:زهري"
+  ],
+  "note": "The best supplied area: several literary nouns whose default is a flower."
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:فل",
+   "arb:ماء الزهر",
+   "arb:فاغية"
+  ],
+  "note": "Plant names, but full and yāsmīn are kept strictly apart, and zahr alone means orange blossom."
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [
+   "arb:ورد",
+   "arb:ماء الورد"
+  ]
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Lavender (khuzāmā) and violet (banafsaj) by source."
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [
+   "arb:ماء الورد",
+   "arb:ماء الزهر"
+  ],
+  "note": "The distilled waters are the main floral products."
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names only."
+ },
+ "ax50": {
+  "status": "source_only",
+  "words": [
+   "arb:عشبي"
+  ],
+  "note": "One relational adjective covers grassy and herbal."
+ },
+ "ax50.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:عشبي"
+  ],
+  "note": "rāʾiḥat al-ʿushb."
+ },
+ "ax50.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "rāʾiḥat al-waraq al-akhḍar."
+ },
+ "ax50.s2": {
+  "status": "unsure",
+  "words": [],
+  "note": "Fijj (unripe) is used for fruit and its taste; whether it is used for smell was not settled."
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names only."
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [
+   "arb:عشبي",
+   "arb:ريحان"
+  ],
+  "note": "Rayḥān was once any fragrant plant and shares its root with smell."
+ },
+ "ax51.s0": {
+  "status": "word",
+  "words": [
+   "arb:ريحان"
+  ],
+  "note": "Named for its fragrance. Thyme, sage and the rest by source."
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [
+   "arb:نعناع"
+  ]
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [
+   "arb:كافور"
+  ],
+  "note": "Also shīḥ (wormwood) and mīramiyya by source."
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Zaʿtar is both the herb and the mixture."
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named as rāʾiḥat X (smell of X) or by the relational ending -ī; no abstract word."
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat tūm (garlic), rīḥat baṣal. Their sharpness is naffādh."
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat al-mulūkhiyya."
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "arb:عفن",
+   "arb:ترابي",
+   "arb:مكمكم"
+  ],
+  "note": "Damp and mould have many words; mushrooms have none."
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Mushroom smells only by source. Even desert truffle (kamʾa, fagaʿ), a prized seasonal food, has no aroma word."
+ },
+ "ax53.s1": {
+  "status": "source_only",
+  "words": [
+   "arb:ترابي",
+   "arb:رائحة المطر"
+  ],
+  "note": "No single word for petrichor in current use."
+ },
+ "ax53.s2": {
+  "status": "source_only",
+  "words": [
+   "arb:ترابي"
+  ]
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "arb:عفن",
+   "arb:غامل",
+   "arb:مكمكم",
+   "arb:عطن"
+  ],
+  "note": "Four words divide mould, shut-in damp and soaked rot across the regions."
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax54": {
+  "status": "source_only",
+  "words": [
+   "arb:خشبي"
+  ],
+  "note": "Perfumer's relational adjective."
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "arb:لبان",
+   "arb:مستكة",
+   "arb:جاوي",
+   "arb:بلسمي"
+  ],
+  "note": "Each traded resin has its own old name."
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "arb:عود",
+   "arb:صندل",
+   "arb:دهن العود",
+   "arb:بارد#3",
+   "arb:حار#3"
+  ],
+  "note": "Oud has its own judging talk in the Gulf: cool, hot, sweet, animalic, by origin."
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "jildī (leathery) in perfumery; ʿaṭin was the classical word for untanned hide."
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "arb:عطري",
+   "arb:مبهر"
+  ],
+  "note": "Mubahhar, spiced, in part A."
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:هيل"
+  ],
+  "note": "Cardamom, cinnamon and clove by source; cardamom is the smell of coffee."
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "yānsūn (aniseed), shamra (fennel)."
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [
+   "arb:زعفران"
+  ],
+  "note": "Vanilla is a loan; saffron the native warm note."
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "arb:مبهر",
+   "arb:محوج"
+  ],
+  "note": "Both cards are in part A."
+ },
+ "ax55.s4": {
+  "status": "word",
+  "words": [
+   "arb:محوج"
+  ],
+  "note": "Spiced coffee."
+ },
+ "ax56": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pungency words are in part A. Named as rāʾiḥat X (smell of X) or by the relational ending -ī; no abstract word."
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Cumin, fenugreek and nigella by source; the lingering body smell of fenugreek is well known but has no word."
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "arb:نفاذ",
+   "arb:حار#3"
+  ],
+  "note": "Naffādh, piercing."
+ },
+ "ax57": {
+  "status": "source_only",
+  "words": [
+   "arb:محمص"
+  ],
+  "note": "Only roasted, not nutty."
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [
+   "arb:محلب"
+  ]
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "rāʾiḥat al-ṭaḥīna, al-simsim."
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "arb:زنخ"
+  ],
+  "note": "Rancid nuts. The classical language had a separate verb for spoiled walnuts, no longer used."
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "arb:محمص"
+  ],
+  "note": "Roasted just right; past it is maḥrūq."
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat al-khubz, a strongly emotional phrase but not a word."
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "arb:حكاكة"
+  ],
+  "note": "The rice crust. The rest by source."
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [
+   "arb:محمص"
+  ],
+  "note": "rīḥat al-bunn, al-qahwa."
+ },
+ "ax58.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat al-qalī, smell of frying."
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel is a loan; burnt sugar and honey by source."
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Date syrup (dibs) by source."
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [
+   "arb:معسل"
+  ],
+  "note": "Honeyed, in part A."
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names only."
+ },
+ "ax60": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named as rāʾiḥat X (smell of X) or by the relational ending -ī; no abstract word."
+ },
+ "ax60.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "samn baladī, country ghee, is the dominant dairy smell."
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Aged mish cheese is simply called penetrating."
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Soured milk uses taste words, see part A."
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": []
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "arb:مخمر"
+  ]
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "khamrī (winey) in oil and coffee tasting. The classical wine vocabulary is not in current use."
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "Not part of the food culture; no expression found beyond loan names."
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Arak by source."
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "arb:مخمر"
+  ],
+  "note": "Yeast and dough."
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [
+   "arb:خلي",
+   "arb:مخلل"
+  ],
+  "note": "Both in part A."
+ },
+ "ax61.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Soy sauce and miso by loan name. Medieval murrī, a fermented condiment, left no current smell word."
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "Tea is named by its addition: mint, sage, cardamom."
+ },
+ "ax61.s7": {
+  "status": "source_only",
+  "words": [],
+  "note": "rāʾiḥat al-asītūn; sulphur and rotten egg by source."
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "arb:نتن",
+   "arb:خامج",
+   "arb:خانز",
+   "arb:خايس"
+  ],
+  "note": "Rich: one written word and separate Maghrebi and Gulf words."
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "arb:زهومة",
+   "arb:زفر",
+   "arb:قتار"
+  ],
+  "note": "Raw and spoiled meat smells are finely divided; see proposal raw-animal-odour."
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "arb:زهومة",
+   "arb:زفر"
+  ],
+  "note": "Goat and mutton rankness has no separate everyday word."
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "arb:زفارة",
+   "arb:زنخ"
+  ],
+  "note": "Poultry in Egypt, egg on dishes in the Levant."
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "arb:زفر"
+  ],
+  "note": "General raw-animal word; offal is not singled out."
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "arb:قتار",
+   "arb:زهومة"
+  ],
+  "note": "Qutār, smell of roasting meat, is literary only. Speech says rīḥat al-shawī."
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "arb:مسك",
+   "arb:عنبر",
+   "arb:حيواني",
+   "arb:دهن العود",
+   "arb:أذفر"
+  ],
+  "note": "Musk stands for perfume itself."
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "arb:صنان",
+   "arb:بخر",
+   "arb:سهك"
+  ],
+  "note": "Classical Arabic named mouth, armpit and sweat separately."
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "arb:شياط",
+   "arb:مدخن",
+   "arb:بخور"
+  ]
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "arb:شياط",
+   "arb:محروق"
+  ],
+  "note": "Shiyāṭ, the first scorch, is an old dedicated noun."
+ },
+ "ax63.s1": {
+  "status": "source_only",
+  "words": [
+   "arb:مدخن"
+  ],
+  "note": "Smoked."
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat dukhān or sagāyir; muʿassil, honeyed water-pipe tobacco, by product name."
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "arb:بخور",
+   "arb:دخون",
+   "arb:عبق"
+  ],
+  "note": "Central to the culture."
+ },
+ "ax63.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat kawtshūk maḥrūq, burnt rubber."
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "arb:زفر",
+   "arb:زفارة",
+   "arb:سهك"
+  ],
+  "note": "Only the fishy part has words."
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rīḥat al-baḥr, smell of the sea; iodine (yūd) in Egypt."
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "arb:زفر",
+   "arb:زفارة",
+   "arb:سهك"
+  ],
+  "note": "Everyday zafir in the east; sahak literary."
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "arb:زفر"
+  ],
+  "note": "Shellfish fall under zafir with fish and raw meat."
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "arb:سهك"
+  ],
+  "note": "Classical: the smell of rusty iron on the hand, joined with fish. Current speech says rīḥat ḥadīd. Mineral taste (maʿdinī) is in part A."
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [
+   "arb:مسك أبيض"
+  ],
+  "note": "Petrol, chlorine and soap by source; white musk is the clean-soap scent."
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "No word for a clean brisk bite; ṭāza (fresh) or muqarmish is used instead."
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "arb:طري",
+   "arb:غض",
+   "arb:قاسي",
+   "arb:مستوي",
+   "arb:ني",
+   "arb:مهري",
+   "arb:دايب"
+  ],
+  "note": "One of the fullest texture scales, from raw to cooked to shreds."
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "arb:مفلفل",
+   "arb:نثري",
+   "arb:معجن",
+   "arb:متماسك",
+   "arb:متفتت",
+   "arb:مكتوم"
+  ],
+  "note": "Rice grain separation has its own vocabulary."
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "arb:رطب",
+   "arb:طري"
+  ]
+ },
+ "ax76": {
+  "status": "unsure",
+  "words": [
+   "arb:بايت",
+   "arb:ذابل"
+  ],
+  "note": "Stale (bāyit, part A) and wilted exist. Going soft after being crisp is said with verbs (ṭiri, went soft; lost its crunch); no settled adjective was confirmed."
+ },
+ "ax77": {
+  "status": "none",
+  "words": [],
+  "note": "Only comparison with chewing gum for meat that will not break down. Tifl or tafl means coffee grounds, not chew residue."
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "arb:سائغ"
+  ],
+  "note": "Written and Quranic word for a drink that goes down easily, in part A. Egyptian verbs for food that catches in the throat could not be confirmed."
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "arb:مقرمش من برا وطري من جوا"
+  ],
+  "note": "A set phrase, not a word."
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "arb:قرمشة",
+   "arb:مقرقش"
+  ],
+  "note": "Built on doubled roots that imitate the sound."
+ }
+}

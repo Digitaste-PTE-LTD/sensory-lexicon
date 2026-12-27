@@ -1,0 +1,8 @@
+out/
+data/sensorydb/
+__pycache__/
+*.pyc
+.DS_Store
+review.xlsx
+site/download/
+ask-config.php

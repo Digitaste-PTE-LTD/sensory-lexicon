@@ -1,0 +1,80 @@
+{
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够：缺盐、略淡而好吃、正好、略咸而好吃、过量。说的是调味的度，不是咸味的种类。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point, including the shades on either side that are liked. It judges the seasoning, not a kind of saltiness."
+  },
+  "words": [
+   "kor:간간하다",
+   "kor:싱겁다",
+   "kor:심심하다",
+   "kor:슴슴하다",
+   "kor:삼삼하다",
+   "kor:간",
+   "kor:간이 맞다"
+  ],
+  "why": "Supports the proposal already made for Spanish. Korean has a noun for the thing judged (간) and a graded run of adjectives around the right point; the existing salty anchors only describe salt that is present."
+ },
+ "clean-cloying": {
+  "domain": "whole",
+  "zh": "清爽与腻",
+  "en": "Clean versus cloying",
+  "desc": {
+   "zh": "吃完之后口里是干净轻快，还是油、粉、甜、重味赖着不走。不是味道的浓淡，也不只是油脂的多少。",
+   "en": "Whether a food leaves the mouth clean and light or whether fat, starch, sugar and seasoning outstay their welcome. It is not intensity, nor only the amount of fat."
+  },
+  "words": [
+   "kor:담백하다",
+   "kor:느끼하다",
+   "kor:개운하다",
+   "kor:깔끔하다",
+   "kor:산뜻하다",
+   "kor:텁텁하다"
+  ],
+  "why": "Supports the proposal already made for Japanese. Korean fills both ends with everyday words, and adds a clogged end (텁텁하다) distinct from the greasy one (느끼하다)."
+ },
+ "body-relief": {
+  "domain": "whole",
+  "zh": "下肚后的舒坦",
+  "en": "Bodily relief after eating",
+  "desc": {
+   "zh": "食物，多是热汤，下肚后胸腹松开、发汗、通体舒畅的感觉。说的是身体的反应，不是温度，也不是味道本身。",
+   "en": "The easing of chest and stomach, the light sweat and the sense of release that a food, usually a hot broth, brings once swallowed. It is the body's response, neither temperature nor taste."
+  },
+  "words": [
+   "kor:시원하다",
+   "kor:이열치열",
+   "kor:속이 풀리다"
+  ],
+  "why": "ax69 names what flavour does to the act of eating (appetite, rice, richness). Korean judges a soup by what it does to the body afterwards, has a central everyday word for it that contradicts temperature (시원하다 of scalding soup), and a class of dishes made for it (해장국)."
+ },
+ "toasted-grain-savour": {
+  "domain": "whole",
+  "zh": "谷豆的温厚焦香",
+  "en": "Homely toasted grain and bean savour",
+  "desc": {
+   "zh": "锅巴水、大麦茶、煮豆、大酱汤共有的低沉温厚的香味，尝与闻不分，带着家常的安心感。",
+   "en": "The low, warm savour shared by scorched-rice water, barley tea, boiled beans and soybean paste soup, tasted and smelt as one, with a sense of home."
+  },
+  "words": [
+   "kor:구수하다"
+  ],
+  "why": "Its referents are split across ax58 (roasting), ax61.s5 (soy ferments) and ax07 (starch); no anchor holds what they have in common. 구수하다 is central to Korean food talk and is reported as one of the words hardest to explain abroad. Part B may find aroma words that belong here too."
+ },
+ "acrid-egumi": {
+  "domain": "chem",
+  "zh": "戟喉的生涩",
+  "en": "Acrid throat-catch",
+  "desc": {
+   "zh": "生土豆、芋头、没处理透的山菜带来的扎舌刺喉感，要靠泡水焯水去掉。",
+   "en": "The raw prickle on tongue and throat from uncooked potato, taro or undertreated wild greens, removed by soaking or blanching."
+  },
+  "words": [
+   "kor:아리다"
+  ],
+  "why": "Supports the proposal already made for Japanese; Korean has one everyday adjective for it, 아리다, which is neither chilli heat nor nasal sting."
+ }
+}

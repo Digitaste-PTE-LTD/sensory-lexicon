@@ -1,0 +1,10 @@
+{
+ "ax00.s1": {"status": "word", "words": ["por:edulcorado"], "note": "sweetened with sweetener; label and laboratory word, no everyday term for the taste of one sweetener"},
+ "ax09.s0": {"status": "word", "words": ["por:saponificado"], "note": "soapy, a listed defect of Serra da Estrela cheese; soda and lye still by source"},
+ "ax25": {"status": "word", "words": ["por:pulverulento", "por:farinhento"], "note": "pulverulento is the texture-standard term for powdery like chalk dust; everyday speech says parece giz, parece pó"},
+ "ax45.s4": {"status": "word", "words": ["por:em compota"], "note": "fruit stewed in sugar, also jammy wine; not limited to berries"},
+ "ax47.s2": {"status": "word", "words": ["por:em compota"], "note": "fixed phrase of kitchen and wine notes; the fruit is named beside it"},
+ "ax48.s3": {"status": "word", "words": ["por:em compota"], "note": "jam and stewed fruit; fruit cake and raisin wine still by source"},
+ "ax50.s2": {"status": "word", "words": ["por:pepino"], "note": "only as the named storage defect of olive oil; elsewhere verde, fruta verde"},
+ "ax54.s4": {"status": "word", "words": ["por:bosque"], "note": "a wine-tasting noun; elsewhere cheiro a or de mato, floresta"}
+}

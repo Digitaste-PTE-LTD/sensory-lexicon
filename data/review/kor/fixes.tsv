@@ -1,0 +1,87 @@
+card	kor:따끈하다	ex	갓 쪄 낸 따끈한 호빵이 나왔어요!	example used 따끈따끈한, not the headword
+card	kor:팍신하다	ex	갓 찐 감자가 팍신해서 자꾸 손이 간다.	example used 팍신팍신하다, not the headword
+card	kor:크리스피하다	ex	튀김옷이 얇고 크리스피해서 식어도 맛있다.	example was a menu name (크리스피 치킨) and did not show the adjective
+card	kor:중독성	reg	colloquial	word is ordinary speech, not internet slang
+card	kor:존맛	gloss	아주 맛있다는 뜻의 젊은 층 속어	속된 젊은 말 is not natural Korean
+food	it0005	name	얼음설탕	spacing; fd1519 and fd1545 write 얼음설탕
+food	it0507	name	베리 요거트	consistency: nearly all yogurt foods use 요거트; 요구르트 alone suggests the small sweet drink
+food	it0536	name	그라비올라	everyday name of soursop, already used in fd1643; 가시여지 is hardly known
+food	it0551	name	플랜틴	consistency with fd1664, fd2598, fd3325
+food	it0591	name	복숭아 요거트	consistency: 요거트 elsewhere
+food	it0681	name	링 모양 사과말랭이	사과 링 말랭이 is clumsy word order
+food	it1007	name	줄기콩	consistency: every green bean dish in the list uses 줄기콩
+food	it1352	name	산패한 견과	전 견과 is unreadable (전 reads as pancake or whole); 산패 is the word for rancid
+food	it1480	name	글레이즈	literal description nobody uses
+food	it1556	name	요거트	consistency: 요거트 elsewhere
+food	it1557	name	과일 요거트	consistency: 요거트 elsewhere
+food	it1703	name	소고기	consistency: over 40 other entries use 소고기
+food	it1704	name	생소고기	consistency: 소고기 elsewhere
+food	it1708	name	소고기 국물	consistency: 소고기 elsewhere
+food	it1721	name	하몽 이베리코	usual Korean form is 하몽, as in fd2166
+food	fd0170	name	요거트 수프	consistency: 요거트 elsewhere
+food	fd0228	name	소금에 묻어 구운 닭	닭 소금구이 is chicken grilled with salt, another dish
+food	fd0276	name	선지 소시지	순대 is the Korean dish, already fd1401; this is blood sausage in general
+food	fd0889	name	쿠르트(말린 요거트)	consistency: 요거트 elsewhere
+food	fd1014	name	양배추 수프	배춧국 is Korean napa cabbage soup; cabbage is 양배추 in this list
+food	fd1506	name	멜론빵	misspelling: 멜론, not 메론
+food	fd1589	name	산자나무 열매 주스	same plant as it0487, which says 산자나무
+food	fd1673	name	멜론 소다	misspelling: 멜론, not 메론
+food	fd2236	name	자유방목 달걀	유정란 means fertilised egg, not free-range
+food	fd2296	name	코코레치(튀르키예 양 창자 구이)	양곱창 in Korean means beef tripe and intestines
+food	fd2297	name	양 창자	양곱창 in Korean means beef tripe and intestines, not lamb
+food	fd2331	name	밀크 태블릿(우유를 눌러 굳힌 과자)	정과 is fruit or root candied in syrup, not a tablet
+food	fd2425	name	채식 소시지	vegetarian, not vegan; other entries say 채식
+food	fd2426	name	채식 햄	vegetarian, not vegan; other entries say 채식
+food	fd2565	name	지라 알루(쿠민 감자볶음)	consistency: cumin is 쿠민 in it1281
+food	fd2737	name	타라코(매운 양념 없는 일본식 명란)	명란젓 is the chilli-seasoned one, already it1908
+food	fd2897	name	외쪽마늘	통마늘 is a whole ordinary bulb, not single-clove garlic
+food	fd3219	name	타피오카 크레이프(브라질식)	consistency with 크레이프 in fd0121 and fd1939
+food	fd0799	name	고구마잎 볶음	introductions
+food	fd1126	name	허니콤 토피	introductions
+food	fd1775	name	용과꽃	introductions
+food	it0699	name	바나나 향 목련(초령목속 관목)	introductions
+food	it1119	name	시더	introductions
+food	it0698	name	야래향(밤의 재스민)	introductions
+food	fd1776	name	야래향(통킨 재스민)	introductions
+food	it1532	name	젖산	introductions
+food	it0337	name	QQ 젤리	introductions
+food	it0088	name	간장 소금	introductions
+food	it0944	name	풋마늘	introductions
+food	fd0756	name	램슨	introductions
+food	it1012	name	컬리 엔다이브	introductions
+food	it0960	name	박초이	introductions
+food	it0742	name	피나무꽃	introductions
+food	fd0771	name	올방개	introductions
+food	fd0227	name	바이체지(광둥식 백숙)	introductions
+food	fd1376	name	장우육	introductions
+food	fd4938	name	치킨 파스텔(필리핀 크림 닭고기 소시지 요리)	introductions
+food	fd3587	name	은고메(말리 진주기장 부침)	introductions
+food	fd3651	name	토(부르키나파소 기장떡)	introductions
+food	fd4887	name	데브라(구자라트 페누그릭 진주기장 부침)	introductions
+food	fd4920	name	콰티(네팔 아홉 가지 싹틔운 콩 수프)	introductions
+food	fd0171	name	미엔피엔탕(중국식 수제비)	introductions
+food	fd0996	name	시라타마 경단	introductions
+food	fd2886	name	새우 토스트	introductions
+food	it1920	name	새우 페이스트	introductions
+food	it1927	name	조개	introductions
+food	it1916	name	피시볼	introductions
+food	fd2694	name	바리	introductions
+food	fd3170	name	닝보 파래	introductions
+food	fd1038	name	돼지 대창	introductions
+food	fd4694	name	거북손	introductions
+food	fd2773	name	물레고둥	introductions
+food	fd0715	name	갓절임	introductions
+food	fd1687	name	루작(인도네시아 과일 무침)	introductions
+food	it1264	name	초피	introductions
+food	it1473	name	엿당	introductions
+food	fd2388	name	세트 요거트	introductions
+food	fd0911	name	닭모래집	introductions
+food	fd2223	name	방사 닭	introductions
+food	it1395	name	곡물	introductions
+food	fd0391	name	도미빵(다이야키)	introductions
+food	fd4162	name	발릴라(레반트 쿠민 병아리콩)	introductions
+food	fd3388	name	렙쿠헨(독일 생강 과자)	introductions
+food	fd4580	name	스폴리아텔라(나폴리 조개 모양 페이스트리)	introductions
+food	fd5086	name	키르(인도 카르다몸 쌀 푸딩)	introductions
+food	fd3394	name	카르다몸 번	introductions
+food	it1450	name	구운 머랭	introductions

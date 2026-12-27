@@ -1,0 +1,188 @@
+{
+ "acs2025": {
+  "cite": "American Cheese Society. Lexicon and glossary of cheese judging terms, May 2025 update.",
+  "url": "https://cheesesociety.org/assets/Lexicon_May-2025-update.pdf",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "asbc": {
+  "cite": "American Society of Brewing Chemists. ASBC beer flavor wheel, second edition: expanded list of terms, 2023.",
+  "url": "https://asbcnet.org/publications/Documents/ASBC%20Wheel%20Chart.pdf",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "beerwheel": {
+  "cite": "Beer flavour wheel, after Meilgaard, M. C., Dalgliesh, C. E., & Clapperton, J. F. (1979), Beer flavour terminology, Journal of the Institute of Brewing, 85(1), 38-42. Term list on brewery.org.",
+  "url": "https://brewery.org/library/FlavW.html",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bondu2022": {
+  "cite": "Bondu, C., Salles, C., Weber, M., Guichard, E., & Visalli, M. (2022). Construction of a generic and evolutive wheel and lexicon of food textures. Foods. Tables read; the dataset itself was not available.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562153/",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "camb_tasty": {
+  "cite": "Cambridge Dictionary blog, About Words. Post on words for the taste of food, 27 May 2013.",
+  "url": "https://dictionaryblog.cambridge.org/2013/05/27/tasty/?amp=1",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "chambers2016": {
+  "cite": "Chambers, E., Sanchez, K., Phan, U. X. T., Miller, R., Civille, G. V., & Di Donfrancesco, B. (2016). Development of a living lexicon for descriptive sensory analysis of brewed coffee. Journal of Sensory Studies, 31, 465-480.",
+  "url": "https://pages.uoregon.edu/chendon/coffee_literature/coffee_lit_rev/2024_ep13_part2_the_lexicon_paper_kathie_and_bronwen.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ioc": {
+  "cite": "International Olive Council. COI/T.20/Doc. No 15/Rev. 11. Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, 2024.",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/07/III-2.2.COI-T20-Doc.-15-REV-11-2024_EN.pdf",
+  "type": "standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jafc2020_naBeer": {
+  "cite": "Odor-active compounds in alcohol-free beer. Journal of Agricultural and Food Chemistry, 2020. Read for the link between Strecker aldehydes and worty flavour.",
+  "url": "https://doi.org/10.1021/acs.jafc.0c03902",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "jr": {
+  "cite": "Robinson, Jancis. Tasting terms. JancisRobinson.com. Accessed December 2026.",
+  "url": "https://www.jancisrobinson.com/learn/vocabulary/tasting-terms",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "lc2009": {
+  "cite": "Lynott, D., & Connell, L. (2009). Modality exclusivity norms for 423 object properties. Behavior Research Methods, 41(2), 558-564. Word list read in Concepticon (Lynott-2009-423).",
+  "url": "https://concepticon.clld.org/contributions/Lynott-2009-423",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "lurie2022": {
+  "cite": "Lurie, S. (2022). Proteomic and metabolomic studies on chilling injury in peach and nectarine. Frontiers in Plant Science, 13, 958312.",
+  "url": "https://doi.org/10.3389/fpls.2022.958312",
+  "type": "journal article",
+  "licence": "CC BY 4.0"
+ },
+ "malts_lingo": {
+  "cite": "Malts.com. Whisky lingo. Accessed December 2026.",
+  "url": "https://www.malts.com/en-gb/articles/whisky-lingo",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "michelin_jelak": {
+  "cite": "Michelin Guide Singapore. What is jelak? 23 August 2016.",
+  "url": "https://guide.michelin.com/sg/en/article/dining-out/what-is-jelak",
+  "type": "magazine",
+  "licence": "cited as reference only"
+ },
+ "mw": {
+  "cite": "Merriam-Webster.com Dictionary. Merriam-Webster. Accessed December 2026.",
+  "url": "https://www.merriam-webster.com/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nst": {
+  "cite": "Now Smell This. Perfume glossary. Accessed December 2026.",
+  "url": "https://nstperfume.com/perfume-glossary/",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "parker": {
+  "cite": "Robert Parker Wine Advocate. About wines: glossary of terms. Accessed December 2026.",
+  "url": "https://robertparker.com/resources/about-wines",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "peyrot2011": {
+  "cite": "Peyrot des Gachons, C., et al. (2011). Unusual pungency from extra-virgin olive oil is attributable to restricted spatial expression of the receptor of oleocanthal. The Journal of Neuroscience, 31(3), 999-1009.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3073417",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "spadone1990": {
+  "cite": "Spadone, J.-C., Takeoka, G., & Liardon, R. (1990). Analytical investigation of Rio off-flavor in green coffee. Journal of Agricultural and Food Chemistry, 38(1), 226-233.",
+  "url": "https://pages.uoregon.edu/chendon/coffee_literature/old_literature/1990%20J.%20Agric.%20Food%20Chem.,%20Rio%20defect.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sweetmarias": {
+  "cite": "Sweet Maria's Coffee Library. Glossary: burlap bags. Accessed December 2026.",
+  "url": "https://library.sweetmarias.com/glossary/burlap-bags/",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "tansman2015": {
+  "cite": "Tansman, G. F., Kindstedt, P. S., & Hughes, J. M. (2015). Crystal fingerprinting: elucidating the crystals of Cheddar, Parmigiano-Reggiano, Gouda, and soft washed-rind cheeses using powder x-ray diffractometry. Dairy Science & Technology, 95, 651-664.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4768243/",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "tea_sl": {
+  "cite": "Tea Exporters Association Sri Lanka. Tea tasting. Accessed December 2026.",
+  "url": "https://teasrilanka.org/tea-tasting",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "usage_eng": {
+  "cite": "Editor's judgement of current English usage in menus, recipes, tasting notes and conversation, December 2026. Used where the food sense is in everyday circulation but no reference consulted states it.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "whiskymag": {
+  "cite": "Whisky Magazine. Tasting wheel. Accessed December 2026.",
+  "url": "https://www.whiskymag.com/articles/tasting-wheel/",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wiki_singlish": {
+  "cite": "Wikipedia contributors. Singlish vocabulary. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Singlish_vocabulary",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiktionary": {
+  "cite": "Wiktionary, the free dictionary, English entries, read through the Free Dictionary API. Accessed December 2026.",
+  "url": "https://www.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wordnet": {
+  "cite": "Princeton University. WordNet 3.0 lexical database, 2006 (NLTK corpus copy). Used to check that a word and its food sense are attested.",
+  "url": "https://wordnet.princeton.edu/",
+  "type": "dictionary",
+  "licence": "WordNet 3.0 licence, free use with notice"
+ },
+ "wp_boartaint": {
+  "cite": "Wikipedia contributors. Boar taint. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Boar_taint",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_qtexture": {
+  "cite": "Wikipedia contributors. Q texture. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Q_texture",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_wine": {
+  "cite": "Wikipedia contributors. Wine tasting descriptors. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Wine_tasting_descriptors",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_winefault": {
+  "cite": "Wikipedia contributors. Wine fault. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Wine_fault",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_wof": {
+  "cite": "Wikipedia contributors. Warmed-over flavor. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Warmed-over_flavor",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ }
+}

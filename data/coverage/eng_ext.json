@@ -1,0 +1,381 @@
+{
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "eng:honeyed",
+   "eng:treacly",
+   "eng:sugary",
+   "eng:syrupy"
+  ],
+  "note": "Settled source words for honey, treacle, sugar and syrup; single sugars such as fructose still have no taste word."
+ },
+ "ax01.s0": {
+  "status": "word",
+  "words": [
+   "eng:acetic",
+   "eng:lactic"
+  ],
+  "note": "Two acids have adjectives that tasters use as taste words; citric, malic and tartaric stay chemical names."
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "eng:pickled",
+   "eng:unripe",
+   "eng:vinegary"
+  ],
+  "note": "Pickle and unripe fruit now have cards beside vinegary."
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "eng:cured",
+   "eng:salted",
+   "eng:briny"
+  ],
+  "note": "Curing salt and pickling salt are covered; other sources need a noun."
+ },
+ "ax04.s1": {
+  "status": "word",
+  "words": [
+   "eng:brothy",
+   "eng:meaty"
+  ],
+  "note": "Broth and meat only; tomato, kelp and Parmesan are nouns."
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "eng:coppery",
+   "eng:tinny"
+  ],
+  "note": "Coppery for blood, tinny for the can."
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "eng:gingery",
+   "eng:peppery"
+  ],
+  "note": "Ginger and pepper have their own words; chilli heat is just hot."
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "eng:mentholated",
+   "eng:minty"
+  ],
+  "note": "Mentholated is the dictionary word for added menthol; eucalyptus and camphor have no taste word in common use."
+ },
+ "ax44.s0": {
+  "status": "word",
+  "words": [
+   "eng:orangey"
+  ],
+  "note": "Informal, but one of the adjectives rated by Lynott and Connell 2009."
+ },
+ "ax45.s1": {
+  "status": "word",
+  "words": [
+   "eng:cassis",
+   "eng:catty"
+  ],
+  "note": "Trade words: cassis for the fruit, catty for the leaf and bud note."
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "eng:grapey",
+   "eng:foxy"
+  ],
+  "note": "Grapey for Muscat, foxy for American grapes."
+ },
+ "ax45.s4": {
+  "status": "word",
+  "words": [
+   "eng:jammy"
+  ],
+  "note": "Settled in wine and coffee tasting."
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "eng:tropical"
+  ],
+  "note": "The one cover word, used as a bare adjective in wine, coffee and beer."
+ },
+ "ax46.s1": {
+  "status": "word",
+  "words": [
+   "eng:coconutty"
+  ],
+  "note": "One of the adjectives rated by Lynott and Connell 2009."
+ },
+ "ax47.s0": {
+  "status": "word",
+  "words": [
+   "eng:plummy",
+   "eng:peachy"
+  ],
+  "note": "Plum and peach have settled adjectives; apricot, cherry and nectarine do not."
+ },
+ "ax47.s1": {
+  "status": "word",
+  "words": [
+   "eng:appley",
+   "eng:cidery"
+  ],
+  "note": "Appley fresh, cidery fermented; pear and quince are nouns."
+ },
+ "ax48.s0": {
+  "status": "word",
+  "words": [
+   "eng:raisiny",
+   "eng:pruney"
+  ],
+  "note": "Tasters' words for overripe or dried grapes."
+ },
+ "ax48.s3": {
+  "status": "word",
+  "words": [
+   "eng:sherried"
+  ],
+  "note": "Whisky word for the fruitcake character of a sherry cask."
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "eng:indolic"
+  ],
+  "note": "Perfumers' word for the heavy side of white flowers."
+ },
+ "ax49.s6": {
+  "status": "word",
+  "words": [
+   "eng:indolic"
+  ],
+  "note": "The only odorant of this group with an adjective in tasting use."
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "eng:vegetal"
+  ],
+  "note": "Settled in wine, coffee and tea, usually critical. Still no word for the pleasant smell of vegetables."
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "eng:garlicky",
+   "eng:oniony"
+  ],
+  "note": "Both everyday, in dictionaries or norm lists."
+ },
+ "ax52.s1": {
+  "status": "word",
+  "words": [
+   "eng:cabbagey"
+  ],
+  "note": "Everyday, always a complaint."
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "eng:tomatoey"
+  ],
+  "note": "Dictionary headword; pepper, corn and aubergine are nouns."
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "eng:leathery#2",
+   "eng:papery",
+   "eng:cardboardy"
+  ],
+  "note": "Three settled trade words for leather, paper and board."
+ },
+ "ax54.s4": {
+  "status": "word",
+  "words": [
+   "eng:woodsy"
+  ],
+  "note": "Chiefly American; the forest as a whole rather than timber."
+ },
+ "ax55.s1": {
+  "status": "word",
+  "words": [
+   "eng:aniseedy"
+  ],
+  "note": "British everyday word; Americans use licorice as a noun."
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "eng:vanilla"
+  ],
+  "note": "Noun used freely as an adjective."
+ },
+ "ax55.s4": {
+  "status": "word",
+  "words": [
+   "eng:spiced"
+  ],
+  "note": "Food with sweet spice added, now kept apart from spicy."
+ },
+ "ax56.s2": {
+  "status": "word",
+  "words": [
+   "eng:gingery"
+  ],
+  "note": "Dictionary headword; horseradish and turmeric are nouns."
+ },
+ "ax56.s3": {
+  "status": "word",
+  "words": [
+   "eng:curried"
+  ],
+  "note": "Names the blend, not cumin or fenugreek alone."
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "eng:beany"
+  ],
+  "note": "Trade word, nearly always a fault."
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "eng:roasted",
+   "eng:toasted"
+  ],
+  "note": "Two cooking participles serve as general smell words."
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "eng:roasty",
+   "eng:chocolatey"
+  ],
+  "note": "Roasty for dark malt and coffee, chocolatey for cocoa notes."
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "eng:wok hei"
+  ],
+  "note": "Borrowed from Cantonese for searing in a wok; frying itself still has no English smell word."
+ },
+ "ax58.s4": {
+  "status": "word",
+  "words": [
+   "eng:biscuity"
+  ],
+  "note": "Settled in wine, beer and tea tasting."
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "eng:caramelly"
+  ],
+  "note": "The most general of the burnt-sugar words."
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "eng:caramelly",
+   "eng:butterscotch"
+  ],
+  "note": "Both given in the 1979 beer flavour terminology or its notes."
+ },
+ "ax59.s1": {
+  "status": "word",
+  "words": [
+   "eng:treacly"
+  ],
+  "note": "British; molasses stays a noun in America."
+ },
+ "ax59.s2": {
+  "status": "word",
+  "words": [
+   "eng:honeyed"
+  ],
+  "note": "Dictionary and wine-trade headword."
+ },
+ "ax59.s3": {
+  "status": "word",
+  "words": [
+   "eng:confected"
+  ],
+  "note": "Wine word of blame for boiled-sweet smells."
+ },
+ "ax59.s4": {
+  "status": "word",
+  "words": [
+   "eng:caramelised"
+  ],
+  "note": "Names the browned state and its flavour."
+ },
+ "ax60.s2": {
+  "status": "word",
+  "words": [
+   "eng:lactic"
+  ],
+  "note": "Technical but settled in cheese, beer and coffee tasting."
+ },
+ "ax60.s3": {
+  "status": "word",
+  "words": [
+   "eng:custardy"
+  ],
+  "note": "Eggy and creamy at once; milkshakes and ice cream are nouns."
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "eng:winey",
+   "eng:vinous",
+   "eng:leesy"
+  ],
+  "note": "Winey is everyday, vinous formal, leesy for the yeast deposit."
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "eng:sherried",
+   "eng:feinty"
+  ],
+  "note": "Whisky trade words; other spirits are nouns."
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "eng:pickled",
+   "eng:vinegary"
+  ],
+  "note": "Pickled covers brine and vinegar together."
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "eng:eggy"
+  ],
+  "note": "Everyday; poultry has no settled adjective."
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "eng:brothy"
+  ],
+  "note": "Covers broth and stock only. Liver and blood still have no word beyond metallic and coppery."
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "eng:seaweedy",
+   "eng:aquatic",
+   "eng:briny"
+  ],
+  "note": "Seaweedy for the shore, aquatic for perfumes, briny for salt water."
+ }
+}

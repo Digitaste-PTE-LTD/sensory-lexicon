@@ -1,0 +1,43 @@
+{
+ "raw-animal-odour": {
+  "domain": "aroma",
+  "zh": "生腥气",
+  "en": "Raw animal odour",
+  "desc": {
+   "zh": "生鱼、虾、禽、蛋、血共有的腥气，下厨时要设法去掉。与阿拉伯语的提案同一概念、同一键名。",
+   "en": "The rawness shared by fish, prawns, poultry, egg and blood, which the cook works to remove. Same key and concept as the Arabic proposal."
+  },
+  "words": [
+   "ind:amis",
+   "ind:anyir"
+  ],
+  "why": "Fish and blood sit under two separate anchors, but amis and anyir each cover both. Goat is kept apart as perengus."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的散布",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样散开：从东西里冒出来，还是飘满一屋。与阿拉伯语的提案同一概念、同一键名。",
+   "en": "How a scent spreads: leaving its source, or filling the place. Same key and concept as the Arabic proposal."
+  },
+  "words": [
+   "ind:semerbak",
+   "ind:menguar"
+  ],
+  "why": "These words say nothing about what the smell is of, so no source anchor fits."
+ },
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡涨变软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "面条在汤里放久了吸水发胀、失去筋骨。与日语的提案同一概念、同一键名。",
+   "en": "Noodles left standing in soup take up water, swell and lose their bite. Same key and concept as the Japanese proposal."
+  },
+  "words": [
+   "ind:melar"
+  ],
+  "why": "Neither viscosity nor springiness names the change; lost crispness is about damp air and dry food."
+ }
+}

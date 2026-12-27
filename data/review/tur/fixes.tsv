@@ -1,0 +1,67 @@
+card	tur:ağızda erimek	ex	Pişmaniye ağızda eriyor, çiğnemeye gerek bile kalmıyor.	old example said "at the tip of the tongue" and did not show the headword
+card	tur:fermente	def	Yoğurdu, ekşimiş sütü andıran, mayalanmadan gelen koku ve tadı taşıyan.	adjective was defined as a noun
+card	tur:kartonumsu	def	Islak mukavvayı, bayatlamış yağı andıran bir tadı olan.	adjective was defined as a noun
+card	tur:lıkır lıkır	gloss	art arda, rahat yudumlarla	standard spelling is art arda
+card	tur:lıkır lıkır	def	Boğazdan rahatça, art arda yudumlarla geçerek.	standard spelling is art arda
+card	tur:ballanmak	def	Meyve: iyice olgunlaşıp bal gibi tatlı hâle gelmek.	circumflex on hâl, as in the other cards
+card	tur:jöle	def	Şekerli meyve suyunun ya da soğuyan et suyunun titrek, saydam, yarı katı hâli.	circumflex on hâl, as in the other cards
+card	tur:çiriş gibi	ex	Muhallebinin dibi tutunca çiriş gibi olmuş.	genitive was missing: muhallebinin dibi
+card	tur:gövdeli	ex	Gövdeli bir kırmızı, kuzu etinin yanında ezilmez.	"kuzu etine dayanır" reads as "is based on lamb"
+card	tur:kırt kırt	def	“Kırt” diye kısa ve kuru ses çıkararak.	curly quotes, as in the rest of the file
+card	tur:lopur lopur	def	Yumuşak ve iri lokmaları “lopur” diye yutarak.	curly quotes, as in the rest of the file
+card	tur:şapır şupur	def	Yerken ya da öperken dudakların “şap şup” etmesiyle.	curly quotes, as in the rest of the file
+food	it0478	name	Siyah frenk üzümü şurubu	"şurubu içeceği" is clumsy; lime cordial is already "şurubu"
+food	it1030	name	Sebze suyu (içecek)	"içilen sebze suyu" is not a name anyone uses
+food	it1229	name	Baharat (Orta Doğu karışımı)	baharat has no circumflex; the bare word only means spices
+food	it1751	name	Baharatlı suda pişmiş domuz eti	the meat is domuz eti elsewhere; domuz alone is the animal
+food	it1752	name	Kırmızı usul pişmiş domuz eti	the meat is domuz eti elsewhere; domuz alone is the animal
+food	it1821	name	Tütsülenmiş kürlenmiş domuz eti	the meat is domuz eti elsewhere; domuz alone is the animal
+food	it1954	name	Gazlı su	"köpüren su" is a literal translation nobody uses
+food	fd0113	name	Avokadolu tost	the suffix -lu is needed
+food	fd0475	name	Madlen kek	madlen alone means a small chocolate square in Turkey
+food	fd0483	name	Yumurta sarısı dolgulu çörek	"yumurta sarılı" also reads as "wrapped in egg"
+food	fd1273	name	Akışkan tuzlu yumurta sarısı dolgulu çörek	"yumurta sarılı" also reads as "wrapped in egg"
+food	fd1493	name	Tuzlu yumurta sarısı kaplı balık derisi	"yumurta sarılı" also reads as "wrapped in egg"
+food	fd1094	name	Pirinç patlaklı çikolata	"patlaklı" alone reads as burst or punctured
+food	fd1634	name	Çerimoya	çerimoya is itself the cherimoya; "Peru çerimoyası" suggests another fruit (see doubt on fd0727)
+food	fd2015	name	Toz pastacı kreması	"krem pastacı" is not Turkish; the cream is pastacı kreması
+food	fd2683	name	Moringa meyvesi	"moringa kabuğu" reads as the bark
+food	fd2772	name	Kuzey kum midyesi (hokkigai)	istiridye is oyster; this is a clam, kum midyesi in this file
+food	fd3002	name	Kurutulmuş uzun börülce	"börülce kabuğu" means empty pods; the whole bean is dried, and fd0780 is uzun börülce
+food	fd3035	name	Karayonca	taş yoncası is sweet clover (Melilotus); bur clover is a Medicago, karayonca
+food	fd0799	name	Tatlı patates yaprağı sote	introductions
+food	it1395	name	Tahıl	introductions
+food	fd2737	name	Tarako (tuzlu mezgit yumurtası)	introductions
+food	fd0297	name	Mercan balıkları	introductions
+food	fd0278	name	Konserve domuz eti ezmesi	introductions
+food	fd3563	name	Spam musubi (Hawaii konserve domuz etli onigirisi)	introductions
+food	fd3167	name	Mekabu (wakame dip kısmı)	introductions
+food	it1821	name	Çin usulü tütsülü domuz eti	introductions
+food	fd4694	name	Kaya kabuklusu (balanus)	introductions
+food	fd2140	name	Dana kol ve gerdan	introductions
+food	it0088	name	Soya soslu tuz	introductions
+food	fd0727	name	Kremalı anona	introductions
+food	it0598	name	Ham ume (yeşil Asya eriği)	introductions
+food	it0652	name	Kuru hünnap	introductions
+food	fd1721	name	Elma ezmesi	introductions
+food	it0758	name	Hibiskus (roselle)	introductions
+food	fd3030	name	Yabani enginar (kardon)	introductions
+food	it1498	name	Elma şekeri	introductions
+food	it0337	name	QQ jelibon	introductions
+food	it1035	name	Yaş pazar (Asya)	introductions
+food	it1968	name	Deterjan	introductions
+food	it0574	name	Kavun bitkisi	introductions
+food	it1532	name	Laktik asit	introductions
+food	fd3436	name	Jelly bean	introductions
+food	fd0119	name	Tavada mayalı ekmek	introductions
+food	fd1478	name	Doupi (Wuhan yapışkan pirinçli krepi)	introductions
+food	it1376	name	Kek ve pasta	introductions
+food	it1450	name	Fırınlanmış beze	introductions
+food	fd0398	name	Et şiş	introductions
+food	fd3957	name	Soğuk limonlu turta	introductions
+food	it1577	name	Çift kaymaklı süt muhallebisi	introductions
+food	fd4506	name	Sütlü kremalı strudel	introductions
+food	fd2611	name	Katayif (Arap yassı kadayıfı)	introductions
+food	fd0333	name	Çin usulü domatesli yumurta	introductions
+food	fd0377	name	Sebze mücveri	introductions
+food	fd0193	name	Kuzeydoğu Çin usulü türlü	introductions

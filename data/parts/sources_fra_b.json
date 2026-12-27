@@ -1,0 +1,134 @@
+{
+ "tlfi": {
+  "cite": "ATILF (CNRS, Université de Lorraine). Trésor de la langue française informatisé, consulted through CNRTL.",
+  "url": "https://www.cnrtl.fr/definition/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "larousse": {
+  "cite": "Larousse. Dictionnaire de français, online version.",
+  "url": "https://www.larousse.fr/dictionnaires/francais/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wiktfr": {
+  "cite": "Wiktionnaire, le dictionnaire libre (French-language Wiktionary).",
+  "url": "https://fr.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "hachette_vin": {
+  "cite": "Guide Hachette des Vins. Les mots du vin : le glossaire, online version.",
+  "url": "https://www.hachette-vins.com/tout-sur-le-vin/glossaire-vins/",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hachette_aromes": {
+  "cite": "Guide Hachette des Vins. Les arômes du vin (table of aroma families).",
+  "url": "https://hachette-vins.com/uploads/pdf/LES_AROMES_DU_VIN.pdf",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi15_fr": {
+  "cite": "Conseil oléicole international. COI/T.20/Doc. nº 15/Rév. 11. Analyse sensorielle de l'huile d'olive : méthode d'évaluation organoleptique de l'huile d'olive vierge, 2024.",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/07/COI-T20-Doc.-15-REV-11-2024-FR.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "dacremont1991": {
+  "cite": "Dacremont C., Colas B., Sauvageot F. Contribution of air- and bone-conduction to the creation of sounds perceived during sensory evaluation of foods. Journal of Texture Studies 22, 443-456, 1991.",
+  "url": "https://wiki.idiot.io/_media/dacremont1991.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "roudaut2002": {
+  "cite": "Roudaut G., Dacremont C., Vallès Pàmies B., Colas B., Le Meste M. Crispness: a critical review on sensory and material science approaches. Trends in Food Science & Technology 13, 217-227, 2002.",
+  "url": "https://wiki.idiot.io/_media/roudaut2002.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "comte2018": {
+  "cite": "Comité interprofessionnel de gestion du comté. Dossier de presse Comté 2018 (aroma wheel and its six families).",
+  "url": "https://comte.com/documents/dossier-de-presse-2018",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cniel_familles": {
+  "cite": "Produits laitiers, site pédagogique merchandising. Analyse sensorielle par famille fromagère, 2019.",
+  "url": "https://merchandising.pedago.produits-laitiers.com/wp-content/uploads/2019/05/analyse-sensorielle-par-famille-fromagere.pdf",
+  "type": "trade teaching sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cecconi2011": {
+  "cite": "Cecconi F. Lexique des termes de cuisine, V1.7. Hôtellerie-restauration, académie de Versailles, 2011.",
+  "url": "https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/Lexique_termes_cuisine_V1_7_F_Cecconi_2011.pdf",
+  "type": "teaching glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "acad_dnp": {
+  "cite": "Académie française. Dire, ne pas dire: article on words for smells and smelling.",
+  "url": "https://dictionnaire-academie.fr/article/DNP1348",
+  "type": "usage note",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "champagne2024": {
+  "cite": "Comité Champagne. Déguster le champagne en 4 temps, tasting sheet, 2024.",
+  "url": "https://champagne.education/sites/default/files/2024-05/Fiche-Degustation-Champagne-FR.pdf",
+  "type": "trade teaching sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "noovo_grains": {
+  "cite": "Noovo Moi. Faits intéressants sur le fromage en grains (with comments by J. Chamberland, Université Laval).",
+  "url": "https://www.noovomoi.ca/cuisiner/trucs-et-inspirations/faits-interessants-fromage-en-grains.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "reussir_souris": {
+  "cite": "De Nadaillac C. Attention aux goûts de souris dans le vin. Réussir Vigne, 16 October 2014.",
+  "url": "https://www.reussir.fr/vigne/attention-aux-gouts-de-souris-dans-le-vin",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "reussir_lumiere": {
+  "cite": "Bioteau C. Les goûts de lumière dans le vin toujours sous-estimés. Réussir Vigne, 18 June 2018.",
+  "url": "https://www.reussir.fr/vigne/les-gouts-de-lumiere-toujours-sous-estimes",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "allodocteurs_poisson": {
+  "cite": "Haumont R. Comment réussir parfaitement la cuisson du poisson ? Allô Docteurs, updated 11 April 2022.",
+  "url": "https://www.allodocteurs.fr/comment-reussir-parfaitement-la-cuisson-du-poisson-32702.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gaultmillau_huile": {
+  "cite": "Meignan G. Tout comprendre au langage de l'huile d'olive. Gault&Millau, 28 August 2026.",
+  "url": "https://fr.gaultmillau.com/fr/news/tout-comprendre-au-langage-de-l-huile-d-olive",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tendance_parfums": {
+  "cite": "Tendance Parfums. Les familles olfactives en parfumerie.",
+  "url": "https://www.tendance-parfums.com/parfum/familles",
+  "type": "trade guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "konbini_banane": {
+  "cite": "Panfili R. Pourquoi dit-on que le beaujolais nouveau a un goût de banane ? Konbini, 18 November 2021.",
+  "url": "https://www.konbini.com/food/pourquoi-dit-on-que-le-beaujolais-nouveau-a-un-gout-de-banane/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "oqlf_gdt": {
+  "cite": "Office québécois de la langue française. Grand dictionnaire terminologique, entry saignant (food, cookery).",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8429580/saignant",
+  "type": "terminology database",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_fra": {
+  "cite": "Compiler's judgement from general current French usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

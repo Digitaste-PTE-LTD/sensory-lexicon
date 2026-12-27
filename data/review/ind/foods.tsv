@@ -1,0 +1,4621 @@
+it0005	rock sugar	Gula batu
+it0044	sour candy	Permen asam
+it0072	bitter medicine	Obat pahit
+it0086	rock salt	Garam batu
+it0087	fleur de sel	Fleur de sel
+it0088	soy sauce salt	Asin kecap asin
+it0089	bamboo salt	Garam bambu
+it0109	yeast extract	Ekstrak ragi
+it0110	hydrolyzed protein	Protein terhidrolisis
+it0111	kombu	Kombu
+it0117	bonito flakes	Serutan cakalang kering
+it0118	dry-aged beef	Daging sapi dry-aged
+it0130	aged cheese	Keju tua
+it0137	tin can	Kaleng
+it0141	bread crumb	Bagian dalam roti
+it0146	hard water	Air sadah
+it0149	baking soda	Soda kue
+it0150	alkaline noodles	Mi alkali
+it0153	lye water	Air abu
+it0160	strong alcohol	Alkohol pekat
+it0216	moderate alcohol	Alkohol sedang
+it0220	soft drinks	Minuman ringan
+it0223	beer foam	Busa bir
+it0225	popping candy	Permen letup
+it0237	ice cube	Es batu
+it0239	shaved ice	Es serut
+it0240	ice water	Air es
+it0241	crushed ice	Es tumbuk
+it0243	chilled drink	Minuman dingin
+it0244	cold noodles	Mi dingin
+it0245	cold soup	Sup dingin
+it0252	hot soup	Sup panas
+it0253	hot tea	Teh panas
+it0255	warm milk	Susu hangat
+it0257	warm wine	Wine hangat
+it0258	hot pot	Hot pot
+it0271	oxidized fat	Lemak teroksidasi
+it0275	whole milk	Susu penuh lemak
+it0285	red wine tannin	Tanin wine merah
+it0287	unripe persimmon	Kesemek mentah
+it0289	walnut skin	Kulit ari kenari
+it0297	dry bread	Roti kering
+it0298	cocoa powder	Bubuk kakao
+it0299	protein powder	Bubuk protein
+it0302	orange	Jeruk
+it0303	juicy steak	Steik yang berair
+it0308	grated yam	Parutan ubi
+it0311	bird’s nest	Sarang burung walet
+it0312	cocoa butter bloom	Mentega kakao yang memutih
+it0314	non-dairy creamer	Krimer nondairy
+it0316	calcium tablet	Tablet kalsium
+it0317	protein powder	Bubuk protein
+it0318	raw starch	Pati mentah
+it0319	matcha powder	Bubuk matcha
+it0321	pudding	Puding
+it0323	nuts	Kacang
+it0324	cartilage	Tulang rawan
+it0327	raw apple	Apel mentah
+it0328	fried chicken skin	Kulit ayam goreng
+it0330	puff pastry	Puff pastry
+it0335	beef tendon ball	Bakso urat
+it0336	rice cake	Kue beras
+it0337	gummy candy	Permen gummy
+it0338	udon	Udon
+it0341	mochi	Mochi
+it0342	bagel	Bagel
+it0348	ciba	Kue ketan tumbuk
+it0349	water	Air
+it0354	jelly	Jeli
+it0355	konjac	Konjak
+it0356	grass jelly	Cincau
+it0357	guilinggao	Guilinggao
+it0358	agar	Agar-agar
+it0360	brisket	Sandung lamur
+it0365	coarse sugar	Gula kasar
+it0368	floury potato	Kentang bertepung
+it0369	cooked chestnut	Kastanye matang
+it0371	boiled beans	Kacang rebus
+it0373	mousse	Mousse
+it0374	soufflé	Soufflé
+it0375	meringue	Meringue
+it0377	velouté	Velouté
+it0379	mayonnaise	Mayones
+it0380	silky chocolate	Cokelat selembut sutra
+it0382	fatty pork	Daging babi berlemak
+it0386	sugar cube	Gula kubus
+it0387	instant powder	Bubuk instan
+it0388	edible rice paper	Kertas beras yang bisa dimakan
+it0389	popping boba	Popping boba
+it0391	soup dumpling	Pangsit berkuah
+it0393	molten cheese	Keju leleh
+it0396	maltose syrup	Sirop maltosa
+it0402	sweet orange	Jeruk manis
+it0403	blood orange	Jeruk darah
+it0404	navel orange	Jeruk navel
+it0405	mandarin	Jeruk mandarin
+it0406	sugar tangerine	Jeruk mandarin gula
+it0407	satsuma	Satsuma
+it0408	clementine	Clementine
+it0409	green mandarin	Jeruk mandarin hijau
+it0410	orange peel	Kulit jeruk
+it0411	citrus pith	Lapisan putih kulit jeruk
+it0412	orange juice	Sari jeruk
+it0414	candied orange peel	Manisan kulit jeruk
+it0415	orange gummy	Gummy jeruk
+it0416	orange soda	Soda jeruk
+it0417	aged tangerine peel	Kulit jeruk mandarin tua
+it0418	mandarin pith	Serat putih jeruk mandarin
+it0419	lemon	Lemon
+it0420	lemon peel	Kulit lemon
+it0421	lemon juice	Air lemon
+it0422	citron	Sitron
+it0423	finger lime	Jeruk jari
+it0424	Meyer lemon	Lemon Meyer
+it0425	lemon sorbet	Sorbet lemon
+it0426	lemon drop candy	Permen lemon
+it0429	lemon-lime soda	Soda lemon
+it0430	lemon cake	Kue lemon
+it0431	lemon curd	Lemon curd
+it0432	lemon tea	Teh lemon
+it0433	lime	Jeruk nipis
+it0434	lime zest	Parutan kulit jeruk nipis
+it0435	kaffir lime leaf	Daun jeruk purut
+it0436	lime juice	Air jeruk nipis
+it0437	kumquat	Kumkuat
+it0438	mojito	Mojito
+it0439	grapefruit	Grapefruit
+it0440	pink grapefruit	Grapefruit merah muda
+it0441	grapefruit peel	Kulit grapefruit
+it0442	grapefruit juice	Sari grapefruit
+it0443	pomelo	Jeruk bali
+it0444	pomelo peel	Kulit jeruk bali
+it0445	yuzu	Yuzu
+it0446	yuzu tea	Teh yuzu
+it0447	bitter orange	Jeruk pahit
+it0448	bergamot	Bergamot
+it0449	hyuganatsu	Hyuganatsu
+it0453	citrus vinegar	Cuka sitrus
+it0455	citrus hard candy	Permen keras sitrus
+it0456	citrus slush	Es serut sitrus
+it0457	lemongrass candy	Permen serai
+it0458	strawberry	Stroberi
+it0459	wild strawberry	Stroberi liar
+it0460	green strawberry	Stroberi hijau
+it0461	overripe strawberry	Stroberi terlalu matang
+it0462	strawberry jam	Selai stroberi
+it0463	strawberry candy	Permen stroberi
+it0464	strawberry milkshake	Milkshake stroberi
+it0465	raspberry	Raspberi
+it0466	raspberry jam	Selai raspberi
+it0468	redcurrant	Redcurrant
+it0469	cranberry	Kranberi
+it0470	cranberry juice	Sari kranberi
+it0471	red fruit candy	Permen buah merah
+it0472	red berry jelly	Jeli beri merah
+it0473	mixed berry compote	Kompot aneka beri
+it0474	blackberry	Blackberry
+it0475	blackberry jam	Selai blackberry
+it0476	blackcurrant	Blackcurrant
+it0477	blackcurrant bud	Tunas blackcurrant
+it0478	blackcurrant cordial	Sirop blackcurrant
+it0479	cassis liqueur	Liqueur cassis
+it0480	blueberry	Bluberi
+it0481	blueberry jam	Selai bluberi
+it0482	mulberry	Murbei
+it0483	elderberry	Elderberry
+it0484	boysenberry	Boysenberry
+it0485	loganberry	Loganberry
+it0486	haskap	Haskap
+it0487	sea buckthorn	Seabuckthorn
+it0488	goji berry	Beri goji
+it0489	gooseberry	Gooseberry
+it0490	cloudberry	Cloudberry
+it0491	lingonberry	Lingonberry
+it0492	rowan berry	Beri rowan
+it0493	schisandra	Schisandra
+it0494	yangmei	Yangmei
+it0495	pomegranate	Delima
+it0496	grenadine	Grenadine
+it0497	grape	Anggur
+it0498	Kyoho grape	Anggur Kyoho
+it0499	Muscat grape	Anggur Muscat
+it0500	green grape	Anggur hijau
+it0501	grape skin	Kulit anggur
+it0502	grape juice	Sari anggur
+it0503	grape candy	Permen anggur
+it0504	grape seed	Biji anggur
+it0505	berry liqueur	Liqueur beri
+it0506	berry smoothie	Smoothie beri
+it0507	berry yogurt	Yoghurt beri
+it0508	berry tea	Teh beri
+it0509	freeze-dried berries	Beri kering beku
+it0510	candied raspberry	Manisan raspberi
+it0511	pineapple	Nanas
+it0512	ripe pineapple	Nanas matang
+it0513	canned pineapple	Nanas kaleng
+it0514	pineapple juice	Sari nanas
+it0515	mango	Mangga
+it0516	green mango	Mangga muda
+it0517	mango juice	Jus mangga
+it0518	mango smoothie	Smoothie mangga
+it0519	papaya	Pepaya
+it0520	papaya seed	Biji pepaya
+it0521	guava	Jambu biji
+it0522	pink guava	Jambu biji merah
+it0523	guava paste	Dodol jambu biji
+it0524	passion fruit	Markisa
+it0525	passion fruit syrup	Sirop markisa
+it0526	lychee	Leci
+it0527	lychee soda	Soda leci
+it0528	longan	Kelengkeng
+it0529	rambutan	Rambutan
+it0530	mangosteen	Manggis
+it0531	durian	Durian
+it0532	jackfruit	Nangka
+it0533	starfruit	Belimbing
+it0534	dragon fruit	Buah naga
+it0535	sugar apple	Srikaya
+it0536	soursop	Sirsak
+it0537	salak	Salak
+it0538	wax apple	Jambu air
+it0539	sapodilla	Sawo
+it0540	wampee	Wampi
+it0541	canistel	Sawo mentega
+it0542	kiwi	Kiwi
+it0543	golden kiwi	Kiwi emas
+it0544	fresh fig	Buah ara segar
+it0545	prickly pear	Buah kaktus
+it0546	tamarind	Asam jawa
+it0547	noni	Mengkudu
+it0548	feijoa	Feijoa
+it0549	breadfruit	Sukun
+it0550	avocado	Alpukat
+it0551	plantain	Pisang olahan
+it0552	coconut	Kelapa
+it0553	coconut water	Air kelapa
+it0554	coconut milk	Santan
+it0555	toasted coconut	Kelapa sangrai
+it0556	desiccated coconut	Kelapa parut kering
+it0557	coconut oil	Minyak kelapa
+it0558	piña colada	Piña colada
+it0560	banana	Pisang
+it0561	overripe banana	Pisang terlalu matang
+it0562	green banana	Pisang hijau
+it0563	banana candy	Permen pisang
+it0565	banana chips	Keripik pisang
+it0566	banana bread	Roti pisang
+it0568	cantaloupe	Melon kantalup
+it0569	honeydew melon	Melon madu
+it0570	watermelon	Semangka
+it0572	muskmelon	Melon jala
+it0573	oriental melon	Melon Korea
+it0575	tropical fruit punch	Punch buah tropis
+it0576	tropical fruit candy	Permen buah tropis
+it0577	dried pineapple	Nanas kering
+it0578	dried mango	Mangga kering
+it0579	mango pudding	Puding mangga
+it0580	coconut sago	Sagu mutiara santan
+it0584	peach	Persik
+it0585	white peach	Persik putih
+it0586	yellow peach	Persik kuning
+it0587	honey peach	Persik madu
+it0588	peach skin	Kulit persik
+it0589	canned peach	Persik kaleng
+it0590	peach soda	Soda persik
+it0591	peach yogurt	Yoghurt persik
+it0592	nectarine	Nektarin
+it0593	apricot	Aprikot
+it0594	apricot jam	Selai aprikot
+it0595	plum	Plum
+it0596	black plum	Plum hitam
+it0597	red plum	Plum merah
+it0598	green plum	Plum hijau
+it0599	ume	Ume
+it0600	cherry	Ceri
+it0601	black cherry	Ceri hitam
+it0602	sour cherry	Ceri asam
+it0603	kirsch	Kirsch
+it0604	cherry candy	Permen ceri
+it0605	cherry pit	Biji ceri
+it0606	loquat	Lokuat
+it0609	apple	Apel
+it0610	green apple	Apel hijau
+it0611	red apple	Apel merah
+it0612	ripe apple	Apel matang
+it0613	apple skin	Kulit apel
+it0614	apple juice	Sari apel
+it0615	apple sauce	Saus apel
+it0616	baked apple	Apel panggang
+it0617	apple core	Bonggol apel
+it0618	pear	Pir
+it0619	Bartlett pear	Pir Bartlett
+it0620	snow pear	Pir salju
+it0621	pear juice	Sari pir
+it0622	quince	Quince
+it0623	hawthorn	Hawthorn
+it0624	persimmon	Kesemek
+it0625	crabapple	Apel liar
+it0627	apple candy	Permen apel
+it0628	peach cobbler	Cobbler persik
+it0629	apricot almond jam	Selai aprikot almon
+it0630	plum sauce	Saus plum
+it0631	cherry pie	Pai ceri
+it0632	plum candy	Permen plum
+it0635	ripe pulp	Daging buah matang
+it0637	raisin	Kismis
+it0638	golden raisin	Kismis emas
+it0639	dried currant	Currant kering
+it0640	prune	Prun
+it0641	dried fig	Ara kering
+it0642	dried apricot	Aprikot kering
+it0643	dried cranberry	Kranberi kering
+it0644	dried apple	Apel kering
+it0645	dried persimmon	Kesemek kering
+it0646	dried mulberry	Murbei kering
+it0647	dried blueberry	Bluberi kering
+it0648	dried cherry	Ceri kering
+it0649	glacé cherry	Manisan ceri
+it0650	mixed dried fruit	Campuran buah kering
+it0651	candied fruit	Manisan buah
+it0652	red date	Angco
+it0653	black date	Angco hitam
+it0654	candied date	Manisan angco
+it0655	medjool date	Kurma medjool
+it0656	date syrup	Sirop kurma
+it0657	date paste	Pasta angco
+it0658	dried longan	Kelengkeng kering
+it0659	salted dried plum	Plum kering asin
+it0660	smoked dark plum	Plum hitam asap
+it0661	sour plum drink	Minuman plum asam
+it0662	sour plum powder	Bubuk plum asam
+it0663	hawthorn flakes	Keping hawthorn
+it0664	hawthorn cake	Kue hawthorn
+it0665	hawthorn roll	Gulungan hawthorn
+it0666	dried rosehip	Buah mawar kering
+it0667	monk fruit	Luo han guo
+it0668	dried fruit tea	Teh buah kering
+it0669	Christmas pudding	Puding Natal
+it0670	fruitcake	Kue buah
+it0671	raisin bread	Roti kismis
+it0672	jam	Selai
+it0674	pomace	Ampas buah
+it0676	late-harvest grape	Anggur panen akhir
+it0677	botrytis	Botrytis
+it0678	raisin wine	Wine kismis
+it0679	toasted dried fruit	Buah kering panggang
+it0680	trail mix	Campuran kacang dan buah kering
+it0681	dried apple rings	Irisan apel kering
+it0682	candied ginger	Manisan jahe
+it0683	candied peel	Manisan kulit buah
+it0684	dried ume	Ume kering
+it0685	aged fruit chutney	Chutney buah tua
+it0686	jam tart	Tart selai
+it0703	jasmine tea	Teh melati
+it0713	rose water	Air mawar
+it0716	rose candy	Permen mawar
+it0717	rose jam	Selai mawar
+it0731	violet candy	Permen violet
+it0739	osmanthus	Osmanthus
+it0740	osmanthus syrup	Sirop osmanthus
+it0741	mimosa	Mimosa
+it0742	linden blossom	Bunga linden
+it0743	calendula	Calendula
+it0744	sunflower	Bunga matahari
+it0745	rapeseed blossom	Bunga rapeseed
+it0746	wintersweet	Wintersweet
+it0747	beeswax	Lilin lebah
+it0748	nectar	Nektar
+it0749	pollen	Serbuk sari
+it0752	chrysanthemum	Krisan
+it0754	chrysanthemum tea	Teh krisan
+it0755	elderflower	Bunga elder
+it0758	roselle	Rosela
+it0799	green leaf	Daun hijau
+it0800	young leaves	Daun muda
+it0804	tomato leaf	Daun tomat
+it0806	fig leaf	Daun ara
+it0807	vine leaf	Daun anggur
+it0810	lotus leaf	Daun seroja
+it0811	banana leaf	Daun pisang
+it0812	bamboo wrapper leaf	Daun bambu pembungkus
+it0813	fern	Pakis
+it0814	nettle	Jelatang
+it0815	dandelion greens	Daun dandelion
+it0817	green walnut husk	Kulit hijau kenari
+it0818	corn silk	Rambut jagung
+it0819	corn husk	Klobot jagung
+it0820	sugarcane	Tebu
+it0822	unripe fruit	Buah mentah
+it0823	green tomato	Tomat hijau
+it0824	cucumber	Mentimun
+it0825	cucumber peel	Kulit mentimun
+it0826	green pea pod	Polong ercis hijau
+it0827	pea shoots	Pucuk ercis
+it0828	sprouts	Kecambah
+it0829	wheatgrass juice	Sari rumput gandum
+it0830	matcha	Matcha
+it0831	grassy olive oil	Minyak zaitun bernada rumput
+it0832	raw soybeans	Kedelai mentah
+it0842	aloe vera	Lidah buaya
+it0847	mung bean soup	Sup kacang hijau
+it0848	pea soup	Sup ercis
+it0850	basil	Basil
+it0851	Thai basil	Kemangi Thailand
+it0852	thyme	Timi
+it0853	lemon thyme	Timi lemon
+it0854	rosemary	Rosemary
+it0855	oregano	Oregano
+it0856	marjoram	Marjoram
+it0857	sage	Sage
+it0858	bay leaf	Daun salam Eropa
+it0859	tarragon	Tarragon
+it0860	dill	Adas sowa
+it0861	parsley	Peterseli
+it0862	chervil	Chervil
+it0863	cilantro	Daun ketumbar
+it0864	fennel fronds	Daun adas
+it0865	fennel	Adas
+it0866	hyssop	Hisop
+it0867	savory	Savory
+it0868	rue	Inggu
+it0869	borage	Borage
+it0870	herbes de Provence	Herbes de Provence
+it0871	dried herbs	Herba kering
+it0873	mint	Mint
+it0874	spearmint	Spearmint
+it0875	peppermint	Peppermint
+it0877	wintergreen	Gandapura
+it0878	mint candy	Permen mint
+it0879	mint tea	Teh mint
+it0882	lemon balm	Lemon balm
+it0883	shiso	Shiso
+it0884	lemongrass	Serai
+it0885	culantro	Ketumbar bolivia
+it0886	laksa leaf	Daun kesum
+it0887	curry leaf	Daun kari
+it0888	pandan	Pandan
+it0889	mugwort	Baru cina
+it0890	houttuynia	Houttuynia
+it0891	Korean mint	Mint Korea
+it0894	chamomile	Kamomil
+it0895	licorice root	Akar manis
+it0896	ginseng	Ginseng
+it0897	dang gui	Dang gui
+it0898	astragalus	Astragalus
+it0899	Chinese herbal medicine	Obat herbal Tiongkok
+it0901	wormwood	Apsintus
+it0902	verbena	Verbena
+it0903	lemon verbena	Lemon verbena
+it0904	yarrow	Yarrow
+it0906	eucalyptus	Ekaliptus
+it0910	herbal tea	Teh herbal
+it0911	cooling herbal tea	Teh herbal penyejuk
+it0912	bitter herbs	Herba pahit
+it0913	gentian	Gentian
+it0914	cinchona	Kulit kina
+it0915	tonic water	Air tonik
+it0916	bitters	Bitters
+it0917	juniper berry	Beri juniper
+it0918	dandelion root	Akar dandelion
+it0919	goji leaf	Daun goji
+it0920	ginkgo leaf	Daun ginkgo
+it0921	schizonepeta	Schizonepeta
+it0922	herb butter	Mentega herba
+it0923	pesto	Pesto
+it0924	herb bread	Roti herba
+it0925	rosemary potatoes	Kentang rosemary
+it0926	herb salt	Garam herba
+it0927	herbal liqueur	Liqueur herba
+it0928	Chartreuse	Chartreuse
+it0931	mint chocolate	Cokelat mint
+it0932	herbal syrup	Sirop herbal
+it0933	loquat syrup	Sirop lokuat
+it0934	thyme honey	Madu timi
+it0935	thyme tea	Teh timi
+it0937	onion	Bawang bombai
+it0938	raw onion	Bawang bombai mentah
+it0939	sautéed onion	Bawang bombai tumis
+it0940	garlic	Bawang putih
+it0941	raw garlic	Bawang putih mentah
+it0942	roasted garlic	Bawang putih panggang
+it0943	garlic oil	Minyak bawang putih
+it0944	garlic sprouts	Daun bawang putih
+it0945	Chinese chives	Kucai
+it0946	chives	Lokio
+it0947	scallion	Daun bawang
+it0948	shallot	Bawang merah
+it0949	yellow chives	Kucai kuning
+it0952	onion soup	Sup bawang bombai
+it0953	cabbage	Kubis
+it0954	boiled cabbage	Kubis rebus
+it0955	broccoli	Brokoli
+it0956	cauliflower	Kembang kol
+it0957	Brussels sprouts	Kubis brussel
+it0958	kale	Kale
+it0959	napa cabbage	Sawi putih
+it0960	bok choy	Pakcoy
+it0961	mustard greens	Sawi pahit
+it0962	Chinese broccoli	Kailan
+it0963	yu choy	Sawi hijau
+it0964	daikon	Lobak putih
+it0965	radish	Lobak merah kecil
+it0966	turnip	Turnip
+it0967	watercress	Selada air
+it0968	arugula	Arugula
+it0969	carrot	Wortel
+it0970	potato	Kentang
+it0971	raw potato	Kentang mentah
+it0972	boiled potato	Kentang rebus
+it0973	mashed potato	Kentang tumbuk
+it0974	sweet potato	Ubi jalar
+it0975	roasted sweet potato	Ubi jalar panggang
+it0976	celeriac	Akar seledri
+it0977	parsnip	Parsnip
+it0978	yam	Ubi gunung
+it0979	taro	Talas
+it0980	lotus root	Akar teratai
+it0981	bamboo shoot	Rebung
+it0982	rhubarb	Kelembak
+it0983	tomato	Tomat
+it0984	ripe tomato	Tomat matang
+it0985	tomato sauce	Saus tomat
+it0986	tomato paste	Pasta tomat
+it0987	sun-dried tomato	Tomat kering
+it0988	eggplant	Terung
+it0989	roasted eggplant	Terung panggang
+it0990	green bell pepper	Paprika hijau
+it0991	red bell pepper	Paprika merah
+it0992	roasted bell pepper	Paprika panggang
+it0994	zucchini	Zukini
+it0995	pumpkin	Labu kuning
+it0996	winter melon	Beligo
+it0997	bitter melon	Pare
+it0998	luffa	Oyong
+it0999	okra	Okra
+it1000	corn	Jagung
+it1001	sweet corn	Jagung manis
+it1002	boiled corn	Jagung rebus
+it1003	canned corn	Jagung kaleng
+it1004	green peas	Ercis
+it1005	canned peas	Ercis kaleng
+it1006	fava bean	Kacang babi
+it1007	green beans	Buncis
+it1008	edamame	Edamame
+it1009	bean sprouts	Taoge
+it1010	spinach	Bayam
+it1011	lettuce	Selada
+it1012	endive	Endive
+it1013	chicory	Sikori
+it1014	celery	Seledri
+it1015	celtuce	Selada batang
+it1016	water spinach	Kangkung
+it1017	chrysanthemum greens	Daun krisan
+it1018	toon shoots	Pucuk toon
+it1019	shepherd's purse	Shepherd's purse
+it1020	purslane	Krokot
+it1021	amaranth greens	Bayam amaranth
+it1022	asparagus	Asparagus
+it1023	artichoke	Artichoke
+it1024	green olive	Zaitun hijau
+it1025	black olive	Zaitun hitam
+it1026	caper	Kaper
+it1027	tofu	Tahu
+it1028	vegetable broth	Kaldu sayuran
+it1029	boiled vegetables	Sayuran rebus
+it1030	vegetable juice	Jus sayuran
+it1031	canned vegetables	Sayuran kaleng
+it1032	roasted vegetables	Sayuran panggang
+it1033	vegetable stew	Semur sayuran
+it1036	cold dressed vegetables	Sayuran dingin berbumbu
+it1037	garden salad	Salad sayuran
+it1038	stir-fried greens	Tumis sayuran hijau
+it1039	mushroom	Jamur
+it1040	raw mushroom	Jamur mentah
+it1041	sautéed mushroom	Jamur tumis
+it1042	shiitake	Jamur shiitake
+it1043	dried shiitake	Jamur shiitake kering
+it1044	porcini	Jamur porcini
+it1045	dried porcini	Jamur porcini kering
+it1046	matsutake	Jamur matsutake
+it1047	chanterelle	Jamur chanterelle
+it1048	morel	Jamur morel
+it1049	oyster mushroom	Jamur tiram
+it1050	enoki	Jamur enoki
+it1051	wood ear	Jamur kuping
+it1052	snow fungus	Jamur salju
+it1053	bamboo fungus	Jamur bambu
+it1054	truffle	Truffle
+it1055	black truffle	Truffle hitam
+it1056	white truffle	Truffle putih
+it1057	truffle oil	Minyak truffle
+it1058	mushroom soup	Sup jamur
+it1059	mycelium	Miselium
+it1081	beetroot	Bit
+it1082	burdock root	Akar burdock
+it1083	potato skin	Kulit kentang
+it1086	pu-erh	Pu-erh
+it1195	cinnamon	Kayu manis
+it1196	cassia	Kayu manis cina
+it1197	Ceylon cinnamon	Kayu manis Ceylon
+it1198	cinnamon sugar	Gula kayu manis
+it1200	clove	Cengkih
+it1202	nutmeg	Pala
+it1203	mace	Fuli
+it1204	allspice	Allspice
+it1205	cardamom	Kapulaga
+it1206	black cardamom	Kapulaga hitam
+it1207	star anise	Bunga lawang
+it1208	aniseed	Adas manis
+it1209	fennel seed	Biji adas
+it1210	licorice candy	Permen akar manis
+it1211	anise liqueur	Liqueur adas manis
+it1212	caraway	Biji karawai
+it1213	dill seed	Biji adas sowa
+it1214	coriander seed	Biji ketumbar
+it1215	vanilla	Vanili
+it1216	vanilla bean	Polong vanili
+it1218	tonka bean	Biji tonka
+it1220	saffron	Safron
+it1221	gingerbread spice	Rempah roti jahe
+it1222	pumpkin spice	Rempah labu
+it1223	five-spice	Bumbu lima rempah
+it1224	chai spice	Rempah teh India
+it1225	mulled wine spice	Rempah wine panas
+it1226	Christmas spices	Rempah Natal
+it1227	garam masala	Garam masala
+it1228	ras el hanout	Ras el hanout
+it1229	baharat	Baharat
+it1232	cinnamon apple	Apel kayu manis
+it1233	spiced honey	Madu berempah
+it1234	spiced tea	Teh rempah
+it1235	spiced rum	Rum rempah
+it1236	spice cookies	Kue kering rempah
+it1237	clove-studded orange	Jeruk bertancap cengkih
+it1238	cinnamon tea	Teh kayu manis
+it1239	cardamom coffee	Kopi kapulaga
+it1240	vanilla milkshake	Milkshake vanili
+it1241	vanilla latte	Latte vanili
+it1242	cinnamon toast	Roti bakar kayu manis
+it1243	chili pepper	Cabai
+it1244	dried chili	Cabai kering
+it1245	chili powder	Cabai bubuk
+it1246	red pepper flakes	Cabai merah serpih
+it1247	chipotle	Chipotle
+it1248	smoked paprika	Paprika asap
+it1249	paprika	Paprika bubuk
+it1250	cayenne	Cabai cayenne
+it1251	habanero	Habanero
+it1252	bird's eye chili	Cabai rawit
+it1253	green chili	Cabai hijau
+it1254	chili oil	Minyak cabai
+it1255	hot sauce	Saus pedas
+it1257	black pepper	Lada hitam
+it1258	white pepper	Lada putih
+it1259	green peppercorn	Lada hijau
+it1260	pink peppercorn	Lada merah muda
+it1261	long pepper	Cabai jawa
+it1262	Sichuan pepper	Lada Sichuan
+it1263	green Sichuan pepper	Lada Sichuan hijau
+it1264	sansho	Sansho
+it1265	cubeb	Kemukus
+it1267	ginger	Jahe
+it1268	dried ginger	Jahe kering
+it1269	ginger candy	Permen jahe
+it1270	ginger tea	Teh jahe
+it1271	galangal	Lengkuas
+it1272	turmeric	Kunyit
+it1273	sand ginger	Kencur
+it1274	horseradish	Horseradish
+it1275	mustard	Mustar
+it1276	yellow mustard	Mustar kuning
+it1277	Dijon mustard	Mustar Dijon
+it1278	mustard seed	Biji sesawi
+it1279	wasabi	Wasabi
+it1280	mustard oil	Minyak sesawi
+it1281	cumin	Jintan
+it1282	nigella	Jintan hitam
+it1283	fenugreek	Kelabat
+it1284	celery seed	Biji seledri
+it1285	asafoetida	Asafoetida
+it1286	curry powder	Bubuk kari
+it1287	curry	Kari
+it1288	red curry paste	Bumbu kari merah
+it1289	green curry paste	Bumbu kari hijau
+it1290	mala	Mala
+it1291	hotpot base	Bumbu dasar hot pot
+it1292	thirteen-spice	Bumbu tiga belas rempah
+it1294	horseradish sauce	Saus horseradish
+it1295	salt and pepper	Garam dan lada
+it1296	harissa	Harissa
+it1297	gochugaru	Gochugaru
+it1298	spicy peanuts	Kacang pedas
+it1299	chili candy	Permen cabai
+it1300	chili chocolate	Cokelat cabai
+it1301	chili threads	Cabai iris benang
+it1302	pickled chili chicken feet	Ceker ayam acar cabai
+it1303	almond	Almon
+it1304	toasted almond	Almon panggang
+it1305	bitter almond	Almon pahit
+it1307	marzipan	Marzipan
+it1308	almond milk	Susu almon
+it1309	walnut	Kenari
+it1310	hazelnut	Hazelnut
+it1311	roasted hazelnut	Hazelnut panggang
+it1312	hazelnut spread	Selai hazelnut
+it1313	cashew	Kacang mete
+it1314	pistachio	Pistachio
+it1315	pine nut	Kacang pinus
+it1316	macadamia	Makadamia
+it1317	pecan	Pecan
+it1318	Brazil nut	Kacang brazil
+it1319	chestnut	Kastanye
+it1320	roasted chestnut	Kastanye panggang
+it1321	sugar-roasted chestnut	Kastanye sangrai gula
+it1322	chestnut purée	Puree kastanye
+it1323	ginkgo nut	Biji ginkgo
+it1324	peanut	Kacang tanah
+it1325	roasted peanut	Kacang tanah sangrai
+it1326	peanut butter	Selai kacang
+it1328	peanut brittle	Enting-enting kacang
+it1329	peanut oil	Minyak kacang tanah
+it1330	soybean	Kedelai
+it1331	roasted soybean	Kedelai sangrai
+it1332	kinako	Kinako
+it1333	chickpea	Kacang arab
+it1334	lentil	Lentil
+it1335	red bean	Kacang azuki
+it1336	red bean paste	Pasta kacang merah
+it1337	mung bean	Kacang hijau
+it1338	sesame	Wijen
+it1339	toasted sesame	Wijen sangrai
+it1340	black sesame	Wijen hitam
+it1341	sesame oil	Minyak wijen
+it1342	tahini	Tahini
+it1343	sunflower seeds	Biji bunga matahari
+it1344	pumpkin seeds	Biji labu
+it1345	poppy seed	Biji popi
+it1346	flaxseed	Biji rami
+it1347	walnut oil	Minyak kenari
+it1348	rapeseed oil	Minyak rapeseed
+it1349	olive oil	Minyak zaitun
+it1350	sunflower oil	Minyak bunga matahari
+it1351	raw nuts	Kacang mentah
+it1352	rancid nuts	Kacang tengik
+it1353	nut skin	Kulit ari kacang
+it1355	nut cake	Kue kacang
+it1356	nut chocolate	Cokelat kacang
+it1357	almond biscotti	Biscotti almon
+it1358	peanut soup	Sup kacang tanah
+it1359	walnut pastry	Kue kering kenari
+it1360	black sesame paste	Pasta wijen hitam
+it1361	nutty granola	Granola kacang
+it1362	bread	Roti
+it1363	bread crust	Kulit roti
+it1364	toast	Roti bakar
+it1365	baguette	Baguette
+it1366	whole wheat bread	Roti gandum utuh
+it1367	rye bread	Roti gandum hitam
+it1368	steamed bun	Bakpao tawar
+it1370	dough	Adonan
+it1371	biscuit	Biskuit
+it1372	cookie	Kukis
+it1373	cracker	Krekers
+it1374	waffle	Wafel
+it1375	pancake	Panekuk
+it1376	cake	Kue
+it1377	sponge cake	Bolu spons
+it1378	egg tart	Tart telur
+it1379	croissant	Croissant
+it1380	pie crust	Kulit pai
+it1381	apple pie	Pai apel
+it1382	cinnamon roll	Roti gulung kayu manis
+it1383	blueberry muffin	Muffin bluberi
+it1384	tortilla	Tortilla
+it1385	flatbread	Roti pipih
+it1386	sesame flatbread	Roti pipih wijen
+it1387	youtiao	Cakwe
+it1388	cooked rice	Nasi
+it1389	scorched rice	Kerak nasi
+it1390	jasmine rice	Beras melati
+it1391	glutinous rice	Ketan
+it1392	popcorn	Berondong jagung
+it1393	oatmeal	Oatmeal
+it1394	porridge	Bubur oat
+it1395	cereal	Serealia
+it1396	cornflakes	Corn flakes
+it1397	rice bran	Dedak padi
+it1398	malt	Malt
+it1399	toasted malt	Malt panggang
+it1401	wheat	Gandum
+it1402	flour	Tepung
+it1403	buckwheat	Gandum kuda
+it1404	soba	Mi soba
+it1405	roasted buckwheat tea	Teh gandum kuda sangrai
+it1406	genmaicha	Genmaicha
+it1407	roasted barley tea	Teh jelai sangrai
+it1408	toasted oats	Oat panggang
+it1409	roasted corn	Jagung bakar
+it1410	hojicha	Hojicha
+it1411	coffee	Kopi
+it1412	roasted coffee beans	Biji kopi sangrai
+it1413	freshly ground coffee	Kopi yang baru digiling
+it1414	espresso	Espreso
+it1415	dark roast coffee	Kopi sangrai gelap
+it1416	light roast coffee	Kopi sangrai terang
+it1417	cold brew	Cold brew
+it1418	instant coffee	Kopi instan
+it1419	coffee grounds	Ampas kopi
+it1421	cocoa	Kakao
+it1422	cocoa bean	Biji kakao
+it1423	chocolate	Cokelat
+it1424	dark chocolate	Cokelat hitam
+it1425	milk chocolate	Cokelat susu
+it1426	hot chocolate	Cokelat panas
+it1427	cacao nibs	Nib kakao
+it1428	pizza	Pizza
+it1429	baked potato	Kentang panggang
+it1430	french fries	Kentang goreng
+it1431	potato chips	Keripik kentang
+it1432	fried food	Gorengan
+it1433	fried dough	Adonan goreng
+it1434	doughnut	Donat
+it1435	frying oil	Minyak goreng
+it1438	mooncake	Kue bulan
+it1439	Chinese shortbread	Kue kering Tiongkok
+it1440	egg roll wafer	Kue semprong telur
+it1441	wafer	Wafer
+it1442	scone	Scone
+it1443	butter cookie	Kue mentega
+it1444	gingerbread	Roti jahe
+it1445	brownie	Brownies
+it1446	pretzel	Pretzel
+it1447	bagel	Bagel
+it1448	English muffin	Muffin Inggris
+it1449	crumpet	Crumpet
+it1450	meringue	Meringue
+it1451	macaron	Macaron
+it1452	sesame ball	Onde-onde
+it1453	fried dumpling	Pangsit goreng
+it1454	baked bun	Bakpao panggang
+it1455	scallion pancake	Panekuk daun bawang
+it1456	caramel	Karamel
+it1457	light caramel	Karamel muda
+it1458	dark caramel	Karamel tua
+it1459	caramelized sugar	Gula berkaramel
+it1460	caramel sauce	Saus karamel
+it1461	toffee	Toffee
+it1462	butterscotch	Butterscotch
+it1463	nougat	Nougat
+it1464	crème brûlée	Crème brûlée
+it1465	burnt sugar	Gula gosong
+it1466	brown sugar	Gula merah
+it1467	muscovado	Gula muscovado
+it1468	maple syrup	Sirop mapel
+it1469	maple sugar	Gula mapel
+it1470	molasses	Molase
+it1471	syrup	Sirop
+it1472	golden syrup	Golden syrup
+it1473	maltose	Maltosa
+it1474	cane sugar	Gula tebu
+it1475	sugarcane juice	Air tebu
+it1476	palm sugar	Gula aren
+it1478	brown sugar boba	Boba gula merah
+it1479	icing	Icing gula
+it1480	glaze	Glasir manis
+it1481	honey	Madu
+it1482	buckwheat honey	Madu gandum kuda
+it1483	acacia honey	Madu akasia
+it1484	honeycomb	Sarang madu
+it1485	mead	Mead
+it1486	honey cake	Kue madu
+it1487	longan honey	Madu kelengkeng
+it1488	manuka honey	Madu manuka
+it1489	candy	Permen
+it1490	hard candy	Permen keras
+it1491	cotton candy	Arum manis
+it1492	marshmallow	Marshmallow
+it1493	toasted marshmallow	Marshmallow panggang
+it1494	gummy candy	Permen gummy
+it1495	milk candy	Permen susu
+it1496	candied hawthorn	Hawthorn berlapis gula
+it1497	candied nuts	Kacang berlapis gula
+it1498	toffee apple	Apel toffee
+it1499	pulled sugar	Gula tarik
+it1500	dragon beard candy	Permen janggut naga
+it1501	caramel popcorn	Berondong karamel
+it1502	caramelized onion	Bawang karamel
+it1503	caramelized banana	Pisang karamel
+it1504	grilled pineapple	Nanas panggang
+it1505	caramel apple	Apel karamel
+it1506	candied sweet potato	Ubi berkaramel
+it1507	roasted carrot	Wortel panggang
+it1508	roasted pumpkin	Labu panggang
+it1509	caramel milk tea	Teh susu karamel
+it1510	caramel macchiato	Caramel macchiato
+it1516	milk	Susu
+it1517	warm milk	Susu hangat
+it1518	scalded milk	Susu yang dididihkan
+it1519	milk powder	Susu bubuk
+it1520	condensed milk	Susu kental manis
+it1521	evaporated milk	Susu evaporasi
+it1522	cream	Krim
+it1523	whipped cream	Krim kocok
+it1524	sour cream	Krim asam
+it1525	butter	Mentega
+it1526	melted butter	Mentega cair
+it1527	brown butter	Mentega cokelat
+it1528	ghee	Minyak samin
+it1530	milk fat	Lemak susu
+it1531	milk skin	Kulit susu
+it1533	goat milk	Susu kambing
+it1534	breast milk	Air susu ibu
+it1535	infant formula	Susu formula bayi
+it1536	cheese	Keju
+it1537	fresh cheese	Keju segar
+it1538	cheddar	Keju cheddar
+it1539	Parmesan	Parmesan
+it1540	Brie	Brie
+it1541	Camembert	Camembert
+it1542	blue cheese	Keju biru
+it1543	goat cheese	Keju kambing
+it1544	sheep cheese	Keju domba
+it1545	mozzarella	Mozzarella
+it1546	cream cheese	Keju krim
+it1547	Swiss cheese	Keju Swiss
+it1548	washed-rind cheese	Keju cuci kulit
+it1549	stinky cheese	Keju berbau tajam
+it1550	cheese rind	Kulit keju
+it1551	melted cheese	Keju lumer
+it1552	baked cheese	Keju panggang
+it1553	cheesecake	Kue keju
+it1554	fondue	Fondue
+it1555	dried milk curd	Dadih susu kering
+it1556	yogurt	Yoghurt
+it1557	fruit yogurt	Yoghurt buah
+it1558	kefir	Kefir
+it1559	buttermilk	Buttermilk
+it1560	whey	Whey
+it1561	kumis	Kumis
+it1562	sour milk	Susu asam
+it1563	spoiled milk	Susu basi
+it1564	milkshake	Milkshake
+it1565	ice cream	Es krim
+it1566	vanilla ice cream	Es krim vanili
+it1567	milk tea	Teh susu
+it1568	latte	Latte
+it1569	custard	Custard
+it1570	custard pudding	Puding custard
+it1571	cream cake	Kue krim
+it1572	cream puff	Kue sus krim
+it1573	vanilla cream	Krim vanili
+it1574	cream soup	Sup krim
+it1575	béchamel	Saus béchamel
+it1576	butter tea	Teh mentega
+it1577	milk pudding	Puding susu
+it1578	creamy pasta	Pasta krim
+it1580	soy milk	Susu kedelai
+it1581	oat milk	Susu oat
+it1582	rice milk	Susu beras
+it1583	cashew milk	Susu mete
+it1584	wine	Wine
+it1585	red wine	Wine merah
+it1586	white wine	Wine putih
+it1587	sparkling wine	Wine bersoda
+it1588	champagne	Sampanye
+it1589	lees	Endapan ragi wine
+it1590	aged wine	Wine tua
+it1591	sherry	Sherry
+it1592	port	Port
+it1593	Madeira	Madeira
+it1594	vermouth	Vermouth
+it1595	cider	Sider apel
+it1596	perry	Sider pir
+it1597	umeshu	Umeshu
+it1598	fruit wine	Wine buah
+it1599	Brettanomyces	Brettanomyces
+it1600	volatile acidity	Keasaman volatil
+it1602	rice wine	Arak beras
+it1603	Shaoxing wine	Arak Shaoxing
+it1604	sake	Sake
+it1605	sweet fermented rice	Tapai ketan manis
+it1606	makgeolli	Makgeolli
+it1607	baijiu	Baijiu
+it1608	sauce-aroma baijiu	Baijiu beraroma saus
+it1609	strong-aroma baijiu	Baijiu beraroma kuat
+it1610	light-aroma baijiu	Baijiu beraroma ringan
+it1611	sorghum spirit	Arak sorgum
+it1612	shochu	Shochu
+it1613	whisky	Wiski
+it1614	bourbon	Bourbon
+it1615	rum	Rum
+it1616	brandy	Brendi
+it1617	cognac	Cognac
+it1618	gin	Gin
+it1619	vodka	Vodka
+it1620	tequila	Tequila
+it1621	liqueur	Liqueur
+it1625	beer	Bir
+it1626	lager	Lager
+it1627	ale	Ale
+it1628	IPA	IPA
+it1629	stout	Stout
+it1630	wheat beer	Bir gandum
+it1631	sour beer	Bir asam
+it1632	hops	Hop
+it1633	yeast	Ragi
+it1634	baker's yeast	Ragi roti
+it1635	brewer's yeast	Ragi bir
+it1636	yeast extract	Ekstrak ragi
+it1637	sourdough	Sourdough
+it1638	rising dough	Adonan yang mengembang
+it1639	spent grain	Ampas biji bir
+it1640	kvass	Kvass
+it1642	vinegar	Cuka
+it1643	white vinegar	Cuka putih
+it1644	rice vinegar	Cuka beras
+it1645	aged black vinegar	Cuka hitam tua
+it1646	balsamic vinegar	Cuka balsamik
+it1647	apple cider vinegar	Cuka apel
+it1648	red wine vinegar	Cuka wine merah
+it1650	sauerkraut	Sauerkraut
+it1651	kimchi	Kimchi
+it1652	pickles	Acar mentimun
+it1653	pickled chili	Acar cabai
+it1654	fermented bamboo shoot	Rebung asam
+it1655	pickled long beans	Kacang panjang asam
+it1656	preserved mustard greens	Sawi asin kering
+it1657	zha cai	Zha cai
+it1658	dried radish pickle	Asinan lobak kering
+it1659	sour broth	Kuah asam
+it1660	kombucha	Kombucha
+it1661	soy sauce	Kecap asin
+it1662	light soy sauce	Kecap asin encer
+it1663	dark soy sauce	Kecap asin pekat
+it1664	miso	Miso
+it1665	doubanjiang	Doubanjiang
+it1666	fermented black beans	Tauco hitam
+it1667	fermented tofu	Tahu fermentasi
+it1668	stinky tofu	Tahu busuk
+it1669	natto	Natto
+it1670	tempeh	Tempe
+it1671	sweet bean paste	Pasta gandum manis
+it1672	yellow soybean paste	Tauco kuning
+it1673	green tea	Teh hijau
+it1674	black tea	Teh hitam
+it1675	oolong	Oolong
+it1676	Tieguanyin	Tieguanyin
+it1677	rock oolong	Oolong batu karang
+it1678	white tea	Teh putih
+it1679	dark tea	Teh gelap
+it1680	Earl Grey	Earl Grey
+it1681	yerba mate	Yerba mate
+it1682	aged tea	Teh tua
+it1683	tea egg	Telur teh
+it1701	fermented batter	Adonan cair fermentasi
+it1702	mash	Bubur fermentasi arak
+it1703	beef	Daging sapi
+it1704	raw beef	Daging sapi mentah
+it1705	roast beef	Daging sapi panggang
+it1706	steak	Steik
+it1707	seared steak	Steik yang dipanggang di wajan
+it1708	beef broth	Kaldu sapi
+it1709	beef tallow	Lemak sapi
+it1710	beef jerky	Dendeng sapi
+it1711	lamb	Daging domba
+it1713	grilled lamb	Domba panggang
+it1714	pork	Daging babi
+it1715	roast pork	Babi panggang
+it1716	lard	Lemak babi
+it1717	pork belly	Samcan
+it1718	bacon	Bacon
+it1719	ham	Ham
+it1720	Jinhua ham	Ham Jinhua
+it1721	jamón ibérico	Jamón ibérico
+it1722	sausage	Sosis
+it1723	Chinese sausage	Sosis Tiongkok
+it1724	salami	Salami
+it1725	pork floss	Abon babi
+it1726	dried meat slices	Dendeng tipis
+it1727	venison	Daging rusa
+it1728	game	Daging buruan
+it1729	chicken	Ayam
+it1730	roast chicken	Ayam panggang
+it1731	chicken soup	Sup ayam
+it1732	chicken skin	Kulit ayam
+it1733	fried chicken	Ayam goreng
+it1734	duck	Bebek
+it1735	roast duck	Bebek panggang
+it1736	foie gras	Foie gras
+it1737	egg	Telur
+it1738	boiled egg	Telur rebus
+it1739	fried egg	Telur goreng
+it1740	egg yolk	Kuning telur
+it1741	salted egg	Telur asin
+it1742	century egg	Telur pitan
+it1743	offal	Jeroan
+it1744	liver	Hati
+it1745	blood	Darah
+it1746	bone	Tulang
+it1747	bone broth	Kaldu tulang
+it1748	stock	Kaldu pekat
+it1749	gravy	Saus daging
+it1750	braising liquid	Kuah semur Tiongkok
+it1751	braised pork	Babi semur
+it1752	red-braised pork	Samcan masak merah
+it1753	stewed meat	Daging rebus empuk
+it1754	minced meat	Daging giling
+it1755	hamburger	Hamburger
+it1756	barbecue	Barbeku
+it1757	kebab	Kebab
+it1758	raw meat	Daging mentah
+it1760	animal fat	Lemak hewani
+it1762	chicken bouillon	Kaldu ayam bubuk
+it1819	liquid smoke	Asap cair
+it1820	smoked meat	Daging asap
+it1821	smoked cured pork	Daging babi asin asap
+it1822	smoked fish	Ikan asap
+it1823	smoked salmon	Salmon asap
+it1824	smoked cheese	Keju asap
+it1825	lapsang souchong	Lapsang souchong
+it1826	peaty whisky	Wiski bernada gambut
+it1827	peat smoke	Asap gambut
+it1828	mezcal	Mezcal
+it1829	smoked salt	Garam asap
+it1830	tea-smoked duck	Bebek asap teh
+it1831	smoked almonds	Almon asap
+it1832	smoked maple	Mapel asap
+it1833	smoked olive oil	Minyak zaitun asap
+it1871	sea salt	Garam laut
+it1874	seaweed	Rumput laut
+it1875	nori	Nori
+it1876	kelp	Kelp
+it1877	wakame	Wakame
+it1885	ice	Es
+it1891	fish	Ikan
+it1892	raw fish	Ikan mentah
+it1894	salmon	Salmon
+it1895	tuna	Tuna
+it1896	sardine	Sarden
+it1897	anchovy	Anchovy
+it1898	mackerel	Makerel
+it1899	eel	Belut
+it1900	grilled fish	Ikan bakar
+it1901	poached fish	Ikan rebus
+it1902	fish soup	Sup ikan
+it1903	fish sauce	Kecap ikan
+it1904	dried fish	Ikan kering
+it1905	salted fish	Ikan asin
+it1906	fish roe	Telur ikan
+it1907	caviar	Kaviar
+it1908	mentaiko	Mentaiko
+it1909	fish oil	Minyak ikan
+it1911	fermented fish	Ikan fermentasi
+it1912	rotten fish	Ikan busuk
+it1913	freshwater fish	Ikan air tawar
+it1915	sushi	Sushi
+it1916	fish ball	Bakso ikan
+it1917	shrimp	Udang
+it1918	grilled shrimp	Udang bakar
+it1919	dried shrimp	Ebi
+it1920	shrimp paste	Terasi
+it1921	crab	Kepiting
+it1922	crab roe	Telur kepiting
+it1923	lobster	Lobster
+it1924	shellfish	Kerang-kerangan
+it1925	oyster	Tiram
+it1926	oyster sauce	Saus tiram
+it1927	clam	Remis
+it1928	scallop	Kerang simping
+it1929	mussel	Kerang hijau
+it1930	squid	Cumi-cumi
+it1931	grilled squid	Cumi bakar
+it1932	octopus	Gurita
+it1933	sea urchin	Bulu babi
+it1934	sea cucumber	Teripang
+it1937	seafood bisque	Bisque makanan laut
+it1946	salt	Garam
+it1953	mineral water	Air mineral
+it1954	sparkling water	Air soda
+fd0001	brown rice	Nasi beras cokelat
+fd0002	fried rice	Nasi goreng
+fd0003	egg fried rice	Nasi goreng telur
+fd0004	sushi rice	Nasi sushi
+fd0005	rice ball	Nasi kepal
+fd0006	rice bowl with topping	Nasi mangkuk lauk
+fd0007	curry rice	Nasi kari
+fd0008	bibimbap	Bibimbap
+fd0009	claypot rice	Nasi claypot
+fd0010	Hainanese chicken rice	Nasi ayam Hainan
+fd0011	coconut rice (nasi lemak)	Nasi lemak
+fd0012	biryani	Nasi biryani
+fd0013	pilaf	Nasi pilaf
+fd0014	paella	Paella
+fd0015	risotto	Risotto
+fd0016	sticky rice	Nasi ketan
+fd0017	eight-treasure rice	Nasi delapan harta
+fd0018	zongzi	Bakcang
+fd0019	black rice	Nasi hitam
+fd0020	mixed-grain rice	Nasi biji-bijian
+fd0021	turmeric rice	Nasi kuning
+fd0022	saffron rice	Nasi safron
+fd0023	rice and beans	Nasi kacang
+fd0024	tomato rice (jollof)	Nasi jollof
+fd0025	rice with tea (ochazuke)	Ochazuke
+fd0026	day-old rice	Nasi kemarin
+fd0027	sliced rice cake	Irisan kue beras
+fd0028	stuffed vine leaves	Daun anggur isi nasi
+fd0029	rice in a leaf parcel	Nasi bungkus daun
+fd0030	wheat noodles	Mi terigu
+fd0031	ramen	Ramen
+fd0032	hand-pulled beef noodles	Mi tarik Lanzhou
+fd0033	beef noodle soup	Mi kuah sapi
+fd0034	knife-cut noodles	Mi iris pisau
+fd0035	noodles with soybean paste	Mi zhajiang
+fd0036	dandan noodles	Mi dandan
+fd0037	hot dry noodles	Mi kering panas Wuhan
+fd0038	Korean cold noodles	Mi dingin Korea
+fd0039	fried noodles	Mi goreng
+fd0040	instant noodles	Mi instan
+fd0041	rice noodles	Mi beras
+fd0042	rice vermicelli	Bihun
+fd0043	flat rice noodles	Kwetiau
+fd0044	pho	Pho
+fd0045	pad thai	Pad thai
+fd0046	laksa	Laksa
+fd0047	glass noodles	Soun
+fd0048	somen noodles	Somen
+fd0049	cold soba	Soba dingin
+fd0050	hot and sour noodles	Soun asam pedas
+fd0051	river snail noodles	Bihun kuah keong Liuzhou
+fd0052	spaghetti	Spageti
+fd0053	macaroni	Makaroni
+fd0054	lasagne	Lasagna
+fd0055	pasta with tomato sauce	Pasta saus tomat
+fd0056	spaghetti bolognese	Spageti bolognese
+fd0057	carbonara	Carbonara
+fd0058	pasta with pesto	Pasta pesto
+fd0059	garlic and oil pasta	Pasta aglio e olio
+fd0060	macaroni cheese	Makaroni keju
+fd0061	tortellini	Tortellini
+fd0062	ravioli	Ravioli
+fd0063	gnocchi	Gnocchi
+fd0064	couscous	Couscous
+fd0065	egg noodles	Mi telur
+fd0066	spätzle	Spätzle
+fd0067	dumplings	Suikiaw
+fd0069	steamed dumplings	Pangsit kukus
+fd0070	wonton	Pangsit
+fd0071	pan-fried pork buns	Bakpao babi goreng wajan
+fd0072	steamed stuffed buns	Bakpao isi
+fd0073	barbecue pork buns	Bakpao casiu
+fd0074	red bean buns	Bakpao kacang merah
+fd0075	steamed twisted rolls	Mantau gulung
+fd0076	shumai	Siomai
+fd0077	prawn dumplings	Hakau
+fd0078	rice noodle rolls	Cheong fun
+fd0079	pelmeni	Pelmeni
+fd0080	pierogi	Pierogi
+fd0081	khinkali	Khinkali
+fd0082	manti	Manti
+fd0083	momo	Momo
+fd0084	samosa	Samosa
+fd0085	empanada	Empanada
+fd0086	tamales	Tamale
+fd0087	spring rolls	Lumpia
+fd0088	fresh summer rolls	Lumpia segar Vietnam
+fd0089	piroshki	Piroshki
+fd0090	white bread	Roti tawar
+fd0092	sourdough bread	Roti sourdough
+fd0093	brioche	Brioche
+fd0094	ciabatta	Ciabatta
+fd0095	focaccia	Focaccia
+fd0096	pita	Roti pita
+fd0097	naan	Naan
+fd0098	chapati	Chapati
+fd0099	roti canai	Roti canai
+fd0100	dosa	Dosa
+fd0101	tacos	Taco
+fd0102	burrito	Burrito
+fd0103	quesadilla	Quesadilla
+fd0104	jianbing	Jianbing
+fd0105	flaky scallion pancake	Roti pipih daun bawang berlapis
+fd0106	roujiamo	Roujiamo
+fd0107	sandwich	Sandwich
+fd0108	ham sandwich	Sandwich ham
+fd0109	grilled cheese sandwich	Sandwich keju panggang
+fd0110	baguette sandwich	Sandwich baguette
+fd0111	banh mi	Banh mi
+fd0112	club sandwich	Club sandwich
+fd0113	avocado toast	Roti bakar alpukat
+fd0114	garlic bread	Roti bawang putih
+fd0115	cornbread	Roti jagung
+fd0116	rusks	Bagelen
+fd0117	breadcrumbs	Tepung panir
+fd0118	croutons	Crouton
+fd0119	leavened flatbread	Roti pipih beragi
+fd0120	savoury egg crepe	Krep telur gurih
+fd0121	crepes	Krep
+fd0122	French toast	Roti panggang Prancis
+fd0123	tea sandwiches	Sandwich teh sore
+fd0124	calzone	Calzone
+fd0125	pide	Pide
+fd0126	simit	Simit
+fd0127	plain rice porridge	Bubur nasi
+fd0128	century egg and pork congee	Bubur telur pitan dan babi
+fd0129	millet porridge	Bubur jewawut
+fd0130	eight-treasure porridge	Bubur delapan harta
+fd0131	mung bean porridge	Bubur kacang hijau
+fd0132	maize porridge	Bubur jagung
+fd0133	polenta	Polenta
+fd0134	semolina porridge	Bubur semolina
+fd0135	buckwheat kasha	Bubur gandum kuda
+fd0136	ground rice gruel	Bubur tepung beras
+fd0137	oatmeal with milk	Oatmeal susu
+fd0138	overnight oats	Oat rendam semalam
+fd0139	muesli	Muesli
+fd0140	granola	Granola
+fd0141	breakfast cereal	Sereal sarapan
+fd0142	tsampa	Tsampa
+fd0143	clear broth	Kaldu bening
+fd0144	tomato and egg soup	Sup tomat telur
+fd0145	seaweed egg soup	Sup rumput laut telur
+fd0146	hot and sour soup	Sup asam pedas
+fd0147	miso soup	Sup miso
+fd0148	sweetcorn soup	Sup jagung
+fd0149	pumpkin soup	Sup labu
+fd0150	cream of mushroom soup	Sup krim jamur
+fd0151	tomato soup	Sup tomat
+fd0152	potato soup	Sup kentang
+fd0153	gazpacho	Gazpacho
+fd0154	borscht	Borscht
+fd0155	clam chowder	Sup krim kerang
+fd0156	bisque	Bisque
+fd0157	bouillabaisse	Bouillabaisse
+fd0158	tom yum	Tom yam
+fd0159	coconut chicken soup	Sup ayam santan
+fd0160	minestrone	Minestrone
+fd0161	lentil soup	Sup lentil
+fd0162	bean soup	Sup kacang
+fd0163	pork rib soup	Sup iga babi
+fd0164	oxtail soup	Sup buntut
+fd0165	ginseng chicken soup	Sup ayam ginseng
+fd0166	tripe soup	Sup babat
+fd0167	mutton soup	Sup kambing
+fd0168	fish head soup	Sup kepala ikan
+fd0169	harira	Harira
+fd0170	yoghurt soup	Sup yoghurt
+fd0171	soup with dough pieces	Sup mi sobek
+fd0172	French onion soup with cheese	Sup bawang Prancis berkeju
+fd0173	beef stew	Semur daging sapi
+fd0174	beef bourguignon	Boeuf bourguignon
+fd0175	goulash	Goulash
+fd0176	braised beef brisket	Sandung lamur masak kecap
+fd0177	beef and potato stew	Semur sapi kentang
+fd0178	chicken and mushroom stew	Semur ayam jamur
+fd0179	coq au vin	Coq au vin
+fd0180	tagine	Tagine
+fd0181	tofu in clay pot	Sapo tahu
+fd0182	doenjang jjigae	Doenjang jjigae
+fd0183	kimchi stew	Kimchi jjigae
+fd0184	army stew	Budae jjigae
+fd0185	soft tofu stew	Sundubu jjigae
+fd0186	sukiyaki	Sukiyaki
+fd0187	oden	Oden
+fd0188	cassoulet	Cassoulet
+fd0189	feijoada	Feijoada
+fd0190	chilli con carne	Chili con carne
+fd0191	Irish stew	Semur domba Irlandia
+fd0192	ratatouille	Ratatouille
+fd0193	mixed vegetable stew	Semur sayuran campur
+fd0194	pork belly with preserved greens	Samcan sawi asin mei cai
+fd0195	steamed pork with rice flour	Babi kukus tepung beras
+fd0196	braised pork meatballs	Bakso kepala singa
+fd0197	stewed beans	Semur kacang
+fd0198	chickpea stew	Semur kacang arab
+fd0199	cassava leaf stew	Gulai daun singkong
+fd0200	groundnut stew	Semur kacang tanah
+fd0201	casserole	Kaserol
+fd0202	clear-broth hotpot	Hot pot kuah bening
+fd0203	mala hotpot	Hot pot mala
+fd0204	malatang	Malatang
+fd0205	lamb hotpot	Hot pot domba
+fd0206	shabu-shabu	Shabu-shabu
+fd0207	maocai	Maocai
+fd0208	Japanese curry	Kari Jepang
+fd0209	butter chicken	Butter chicken
+fd0210	chicken tikka masala	Ayam tikka masala
+fd0211	green curry with chicken	Kari hijau ayam
+fd0212	red curry with beef	Kari merah sapi
+fd0213	massaman curry	Kari massaman
+fd0214	rendang	Rendang
+fd0215	dal	Dal
+fd0216	palak paneer	Palak paneer
+fd0217	chana masala	Chana masala
+fd0218	fish curry	Kari ikan
+fd0219	aloo gobi	Aloo gobi
+fd0220	sweet and sour ribs	Iga babi asam manis
+fd0221	sweet and sour pork	Babi asam manis
+fd0222	twice-cooked pork	Babi masak dua kali
+fd0223	shredded pork in garlic sauce	Babi suwir saus yuxiang
+fd0224	kung pao chicken	Ayam kungpao
+fd0225	chicken with dried chillies	Ayam cabai kering
+fd0226	three-cup chicken	Ayam tiga cangkir
+fd0227	poached chicken	Ayam pek cam kee
+fd0228	salt-baked chicken	Ayam panggang garam
+fd0229	chicken in chilli oil	Ayam siram minyak cabai
+fd0230	char siu	Casiu
+fd0231	Peking duck	Bebek Peking
+fd0232	Dongpo pork	Babi Dongpo
+fd0233	pork with green peppers	Tumis babi paprika hijau
+fd0234	cumin lamb	Domba jintan
+fd0235	beef in chilli broth	Sapi kuah cabai Sichuan
+fd0236	sizzling beef	Sapi hot plate
+fd0237	tonkatsu	Tonkatsu
+fd0238	schnitzel	Schnitzel
+fd0239	meatballs	Bola daging
+fd0240	meat loaf	Meatloaf
+fd0241	hamburg steak	Steik hamburg
+fd0242	teriyaki chicken	Ayam teriyaki
+fd0243	fried chicken pieces	Ayam goreng potong
+fd0244	karaage	Karaage
+fd0245	Korean barbecue	Barbeku Korea
+fd0246	grilled ribs	Iga bakar
+fd0247	lamb chops	Iga domba bakar
+fd0248	pork chop	Chop babi
+fd0249	roast leg of lamb	Paha domba panggang
+fd0250	roast suckling pig	Babi guling
+fd0251	roast pork knuckle	Kaki babi panggang Jerman
+fd0252	doner kebab	Doner kebab
+fd0253	shawarma	Shawarma
+fd0254	chicken skewers	Sate ayam
+fd0255	satay	Sate
+fd0256	tandoori chicken	Ayam tandoori
+fd0257	lemon chicken	Ayam lemon
+fd0258	pig's trotters	Kaki babi
+fd0259	chicken feet	Ceker ayam
+fd0260	beef tongue	Lidah sapi
+fd0261	tripe	Babat
+fd0262	pig's ears	Kuping babi
+fd0263	chicken breast	Dada ayam
+fd0264	chicken thigh	Paha ayam
+fd0265	chicken wings	Sayap ayam
+fd0266	turkey	Kalkun
+fd0267	goose	Daging angsa
+fd0268	rabbit	Daging kelinci
+fd0269	veal	Daging sapi muda
+fd0270	marbled beef	Daging sapi marbling
+fd0271	beef shank	Sengkel sapi
+fd0272	beef tendon	Urat sapi
+fd0273	duck breast	Dada bebek
+fd0274	beef carpaccio	Carpaccio sapi
+fd0275	steak tartare	Steik tartar
+fd0276	blood sausage	Sosis darah
+fd0277	liver pâté	Pâté hati
+fd0278	luncheon meat	Daging luncheon
+fd0279	prosciutto	Prosciutto
+fd0280	mortadella	Mortadella
+fd0281	chorizo	Chorizo
+fd0282	frankfurter	Sosis frankfurter
+fd0283	Sunday roast	Daging panggang ala Inggris
+fd0284	camel meat	Daging unta
+fd0285	steamed fish	Ikan kukus
+fd0286	braised fish in soy sauce	Ikan masak kecap
+fd0287	fish with pickled mustard greens	Ikan kuah sawi asin
+fd0288	fish in chilli oil	Ikan kuah cabai Sichuan
+fd0289	grilled eel	Belut panggang
+fd0290	sashimi	Sashimi
+fd0291	tempura	Tempura
+fd0292	fish and chips	Ikan dan kentang goreng
+fd0293	ceviche	Ceviche
+fd0294	pan-fried salmon	Salmon panggang wajan
+fd0295	cod	Ikan kod
+fd0296	salt cod	Ikan kod asin
+fd0297	sea bream	Ikan bream laut
+fd0298	sea bass	Ikan kakap putih
+fd0299	sole	Ikan lidah
+fd0300	carp	Ikan mas
+fd0301	catfish	Ikan lele
+fd0302	trout	Ikan trout
+fd0303	herring	Ikan herring
+fd0304	tinned tuna	Tuna kaleng
+fd0305	fried prawns	Udang goreng
+fd0306	garlic prawns	Udang bawang putih
+fd0307	crayfish	Lobster air tawar
+fd0308	shelled prawns	Udang kupas
+fd0309	crab meat	Daging kepiting
+fd0310	fried squid rings	Cumi goreng tepung
+fd0311	cuttlefish	Sotong
+fd0312	jellyfish	Ubur-ubur
+fd0313	abalone	Abalon
+fd0314	river snails	Keong sawah
+fd0315	fish cake	Kue ikan
+fd0316	crab sticks	Stik kepiting
+fd0317	fish tofu	Tahu ikan
+fd0318	salmon roe	Telur ikan salmon
+fd0319	mussels in cream	Kerang hijau saus krim
+fd0320	clams with garlic	Kerang bawang putih
+fd0321	fish fillet	Fillet ikan
+fd0322	fish fingers	Stik ikan
+fd0323	fish maw	Perut ikan
+fd0324	prawn crackers	Kerupuk udang
+fd0325	fish floss	Abon ikan
+fd0326	fish skin	Kulit ikan
+fd0327	soft-boiled egg	Telur setengah matang
+fd0329	scrambled eggs	Orak-arik telur
+fd0330	omelette	Telur dadar
+fd0331	steamed egg custard	Telur kukus
+fd0332	poached egg	Telur ceplok air
+fd0333	tomatoes and scrambled eggs	Tumis tomat telur
+fd0334	shakshuka	Shakshuka
+fd0335	rolled omelette	Tamagoyaki
+fd0336	eggs Benedict	Telur Benedict
+fd0337	soy-braised egg	Telur semur
+fd0338	egg white	Putih telur
+fd0339	quail eggs	Telur puyuh
+fd0340	tortilla española	Telur dadar kentang Spanyol
+fd0341	mapo tofu	Tahu mapo
+fd0342	home-style fried tofu	Tumis tahu goreng rumahan
+fd0343	silken tofu	Tahu sutra
+fd0344	firm tofu	Tahu padat
+fd0345	fried tofu	Tahu goreng
+fd0346	frozen tofu	Tahu beku
+fd0347	pressed tofu	Tahu pres
+fd0348	dried tofu skin	Kembang tahu kering
+fd0349	tofu pudding	Puding tahu gurih
+fd0350	vegetarian chicken	Ayam vegetarian
+fd0351	braised wheat gluten	Semur gluten gandum
+fd0352	plant-based meat	Daging nabati
+fd0353	greens with garlic	Tumis sayuran bawang putih
+fd0354	dry-fried green beans	Buncis tumis kering
+fd0355	fried potato, aubergine and pepper	Tumis kentang, terung, dan paprika
+fd0356	aubergine in garlic sauce	Terung saus yuxiang
+fd0357	shredded potato with vinegar	Tumis kentang serut cuka
+fd0358	hand-torn cabbage	Tumis kubis sobek
+fd0359	smashed cucumber salad	Salad mentimun geprek
+fd0360	wood ear salad	Salad jamur kuping
+fd0361	seaweed salad	Salad rumput laut
+fd0362	Caesar salad	Salad Caesar
+fd0363	Greek salad	Salad Yunani
+fd0364	potato salad	Salad kentang
+fd0365	salade niçoise	Salad niçoise
+fd0366	tabbouleh	Tabbouleh
+fd0367	coleslaw	Coleslaw
+fd0368	caprese salad	Salad caprese
+fd0369	green papaya salad	Salad pepaya muda
+fd0370	fruit salad	Salad buah
+fd0371	roast potatoes	Kentang panggang potong
+fd0372	hash browns	Hash brown
+fd0373	croquettes	Kroket
+fd0374	gratin	Gratin
+fd0375	baba ghanoush	Baba ghanoush
+fd0376	stuffed peppers	Paprika isi
+fd0377	vegetable fritters	Bakwan sayur
+fd0378	stuffed courgettes	Zukini isi
+fd0379	blanched greens	Sayuran hijau rebus
+fd0380	braised bamboo shoots	Rebung masak kecap
+fd0381	stir-fried bean sprouts	Tumis taoge
+fd0382	boiled broccoli	Brokoli rebus
+fd0383	grilled asparagus	Asparagus panggang
+fd0384	blanched choy sum	Caisim rebus
+fd0385	banchan side dishes	Banchan
+fd0386	spinach with sesame	Bayam bumbu wijen
+fd0387	stewed cabbage	Semur sawi putih
+fd0388	braised sauerkraut	Semur sauerkraut
+fd0389	takoyaki	Takoyaki
+fd0390	okonomiyaki	Okonomiyaki
+fd0391	taiyaki	Taiyaki
+fd0392	tteokbokki	Tteokbokki
+fd0393	gimbap	Gimbap
+fd0394	egg waffle	Wafel telur Hong Kong
+fd0395	fried stinky tofu	Tahu busuk goreng
+fd0396	cold skin noodles	Mi dingin liangpi
+fd0397	mutton soup with bread	Sup domba roti sobek
+fd0398	meat skewers	Daging tusuk bakar
+fd0399	corn on the cob	Jagung tongkol bakar
+fd0400	sugar painting	Lukisan gula
+fd0401	fried rice cake	Kue beras goreng
+fd0402	rolling donkey rice cake	Kue ketan gulung tepung kedelai
+fd0403	falafel	Falafel
+fd0404	hummus	Hummus
+fd0405	fried cheese	Keju goreng
+fd0406	churros	Churros
+fd0407	arancini	Arancini
+fd0408	cheese bread (pão de queijo)	Roti keju Brasil
+fd0409	fried banana	Pisang goreng
+fd0410	cassava chips	Keripik singkong
+fd0411	pani puri	Pani puri
+fd0412	onion bhaji	Bhaji bawang bombai
+fd0413	spicy snails	Keong pedas
+fd0414	nachos	Nachos
+fd0415	currywurst	Currywurst
+fd0416	Scotch egg	Telur Skotlandia
+fd0417	roast chestnuts on the street	Kastanye bakar pinggir jalan
+fd0418	beef burger	Burger sapi
+fd0419	cheeseburger	Burger keju
+fd0420	hot dog	Hot dog
+fd0421	chicken nuggets	Nugget ayam
+fd0422	onion rings	Bawang bombai goreng tepung
+fd0423	fries with cheese	Kentang goreng keju
+fd0424	pepperoni pizza	Pizza pepperoni
+fd0425	margherita pizza	Pizza margherita
+fd0426	fried chicken burger	Burger ayam goreng
+fd0427	corn dog	Corn dog
+fd0428	frozen pizza	Pizza beku
+fd0429	bento lunch box	Bento
+fd0430	airline meal	Makanan pesawat
+fd0431	canteen food	Makanan kantin
+fd0432	salted crisps	Keripik kentang asin
+fd0433	barbecue crisps	Keripik kentang rasa barbeku
+fd0434	corn chips	Keripik jagung
+fd0435	prawn sticks	Stik udang
+fd0436	puffed snacks	Ciki
+fd0437	rice crackers	Kerupuk beras
+fd0438	puffed rice squares	Jipang
+fd0439	seaweed snack	Camilan rumput laut
+fd0440	spicy gluten strips	Latiao
+fd0441	salted crackers	Krekers asin
+fd0442	cheese crackers	Krekers keju
+fd0443	mixed nuts	Kacang campur
+fd0444	salted cashews	Kacang mete asin
+fd0445	energy bar	Bar energi
+fd0446	protein bar	Bar protein
+fd0447	crispy rice snack	Camilan kerak nasi
+fd0448	salted popcorn	Berondong jagung asin
+fd0449	sweet popcorn	Berondong jagung manis
+fd0450	pork crackling	Kerupuk kulit babi
+fd0451	shredded dried squid	Cumi kering suwir
+fd0452	vegetable crisps	Keripik sayuran
+fd0453	sandwich biscuits	Biskuit lapis krim
+fd0454	chocolate biscuits	Biskuit cokelat
+fd0455	digestive biscuits	Biskuit digestive
+fd0456	oat biscuits	Biskuit oat
+fd0457	chocolate wafer bar	Wafer cokelat
+fd0458	salted plum sweets	Permen plum asin
+fd0459	chocolate cake	Kue cokelat
+fd0460	chiffon cake	Bolu chiffon
+fd0461	pound cake	Bolu mentega
+fd0462	carrot cake	Kue wortel
+fd0463	red velvet cake	Kue red velvet
+fd0464	tiramisu	Tiramisu
+fd0465	Black Forest cake	Kue Black Forest
+fd0466	strawberry shortcake	Kue krim stroberi
+fd0467	cupcakes	Cupcake
+fd0468	mille-feuille	Mille-feuille
+fd0469	éclairs	Éclair
+fd0470	fruit tart	Tart buah
+fd0471	lemon tart	Tart lemon
+fd0472	pain au chocolat	Croissant cokelat
+fd0473	Danish pastry	Pastri Denmark
+fd0474	apple strudel	Strudel apel
+fd0475	madeleines	Madeleine
+fd0476	financiers	Financier
+fd0477	waffles with cream	Wafel krim
+fd0478	soufflé pancakes	Panekuk soufflé
+fd0479	dorayaki	Dorayaki
+fd0480	mung bean cake	Kue satu kacang hijau
+fd0481	pineapple cake	Kue nanas Taiwan
+fd0482	sweetheart cake	Pia beligo
+fd0483	egg yolk pastry	Pia kuning telur asin
+fd0484	steamed sponge cake	Kue mangkok
+fd0485	sweet rice cake	Kue keranjang
+fd0486	baklava	Baklava
+fd0487	kunafa	Kunafa
+fd0488	halva	Halva
+fd0489	rum baba	Baba rum
+fd0490	panettone	Panettone
+fd0491	stollen	Stollen
+fd0492	banana cake	Bolu pisang
+fd0493	cheese tart	Tart keju
+fd0494	cream bun	Roti krim
+fd0495	pineapple bun	Roti bolo Hong Kong
+fd0496	red bean bread	Roti kacang merah
+fd0497	lemon meringue pie	Pai lemon meringue
+fd0498	pumpkin pie	Pai labu
+fd0499	pecan pie	Pai pecan
+fd0500	rice pudding	Puding beras
+fd0501	crème caramel	Puding karamel
+fd0502	panna cotta	Panna cotta
+fd0503	chocolate mousse	Mousse cokelat
+fd0504	chocolate pudding	Puding cokelat
+fd0505	bread pudding	Puding roti
+fd0506	eggnog	Eggnog
+fd0507	sorbet	Sorbet
+fd0508	gelato	Gelato
+fd0509	chocolate ice cream	Es krim cokelat
+fd0510	strawberry ice cream	Es krim stroberi
+fd0511	matcha ice cream	Es krim matcha
+fd0512	ice lolly	Es loli
+fd0513	ice cream bar	Es krim batang
+fd0514	slush	Es slush
+fd0515	shaved ice with red beans	Es kacang merah
+fd0516	milk shaved ice	Es serut susu
+fd0517	sundae	Sundae
+fd0518	frozen yoghurt	Yoghurt beku
+fd0519	almond jelly	Jeli almon
+fd0520	coconut jelly	Agar-agar santan
+fd0521	mango pomelo sago	Es mangga sagu mutiara dan jeruk bali
+fd0522	mango sticky rice	Ketan mangga
+fd0523	glutinous rice balls in syrup	Wedang ronde
+fd0524	taro balls	Bola talas
+fd0525	red bean soup	Sup kacang merah manis
+fd0526	snow fungus soup	Sup jamur salju manis
+fd0527	sweet tofu pudding	Wedang tahu
+fd0528	starch jelly	Jeli pati
+fd0529	yokan	Yokan
+fd0530	gulab jamun	Gulab jamun
+fd0531	rasgulla	Rasgulla
+fd0532	fruit in syrup	Buah dalam sirop
+fd0533	white chocolate	Cokelat putih
+fd0534	chocolate truffles	Truffle cokelat
+fd0535	filled chocolates	Cokelat isi
+fd0536	chocolate spread	Selai cokelat
+fd0537	chewing gum	Permen karet
+fd0538	bubble gum	Permen karet balon
+fd0539	fruit drops	Permen keras rasa buah
+fd0540	gummy bears	Permen gummy beruang
+fd0542	milk sweets	Permen susu
+fd0543	salted caramel	Karamel asin
+fd0544	sesame brittle	Enting-enting wijen
+fd0545	Turkish delight	Lokum Turki
+fd0546	fudge	Fudge
+fd0547	sugared almonds	Almon berlapis gula
+fd0548	throat lozenges	Permen pelega tenggorokan
+fd0549	sour gummies	Permen gummy asam
+fd0550	lollipop	Lolipop
+fd0551	jelly sweets	Permen jeli
+fd0552	drinking water	Air minum
+fd0553	tap water	Air keran
+fd0554	bottled water	Air kemasan
+fd0555	soda water	Soda tawar
+fd0556	fizzy drink	Minuman soda
+fd0557	cola	Kola
+fd0558	diet cola	Kola tanpa gula
+fd0559	ginger ale	Soda jahe
+fd0560	energy drink	Minuman energi
+fd0561	sports drink	Minuman olahraga
+fd0562	lemonade	Limun
+fd0563	fruit juice	Jus buah
+fd0564	tomato juice	Jus tomat
+fd0565	carrot juice	Jus wortel
+fd0566	green juice	Jus sayur hijau
+fd0567	smoothie	Smoothie
+fd0568	almond drink	Minuman almon
+fd0569	sweetcorn drink	Jus jagung manis
+fd0570	coconut milk drink	Minuman susu kelapa
+fd0571	yoghurt drink	Minuman yoghurt
+fd0572	fermented milk drink	Minuman susu fermentasi
+fd0573	lassi	Lassi
+fd0574	ayran	Ayran
+fd0575	malted milk drink	Minuman susu malt
+fd0576	chocolate milk	Susu cokelat
+fd0577	strawberry milk	Susu stroberi
+fd0578	protein shake	Minuman protein
+fd0579	iced herbal drink	Es teh herbal
+fd0580	tamarind drink	Minuman asam jawa
+fd0581	hibiscus tea	Teh rosela
+fd0583	sweet fermented rice soup	Wedang tapai ketan
+fd0584	strong tea	Teh kental
+fd0585	weak tea	Teh encer
+fd0586	iced tea	Es teh
+fd0587	sencha	Sencha
+fd0588	gyokuro	Gyokuro
+fd0589	Longjing tea	Teh Longjing
+fd0590	Biluochun tea	Teh Biluochun
+fd0592	Darjeeling tea	Teh Darjeeling
+fd0593	Assam tea	Teh Assam
+fd0594	Ceylon tea	Teh Ceylon
+fd0595	green tea with milk	Teh hijau susu
+fd0596	bubble tea	Teh susu boba
+fd0597	Thai iced tea	Thai tea
+fd0598	masala chai	Masala chai
+fd0599	English tea with milk	Teh susu ala Inggris
+fd0600	iced lemon tea	Es teh lemon
+fd0601	fruit tea	Teh buah
+fd0602	matcha latte	Matcha latte
+fd0603	Moroccan mint tea	Teh mint Maroko
+fd0604	honey citron tea	Teh yuzu madu
+fd0605	rooibos	Teh rooibos
+fd0607	black coffee	Kopi hitam
+fd0608	filter coffee	Kopi saring
+fd0609	americano	Americano
+fd0610	cappuccino	Cappuccino
+fd0611	mocha	Kopi mocha
+fd0612	flat white	Flat white
+fd0613	iced coffee	Es kopi
+fd0614	Turkish coffee	Kopi Turki
+fd0615	Vietnamese iced coffee	Es kopi Vietnam
+fd0616	affogato	Affogato
+fd0617	three-in-one coffee	Kopi saset tiga dalam satu
+fd0618	decaf coffee	Kopi tanpa kafein
+fd0619	rosé wine	Wine rosé
+fd0620	dry white wine	Wine putih kering
+fd0621	sweet wine	Wine manis
+fd0622	prosecco	Prosecco
+fd0623	fortified wine	Wine fortifikasi
+fd0624	mulled wine	Wine panas berempah
+fd0625	sangria	Sangria
+fd0626	cocktail	Koktail
+fd0627	gin and tonic	Gin tonik
+fd0628	margarita	Margarita
+fd0629	Bloody Mary	Bloody Mary
+fd0630	bitter aperitif	Aperitif pahit
+fd0631	pilsner	Pilsner
+fd0632	dark beer	Bir hitam
+fd0633	draught beer	Bir draft
+fd0634	alcohol-free beer	Bir tanpa alkohol
+fd0635	fruit beer	Bir buah
+fd0636	hard seltzer	Soda beralkohol
+fd0637	highland barley spirit	Arak jelai Tibet
+fd0638	raki and ouzo	Raki dan ouzo
+fd0639	cachaça	Cachaça
+fd0640	pisco	Pisco
+fd0641	grappa	Grappa
+fd0642	absinthe	Absinthe
+fd0643	Irish cream liqueur	Liqueur krim Irlandia
+fd0644	sparkling cider	Sider bersoda
+fd0645	ketchup	Saus tomat botolan
+fd0646	tomato and basil sauce	Saus tomat basil
+fd0647	meat sauce	Saus daging cincang
+fd0649	hollandaise	Saus hollandaise
+fd0650	aioli	Aioli
+fd0651	tartare sauce	Saus tartar
+fd0652	Thousand Island dressing	Saus thousand island
+fd0653	Caesar dressing	Saus Caesar
+fd0654	vinaigrette	Vinaigrette
+fd0655	barbecue sauce	Saus barbeku
+fd0656	teriyaki sauce	Saus teriyaki
+fd0657	Worcestershire sauce	Kecap Inggris
+fd0658	hot pepper vinegar sauce	Saus cabai cuka
+fd0659	sriracha	Saus sriracha
+fd0660	sweet chilli sauce	Saus cabai manis
+fd0661	gochujang	Gochujang
+fd0662	doenjang	Doenjang
+fd0663	chilli crisp	Minyak cabai renyah
+fd0664	sambal	Sambal
+fd0665	guacamole	Guacamole
+fd0666	salsa	Salsa
+fd0667	chutney	Chutney
+fd0668	mint sauce	Saus mint
+fd0669	tzatziki	Tzatziki
+fd0670	sesame dressing	Saus salad wijen
+fd0671	peanut sauce	Bumbu kacang
+fd0672	hoisin sauce	Saus hoisin
+fd0673	shacha sauce	Saus shacha
+fd0674	XO sauce	Saus XO
+fd0675	ponzu	Ponzu
+fd0676	mentaiko mayonnaise	Mayones mentaiko
+fd0677	cheese sauce	Saus keju
+fd0678	cranberry sauce	Saus kranberi
+fd0679	dulce de leche	Dulce de leche
+fd0680	bread and jam	Roti selai
+fd0681	hazelnut chocolate spread	Selai cokelat hazelnut
+fd0682	yeast extract spread	Olesan ekstrak ragi
+fd0683	tapenade	Tapenade zaitun
+fd0684	cream cheese dip	Saus celup keju krim
+fd0685	granulated sugar	Gula pasir
+fd0686	icing sugar	Gula halus
+fd0687	table salt	Garam dapur
+fd0688	coarse sea salt	Garam laut kasar
+fd0689	monosodium glutamate	Micin
+fd0690	stock cube	Kaldu blok
+fd0691	curry roux block	Bumbu kari blok
+fd0692	scallion oil	Minyak daun bawang
+fd0693	ginger juice	Air jahe
+fd0694	cooking wine	Arak masak
+fd0695	mirin	Mirin
+fd0696	lemon zest	Parutan kulit lemon
+fd0697	vanilla extract	Ekstrak vanili
+fd0698	baking powder	Bubuk pengembang kue
+fd0699	starch	Pati
+fd0700	dried yeast	Ragi kering
+fd0701	gelatine	Gelatin
+fd0702	artificial sweetener	Pemanis buatan
+fd0703	shichimi	Shichimi
+fd0704	spiced salt	Garam rempah
+fd0705	za'atar	Za'atar
+fd0706	sumac	Sumac
+fd0707	cooking oil	Minyak sayur
+fd0708	palm oil	Minyak sawit
+fd0709	margarine	Margarin
+fd0710	vegetable shortening	Mentega putih
+fd0711	chicken fat	Minyak ayam
+fd0712	duck fat	Lemak bebek
+fd0713	pickled ginger	Acar jahe
+fd0714	pickled onions	Acar bawang
+fd0715	salted pickled vegetables	Sayur asin
+fd0716	pickled daikon (takuan)	Takuan
+fd0717	taramasalata	Taramasalata
+fd0718	nutritional yeast	Ragi nutrisi
+fd0719	cassava flour	Tepung singkong
+fd0720	tapioca pearls	Boba
+fd0721	dried strawberries	Stroberi kering
+fd0722	roxburgh rose fruit	Buah mawar Roxburgh
+fd0723	physalis	Ciplukan
+fd0724	jabuticaba	Jabotikaba
+fd0725	açaí	Açaí
+fd0726	maqui berry	Beri maqui
+fd0727	custard apple	Buah nona
+fd0728	atemoya	Atemoya
+fd0729	camu camu	Camu camu
+fd0730	cashew apple	Jambu monyet
+fd0731	açaí berries	Buah açaí
+fd0732	langsat	Langsat
+fd0733	rambai fruit	Rambai
+fd0734	rose apple	Jambu mawar
+fd0735	chilled melon	Melon dingin
+fd0736	seedless watermelon	Semangka tanpa biji
+fd0737	dekopon	Jeruk dekopon
+fd0738	blood orange juice	Sari jeruk darah
+fd0739	orah mandarin	Jeruk orah
+fd0740	yuzu kosho	Yuzu kosho
+fd0741	sudachi	Jeruk sudachi
+fd0742	bitter pomelo	Jeruk bali pahit
+fd0743	flat peach	Persik pipih
+fd0744	apricot fruit leather	Lembaran aprikot kering
+fd0745	Gala apple	Apel Gala
+fd0746	Fuji apple	Apel Fuji
+fd0747	crisp persimmon	Kesemek renyah
+fd0748	soft persimmon	Kesemek lembek
+fd0749	Korla pear	Pir Korla
+fd0750	medlar	Medlar
+fd0751	rose petal pastry	Kue bunga mawar
+fd0752	bee pollen	Polen lebah
+fd0753	mangetout	Kapri manis
+fd0754	snow peas	Kacang kapri
+fd0755	fresh basil leaves	Daun basil segar
+fd0756	wild garlic	Bawang putih liar
+fd0757	raw red onion	Bawang bombai merah mentah
+fd0758	pearl onions	Bawang bombai mutiara
+fd0759	chopped spring onion	Irisan daun bawang
+fd0760	red cabbage	Kubis ungu
+fd0761	baby napa cabbage	Sawi putih mini
+fd0763	kohlrabi	Kolrabi
+fd0764	potherb mustard	Sawi xuelihong
+fd0765	broccolini	Brokolini
+fd0766	romanesco	Brokoli romanesco
+fd0767	broccoli stem	Batang brokoli
+fd0768	purple sweet potato	Ubi ungu
+fd0769	new potatoes	Kentang muda
+fd0770	cassava	Singkong
+fd0771	water chestnut	Kastanye air
+fd0772	arrowhead tuber	Umbi kepala panah
+fd0773	Jerusalem artichoke	Artichoke Yerusalem
+fd0774	jicama	Bengkuang
+fd0775	lily bulb	Umbi lili
+fd0776	konjac noodles	Mi shirataki
+fd0777	cherry tomatoes	Tomat ceri
+fd0778	mung bean sprouts	Taoge kacang hijau
+fd0779	soybean sprouts	Taoge kedelai
+fd0780	yard-long beans	Kacang panjang
+fd0781	fuzzy melon	Beligo berbulu
+fd0782	chayote	Labu siam
+fd0783	kabocha squash	Labu kabocha
+fd0784	butternut squash	Labu butternut
+fd0785	baby cucumbers	Mentimun mini
+fd0786	baby corn	Jagung putren
+fd0787	courgette flowers	Bunga zukini
+fd0788	kidney beans	Kacang merah
+fd0789	black beans	Kacang hitam
+fd0790	white beans	Kacang putih
+fd0791	roasted broad beans	Kacang babi panggang
+fd0792	romaine-type lettuce	Siomak
+fd0793	sweet potato leaves	Daun ubi jalar
+fd0794	Malabar spinach	Gendola
+fd0795	sesame leaves (perilla)	Daun perilla
+fd0796	kale crisps	Keripik kale
+fd0797	Swiss chard	Swiss chard
+fd0798	celery leaves	Daun seledri
+fd0799	stir-fried greens with chilli	Tumis sayuran hijau pedas
+fd0800	iceberg lettuce	Selada iceberg
+fd0801	mixed salad leaves	Campuran daun selada
+fd0802	wild greens	Sayuran liar
+fd0803	tofu skin	Kulit tahu
+fd0804	taro stems	Batang talas
+fd0805	water bamboo	Rebung air
+fd0806	tinned asparagus	Asparagus kaleng
+fd0807	frozen vegetables	Sayuran beku
+fd0808	pickled beans with pork	Tumis kacang panjang asam dan babi
+fd0809	marinated olives	Zaitun marinasi
+fd0810	palm hearts	Umbut palem
+fd0811	nopales	Daun kaktus
+fd0812	daylily buds	Bunga sedap malam kering
+fd0813	king oyster mushroom	Jamur king oyster
+fd0814	shimeji mushrooms	Jamur shimeji
+fd0815	button mushrooms	Jamur kancing
+fd0816	maitake	Jamur maitake
+fd0817	lion's mane mushroom	Jamur surai singa
+fd0818	tea tree mushroom	Jamur pohon teh
+fd0819	termite mushroom	Jamur rayap
+fd0820	nameko	Jamur nameko
+fd0821	straw mushroom	Jamur merang
+fd0822	pickled mushrooms	Acar jamur
+fd0823	walnut halves	Kenari belah
+fd0824	roasted cashews	Kacang mete panggang
+fd0825	candied pecans	Pecan berlapis gula
+fd0826	flaked almonds	Almon iris
+fd0827	toasted coconut flakes	Serpihan kelapa panggang
+fd0828	torreya nuts	Biji torreya
+fd0829	lotus seeds	Biji teratai
+fd0830	pistachio paste	Pasta pistachio
+fd0831	boiled peanuts	Kacang tanah rebus
+fd0832	roasted chickpeas	Kacang arab panggang
+fd0833	red lentils	Lentil merah
+fd0834	split pea cake	Kue ercis kuning
+fd0835	chia seeds	Biji chia
+fd0836	quinoa	Quinoa
+fd0837	sesame salt	Garam wijen
+fd0838	grapeseed oil	Minyak biji anggur
+fd0839	black sesame filling	Isian wijen hitam
+fd0840	semolina	Semolina
+fd0841	millet	Jewawut
+fd0842	pearl barley	Jelai mutiara
+fd0843	bulgur	Bulgur
+fd0844	black rice grains	Beras hitam
+fd0845	Job's tears	Jali
+fd0846	puffed rice	Berondong beras
+fd0848	cornmeal	Tepung jagung
+fd0849	basmati rice	Beras basmati
+fd0850	new-crop rice	Beras baru panen
+fd0851	date molasses	Molase kurma
+fd0852	pomegranate molasses	Molase delima
+fd0853	agave syrup	Sirop agave
+fd0854	brown sugar syrup	Sirop gula merah
+fd0855	wildflower honey	Madu bunga liar
+fd0856	crystallised honey	Madu mengkristal
+fd0857	eucalyptus honey	Madu ekaliptus
+fd0858	honey water	Air madu
+fd0859	skimmed milk	Susu skim
+fd0860	UHT milk	Susu UHT
+fd0861	camel milk	Susu unta
+fd0862	milk foam	Busa susu
+fd0863	clotted cream	Krim kental Inggris
+fd0864	cheese foam topping	Busa krim keju
+fd0865	feta	Keju feta
+fd0866	gouda	Keju gouda
+fd0867	emmental	Keju emmental
+fd0868	gruyère	Keju gruyère
+fd0869	ricotta	Keju ricotta
+fd0870	burrata	Burrata
+fd0871	mascarpone	Mascarpone
+fd0872	halloumi	Keju halloumi
+fd0873	cottage cheese	Keju cottage
+fd0874	processed cheese slices	Keju lembaran
+fd0875	paneer	Paneer
+fd0876	Roquefort	Keju Roquefort
+fd0877	Gorgonzola	Keju Gorgonzola
+fd0878	manchego	Keju manchego
+fd0879	pecorino	Keju pecorino
+fd0880	string cheese	Keju suwir
+fd0881	grated cheese powder	Keju parut bubuk
+fd0882	cheese sticks	Stik keju
+fd0883	milk skin snack	Camilan kulit susu
+fd0884	Greek yoghurt	Yoghurt Yunani
+fd0885	plain yoghurt	Yoghurt tawar
+fd0886	strawberry yoghurt	Yoghurt stroberi
+fd0887	skyr	Skyr
+fd0888	labneh	Labneh
+fd0889	dried curd (kurt)	Kurt
+fd0890	pickled snow vegetable	Asinan sawi xuelihong
+fd0891	gherkins	Acar mentimun kecil
+fd0892	pickled radish	Acar lobak
+fd0893	radish kimchi	Kimchi lobak
+fd0894	preserved lemon	Lemon asin
+fd0895	pickled herring	Acar ikan herring
+fd0896	umeboshi	Umeboshi
+fd0897	sweet pickled garlic	Acar bawang putih manis
+fd0898	cabbage kimchi	Kimchi sawi putih
+fd0899	sliced fatty beef	Irisan sapi berlemak
+fd0900	rack of lamb	Rak iga domba
+fd0901	pork loin	Has babi
+fd0902	smoked sausage	Sosis asap
+fd0903	biltong	Biltong
+fd0904	pork blood curd	Tahu darah babi
+fd0905	bone marrow	Sumsum tulang
+fd0906	lamb offal	Jeroan domba
+fd0907	pig's liver	Hati babi
+fd0908	chicken liver	Hati ayam
+fd0909	kidneys	Ginjal
+fd0910	chicken hearts	Jantung ayam
+fd0911	chicken gizzards	Ampela ayam
+fd0912	sea grapes	Anggur laut
+fd0913	sea lettuce	Selada laut
+fd0914	hijiki	Hijiki
+fd0915	roasted seaweed sheets	Nori panggang
+fd0916	Pacific saury	Ikan saury
+fd0917	flounder	Ikan sebelah
+fd0918	ribbonfish	Ikan layur
+fd0919	yellow croaker	Ikan gulama kuning
+fd0920	tinned anchovies	Anchovy kaleng
+fd0921	tinned sardines	Sarden kaleng
+fd0922	dried fish slices	Irisan ikan kering
+fd0923	kippers	Herring asap
+fd0924	tilapia	Ikan nila
+fd0925	shrimp in the shell	Udang berkulit
+fd0926	mantis shrimp	Udang mantis
+fd0927	carpet shell clams	Kerang lala
+fd0928	razor clams	Kerang bambu
+fd0929	dried squid	Cumi kering
+fd0930	dried scallops	Kerang simping kering
+fd0931	king crab	Kepiting raja
+fd0932	hairy crab	Kepiting bulu Shanghai
+fd0933	escargots	Escargot
+fd0934	Sauvignon Blanc	Sauvignon Blanc
+fd0935	Chardonnay	Chardonnay
+fd0936	Riesling	Riesling
+fd0937	Cabernet Sauvignon	Cabernet Sauvignon
+fd0938	Merlot	Merlot
+fd0939	Pinot Noir	Pinot Noir
+fd0940	Syrah	Syrah
+fd0941	Gewürztraminer	Gewürztraminer
+fd0942	Chablis	Chablis
+fd0943	Rioja	Rioja
+fd0944	Barolo	Barolo
+fd0945	Sauternes	Sauternes
+fd0946	cava	Cava
+fd0947	crémant	Crémant
+fd0948	Beaujolais	Beaujolais
+fd0949	fruit liqueur	Liqueur buah
+fd0950	craft beer	Bir craft
+fd0951	light lager	Lager ringan
+fd0952	pale ale	Pale ale
+fd0953	rice spirit	Arak beras suling
+fd0954	home-made spirit	Arak rumahan
+fd0955	advocaat	Advocaat
+fd0956	single malt whisky	Wiski single malt
+fd0957	daiquiri	Daiquiri
+fd0958	shandy	Shandy
+fd0959	spring water	Air pegunungan
+fd0960	well water	Air sumur
+fd0961	boiled water	Air matang
+fd0962	sparkling mineral water	Air mineral bersoda
+fd0963	fruit soda	Soda rasa buah
+fd0964	pomegranate juice	Jus delima
+fd0965	peach juice	Jus persik
+fd0966	watermelon juice	Jus semangka
+fd0967	aloe drink	Minuman lidah buaya
+fd0968	grass jelly drink	Es cincau
+fd0969	banana milk	Susu pisang
+fd0970	palm toddy	Tuak
+fd0971	speciality coffee	Kopi spesialti
+fd0972	natural-process coffee	Kopi proses natural
+fd0973	washed coffee	Kopi proses full wash
+fd0974	over-extracted coffee	Kopi ekstraksi berlebih
+fd0975	latte macchiato	Latte macchiato
+fd0976	French press coffee	Kopi french press
+fd0977	capsule coffee	Kopi kapsul
+fd0978	robusta coffee	Kopi robusta
+fd0979	arabica coffee	Kopi arabika
+fd0980	leftover rice	Nasi sisa
+fd0981	rice cooked with mixed ingredients	Nasi masak aneka isian
+fd0982	bamboo rice	Nasi bambu
+fd0983	lamb with rice	Nasi daging domba
+fd0984	couscous salad	Salad couscous
+fd0985	rice salad	Salad nasi
+fd0986	wide starch noodles	Soun lebar
+fd0987	noodle soup	Mi kuah
+fd0988	plain noodles in broth	Mi kuah bening
+fd0989	chicken noodle soup	Mi kuah ayam
+fd0990	fusilli	Fusilli
+fd0991	penne	Penne
+fd0992	pasta salad	Salad pasta
+fd0993	udon-style thick noodles	Mi tebal
+fd0995	fried wontons	Pangsit goreng renyah
+fd0996	rice flour dumplings	Bola tepung ketan Jepang
+fd0997	bread dumplings	Bola roti rebus
+fd0998	deep-fried dumplings	Suikiaw goreng
+fd0999	varenyky	Varenyky
+fd1000	bread rolls	Roti bulat
+fd1001	breadsticks	Stik roti
+fd1002	country bread	Roti pedesaan
+fd1003	milk bread	Roti susu
+fd1004	puri	Roti puri
+fd1005	roti	Roti pipih India
+fd1006	lavash	Lavash
+fd1007	khachapuri	Khachapuri
+fd1008	meat pie	Pai daging
+fd1009	börek	Börek
+fd1010	quiche	Quiche
+fd1011	savoury pancake	Panekuk gurih
+fd1012	potato pancakes	Panekuk kentang
+fd1013	vegetable soup	Sup sayuran
+fd1014	cabbage soup	Sup kubis
+fd1015	beef consommé	Consommé sapi
+fd1016	tinned soup	Sup kaleng
+fd1017	winter melon soup	Sup beligo
+fd1019	cream of chicken soup	Sup krim ayam
+fd1020	bean sprout soup	Sup taoge
+fd1021	okra stew	Semur okra
+fd1022	lentil stew	Semur lentil
+fd1023	cream stew	Semur krim
+fd1024	braised ox cheek	Semur pipi sapi
+fd1025	braised lamb shank	Semur betis domba
+fd1026	chicken in mole	Ayam saus mole
+fd1027	braised chicken with potatoes	Semur ayam kentang
+fd1028	coconut curry	Kari santan
+fd1029	goat curry	Gulai kambing
+fd1030	korma	Korma
+fd1031	fillet steak	Steik tenderloin
+fd1032	ribeye steak	Steik ribeye
+fd1033	pepper steak	Steik lada hitam
+fd1034	pulled pork	Babi suwir
+fd1035	duck confit	Confit bebek
+fd1036	roast goose	Angsa panggang
+fd1037	turkey breast	Dada kalkun
+fd1038	pork intestines	Usus babi
+fd1039	chicken cartilage	Tulang rawan ayam
+fd1040	wild boar	Daging babi hutan
+fd1041	pheasant	Ayam pegar
+fd1042	hare	Kelinci hutan
+fd1043	wild duck	Bebek liar
+fd1044	aspic	Daging dalam jeli
+fd1045	chicken Kiev	Ayam Kiev
+fd1046	grilled sausage	Sosis bakar
+fd1047	'nduja	'Nduja
+fd1048	marinated meat	Daging marinasi
+fd1049	lean pork	Daging babi tanpa lemak
+fd1050	beef tenderloin	Has dalam sapi
+fd1051	pork neck	Leher babi
+fd1052	chicken tenders	Ayam strip tepung
+fd1053	pork balls	Bakso babi
+fd1054	fatty tuna	Perut tuna berlemak
+fd1055	flying fish roe	Telur ikan terbang
+fd1056	poached cod	Ikan kod rebus
+fd1057	skate	Ikan pari
+fd1058	loach	Ikan jeler
+fd1059	river fish	Ikan sungai
+fd1060	salted anchovies	Anchovy asin
+fd1061	tuna in oil	Tuna dalam minyak
+fd1062	salt cod fritters	Bola kod asin goreng
+fd1063	seafood platter	Aneka hidangan laut
+fd1064	drunken shrimp	Udang mabuk
+fd1065	pan-fried fish	Ikan goreng
+fd1066	salted egg yolk	Kuning telur asin
+fd1067	raw egg	Telur mentah
+fd1068	soft scrambled eggs	Orak-arik telur lembut
+fd1069	runny egg yolk	Kuning telur meleleh
+fd1070	soya pulp	Ampas tahu
+fd1071	cheese omelette	Telur dadar keju
+fd1072	tomato salad	Salad tomat
+fd1073	Olivier salad	Salad Olivier
+fd1074	aligot	Aligot
+fd1075	fried aubergine	Terung goreng
+fd1076	fried cassava	Singkong goreng
+fd1077	cauliflower cheese	Kembang kol panggang keju
+fd1078	steamed sweet potato	Ubi jalar kukus
+fd1079	steamed pumpkin	Labu kukus
+fd1080	steamed potato	Kentang kukus
+fd1081	pickled vegetable plate	Aneka acar
+fd1082	potato wedges	Kentang wedges
+fd1083	Padrón peppers	Cabai Padrón
+fd1084	raita	Raita
+fd1085	grilled skewered seafood	Sate makanan laut
+fd1086	fried starch sausage	Sosis pati goreng
+fd1087	spicy fried chicken	Ayam goreng pedas
+fd1088	bhel puri	Bhel puri
+fd1089	cheese puffs	Ciki keju
+fd1090	salted biscuits	Biskuit asin
+fd1091	betel nut	Pinang
+fd1092	roasted sunflower seeds	Kuaci kupas
+fd1093	sugar-free gum	Permen karet tanpa gula
+fd1094	chocolate with puffed cereal	Cokelat sereal renyah
+fd1095	Portuguese custard tart	Tart telur Portugis
+fd1096	canelés	Canelé
+fd1098	molten chocolate cake	Kue lava cokelat
+fd1099	tres leches cake	Kue tres leches
+fd1100	Japanese cheesecake	Kue keju Jepang
+fd1101	yoghurt cake	Bolu yoghurt
+fd1102	shortbread	Shortbread
+fd1103	soft cookies	Kukis lunak
+fd1104	pandan layer cake	Kue lapis pandan
+fd1105	cassava cake	Kue singkong
+fd1106	petits fours	Petit four
+fd1107	speculaas	Spekulaas
+fd1108	buttercream	Krim mentega
+fd1109	fondant icing	Fondan
+fd1110	chocolate ganache	Ganache cokelat
+fd1111	filo pastry	Kulit filo
+fd1112	shortcrust pastry	Kulit pai mentega
+fd1113	milk biscuits	Biskuit susu
+fd1114	chilled rice cake	Kue beras dingin
+fd1115	fruit jelly	Jeli buah
+fd1116	fruit compote	Kompot buah
+fd1117	granita	Granita
+fd1118	chia pudding	Puding chia
+fd1119	banana split	Banana split
+fd1120	coconut ice cream	Es krim kelapa
+fd1121	tapioca pudding	Puding tapioka
+fd1122	quince jelly	Jeli quince
+fd1123	agar jelly	Jeli agar-agar
+fd1124	liqueur chocolates	Cokelat isi liqueur
+fd1125	rum balls	Bola cokelat rum
+fd1126	cinder toffee	Permen sarang lebah
+fd1127	tamarind sweets	Permen asam jawa
+fd1128	strawberry sweets	Permen rasa stroberi
+fd1129	filled boiled sweets	Permen keras isi
+fd1130	compound chocolate	Cokelat compound
+fd1131	sherbet powder	Permen bubuk soda
+fd1132	chocolate-coated almonds	Almon salut cokelat
+fd1133	chilli sauce	Saus sambal
+fd1134	salad dressing	Saus salad
+fd1135	sweet and sour sauce	Saus asam manis
+fd1136	cream sauce	Saus krim
+fd1137	butter sauce	Saus mentega
+fd1138	ajvar	Ajvar
+fd1139	chocolate sauce	Saus cokelat
+fd1140	raspberry coulis	Saus raspberi
+fd1141	marinade	Bumbu marinasi
+fd1142	almond butter	Selai almon
+fd1143	curry ketchup	Saus tomat kari
+fd1144	habanero sauce	Saus habanero
+fd1145	dipping sauce	Saus cocolan
+fd1146	mole sauce	Saus mole
+fd1147	squid ink sauce	Saus tinta cumi
+fd1148	garlic powder	Bawang putih bubuk
+fd1149	onion powder	Bawang bombai bubuk
+fd1150	pickle brine	Air acar mentimun
+fd1151	fried shallots	Bawang goreng
+fd1152	fried garlic	Bawang putih goreng
+fd1153	avocado oil	Minyak alpukat
+fd1154	hazelnut oil	Minyak hazelnut
+fd1155	lamb tail fat	Lemak ekor domba
+fd1156	verjuice	Sari anggur mentah
+fd1157	pickled chilli brine	Air acar cabai
+fd1158	Himalayan salt	Garam Himalaya
+fd1159	fine salt	Garam halus
+fd1161	leeks	Bawang prei
+fd1162	garden cress	Daun cress
+fd1163	bracken shoots	Pucuk pakis
+fd1164	sorrel	Daun sorrel
+fd1165	baby artichokes	Artichoke mini
+fd1166	stink beans	Petai
+fd1167	acorn jelly	Jeli biji ek
+fd1168	astringent persimmon	Kesemek sepat
+fd1169	tart fruit	Buah asam
+fd1170	linden tea	Teh bunga linden
+fd1171	chamomile tea	Teh kamomil
+fd1172	cough syrup	Sirop obat batuk
+fd1173	hard cheese	Keju keras
+fd1174	soft cheese	Keju lunak
+fd1175	alpine cheese	Keju pegunungan Alpen
+fd1176	taleggio	Keju taleggio
+fd1177	Grana Padano	Grana Padano
+fd1178	Havarti	Keju Havarti
+fd1179	quark	Keju quark
+fd1180	Munster	Keju Munster
+fd1181	kaymak	Kaymak
+fd1187	uncooked rice	Beras
+fd1182	spelt	Gandum spelt
+fd1183	amaranth grain	Biji bayam
+fd1184	oat bran	Dedak oat
+fd1185	royal jelly	Royal jelly
+fd1186	seafood salad	Salad makanan laut
+fd1188	Sichuan pickles	Acar Sichuan
+fd1189	Yangzhou fried rice	Nasi goreng Yangzhou
+fd1190	rice with cured meats	Nasi daging awetan Kanton
+fd1191	Taiwanese braised pork rice	Nasi babi kecap Taiwan
+fd1192	pork knuckle rice	Nasi kaki babi
+fd1193	roast duck rice	Nasi bebek panggang
+fd1194	char siu rice	Nasi casiu
+fd1195	Shanghai sticky rice roll	Nasi ketan gulung Shanghai
+fd1196	sticky rice with chicken in lotus leaf	Nasi ketan ayam daun seroja
+fd1197	Hong Kong baked pork chop rice	Nasi chop babi panggang Hong Kong
+fd1198	gyudon	Gyudon
+fd1199	oyakodon	Oyakodon
+fd1200	katsudon	Katsudon
+fd1201	unagi rice	Nasi belut Jepang
+fd1202	kaisendon	Kaisendon
+fd1203	omurice	Omurice
+fd1204	katsu curry	Kari katsu
+fd1205	tamago kake gohan	Tamago kake gohan
+fd1206	inari sushi	Inari sushi
+fd1207	nigiri sushi	Nigiri sushi
+fd1208	temaki	Temaki
+fd1209	dolsot bibimbap	Dolsot bibimbap
+fd1210	kimchi fried rice	Nasi goreng kimchi
+fd1211	gukbap	Gukbap
+fd1212	com tam	Com tam
+fd1213	khao pad	Khao pad
+fd1214	pineapple fried rice	Nasi goreng nanas
+fd1215	nasi goreng	Nasi goreng Jawa
+fd1216	economy rice	Nasi campur
+fd1217	sinangag	Sinangag
+fd1218	scallion oil noodles	Mi minyak daun bawang
+fd1219	Chongqing spicy noodles	Mi pedas Chongqing
+fd1220	biangbiang noodles	Mi biangbiang
+fd1221	Shaanxi saozi noodles	Mi saozi Shaanxi
+fd1222	Henan stewed noodles	Mi rebus Henan
+fd1223	noodles with thick gravy	Mi kuah kental Tiongkok
+fd1224	tomato and egg noodles	Mi tomat telur
+fd1225	noodles with snow vegetable and pork	Mi sawi xuelihong babi suwir
+fd1226	wonton noodles	Mi pangsit
+fd1227	beef brisket noodles	Mi sandung lamur
+fd1228	beef chow fun	Kwetiau goreng sapi
+fd1229	Singapore-style fried vermicelli	Bihun goreng Singapura
+fd1230	crossing-the-bridge noodles	Bihun kuah Yunnan
+fd1231	Guilin rice noodles	Bihun Guilin
+fd1232	Hunan rice noodle soup	Bihun kuah Hunan
+fd1233	oyster vermicelli	Misua tiram Taiwan
+fd1234	laghman	Laghman
+fd1235	braised noodles with green beans	Mi kukus buncis
+fd1236	Hong Kong cart noodles	Mi gerobak Hong Kong
+fd1237	instant noodles with luncheon meat and egg	Mi instan daging luncheon dan telur
+fd1238	potato starch noodles	Mi pati kentang
+fd1239	yakisoba	Yakisoba
+fd1240	shoyu ramen	Ramen shoyu
+fd1241	tonkotsu ramen	Ramen tonkotsu
+fd1242	miso ramen	Ramen miso
+fd1243	tsukemen	Tsukemen
+fd1244	curry udon	Udon kari
+fd1245	kitsune udon	Kitsune udon
+fd1246	hiyashi chuka	Hiyashi chuka
+fd1247	mentaiko spaghetti	Spageti mentaiko
+fd1248	spaghetti Napolitan	Spageti Napolitan
+fd1249	japchae	Japchae
+fd1250	kalguksu	Kalguksu
+fd1251	jajangmyeon	Jajangmyeon
+fd1252	jjamppong	Jjamppong
+fd1253	bun cha	Bun cha
+fd1254	bun bo Hue	Bun bo Hue
+fd1255	bun rieu	Bun rieu
+fd1256	pad see ew	Pad see ew
+fd1257	pad kee mao	Pad kee mao
+fd1258	boat noodles	Mi perahu Thailand
+fd1259	khao soi	Khao soi
+fd1260	mie goreng	Mi goreng Jawa
+fd1261	mie ayam	Mi ayam
+fd1262	char kway teow	Char kway teow
+fd1263	prawn noodle soup	Mi kuah udang
+fd1264	Singapore Hokkien mee	Hokkien mee Singapura
+fd1265	mee rebus	Mi rebus Melayu
+fd1266	assam laksa	Laksa asam
+fd1267	pan mee	Pan mee
+fd1268	bak chor mee	Bak chor mee
+fd1269	pancit canton	Pancit canton
+fd1270	wontons in chilli oil	Pangsit minyak cabai
+fd1271	Chinese chive pockets	Pastel kucai
+fd1272	custard buns	Bakpao custard
+fd1273	salted egg yolk lava buns	Bakpao telur asin lumer
+fd1274	vegetable buns	Bakpao sayur
+fd1275	gua bao	Gua bao
+fd1276	fried glutinous rice dumplings	Ham sui kok
+fd1277	steamed corn buns	Wotou
+fd1278	Taiwanese ba-wan	Ba-wan Taiwan
+fd1279	mandu	Mandu
+fd1280	banh cuon	Banh cuon
+fd1281	cha gio	Cha gio
+fd1282	popiah	Popiah
+fd1283	curry puff	Pastel kari
+fd1284	lumpia	Lumpia Filipina
+fd1285	guokui	Guokui
+fd1286	egg-filled pancake	Roti pipih isi telur
+fd1287	spicy sauce flatbread	Roti pipih saus pedas
+fd1288	pan-fried beef pie	Pai daging sapi goreng wajan
+fd1289	Taiwanese pepper bun	Roti lada Taiwan
+fd1290	pineapple bun with butter	Roti bolo isi mentega
+fd1291	Hong Kong French toast	French toast Hong Kong
+fd1292	Macau pork chop bun	Roti chop babi Makau
+fd1293	yakisoba bread	Roti yakisoba
+fd1294	Japanese curry bread	Roti kari Jepang
+fd1295	egg sandwich	Sandwich telur
+fd1296	katsu sandwich	Sandwich katsu
+fd1297	kaya toast	Roti bakar srikaya
+fd1298	murtabak	Murtabak
+fd1299	pandesal	Pandesal
+fd1300	sliced fish congee	Bubur ikan iris
+fd1301	Chaoshan clay pot congee	Bubur claypot Teochew
+fd1302	shredded chicken congee	Bubur ayam suwir
+fd1303	sweet potato congee	Bubur ubi jalar
+fd1304	pumpkin porridge	Bubur labu kuning
+fd1305	rice in hot broth	Nasi siram kuah panas
+fd1306	hobakjuk	Hobakjuk
+fd1307	abalone porridge	Bubur abalon
+fd1308	bubur ayam	Bubur ayam
+fd1309	arroz caldo	Arroz caldo
+fd1310	Henan peppery soup	Sup lada pedas Henan
+fd1311	dough drop soup	Sup gumpalan adonan
+fd1312	egg drop soup	Sup telur
+fd1313	crucian carp and tofu soup	Sup ikan mas krusia tahu
+fd1314	sweetcorn and pork rib soup	Sup iga babi jagung
+fd1315	lotus root and pork rib soup	Sup iga babi akar teratai
+fd1316	winter melon and meatball soup	Sup beligo bakso
+fd1317	salted pork and bamboo shoot soup	Sup babi asin rebung
+fd1318	silkie chicken soup	Sup ayam sutra
+fd1319	chicken and sweetcorn soup	Sup ayam jagung
+fd1320	fish ball soup	Sup bakso ikan
+fd1321	duck blood and glass noodle soup	Sup soun darah bebek
+fd1322	lamb offal soup	Sup jeroan domba
+fd1323	tonjiru	Tonjiru
+fd1324	tteokguk	Tteokguk
+fd1325	miyeokguk	Miyeokguk
+fd1326	seolleongtang	Seolleongtang
+fd1327	yukgaejang	Yukgaejang
+fd1328	canh chua	Canh chua
+fd1329	soto ayam	Soto ayam
+fd1330	rawon	Rawon
+fd1331	bakso	Bakso kuah
+fd1332	sayur asem	Sayur asem
+fd1333	bak kut teh	Bak kut teh
+fd1334	sinigang	Sinigang
+fd1335	tinola	Tinola
+fd1336	Xinjiang big plate chicken	Ayam dapanji Xinjiang
+fd1337	braised chicken with shiitake	Semur ayam jamur shiitake
+fd1338	beef brisket with tomato	Semur sandung lamur tomat
+fd1339	braised lamb	Semur domba kecap
+fd1340	duck braised in beer	Bebek masak bir
+fd1341	pork stewed with glass noodles	Semur babi soun
+fd1342	chicken braised with chestnuts	Semur ayam kastanye
+fd1343	braised pig's trotters in soy sauce	Kaki babi masak kecap
+fd1344	duck blood and tripe in chilli broth	Darah bebek dan babat kuah cabai
+fd1345	aubergine and salted fish in clay pot	Sapo terung ikan asin
+fd1346	Buddha jumps over the wall	Sup Buddha lompat tembok
+fd1347	nikujaga	Nikujaga
+fd1348	gamjatang	Gamjatang
+fd1349	galbi-jjim	Galbi-jjim
+fd1350	jjimdak	Jjimdak
+fd1351	bo kho	Bo kho
+fd1352	thit kho	Thit kho
+fd1353	gudeg	Gudeg
+fd1354	sayur lodeh	Sayur lodeh
+fd1355	adobo	Adobo Filipina
+fd1356	kare-kare	Kare-kare
+fd1357	mala dry pot	Mala xiang guo
+fd1358	Chaoshan beef hotpot	Hot pot sapi Teochew
+fd1359	tomato hotpot	Hot pot tomat
+fd1360	coconut water chicken hotpot	Hot pot ayam air kelapa
+fd1361	chuanchuan hotpot skewers	Chuan chuan
+fd1362	Guizhou sour soup fish	Ikan kuah asam Guizhou
+fd1363	mookata	Mookata
+fd1364	curry beef brisket	Kari sandung lamur
+fd1365	panang curry	Kari panang
+fd1366	Thai yellow curry	Kari kuning Thailand
+fd1367	chicken curry with potatoes	Kari ayam kentang
+fd1368	fish head curry	Kari kepala ikan
+fd1369	shredded pork in sweet bean sauce	Babi suwir saus pasta gandum manis
+fd1370	guobaorou	Guobaorou
+fd1371	moo shu pork	Babi mu shu
+fd1372	Hunan stir-fried pork with chillies	Tumis babi cabai Hunan
+fd1373	crispy fried pork strips	Babi goreng tepung renyah
+fd1374	sliced pork with garlic sauce	Babi iris saus bawang putih
+fd1375	sliced beef and tripe in chilli oil	Irisan sapi dan babat minyak cabai
+fd1376	soy-braised beef shank	Sengkel sapi masak kecap
+fd1377	lamb stir-fried with scallions	Tumis domba daun bawang
+fd1378	glass noodles with minced pork	Soun tumis babi cincang
+fd1379	pork with celery	Tumis babi seledri
+fd1380	beef in oyster sauce	Sapi saus tiram
+fd1381	beef strips with black pepper	Sapi lada hitam
+fd1382	steamed ribs with black beans	Iga babi kukus tauco hitam
+fd1383	cola chicken wings	Sayap ayam masak kola
+fd1384	soy sauce chicken	Ayam masak kecap Kanton
+fd1385	Taiwanese popcorn chicken	Ayam goreng popcorn Taiwan
+fd1386	Taiwanese fried chicken cutlet	Ayam goreng katsu Taiwan
+fd1387	dim sum chicken feet	Ceker ayam dim sum
+fd1388	Nanjing salted duck	Bebek asin Nanjing
+fd1389	crispy roast pork belly	Samcan panggang renyah
+fd1390	stir-fried pork liver	Tumis hati babi
+fd1391	soy-braised pork ribs	Iga babi masak kecap
+fd1392	Chinese salt-cured pork	Daging babi asin
+fd1393	spicy braised duck neck	Leher bebek pedas
+fd1394	shogayaki	Shogayaki
+fd1395	bulgogi	Bulgogi
+fd1396	samgyeopsal	Samgyeopsal
+fd1397	jeyuk bokkeum	Jeyuk bokkeum
+fd1398	dakgalbi	Dakgalbi
+fd1399	bossam	Bossam
+fd1400	yangnyeom chicken	Ayam yangnyeom
+fd1401	soondae	Soondae
+fd1402	cha lua	Cha lua
+fd1403	pad kra pao	Pad kra pao
+fd1404	larb	Larb
+fd1405	gai yang	Gai yang
+fd1406	moo ping	Moo ping
+fd1407	ayam goreng	Ayam goreng bumbu kuning
+fd1408	ayam geprek	Ayam geprek
+fd1409	sisig	Sisig
+fd1410	longganisa	Longganisa
+fd1411	fish head with chopped chillies	Kepala ikan cabai cincang
+fd1412	squirrel-shaped sweet and sour fish	Ikan mandarin tupai asam manis
+fd1413	Chongqing grilled fish in chilli sauce	Ikan bakar kuah cabai Chongqing
+fd1414	braised ribbonfish	Ikan layur masak kecap
+fd1415	braised prawns in soy and sugar	Udang masak kecap manis
+fd1416	plain boiled prawns	Udang rebus Kanton
+fd1417	salt and pepper prawns	Udang goreng garam lada
+fd1418	mala crayfish	Lobster air tawar mala
+fd1419	steamed scallops with garlic and glass noodles	Kerang simping kukus soun bawang putih
+fd1420	crab with ginger and scallion	Kepiting tumis jahe daun bawang
+fd1421	clams stir-fried with chilli	Tumis kerang pedas
+fd1422	oyster omelette	Telur dadar tiram
+fd1423	tinned dace with black beans	Ikan dace tauco hitam kaleng
+fd1424	minced prawn balls for hotpot	Pasta udang untuk hot pot
+fd1425	mackerel simmered in miso	Makerel masak miso
+fd1426	Japanese fried oysters	Tiram goreng tepung Jepang
+fd1427	ojingeo bokkeum	Ojingeo bokkeum
+fd1428	ganjang gejang	Ganjang gejang
+fd1429	ca kho to	Ca kho to
+fd1430	tod mun pla	Tod mun pla
+fd1431	crab in yellow curry sauce	Kepiting saus kari kuning
+fd1432	otak-otak	Otak-otak
+fd1433	chilli crab	Kepiting saus cabai
+fd1434	cereal prawns	Udang goreng sereal
+fd1435	sambal stingray	Ikan pari bakar sambal
+fd1436	eggs with Chinese chives	Tumis telur kucai
+fd1437	bitter melon with eggs	Tumis pare telur
+fd1438	shrimp with scrambled eggs	Orak-arik telur udang
+fd1439	steamed egg with minced pork	Telur kukus babi cincang
+fd1440	cold tofu with scallions	Tahu dingin daun bawang
+fd1441	cold tofu with century egg	Tahu dingin telur pitan
+fd1442	Hakka stuffed tofu	Tahu isi Hakka
+fd1443	pressed tofu with green peppers	Tumis tahu pres paprika hijau
+fd1444	chawanmushi	Chawanmushi
+fd1445	agedashi tofu	Agedashi tofu
+fd1446	khai jiao	Khai jiao
+fd1447	tempe goreng	Tempe goreng
+fd1448	blistered green peppers	Paprika hijau tumis layu
+fd1449	braised aubergine in soy sauce	Terung masak kecap
+fd1450	grilled aubergine with garlic	Terung bakar bawang putih
+fd1451	napa cabbage with vinegar	Tumis sawi putih cuka
+fd1452	dry pot cauliflower	Kembang kol dry pot
+fd1453	lettuce in oyster sauce	Selada saus tiram
+fd1454	baby cabbage in broth	Sawi putih mini kuah kaldu
+fd1455	sweetcorn with pine nuts	Tumis jagung kacang pinus
+fd1456	Buddha's delight	Lo han chai
+fd1457	lotus root salad	Salad akar teratai
+fd1458	lotus root stuffed with sticky rice	Akar teratai isi ketan
+fd1459	peanuts in black vinegar	Kacang tanah cuka hitam
+fd1460	houttuynia root salad	Salad akar houttuynia
+fd1461	fried lotus root sandwiches	Akar teratai isi daging goreng
+fd1462	kinpira gobo	Kinpira gobo
+fd1463	gado-gado	Gado-gado
+fd1464	rojak	Rojak Singapura
+fd1465	water spinach with shrimp paste	Kangkung terasi
+fd1466	yum woon sen	Yum woon sen
+fd1467	pinakbet	Pinakbet
+fd1468	lamb skewers	Sate domba Tiongkok
+fd1469	Dongbei grilled cold noodles	Mi dingin panggang Tiongkok Timur Laut
+fd1470	spicy crinkle-cut fried potatoes	Kentang goreng gerigi pedas
+fd1471	grilled gluten skewers	Sate gluten bakar
+fd1472	deep-fried skewers	Aneka tusukan goreng
+fd1473	grilled oysters with garlic	Tiram bakar bawang putih
+fd1474	curry fish balls	Bakso ikan kari
+fd1475	beef offal with daikon	Jeroan sapi lobak
+fd1476	turnip cake	Kue lobak
+fd1477	Taiwanese sausage in sticky rice sausage	Sosis Taiwan dalam sosis ketan
+fd1478	Wuhan doupi	Doupi Wuhan
+fd1479	Beijing offal stew with bread	Semur jeroan roti Beijing
+fd1480	kimchi pancake	Panekuk kimchi
+fd1481	haemul pajeon	Haemul pajeon
+fd1482	hotteok	Hotteok
+fd1483	gyeran-ppang	Gyeran-ppang
+fd1484	banh xeo	Banh xeo
+fd1485	Singapore fried carrot cake	Kue lobak goreng Singapura
+fd1486	pempek	Pempek
+fd1487	turon	Turon
+fd1488	balut	Balut
+fd1489	fried dough twists	Kue tambang
+fd1490	crunchy coated peanuts	Kacang atom
+fd1491	spicy konjac strips	Konjak iris pedas
+fd1492	kaki no tane	Kaki no tane
+fd1493	salted egg fish skin	Kulit ikan telur asin
+fd1494	qingtuan	Qingtuan
+fd1495	sachima	Sachima
+fd1496	Cantonese steamed brown sugar cake	Ma lai gao
+fd1497	osmanthus cake	Kue osmanthus
+fd1498	fried ciba with brown sugar	Ciba goreng gula merah
+fd1499	snow skin mochi with cream	Mochi salju isi krim
+fd1500	pork mooncake	Kue bulan isi babi
+fd1501	snow skin mooncake	Kue bulan kulit salju
+fd1502	taro pastry	Pia talas
+fd1503	daifuku	Daifuku
+fd1504	mitarashi dango	Mitarashi dango
+fd1505	warabi mochi	Warabi mochi
+fd1506	melon pan	Melon pan
+fd1507	imagawayaki	Imagawayaki
+fd1508	injeolmi	Injeolmi
+fd1509	yakgwa	Yakgwa
+fd1510	khanom krok	Khanom krok
+fd1511	martabak manis	Martabak manis
+fd1512	klepon	Klepon
+fd1513	kuih lapis	Kue lapis
+fd1514	bibingka	Bibingka
+fd1515	ginger milk curd	Dadih susu jahe
+fd1516	rice balls in sweet fermented rice	Bola ketan kuah tapai
+fd1517	Sichuan ice jelly	Jeli es Sichuan
+fd1518	sweet taro paste	Pasta talas manis
+fd1519	pear stewed with rock sugar	Tim pir gula batu
+fd1520	zenzai	Zenzai
+fd1521	che	Che
+fd1522	bananas in coconut milk	Kolak pisang
+fd1523	cendol	Cendol
+fd1524	bubur cha cha	Bubur cha cha
+fd1525	halo-halo	Halo-halo
+fd1526	ube halaya	Ube halaya
+fd1527	Valencia orange	Jeruk Valencia
+fd1528	Bingtang orange	Jeruk manis Bingtang
+fd1529	Cara Cara orange	Jeruk Cara Cara
+fd1530	Ehime jelly orange	Jeruk jeli Ehime
+fd1531	ponkan	Jeruk ponkan
+fd1532	Harumi mandarin	Jeruk Harumi
+fd1533	Murcott mandarin	Jeruk Murcott
+fd1534	Gonggan mandarin	Jeruk mandarin Gonggan
+fd1535	Nanfeng tangerine	Jeruk mandarin Nanfeng
+fd1536	canned mandarin segments	Jeruk mandarin kaleng
+fd1537	mandarin juice	Sari jeruk mandarin
+fd1538	orange squash	Sirop jeruk
+fd1539	marmalade	Selai jeruk
+fd1540	liquorice tangerine peel	Manisan kulit jeruk mandarin tua
+fd1541	sweet lime (mosambi)	Jeruk mosambi
+fd1542	Buddha's hand	Jeruk tangan Buddha
+fd1543	dried lemon slices	Irisan lemon kering
+fd1544	honey-soaked lemon slices	Irisan lemon rendam madu
+fd1545	lemon and rock sugar syrup	Sirop lemon gula batu
+fd1546	calamansi	Jeruk kalamansi
+fd1547	shikuwasa	Jeruk shikuwasa
+fd1548	dried black lime (loomi)	Jeruk nipis hitam kering
+fd1549	lime cordial	Sirop jeruk nipis
+fd1550	nimbu pani	Nimbu pani
+fd1551	salted kumquat	Kumkuat asin
+fd1552	candied kumquat	Manisan kumkuat
+fd1553	lime pickle	Acar jeruk nipis India
+fd1554	Shatian pomelo	Jeruk bali Shatian
+fd1555	red-fleshed pomelo	Jeruk bali merah
+fd1556	wendan pomelo	Jeruk bali Wendan
+fd1557	Changshan huyou	Jeruk huyou Changshan
+fd1558	kabosu	Jeruk kabosu
+fd1559	candied pomelo peel	Manisan kulit jeruk bali
+fd1560	pineberry	Stroberi putih
+fd1561	Amaou strawberry	Stroberi Amaou
+fd1562	Benihoppe strawberry	Stroberi Benihoppe
+fd1563	golden raspberry	Raspberi kuning
+fd1564	whitecurrant	Whitecurrant
+fd1565	strawberry juice	Jus stroberi
+fd1566	strawberry syrup	Sirop stroberi
+fd1567	raspberry syrup	Sirop raspberi
+fd1568	redcurrant jelly	Jeli redcurrant
+fd1569	strawberry tanghulu	Tanghulu stroberi
+fd1570	chocolate-dipped strawberries	Stroberi salut cokelat
+fd1571	bilberry	Bilberry
+fd1572	aronia berry	Aronia
+fd1573	black raspberry	Raspberi hitam
+fd1574	white mulberry	Murbei putih
+fd1575	black goji berry	Beri goji hitam
+fd1576	blackcurrant jam	Selai blackcurrant
+fd1577	blueberry juice	Jus bluberi
+fd1578	mulberry juice	Jus murbei
+fd1579	elderberry syrup	Sirop elderberry
+fd1580	amla	Buah malaka
+fd1581	cornelian cherry	Ceri kornel
+fd1582	guelder rose berry	Beri viburnum
+fd1583	acerola	Acerola
+fd1584	pitanga	Dewandaru
+fd1585	phalsa berry	Phalsa
+fd1586	oleaster fruit	Buah oleaster
+fd1587	raisin tree fruit	Buah pohon kismis
+fd1588	akebia	Akebia
+fd1589	sea buckthorn juice	Jus seabuckthorn
+fd1590	roxburgh rose juice	Jus buah mawar Roxburgh
+fd1591	yangmei juice	Jus yangmei
+fd1592	omija tea	Teh omija
+fd1593	amla murabba	Manisan buah malaka
+fd1594	Shine Muscat grape	Anggur Shine Muscat
+fd1595	Summer Black grape	Anggur Summer Black
+fd1596	Red Globe grape	Anggur Red Globe
+fd1597	Thompson Seedless grape	Anggur Thompson tanpa biji
+fd1598	black finger grape	Anggur jari hitam
+fd1599	Concord grape	Anggur Concord
+fd1600	mare's teat grape	Anggur puting kuda
+fd1601	grape jelly	Jeli anggur
+fd1602	grape molasses	Molase anggur
+fd1603	frozen mixed berries	Aneka beri beku
+fd1604	mors	Mors
+fd1605	lingonberry jam	Selai lingonberry
+fd1606	cloudberry jam	Selai cloudberry
+fd1607	rosehip jam	Selai buah mawar
+fd1608	rote Grütze	Rote Grütze
+fd1609	kissel	Kissel
+fd1610	varenye	Varenye
+fd1611	açaí bowl	Açaí bowl
+fd1612	Alphonso mango	Mangga Alphonso
+fd1613	Nam Dok Mai mango	Mangga Nam Dok Mai
+fd1614	Tainong mango	Mangga Tainong
+fd1615	Irwin mango	Mangga Irwin
+fd1616	Ataulfo mango	Mangga Ataulfo
+fd1617	golden pineapple	Nanas madu
+fd1618	snack pineapple	Nanas sobek
+fd1619	Musang King durian	Durian Musang King
+fd1620	Monthong durian	Durian Monthong
+fd1621	cempedak	Cempedak
+fd1622	young jackfruit	Nangka muda
+fd1623	jackfruit seeds	Biji nangka
+fd1624	santol	Kecapi
+fd1625	star apple	Sawo duren
+fd1626	ambarella	Kedondong
+fd1627	red dragon fruit	Buah naga merah
+fd1628	yellow dragon fruit	Buah naga kuning
+fd1629	tamarillo	Terung belanda
+fd1630	sweet granadilla	Markisa manis
+fd1631	lulo (naranjilla)	Lulo
+fd1632	pepino melon	Melon pepino
+fd1633	mamey sapote	Sawo mamey
+fd1634	cherimoya	Cherimoya
+fd1635	cupuaçu	Cupuaçu
+fd1636	cajá	Cajá
+fd1637	bael fruit	Buah maja
+fd1638	peach palm fruit (pupunha)	Buah pupunha
+fd1639	green papaya	Pepaya muda
+fd1640	passion fruit juice	Jus markisa
+fd1641	guava juice	Jus jambu biji
+fd1642	lychee juice	Jus leci
+fd1643	soursop juice	Jus sirsak
+fd1644	papaya milk	Susu pepaya
+fd1645	avocado shake	Jus alpukat
+fd1646	canned lychees	Leci kaleng
+fd1647	canned longans	Kelengkeng kaleng
+fd1648	mango purée (aamras)	Aamras
+fd1649	aam panna	Aam panna
+fd1650	mango lassi	Lassi mangga
+fd1651	young coconut	Kelapa muda
+fd1652	fresh coconut flesh	Daging kelapa segar
+fd1653	coconut milk powder	Santan bubuk
+fd1654	nata de coco	Nata de coco
+fd1655	coconut candy	Permen kelapa
+fd1656	kaya jam	Selai srikaya
+fd1657	toddy palm fruit	Siwalan
+fd1658	attap seeds	Kolang-kaling
+fd1659	cocada	Cocada
+fd1660	lady finger banana	Pisang mas
+fd1661	red banana	Pisang merah
+fd1662	apple banana	Pisang apel
+fd1663	pisang awak banana	Pisang awak
+fd1664	plantain chips	Keripik pisang tanduk
+fd1665	banana blossom	Jantung pisang
+fd1666	yellow watermelon	Semangka kuning
+fd1667	Bailan melon	Melon Bailan
+fd1668	horn-shaped crisp melon	Melon tanduk renyah
+fd1669	Yubari melon	Melon Yubari
+fd1670	Charentais melon	Melon Charentais
+fd1671	Piel de Sapo melon	Melon Piel de Sapo
+fd1672	kiwano	Kiwano
+fd1673	melon soda	Soda melon
+fd1674	pickled watermelon	Acar semangka
+fd1675	winter melon tea	Teh beligo
+fd1676	durian paste sweet	Dodol durian
+fd1677	jackfruit chips	Keripik nangka
+fd1678	dried papaya	Pepaya kering
+fd1679	pineapple jam	Selai nanas
+fd1680	mango chutney	Chutney mangga
+fd1681	mango pickle	Acar mangga India
+fd1682	mango leather	Lembaran mangga kering
+fd1683	amchur	Bubuk mangga muda
+fd1684	tamarind paste	Pasta asam jawa
+fd1685	agua fresca	Agua fresca
+fd1686	mango with chilli and salt	Mangga cabai garam
+fd1687	rujak	Bumbu rujak
+fd1688	guaraná soda	Soda guarana
+fd1689	eagle-beak peach	Persik paruh elang
+fd1690	mirabelle plum	Plum mirabelle
+fd1691	greengage	Plum greengage
+fd1692	damson	Plum damson
+fd1693	Italian prune plum	Plum prun Italia
+fd1694	Sanhua plum	Plum Sanhua
+fd1695	crisp green plum	Plum hijau renyah
+fd1696	cherry plum	Plum ceri
+fd1697	can erik (sour green plums)	Can erik
+fd1698	Bing cherry	Ceri Bing
+fd1699	Rainier cherry	Ceri Rainier
+fd1700	Indian jujube (ber)	Bidara India
+fd1701	peach gum	Getah persik
+fd1702	Red Delicious apple	Apel Red Delicious
+fd1703	Golden Delicious apple	Apel Golden Delicious
+fd1704	Cripps Pink apple	Apel Cripps Pink
+fd1705	Honeycrisp apple	Apel Honeycrisp
+fd1706	Ralls Janet apple	Apel Ralls Janet
+fd1707	Bramley apple	Apel Bramley
+fd1708	Cox's Orange Pippin apple	Apel Cox
+fd1709	Antonovka apple	Apel Antonovka
+fd1710	Ya pear	Pir Ya
+fd1711	Huangguan pear	Pir Huangguan
+fd1712	Nanguo pear	Pir Nanguo
+fd1713	nashi pear	Pir nashi
+fd1714	Conference pear	Pir Conference
+fd1715	Bosc pear	Pir Bosc
+fd1716	frozen black pear	Pir hitam beku
+fd1717	frozen persimmon	Kesemek beku
+fd1718	tejocote	Tejocote
+fd1719	apple spritzer (Apfelschorle)	Sari apel bersoda
+fd1720	hot spiced apple cider	Sari apel panas berempah
+fd1721	apple butter	Selai apel karamel
+fd1722	soaked apples	Apel rendam Rusia
+fd1723	canned pears	Pir kaleng
+fd1725	autumn pear syrup	Sirop pir musim gugur
+fd1726	quince paste (membrillo)	Pasta quince
+fd1727	canned hawthorn	Hawthorn kaleng
+fd1728	hawthorn juice	Jus hawthorn
+fd1729	sugar-coated hawthorn balls	Bola hawthorn salut gula
+fd1730	peach jam	Selai persik
+fd1731	cherry jam	Selai ceri
+fd1732	plum butter (powidl)	Selai plum kental
+fd1733	sour cherry juice	Jus ceri asam
+fd1734	apricot nectar	Nektar aprikot
+fd1735	prune juice	Jus prun
+fd1736	green plum syrup (maesil)	Sirop plum hijau Korea
+fd1737	crunchy pickled green plum	Acar plum hijau renyah
+fd1738	maraschino cherries	Ceri maraschino
+fd1739	canned apricots	Aprikot kaleng
+fd1740	kompot	Kompot Rusia
+fd1741	green raisin	Kismis hijau
+fd1742	dried lychee	Leci kering
+fd1743	dried peach	Persik kering
+fd1744	dried kiwi	Kiwi kering
+fd1745	dried Hami melon	Melon Hami kering
+fd1746	candied cherry tomatoes	Manisan tomat ceri
+fd1747	candied winter melon	Tangkwe
+fd1748	grape leather (pestil)	Lembaran anggur kering
+fd1749	churchkhela	Churchkhela
+fd1750	fresh jujube	Angco segar
+fd1751	winter jujube	Angco musim dingin
+fd1752	Deglet Nour dates	Kurma Deglet Nour
+fd1753	Ajwa dates	Kurma ajwa
+fd1754	fresh Barhi dates	Kurma Barhi segar
+fd1755	crispy dried jujube	Angco kering renyah
+fd1756	ejiao jujubes	Angco ejiao
+fd1757	walnut-stuffed jujube	Angco isi kenari
+fd1758	jujube tea	Teh angco
+fd1759	date and walnut candy	Permen angco kenari
+fd1760	dried yangmei	Yangmei kering
+fd1761	jiayingzi preserved plum	Manisan plum jiayingzi
+fd1762	tangerine peel plums	Manisan plum kulit jeruk
+fd1763	sugar-frosted preserved plum	Manisan plum salut gula
+fd1764	Chinese white olive	Buah kana
+fd1765	chamoy	Chamoy
+fd1766	fig jam	Selai ara
+fd1767	mincemeat	Isian mincemeat
+fd1768	pâtes de fruits	Pâte de fruits
+fd1769	pastila	Pastila
+fd1770	qamar al-din drink	Minuman qamar al-din
+fd1771	Dunhuang dried apricot drink	Minuman aprikot kering Dunhuang
+fd1772	dried fruit kompot (uzvar)	Uzvar
+fd1774	orange blossom water	Air bunga jeruk
+fd1779	rosebud tea	Teh kuncup mawar
+fd1782	cherry blossom tea	Teh bunga sakura
+fd1786	butterfly pea tea	Teh bunga telang
+fd1787	osmanthus tea	Teh osmanthus
+fd1792	five-flower tea	Teh lima bunga
+fd1793	Chinese hickory nut	Kenari hickory Tiongkok
+fd1794	black walnut	Kenari hitam
+fd1795	fresh walnut	Kenari segar
+fd1796	green almonds	Almon hijau
+fd1797	sweet apricot kernels	Biji aprikot manis
+fd1798	candlenut	Kemiri
+fd1799	olive kernels	Biji kana
+fd1800	acorn	Biji ek
+fd1801	fox nuts	Biji euryale
+fd1802	roasted makhana	Makhana panggang
+fd1803	water caltrop	Kastanye air bertanduk
+fd1804	carob	Karob
+fd1805	carob molasses	Molase karob
+fd1806	tiger nuts	Kacang harimau
+fd1807	salted pistachios	Pistachio asin
+fd1808	salted almonds	Almon asin
+fd1809	honey butter almonds	Almon mentega madu
+fd1810	sugar-roasted almonds	Almon sangrai gula
+fd1811	candied walnuts	Kenari berlapis gula
+fd1812	marrons glacés	Marrons glacés
+fd1813	milk-flavoured macadamias	Makadamia rasa susu
+fd1814	cashew butter	Selai kacang mete
+fd1815	praline paste	Pasta praline
+fd1816	orgeat	Orgeat
+fd1817	turrón	Turrón
+fd1818	gianduja	Gianduja
+fd1819	fried peanuts	Kacang tanah goreng
+fd1820	five-spice peanuts	Kacang tanah lima rempah
+fd1821	garlic peanuts	Kacang bawang
+fd1822	crunchy peanut butter	Selai kacang bertekstur kasar
+fd1823	peanut crisp candy	Permen kacang renyah
+fd1824	paçoca	Paçoca
+fd1825	mazapán de cacahuate	Mazapán kacang tanah
+fd1826	lupin beans	Kacang lupin
+fd1827	roasted watermelon seeds	Kuaci semangka
+fd1828	five-spice sunflower seeds	Kuaci lima rempah
+fd1829	hemp seeds	Biji hemp
+fd1830	perilla seeds	Biji perilla
+fd1831	basil seeds	Biji selasih
+fd1832	honey locust seeds	Biji honey locust
+fd1833	pumpkin seed oil	Minyak biji labu
+fd1834	sunflower halva	Halva biji bunga matahari
+fd1835	kozinaki	Kozinaki
+fd1836	black sesame balls	Bola wijen hitam
+fd1837	nut bar	Bar kacang
+fd1838	dukkah	Dukkah
+fd1839	walnut milk	Susu kenari
+fd1840	peanut milk	Susu kacang tanah
+fd1841	horchata de chufa	Horchata chufa
+fd1842	short-grain japonica rice	Beras japonica
+fd1843	long-grain indica rice	Beras indica
+fd1844	Arborio rice	Beras Arborio
+fd1845	red rice	Beras merah
+fd1846	black glutinous rice	Ketan hitam
+fd1847	sprouted brown rice	Beras cokelat berkecambah
+fd1848	wild rice	Beras liar
+fd1849	flattened rice (poha)	Beras pipih
+fd1850	sorghum grain	Sorgum
+fd1851	glutinous millet	Jewawut ketan
+fd1852	finger millet	Jewawut jari
+fd1853	pearl millet	Jewawut mutiara
+fd1854	highland barley	Jelai Tibet
+fd1855	steel-cut oats	Oat potong baja
+fd1856	wheat berries	Biji gandum
+fd1857	freekeh	Freekeh
+fd1858	wheat germ	Lembaga gandum
+fd1859	wheat bran	Dedak gandum
+fd1860	cracked corn	Beras jagung
+fd1861	hominy	Jagung hominy
+fd1862	bread flour	Tepung terigu protein tinggi
+fd1863	cake flour	Tepung terigu protein rendah
+fd1864	whole wheat flour	Tepung gandum utuh
+fd1865	self-raising flour	Tepung terigu mengembang sendiri
+fd1866	rye flour	Tepung gandum hitam
+fd1867	buckwheat flour	Tepung gandum kuda
+fd1868	oat flour	Tepung oat
+fd1869	naked oat flour	Tepung oat telanjang
+fd1870	rice flour	Tepung beras
+fd1871	glutinous rice flour	Tepung ketan
+fd1872	masa harina	Masa harina
+fd1873	cornstarch	Tepung maizena
+fd1874	potato starch	Pati kentang
+fd1875	sweet potato starch	Pati ubi jalar
+fd1876	tapioca starch	Tepung tapioka
+fd1877	wheat starch	Tepung tang mien
+fd1878	mung bean starch	Tepung hunkwe
+fd1879	kudzu starch	Pati kudzu
+fd1880	lotus root starch	Pati akar teratai
+fd1881	water chestnut starch	Pati kastanye air
+fd1882	sago pearls	Sagu mutiara
+fd1883	toasted rice powder	Beras sangrai tumbuk
+fd1884	pancake mix	Tepung panekuk instan
+fd1885	tempura flour	Tepung tempura
+fd1886	toasted flour gruel	Bubur tepung sangrai
+fd1887	misugaru	Misugaru
+fd1888	instant cereal drink	Minuman sereal instan
+fd1889	bran flakes	Sereal dedak gandum
+fd1890	wheat biscuit cereal	Biskuit sereal gandum
+fd1891	shredded wheat	Sereal gandum serabut
+fd1892	frosted corn flakes	Corn flakes salut gula
+fd1893	crisped rice cereal	Sereal beras renyah
+fd1894	honey oat rings	Sereal cincin oat madu
+fd1895	chocolate cereal	Sereal cokelat
+fd1896	cinnamon squares cereal	Sereal kotak kayu manis
+fd1897	multigrain bread	Roti multigrain
+fd1898	pumpernickel	Pumpernickel
+fd1899	Borodinsky bread	Roti Borodinsky
+fd1900	Irish soda bread	Roti soda Irlandia
+fd1901	hamburger bun	Roti burger
+fd1902	hot dog bun	Roti hot dog
+fd1903	kaiser roll	Roti kaiser
+fd1904	rye crispbread	Krekers gandum hitam
+fd1905	pão francês	Roti Prancis Brasil
+fd1906	bolillo	Bolillo
+fd1907	concha	Concha
+fd1908	challah	Challah
+fd1909	matzo	Matzo
+fd1910	taralli	Taralli
+fd1911	salt butter roll	Roti garam Jepang
+fd1912	cream cheese garlic bread	Roti bawang putih keju krim Korea
+fd1913	coconut bun	Roti kelapa
+fd1914	panko	Panko
+fd1915	fried dough strands	Sanzi
+fd1916	fried dough cake	Youbing
+fd1917	griddled cornmeal cake	Kue jagung tempel wajan
+fd1918	baiji flatbread bun	Roti baiji
+fd1919	layered flatbread	Roti pipih berlapis Tiongkok
+fd1920	thin spring pancakes	Kulit panekuk musim semi
+fd1921	sticky rice roll with youtiao	Ketan gulung cakwe
+fd1922	paratha	Paratha
+fd1923	aloo paratha	Aloo paratha
+fd1924	makki roti	Makki roti
+fd1925	idli	Idli
+fd1926	uttapam	Uttapam
+fd1927	appam	Appam
+fd1928	dhokla	Dhokla
+fd1929	papadum	Papadum
+fd1930	flour tortilla	Tortilla terigu
+fd1931	tostada	Tostada
+fd1932	taco shell	Kulit taco
+fd1933	arepa	Arepa
+fd1934	pupusa	Pupusa
+fd1935	gordita	Gordita
+fd1936	sopaipilla	Sopaipilla
+fd1937	piadina	Piadina
+fd1938	tarte flambée	Tarte flambée
+fd1939	galette bretonne	Galette Bretagne
+fd1940	blini	Blini
+fd1941	oladyi	Oladyi
+fd1942	lahmacun	Lahmacun
+fd1943	gözleme	Gözleme
+fd1944	bazlama	Bazlama
+fd1945	poğaça	Poğaça
+fd1946	aish baladi	Aish baladi
+fd1947	manakish	Manakish
+fd1948	saj bread	Roti saj
+fd1949	khobz	Khobz
+fd1950	msemen	Msemen
+fd1951	pajeon	Pajeon
+fd1952	bindaetteok	Bindaetteok
+fd1953	martabak	Martabak telur
+fd1954	brown sugar steamed triangles	Mantau segitiga gula merah
+fd1955	dumpling wrappers	Kulit suikiaw
+fd1956	wonton wrappers	Kulit pangsit
+fd1957	spring roll wrappers	Kulit lumpia
+fd1958	rice paper wrappers	Rice paper Vietnam
+fd1959	Maultaschen	Maultaschen
+fd1960	potato dumplings (Knödel)	Knödel kentang
+fd1961	Schupfnudeln	Schupfnudeln
+fd1962	taro cake	Kue talas
+fd1963	kirimochi	Kirimochi
+fd1964	ketupat	Ketupat
+fd1965	lontong	Lontong
+fd1966	rice with vermicelli	Nasi vermicelli
+fd1967	koshari	Koshari
+fd1968	khichdi	Khichdi
+fd1969	dried wheat noodles	Mi terigu kering
+fd1970	hand-rolled noodles	Mi gilas tangan
+fd1971	yi mein	Mi yi
+fd1972	thin salted wheat vermicelli	Misua
+fd1974	cat's ear noodles	Mi kuping kucing
+fd1975	buckwheat pressed noodles	Mi gandum kuda cetak
+fd1976	steamed oat noodle rolls	Mi gulung oat kukus
+fd1977	sweet potato noodles	Soun ubi jalar
+fd1978	mung bean sheet jelly	Lembaran pati kacang hijau
+fd1979	rice pin noodles	Lo shu fun
+fd1980	jjolmyeon	Jjolmyeon
+fd1981	sujebi	Sujebi
+fd1982	wholemeal pasta	Pasta gandum utuh
+fd1983	angel hair pasta	Pasta angel hair
+fd1984	linguine	Linguine
+fd1985	tagliatelle	Tagliatelle
+fd1986	fettuccine	Fettuccine
+fd1987	bucatini	Bucatini
+fd1988	farfalle	Farfalle
+fd1989	conchiglie	Conchiglie
+fd1990	orecchiette	Orecchiette
+fd1991	orzo	Orzo
+fd1992	rigatoni	Rigatoni
+fd1993	cannelloni	Cannelloni
+fd1994	fideos	Fideos
+fd1995	alphabet pasta	Pasta huruf
+fd1996	pearl couscous	Couscous mutiara
+fd1997	grits	Grits
+fd1998	pearl barley porridge	Bubur jelai mutiara
+fd1999	upma	Upma
+fd2000	atole	Atole
+fd2001	demerara sugar	Gula demerara
+fd2002	panela	Panela
+fd2003	jaggery	Jaggery
+fd2004	vanilla sugar	Gula vanili
+fd2005	corn syrup	Sirop jagung
+fd2006	high-fructose corn syrup	Sirop jagung tinggi fruktosa
+fd2007	rice syrup	Sirop beras
+fd2008	sugar beet syrup	Sirop bit gula
+fd2009	erythritol	Eritritol
+fd2010	xylitol	Xilitol
+fd2011	stevia sweetener	Pemanis stevia
+fd2012	sugar sprinkles	Meses warna-warni
+fd2013	cookie dough	Adonan kukis
+fd2014	pizza dough	Adonan pizza
+fd2015	custard powder	Bubuk custard
+fd2016	cream of tartar	Krim tartar
+fd2017	almond extract	Ekstrak almon
+fd2018	fresh yeast	Ragi segar
+fd2019	gram flour	Tepung kacang arab
+fd2020	urad beans	Kacang urad
+fd2021	soybean oil	Minyak kedelai
+fd2022	almond flour	Tepung almon
+fd2023	corn oil	Minyak jagung
+fd2024	rice bran oil	Minyak bekatul
+fd2025	safflower oil	Minyak safflower
+fd2026	camellia oil	Minyak biji teh
+fd2027	linseed oil	Minyak biji rami
+fd2028	perilla oil	Minyak perilla
+fd2029	tahini sauce	Saus tahini
+fd2030	furikake	Furikake
+fd2031	coconut cream	Santan kental
+fd2032	coconut chutney	Chutney kelapa
+fd2033	Chinkiang vinegar	Cuka Zhenjiang
+fd2034	Japanese black vinegar	Cuka hitam Jepang
+fd2035	sushi vinegar	Cuka sushi
+fd2036	white wine vinegar	Cuka wine putih
+fd2037	sherry vinegar	Cuka sherry
+fd2038	malt vinegar	Cuka malt
+fd2039	chopped salted chillies	Cabai cincang asin
+fd2040	pickled jalapeños	Acar jalapeño
+fd2041	sweet pickle relish	Relish mentimun manis
+fd2042	piccalilli	Piccalilli
+fd2043	tamari	Tamari
+fd2044	seasoned soy sauce for steamed fish	Kecap asin untuk ikan kukus
+fd2045	kecap manis	Kecap manis
+fd2046	thick soy paste	Kecap kental Taiwan
+fd2047	Korean soup soy sauce	Kecap asin sup Korea
+fd2048	mentsuyu	Mentsuyu
+fd2049	red miso	Miso merah
+fd2050	white miso	Miso putih
+fd2051	ssamjang	Ssamjang
+fd2052	cheonggukjang	Cheonggukjang
+fd2053	chu hou paste	Saus chu hou
+fd2054	red fermented bean curd	Tahu fermentasi merah
+fd2055	Thai fermented soybean paste	Tauco Thailand
+fd2056	rice koji	Koji beras
+fd2057	shio koji	Shio koji
+fd2058	red yeast rice	Angkak
+fd2059	sake lees	Ampas sake
+fd2060	okonomiyaki sauce	Saus okonomiyaki
+fd2061	tonkatsu sauce	Saus tonkatsu
+fd2062	yakiniku sauce	Saus yakiniku
+fd2063	seitan	Seitan
+fd2064	Japanese soy dressing	Saus salad kecap Jepang
+fd2065	passata	Passata
+fd2066	canned chopped tomatoes	Tomat cincang kaleng
+fd2067	pizza sauce	Saus pizza
+fd2068	pico de gallo	Pico de gallo
+fd2069	salsa verde	Salsa verde
+fd2070	sofrito	Sofrito
+fd2071	Turkish pepper paste	Pasta paprika Turki
+fd2072	cocktail sauce	Saus koktail
+fd2073	brown sauce	Saus cokelat Inggris
+fd2074	chimichurri	Chimichurri
+fd2075	green chutney	Chutney hijau
+fd2076	ginger scallion sauce	Saus jahe daun bawang
+fd2077	Italian seasoning	Bumbu herba Italia
+fd2078	Frankfurt green sauce	Saus hijau Frankfurt
+fd2079	rémoulade	Saus rémoulade
+fd2080	chive flower paste	Pasta bunga kucai
+fd2081	dried fenugreek leaves	Daun kelabat kering
+fd2082	Italian dressing	Saus salad Italia
+fd2083	ranch dressing	Saus ranch
+fd2084	blue cheese dressing	Saus salad keju biru
+fd2085	alfredo sauce	Saus Alfredo
+fd2086	béarnaise sauce	Saus béarnaise
+fd2087	demi-glace	Demi-glace
+fd2088	gravy granules	Bubuk gravy instan
+fd2089	onion gravy	Saus gravy bawang bombai
+fd2090	dashi	Dashi
+fd2091	dried anchovy broth	Kaldu teri kering
+fd2092	fish stock	Kaldu ikan
+fd2093	abalone sauce	Saus abalon
+fd2094	kala namak	Garam hitam India
+fd2095	vegetarian oyster sauce	Saus tiram vegetarian
+fd2096	mushroom seasoning powder	Kaldu jamur bubuk
+fd2097	ajwain	Ajwain
+fd2098	tsaoko	Tsaoko
+fd2099	braising spice bag	Kantong bumbu semur Tiongkok
+fd2100	Aleppo pepper flakes	Cabai serpih Aleppo
+fd2101	ancho chilli	Cabai ancho
+fd2102	guajillo chilli	Cabai guajillo
+fd2103	Buffalo sauce	Saus buffalo
+fd2104	piri-piri sauce	Saus piri-piri
+fd2105	garlic chilli sauce	Saus cabai bawang putih
+fd2106	nam prik pao	Nam prik pao
+fd2107	enchilada sauce	Saus enchilada
+fd2108	adjika	Adjika
+fd2109	Sichuan pepper oil	Minyak lada Sichuan
+fd2110	mountain pepper (litsea)	Krangean
+fd2111	black pepper sauce	Saus lada hitam
+fd2112	lemon pepper	Lada lemon
+fd2113	wholegrain mustard	Mustar biji utuh
+fd2114	honey mustard	Mustar madu
+fd2115	Bavarian sweet mustard	Mustar manis Bavaria
+fd2116	karashi mustard	Karashi
+fd2117	mustard powder	Mustar bubuk
+fd2118	yellow curry paste	Bumbu kari kuning
+fd2119	panang curry paste	Bumbu kari panang
+fd2120	chaat masala	Chaat masala
+fd2121	sambar powder	Bubuk sambar
+fd2122	tandoori masala	Bumbu tandoori
+fd2123	panch phoron	Panch phoron
+fd2124	taco seasoning	Bumbu taco
+fd2125	Cajun seasoning	Bumbu Cajun
+fd2126	barbecue skewer spice	Bumbu tabur sate Tiongkok
+fd2127	annatto	Kesumba
+fd2128	garlic salt	Garam bawang putih
+fd2129	toum	Toum
+fd2130	tamarind chutney	Chutney asam jawa
+fd2131	tkemali sauce	Saus tkemali
+fd2132	Japanese mayonnaise	Mayones Jepang
+fd2133	sirloin steak	Steik sirloin
+fd2134	T-bone steak	Steik T-bone
+fd2135	tomahawk steak	Steik tomahawk
+fd2136	rump steak	Steik rump
+fd2137	flank steak	Steik flank
+fd2138	skirt steak	Steik skirt
+fd2139	picanha	Picanha
+fd2140	beef chuck	Sampil sapi
+fd2141	beef short ribs	Iga sapi pendek
+fd2142	oxtail	Buntut sapi
+fd2143	beef cheek	Pipi sapi
+fd2144	minced beef	Daging sapi giling
+fd2145	wagyu	Daging wagyu
+fd2146	buffalo meat	Daging kerbau
+fd2147	yak meat	Daging yak
+fd2148	horse meat	Daging kuda
+fd2149	donkey meat	Daging keledai
+fd2150	kangaroo meat	Daging kanguru
+fd2151	mutton	Daging domba tua
+fd2152	goat meat	Daging kambing
+fd2153	lamb shoulder	Bahu domba
+fd2154	lamb spine	Tulang punggung domba
+fd2155	thin-sliced lamb rolls	Irisan tipis daging domba
+fd2156	pork spare ribs	Iga babi
+fd2157	pork shoulder	Bahu babi
+fd2158	pork hock	Sengkel babi
+fd2159	fresh pork leg	Paha babi segar
+fd2160	pork tenderloin	Has dalam babi
+fd2161	pork jowl	Daging rahang babi
+fd2162	minced pork	Daging babi giling
+fd2163	black pig pork	Daging babi hitam
+fd2164	pork back fat	Lemak punggung babi
+fd2165	cooked ham	Ham matang
+fd2166	jamón serrano	Jamón serrano
+fd2167	presunto	Presunto
+fd2168	Xuanwei ham	Ham Xuanwei
+fd2169	gammon	Ham gammon
+fd2170	honey-glazed ham	Ham madu
+fd2171	turkey ham	Ham kalkun
+fd2172	back bacon	Bacon punggung
+fd2173	turkey bacon	Bacon kalkun
+fd2174	lardons	Bacon potong dadu
+fd2175	pancetta	Pancetta
+fd2176	guanciale	Guanciale
+fd2177	salo	Salo
+fd2178	coppa	Coppa
+fd2179	bresaola	Bresaola
+fd2180	pastirma	Pastirma
+fd2181	carne seca	Carne seca
+fd2182	dendeng	Dendeng manis
+fd2183	beef floss	Abon sapi
+fd2184	bratwurst	Bratwurst
+fd2185	Weisswurst	Weisswurst
+fd2186	Mettwurst	Mettwurst
+fd2187	bologna sausage	Sosis bologna
+fd2188	salsiccia	Salsiccia
+fd2189	pepperoni	Pepperoni
+fd2190	saucisson sec	Saucisson sec
+fd2191	merguez	Merguez
+fd2192	andouillette	Andouillette
+fd2193	boudin blanc	Boudin blanc
+fd2194	salchichón	Salchichón
+fd2195	Mexican chorizo	Chorizo Meksiko
+fd2196	chorizo criollo	Chorizo criollo
+fd2197	linguiça	Linguiça
+fd2198	doktorskaya sausage	Sosis doktorskaya
+fd2199	servelat	Sosis servelat
+fd2200	kabanos	Kabanos
+fd2201	kielbasa	Kielbasa
+fd2202	sucuk	Sucuk
+fd2203	makanek	Makanek
+fd2204	British banger	Sosis Inggris
+fd2205	breakfast sausage	Sosis sarapan
+fd2206	andouille	Andouille
+fd2207	Harbin red sausage	Sosis merah Harbin
+fd2208	Chinese ham sausage	Sosis ham Tiongkok
+fd2209	starch sausage	Sosis pati
+fd2210	cocktail sausages	Sosis koktail
+fd2211	Taiwanese sausage	Sosis Taiwan
+fd2212	Sichuan mala sausage	Sosis mala Sichuan
+fd2213	Cantonese liver sausage	Sosis hati Kanton
+fd2214	sai ua	Sai ua
+fd2215	naem	Naem
+fd2216	sai krok Isan	Sai krok Isan
+fd2217	mu yo	Mu yo
+fd2218	chicken sausage	Sosis ayam
+fd2219	kazy horse sausage	Kazy
+fd2220	chicken drumstick	Paha bawah ayam
+fd2221	chicken drumettes	Pangkal sayap ayam
+fd2222	minced chicken	Daging ayam giling
+fd2223	free-range chicken	Ayam kampung
+fd2224	yellow-feathered chicken	Ayam kuning
+fd2225	silkie chicken	Ayam sutra
+fd2226	stewing hen	Ayam betina tua
+fd2227	poussin	Ayam muda
+fd2228	guinea fowl	Ayam mutiara
+fd2229	squab	Daging merpati muda
+fd2230	quail	Daging puyuh
+fd2231	duck leg	Paha bebek
+fd2232	turkey leg	Paha kalkun
+fd2233	duck egg	Telur bebek
+fd2234	goose egg	Telur angsa
+fd2235	pigeon egg	Telur merpati
+fd2236	free-range egg	Telur ayam kampung
+fd2237	Korean roasted eggs	Telur panggang Korea
+fd2238	pickled eggs	Acar telur
+fd2239	carton liquid egg	Telur cair kemasan
+fd2240	Nanjing pressed duck	Bebek asin pres Nanjing
+fd2241	soy-cured duck	Bebek awetan kecap
+fd2242	air-cured duck	Bebek asin kering angin
+fd2243	ready-to-eat chicken breast	Dada ayam siap santap
+fd2244	canned chicken	Ayam kaleng
+fd2245	pig's heart	Jantung babi
+fd2246	pork stomach	Lambung babi
+fd2247	pig's brain	Otak babi
+fd2248	pork tongue	Lidah babi
+fd2249	pork skin	Kulit babi
+fd2250	pig's tail	Ekor babi
+fd2251	pig's head meat	Daging kepala babi
+fd2252	pork leg bone	Tulang kaki babi
+fd2253	pork tendons	Urat babi
+fd2254	caul fat	Lemak jala babi
+fd2255	beef liver	Hati sapi
+fd2256	calf's liver	Hati anak sapi
+fd2257	beef heart	Jantung sapi
+fd2258	honeycomb tripe	Babat sarang lebah
+fd2259	beef aorta	Aorta sapi
+fd2260	beef small intestine	Iso sapi
+fd2261	cow foot	Kikil sapi
+fd2262	sweetbreads	Kelenjar timus anak sapi
+fd2263	lamb's liver	Hati domba
+fd2264	lamb kidneys	Ginjal domba
+fd2265	lamb tripe	Babat domba
+fd2266	lamb brains	Otak domba
+fd2267	lamb trotters	Kaki domba
+fd2268	lamb blood curd	Tahu darah domba
+fd2269	duck blood curd	Tahu darah bebek
+fd2270	duck gizzards	Ampela bebek
+fd2271	duck intestines	Usus bebek
+fd2272	duck tongues	Lidah bebek
+fd2273	duck feet	Ceker bebek
+fd2274	duck head	Kepala bebek
+fd2275	duck liver	Hati bebek
+fd2276	chicken neck	Leher ayam
+fd2277	chicken intestines	Usus ayam
+fd2278	chicken tail	Brutu ayam
+fd2279	chicken giblets	Jeroan ayam
+fd2280	goose fat	Lemak angsa
+fd2281	beef suet	Lemak ginjal sapi
+fd2282	lard scraps	Ampas minyak babi
+fd2283	corned beef	Daging sapi asin
+fd2284	tinned corned beef	Kornet sapi
+fd2285	tushonka	Tushonka
+fd2286	tinned braised pork	Babi kecap kaleng
+fd2287	rillettes	Rillettes
+fd2288	pâté de campagne	Pâté de campagne
+fd2289	head cheese	Jeli kepala babi
+fd2290	liverwurst	Sosis hati Jerman
+fd2291	Leberkäse	Leberkäse
+fd2292	haggis	Haggis
+fd2293	pork pie	Pai babi Inggris
+fd2294	kavurma	Kavurma
+fd2295	khlea	Khlea
+fd2296	kokoreç	Kokoreç
+fd2297	lamb intestines	Usus domba
+fd2298	buzhenina	Buzhenina
+fd2299	kholodets	Kholodets
+fd2301	pig's blood rice cake	Kue beras darah babi
+fd2302	Zhenjiang jellied pork	Babi jeli Zhenjiang
+fd2303	beef balls	Bakso sapi
+fd2304	chicken meatballs	Bakso ayam
+fd2305	burger patty	Daging burger
+fd2306	chashu	Chashu
+fd2307	cold cuts	Aneka daging dingin iris
+fd2308	basashi	Basashi
+fd2309	cow skin crackers	Kerupuk rambak sapi
+fd2310	cow skin	Kulit sapi
+fd2311	pastrami	Pastrami
+fd2312	Texas smoked brisket	Brisket asap Texas
+fd2313	smoked chicken	Ayam asap
+fd2314	smoked turkey	Kalkun asap
+fd2315	smoked ham	Ham asap
+fd2316	Black Forest ham	Ham Black Forest
+fd2317	speck	Speck
+fd2318	Kassler	Kassler
+fd2319	smoked ham hock	Sengkel babi asap
+fd2320	smoked ribs	Iga asap
+fd2321	cured pork ribs	Iga babi asin kering
+fd2322	smoked eggs	Telur asap
+fd2323	semi-skimmed milk	Susu rendah lemak
+fd2324	raw milk	Susu mentah
+fd2325	lactose-free milk	Susu bebas laktosa
+fd2326	buffalo milk	Susu kerbau
+fd2327	sheep's milk	Susu domba
+fd2328	yak milk	Susu yak
+fd2329	baked milk	Susu panggang Rusia
+fd2330	skimmed milk powder	Susu skim bubuk
+fd2331	pressed milk tablets	Tablet susu
+fd2332	double cream	Krim kental tinggi lemak
+fd2333	single cream	Krim cair ringan
+fd2334	crème fraîche	Crème fraîche
+fd2335	crema mexicana	Crema Meksiko
+fd2336	smetana	Smetana
+fd2337	aerosol whipped cream	Krim kocok semprot
+fd2338	salted butter	Mentega asin
+fd2339	cultured butter	Mentega kultur
+fd2340	garlic butter	Mentega bawang putih
+fd2341	malai	Malai
+fd2342	khoya	Khoya
+fd2343	buffalo mozzarella	Mozzarella kerbau
+fd2344	provolone	Keju provolone
+fd2345	fontina	Keju fontina
+fd2346	Asiago	Keju Asiago
+fd2347	Comté	Keju Comté
+fd2348	Reblochon	Keju Reblochon
+fd2349	raclette cheese	Keju raclette
+fd2350	Mimolette	Keju Mimolette
+fd2351	fromage blanc	Fromage blanc
+fd2352	petit-suisse	Petit-suisse
+fd2353	garlic and herb cheese	Keju bawang putih dan herba
+fd2354	Stilton	Keju Stilton
+fd2355	Red Leicester	Keju Red Leicester
+fd2356	Wensleydale	Keju Wensleydale
+fd2357	Monterey Jack	Keju Monterey Jack
+fd2358	pepper jack	Keju pepper jack
+fd2359	cheese curds	Dadih keju
+fd2360	cheese spread	Keju oles
+fd2361	Limburger	Keju Limburger
+fd2362	Butterkäse	Keju Butterkäse
+fd2363	Edam	Keju Edam
+fd2364	Maasdam	Keju Maasdam
+fd2365	brunost	Brunost
+fd2366	queso fresco	Queso fresco
+fd2367	cotija	Keju cotija
+fd2368	Oaxaca cheese	Keju Oaxaca
+fd2369	panela cheese	Keju panela
+fd2370	Minas cheese	Keju Minas
+fd2371	queijo coalho	Queijo coalho
+fd2372	requeijão	Requeijão
+fd2373	beyaz peynir	Beyaz peynir
+fd2374	kaşar	Keju kaşar
+fd2375	tulum cheese	Keju tulum
+fd2376	lor	Keju lor
+fd2377	Akkawi	Keju Akkawi
+fd2378	Nabulsi	Keju Nabulsi
+fd2379	Domiati	Keju Domiati
+fd2380	Rumi cheese	Keju Rumi
+fd2381	tvorog	Tvorog
+fd2382	Adyghe cheese	Keju Adyghe
+fd2383	sulguni	Keju sulguni
+fd2384	bryndza	Keju bryndza
+fd2385	rushan	Rushan
+fd2386	rubing	Rubing
+fd2387	chhena	Chhena
+fd2388	set yoghurt	Yoghurt set
+fd2389	vanilla yoghurt	Yoghurt vanili
+fd2390	honey yoghurt	Yoghurt madu
+fd2391	yoghurt with granola	Yoghurt granola
+fd2392	mishti doi	Mishti doi
+fd2393	ryazhenka	Ryazhenka
+fd2394	laban	Laban
+fd2395	chaas	Chaas masala
+fd2396	Beijing milk curd	Dadih susu Beijing
+fd2397	fried milk custard	Susu goreng
+fd2398	glazed curd bar	Batang dadih salut cokelat
+fd2399	shrikhand	Shrikhand
+fd2400	rabri	Rabri
+fd2401	peda	Peda
+fd2402	pea milk	Susu ercis
+fd2403	hazelnut milk	Susu hazelnut
+fd2404	black soya milk	Susu kedelai hitam
+fd2405	plant-based whipping cream	Krim kocok nabati
+fd2406	vegan cheese	Keju vegan
+fd2407	soya yoghurt	Yoghurt kedelai
+fd2408	coconut yoghurt	Yoghurt kelapa
+fd2409	onsen egg	Telur onsen
+fd2410	tiger-skin eggs	Telur kulit harimau
+fd2411	egg dumplings	Suikiaw kulit telur
+fd2412	egg tofu	Tahu telur Jepang
+fd2413	gyeran-jjim	Gyeran-jjim
+fd2414	ramen egg	Telur ramen
+fd2415	devilled eggs	Telur isi mayones
+fd2416	egg salad	Salad telur
+fd2417	frittata	Frittata
+fd2418	menemen	Menemen
+fd2419	huevos rancheros	Huevos rancheros
+fd2420	egg bhurji	Telur bhurji
+fd2421	son-in-law eggs	Telur menantu Thailand
+fd2422	telur balado	Telur balado
+fd2423	egg foo young	Fuyunghai
+fd2424	plant-based burger patty	Daging burger nabati
+fd2425	vegetarian sausage	Sosis vegetarian
+fd2426	vegetarian ham	Ham vegetarian
+fd2427	mock duck	Bebek vegetarian
+fd2428	plant-based nuggets	Nugget nabati
+fd2429	vegetarian floss	Abon vegetarian
+fd2430	textured soya protein	Protein kedelai bertekstur
+fd2431	fried gluten puffs	Gluten goreng kembung
+fd2432	pulled jackfruit	Nangka suwir
+fd2433	aburaage	Aburaage
+fd2434	smoked tofu	Tahu asap
+fd2435	oncom	Oncom
+fd2436	lemon rice	Nasi lemon
+fd2437	curd rice	Nasi yoghurt
+fd2438	poha	Poha
+fd2439	mujaddara	Mujaddara
+fd2440	maqluba	Maqluba
+fd2441	kabsa	Nasi kabsa
+fd2442	mandi	Nasi mandi
+fd2443	mansaf	Mansaf
+fd2444	tahdig	Tahdig
+fd2445	sabzi polo	Sabzi polo
+fd2446	chickpea pilaf	Nasi pilaf kacang arab
+fd2447	thieboudienne	Thieboudienne
+fd2448	beshbarmak	Beshbarmak
+fd2449	macarona bechamel	Makaroni béchamel Mesir
+fd2450	navy-style macaroni	Makaroni daging cincang Rusia
+fd2451	chebureki	Chebureki
+fd2452	belyashi	Belyashi
+fd2453	cherry varenyky	Varenyky ceri
+fd2454	kibbeh	Kibbeh
+fd2455	spinach fatayer	Fatayer bayam
+fd2456	pastilla	Pastilla
+fd2457	kachori	Kachori
+fd2458	bhatura	Bhatura
+fd2459	garlic naan	Naan bawang putih
+fd2460	masala dosa	Masala dosa
+fd2461	besan chilla	Besan chilla
+fd2462	kati roll	Kati roll
+fd2463	sfiha	Sfiha
+fd2464	dürüm	Dürüm
+fd2465	balık ekmek	Balık ekmek
+fd2466	Ossetian pie	Pai Ossetia
+fd2467	cheese blintzes	Blintz keju
+fd2468	banitsa	Banitsa
+fd2469	lángos	Lángos
+fd2470	zapiekanka	Zapiekanka
+fd2471	bublik	Bublik
+fd2472	injera	Injera
+fd2473	Ugandan rolex	Rolex Uganda
+fd2474	bunny chow	Bunny chow
+fd2475	haleem	Haleem
+fd2476	pumpkin millet porridge	Bubur jewawut labu
+fd2477	ugali	Ugali
+fd2478	fufu	Fufu
+fd2479	pounded yam	Yam tumbuk Afrika
+fd2480	garri	Garri
+fd2481	attiéké	Attiéké
+fd2482	rasam	Rasam
+fd2483	thukpa	Thukpa
+fd2484	molokhia	Sup molokhia
+fd2485	tarhana soup	Sup tarhana
+fd2486	ezogelin soup	Sup ezogelin
+fd2487	ash reshteh	Ash reshteh
+fd2488	khash	Khash
+fd2489	kharcho	Kharcho
+fd2490	shurpa	Shurpa
+fd2491	solyanka	Solyanka
+fd2492	ukha	Ukha
+fd2493	rassolnik	Rassolnik
+fd2494	okroshka	Okroshka
+fd2495	cold beetroot soup	Sup bit dingin
+fd2496	sorrel soup	Sup sorrel
+fd2497	sauerkraut soup	Sup sauerkraut
+fd2498	żurek	Żurek
+fd2499	meatball soup	Sup bola daging
+fd2500	tarator	Tarator
+fd2501	milk noodle soup	Sup mi susu
+fd2502	egusi soup	Sup egusi
+fd2503	pepper soup	Sup lada Afrika Barat
+fd2504	palm nut soup	Sup buah sawit
+fd2505	ful medames	Ful medames
+fd2506	fatteh	Fatteh
+fd2507	couscous with lamb and vegetables	Couscous domba dan sayuran
+fd2508	kefta tagine	Tagine kefta
+fd2509	ghormeh sabzi	Ghormeh sabzi
+fd2510	fesenjan	Fesenjan
+fd2511	abgoosht	Abgoosht
+fd2512	kuru fasulye	Kuru fasulye
+fd2513	chakhokhbili	Chakhokhbili
+fd2514	lobio	Lobio
+fd2515	beef stroganoff	Beef stroganoff
+fd2516	pot-roasted beef with potatoes	Semur sapi kentang dalam pot
+fd2517	bigos	Bigos
+fd2518	chicken paprikash	Ayam paprikash
+fd2519	stuffed cabbage rolls	Kubis gulung isi daging
+fd2520	doro wat	Doro wat
+fd2521	shiro wat	Shiro wat
+fd2522	misir wat	Misir wat
+fd2523	chicken yassa	Ayam yassa
+fd2524	efo riro	Efo riro
+fd2525	red red	Red red
+fd2526	chakalaka	Chakalaka
+fd2527	rogan josh	Rogan josh
+fd2528	vindaloo	Vindaloo
+fd2529	dal makhani	Dal makhani
+fd2530	rajma	Rajma
+fd2531	sambar	Sambar
+fd2532	kadhi	Kadhi
+fd2533	keema	Keema
+fd2534	nihari	Nihari
+fd2535	egg curry	Kari telur
+fd2536	prawn curry	Kari udang
+fd2537	matar paneer	Matar paneer
+fd2538	paneer butter masala	Paneer butter masala
+fd2539	chicken karahi	Ayam karahi
+fd2540	seekh kebab	Seekh kebab
+fd2541	chicken tikka	Ayam tikka
+fd2542	chilli chicken	Ayam cabai ala India
+fd2543	shish tawook	Shish tawook
+fd2544	joojeh kabab	Joojeh kabab
+fd2545	kabab koobideh	Kabab koobideh
+fd2546	Adana kebab	Adana kebab
+fd2547	İskender kebab	İskender kebab
+fd2548	köfte	Köfte
+fd2549	karnıyarık	Karnıyarık
+fd2550	moussaka	Moussaka
+fd2551	musakhan	Musakhan
+fd2552	kotlety	Kotlety
+fd2553	ćevapi	Ćevapi
+fd2554	suya	Suya
+fd2555	piri-piri chicken	Ayam piri-piri
+fd2556	nyama choma	Nyama choma
+fd2557	boerewors	Boerewors
+fd2558	midye dolma	Midye dolma
+fd2559	vobla	Vobla
+fd2560	smoked sprats in oil	Sprat asap dalam minyak
+fd2561	dressed herring salad	Shuba
+fd2562	stuffed eggs	Telur isi Rusia
+fd2563	baingan bharta	Baingan bharta
+fd2564	bhindi masala	Bhindi masala
+fd2565	jeera aloo	Jeera aloo
+fd2566	gobi manchurian	Gobi manchurian
+fd2567	fattoush	Fattoush
+fd2568	batata harra	Batata harra
+fd2569	green beans in olive oil	Buncis masak minyak zaitun
+fd2570	imam bayıldı	İmam bayıldı
+fd2571	shepherd's salad	Salad gembala Turki
+fd2572	çiğ köfte	Çiğ köfte
+fd2573	zaalouk	Zaalouk
+fd2574	vinegret	Vinegret
+fd2575	mimosa salad	Salad mimosa
+fd2576	crab stick salad	Salad stik kepiting
+fd2577	Korean-style carrot salad	Salad wortel ala Korea
+fd2578	Shopska salad	Salad Shopska
+fd2579	eggplant caviar	Kaviar terung
+fd2580	squash caviar	Kaviar zukini
+fd2581	sukuma wiki	Sukuma wiki
+fd2582	pakora	Pakora
+fd2583	aloo tikki	Aloo tikki
+fd2584	vada pav	Vada pav
+fd2585	pav bhaji	Pav bhaji
+fd2586	chole bhature	Chole bhature
+fd2587	medu vada	Medu vada
+fd2588	dahi vada	Dahi vada
+fd2589	papdi chaat	Papdi chaat
+fd2590	paneer tikka	Paneer tikka
+fd2591	kottu roti	Kottu roti
+fd2592	hawawshi	Hawawshi
+fd2593	kumpir	Kumpir
+fd2594	baursak	Baursak
+fd2595	syrniki	Syrniki
+fd2596	akara	Akara
+fd2597	moin moin	Moin moin
+fd2598	fried sweet plantain	Pisang tanduk goreng
+fd2599	puff-puff	Puff-puff
+fd2600	mandazi	Mandazi
+fd2601	sev	Sev
+fd2602	murukku	Murukku
+fd2603	chivda	Chivda
+fd2604	paan	Paan
+fd2605	sushki	Sushki
+fd2606	rye croutons	Roti gandum hitam kering bawang putih
+fd2607	chin chin	Chin chin
+fd2608	maamoul	Maamoul
+fd2609	ghraybeh	Ghraybeh
+fd2610	basbousa	Basbousa
+fd2611	qatayef	Qatayef
+fd2612	chebakia	Chebakia
+fd2613	jalebi	Jalebi
+fd2614	lokma	Lokma
+fd2615	chak-chak	Chak-chak
+fd2616	angel wings	Kue sayap malaikat
+fd2617	bird's milk cake	Kue susu burung
+fd2618	kartoshka cake	Kue kartoshka
+fd2619	pryanik	Pryanik
+fd2620	vatrushka	Vatrushka
+fd2621	tvorog zapekanka	Zapekanka tvorog
+fd2622	sharlotka	Sharlotka
+fd2623	oreshki	Oreshki
+fd2624	kulich	Kulich
+fd2625	pączki	Pączki
+fd2626	poppy seed roll	Roti gulung biji popi
+fd2627	babka	Babka
+fd2628	chimney cake	Kue cerobong
+fd2629	milk tart	Tart susu Afrika Selatan
+fd2630	kulfi	Kulfi
+fd2631	ras malai	Ras malai
+fd2632	gajar ka halwa	Halwa wortel
+fd2633	sooji halwa	Halwa semolina
+fd2634	muhallebi	Muhallebi
+fd2635	sütlaç	Sütlaç
+fd2636	ashure	Ashure
+fd2637	dondurma	Dondurma
+fd2638	umm ali	Umm ali
+fd2639	paskha	Paskha
+fd2640	barfi	Barfi
+fd2641	kaju katli	Kaju katli
+fd2642	besan laddu	Besan laddu
+fd2643	soan papdi	Soan papdi
+fd2644	pişmaniye	Pişmaniye
+fd2646	zefir	Zefir
+fd2647	krówki	Krówki
+fd2648	sirene	Keju sirene
+fd2649	kashkaval	Keju kashkaval
+fd2650	chechil	Keju chechil
+fd2652	falooda	Falooda
+fd2653	turmeric milk	Susu kunyit
+fd2654	sahlab	Sahlab
+fd2655	noon chai	Noon chai
+fd2656	Turkish tea	Teh Turki
+fd2657	Arabic coffee	Kopi Arab
+fd2658	South Indian filter coffee	Kopi saring India Selatan
+fd2661	lemon mint juice	Jus lemon mint
+fd2662	West African ginger drink	Minuman jahe Afrika Barat
+fd2663	sbiten	Sbiten
+fd2664	fireweed tea	Teh fireweed
+fd2665	birch sap	Air nira birch
+fd2666	tarragon soda	Soda tarragon
+fd2667	boza	Boza
+fd2668	slivovitz	Slivovitz
+fd2669	şalgam	Şalgam
+fd2670	pink pickled turnips	Acar turnip merah muda
+fd2671	pickled tomatoes	Acar tomat
+fd2673	muhammara	Muhammara
+fd2674	zhug	Zhug
+fd2675	baobab fruit	Buah baobab
+fd2676	berbere	Berbere
+fd2677	chana dal	Chana dal
+fd2678	pigeon peas	Kacang gude
+fd2679	egusi seeds	Biji egusi
+fd2681	teff	Teff
+fd2682	vermicelli noodles	Mi vermicelli
+fd2683	drumstick pods	Buah kelor
+fd2684	bottle gourd	Labu air
+fd2685	jute leaves	Daun yute
+fd2686	grass carp	Ikan mas rumput
+fd2687	crucian carp	Ikan mas krusia
+fd2688	bighead carp	Ikan mas kepala besar
+fd2689	mandarin fish	Ikan mandarin
+fd2690	Wuchang bream	Ikan bream Wuchang
+fd2691	snakehead fish	Ikan gabus
+fd2692	ricefield eel	Belut sawah
+fd2693	pomfret	Ikan bawal
+fd2694	grouper	Ikan kerapu
+fd2695	turbot	Ikan turbot
+fd2696	halibut	Ikan halibut
+fd2697	plaice	Ikan plaice
+fd2698	tongue sole	Ikan lidah pasir
+fd2699	Spanish mackerel	Ikan tenggiri
+fd2700	horse mackerel	Ikan selar
+fd2701	yellowtail	Ikan buri
+fd2702	skipjack tuna	Ikan cakalang
+fd2703	red snapper	Ikan kakap merah
+fd2704	grey mullet	Ikan belanak
+fd2705	swordfish	Ikan todak
+fd2706	monkfish	Ikan monkfish
+fd2707	haddock	Ikan haddock
+fd2708	Alaska pollock	Ikan pollock Alaska
+fd2709	hake	Ikan hake
+fd2710	black cod	Ikan kod hitam
+fd2711	capelin (shishamo)	Shishamo
+fd2712	milkfish	Ikan bandeng
+fd2713	pangasius	Ikan patin
+fd2714	barramundi	Ikan barramundi
+fd2715	rohu	Ikan rohu
+fd2716	hilsa	Ikan hilsa
+fd2717	sturgeon	Ikan sturgeon
+fd2718	zander	Ikan zander
+fd2719	freshwater perch	Ikan perch
+fd2720	smelt	Ikan smelt
+fd2721	icefish	Ikan es Tiongkok
+fd2722	gilt-head bream	Ikan dorade
+fd2723	bluefish	Ikan bluefish
+fd2724	Atlantic bonito	Ikan bonito Atlantik
+fd2725	stingray	Ikan pari sengat
+fd2726	smoked eel	Belut asap
+fd2727	smoked mackerel	Makerel asap
+fd2728	smoked trout	Ikan trout asap
+fd2729	smoked sprats	Ikan sprat asap
+fd2730	gravlax	Gravlax
+fd2731	sardines in tomato sauce	Sarden saus tomat
+fd2732	tinned mackerel	Makerel kaleng
+fd2733	tinned salmon	Salmon kaleng
+fd2735	tinned cod liver	Hati ikan kod kaleng
+fd2737	salted cod roe (tarako)	Tarako
+fd2738	bottarga	Bottarga
+fd2739	matjes herring	Herring matjes
+fd2740	salted herring	Herring asin
+fd2742	stockfish	Ikan kod kering
+fd2743	dried pollock (hwangtae)	Ikan pollock kering
+fd2744	dried anchovies	Ikan teri kering
+fd2745	conger eel	Belut laut
+fd2746	mud carp	Ikan mas lumpur
+fd2747	sprat	Ikan sprat
+fd2748	anchovies in vinegar (boquerones)	Boquerones
+fd2749	pla ra	Pla ra
+fd2750	anchovy paste	Pasta anchovy
+fd2751	chikuwa	Chikuwa
+fd2752	kamaboko	Kamaboko
+fd2753	fish sausage	Sosis ikan
+fd2754	Fuzhou stuffed fish balls	Bakso ikan isi Fuzhou
+fd2755	crispy fried fish skin	Kulit ikan goreng
+fd2756	fish crackers (kerupuk ikan)	Kerupuk ikan
+fd2757	tiger prawn	Udang windu
+fd2758	sweet shrimp (amaebi)	Amaebi
+fd2759	northern prawn	Udang utara
+fd2760	small river shrimp	Udang sungai kecil
+fd2761	giant river prawn	Udang galah
+fd2762	brown shrimp	Udang cokelat
+fd2763	langoustine	Langoustine
+fd2764	swimming crab	Rajungan
+fd2765	mud crab	Kepiting bakau
+fd2766	brown crab	Kepiting cokelat Eropa
+fd2767	snow crab	Kepiting salju
+fd2768	soft-shell crab	Kepiting soka
+fd2769	blood cockles	Kerang darah
+fd2770	freshwater clams	Kerang air tawar
+fd2771	pen shell scallop	Kerang kipas
+fd2772	surf clam	Kerang surf
+fd2773	whelk	Keong whelk
+fd2774	babylon snail	Keong macan
+fd2775	baby octopus	Gurita kecil
+fd2776	baby squid	Cumi kecil
+fd2777	tiny dried shrimp	Rebon kering
+fd2778	dried cuttlefish	Sotong kering
+fd2779	salted fermented shrimp (saeujeot)	Saeujeot
+fd2780	prawn balls	Bakso udang
+fd2781	cuttlefish balls	Bakso sotong
+fd2783	sweet and sour fish	Ikan asam manis
+fd2784	West Lake fish in vinegar sauce	Ikan saus cuka Danau Barat
+fd2785	fish fillets in tomato broth	Ikan fillet kuah tomat
+fd2787	steamed hairy crab	Kepiting bulu kukus
+fd2788	drunken crab	Kepiting mabuk
+fd2789	stir-fried squid	Tumis cumi
+fd2790	steamed egg with clams	Telur kukus kerang
+fd2791	yusheng raw fish salad	Yusheng
+fd2792	salt-grilled fish (shioyaki)	Shioyaki
+fd2793	teriyaki yellowtail	Ikan buri teriyaki
+fd2794	fish simmered in sweet soy (nitsuke)	Nitsuke
+fd2795	breaded fried horse mackerel (aji fry)	Ikan selar goreng tepung
+fd2797	spicy stir-fried octopus (nakji bokkeum)	Nakji bokkeum
+fd2798	spicy braised ribbonfish (galchi jorim)	Galchi jorim
+fd2799	grilled mackerel	Makerel bakar
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	Myeolchi bokkeum
+fd2801	stir-fried fish cake (eomuk bokkeum)	Eomuk bokkeum
+fd2803	pulpo a la gallega	Pulpo a la gallega
+fd2804	fried small fish (pescaíto frito)	Ikan kecil goreng Spanyol
+fd2805	fish escabeche	Escabeche ikan
+fd2806	aguachile	Aguachile
+fd2807	Mexican shrimp cocktail	Koktail udang Meksiko
+fd2808	grilled sardines	Sarden bakar
+fd2809	moules marinières	Moules marinières
+fd2810	moules-frites	Moules-frites
+fd2811	sole meunière	Sole meunière
+fd2812	brandade	Brandade
+fd2813	fritto misto di mare	Fritto misto di mare
+fd2814	masala fish fry	Ikan goreng masala
+fd2815	fish tikka	Ikan tikka
+fd2816	masgouf	Masgouf
+fd2817	ikan bakar	Ikan bakar bumbu kecap
+fd2818	pepes ikan	Pepes ikan
+fd2819	pecel lele	Pecel lele
+fd2820	sambal prawns	Sambal goreng udang
+fd2821	Thai steamed fish with lime	Ikan kukus jeruk nipis Thailand
+fd2823	yum talay	Yum talay
+fd2824	bacalhau à Brás	Bacalhau à Brás
+fd2825	bacalhau com natas	Bacalhau com natas
+fd2827	fish in aspic (zalivnaya ryba)	Zalivnoye ikan
+fd2828	fish cutlets (kotlety)	Kotlety ikan
+fd2829	herring in cream sauce	Herring saus krim
+fd2831	fried mussels (midye tava)	Midye tava
+fd2832	fried anchovies (hamsi tava)	Hamsi tava
+fd2833	grilled octopus	Gurita bakar
+fd2834	salt-baked fish	Ikan panggang garam
+fd2835	shrimp casserole (karides güveç)	Karides güveç
+fd2836	fish pie	Pai ikan
+fd2837	potato fishcakes	Perkedel ikan kentang
+fd2838	prawn cocktail	Koktail udang
+fd2839	crab cakes	Perkedel kepiting Maryland
+fd2840	tuna salad	Salad tuna
+fd2841	seafood boil	Seafood boil
+fd2842	spicy fish stew (maeuntang)	Maeuntang
+fd2843	dried pollock soup (bugeoguk)	Bugeoguk
+fd2844	fish cake soup (eomuk tang)	Eomuk tang
+fd2845	miso soup with clams	Sup miso kerang
+fd2846	moqueca	Moqueca
+fd2847	caldeirada	Caldeirada
+fd2848	fish tagine with chermoula	Tagine ikan chermoula
+fd2849	seafood hotpot	Hot pot makanan laut
+fd2850	Bengali mustard fish curry	Kari ikan mustar Benggala
+fd2851	asam pedas fish	Asam pedas ikan
+fd2852	maki rolls	Maki sushi
+fd2853	chirashi sushi	Chirashi sushi
+fd2854	California roll	California roll
+fd2855	tempura rice bowl (tendon)	Tendon
+fd2856	tuna mayonnaise rice ball	Onigiri tuna mayones
+fd2857	raw fish bibimbap (hoedeopbap)	Hoedeopbap
+fd2858	poke bowl	Poke bowl
+fd2859	prawn fried rice	Nasi goreng udang
+fd2860	fried rice with salted fish and chicken	Nasi goreng ikan asin ayam
+fd2861	black rice with squid ink (arroz negro)	Nasi tinta cumi
+fd2862	seafood risotto	Risotto makanan laut
+fd2863	arroz de marisco	Arroz de marisco
+fd2864	sayadieh	Sayadieh
+fd2865	prawn biryani	Nasi biryani udang
+fd2866	jambalaya	Jambalaya
+fd2867	prawn wonton noodles	Mi pangsit udang
+fd2868	fish ball noodles	Mi bakso ikan
+fd2869	clam glass noodles	Soun kerang
+fd2871	clam knife-cut noodles (bajirak kalguksu)	Bajirak kalguksu
+fd2872	spaghetti with clams (vongole)	Spageti vongole
+fd2873	seafood spaghetti	Spageti makanan laut
+fd2874	tuna pasta bake	Pasta tuna panggang
+fd2875	fideuà	Fideuà
+fd2876	Spanish mackerel dumplings	Suikiaw ikan tenggiri
+fd2877	crab roe soup dumplings	Xiaolongbao telur kepiting
+fd2878	tuna sandwich	Sandwich tuna
+fd2879	bagel with smoked salmon	Bagel salmon asap
+fd2880	lobster roll	Roti isi lobster
+fd2881	herring sandwich (Fischbrötchen)	Fischbrötchen
+fd2882	fish tacos	Taco ikan
+fd2883	tuna empanada	Empanada tuna
+fd2884	rasstegai	Rasstegai
+fd2885	blini with caviar	Blini kaviar
+fd2886	prawn toast	Roti udang goreng
+fd2888	griddled squid skewers	Sate cumi hot plate
+fd2889	acarajé	Acarajé
+fd2890	fish burger	Burger ikan
+fd2891	garlic scapes	Tunas bunga bawang putih
+fd2892	blanched garlic shoots	Daun bawang putih kuning
+fd2893	Chinese chive flowers	Bunga kucai
+fd2894	rakkyo bulbs	Bawang rakkyo
+fd2895	wild Chinese garlic	Bawang liar Tiongkok
+fd2896	Mongolian chives	Kucai Mongolia
+fd2897	single-clove garlic	Bawang putih tunggal
+fd2898	black garlic	Bawang putih hitam
+fd2899	sweet onion	Bawang bombai manis
+fd2900	ramps	Bawang liar Amerika
+fd2901	calçots	Calçot
+fd2902	Shanghai bok choy	Pakcoy Shanghai
+fd2903	baby pak choi greens	Pakcoy muda
+fd2904	tatsoi	Tatsoi
+fd2905	purple choy sum	Caisim ungu
+fd2906	broccoli rabe	Brokoli rabe
+fd2907	baby mustard buds	Tunas sawi anak
+fd2908	fresh mustard stem	Batang sawi segar
+fd2909	root mustard	Sawi umbi
+fd2910	heading mustard	Sawi pahit bulat
+fd2911	pointed cabbage	Kubis lancip
+fd2912	savoy cabbage	Kubis savoy
+fd2913	spring greens	Kubis musim semi
+fd2914	collard greens	Daun collard
+fd2915	cavolo nero	Kale hitam Toskana
+fd2916	purple sprouting broccoli	Brokoli ungu
+fd2917	loose-curd cauliflower	Kembang kol renggang
+fd2918	mizuna	Mizuna
+fd2919	komatsuna	Komatsuna
+fd2920	radish greens	Daun lobak
+fd2921	green radish	Lobak hijau
+fd2922	watermelon radish	Lobak semangka
+fd2923	chonggak radish	Lobak chonggak
+fd2924	swede	Rutabaga
+fd2925	radish sprouts	Kecambah lobak
+fd2926	broccoli sprouts	Kecambah brokoli
+fd2927	wild rocket	Arugula liar
+fd2928	frozen broccoli	Brokoli beku
+fd2929	eddoes	Talas kecil
+fd2930	betel-nut taro	Talas Lipu
+fd2931	ube	Uwi ungu
+fd2932	honey sweet potato	Ubi madu
+fd2933	white-fleshed sweet potato	Ubi putih
+fd2934	waxy potato	Kentang lilin
+fd2935	purple potato	Kentang ungu
+fd2936	chuño	Chuño
+fd2937	instant mashed potato	Kentang tumbuk instan
+fd2938	frozen chips	Kentang goreng beku
+fd2939	baby carrots	Wortel mini
+fd2940	purple carrot	Wortel ungu
+fd2941	arrowroot	Umbi garut
+fd2942	kudzu root	Akar kudzu
+fd2943	yacon	Yakon
+fd2944	arracacha	Arracacha
+fd2945	oca	Oca
+fd2946	salsify	Salsify
+fd2947	parsley root	Akar peterseli
+fd2948	lotus rootlets	Tunas akar teratai
+fd2949	Chinese artichoke	Artichoke Tiongkok
+fd2950	bellflower root	Akar doraji
+fd2951	yam bulbils	Umbi gantung ubi gunung
+fd2952	dried Chinese yam slices	Irisan ubi gunung kering
+fd2953	dried shredded daikon	Lobak serut kering
+fd2954	winter bamboo shoots	Rebung musim dingin
+fd2955	spring bamboo shoots	Rebung musim semi
+fd2956	dried bamboo shoots	Rebung kering
+fd2957	tinned bamboo shoots	Rebung kaleng
+fd2958	menma	Menma
+fd2959	beefsteak tomato	Tomat beefsteak
+fd2960	plum tomato	Tomat plum
+fd2961	heirloom tomato	Tomat heirloom
+fd2962	tinned tomatoes	Tomat kaleng
+fd2963	tomatillo	Tomatillo
+fd2964	yellow bell pepper	Paprika kuning
+fd2965	roasted peppers in a jar	Paprika panggang dalam botol
+fd2966	piquillo peppers	Paprika piquillo
+fd2967	long Chinese aubergine	Terung ungu panjang
+fd2968	round aubergine	Terung bulat
+fd2969	Thai eggplant	Terung gelatik
+fd2970	pea eggplant	Takokak
+fd2971	jiló	Jiló
+fd2972	dried aubergine shells	Kulit terung kering
+fd2973	ridge gourd	Gambas
+fd2974	snake gourd	Pare ular
+fd2975	ivy gourd	Papasan
+fd2976	pointed gourd	Labu parwal
+fd2977	tinda	Labu tinda
+fd2978	white bitter melon	Pare putih
+fd2979	kanpyo	Kanpyo
+fd2980	pattypan squash	Labu pattypan
+fd2981	spaghetti squash	Labu spageti
+fd2982	red kuri squash	Labu red kuri
+fd2983	tinned pumpkin purée	Puree labu kaleng
+fd2984	English cucumber	Mentimun Inggris
+fd2985	northern Chinese field cucumber	Mentimun ladang Tiongkok Utara
+fd2986	old cucumber	Mentimun tua
+fd2987	snake melon	Melon ular
+fd2988	maxixe	Maxixe
+fd2989	waxy corn	Jagung pulut
+fd2990	vacuum-packed corn cob	Jagung tongkol kemasan vakum
+fd2991	frozen sweetcorn	Jagung manis beku
+fd2992	tinned hominy	Jagung hominy kaleng
+fd2993	choclo	Choclo
+fd2994	frozen peas	Ercis beku
+fd2995	sugar snap peas	Kacang sugar snap
+fd2996	haricots verts	Buncis Prancis
+fd2997	wax beans	Buncis kuning
+fd2998	romano beans	Buncis romano
+fd2999	northeast Chinese fat beans	Buncis gemuk Tiongkok Timur Laut
+fd3000	runner beans	Buncis bunga merah
+fd3001	tinned green beans	Buncis kaleng
+fd3002	dried long beans	Kacang panjang kering
+fd3003	hyacinth beans	Kacang komak
+fd3004	winged beans	Kecipir
+fd3005	romaine lettuce	Selada romaine
+fd3006	butterhead lettuce	Selada mentega
+fd3007	little gem lettuce	Selada little gem
+fd3008	lamb's lettuce	Selada domba
+fd3009	radicchio	Radicchio
+fd3010	Belgian endive	Endive Belgia
+fd3011	escarole	Escarole
+fd3012	celtuce leaves	Daun selada batang
+fd3013	dried celtuce stems	Selada batang kering
+fd3014	ice plant	Sayur es
+fd3015	baby spinach	Bayam muda
+fd3016	frozen spinach	Bayam beku
+fd3017	beet greens	Daun bit
+fd3018	red amaranth	Bayam merah
+fd3019	Okinawan spinach	Daun dewa Okinawa
+fd3020	katuk	Daun katuk
+fd3021	cassava leaves	Daun singkong
+fd3022	papaya leaves	Daun pepaya
+fd3023	taro leaves	Daun talas
+fd3024	pumpkin vine tips	Pucuk labu
+fd3025	moringa leaves	Daun kelor
+fd3026	fresh fenugreek leaves	Daun kelabat segar
+fd3027	gongura	Daun gongura
+fd3028	water snowflake stems	Batang teratai mini
+fd3029	water shield	Junsai
+fd3030	cardoon	Cardoon
+fd3031	Chinese celery	Seledri Tiongkok
+fd3032	water dropwort	Seledri air
+fd3033	seleng wormwood stems	Batang mugwort seleng
+fd3034	Nanking chrysanthemum leaves	Daun krisan Nanjing
+fd3035	bur clover greens	Daun semanggi bur
+fd3036	jambu	Daun jotang
+fd3037	white asparagus	Asparagus putih
+fd3038	samphire	Samphire
+fd3039	agretti	Agretti
+fd3040	cattail shoots	Pucuk lembang
+fd3041	fennel bulb	Umbi adas
+fd3042	artichoke hearts in oil	Artichoke dalam minyak
+fd3043	caperberries	Buah kaper
+fd3044	black bean sprouts	Taoge kacang hitam
+fd3045	alfalfa sprouts	Kecambah alfalfa
+fd3046	peanut sprouts	Kecambah kacang tanah
+fd3047	microgreens	Microgreen
+fd3048	Kalamata olives	Zaitun Kalamata
+fd3049	stuffed olives	Zaitun isi
+fd3050	dried vegetable flakes	Sayuran kering
+fd3051	portobello mushroom	Jamur portobello
+fd3052	chestnut mushroom	Jamur kancing cokelat
+fd3053	phoenix oyster mushroom	Jamur tiram phoenix
+fd3054	golden oyster mushroom	Jamur tiram kuning
+fd3055	white beech mushroom	Jamur shimeji putih
+fd3056	seafood mushroom	Jamur seafood
+fd3057	almond mushroom	Jamur almon
+fd3058	honey mushroom	Jamur madu
+fd3059	saffron milk cap	Jamur susu safron
+fd3060	bluing bolete	Jamur bolete biru
+fd3061	ganba fungus	Jamur ganba
+fd3062	desert truffle	Truffle gurun
+fd3063	cordyceps flowers	Bunga cordyceps
+fd3064	golden ear fungus	Jamur telinga emas
+fd3065	nostoc	Nostoc
+fd3066	fat choy	Fat choy
+fd3067	tinned mushrooms	Jamur kaleng
+fd3068	crispy shiitake chips	Keripik jamur shiitake
+fd3069	lima beans	Kacang kratok
+fd3070	cannellini beans	Kacang cannellini
+fd3071	navy beans	Kacang navy
+fd3072	pinto beans	Kacang pinto
+fd3073	carioca beans	Kacang carioca
+fd3074	borlotti beans	Kacang borlotti
+fd3075	gigantes beans	Kacang gigantes
+fd3076	black-eyed peas	Kacang tolo
+fd3077	green lentils	Lentil hijau
+fd3078	Puy lentils	Lentil Puy
+fd3079	dried peas	Ercis kering
+fd3080	split peas	Ercis belah
+fd3081	dried fava beans	Kacang babi kering
+fd3082	mushy peas	Bubur ercis Inggris
+fd3083	refried beans	Frijoles refritos
+fd3084	baked beans in tomato sauce	Kacang panggang saus tomat
+fd3085	tinned chickpeas	Kacang arab kaleng
+fd3086	tinned kidney beans	Kacang merah kaleng
+fd3087	tinned mixed beans	Aneka kacang kaleng
+fd3088	dried mixed beans	Campuran kacang kering
+fd3090	Indian aster greens	Daun aster India
+fd3091	lamb's quarters	Bayam liar
+fd3092	sow thistle	Tempuyung
+fd3093	cudweed	Daun gnaphalium
+fd3094	elm seeds	Biji pohon elm
+fd3096	mallow leaves	Daun mallow
+fd3097	aralia shoots	Pucuk aralia
+fd3098	fuki stalks	Tangkai fuki
+fd3099	ostrich fern fiddleheads	Pucuk pakis burung unta
+fd3100	vegetable fern	Pakis sayur
+fd3101	cha-om	Cha-om
+fd3102	gotu kola	Pegagan
+fd3103	flat-leaf parsley	Peterseli daun datar
+fd3104	curly parsley	Peterseli keriting
+fd3105	dried oregano	Oregano kering
+fd3106	dried mint	Mint kering
+fd3107	huacatay	Huacatay
+fd3108	holy basil	Ruku-ruku
+fd3109	lemon basil	Kemangi
+fd3110	rice paddy herb	Daun ngo om
+fd3111	mitsuba	Mitsuba
+fd3112	red shiso	Shiso merah
+fd3113	wild betel leaf	Daun kaduk
+fd3114	betel leaf	Daun sirih
+fd3115	coriander root	Akar ketumbar
+fd3116	salam leaves	Daun salam
+fd3117	epazote	Epazote
+fd3118	hoja santa	Hoja santa
+fd3119	long green pepper	Cabai hijau besar
+fd3120	twisted green chilli	Cabai hijau keriting
+fd3121	Hangzhou pepper	Cabai Hangzhou
+fd3122	thin long chilli	Cabai merah keriting
+fd3123	shishito peppers	Cabai shishito
+fd3124	erjingtiao chilli	Cabai erjingtiao
+fd3125	jalapeño	Cabai jalapeño
+fd3126	poblano	Cabai poblano
+fd3127	Scotch bonnet	Cabai Scotch bonnet
+fd3128	ají amarillo	Ají amarillo
+fd3129	pepperoncini	Pepperoncini
+fd3130	young ginger	Jahe muda
+fd3131	myoga	Myoga
+fd3132	fingerroot	Temu kunci
+fd3133	fresh turmeric	Kunyit segar
+fd3134	suan cai	Asinan sawi putih Tiongkok Timur Laut
+fd3135	pickled mustard greens	Sawi asin
+fd3136	preserved root mustard	Asinan sawi umbi
+fd3137	Tianjin preserved cabbage	Tongcai
+fd3138	Yibin yacai	Yacai Yibin
+fd3139	preserved olive vegetable	Sawi asin zaitun
+fd3140	soy-pickled cucumber	Acar mentimun kecap
+fd3141	assorted soy pickles	Aneka acar kecap
+fd3142	Sichuan pickled ginger	Acar jahe Sichuan
+fd3143	pickled rakkyo	Acar rakkyo
+fd3144	beni shoga	Beni shoga
+fd3145	fukujinzuke	Fukujinzuke
+fd3146	nukazuke	Nukazuke
+fd3147	asazuke	Asazuke
+fd3148	narazuke	Narazuke
+fd3149	cucumber kimchi	Kimchi mentimun
+fd3150	green onion kimchi	Kimchi daun bawang
+fd3151	white kimchi	Kimchi putih
+fd3152	dongchimi	Dongchimi
+fd3153	pickled perilla leaves	Kimchi daun perilla
+fd3154	giardiniera	Giardiniera
+fd3155	bread and butter pickles	Acar mentimun manis iris
+fd3156	lightly salted cucumbers	Mentimun asin ringan
+fd3157	pickled beetroot	Acar bit
+fd3158	pickled red cabbage	Acar kubis ungu
+fd3159	pickled turnips	Acar turnip
+fd3160	pickled aubergine	Acar terung
+fd3161	makdous	Makdous
+fd3162	brined vine leaves	Daun anggur asin
+fd3163	curtido	Curtido
+fd3164	acar	Acar
+fd3165	kelp knots	Kelp simpul
+fd3166	wakame stems	Batang wakame
+fd3167	mekabu	Mekabu
+fd3168	mozuku	Mozuku
+fd3169	aonori	Aonori
+fd3170	dried green laver	Ganggang hijau kering
+fd3171	arame	Arame
+fd3172	tengusa	Tengusa
+fd3173	eucheuma	Rumput laut eucheuma
+fd3174	dulse	Dulse
+fd3175	shio kombu	Shio kombu
+fd3176	nori tsukudani	Nori tsukudani
+fd3177	laverbread	Laverbread
+fd3178	risotto alla milanese	Risotto alla milanese
+fd3179	mushroom risotto	Risotto jamur
+fd3180	Mexican red rice	Nasi merah Meksiko
+fd3181	arroz con pollo	Arroz con pollo
+fd3182	gallo pinto	Gallo pinto
+fd3183	cacio e pepe	Cacio e pepe
+fd3184	penne all'arrabbiata	Penne all'arrabbiata
+fd3185	amatriciana	Pasta amatriciana
+fd3186	fettuccine Alfredo	Fettuccine Alfredo
+fd3187	spaghetti and meatballs	Spageti bola daging
+fd3188	pasta alla Norma	Pasta alla Norma
+fd3189	Käsespätzle	Käsespätzle
+fd3190	tinned spaghetti	Spageti kaleng
+fd3191	spaghetti alla puttanesca	Spageti puttanesca
+fd3192	spinach and ricotta ravioli	Ravioli bayam ricotta
+fd3193	coxinha	Coxinha
+fd3194	pastel	Pastel Brasil
+fd3195	BLT sandwich	Sandwich BLT
+fd3196	egg mayonnaise sandwich	Sandwich telur mayones
+fd3197	chicken sandwich	Sandwich ayam
+fd3198	turkey sandwich	Sandwich kalkun
+fd3199	peanut butter and jelly sandwich	Sandwich selai kacang dan jeli
+fd3200	Reuben sandwich	Sandwich Reuben
+fd3201	Philly cheesesteak	Philly cheesesteak
+fd3202	submarine sandwich	Sandwich submarine
+fd3203	panini	Panini
+fd3204	Cuban sandwich	Sandwich Kuba
+fd3205	croque-monsieur	Croque-monsieur
+fd3206	bacon sandwich	Sandwich bacon
+fd3207	breakfast muffin sandwich	Sandwich muffin sarapan
+fd3208	chicken wrap	Wrap ayam
+fd3209	cheese on toast	Roti bakar keju
+fd3210	beans on toast	Roti bakar kacang saus tomat
+fd3211	bruschetta	Bruschetta
+fd3212	pan con tomate	Pan con tomate
+fd3213	smørrebrød	Smørrebrød
+fd3214	bifana	Bifana
+fd3215	choripán	Choripán
+fd3216	torta	Torta Meksiko
+fd3217	fajitas	Fajita
+fd3218	enchiladas	Enchilada
+fd3219	Brazilian tapioca crepe	Krep tapioka Brasil
+fd3220	Cornish pasty	Pasty Cornwall
+fd3221	steak and kidney pie	Pai steik dan ginjal
+fd3222	chicken pot pie	Pai ayam
+fd3223	sausage roll	Pastri gulung sosis
+fd3224	Yorkshire pudding	Puding Yorkshire
+fd3225	buttermilk biscuits	Biskuit buttermilk Amerika
+fd3226	tuna melt	Tuna melt
+fd3227	pastrami on rye	Sandwich pastrami roti gandum hitam
+fd3228	French dip sandwich	Sandwich French dip
+fd3229	sloppy joe	Sloppy joe
+fd3230	po' boy	Po' boy
+fd3231	croque-madame	Croque-madame
+fd3232	chip butty	Sandwich kentang goreng
+fd3233	Welsh rarebit	Roti bakar keju Wales
+fd3234	taquitos	Taquito
+fd3235	breakfast burrito	Burrito sarapan
+fd3236	cachapa	Cachapa
+fd3237	vol-au-vent	Vol-au-vent
+fd3238	oatcakes	Oatcake Skotlandia
+fd3239	leek and potato soup	Sup bawang prei kentang
+fd3240	creamy salmon soup	Sup krim salmon
+fd3241	broccoli cheese soup	Sup brokoli keju
+fd3242	carrot soup	Sup wortel
+fd3243	caldo verde	Caldo verde
+fd3244	salmorejo	Salmorejo
+fd3245	tortilla soup	Sup tortilla
+fd3246	pozole	Pozole
+fd3247	black bean soup	Sup kacang hitam
+fd3248	Scotch broth	Sup domba jelai Skotlandia
+fd3249	cream of asparagus soup	Sup krim asparagus
+fd3250	cauliflower soup	Sup kembang kol
+fd3251	pasta e fagioli	Pasta e fagioli
+fd3252	tortellini in brodo	Tortellini in brodo
+fd3253	ajiaco	Ajiaco
+fd3254	beef and ale stew	Semur sapi bir ale
+fd3255	pot roast	Daging sapi panggang panci
+fd3256	gumbo	Gumbo
+fd3257	blanquette de veau	Blanquette de veau
+fd3258	pot-au-feu	Pot-au-feu
+fd3259	osso buco	Osso buco
+fd3260	chicken cacciatore	Ayam cacciatore
+fd3261	sauerbraten	Sauerbraten
+fd3262	beef rouladen	Rouladen sapi
+fd3263	fårikål	Fårikål
+fd3264	cocido madrileño	Cocido madrileño
+fd3265	fabada	Fabada
+fd3266	birria	Birria
+fd3267	ají de gallina	Ají de gallina
+fd3268	Lancashire hotpot	Kaserol domba Lancashire
+fd3269	sausage casserole	Kaserol sosis
+fd3270	chicken and dumplings	Semur ayam bola adonan
+fd3271	choucroute garnie	Choucroute garnie
+fd3272	Tafelspitz	Tafelspitz
+fd3273	locro	Locro
+fd3274	full English breakfast	Sarapan lengkap Inggris
+fd3275	shepherd's pie	Shepherd's pie
+fd3276	cottage pie	Pai cottage
+fd3277	bangers and mash	Sosis dan kentang tumbuk
+fd3278	toad in the hole	Sosis panggang adonan
+fd3279	beef Wellington	Beef Wellington
+fd3280	bacon and cabbage	Bacon dan kubis Irlandia
+fd3281	steak frites	Steik dan kentang goreng
+fd3282	cotoletta alla milanese	Cotoletta alla milanese
+fd3283	chicken parmigiana	Ayam parmigiana
+fd3284	Frikadellen	Frikadellen
+fd3285	Zürcher Geschnetzeltes	Zürcher Geschnetzeltes
+fd3286	Swedish meatballs	Bola daging Swedia
+fd3287	flæskesteg	Flæskesteg
+fd3288	buffalo wings	Sayap ayam buffalo
+fd3289	stuffing	Isian roti berbumbu
+fd3290	carnitas	Carnitas
+fd3291	al pastor	Al pastor
+fd3292	carne asada	Carne asada
+fd3293	asado	Asado
+fd3294	lomo saltado	Lomo saltado
+fd3295	pollo a la brasa	Pollo a la brasa
+fd3296	corned beef hash	Kornet tumis kentang
+fd3297	coronation chicken	Ayam coronation
+fd3298	saltimbocca	Saltimbocca
+fd3299	Jägerschnitzel	Jägerschnitzel
+fd3300	chicken-fried steak	Steik goreng tepung Amerika
+fd3301	biscuits and gravy	Biskuit Amerika saus gravy
+fd3302	chicken and waffles	Ayam goreng dan wafel
+fd3303	pigs in blankets	Sosis balut bacon
+fd3304	ropa vieja	Ropa vieja
+fd3305	cordon bleu	Cordon bleu
+fd3306	rollmops	Rollmops
+fd3307	bacon and eggs	Bacon dan telur
+fd3308	ham and cheese omelette	Telur dadar ham keju
+fd3309	chilaquiles	Chilaquiles
+fd3310	Cobb salad	Salad Cobb
+fd3311	Waldorf salad	Salad Waldorf
+fd3312	chicken salad	Salad ayam
+fd3313	grated carrot salad	Salad wortel parut
+fd3314	German cucumber salad	Salad mentimun Jerman
+fd3315	colcannon	Colcannon
+fd3316	braised red cabbage	Semur kubis ungu
+fd3317	creamed spinach	Bayam saus krim
+fd3318	crispy fried onions	Bawang bombai goreng renyah
+fd3319	gratin dauphinois	Gratin dauphinois
+fd3320	rösti	Rösti
+fd3321	Bratkartoffeln	Bratkartoffeln
+fd3322	patatas bravas	Patatas bravas
+fd3323	aubergine parmigiana	Terung parmigiana
+fd3324	caponata	Caponata
+fd3325	tostones	Tostones
+fd3326	farofa	Farofa
+fd3327	papa a la huancaína	Papa a la huancaína
+fd3328	three-bean salad	Salad tiga kacang
+fd3329	celeriac remoulade	Rémoulade akar seledri
+fd3330	panzanella	Panzanella
+fd3331	bubble and squeak	Tumis kentang kubis Inggris
+fd3332	creamed corn	Jagung krim
+fd3333	green bean casserole	Kaserol buncis
+fd3334	sweet potato casserole	Kaserol ubi jalar
+fd3335	stuffed mushrooms	Jamur isi
+fd3336	chiles rellenos	Chiles rellenos
+fd3337	elote	Elote
+fd3338	mozzarella sticks	Stik mozzarella
+fd3339	raclette	Raclette
+fd3340	esquites	Esquites
+fd3341	tequeños	Tequeños
+fd3342	salchipapas	Salchipapas
+fd3343	poutine	Poutine
+fd3344	chilli cheese fries	Kentang goreng chili keju
+fd3345	sweet potato fries	Ubi jalar goreng stik
+fd3346	potato tots	Tater tots
+fd3347	popcorn chicken	Ayam popcorn
+fd3348	veggie burger	Burger vegetarian
+fd3349	Hawaiian pizza	Pizza Hawaii
+fd3350	quattro formaggi pizza	Pizza quattro formaggi
+fd3351	mushroom pizza	Pizza jamur
+fd3352	deep-dish pizza	Pizza deep-dish Chicago
+fd3353	chilli dog	Hot dog chili
+fd3354	salt and vinegar crisps	Keripik kentang rasa garam dan cuka
+fd3355	cheese and onion crisps	Keripik kentang rasa keju bawang
+fd3356	sour cream and onion crisps	Keripik kentang rasa krim asam bawang
+fd3357	pretzel sticks	Pretzel stik
+fd3358	peanut puffs	Ciki kacang
+fd3359	buttered popcorn	Berondong jagung mentega
+fd3360	honey roasted peanuts	Kacang panggang madu
+fd3361	granola bar	Bar granola
+fd3362	crispy rice treats	Kue beras renyah marshmallow
+fd3363	Victoria sponge	Kue Victoria sponge
+fd3364	lemon drizzle cake	Kue lemon siram gula
+fd3365	coffee and walnut cake	Kue kopi kenari
+fd3366	Swiss roll	Bolu gulung
+fd3367	jam doughnut	Donat selai
+fd3368	mince pies	Mince pie
+fd3369	hot cross buns	Hot cross bun
+fd3370	flapjack	Flapjack oat Inggris
+fd3371	apple crumble	Apple crumble
+fd3372	banoffee pie	Pai banoffee
+fd3373	jaffa cakes	Kue Jaffa
+fd3374	ginger biscuits	Biskuit jahe
+fd3375	tarte tatin	Tarte tatin
+fd3376	galette des rois	Galette des rois
+fd3377	yule log	Kue batang kayu Natal
+fd3378	opera cake	Kue opera
+fd3379	clafoutis	Clafoutis
+fd3380	palmiers	Palmier
+fd3381	almond croissant	Croissant almon
+fd3382	Mont Blanc	Mont Blanc
+fd3383	Sachertorte	Sachertorte
+fd3384	Kaiserschmarrn	Kaiserschmarrn
+fd3385	Vanillekipferl	Vanillekipferl
+fd3386	Baumkuchen	Baumkuchen
+fd3387	streusel cake	Kue streusel
+fd3388	lebkuchen	Lebkuchen
+fd3389	cannoli	Cannoli
+fd3390	amaretti	Amaretti
+fd3391	ladyfingers	Ladyfinger
+fd3392	roscón de reyes	Roscón de reyes
+fd3393	Basque cheesecake	Kue keju Basque
+fd3394	cardamom buns	Roti kapulaga
+fd3395	semla	Semla
+fd3396	chocolate chip cookies	Kukis cokelat chip
+fd3397	oatmeal raisin cookies	Kukis oatmeal kismis
+fd3398	s'mores	S'mores
+fd3399	graham crackers	Graham cracker
+fd3400	chocolate muffin	Muffin cokelat
+fd3401	angel food cake	Kue angel food
+fd3402	New York cheesecake	Kue keju New York
+fd3403	key lime pie	Pai key lime
+fd3404	blueberry pie	Pai bluberi
+fd3405	butter tarts	Tart mentega Kanada
+fd3406	alfajores	Alfajor
+fd3407	lamington	Lamington
+fd3408	pavlova	Pavlova
+fd3409	Anzac biscuits	Biskuit Anzac
+fd3410	Bakewell tart	Tart Bakewell
+fd3411	treacle tart	Tart treacle
+fd3412	fig rolls	Biskuit isi ara
+fd3413	pandoro	Pandoro
+fd3414	peanut butter cookies	Kukis selai kacang
+fd3415	snickerdoodles	Snickerdoodle
+fd3416	pineapple upside-down cake	Kue nanas terbalik
+fd3417	beignets	Beignet
+fd3418	pain aux raisins	Pain aux raisins
+fd3419	gugelhupf	Gugelhupf
+fd3420	sticky toffee pudding	Puding toffee kurma
+fd3421	trifle	Trifle
+fd3422	Eton mess	Eton mess
+fd3423	crema catalana	Crema catalana
+fd3424	passion fruit mousse	Mousse markisa
+fd3425	ice cream sandwich	Es krim sandwich
+fd3426	mint chocolate chip ice cream	Es krim mint cokelat chip
+fd3427	rum and raisin ice cream	Es krim rum kismis
+fd3428	pistachio ice cream	Es krim pistachio
+fd3429	coffee ice cream	Es krim kopi
+fd3430	île flottante	Île flottante
+fd3431	pears in red wine	Pir masak wine merah
+fd3432	brigadeiro	Brigadeiro
+fd3433	peanut butter cups	Cokelat isi selai kacang
+fd3434	chocolate peppermint creams	Cokelat isi krim mint
+fd3435	candy cane	Permen tongkat
+fd3436	jelly beans	Jelly bean
+fd3437	salty liquorice	Permen akar manis asin
+fd3438	chocolate-coated raisins	Kismis salut cokelat
+fd3439	espresso macchiato	Espresso macchiato
+fd3440	cortado	Cortado
+fd3441	café au lait	Café au lait
+fd3442	iced latte	Es latte
+fd3443	Irish coffee	Kopi Irlandia
+fd3444	moka pot coffee	Kopi moka pot
+fd3445	chicory coffee	Kopi sikori
+fd3446	pumpkin spice latte	Latte rempah labu
+fd3447	Viennese coffee	Kopi Wina
+fd3448	ice cream float	Es krim soda
+fd3449	Mexican horchata	Horchata Meksiko
+fd3450	limeade	Es jeruk nipis
+fd3451	grapefruit soda	Soda grapefruit
+fd3452	pink lemonade	Limun merah muda
+fd3453	cherry cola	Kola ceri
+fd3454	cream soda	Soda krim vanili
+fd3455	ginger beer	Bir jahe
+fd3456	root beer	Root beer
+fd3457	iced peach tea	Es teh persik
+fd3458	English breakfast tea	Teh English breakfast
+fd3459	spritz	Spritz
+fd3460	mimosa cocktail	Koktail mimosa
+fd3461	kir	Kir
+fd3462	tinto de verano	Tinto de verano
+fd3463	Bellini	Bellini
+fd3464	English bitter	Bir bitter Inggris
+fd3465	porter	Bir porter
+fd3466	Kölsch	Bir Kölsch
+fd3467	michelada	Michelada
+fd3468	Scotch whisky	Wiski Skotlandia
+fd3469	Irish whiskey	Wiski Irlandia
+fd3470	dark rum	Rum hitam
+fd3471	calvados	Calvados
+fd3472	akvavit	Akvavit
+fd3473	fruit schnapps	Schnapps buah
+fd3474	amaro	Amaro
+fd3475	limoncello	Limoncello
+fd3476	amaretto	Amaretto
+fd3477	coffee liqueur	Liqueur kopi
+fd3478	triple sec	Triple sec
+fd3479	pastis	Pastis
+fd3480	dry martini	Dry martini
+fd3481	Negroni	Negroni
+fd3482	old fashioned	Old fashioned
+fd3483	Manhattan cocktail	Koktail Manhattan
+fd3484	whisky sour	Whisky sour
+fd3485	Moscow mule	Moscow mule
+fd3486	cosmopolitan	Koktail cosmopolitan
+fd3487	Long Island iced tea	Long Island iced tea
+fd3488	Cuba libre	Cuba libre
+fd3489	espresso martini	Espresso martini
+fd3490	caipirinha	Caipirinha
+fd3491	pisco sour	Pisco sour
+fd3492	hot toddy	Hot toddy
+fd3493	White Russian	White Russian

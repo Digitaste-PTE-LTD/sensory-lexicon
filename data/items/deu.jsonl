@@ -1,0 +1,260 @@
+{"id": "deu:Abgang", "items": [{"id": "it0122", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1617", "rel": "said_of"}]}
+{"id": "deu:Antrunk", "items": [{"id": "it1625", "rel": "said_of"}, {"id": "it1630", "rel": "said_of"}]}
+{"id": "deu:Aroma", "items": []}
+{"id": "deu:Beigeschmack", "items": [{"id": "it0138", "rel": "said_of"}, {"id": "it0137", "rel": "said_of"}, {"id": "it1964", "rel": "said_of"}]}
+{"id": "deu:Biss", "items": [{"id": "it1007", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "deu:Bittere", "items": [{"id": "it0058", "rel": "cause"}, {"id": "it1632", "rel": "names"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1628", "rel": "said_of"}]}
+{"id": "deu:Blume", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "deu:Blümchenkaffee", "items": [{"id": "it1418", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:Bratenduft", "items": [{"id": "itx013", "rel": "cause"}, {"id": "it1763", "rel": "cause"}, {"id": "it1715", "rel": "names"}, {"id": "it1705", "rel": "names"}, {"id": "it1735", "rel": "names"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "deu:Broken Sööt", "items": [{"id": "it0052", "rel": "names"}, {"id": "it0101", "rel": "names"}, {"id": "it0618", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}]}
+{"id": "deu:Bukett", "items": [{"id": "it0499", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "deu:Böckser", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1690", "rel": "names"}, {"id": "it1691", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:Duft", "items": [{"id": "it0711", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:Fahne", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}, {"id": "it0940", "rel": "said_of"}, {"id": "it1789", "rel": "names"}]}
+{"id": "deu:Firne", "items": [{"id": "it1514", "rel": "cause"}, {"id": "it1963", "rel": "cause"}, {"id": "it1590", "rel": "names"}, {"id": "it0677", "rel": "said_of"}]}
+{"id": "deu:Fäden ziehen", "items": [{"id": "it0394", "rel": "names"}, {"id": "it1554", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "deu:Geruch", "items": []}
+{"id": "deu:Geschmack", "items": []}
+{"id": "deu:Gestank", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1696", "rel": "said_of"}, {"id": "it1690", "rel": "said_of"}, {"id": "it1782", "rel": "said_of"}]}
+{"id": "deu:Hautgout", "items": [{"id": "it1728", "rel": "names"}, {"id": "it1727", "rel": "said_of"}]}
+{"id": "deu:Hirnfrost", "items": [{"id": "it0238", "rel": "names"}, {"id": "it0242", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "deu:Kaffeeduft", "items": [{"id": "itx018", "rel": "cause"}, {"id": "it1411", "rel": "names"}, {"id": "it1413", "rel": "names"}, {"id": "it1412", "rel": "names"}, {"id": "it1420", "rel": "said_of"}]}
+{"id": "deu:Knoblauchgeruch", "items": [{"id": "it0951", "rel": "cause"}, {"id": "it0940", "rel": "names"}, {"id": "it0941", "rel": "said_of"}]}
+{"id": "deu:Konsistenz", "items": []}
+{"id": "deu:Korkton", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1090", "rel": "names"}, {"id": "it1161", "rel": "names"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:Käsefüße", "items": [{"id": "it1784", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1790", "rel": "names"}, {"id": "it1548", "rel": "said_of"}, {"id": "it1549", "rel": "said_of"}]}
+{"id": "deu:Körper", "items": [{"id": "it0121", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1629", "rel": "said_of"}]}
+{"id": "deu:Lichtgeschmack", "items": [{"id": "new:3-methyl-2-butene-1-thiol", "rel": "cause"}, {"id": "new:methional", "rel": "cause"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1516", "rel": "said_of"}]}
+{"id": "deu:Mief", "items": [{"id": "it1795", "rel": "names"}, {"id": "it1786", "rel": "names"}, {"id": "it1796", "rel": "said_of"}]}
+{"id": "deu:Muff", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1093", "rel": "names"}, {"id": "it1101", "rel": "said_of"}, {"id": "it1095", "rel": "said_of"}]}
+{"id": "deu:Mundgefühl", "items": []}
+{"id": "deu:Muskatton", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0781", "rel": "cause"}, {"id": "it0499", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:Nachgeschmack", "items": [{"id": "it0019", "rel": "said_of"}, {"id": "it0077", "rel": "said_of"}, {"id": "it0138", "rel": "said_of"}]}
+{"id": "deu:Nachtrunk", "items": [{"id": "it1626", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "deu:Petrichor", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1063", "rel": "names"}, {"id": "it1883", "rel": "names"}, {"id": "it1077", "rel": "said_of"}]}
+{"id": "deu:Petrolton", "items": [{"id": "it1963", "rel": "cause"}, {"id": "it1957", "rel": "names"}, {"id": "it1958", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:Plörre", "items": [{"id": "it1418", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:Rachenputzer", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0160", "rel": "names"}, {"id": "it0172", "rel": "names"}, {"id": "it1611", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "deu:Rezenz", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it1630", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}, {"id": "it0223", "rel": "said_of"}]}
+{"id": "deu:Rosenduft", "items": [{"id": "it0776", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0777", "rel": "cause"}, {"id": "it0781", "rel": "cause"}, {"id": "it0711", "rel": "names"}, {"id": "it0713", "rel": "names"}, {"id": "it0526", "rel": "said_of"}]}
+{"id": "deu:Röstaroma", "items": [{"id": "it1354", "rel": "cause"}, {"id": "itx018", "rel": "cause"}, {"id": "it1763", "rel": "cause"}, {"id": "it1707", "rel": "names"}, {"id": "it1412", "rel": "names"}, {"id": "it1363", "rel": "said_of"}, {"id": "it0939", "rel": "said_of"}]}
+{"id": "deu:Schmelz", "items": [{"id": "it0381", "rel": "names"}, {"id": "it1425", "rel": "said_of"}, {"id": "it0280", "rel": "said_of"}]}
+{"id": "deu:Sprudel", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0222", "rel": "names"}, {"id": "it1954", "rel": "names"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "deu:Stallgeruch", "items": [{"id": "itx009", "rel": "cause"}, {"id": "itx068", "rel": "cause"}, {"id": "it1784", "rel": "cause"}, {"id": "it1769", "rel": "names"}, {"id": "it1770", "rel": "names"}, {"id": "it1533", "rel": "said_of"}]}
+{"id": "deu:Säure", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}]}
+{"id": "deu:Würze", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it1748", "rel": "said_of"}, {"id": "it0131", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "deu:abgehangen", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it1727", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "deu:abgestanden", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "deu:abschmecken", "items": []}
+{"id": "deu:adstringierend", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "itx059", "rel": "cause"}, {"id": "it0285", "rel": "said_of"}, {"id": "it0286", "rel": "said_of"}, {"id": "it0290", "rel": "said_of"}]}
+{"id": "deu:al dente", "items": [{"id": "it0338", "rel": "said_of"}]}
+{"id": "deu:altbacken", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it0297", "rel": "names"}, {"id": "it0141", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "deu:angebrannt", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1518", "rel": "said_of"}, {"id": "it1389", "rel": "said_of"}, {"id": "it1866", "rel": "said_of"}]}
+{"id": "deu:animalisch", "items": [{"id": "it1783", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "itx068", "rel": "cause"}, {"id": "it1778", "rel": "names"}, {"id": "it1548", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:auf der Zunge zergehen", "items": [{"id": "it0381", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}, {"id": "it0384", "rel": "names"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "deu:aufgewärmt", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it1753", "rel": "said_of"}, {"id": "it1650", "rel": "said_of"}, {"id": "it1033", "rel": "said_of"}]}
+{"id": "deu:ausgeraucht", "items": [{"id": "it1257", "rel": "said_of"}, {"id": "it1413", "rel": "said_of"}]}
+{"id": "deu:ausgewogen", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:außen knusprig, innen saftig", "items": [{"id": "it0328", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}]}
+{"id": "deu:bacherlwarm", "items": [{"id": "it0249", "rel": "names"}, {"id": "it1517", "rel": "said_of"}]}
+{"id": "deu:beißend", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it0181", "rel": "cause"}, {"id": "itx044", "rel": "cause"}, {"id": "it1858", "rel": "said_of"}, {"id": "it1436", "rel": "said_of"}]}
+{"id": "deu:bekömmlich", "items": [{"id": "it1637", "rel": "said_of"}, {"id": "it0048", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "deu:bissfest", "items": [{"id": "it0969", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}]}
+{"id": "deu:bitter", "items": [{"id": "it0054", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0058", "rel": "cause"}, {"id": "itx052", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it1013", "rel": "said_of"}, {"id": "it1305", "rel": "said_of"}, {"id": "it0072", "rel": "said_of"}]}
+{"id": "deu:bittersüß", "items": [{"id": "it0064", "rel": "cause"}, {"id": "it0025", "rel": "names"}, {"id": "it1424", "rel": "said_of"}, {"id": "it0447", "rel": "said_of"}, {"id": "it0916", "rel": "said_of"}]}
+{"id": "deu:bitzeln", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0228", "rel": "said_of"}, {"id": "it0230", "rel": "said_of"}, {"id": "it1701", "rel": "said_of"}]}
+{"id": "deu:blumig", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0778", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0703", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:blättrig", "items": [{"id": "it0330", "rel": "names"}, {"id": "it0333", "rel": "names"}]}
+{"id": "deu:brackig", "items": [{"id": "it1870", "rel": "said_of"}, {"id": "it1074", "rel": "said_of"}]}
+{"id": "deu:brandig", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0160", "rel": "names"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:breiig", "items": [{"id": "it1394", "rel": "names"}, {"id": "it0615", "rel": "said_of"}, {"id": "it0973", "rel": "said_of"}]}
+{"id": "deu:brennen", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0161", "rel": "said_of"}, {"id": "it1611", "rel": "said_of"}, {"id": "it1270", "rel": "said_of"}]}
+{"id": "deu:brenzlig", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1859", "rel": "names"}]}
+{"id": "deu:bröselig", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}]}
+{"id": "deu:buttrig", "items": [{"id": "it1529", "rel": "cause"}, {"id": "itx030", "rel": "cause"}, {"id": "it1525", "rel": "names"}, {"id": "it1443", "rel": "said_of"}, {"id": "it1379", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:böckeln", "items": [{"id": "itx006", "rel": "cause"}, {"id": "itx007", "rel": "cause"}, {"id": "it1712", "rel": "names"}, {"id": "it1533", "rel": "said_of"}, {"id": "it1543", "rel": "said_of"}]}
+{"id": "deu:chambrieren", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "deu:cremig", "items": [{"id": "it0276", "rel": "names"}, {"id": "it0275", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1541", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "deu:das Wasser läuft im Mund zusammen", "items": [{"id": "it0123", "rel": "names"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1382", "rel": "said_of"}]}
+{"id": "deu:deftig", "items": [{"id": "it1715", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}, {"id": "it0848", "rel": "said_of"}]}
+{"id": "deu:den Mund zusammenziehen", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0042", "rel": "names"}, {"id": "it0492", "rel": "said_of"}]}
+{"id": "deu:dickflüssig", "items": [{"id": "it0347", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}]}
+{"id": "deu:duften", "items": [{"id": "it1236", "rel": "said_of"}, {"id": "it0735", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:dumpf", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1099", "rel": "said_of"}, {"id": "it1090", "rel": "said_of"}]}
+{"id": "deu:durchgeweicht", "items": [{"id": "it0141", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "deu:durchgezogen", "items": [{"id": "it1036", "rel": "said_of"}, {"id": "it0824", "rel": "said_of"}]}
+{"id": "deu:dünn", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:edelsüß", "items": [{"id": "it0002", "rel": "cause"}, {"id": "it1514", "rel": "cause"}, {"id": "it0676", "rel": "names"}, {"id": "it0677", "rel": "names"}, {"id": "it1249", "rel": "names"}]}
+{"id": "deu:einen Stich haben", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1563", "rel": "names"}, {"id": "it1695", "rel": "said_of"}]}
+{"id": "deu:eiskalt", "items": [{"id": "it0232", "rel": "names"}, {"id": "it1619", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "deu:eklig", "items": [{"id": "it1531", "rel": "said_of"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1700", "rel": "said_of"}]}
+{"id": "deu:elastisch", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1547", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it0141", "rel": "said_of"}]}
+{"id": "deu:erdig", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1061", "rel": "names"}, {"id": "it1081", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}, {"id": "it1083", "rel": "said_of"}]}
+{"id": "deu:erfrischend", "items": [{"id": "it1954", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1630", "rel": "said_of"}, {"id": "it0050", "rel": "names"}]}
+{"id": "deu:fade", "items": [{"id": "it0140", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}]}
+{"id": "deu:faserig", "items": [{"id": "it0361", "rel": "said_of"}, {"id": "it0359", "rel": "said_of"}, {"id": "it0363", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it0982", "rel": "said_of"}]}
+{"id": "deu:faulig", "items": [{"id": "itx017", "rel": "cause"}, {"id": "itx016", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1698", "rel": "names"}, {"id": "it0772", "rel": "said_of"}, {"id": "it1759", "rel": "said_of"}]}
+{"id": "deu:fein", "items": []}
+{"id": "deu:feinherb", "items": [{"id": "it0058", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}]}
+{"id": "deu:fest", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1892", "rel": "said_of"}]}
+{"id": "deu:festkochend", "items": [{"id": "it0972", "rel": "names"}, {"id": "it0970", "rel": "names"}]}
+{"id": "deu:fettig", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1430", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "deu:feurig", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:fischeln", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1893", "rel": "names"}, {"id": "it1935", "rel": "said_of"}]}
+{"id": "deu:fischig", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1893", "rel": "names"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1909", "rel": "said_of"}, {"id": "it1874", "rel": "said_of"}]}
+{"id": "deu:flaumig", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1375", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}]}
+{"id": "deu:fluffig", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1375", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}]}
+{"id": "deu:fruchtig", "items": [{"id": "itx001", "rel": "cause"}, {"id": "it0567", "rel": "cause"}, {"id": "itx004", "rel": "cause"}, {"id": "it0022", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it0508", "rel": "said_of"}]}
+{"id": "deu:gatschig", "items": [{"id": "it0141", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}]}
+{"id": "deu:geschmeidig", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1547", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}]}
+{"id": "deu:glibberig", "items": [{"id": "it0354", "rel": "names"}, {"id": "it1737", "rel": "said_of"}, {"id": "it0311", "rel": "said_of"}]}
+{"id": "deu:glitschig", "items": [{"id": "it0309", "rel": "said_of"}, {"id": "it1892", "rel": "said_of"}, {"id": "it0526", "rel": "said_of"}]}
+{"id": "deu:gluschtig", "items": [{"id": "it1376", "rel": "said_of"}, {"id": "it1554", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "deu:grasig", "items": [{"id": "it0833", "rel": "cause"}, {"id": "itx031", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0786", "rel": "names"}, {"id": "it0787", "rel": "names"}, {"id": "it0831", "rel": "names"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:gschmackig", "items": [{"id": "it1715", "rel": "said_of"}]}
+{"id": "deu:gummiartig", "items": [{"id": "it0340", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "deu:gustiös", "items": []}
+{"id": "deu:halbtrocken", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "deu:handwarm", "items": [{"id": "it0249", "rel": "names"}, {"id": "it1579", "rel": "said_of"}]}
+{"id": "deu:hantig", "items": [{"id": "it0058", "rel": "cause"}, {"id": "itx051", "rel": "cause"}, {"id": "it0078", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0918", "rel": "said_of"}]}
+{"id": "deu:hart", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}]}
+{"id": "deu:harzig", "items": [{"id": "it1172", "rel": "cause"}, {"id": "it1112", "rel": "names"}, {"id": "it1126", "rel": "names"}, {"id": "it0917", "rel": "said_of"}, {"id": "it0854", "rel": "said_of"}]}
+{"id": "deu:hefig", "items": [{"id": "it1633", "rel": "names"}, {"id": "it1634", "rel": "names"}, {"id": "it1630", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "deu:heiß", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1429", "rel": "said_of"}]}
+{"id": "deu:herb", "items": [{"id": "it0058", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it1626", "rel": "said_of"}, {"id": "it0439", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}]}
+{"id": "deu:herzhaft", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0100", "rel": "names"}, {"id": "it1536", "rel": "said_of"}, {"id": "it0952", "rel": "said_of"}, {"id": "it1334", "rel": "said_of"}]}
+{"id": "deu:holzig", "items": [{"id": "new:lignin", "rel": "cause"}, {"id": "it1022", "rel": "said_of"}, {"id": "it0966", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}]}
+{"id": "deu:holzig#2", "items": [{"id": "itx039", "rel": "cause"}, {"id": "it1170", "rel": "cause"}, {"id": "it1135", "rel": "names"}, {"id": "it1139", "rel": "names"}, {"id": "it1119", "rel": "names"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "deu:hopfig", "items": [{"id": "it0058", "rel": "cause"}, {"id": "new:myrcene", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it1632", "rel": "names"}, {"id": "it1628", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}]}
+{"id": "deu:in die Nase steigen", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0179", "rel": "names"}, {"id": "it0177", "rel": "names"}, {"id": "it0178", "rel": "names"}]}
+{"id": "deu:kalt", "items": [{"id": "it0233", "rel": "said_of"}, {"id": "it0245", "rel": "said_of"}]}
+{"id": "deu:kippen", "items": [{"id": "it1688", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it1563", "rel": "names"}]}
+{"id": "deu:klebrig", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0344", "rel": "names"}, {"id": "it0347", "rel": "said_of"}, {"id": "it0396", "rel": "said_of"}]}
+{"id": "deu:klitschig", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1381", "rel": "said_of"}]}
+{"id": "deu:klumpig", "items": [{"id": "it1575", "rel": "said_of"}, {"id": "it1577", "rel": "said_of"}]}
+{"id": "deu:knackig", "items": [{"id": "it0327", "rel": "names"}, {"id": "it0329", "rel": "names"}, {"id": "it1011", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "deu:knirschen", "items": [{"id": "it0364", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it1929", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "deu:knusprig", "items": [{"id": "it0325", "rel": "names"}, {"id": "it0328", "rel": "names"}, {"id": "it1363", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}]}
+{"id": "deu:kompakt", "items": [{"id": "it1367", "rel": "said_of"}, {"id": "it1366", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}]}
+{"id": "deu:kratzig", "items": [{"id": "it1601", "rel": "cause"}, {"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1611", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "deu:krautig", "items": [{"id": "it0993", "rel": "cause"}, {"id": "it0804", "rel": "names"}, {"id": "it1681", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:kribbeln", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0186", "rel": "names"}, {"id": "it0225", "rel": "said_of"}, {"id": "it0192", "rel": "names"}]}
+{"id": "deu:kross", "items": [{"id": "it1718", "rel": "said_of"}, {"id": "it1900", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}]}
+{"id": "deu:kräftig", "items": [{"id": "it1708", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "deu:körnig", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}, {"id": "it1278", "rel": "said_of"}, {"id": "it0365", "rel": "said_of"}]}
+{"id": "deu:köstlich", "items": [{"id": "it1735", "rel": "said_of"}]}
+{"id": "deu:kühl", "items": [{"id": "it0234", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1559", "rel": "said_of"}]}
+{"id": "deu:kühlend", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it0879", "rel": "said_of"}, {"id": "it0208", "rel": "names"}, {"id": "it0824", "rel": "said_of"}]}
+{"id": "deu:labberig", "items": [{"id": "it1430", "rel": "said_of"}, {"id": "it0141", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}]}
+{"id": "deu:lasch", "items": [{"id": "it1287", "rel": "said_of"}]}
+{"id": "deu:laugig", "items": [{"id": "itx058", "rel": "cause"}, {"id": "it1446", "rel": "names"}, {"id": "it0153", "rel": "names"}, {"id": "it0149", "rel": "said_of"}]}
+{"id": "deu:lauwarm", "items": [{"id": "it0249", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0255", "rel": "said_of"}]}
+{"id": "deu:lecker", "items": []}
+{"id": "deu:leicht", "items": [{"id": "it1901", "rel": "said_of"}, {"id": "it1037", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:letschert", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}]}
+{"id": "deu:lieblich", "items": [{"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:locker", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}]}
+{"id": "deu:luftig", "items": [{"id": "it0373", "rel": "names"}, {"id": "it1365", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}, {"id": "it1572", "rel": "said_of"}]}
+{"id": "deu:malzig", "items": [{"id": "itx020", "rel": "cause"}, {"id": "it1398", "rel": "names"}, {"id": "it1399", "rel": "names"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}]}
+{"id": "deu:mastig", "items": [{"id": "it1571", "rel": "said_of"}, {"id": "it1552", "rel": "said_of"}, {"id": "it1355", "rel": "said_of"}]}
+{"id": "deu:matschig", "items": [{"id": "it0461", "rel": "said_of"}, {"id": "it0550", "rel": "said_of"}, {"id": "it0994", "rel": "said_of"}, {"id": "it1698", "rel": "said_of"}]}
+{"id": "deu:mehlig", "items": [{"id": "it0368", "rel": "names"}, {"id": "it0370", "rel": "names"}, {"id": "it0369", "rel": "names"}]}
+{"id": "deu:metallisch", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0135", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it0137", "rel": "names"}, {"id": "it0136", "rel": "names"}, {"id": "it1947", "rel": "names"}]}
+{"id": "deu:mild", "items": [{"id": "it0048", "rel": "names"}, {"id": "it0165", "rel": "names"}, {"id": "it1536", "rel": "said_of"}, {"id": "it0991", "rel": "said_of"}]}
+{"id": "deu:mineralisch", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1953", "rel": "names"}, {"id": "it0102", "rel": "names"}, {"id": "it1944", "rel": "said_of"}, {"id": "it1938", "rel": "said_of"}]}
+{"id": "deu:minzig", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0873", "rel": "names"}, {"id": "it0879", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0880", "rel": "said_of"}]}
+{"id": "deu:mittelscharf", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0166", "rel": "names"}, {"id": "it1276", "rel": "names"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "deu:modrig", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1092", "rel": "names"}, {"id": "it1164", "rel": "names"}, {"id": "it1066", "rel": "said_of"}]}
+{"id": "deu:muffig", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1064", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1093", "rel": "names"}, {"id": "it1099", "rel": "said_of"}]}
+{"id": "deu:mächtig", "items": [{"id": "it1571", "rel": "said_of"}, {"id": "it1554", "rel": "said_of"}]}
+{"id": "deu:mäuseln", "items": [{"id": "itx069", "rel": "cause"}, {"id": "it1400", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "deu:müffeln", "items": [{"id": "it1098", "rel": "names"}, {"id": "it1784", "rel": "cause"}, {"id": "it1795", "rel": "said_of"}]}
+{"id": "deu:mürbe", "items": [{"id": "it0332", "rel": "names"}, {"id": "it1380", "rel": "names"}, {"id": "it1443", "rel": "said_of"}, {"id": "it1727", "rel": "said_of"}, {"id": "it0612", "rel": "said_of"}]}
+{"id": "deu:nach mehr schmecken", "items": [{"id": "it0323", "rel": "said_of"}, {"id": "it1372", "rel": "said_of"}, {"id": "it1621", "rel": "said_of"}]}
+{"id": "deu:nachhaltig", "items": [{"id": "it0122", "rel": "names"}, {"id": "it0127", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:nussig", "items": [{"id": "itx037", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1310", "rel": "names"}, {"id": "it1309", "rel": "names"}, {"id": "it1547", "rel": "said_of"}, {"id": "it1527", "rel": "said_of"}]}
+{"id": "deu:nüchtern", "items": [{"id": "it0972", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}]}
+{"id": "deu:ofenfrisch", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1446", "rel": "said_of"}, {"id": "it1369", "rel": "said_of"}]}
+{"id": "deu:pappig", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1364", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "deu:pappsüß", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0018", "rel": "names"}, {"id": "it0024", "rel": "names"}, {"id": "it0385", "rel": "said_of"}, {"id": "it1225", "rel": "said_of"}]}
+{"id": "deu:pelzig", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0287", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}]}
+{"id": "deu:penetrant", "items": [{"id": "it0759", "rel": "said_of"}, {"id": "it0940", "rel": "said_of"}, {"id": "it1893", "rel": "said_of"}]}
+{"id": "deu:perlend", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0226", "rel": "names"}, {"id": "it0221", "rel": "names"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "deu:pfeffrig", "items": [{"id": "new:rotundone", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1257", "rel": "names"}, {"id": "it0968", "rel": "said_of"}, {"id": "it1724", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:picksüß", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0018", "rel": "names"}, {"id": "it0683", "rel": "said_of"}, {"id": "it0478", "rel": "said_of"}]}
+{"id": "deu:pikant", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0165", "rel": "names"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "deu:pilzig", "items": [{"id": "it1060", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it1039", "rel": "names"}, {"id": "it1541", "rel": "said_of"}, {"id": "it1054", "rel": "said_of"}]}
+{"id": "deu:pisswarm", "items": [{"id": "it1625", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "deu:prickelnd", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0228", "rel": "names"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}]}
+{"id": "deu:ranzig", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "names"}, {"id": "it1525", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "deu:rassig", "items": [{"id": "it0028", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1547", "rel": "said_of"}]}
+{"id": "deu:rauchig", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1798", "rel": "names"}, {"id": "it1826", "rel": "said_of"}, {"id": "it1825", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "deu:reif", "items": [{"id": "it0618", "rel": "said_of"}, {"id": "it1541", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:resch", "items": [{"id": "it1363", "rel": "names"}, {"id": "it1365", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}]}
+{"id": "deu:resch#2", "items": [{"id": "it0028", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:rezent", "items": [{"id": "it1547", "rel": "said_of"}, {"id": "it1554", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "deu:rosa", "items": [{"id": "it1734", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}, {"id": "it1705", "rel": "said_of"}]}
+{"id": "deu:rund", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "deu:räss", "items": [{"id": "it1784", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1548", "rel": "said_of"}, {"id": "it1547", "rel": "said_of"}, {"id": "it1718", "rel": "said_of"}]}
+{"id": "deu:rösch", "items": [{"id": "it1363", "rel": "names"}, {"id": "it1446", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}]}
+{"id": "deu:saftig", "items": [{"id": "it0303", "rel": "names"}, {"id": "it0618", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}]}
+{"id": "deu:sahnig", "items": [{"id": "itx030", "rel": "cause"}, {"id": "it1529", "rel": "cause"}, {"id": "it1522", "rel": "names"}, {"id": "it0273", "rel": "names"}, {"id": "it1541", "rel": "said_of"}]}
+{"id": "deu:salzig", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0085", "rel": "names"}, {"id": "it1446", "rel": "said_of"}, {"id": "it1870", "rel": "said_of"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "deu:samtig", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0377", "rel": "said_of"}, {"id": "it0293", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}]}
+{"id": "deu:sandig", "items": [{"id": "it0364", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "deu:sauer", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0419", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1650", "rel": "said_of"}]}
+{"id": "deu:schal", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "deu:scharf", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "it1243", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}, {"id": "it1274", "rel": "said_of"}]}
+{"id": "deu:schleimig", "items": [{"id": "new:mucilage", "rel": "cause"}, {"id": "it0306", "rel": "names"}, {"id": "it1394", "rel": "said_of"}, {"id": "it1759", "rel": "said_of"}]}
+{"id": "deu:schlotzig", "items": [{"id": "it1551", "rel": "said_of"}]}
+{"id": "deu:schmecken", "items": []}
+{"id": "deu:schokoladig", "items": [{"id": "it0064", "rel": "cause"}, {"id": "it1423", "rel": "names"}, {"id": "it1421", "rel": "names"}, {"id": "it1445", "rel": "said_of"}, {"id": "it1629", "rel": "said_of"}]}
+{"id": "deu:schweflig", "items": [{"id": "itx044", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1849", "rel": "names"}, {"id": "it1951", "rel": "names"}, {"id": "it1738", "rel": "said_of"}]}
+{"id": "deu:schwer", "items": [{"id": "it1571", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:sehnig", "items": [{"id": "it0360", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "deu:seifig", "items": [{"id": "it1970", "rel": "names"}, {"id": "it0152", "rel": "names"}, {"id": "it0863", "rel": "said_of"}, {"id": "it0729", "rel": "said_of"}, {"id": "it0557", "rel": "said_of"}]}
+{"id": "deu:sich die Zunge verbrennen", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it0259", "rel": "said_of"}]}
+{"id": "deu:speckig", "items": [{"id": "it1367", "rel": "said_of"}, {"id": "it0972", "rel": "said_of"}]}
+{"id": "deu:spritzig", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1630", "rel": "said_of"}]}
+{"id": "deu:stahlig", "items": [{"id": "it0028", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:stark", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "deu:stechend", "items": [{"id": "it1649", "rel": "cause"}, {"id": "it1293", "rel": "cause"}, {"id": "it1622", "rel": "names"}, {"id": "it1642", "rel": "names"}, {"id": "it1541", "rel": "said_of"}]}
+{"id": "deu:stichig", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it1563", "rel": "names"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "deu:still", "items": [{"id": "it1953", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}, {"id": "it0231", "rel": "names"}]}
+{"id": "deu:stinken", "items": [{"id": "it1784", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1548", "rel": "said_of"}, {"id": "it1840", "rel": "said_of"}]}
+{"id": "deu:streng", "items": [{"id": "itx006", "rel": "cause"}, {"id": "it1784", "rel": "cause"}, {"id": "it1712", "rel": "names"}, {"id": "it1543", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "deu:strohig", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it0793", "rel": "names"}]}
+{"id": "deu:stumpf", "items": [{"id": "new:oxalic-acid", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it1010", "rel": "said_of"}, {"id": "it0982", "rel": "said_of"}, {"id": "it1309", "rel": "said_of"}]}
+{"id": "deu:sämig", "items": [{"id": "it0848", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}, {"id": "it0377", "rel": "said_of"}]}
+{"id": "deu:säuerlich", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0053", "rel": "names"}, {"id": "it1559", "rel": "said_of"}, {"id": "it1637", "rel": "said_of"}]}
+{"id": "deu:süffig", "items": [{"id": "it1626", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "deu:süß", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it1425", "rel": "said_of"}]}
+{"id": "deu:süßlich", "items": [{"id": "it0024", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1759", "rel": "said_of"}]}
+{"id": "deu:süßsauer", "items": [{"id": "it0052", "rel": "names"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1334", "rel": "said_of"}]}
+{"id": "deu:taub", "items": [{"id": "it0196", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0199", "rel": "cause"}, {"id": "it1200", "rel": "said_of"}]}
+{"id": "deu:teigig", "items": [{"id": "it1370", "rel": "names"}, {"id": "it1374", "rel": "said_of"}, {"id": "it1382", "rel": "said_of"}]}
+{"id": "deu:torfig", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "it1827", "rel": "names"}, {"id": "it1826", "rel": "names"}, {"id": "it1071", "rel": "names"}]}
+{"id": "deu:tranig", "items": [{"id": "it1909", "rel": "names"}, {"id": "it1898", "rel": "said_of"}]}
+{"id": "deu:trocken", "items": [{"id": "it0297", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "deu:trocken#2", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "deu:umami", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0115", "rel": "said_of"}, {"id": "it0112", "rel": "said_of"}, {"id": "it0116", "rel": "said_of"}, {"id": "it1547", "rel": "said_of"}]}
+{"id": "deu:vanillig", "items": [{"id": "it1217", "rel": "cause"}, {"id": "it1215", "rel": "names"}, {"id": "it1573", "rel": "said_of"}, {"id": "it1614", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:verkocht", "items": [{"id": "it0955", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "deu:versalzen", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "deu:vollmundig", "items": [{"id": "it0121", "rel": "names"}, {"id": "it1629", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1415", "rel": "said_of"}]}
+{"id": "deu:wabbelig", "items": [{"id": "it0354", "rel": "names"}, {"id": "it1577", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}]}
+{"id": "deu:wachsweich", "items": [{"id": "it1738", "rel": "names"}, {"id": "it1740", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "deu:warm", "items": [{"id": "it0246", "rel": "names"}, {"id": "it1517", "rel": "said_of"}]}
+{"id": "deu:weich", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0321", "rel": "said_of"}, {"id": "it1738", "rel": "said_of"}]}
+{"id": "deu:wie eingeschlafene Füße schmecken", "items": [{"id": "it0349", "rel": "said_of"}]}
+{"id": "deu:wildeln", "items": [{"id": "it1728", "rel": "names"}, {"id": "it1727", "rel": "names"}]}
+{"id": "deu:währschaft", "items": [{"id": "it1366", "rel": "said_of"}]}
+{"id": "deu:wärmen", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it0257", "rel": "names"}, {"id": "it1270", "rel": "said_of"}, {"id": "it1225", "rel": "said_of"}]}
+{"id": "deu:würzig", "items": [{"id": "it1547", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "deu:zart", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it1004", "rel": "said_of"}]}
+{"id": "deu:zartbitter", "items": [{"id": "it0064", "rel": "cause"}, {"id": "it0067", "rel": "names"}, {"id": "it1424", "rel": "names"}]}
+{"id": "deu:zimmerwarm", "items": [{"id": "it0261", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "deu:zitronig", "items": [{"id": "it0427", "rel": "cause"}, {"id": "it0419", "rel": "names"}, {"id": "it0420", "rel": "names"}, {"id": "it0882", "rel": "said_of"}, {"id": "it0430", "rel": "said_of"}]}
+{"id": "deu:zäh", "items": [{"id": "it0340", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1744", "rel": "said_of"}]}
+{"id": "deu:überschlagen", "items": [{"id": "it0249", "rel": "names"}]}

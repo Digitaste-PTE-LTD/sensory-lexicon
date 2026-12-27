@@ -1,0 +1,482 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "spa:dulce",
+   "spa:dulzor"
+  ],
+  "note": "basic taste word and its measured noun"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "spa:azucarado",
+   "spa:almibarado"
+  ],
+  "note": "from sugar and syrup; other sugars only as sabor a miel, a panela, a piloncillo"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a sacarina, a edulcorante; no taste word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "spa:dulzón",
+   "spa:empalagoso",
+   "spa:hostigoso",
+   "spa:goloso",
+   "spa:abocado",
+   "spa:empalagar"
+  ],
+  "note": "rich at the excessive end; no single word for a clean, light sweetness or for sweetness returning after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "spa:ácido",
+   "spa:acidez",
+   "spa:agrio"
+  ],
+  "note": "field split between neutral ácido and critical agrio"
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "acidez cítrica, málica, láctica, acética in coffee and wine notes, built on the acid or its source"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "spa:avinagrado",
+   "spa:picado",
+   "spa:acedo",
+   "spa:agrio",
+   "spa:verde"
+  ],
+  "note": "soured by vinegar, fermentation or lack of ripeness"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "spa:dentera",
+   "spa:destemplarse"
+  ],
+  "note": "dentera in Spain, destemplarse in the Americas"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "spa:acidulado",
+   "spa:agridulce",
+   "spa:vivo"
+  ],
+  "note": ""
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "spa:amargo",
+   "spa:amargor",
+   "spa:amargoso"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; compound names only (quinina, cafeína)"
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "spa:cimarrón"
+  ],
+  "note": "one lexicalised case, unsweetened mate; otherwise source naming, amargor de café, de lúpulo"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "spa:amargoso",
+   "spa:amargo como la hiel",
+   "spa:amargor"
+  ],
+  "note": "no settled word for bitterness that turns sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "spa:salado"
+  ],
+  "note": ""
+ },
+ "ax03.s0": {
+  "status": "none",
+  "words": [],
+  "note": "kinds of salt are named (sal gorda, flor de sal) but give no taste word"
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a mar, a salmuera, a anchoa; no settled word collected here"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "spa:salino",
+   "spa:salobre"
+  ],
+  "note": "the scale is best developed below the right point: see soso, simple and the proposal salt-level"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "spa:umami"
+  ],
+  "note": "loanword; everyday speech uses sabroso, which is not limited to umami"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "glutamato is only the additive's name"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a caldo, a jamón; sustancioso touches it but is about richness"
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no word for a quality of umami as such; sabroso and sustancioso are wider"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; sustancioso and cuerpo are the nearest and belong to body"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "spa:metálico"
+  ],
+  "note": ""
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a hierro, a lata, a sangre, a óxido"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "no taste word; harinoso is about texture"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a harina, a crudo, said of undercooked flour"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "spa:agua gorda",
+   "spa:agua delgada"
+  ],
+  "note": "fat and thin water, traditional in Spain; name the water rather than an isolated taste"
+ },
+ "ax08.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a cal, said of tap water"
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "spa:jabonoso"
+  ],
+  "note": "soapy by resemblance; the technical term is alcalino"
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a bicarbonato, a jabón"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "spa:picante",
+   "spa:picar",
+   "spa:picor",
+   "spa:picoso",
+   "spa:picón"
+  ],
+  "note": "the densest chemesthetic field"
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "spa:enchiloso"
+  ],
+  "note": "chilli only; pepper, ginger and garlic heat are described as picante de..."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "spa:bravo",
+   "spa:suave#2"
+  ],
+  "note": "between them degrees are made with adverbs and collocations: pica poquito, pica rico, pica que rabia"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "spa:enchilarse",
+   "spa:arder",
+   "spa:raspar",
+   "spa:picante#2"
+  ],
+  "note": "throat has raspar and the olive oil sense of picante; lips and tongue tip have no word"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "spa:subirse a la nariz"
+  ],
+  "note": "a phrase; no adjective separates mustard sting from chilli heat"
+ },
+ "ax11.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a mostaza, a rábano picante, a cebolla cruda"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "spa:hormigueo"
+  ],
+  "note": "borrowed from the skin sensation; no native taste word"
+ },
+ "ax12.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; the plants that cause it are not traditional in the area's kitchens"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "spa:hormigueo",
+   "spa:cosquilleo"
+  ],
+  "note": ""
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "spa:adormecer"
+  ],
+  "note": "a verb, as with clove or coca leaf"
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word tied to a stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "spa:mentolado",
+   "spa:refrescante"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "spa:mentolado"
+  ],
+  "note": ""
+ },
+ "ax14.s1": {
+  "status": "unsure",
+  "words": [],
+  "note": "frescor is usual in tasting notes; whether it is a settled quality word here was not established"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "spa:cálido"
+  ],
+  "note": "of alcohol; spices that warm have no separate word"
+ },
+ "ax15.s0": {
+  "status": "none",
+  "words": [],
+  "note": "only phrases such as calienta el cuerpo"
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "spa:con gas",
+   "spa:espumoso#2"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "spa:espumoso#2"
+  ],
+  "note": ""
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "spa:aguja",
+   "spa:cosquilleo",
+   "spa:desbravarse",
+   "spa:picar"
+  ],
+  "note": ""
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "spa:frío",
+   "spa:helado"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "spa:helado",
+   "spa:fresco",
+   "spa:vestida de novia"
+  ],
+  "note": "no single word for drinks left unchilled as a degree: see the proposal room-temperature"
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "forms are dish names: granizado, sorbete, raspado, gazpacho"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "spa:caliente"
+  ],
+  "note": ""
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "spa:templado",
+   "spa:tibio",
+   "spa:bombo",
+   "spa:hirviendo",
+   "spa:estar pelando",
+   "spa:quemarse"
+  ],
+  "note": ""
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "spa:recién hecho",
+   "spa:recalentado"
+  ],
+  "note": ""
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "spa:soso",
+   "spa:desabrido",
+   "spa:insípido",
+   "spa:insulso",
+   "spa:intenso",
+   "spa:fuerte",
+   "spa:suave#2",
+   "spa:delicado",
+   "spa:flojo",
+   "spa:cargado",
+   "spa:aguachirle",
+   "spa:lavado",
+   "spa:plano",
+   "spa:no saber a nada"
+  ],
+  "note": "weak end finely divided"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "spa:cuerpo",
+   "spa:redondo",
+   "spa:sustancioso"
+  ],
+  "note": ""
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "spa:equilibrado",
+   "spa:complejo",
+   "spa:sazón"
+  ],
+  "note": ""
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "spa:ataque",
+   "spa:retrogusto",
+   "spa:regusto",
+   "spa:dejo",
+   "spa:resabio",
+   "spa:largo"
+  ],
+  "note": "four nouns for aftertaste, graded by register and liking"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "spa:abrir el apetito",
+   "spa:empalagar",
+   "spa:pesado",
+   "spa:contundente",
+   "spa:entrar solo"
+  ],
+  "note": "no word for food that carries rice or bread, or for the easing of greasiness"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "spa:sabor",
+   "spa:gusto",
+   "spa:rico",
+   "spa:sabroso",
+   "spa:exquisito",
+   "spa:feo",
+   "spa:asqueroso",
+   "spa:para chuparse los dedos",
+   "spa:casero"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "spa:añejo",
+   "spa:curado",
+   "spa:reposado"
+  ],
+  "note": "rancio, in part a term for aged wine and ham fat, is left to part B"
+ }
+}

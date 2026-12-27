@@ -1,0 +1,215 @@
+{
+ "ax78": {
+  "status": "word",
+  "words": [
+   "ita:scorrevole",
+   "ita:beva",
+   "ita:andare giù",
+   "ita:beverino"
+  ],
+  "note": "was none: scorrevole and beva are trade words for wine that goes down easily; andare giù is the everyday phrase"
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "ita:frutti di bosco",
+   "ita:frutti rossi",
+   "ita:foxy"
+  ],
+  "note": "frutti di bosco is a fixed flavour name; still no berry adjective"
+ },
+ "ax45.s0": {
+  "status": "word",
+  "words": [
+   "ita:frutti rossi"
+  ],
+  "note": "fixed tasting group, strawberry to cherry"
+ },
+ "ax47.s2": {
+  "status": "word",
+  "words": [
+   "ita:sotto spirito"
+  ],
+  "note": "fixed phrase, above all for cherries in spirit"
+ },
+ "ax48": {
+  "status": "word",
+  "words": [
+   "ita:candito",
+   "ita:muffato"
+  ],
+  "note": "candied fruit and noble-rot wines; frutta secca still means nuts first"
+ },
+ "ax48.s0": {
+  "status": "word",
+  "words": [
+   "ita:candito"
+  ],
+  "note": "candied, not simply dried; raisin, fig and prune stay by source"
+ },
+ "ax48.s3": {
+  "status": "word",
+  "words": [
+   "ita:muffato",
+   "ita:candito"
+  ],
+  "note": "noble-rot wines and the panettone note"
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "ita:fiori bianchi"
+  ],
+  "note": "fixed tasting group for acacia, jasmine, orange blossom"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "ita:cipriato",
+   "ita:bucato"
+  ],
+  "note": "powdery perfumes and the clean-laundry smell"
+ },
+ "ax51.s0": {
+  "status": "word",
+  "words": [
+   "ita:macchia mediterranea",
+   "ita:odori",
+   "ita:odoroso"
+  ],
+  "note": "scrub scent as a group, and gli odori for the cook's herbs"
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "ita:vegetale",
+   "ita:agliaceo"
+  ],
+  "note": "tasting family that takes in cooked greens"
+ },
+ "ax52.s1": {
+  "status": "word",
+  "words": [
+   "ita:puzza di cavolo"
+  ],
+  "note": "fixed everyday phrase, no adjective"
+ },
+ "ax53.s0": {
+  "status": "word",
+  "words": [
+   "ita:tartufato"
+  ],
+  "note": "covers truffle only; mushrooms stay by source"
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "ita:terroso"
+  ],
+  "note": "the usual word for beetroot and new potatoes"
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "ita:cuoio"
+  ],
+  "note": "noun used as a set wine descriptor"
+ },
+ "ax55.s1": {
+  "status": "word",
+  "words": [
+   "ita:anisato"
+  ],
+  "note": "settled in use though absent from De Mauro online"
+ },
+ "ax56.s1": {
+  "status": "word",
+  "words": [
+   "ita:pepato"
+  ],
+  "note": "dictionary word, pepper as seasoning and as bite"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "ita:maltato"
+  ],
+  "note": "malt only; rice and other cereals stay by source"
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "ita:puzza di fritto",
+   "ita:crosticina"
+  ],
+  "note": "fixed phrase for stale frying smell; the good smell is by source"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "ita:caramellato",
+   "ita:mielato"
+  ],
+  "note": "dictionary adjectives now recorded"
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "ita:caramellato"
+  ],
+  "note": "names the cooking and, in tasting notes, the smell"
+ },
+ "ax59.s2": {
+  "status": "word",
+  "words": [
+   "ita:mielato",
+   "ita:mieloso"
+  ],
+  "note": "mielato neutral, mieloso cloying"
+ },
+ "ax59.s4": {
+  "status": "word",
+  "words": [
+   "ita:caramellato"
+  ],
+  "note": "caramelised onion, apple and so on"
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "ita:idrocarburi",
+   "ita:chimico",
+   "ita:lubrificanti",
+   "ita:medicinale"
+  ],
+  "note": "trade words of wine and olive oil tasting"
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "ita:saponoso"
+  ],
+  "note": "names the soapy taste of too much bicarbonate; no word for alkalinity as such"
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "ita:saponoso"
+  ],
+  "note": "as above"
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "ita:pepato"
+  ],
+  "note": "pepper's own bite, against piccante for chilli"
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "ita:ferroso"
+  ],
+  "note": "iron only"
+ }
+}

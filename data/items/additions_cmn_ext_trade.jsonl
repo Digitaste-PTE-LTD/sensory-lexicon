@@ -1,0 +1,12 @@
+{"key": "new:3-methylbutanal", "sub": "ax58.s1", "zh": "3-甲基丁醛", "en": "3-Methylbutanal", "why": "Malty note of malt, soy sauce, black tea and cereal vinegar (Zhu et al., Foods 2024, 13:756)"}
+{"key": "new:4-ethylphenol", "sub": "ax62.s4", "zh": "4-乙基苯酚", "en": "4-Ethylphenol", "why": "Stable and leather smell in red wine from Brettanomyces (罗煊等 2009)"}
+{"key": "new:4-ethylguaiacol", "sub": "ax63.s0", "zh": "4-乙基愈创木酚", "en": "4-Ethylguaiacol", "why": "Smoky, clove-like; second marker of barnyard smell in wine (罗煊等 2009), also in sauce-aroma baijiu (牛俊桀等 2024)"}
+{"key": "new:acetyltetrahydropyridine", "sub": "ax62.s4", "zh": "2-乙酰基四氢吡啶", "en": "2-Acetyltetrahydropyridine", "why": "Mousy off-flavour in wine (Snowdon et al. 2006, DOI 10.1021/jf0528613)"}
+{"key": "new:androstenone", "sub": "ax62.s4", "zh": "雄烯酮", "en": "Androstenone", "why": "Boar taint in pork fat, with skatole (崔艺燕, 马现永 2017)"}
+{"key": "new:dimethyl-trisulfide", "sub": "ax61.s7", "zh": "二甲基三硫", "en": "Dimethyl trisulfide", "why": "Sulfurous; rotten vegetable, boiled radish and rubber smell in baijiu (牛俊桀等 2024, table 5)"}
+{"key": "new:ethyl-hexanoate", "sub": "ax61.s1", "zh": "己酸乙酯", "en": "Ethyl hexanoate", "why": "Main ester of strong-aroma baijiu; fruity, pit aroma (牛俊桀等 2024, table 5)"}
+{"key": "new:hexanoic-acid", "sub": "ax61.s8", "zh": "己酸", "en": "Hexanoic acid", "why": "Sweaty, rank; one cause of pit-mud odour in baijiu (吴文睿等 2021)"}
+{"key": "new:oak-lactone", "sub": "ax54.s1", "zh": "橡木内酯", "en": "Oak lactone", "why": "Coconut and wood note that oak barrels give wine and whisky; textbook knowledge, no source opened"}
+{"key": "new:p-cresol", "sub": "ax62.s4", "zh": "4-甲基苯酚", "en": "4-Methylphenol (p-cresol)", "why": "Animal, pit-mud smell in baijiu, acting with butyric or octanoic acid (吴文睿等 2021)"}
+{"key": "new:theanine", "sub": "ax04.s0", "zh": "茶氨酸", "en": "L-Theanine", "why": "Main amino acid of tea and chief source of its umami (新华网 2025-05-28, on Anhui Agricultural University research)"}
+{"key": "new:trans-2-nonenal", "sub": "ax53.s3", "zh": "反式-2-壬烯醛", "en": "(E)-2-Nonenal", "why": "Cardboard note of aged beer; textbook knowledge, no source opened"}

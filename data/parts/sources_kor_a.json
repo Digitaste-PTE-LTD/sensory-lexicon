@@ -1,0 +1,146 @@
+{
+ "opendict": {
+  "cite": "국립국어원. 우리말샘 (Urimalsaem, open Korean dictionary of the National Institute of Korean Language, which includes the entries of 표준국어대사전). Consulted 2026-12-24; used to check that headwords, senses and dialect labels are attested.",
+  "url": "https://opendict.korean.go.kr",
+  "type": "dictionary",
+  "licence": "CC BY-SA 2.0 KR"
+ },
+ "hong2016": {
+  "cite": "홍재희. Focus Group Interview (FGI)를 통한 다차원적 감각 특성 용어 및 정의의 질적 도출. 한국식생활문화학회지 31(1): 96-104, 2016.",
+  "url": "https://doi.org/10.7318/KJFC/2016.31.1.096",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lee2013adj": {
+  "cite": "이준환, 정성환, 노정옥, 박근호. 한국어 맛 평가 형용사에 관한 연구. 감성과학 16(4): 493-502, 2013.",
+  "url": "https://doi.org/10.14695/KJSOS.2013.16.4.493",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lee2013fuzzy": {
+  "cite": "이준환, 박근호, 노정옥. 퍼지관계에 기반한 한국 음식과 맛 평가 형용사 분석. Journal of Korean Institute of Intelligent Systems 23(5): 451-459, 2013.",
+  "url": "https://doi.org/10.5391/JKIIS.2013.23.5.451",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rho2014": {
+  "cite": "노정옥, 이준환, 왕혜민. 관능평가에 의한 전통 밥류, 죽류, 면류 및 떡류의 미각 형용사 분석. Journal of the East Asian Society of Dietary Life 24(1): 1-11, 2014.",
+  "url": "https://www.koreascience.or.kr/article/JAKO201410438896860.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yang2014mak": {
+  "cite": "양정은, 최준봉, 정라나. 막걸리의 교차문화적 관능 특성 연구. Journal of the East Asian Society of Dietary Life 24(5): 529-543, 2014.",
+  "url": "https://koreascience.kr/article/JAKO201434441683601.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sca_ko": {
+  "cite": "Specialty Coffee Association. Coffee Value Assessment Protocol, beta, April 2023, Korean translation (August 2023).",
+  "url": "https://korea.sca.coffee/s/SCA-Coffee-Value-Assessment-Protocol-BETA-April-2023-Korean-Aug-23.pdf",
+  "type": "trade protocol",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ppss2021": {
+  "cite": "만얼. 이 커피 바꿔주세요! 이 커피 쉬었어요!: 커피의 ‘산미’에 대하여. ㅍㅍㅅㅅ, 2021-11-18.",
+  "url": "https://ppss.kr/archives/247299",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "munhwa2024": {
+  "cite": "한성우. 달달과 달짝지근 [한성우 교수의 맛의 말, 말의 맛]. 문화일보, 2024-08-23.",
+  "url": "https://www.munhwa.com/article/11449129",
+  "type": "newspaper column",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "munhwa2026": {
+  "cite": "정주영. “속편하고 시원” 한국인은 맛을 ‘몸 신호’로 표현 [정주영이 만난 ‘세상의 식탁’]. 문화일보, 2026-07.",
+  "url": "https://www.munhwa.com/article/11603847",
+  "type": "newspaper column",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kwon2026": {
+  "cite": "권대영. 오해하기 쉬운 ‘시원한 맛’ [권대영의 한식 인문학]. 서울경제, 2026-07-07.",
+  "url": "https://v.daum.net/v/20260707104949175",
+  "type": "newspaper column",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "etoday2009": {
+  "cite": "고추장 매운맛 ‘5단계’로 나뉜다. 이투데이, 2009-06-01.",
+  "url": "https://www.etoday.co.kr/news/view/231484",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mfds_samsam": {
+  "cite": "식품의약품안전처. 우리 몸이 원하는 삼삼한 밥상 (low-sodium recipe series). Existence and title checked in search results only; the book was not opened.",
+  "url": "https://www.foodsafetykorea.go.kr",
+  "type": "government recipe book",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "encyk_hyangto": {
+  "cite": "황혜성. 향토음식. 한국민족문화대백과사전, 한국학중앙연구원 (1995, revised 2023).",
+  "url": "https://encykorea.aks.ac.kr/Article/E0062997",
+  "type": "encyclopedia",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "encyk_royal": {
+  "cite": "궁중음식. 한국민족문화대백과사전, 한국학중앙연구원.",
+  "url": "https://encykorea.aks.ac.kr/Article/E0006810",
+  "type": "encyclopedia",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "encyk_temple": {
+  "cite": "한복진. 사찰음식. 한국민족문화대백과사전, 한국학중앙연구원 (2010, revised 2023).",
+  "url": "https://encykorea.aks.ac.kr/Article/E0068118",
+  "type": "encyclopedia",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "encyk_osin": {
+  "cite": "오신채. 한국민족문화대백과사전, 한국학중앙연구원.",
+  "url": "https://encykorea.aks.ac.kr/Article/E0079296",
+  "type": "encyclopedia",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rda_paldo": {
+  "cite": "농촌진흥청. 팔도음식 지리지. RDA Interrobang 24호.",
+  "url": "https://agri.jeju.go.kr/files/board/%ED%8C%94%EB%8F%84%EC%9D%8C%EC%8B%9D%2B%EC%A7%80%EB%A6%AC%EC%A7%80.pdf",
+  "type": "government report",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gemi_gwangju": {
+  "cite": "게미. 광주문화예술인문스토리플랫폼 (wiki hosted by 한국학중앙연구원).",
+  "url": "https://dh.aks.ac.kr/~gwangju/wiki/index.php/%EA%B2%8C%EB%AF%B8",
+  "type": "regional culture wiki",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "seoul2019": {
+  "cite": "황경근. 베지근한 제주 맛에 후루룩, 칼칼한 서울 맛 더해 호로록. 서울신문, 2019-12-06.",
+  "url": "https://m.seoul.co.kr/news/2019/12/06/20191206035012",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jejucom": {
+  "cite": "제주 몸국 뜻과 재료, 로컬 맛집 4곳과 끓이는 법 정리. jeju.com blog.",
+  "url": "https://www.jeju.com/blog/food-jeju-momguk",
+  "type": "travel site",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michelin2023": {
+  "cite": "Seonyoung Im. 한식의 저변을 넓히는 이북 음식. MICHELIN Guide Korea, 2023-11-19.",
+  "url": "https://guide.michelin.com/kr/ko/article/features/north_korean_food_in_seoul",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "seoul_mh": {
+  "cite": "요즘 더 궁금한 맛, 원조 평양랭면 [서울사랑]. 내 손안에 서울, 서울특별시. (Quotes and glosses Baek Seok's poem 국수, 1941.)",
+  "url": "https://mediahub.seoul.go.kr/archives/1161638",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "compiler_ko": {
+  "cite": "Compiler's judgement (Korean, part A): general usage in Korean menus, recipes, packaging and food talk; no single published source consulted for the point it supports.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

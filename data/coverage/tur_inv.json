@@ -1,0 +1,133 @@
+{
+ "ax09": {
+  "status": "word",
+  "words": [
+   "tur:alkali",
+   "tur:sabunumsu"
+  ],
+  "note": "alkali in dairy score sheets and coffee writing; at home karbonat tadı"
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "tur:sabunumsu",
+   "tur:alkali"
+  ],
+  "note": "soapy is an official table olive defect"
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "tur:ferah"
+  ],
+  "note": "everyday word for an airy, fresh scent; not only for cooling agents"
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "tur:narenciye"
+  ],
+  "note": "class word, a published descriptor of Bornova Muscat wine; single citrus fruits stay with the pattern X kokusu"
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "tur:tropik meyve"
+  ],
+  "note": "collective term of the same wine study; single fruits stay with the pattern"
+ },
+ "ax46.s0": {
+  "status": "word",
+  "words": [
+   "tur:tropik meyve"
+  ],
+  "note": "collective term of the same wine study"
+ },
+ "ax47": {
+  "status": "word",
+  "words": [
+   "tur:ağaç meyvesi"
+  ],
+  "note": "apple and peach together, white wine term"
+ },
+ "ax47.s2": {
+  "status": "word",
+  "words": [
+   "tur:marmelat"
+  ],
+  "note": "jammy note of red wine, plum and sour cherry spread"
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "tur:bezelyemsi",
+   "tur:mısırımsı"
+  ],
+  "note": "panel words for coffee and vegetable oil; everyday speech uses the pattern"
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "tur:kartonumsu"
+  ],
+  "note": "cardboard only; leather stays with the pattern deri kokusu"
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "tur:fasulyemsi"
+  ],
+  "note": "panel word for soya oil and coffee"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "tur:tahılımsı"
+  ],
+  "note": "coffee tasting word"
+ },
+ "ax59.s3": {
+  "status": "word",
+  "words": [
+   "tur:şekerleme"
+  ],
+  "note": "candy note, red wine term"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "tur:keçimsi",
+   "tur:peynirimsi"
+  ],
+  "note": "cheesy as a general adjective, beside goaty"
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "tur:etimsi"
+  ],
+  "note": "one coffee review; everyday speech has only et kokusu"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "tur:ağız kokusu",
+   "tur:ter kokusu"
+  ],
+  "note": "two fixed compounds; terli is the commonest Turkish answer in the body odour study"
+ },
+ "ax63.s2": {
+  "status": "word",
+  "words": [
+   "tur:tütünümsü"
+  ],
+  "note": "coffee tasting word"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "tur:balığımsı"
+  ],
+  "note": "fish freshness scales; everyday speech says balık kokuyor"
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "mas": {
+  "cite": "Словарь русского языка: в 4 т. (Малый академический словарь). Под ред. А. П. Евгеньевой. 4-е изд. Москва: Русский язык, 1999. Consulted through kartaslov.ru, December 2026.",
+  "url": "https://kartaslov.ru/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ushakov": {
+  "cite": "Толковый словарь русского языка. Под ред. Д. Н. Ушакова. Москва, 1935-1940. Consulted through kartaslov.ru, December 2026.",
+  "url": "https://kartaslov.ru/",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "wikt_ru": {
+  "cite": "Викисловарь (Russian Wiktionary). Entries consulted through kartaslov.ru, December 2026.",
+  "url": "https://ru.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wikt_vonya": {
+  "cite": "Викисловарь (Russian Wiktionary). Entry воня.",
+  "url": "https://ru.wiktionary.org/wiki/воня",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "gost5492": {
+  "cite": "ГОСТ ISO 5492-2014. Органолептический анализ. Словарь (Russian adoption of ISO 5492:2008). Москва: Стандартинформ, 2015.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/18/gost_ISO_5492-2014_mezhgosudarstvennyy_standart.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost31986": {
+  "cite": "ГОСТ 31986-2012. Услуги общественного питания. Метод органолептической оценки качества продукции общественного питания.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/20/gost_31986-2012_mezhgosudarstvennyy_standart_uslugi.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost32260": {
+  "cite": "ГОСТ 32260-2013. Сыры полутвердые. Технические условия. Москва: Стандартинформ, 2014.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/20/gost_32260-2013_mezhgosudarstvennyy_standart_syry.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost32593": {
+  "cite": "ГОСТ 32593-2013. Чай и чайная продукция. Термины и определения. Москва: Стандартинформ, 2015.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/19/gost_32593-2013_mezhgosudarstvennyy_standart_chay_i_chaynaya.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost51785": {
+  "cite": "ГОСТ Р 51785-2001. Изделия хлебобулочные. Термины и определения. Москва: ИПК Издательство стандартов, 2001.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/24/gost_r_51785-2001_gosudarstvennyy_standart_rossiyskoy.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost50380": {
+  "cite": "ГОСТ Р 50380-2005. Рыба, нерыбные объекты и продукция из них. Термины и определения. Москва: Стандартинформ, 2006.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/24/gost_r_50380-2005_natsionalnyy_standart_rossiyskoy.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost10967": {
+  "cite": "ГОСТ 10967-2019. Зерно. Методы определения запаха и цвета.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/15/gost_10967-2019_mezhgosudarstvennyy_standart_zerno_metody.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "maslo_dnaop": {
+  "cite": "ГОСТ 25509-82. Маслодельная промышленность. Термины и определения.",
+  "url": "https://dnaop.com/html/75567_2.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "maslo_booksite": {
+  "cite": "Котова О. Повышение качества сливочного масла. Глава VII: Пороки масла; with Дедюлин Н. Д. Экспертиза и главнейшие пороки парижского масла. Online texts, booksite.ru.",
+  "url": "https://booksite.ru/fulltext/old/aco/tova/8.htm",
+  "type": "technical manual",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hleb_studizba": {
+  "cite": "StudIzba. Дефекты хлеба: причины и способы устранения. Lecture text.",
+  "url": "https://studizba.com/lectures/selskoe-hozjajstvo-i-pischevaja-promyshlennost/proizvodstvo-hlebobulochnyh-izdelij/29891-defekty-hleba-prichiny-i-sposoby-ustraneniya.html",
+  "type": "course notes",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vkus_eggs": {
+  "cite": "ВкусВилл, журнал «Щи». Вкрутую, в мешочек и всмятку: как и сколько варить яйца.",
+  "url": "https://vkusvill.ru/media/journal/vkrutuyu-v-meshochek-i-vsmyatku-kak-i-skolko-varit-yaytsa.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vkus_ogurcy": {
+  "cite": "ВкусВилл, журнал «Щи». Хрустящие малосольные огурцы: ответы на вопросы и рецепты.",
+  "url": "https://vkusvill.ru/media/journal/dela-ogurechnye.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aif_syr": {
+  "cite": "Аргументы и факты. Безотходная кулинария. Три способа спасти засохший сыр.",
+  "url": "https://aif.ru/food/master/bezothodnaya_kulinariya_tri_sposoba_spasti_zasohshiy_syr",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "altapress_syr": {
+  "cite": "Алтапресс. Эксперт рассказала, почему некачественный сыр «рассыпается» и «скрипит» на зубах.",
+  "url": "https://altapress.ru/story/ekspert-rasskazala-pochemu-nekachestvenniy-sir-rassipaetsya-i-skripit-na-zubah-178122",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tj_tina": {
+  "cite": "Т-Ж. Почему речная рыба пахнет тиной и как избавиться от этого запаха?",
+  "url": "https://t-j.ru/cooking-issue-pochemu-rechnaia-ryba-nepriiatno-pakhnet-i-kak-ubrat-etot-zapakh/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "snob_oliva": {
+  "cite": "Сноб. Ноты мокрой коры и вещей после тренировки: о чем говорят запахи оливкового масла.",
+  "url": "https://snob.ru/food/noty-mokroi-kory-i-veshchei-posle-trenirovki-o-chem-govoriat-zapakhi-olivkovogo-masla/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rg_banya": {
+  "cite": "Российская газета. Как правильно выбрать веник для русской бани.",
+  "url": "https://rg.ru/post/kak-pravilno-vybrat-venik-dlia-russkoj-bani.html",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "perfume360": {
+  "cite": "360.ru. На заключительных аккордах. Как правильно выбрать парфюм.",
+  "url": "https://360.ru/tekst/interesnoe/na-zakljuchitelnyh-akkordah-kak-pravilno-vybrat-parfjum/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_rus": {
+  "cite": "Compiler's judgement from general current Russian usage (recipes, menus, tasting notes, everyday speech), December 2026. Used where a food or smell sense was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "tha:เบียร์วุ้น",
+   "tha:เกล็ดน้ำแข็ง",
+   "tha:หวานเย็น"
+  ],
+  "note": "Was source_only. Beer slush and ice crystals have fixed names; ice cream and shaved ice remain dish names."
+ },
+ "ax19.s0": {
+  "status": "word",
+  "words": [
+   "tha:ติดมัน",
+   "tha:ไขมันแทรก"
+  ],
+  "note": "Was source_only. Butchers and diners name where the fat sits, on the rim or in the grain; kinds of fat are still named through the source."
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "tha:เป็นไข"
+  ],
+  "note": "Was none. Said of fat that has set white and clings to the palate; dictionary sense of ไข plus current usage, not found as a mouthfeel word in the review corpus."
+ },
+ "ax24.s0": {
+  "status": "word",
+  "words": [
+   "tha:เป็นไข"
+  ],
+  "note": "Was none. See ax24."
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นละมุด"
+  ],
+  "note": "Was source_only. A jocular euphemism for alcohol on the breath; the smell of spirits as such is still กลิ่นเหล้า."
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "tha:ดอง",
+   "tha:หมัก"
+  ],
+  "note": "Was source_only. ดอง needs a pickling liquid; หมัก covers fermenting and marinating."
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นไข่เน่า"
+  ],
+  "note": "Was none. Hydrogen sulphide only; it is the everyday name of the gas. No word for solvent notes."
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "tha:กลิ่นไอทะเล"
+  ],
+  "note": "Was source_only. Built like กลิ่นไอดิน."
+ },
+ "ax72": {
+  "status": "word",
+  "words": [
+   "tha:กรอบเด้ง"
+  ],
+  "note": "Was none. A two-word compound for very fresh prawns and squid; no single word."
+ },
+ "ax88": {
+  "status": "word",
+  "words": [
+   "tha:สวย",
+   "tha:เปียก"
+  ],
+  "note": "Axis added after the first survey; no entry in tha_a or tha_b."
+ },
+ "ax90": {
+  "status": "word",
+  "words": [
+   "tha:ขจร",
+   "tha:คลุ้ง",
+   "tha:ตลบอบอวล",
+   "tha:ฟุ้ง",
+   "tha:หอมฉุย",
+   "tha:หอมหวน",
+   "tha:หึ่ง",
+   "tha:อบอวล",
+   "tha:เตะจมูก",
+   "tha:โฉ่",
+   "tha:โชย",
+   "tha:รวยริน"
+  ],
+  "note": "Axis added after the first survey; no entry in tha_a or tha_b."
+ },
+ "ax91": {
+  "status": "word",
+  "words": [
+   "tha:หวานเลี่ยน"
+  ],
+  "note": "Axis added after the first survey; no entry in tha_a or tha_b."
+ },
+ "ax92": {
+  "status": "word",
+  "words": [
+   "tha:แซ่บนัว",
+   "tha:ถึงพริกถึงขิง"
+  ],
+  "note": "Axis added after the first survey; no entry in tha_a or tha_b."
+ },
+ "ax94": {
+  "status": "word",
+  "words": [
+   "tha:แก้ร้อนใน",
+   "tha:สุขุม",
+   "tha:ฤทธิ์เย็น",
+   "tha:ฤทธิ์ร้อน",
+   "tha:ร้อนใน"
+  ],
+  "note": "Axis added after the first survey; no entry in tha_a or tha_b."
+ }
+}

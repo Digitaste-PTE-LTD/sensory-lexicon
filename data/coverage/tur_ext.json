@@ -1,0 +1,173 @@
+{
+ "ax43": {
+  "status": "word",
+  "words": [
+   "tur:ağzı kaplayan",
+   "tur:ağızda kalan tat",
+   "tur:kaba#2"
+  ],
+  "note": "trade phrases of coffee, wine and olive oil tasting; no single everyday word"
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "tur:ağzı kaplayan",
+   "tur:kaba#2"
+  ],
+  "note": "coffee writing and the olive oil method; everyday Turkish uses free phrases"
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "tur:kırmızı meyve",
+   "tur:siyah meyve"
+  ],
+  "note": "cover terms of the published red wine descriptor list; not used for fruit at the market"
+ },
+ "ax45.s0": {
+  "status": "word",
+  "words": [
+   "tur:kırmızı meyve"
+  ],
+  "note": "wine descriptor covering cherry, sour cherry, strawberry, raspberry, red plum; single berries remain X kokusu"
+ },
+ "ax45.s1": {
+  "status": "word",
+  "words": [
+   "tur:siyah meyve"
+  ],
+  "note": "wine descriptor covering damson, blackberry, mulberry, blueberry, blackcurrant"
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "tur:koruk",
+   "tur:kokulu"
+  ],
+  "note": "koruk is the sour unripe grape; kokulu üzüm, scented grape, is the Black Sea name of Isabella"
+ },
+ "ax48": {
+  "status": "word",
+  "words": [
+   "tur:kuru meyve",
+   "tur:pekmez"
+  ],
+  "note": "both are descriptors in the red wine list; single fruits remain X kokusu"
+ },
+ "ax48.s0": {
+  "status": "word",
+  "words": [
+   "tur:kuru meyve"
+  ],
+  "note": "wine descriptor for raisin, dried fig and prune"
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "tur:naneli"
+  ],
+  "note": "dictionary headword with the sense of mint flavour; mentollü covers the chill alone"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "tur:acı badem",
+   "tur:fındığımsı"
+  ],
+  "note": "other nuts remain X kokusu"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "tur:acı badem",
+   "tur:mahlep",
+   "tur:fındığımsı"
+  ],
+  "note": "fındığımsı is a coffee term; mahlep is a cherry kernel close to bitter almond"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "tur:pekmez",
+   "tur:deli bal"
+  ],
+  "note": "named kinds of syrup and honey; no general word for caramel aroma"
+ },
+ "ax59.s1": {
+  "status": "word",
+  "words": [
+   "tur:pekmez"
+  ],
+  "note": "grape molasses, also a wine descriptor"
+ },
+ "ax59.s2": {
+  "status": "word",
+  "words": [
+   "tur:deli bal"
+  ],
+  "note": "a kind of honey with its own taste; honey aroma itself remains bal kokusu"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "tur:sütümsü",
+   "tur:pişmiş",
+   "tur:peyniraltı suyu",
+   "tur:keçimsi",
+   "tur:fermente"
+  ],
+  "note": "descriptors of Turkish cheese panels, professional use"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "tur:sütümsü",
+   "tur:pişmiş"
+  ],
+  "note": "sütümsü is also a dictionary headword; pişmiş is the panel term for scalded milk"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "tur:keçimsi"
+  ],
+  "note": "cheese panel term for goaty; other cheeses remain X kokusu"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "tur:buke",
+   "tur:şarabımsı"
+  ],
+  "note": "buke is a wine loan; şarabımsı is a defect in olive oil and praise in coffee"
+ },
+ "ax61.s6": {
+  "status": "word",
+  "words": [
+   "tur:dem",
+   "tur:demlenmek"
+  ],
+  "note": "dem is the colour and scent of brewed tea at its right point, and its strong liquor"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "tur:sülfür"
+  ],
+  "note": "cheese panel term for boiled-egg sulphur; solvent notes remain X kokusu"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "tur:ağız kokusu"
+  ],
+  "note": "fixed compound and dictionary headword; ter kokusu and ayak kokusu follow the free pattern"
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "tur:makine yağı"
+  ],
+  "note": "official olive oil defect term; petrol, paint and medicine remain X kokusu"
+ }
+}

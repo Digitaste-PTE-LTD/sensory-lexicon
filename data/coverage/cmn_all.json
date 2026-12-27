@@ -1,0 +1,1957 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "cmn:甜",
+   "cmn:甘",
+   "cmn:甘甜"
+  ],
+  "note": "Two basic adjectives: everyday 甜 and older, finer 甘."
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Sugars are named by source: 红糖味, 蜂蜜的甜, 焦糖味."
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "甜味剂的甜, 代糖味. No taste word for sweetener character."
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "cmn:清甜",
+   "cmn:回甘",
+   "cmn:甜腻",
+   "cmn:齁甜",
+   "cmn:微甜",
+   "cmn:绵甜",
+   "cmn:甜津津"
+  ],
+  "note": "Very fine-grained, from clean to cloying; returning sweetness has its own word."
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "cmn:酸",
+   "cmn:酸溜溜"
+  ],
+  "note": "Core adjective."
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Acid names only: 柠檬酸, 乳酸的酸."
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "cmn:果酸",
+   "cmn:酸汤"
+  ],
+  "note": "果酸 is coffee and wine trade usage for fruit-like acidity; 酸汤 is the Guizhou fermented broth and its sourness. Vinegar and yogurt sourness by source (醋酸味, 酸奶味)."
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "cmn:倒牙"
+  ],
+  "note": "Dictionary verb for teeth set on edge by acid."
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "cmn:尖酸",
+   "cmn:酸爽",
+   "cmn:酸涩",
+   "cmn:酸甜"
+  ],
+  "note": "Sharp, bracing, rough and sweetened sourness are all compounds in fixed use."
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "cmn:苦"
+  ],
+  "note": "Core adjective."
+ },
+ "ax02.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Compound names only: 咖啡因的苦, 奎宁的苦."
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "cmn:焦苦"
+  ],
+  "note": "Only burnt bitterness has a fixed compound; the rest by source (咖啡的苦, 苦瓜味)."
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "cmn:清苦",
+   "cmn:苦涩",
+   "cmn:微苦",
+   "cmn:回甘"
+  ],
+  "note": "Clean, astringent and faint bitterness; 回甘 names bitterness turning sweet."
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "cmn:咸"
+  ],
+  "note": "Core adjective."
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Salts by source: 海盐味, 岩盐."
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "By source: 咸蛋黄味, 腌菜的咸, 酱油味. 蚝油味 and 剁椒 name whole seasonings, not a kind of saltiness."
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "cmn:齁咸",
+   "cmn:咸鲜",
+   "cmn:咸香",
+   "cmn:咸甜"
+  ],
+  "note": "Oversalted has its own word; 咸鲜 is a named flavour type."
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "cmn:鲜",
+   "cmn:鲜美"
+  ],
+  "note": "Basic taste adjective of the language."
+ },
+ "ax04.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "味精味, 谷氨酸. Additive and compound names only."
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "By source: 菌菇的鲜, 海鲜味, 高汤的鲜. No fixed word splits umami by origin."
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "cmn:鲜甜",
+   "cmn:清鲜",
+   "cmn:生津",
+   "cmn:回味",
+   "cmn:饱满"
+  ],
+  "note": "Quality words, several from tea and broth."
+ },
+ "ax05": {
+  "status": "word",
+  "words": [
+   "cmn:厚",
+   "cmn:醇厚",
+   "cmn:浓厚"
+  ],
+  "note": "Thickness is a central tasting idea in tea, spirits and broth."
+ },
+ "ax05.s0": {
+  "status": "word",
+  "words": [
+   "cmn:醇厚",
+   "cmn:浓厚"
+  ],
+  "note": "The same words are said of the exemplars: long-simmered stock, aged cheese."
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "cmn:金属味"
+  ],
+  "note": "Standard term, transparent in form."
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "cmn:血腥",
+   "cmn:铁锈味"
+  ],
+  "note": "血腥 is a dictionary word for blood; 铁锈味 is the stock description of the same note. Tins by source (罐头味)."
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [],
+  "note": "淀粉味, 面粉味. No taste word for starch; chewed rice is said to turn 甜."
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "By source: 米饭的甜, 生粉味."
+ },
+ "ax08": {
+  "status": "unsure",
+  "words": [
+   "cmn:苦水"
+  ],
+  "note": "Nearest is 苦水, a dictionary word for mineral-laden bitter water, opposed to 甜水. It names sulphate and magnesium bitterness rather than calcium, so it was not counted. Hard water itself is 水硬."
+ },
+ "ax08.s0": {
+  "status": "unsure",
+  "words": [
+   "cmn:苦水"
+  ],
+  "note": "As the axis: 苦水 covers mineral water, not calcium as such."
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "cmn:碱味"
+  ],
+  "note": "Exact term in noodle making; also 碱大, too much lye."
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "cmn:碱味"
+  ],
+  "note": "Said of alkaline noodles, steamed buns and century egg. Soapiness by source (肥皂味)."
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "cmn:辣",
+   "cmn:香辣",
+   "cmn:麻辣",
+   "cmn:辛辣"
+  ],
+  "note": "Basic adjective with a large family."
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "cmn:鲜辣",
+   "cmn:糊辣",
+   "cmn:糟辣"
+  ],
+  "note": "Heat from fresh, scorched and fermented chillies is lexicalised. Ginger, garlic and pepper heat by source (姜的辣)."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "cmn:微辣",
+   "cmn:中辣",
+   "cmn:特辣",
+   "cmn:爆辣",
+   "cmn:变态辣"
+  ],
+  "note": "A fixed ordering scale on menus."
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "cmn:辣嗓子",
+   "cmn:后劲",
+   "cmn:火辣"
+  ],
+  "note": "Throat and late onset are named; lips and tongue tip are not."
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "cmn:冲",
+   "cmn:呛"
+  ],
+  "note": "冲 for the rush up the nose, 呛 for choking."
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "cmn:冲",
+   "cmn:冲鼻",
+   "cmn:芥末味"
+  ],
+  "note": "芥末味 is one of the named Sichuan flavour types."
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "cmn:麻"
+  ],
+  "note": "Basic adjective; no English match."
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "cmn:椒麻",
+   "cmn:藤椒味"
+  ],
+  "note": "Named flavour types for red and green Sichuan pepper."
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "cmn:麻酥酥",
+   "cmn:酥麻",
+   "cmn:麻嘴"
+  ],
+  "note": "Graded and located."
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "cmn:木",
+   "cmn:麻"
+  ],
+  "note": "木 is loss of feeling, 麻 the prickle before it."
+ },
+ "ax13.s0": {
+  "status": "word",
+  "words": [
+   "cmn:木"
+  ],
+  "note": "Said of a tongue or gum numbed by cloves, ice or too much Sichuan pepper."
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "cmn:清凉",
+   "cmn:凉"
+  ],
+  "note": "Both cover menthol cooling without a change in temperature."
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "cmn:清凉"
+  ],
+  "note": "The usual word for mint, borneol and eucalyptus (清凉油, 清凉糖). Single agents by source (薄荷味)."
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "cmn:凉丝丝",
+   "cmn:沁凉"
+  ],
+  "note": "Creeping and penetrating coolness. Cool throat is the free phrase 喉咙凉凉的."
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "cmn:暖"
+  ],
+  "note": "Plain adjective used of the body warmed by food or drink."
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "cmn:暖"
+  ],
+  "note": "Said of ginger, pepper and spirits. 暖胃 is a common verb phrase, not carded."
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "cmn:杀口"
+  ],
+  "note": "Beer trade term for the prickle of carbon dioxide."
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "cmn:杀口"
+  ],
+  "note": "As above. Kinds of fizzy drink by source (汽水味)."
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "cmn:杀口",
+   "cmn:跑气",
+   "cmn:绵密"
+  ],
+  "note": "Prickle, loss of fizz and fine foam."
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "cmn:冰",
+   "cmn:冷"
+  ],
+  "note": "Core adjectives."
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "cmn:冰镇",
+   "cmn:冰凉",
+   "cmn:凉",
+   "cmn:透心凉",
+   "cmn:沁凉"
+  ],
+  "note": "Finely graded, with approval built in."
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Forms are dish names: 刨冰, 冰沙, 凉面."
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "cmn:热"
+  ],
+  "note": "Core adjective."
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "cmn:温",
+   "cmn:温热",
+   "cmn:热乎",
+   "cmn:热腾腾",
+   "cmn:烫",
+   "cmn:烫嘴",
+   "cmn:滚烫"
+  ],
+  "note": "Full scale with a separate word for scalding."
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "cmn:锅气",
+   "cmn:热乎"
+  ],
+  "note": "锅气 is heat and aroma fresh from the wok; other forms are dish names."
+ },
+ "ax19": {
+  "status": "word",
+  "words": [
+   "cmn:肥",
+   "cmn:油腻",
+   "cmn:肥美"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax19.s0": {
+  "status": "word",
+  "words": [
+   "cmn:脂香"
+  ],
+  "note": "Baijiu standard term, also said of rendered animal fat. Butter, olive oil and avocado by source (黄油味)."
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "cmn:哈喇味"
+  ],
+  "note": "Only the oxidised side is named. No word for fatty acids as a taste."
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "cmn:丝滑",
+   "cmn:绵密"
+  ],
+  "note": "Named by touch, not by cream. 奶油味 is a free source form."
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "cmn:油润",
+   "cmn:油腻",
+   "cmn:腻",
+   "cmn:肥美",
+   "cmn:润"
+  ],
+  "note": "Good and bad fattiness are kept apart."
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "cmn:涩",
+   "cmn:涩口",
+   "cmn:收敛性"
+  ],
+  "note": "Basic adjective, treated in speech as a taste."
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "By source: 柿子的涩, 单宁感."
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "cmn:收敛性",
+   "cmn:生涩",
+   "cmn:涩口"
+  ],
+  "note": "Tea terms; grades of tannin in wine are translations and not settled."
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "cmn:干",
+   "cmn:干巴巴",
+   "cmn:噎"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "cmn:干巴巴",
+   "cmn:噎",
+   "cmn:柴"
+  ],
+  "note": "Dry bread, flour and overcooked meat."
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "cmn:多汁",
+   "cmn:水灵",
+   "cmn:水嫩",
+   "cmn:爆汁"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "cmn:多汁",
+   "cmn:水灵",
+   "cmn:爆汁"
+  ],
+  "note": "Fruit, vegetables and meat each have a favourite."
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "cmn:滑",
+   "cmn:黏滑",
+   "cmn:滑溜",
+   "cmn:嫩滑"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "cmn:黏滑",
+   "cmn:滑溜溜"
+  ],
+  "note": "黏滑 is the mucilage of okra and natto."
+ },
+ "ax24": {
+  "status": "source_only",
+  "words": [],
+  "note": "蜡质感, 像嚼蜡. Ad hoc in chocolate reviews, no settled word. The idiom 味同嚼蜡 names tastelessness, not waxiness."
+ },
+ "ax24.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "As the axis: 蜡质感, 蜡状."
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "cmn:粉感"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "cmn:粉感",
+   "cmn:糊口"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "cmn:硬",
+   "cmn:软",
+   "cmn:硬邦邦",
+   "cmn:软绵绵"
+  ],
+  "note": "Core adjectives plus vivid forms."
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "cmn:硬",
+   "cmn:软",
+   "cmn:硬邦邦"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "cmn:脆",
+   "cmn:酥脆",
+   "cmn:清脆",
+   "cmn:嘎嘣脆"
+  ],
+  "note": "Dense field."
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "cmn:脆",
+   "cmn:清脆",
+   "cmn:脆生生",
+   "cmn:酥脆"
+  ],
+  "note": "Raw produce and fried food are separated."
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "cmn:酥",
+   "cmn:酥松",
+   "cmn:香酥"
+  ],
+  "note": "A basic adjective of its own; English has none."
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "cmn:酥",
+   "cmn:酥松"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "cmn:弹",
+   "cmn:Q",
+   "cmn:弹牙",
+   "cmn:Q弹"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "cmn:弹牙",
+   "cmn:Q弹",
+   "cmn:筋道"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "cmn:韧",
+   "cmn:筋道",
+   "cmn:有嚼头",
+   "cmn:嚼劲"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "cmn:韧",
+   "cmn:有嚼头",
+   "cmn:耐嚼",
+   "cmn:筋道"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "cmn:黏",
+   "cmn:糯",
+   "cmn:粘牙"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "cmn:糯",
+   "cmn:黏",
+   "cmn:粘牙"
+  ],
+  "note": "Pleasant glutinous stickiness is a separate adjective."
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "cmn:稠",
+   "cmn:浓稠",
+   "cmn:黏稠",
+   "cmn:稀"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "cmn:稠",
+   "cmn:稀",
+   "cmn:黏稠"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "cmn:胶质"
+  ],
+  "note": "Close: said of collagen-rich food. Set jelly is described by 弹 and 滑."
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "cmn:胶质",
+   "cmn:Q弹"
+  ],
+  "note": "Jelly and konjac are praised as Q弹."
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "cmn:柴",
+   "cmn:渣",
+   "cmn:塞牙"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "cmn:柴",
+   "cmn:渣",
+   "cmn:塞牙"
+  ],
+  "note": "Stringy meat, fibrous residue, and fibres caught in the teeth."
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "cmn:沙",
+   "cmn:沙沙",
+   "cmn:颗粒感",
+   "cmn:牙碜",
+   "cmn:粗糙"
+  ],
+  "note": "Pleasant grain and unwelcome grit are separate words."
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "cmn:沙",
+   "cmn:起沙",
+   "cmn:牙碜",
+   "cmn:颗粒感"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "cmn:面#2",
+   "cmn:粉糯"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "cmn:面#2",
+   "cmn:粉糯"
+  ],
+  "note": "Floury potato and chestnut; 面 also covers mealy apple."
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "cmn:松软",
+   "cmn:暄软",
+   "cmn:蓬松",
+   "cmn:暄"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "cmn:松软",
+   "cmn:暄软",
+   "cmn:蓬松"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "cmn:细腻",
+   "cmn:丝滑",
+   "cmn:绵密",
+   "cmn:顺滑"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "cmn:细腻",
+   "cmn:丝滑",
+   "cmn:顺滑"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "cmn:入口即化"
+  ],
+  "note": "Set phrase."
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "cmn:入口即化",
+   "cmn:流心"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "cmn:入口即化"
+  ],
+  "note": "Shares the melting phrase; dissolving alone has only the verb 化开."
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "cmn:入口即化"
+  ],
+  "note": "As the axis."
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "cmn:爆浆",
+   "cmn:爆汁",
+   "cmn:流心"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "cmn:爆浆",
+   "cmn:爆汁"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "cmn:拉丝"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "cmn:拉丝"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "cmn:糊口",
+   "cmn:挂壁",
+   "cmn:腻"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "cmn:糊口",
+   "cmn:腻"
+  ],
+  "note": "Coating film as a fault. 挂壁 is about the glass or bowl more than the mouth."
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "cmn:陈皮味"
+  ],
+  "note": "Rests on one named flavour type, aged tangerine peel; no word for citrus as a class. 果香 is wider, 柑橘香 is a free source form."
+ },
+ "ax44.s0": {
+  "status": "word",
+  "words": [
+   "cmn:陈皮味"
+  ],
+  "note": "One of the 24 Sichuan flavour types. Fresh orange and mandarin by source (橙子味, 橘子味)."
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "柠檬味, 柠檬香. 木姜子味 (litsea) is lemony but is itself source plus 味."
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "青柠味. 藤椒味 is only reminiscent of lime."
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "柚子味, 西柚味, 柚香."
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "柑橘味; perfume copy says 柑橘调, a source noun plus the generic 调."
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "cmn:果香"
+  ],
+  "note": "General word for fruit aroma only; berries are not named as a class."
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "草莓味, 树莓味, 蔓越莓味. The card 草莓香 is a grape term."
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "蓝莓味, 黑加仑味."
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "杨梅味, 石榴味, 沙棘味."
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "cmn:玫瑰香",
+   "cmn:草莓香"
+  ],
+  "note": "Grape-science aroma types: Muscat and labrusca. Plain grape is 葡萄味."
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "草莓酱味, 果酱味."
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "cmn:果香"
+  ],
+  "note": "General word only."
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "芒果味, 菠萝味, 榴莲味, 荔枝香."
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "椰香, 椰子味. Frequent on menus, but in no dictionary or standard consulted and with no sense beyond the source."
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "香蕉味."
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "哈密瓜味, 西瓜味."
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "菠萝罐头味, 芒果干味."
+ },
+ "ax47": {
+  "status": "word",
+  "words": [
+   "cmn:果香",
+   "cmn:花果香"
+  ],
+  "note": "General words, both used as tasting terms."
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "桃子味, 蜜桃香, 青梅味. 蜜桃香 appears in tea notes as a comparison, not as a named type."
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "苹果味, 梨味."
+ },
+ "ax47.s2": {
+  "status": "word",
+  "words": [
+   "cmn:熟果香"
+  ],
+  "note": "Tea descriptor for ripe pulp. Pies and jams by source."
+ },
+ "ax48": {
+  "status": "word",
+  "words": [
+   "cmn:枣香"
+  ],
+  "note": "Rests on jujube alone; other dried fruit by source (葡萄干味, 果干味)."
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "葡萄干味, 蜜饯味."
+ },
+ "ax48.s1": {
+  "status": "word",
+  "words": [
+   "cmn:枣香"
+  ],
+  "note": "Entry in the baijiu terminology standard, also a tea term. Dried longan by source (桂圆味)."
+ },
+ "ax48.s2": {
+  "status": "word",
+  "words": [
+   "cmn:梅子香"
+  ],
+  "note": "梅子香 is a settled term for aged tea; everyday speech still names the source: 话梅味, 山楂味."
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "果脯味, 果酱味."
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "cmn:花香",
+   "cmn:芳香"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "cmn:兰花香",
+   "cmn:黄栀香",
+   "cmn:茉莉香",
+   "cmn:鲜灵"
+  ],
+  "note": "Names of tea aroma types; 鲜灵 is a quality word for jasmine tea. Lily, tuberose and the rest by source."
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "玫瑰花香, 樱花味, 荷花香. The card 玫瑰香 is settled only as a grape term; 荷香 in food and tea means lotus leaf."
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "薰衣草味, 紫罗兰香."
+ },
+ "ax49.s3": {
+  "status": "word",
+  "words": [
+   "cmn:桂花香",
+   "cmn:蜜香"
+  ],
+  "note": "桂花香 is a Dancong tea type; 蜜香 is a standard term in baijiu."
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "菊花香, 洛神花味."
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "cmn:脂粉气",
+   "cmn:粉香"
+  ],
+  "note": "脂粉气 is a dictionary word; 粉香 is perfumers' usage. Soap and shampoo by source (肥皂味)."
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are chemistry terms only."
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "cmn:青草香",
+   "cmn:青气",
+   "cmn:青滋香"
+  ],
+  "note": "Liked, disliked and technical words."
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "cmn:青草香",
+   "cmn:青气",
+   "cmn:草腥",
+   "cmn:稻香"
+  ],
+  "note": "青草香 is in the baijiu standard; 稻香 is a dictionary word for ripe rice in the field. Hay by source."
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "cmn:荷香",
+   "cmn:嫩香",
+   "cmn:青滋香"
+  ],
+  "note": "Tea terms for lotus leaf and tender buds, perfumers' term for leaf. Bamboo and zongzi leaf (竹香, 粽叶香) are source forms."
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "cmn:生青",
+   "cmn:豆腥"
+  ],
+  "note": "Unripe green and raw beany."
+ },
+ "ax50.s3": {
+  "status": "word",
+  "words": [
+   "cmn:青滋香"
+  ],
+  "note": "Rests on perfumery alone: the class is typified by leaf alcohol."
+ },
+ "ax50.s4": {
+  "status": "word",
+  "words": [
+   "cmn:青气"
+  ],
+  "note": "Tea term covering fresh leaf; hedge, aloe and cactus by source."
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "cmn:药香",
+   "cmn:药味"
+  ],
+  "note": "Only the medicinal side has words; kitchen herbs by source."
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "罗勒味, 迷迭香味, 香菜味."
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "薄荷味, 薄荷香. The cooling itself is 清凉 (ax14)."
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "紫苏味, 艾草香, 香茅味. 木姜子味 follows the same pattern."
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "cmn:药香",
+   "cmn:药味",
+   "cmn:樟香"
+  ],
+  "note": "Praise and complaint; 樟香 is the camphor note of aged pu'er."
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "枇杷膏味, 花草茶味."
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "cmn:蒜泥",
+   "cmn:葱油",
+   "cmn:豆腥"
+  ],
+  "note": "Named flavours for alliums and a fault word for beans; vegetables as a class only by source (青菜味)."
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "cmn:蒜泥",
+   "cmn:葱油"
+  ],
+  "note": "蒜泥 is a named Sichuan flavour type, 葱油 a fixed name of a flavoured oil and its taste. 蒜香 and 葱香 are source forms."
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "白菜味, 萝卜味."
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "红薯味, 芋头味, 胡萝卜味."
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "cmn:豆腥"
+  ],
+  "note": "Raw soya beans, bean sprouts and edamame only. Tomato, pepper and maize by source (青椒味, 玉米香)."
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "芹菜味, 香椿味."
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "煮白菜味, 橄榄味. 闷味 names stuffy stewing, not a vegetable."
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "cmn:土腥",
+   "cmn:霉味"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "蘑菇味, 菌香, 菌菇香, 松露味. No dictionary or trade term for mushroom aroma found."
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "cmn:土腥",
+   "cmn:土味"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "cmn:土腥",
+   "cmn:土味"
+  ],
+  "note": "Said of beetroot, lotus root and burdock."
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "cmn:霉味",
+   "cmn:陈味"
+  ],
+  "note": "Both are terms in tea judging; 霉味 also in baijiu."
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "山洞的气味, 堆肥味."
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "cmn:木香"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "cmn:松香",
+   "cmn:松烟香",
+   "cmn:膏香"
+  ],
+  "note": "Pine, pine smoke and balsamic resins."
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "cmn:木香",
+   "cmn:檀香",
+   "cmn:樟香"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax54.s2": {
+  "status": "word",
+  "words": [
+   "cmn:木香",
+   "cmn:西普调"
+  ],
+  "note": "木香 is also the perfumers' class name; 西普调 is the oakmoss family."
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "皮革味, 旧书味, 纸箱味."
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "森林的气息."
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "cmn:五香",
+   "cmn:肉桂香"
+  ],
+  "note": "五香 is the everyday word for warm mixed spice."
+ },
+ "ax55.s0": {
+  "status": "word",
+  "words": [
+   "cmn:肉桂香"
+  ],
+  "note": "A Dancong tea type and the note of Wuyi Rougui. Clove and nutmeg by source."
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "八角味, 大料味, 茴香味. 五香 is the blend."
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "cmn:豆香#2"
+  ],
+  "note": "Rests on perfumery alone: the tonka and vanillin class. Everyday 香草味 is a source form."
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "cmn:五香"
+  ],
+  "note": "Dictionary word for the blend and its flavour."
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "肉桂卷味, 香草奶昔味."
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "cmn:辛香"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax56.s0": {
+  "status": "word",
+  "words": [
+   "cmn:糊辣",
+   "cmn:煳香",
+   "cmn:红油"
+  ],
+  "note": "Fried and oil-steeped dried chilli, named flavour types."
+ },
+ "ax56.s1": {
+  "status": "word",
+  "words": [
+   "cmn:椒香",
+   "cmn:椒麻"
+  ],
+  "note": "Sichuan pepper; black pepper by source (黑胡椒味)."
+ },
+ "ax56.s2": {
+  "status": "word",
+  "words": [
+   "cmn:姜汁",
+   "cmn:芥末味"
+  ],
+  "note": "Named Sichuan flavour types."
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [
+   "cmn:孜然味",
+   "cmn:咖喱味"
+  ],
+  "note": "孜然味, 咖喱味. Both have cards, but are source plus 味."
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "cmn:椒盐",
+   "cmn:刺鼻"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "cmn:坚果香"
+  ],
+  "note": "Entry in the baijiu standard, general in coffee."
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "cmn:栗香",
+   "cmn:杏仁香"
+  ],
+  "note": "Tea terms. Walnut and hazelnut by source."
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "cmn:豆香"
+  ],
+  "note": "Entry in the baijiu standard and everyday for soya. Peanut by source (花生味)."
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "cmn:芝麻香",
+   "cmn:麻酱"
+  ],
+  "note": "芝麻香 is in the baijiu standard; 麻酱 is a named flavour type."
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "cmn:哈喇味",
+   "cmn:炒香"
+  ],
+  "note": "Rancid and roasted states."
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "cmn:焦香"
+  ],
+  "note": "Entry in the baijiu standard and everyday."
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "cmn:焦香"
+  ],
+  "note": "For crust and toast. Bread and cake by source; 面香 and 麦香 are source forms."
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "cmn:米香",
+   "cmn:粮香",
+   "cmn:高火香"
+  ],
+  "note": "Standard terms in baijiu and tea."
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "咖啡香, 可可香, 巧克力味."
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "cmn:锅气",
+   "cmn:爆香"
+  ],
+  "note": "Wok aroma; frying in general by source (油炸味)."
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "蛋糕味, 曲奇味."
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "cmn:甜香"
+  ],
+  "note": "Entry in the baijiu standard and everyday."
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "cmn:焦糖香"
+  ],
+  "note": "焦糖香 is a settled tasting term for tea and coffee."
+ },
+ "ax59.s1": {
+  "status": "word",
+  "words": [
+   "cmn:蜜汁"
+  ],
+  "note": "Fixed name for glazed sweetness. Sugars and syrups by source (红糖味)."
+ },
+ "ax59.s2": {
+  "status": "word",
+  "words": [
+   "cmn:蜜香"
+  ],
+  "note": "Entry in the baijiu standard and a tea term."
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "糖果味, 棉花糖味."
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "焦糖苹果味, 拔丝地瓜的香."
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are chemistry terms only."
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "cmn:奶香",
+   "cmn:乳香"
+  ],
+  "note": "乳香 is the wording of dairy standards."
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "cmn:奶香",
+   "cmn:乳香",
+   "cmn:奶腥"
+  ],
+  "note": "Good and bad sides. Butter by source (黄油味)."
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "芝士味, 奶酪味."
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "酸奶味."
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "奶茶味, 冰淇淋味."
+ },
+ "ax60.s4": {
+  "status": "word",
+  "words": [
+   "cmn:豆香"
+  ],
+  "note": "For soya milk; oat and rice milks by source."
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "cmn:酒香",
+   "cmn:酱香",
+   "cmn:酵香"
+  ],
+  "note": "No single word for fermented; three separate fields."
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "cmn:酒香",
+   "cmn:陈酿香"
+  ],
+  "note": "Wine uses 陈酿香 for bouquet."
+ },
+ "ax61.s1": {
+  "status": "word",
+  "words": [
+   "cmn:酱香",
+   "cmn:窖香",
+   "cmn:曲香",
+   "cmn:糟香",
+   "cmn:酒香"
+  ],
+  "note": "The densest professional aroma field in the language."
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "cmn:醇香",
+   "cmn:酒气"
+  ],
+  "note": "Aroma of alcohol, and its smell on a person. Single spirits by source."
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "cmn:酵香"
+  ],
+  "note": "Hops by source (酒花香)."
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "cmn:泡椒",
+   "cmn:糟辣"
+  ],
+  "note": "Pickled and fermented chilli. 醋香, 酸菜味 and 酸笋味 are source forms."
+ },
+ "ax61.s5": {
+  "status": "word",
+  "words": [
+   "cmn:酱香",
+   "cmn:豉香"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax61.s6": {
+  "status": "word",
+  "words": [
+   "cmn:岩韵",
+   "cmn:毫香",
+   "cmn:嫩香"
+  ],
+  "note": "Tea-judging terms."
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "cmn:还原味",
+   "cmn:硫味"
+  ],
+  "note": "Wine and baijiu fault terms. Solvents by source (指甲油味)."
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "cmn:馊",
+   "cmn:酸臭",
+   "cmn:腐臭"
+  ],
+  "note": "A dedicated adjective for spoiled cooked food."
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "cmn:膻",
+   "cmn:脂香",
+   "cmn:腥"
+  ],
+  "note": "Mostly off-odours; the good smell of meat is 肉香, a source form."
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "cmn:膻",
+   "cmn:腊味"
+  ],
+  "note": "Mutton and cured meat. Beef and pork by source."
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "cmn:蛋腥"
+  ],
+  "note": "Fault only; good poultry aroma by source (鸡汤味)."
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "cmn:血腥"
+  ],
+  "note": "Dictionary word. Offal by source."
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "cmn:卤香",
+   "cmn:脂香"
+  ],
+  "note": "Spiced braising and rendered fat."
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "cmn:膻",
+   "cmn:臊",
+   "cmn:动物香"
+  ],
+  "note": "Two everyday adjectives and a perfumers' class."
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "cmn:汗味",
+   "cmn:臊"
+  ],
+  "note": "汗味 is in the baijiu standard. 狐臭 and 口臭 are dictionary words for body smells, not flavour words, so not carded."
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "cmn:烟熏味"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "cmn:煳",
+   "cmn:焦",
+   "cmn:焦臭"
+  ],
+  "note": "Burnt in the pan, charred, and foul when burnt."
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "cmn:松烟香",
+   "cmn:烟熏味",
+   "cmn:腊香"
+  ],
+  "note": "松烟香 is a tea-judging term."
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "烟味, 雪茄味. 烟味 is ambiguous between smoke and tobacco."
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "cmn:檀香",
+   "cmn:火药味",
+   "cmn:熏香"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "cmn:焦臭"
+  ],
+  "note": "Burnt rubber, hair and plastic together; single ones by source."
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "cmn:海腥",
+   "cmn:鱼腥"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "cmn:海腥"
+  ],
+  "note": "No settled word of praise for sea air. Seaweed by source (海苔味)."
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "cmn:鱼腥",
+   "cmn:腥",
+   "cmn:泥腥"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "cmn:海腥"
+  ],
+  "note": "Raw shellfish; cooked prawn and crab by source (虾味)."
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "cmn:矿物感",
+   "cmn:岩韵",
+   "cmn:铁锈味"
+  ],
+  "note": "Wine, tea and iron."
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "汽油味, 消毒水味, 塑料味."
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "cmn:浓",
+   "cmn:淡",
+   "cmn:浓郁",
+   "cmn:寡淡",
+   "cmn:清淡",
+   "cmn:味同嚼蜡"
+  ],
+  "note": "Finely graded at both ends."
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "cmn:醇",
+   "cmn:醇厚",
+   "cmn:圆润",
+   "cmn:厚",
+   "cmn:柔和"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "cmn:层次",
+   "cmn:协调",
+   "cmn:平衡"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "cmn:回味",
+   "cmn:回甘",
+   "cmn:喉韵",
+   "cmn:余味",
+   "cmn:后味"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "cmn:下饭",
+   "cmn:开胃",
+   "cmn:解腻",
+   "cmn:入味",
+   "cmn:提鲜"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "cmn:香",
+   "cmn:臭",
+   "cmn:味儿",
+   "cmn:风味",
+   "cmn:滋味"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "cmn:陈香",
+   "cmn:陈味"
+  ],
+  "note": "Welcome and unwelcome ageing are separate words."
+ },
+ "ax72": {
+  "status": "word",
+  "words": [
+   "cmn:爽",
+   "cmn:爽脆",
+   "cmn:爽滑"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "cmn:嫩",
+   "cmn:老"
+  ],
+  "note": "A basic pair of adjectives."
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "cmn:紧实",
+   "cmn:松散",
+   "cmn:瓷实",
+   "cmn:坨"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "cmn:润",
+   "cmn:滋润",
+   "cmn:油润"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "cmn:回软",
+   "cmn:皮",
+   "cmn:艮"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "cmn:化渣",
+   "cmn:渣",
+   "cmn:塞牙"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "cmn:噎",
+   "cmn:顺"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "cmn:外焦里嫩",
+   "cmn:外酥里嫩",
+   "cmn:皮脆肉嫩"
+  ],
+  "note": "Settled everyday words."
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "cmn:嘎嘣",
+   "cmn:咔嚓",
+   "cmn:咯吱",
+   "cmn:嘎吱"
+  ],
+  "note": "Settled everyday words."
+ }
+}

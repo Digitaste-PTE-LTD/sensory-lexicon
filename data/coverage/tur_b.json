@@ -1,0 +1,1317 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "tur:yağlı"
+  ],
+  "note": "one everyday word for fatty, oily and greasy"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "tereyağı, zeytinyağı, kuyruk yağı + kokusu or tadı; -lı adjectives (tereyağlı) mean containing it"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "tur:ransit",
+   "tur:acımak"
+  ],
+  "note": "ransit is trade language; people say the fat has turned bitter (acımak). No word for fat as a taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "tur:kremamsı",
+   "tur:kaymak gibi"
+  ],
+  "note": "kremamsı in recipes and trade, kaymak gibi (like clotted cream) in speech"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "tur:yağlı",
+   "tur:vıcık vıcık",
+   "tur:ağır"
+  ],
+  "note": "approval or reproach comes from context; vıcık vıcık for swimming in grease"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "tur:buruk",
+   "tur:burukluk",
+   "tur:kekre",
+   "tur:kekremsi",
+   "tur:burmak"
+  ],
+  "note": "cards in part A; buruk is both the everyday and the tea trade word"
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "named by the food: unripe quince or persimmon, strong tea; tanen is technical"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "tur:burukluk",
+   "tur:burmak",
+   "tur:kadifemsi"
+  ],
+  "note": "no everyday scale of coarse to fine; kadifemsi is wine and coffee language"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "tur:kuru",
+   "tur:kepekli"
+  ],
+  "note": "kuru is general, kepekli only for a mealy apple"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "tur:kuru"
+  ],
+  "note": "dry crumb and dry powder both fall under kuru"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "tur:sulu",
+   "tur:kütür kütür"
+  ],
+  "note": "sulu also means saucy and watery; kütür kütür is crisp and juicy together"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "tur:sulu",
+   "tur:kütür kütür"
+  ],
+  "note": "peach is sulu, watermelon and cucumber kütür kütür"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "tur:kaygan",
+   "tur:sümüksü",
+   "tur:salyalanmak"
+  ],
+  "note": "no word praises slipperiness; slime is a fault"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "tur:kaygan",
+   "tur:sümüksü",
+   "tur:salyalanmak"
+  ],
+  "note": "salyalanmak is almost only for okra"
+ },
+ "ax24": {
+  "status": "none",
+  "words": [],
+  "note": "mumsu (waxy) turns up as an odour note in dairy panels, not as a settled mouthfeel word"
+ },
+ "ax24.s0": {
+  "status": "none",
+  "words": [],
+  "note": "mumsu (waxy) turns up as an odour note in dairy panels, not as a settled mouthfeel word"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "tur:tebeşirimsi"
+  ],
+  "note": "cheese panels only; everyday speech has no word"
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "tur:tebeşirimsi"
+  ],
+  "note": "cheese panels only"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "tur:yumuşak",
+   "tur:yumuşacık",
+   "tur:sert",
+   "tur:katı",
+   "tur:taş gibi",
+   "tur:kulak memesi kıvamı"
+  ],
+  "note": "sert covers hard, tough and firm; katı is about not flowing"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "tur:yumuşak",
+   "tur:sert",
+   "tur:katı",
+   "tur:taş gibi"
+  ],
+  "note": "no separate words for soft solids and for hard sweets"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "tur:çıtır",
+   "tur:çıtır çıtır",
+   "tur:gevrek",
+   "tur:gevremek",
+   "tur:kıtır",
+   "tur:kıtır kıtır",
+   "tur:kütür kütür"
+  ],
+  "note": "richest field: dry crispness (çıtır, kıtır) kept apart from juicy crispness (kütür)"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "tur:çıtır çıtır",
+   "tur:kıtır kıtır",
+   "tur:kütür kütür"
+  ],
+  "note": "each sound word selects its own foods"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "tur:gevrek",
+   "tur:ağızda dağılmak",
+   "tur:kat kat",
+   "tur:ufalanmak"
+  ],
+  "note": "crumbling and layering are named apart; no single word like Mandarin su"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "tur:ağızda dağılmak",
+   "tur:kat kat"
+  ],
+  "note": "shortbread is ağızda dağılan, puff pastry and baklava kat kat"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "tur:esnek",
+   "tur:sünger gibi"
+  ],
+  "note": "technical or by comparison; bounce as a pleasure has no everyday name"
+ },
+ "ax29.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "lastik gibi (rubbery) as a complaint, sünger gibi for cake; no praise word for fish-ball bounce"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "tur:lastik gibi",
+   "tur:kayış gibi",
+   "tur:sinirli",
+   "tur:sakız gibi"
+  ],
+  "note": "nearly all are complaints; pleasant chewiness has no settled word"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "tur:lastik gibi",
+   "tur:kayış gibi"
+  ],
+  "note": "squid and tough meat"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "tur:yapışkan",
+   "tur:yapış yapış",
+   "tur:sakız gibi"
+  ],
+  "note": "sticking to hand, tooth and palate not separated"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "tur:yapışkan",
+   "tur:yapış yapış"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "tur:kıvam",
+   "tur:koyu",
+   "tur:akışkan",
+   "tur:helmeli",
+   "tur:özleşmek",
+   "tur:ağdalı",
+   "tur:sulu",
+   "tur:cıvık"
+  ],
+  "note": "kıvam names the dimension itself; helmeli is thickness from bean starch"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "tur:sulu",
+   "tur:akışkan",
+   "tur:koyu",
+   "tur:ağdalı"
+  ],
+  "note": "a usable scale from thin to syrupy"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "tur:pelte gibi"
+  ],
+  "note": "compared with the home-made starch jelly pelte"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "tur:pelte gibi"
+  ],
+  "note": "imported gelatine jelly is described with jöle gibi, not settled"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "tur:lifli",
+   "tur:tel tel",
+   "tur:kılçıklı"
+  ],
+  "note": "tel tel is praise for pull-apart meat"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "tur:lifli",
+   "tur:tel tel",
+   "tur:kılçıklı",
+   "tur:kart"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "tur:pütürlü",
+   "tur:kumlu",
+   "tur:şekerlenmek",
+   "tur:kesik"
+  ],
+  "note": "kumlu is mostly literal grit outside the trade"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "tur:kumlu",
+   "tur:şekerlenmek",
+   "tur:pütürlü"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "tur:kepekli",
+   "tur:helva gibi"
+  ],
+  "note": "bad mealiness (apple) and good mealiness (beans) have different words"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "tur:kepekli",
+   "tur:helva gibi"
+  ],
+  "note": "no fixed word for a floury potato; unlu patates not confirmed"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "tur:pamuk gibi",
+   "tur:pofuduk",
+   "tur:puf puf",
+   "tur:kabarık",
+   "tur:sünger gibi"
+  ],
+  "note": "lively field centred on yeast baking"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "tur:pamuk gibi",
+   "tur:sünger gibi",
+   "tur:köpüklü"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "tur:pürüzsüz",
+   "tur:kaymak gibi",
+   "tur:kadifemsi"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "tur:pürüzsüz",
+   "tur:kaymak gibi",
+   "tur:kremamsı",
+   "tur:kadifemsi"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "tur:ağızda erimek",
+   "tur:erimek",
+   "tur:ağızda dağılmak",
+   "tur:lokum gibi"
+  ],
+  "note": "erimek of pickles means going mushy"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "tur:ağızda erimek",
+   "tur:lokum gibi"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "tur:ağızda erimek",
+   "tur:erimek"
+  ],
+  "note": "melting and dissolving not distinguished"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "tur:ağızda erimek"
+  ],
+  "note": "pişmaniye and candyfloss"
+ },
+ "ax41": {
+  "status": "unsure",
+  "words": [],
+  "note": "one search found no settled Turkish word; free phrases with patlamak or akmak, to burst or to run, are possible"
+ },
+ "ax41.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "one search found no settled Turkish word; free phrases with patlamak or akmak, to burst or to run, are possible"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "tur:sünmek",
+   "tur:ağdalı",
+   "tur:sakız gibi"
+  ],
+  "note": "sünmek for cheese; plain uzamak, to lengthen, is as common"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "tur:sünmek",
+   "tur:ağdalı"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax43": {
+  "status": "unsure",
+  "words": [],
+  "note": "one search found no headword; phrases such as sticking to the palate are possible"
+ },
+ "ax43.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "one search found no headword; phrases such as sticking to the palate are possible"
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu or X kokulu; -lı adjectives (limonlu) mean containing it. Narenciye and turunçgil are fruit classes, not smell words"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu or X kokulu; -lı adjectives (limonlu) mean containing it. Narenciye and turunçgil are fruit classes, not smell words"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu or X kokulu; -lı adjectives (limonlu) mean containing it. Narenciye and turunçgil are fruit classes, not smell words"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu or X kokulu; -lı adjectives (limonlu) mean containing it. Narenciye and turunçgil are fruit classes, not smell words"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu or X kokulu; -lı adjectives (limonlu) mean containing it. Narenciye and turunçgil are fruit classes, not smell words"
+ },
+ "ax44.s4": {
+  "status": "word",
+  "words": [
+   "tur:bergamotlu"
+  ],
+  "note": "tea word; other citrus products by the X kokusu pattern"
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı (çilek aromalı); no cover word for berries as a scent"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı (çilek aromalı); no cover word for berries as a scent"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı (çilek aromalı); no cover word for berries as a scent"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı (çilek aromalı); no cover word for berries as a scent"
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı (çilek aromalı); no cover word for berries as a scent"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı (çilek aromalı); no cover word for berries as a scent"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı; meyvemsi is the only general word and in olive oil means fresh olive"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı; meyvemsi is the only general word and in olive oil means fresh olive"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı; meyvemsi is the only general word and in olive oil means fresh olive"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu, X aromalı; meyvemsi is the only general word and in olive oil means fresh olive"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; kuru meyve names the foods"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; kuru meyve names the foods"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; kuru meyve names the foods"
+ },
+ "ax48.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; kuru meyve names the foods"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; kuru meyve names the foods"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "tur:çiçeksi",
+   "tur:burcu burcu",
+   "tur:baygın"
+  ],
+  "note": "çiçeksi is trade language; burcu burcu is how flower scent travels"
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "yasemin, hanımeli, portakal çiçeği + kokusu; baygın describes their heaviness, not their source"
+ },
+ "ax49.s1": {
+  "status": "word",
+  "words": [
+   "tur:gül suyu"
+  ],
+  "note": "rose is the one flower fixed in the kitchen"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu: lavanta, menekşe, ıhlamur, mimoza"
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu: lavanta, menekşe, ıhlamur, mimoza"
+ },
+ "ax49.s4": {
+  "status": "word",
+  "words": [
+   "tur:ıtırlı"
+  ],
+  "note": "from the scented geranium; carnation by pattern"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "tur:kolonya",
+   "tur:ıtırlı"
+  ],
+  "note": "cologne is a cultural reference smell"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "tur:otsu"
+  ],
+  "note": "technical; everyday speech says it smells of grass (ot, çimen kokuyor)"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "tur:otsu"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax50.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "yaprak kokusu, domates yaprağı kokusu"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "tur:ham"
+  ],
+  "note": "part A card; about unripeness more than a smell"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu"
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [],
+  "note": "kekik, nane, fesleğen, adaçayı + kokusu; kekikli and naneli mean containing it. Mentollü is a cooling word in part A"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "kekik, nane, fesleğen, adaçayı + kokusu; kekikli and naneli mean containing it. Mentollü is a cooling word in part A"
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "kekik, nane, fesleğen, adaçayı + kokusu; kekikli and naneli mean containing it. Mentollü is a cooling word in part A"
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "kekik, nane, fesleğen, adaçayı + kokusu; kekikli and naneli mean containing it. Mentollü is a cooling word in part A"
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "kekik, nane, fesleğen, adaçayı + kokusu; kekikli and naneli mean containing it. Mentollü is a cooling word in part A"
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "kekik, nane, fesleğen, adaçayı + kokusu; kekikli and naneli mean containing it. Mentollü is a cooling word in part A"
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "sarımsak, soğan, lahana, domates + kokmak or kokusu"
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sarımsak, soğan, lahana, domates + kokmak or kokusu"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sarımsak, soğan, lahana, domates + kokmak or kokusu"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sarımsak, soğan, lahana, domates + kokmak or kokusu"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "sarımsak, soğan, lahana, domates + kokmak or kokusu"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "sarımsak, soğan, lahana, domates + kokmak or kokusu"
+ },
+ "ax52.s5": {
+  "status": "word",
+  "words": [
+   "tur:meyvemsi",
+   "tur:kızışma"
+  ],
+  "note": "olive oil language: scent of fresh olives and of olives heated in the heap"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "tur:küf kokmak",
+   "tur:toprak kokusu",
+   "tur:rutubet kokusu",
+   "tur:sası"
+  ],
+  "note": "mustiness is well covered, mushrooms are not"
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "mantar kokusu, which in wine means cork taint; mantarsı is a botanical or shape word"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "tur:toprak kokusu"
+  ],
+  "note": "no single word for petrichor"
+ },
+ "ax53.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "tur:küf kokmak",
+   "tur:rutubet kokusu",
+   "tur:sası",
+   "tur:mantar kokusu"
+  ],
+  "note": "sası is mostly dialectal"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu"
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "tur:odunsu",
+   "tur:sakızlı"
+  ],
+  "note": "odunsu is trade language"
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "tur:sakızlı"
+  ],
+  "note": "mastic; pine by the pattern çam kokusu, reçine kokusu"
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "tur:odunsu"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sandal ağacı, sedir, deri + kokusu"
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "sandal ağacı, sedir, deri + kokusu"
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "sandal ağacı, sedir, deri + kokusu"
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [],
+  "note": "tarçın, karanfil, vanilya + kokusu; tarçınlı, vanilyalı mean containing it"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "tarçın, karanfil, vanilya + kokusu; tarçınlı, vanilyalı mean containing it"
+ },
+ "ax55.s1": {
+  "status": "word",
+  "words": [
+   "tur:anasonlu"
+  ],
+  "note": "signature smell of rakı"
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "tarçın, karanfil, vanilya + kokusu; tarçınlı, vanilyalı mean containing it"
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "tur:baharatlı"
+  ],
+  "note": "part A card; spiced in general"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "tarçın, karanfil, vanilya + kokusu; tarçınlı, vanilyalı mean containing it"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "tur:isot",
+   "tur:çemen kokusu",
+   "tur:baharatlı"
+  ],
+  "note": "isot and baharatlı are part A cards"
+ },
+ "ax56.s0": {
+  "status": "word",
+  "words": [
+   "tur:isot"
+  ],
+  "note": "part A card, smoky dark Urfa pepper"
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "karabiber, zencefil + kokusu"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "karabiber, zencefil + kokusu"
+ },
+ "ax56.s3": {
+  "status": "word",
+  "words": [
+   "tur:çemen kokusu"
+  ],
+  "note": "fenugreek with garlic; cumin by the pattern kimyon kokusu"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "tur:keskin",
+   "tur:burnunun direğini kırmak"
+  ],
+  "note": "keskin is a part A card"
+ },
+ "ax57": {
+  "status": "source_only",
+  "words": [],
+  "note": "fındık, ceviz, susam, tahin + kokusu; fındığımsı only in coffee texts"
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "fındık, ceviz, susam, tahin + kokusu; fındığımsı only in coffee texts"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "fındık, ceviz, susam, tahin + kokusu; fındığımsı only in coffee texts"
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "fındık, ceviz, susam, tahin + kokusu; fındığımsı only in coffee texts"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "tur:kavrulmuş",
+   "tur:ransit"
+  ],
+  "note": "roasted and rancid states"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "tur:kavrulmuş",
+   "tur:közlenmiş",
+   "tur:buram buram"
+  ],
+  "note": "roasting method decides the word"
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "tur:pişkin",
+   "tur:ekşi mayalı",
+   "tur:çiğ kokusu"
+  ],
+  "note": "fresh bread itself by the pattern ekmek kokusu"
+ },
+ "ax58.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pilav, mısır + kokusu"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "tur:kavrulmuş"
+  ],
+  "note": "coffee itself by the pattern kahve kokusu"
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "tur:közlenmiş",
+   "tur:nar gibi"
+  ],
+  "note": "frying smell is kızartma kokusu"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "kek, kurabiye + kokusu"
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel, pekmez, bal + kokusu; şekerlenmek and ballanmak are not smell words"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel, pekmez, bal + kokusu; şekerlenmek and ballanmak are not smell words"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel, pekmez, bal + kokusu; şekerlenmek and ballanmak are not smell words"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel, pekmez, bal + kokusu; şekerlenmek and ballanmak are not smell words"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel, pekmez, bal + kokusu; şekerlenmek and ballanmak are not smell words"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamel, pekmez, bal + kokusu; şekerlenmek and ballanmak are not smell words"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax60": {
+  "status": "source_only",
+  "words": [],
+  "note": "süt, tereyağı, peynir + kokusu; sütsü and peynirsi are look-alike adjectives, rare for smell"
+ },
+ "ax60.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "süt, tereyağı, peynir + kokusu; sütsü and peynirsi are look-alike adjectives, rare for smell"
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "süt, tereyağı, peynir + kokusu; sütsü and peynirsi are look-alike adjectives, rare for smell"
+ },
+ "ax60.s2": {
+  "status": "word",
+  "words": [
+   "tur:kesik"
+  ],
+  "note": "turned milk; yogurt by the pattern yoğurt kokusu"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "süt, tereyağı, peynir + kokusu; sütsü and peynirsi are look-alike adjectives, rare for smell"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "süt, tereyağı, peynir + kokusu; sütsü and peynirsi are look-alike adjectives, rare for smell"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "tur:ekşi mayalı",
+   "tur:ekşimek",
+   "tur:kızışma"
+  ],
+  "note": "ekşimek is a part A card"
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "şarap kokusu; şarabımsı occurs in the olive oil method, paired with sirkemsi"
+ },
+ "ax61.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; these ferments are foreign except rakı, whose smell is anason"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; these ferments are foreign except rakı, whose smell is anason"
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "tur:ekşi mayalı"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "tur:sirkemsi"
+  ],
+  "note": "pickles by the pattern turşu kokusu"
+ },
+ "ax61.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "X kokusu; these ferments are foreign except rakı, whose smell is anason"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "çay kokusu; tea has rich words for strength and colour (part A) but not for scent"
+ },
+ "ax61.s7": {
+  "status": "source_only",
+  "words": [],
+  "note": "çürük yumurta kokusu, aseton kokusu"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "tur:kokmak",
+   "tur:kokuşmak",
+   "tur:kokmuş",
+   "tur:leş gibi",
+   "tur:cılk",
+   "tur:sası",
+   "tur:ağırsamak",
+   "tur:ekşimek"
+  ],
+  "note": "stages of spoiling are named; ağırsamak is dialectal for the first step"
+ },
+ "ax62": {
+  "status": "source_only",
+  "words": [],
+  "note": "et, ciğer, kebap + kokusu; no word for appetising meat smell"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "tur:koyun kokusu",
+   "tur:ağır koku"
+  ],
+  "note": "muttony smell only; beef by pattern"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "tur:yumurta kokusu"
+  ],
+  "note": "eggy taint on food and glasses"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "et, ciğer, kebap + kokusu; no word for appetising meat smell"
+ },
+ "ax62.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "et, ciğer, kebap + kokusu; no word for appetising meat smell"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "tur:koyun kokusu",
+   "tur:misk",
+   "tur:amber",
+   "tur:ağır koku"
+  ],
+  "note": "no word matching Mandarin shan"
+ },
+ "ax62.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "ter kokusu, ayak kokusu, ağız kokusu"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "tur:is kokmak",
+   "tur:isli",
+   "tur:yanık kokmak",
+   "tur:tütsü"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "tur:is kokmak",
+   "tur:yanık kokmak",
+   "tur:isli",
+   "tur:kümsümek"
+  ],
+  "note": "soot and scorching kept apart"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "tur:isli",
+   "tur:tütsülü",
+   "tur:füme"
+  ],
+  "note": "three words by register and process"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "tütün kokusu, sigara kokusu"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "tur:tütsü",
+   "tur:buhur"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "tur:koğursu",
+   "tur:yanık kokmak"
+  ],
+  "note": "koğursu, burning wool, is dialectal; rubber and plastic by pattern"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "tur:iyot kokusu"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "tur:iyot kokusu"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax64.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "balık, hamsi, karides + kokusu; no word matching Mandarin xing. Balığımsı only in panels"
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "balık, hamsi, karides + kokusu; no word matching Mandarin xing. Balığımsı only in panels"
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "tur:metalik",
+   "tur:kireçli"
+  ],
+  "note": "part A cards, about taste"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "benzin, gaz, boya, ilaç + kokusu"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "no word; kütür kütür stresses sound and juice, ferahlatıcı refreshment"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "tur:yumuşak",
+   "tur:lokum gibi",
+   "tur:körpe",
+   "tur:kart",
+   "tur:diri",
+   "tur:rafadan",
+   "tur:kayısı kıvamı",
+   "tur:pişkin",
+   "tur:hamur",
+   "tur:hamur gibi",
+   "tur:çamur gibi",
+   "tur:pörsük",
+   "tur:içi geçmek"
+  ],
+  "note": "young tenderness (körpe) kept apart from cooked tenderness"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "tur:tıkız",
+   "tur:tane tane",
+   "tur:lapa",
+   "tur:cıvık",
+   "tur:ufalanmak"
+  ],
+  "note": "tane tane against lapa is the national test for rice"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "tur:nemli"
+  ],
+  "note": "settled everyday word"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "tur:nem almak",
+   "tur:hamurlaşmak",
+   "tur:erimek"
+  ],
+  "note": "damp crisps, soaked pastry and slack pickles each have a verb"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "tur:posalı",
+   "tur:lifli",
+   "tur:kılçıklı"
+  ],
+  "note": "no praise word for leaving no residue"
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "tur:boğazına durmak"
+  ],
+  "note": "only the bad end; içimli in part A is for drinks"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "tur:dışı çıtır içi yumuşak",
+   "tur:kat kat"
+  ],
+  "note": "a set pairing, not a single word"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "tur:çıtır çıtır",
+   "tur:kıtır kıtır",
+   "tur:kütür kütür",
+   "tur:katır kutur",
+   "tur:çıtırdamak"
+  ],
+  "note": "sound words are the texture words"
+ }
+}

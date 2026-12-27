@@ -1,0 +1,77 @@
+card	ind:kebas	gloss	kaku dan hampir mati rasa	'kurang berasa' reads as bland-tasting in a food context, not as numb
+card	ind:kebas	def	Terasa kaku dan hampir mati rasa, tentang lidah, bibir, atau anggota badan.	same: 'kurang berasa' is misleading for numbness
+card	ind:bersoda	note	Campuran air soda, sirop merah, dan susu kental manis dijual dengan nama soda gembira.	the note left out the red syrup, which is part of the drink
+card	ind:magang	note	Dalam percakapan sehari-hari magang hampir selalu berarti berlatih kerja.	readers know only the other sense (intern); the card must say so
+card	ind:magang	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:bangar	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:ketar	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:kindet	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:kohong	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:mamik	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:maung	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+card	ind:sengar	reg	literary	not an everyday word in this sense today; the file marks such dictionary-only words (pedar, senyar) as literary
+food	it0088	name	Garam kecap asin	'Asin kecap asin' is not a noun phrase for a food; it is a kind of salt, like garam bambu
+food	it0275	name	Susu full cream	the name used in shops and recipes; 'susu penuh lemak' is a literal translation
+food	it0308	name	Parutan ubi gunung	ubi alone is sweet potato; yam is ubi gunung elsewhere in this file
+food	it0391	name	Xiaolongbao	'Pangsit berkuah' is dumplings served in soup; the file already has Xiaolongbao telur kepiting
+food	it0487	name	Sea buckthorn	misspelt as one word
+food	fd1589	name	Jus sea buckthorn	misspelt as one word
+food	it0551	name	Pisang tanduk	'Pisang olahan' reads as processed banana; the file uses pisang tanduk for plantain elsewhere
+food	it0810	name	Daun teratai	the file uses teratai for lotus root and lotus seed
+food	fd1196	name	Nasi ketan ayam daun teratai	same: teratai for lotus throughout
+food	it0819	name	Kelobot jagung	standard spelling is kelobot
+food	it0885	name	Ketumbar jawa	Indonesian name of Eryngium foetidum according to PROSEA; ketumbar bolivia belongs to another herb
+food	it1527	name	Brown butter	'Mentega cokelat' reads as chocolate butter; bakers say brown butter
+food	it1548	name	Keju dengan kulit yang dicuci	'Keju cuci kulit' has the words in the wrong order
+food	it1677	name	Oolong Wuyi	batu karang is coral or reef; the tea is the rock tea of Wuyi
+food	it1751	name	Semur babi	the dish name puts semur first, as everywhere else in the file
+food	fd0122	name	French toast	'Roti panggang Prancis' is literal; the file has French toast Hong Kong
+food	fd0484	name	Kue mangkuk	standard spelling mangkuk, as in Nasi mangkuk lauk
+food	fd1855	name	Steel-cut oat	'Oat potong baja' is a word-for-word translation nobody uses
+food	fd1869	name	Tepung oat tanpa sekam	'telanjang' (naked) is a comic literal translation; the grain is hull-less
+food	fd2073	name	Brown sauce Inggris	'Saus cokelat' is chocolate sauce, and is so used in the file
+food	fd2479	name	Uwi tumbuk Afrika	yam is not an Indonesian word; the file uses uwi for ube
+food	fd2686	name	Ikan koan	the usual Indonesian name of grass carp; 'ikan mas rumput' is literal
+food	fd0799	name	Tumis daun ubi jalar	introductions
+food	it1978	name	Lilin	introductions
+food	it1126	name	Resin	introductions
+food	it1771	name	Lahan pertanian dan peternakan	introductions
+food	it0701	name	Kamperfuli	introductions
+food	it0697	name	Kenanga	introductions
+food	it0698	name	Arum dalu	introductions
+food	it1532	name	Asam laktat	introductions
+food	it0337	name	Permen QQ	introductions
+food	fd0968	name	Minuman cincau	introductions
+food	fd0523	name	Tangyuan	introductions
+food	fd0410	name	Singkong goreng	introductions
+food	it1450	name	Kue meringue kering	introductions
+food	fd4649	name	Germknödel (roti kukus isi selai plum)	introductions
+food	fd4650	name	Dampfnudel (roti kukus manis Jerman)	introductions
+food	fd5061	name	Suman	introductions
+food	fd1658	name	Biji nipah (attap)	introductions
+food	it0978	name	Uwi	introductions
+food	it1021	name	Bayam	introductions
+food	it1010	name	Bayam Eropa (spinach)	introductions
+food	it0257	name	Anggur atau arak hangat	introductions
+food	it0523	name	Pasta jambu biji	introductions
+food	fd1721	name	Selai apel pekat	introductions
+food	fd2995	name	Ercis manis (sugar snap)	introductions
+food	fd1260	name	Mi goreng Indonesia	introductions
+food	it1368	name	Mantau	introductions
+food	fd0159	name	Sup ayam santan Thailand (tom kha gai)	introductions
+food	fd2261	name	Kaki sapi	introductions
+food	fd1215	name	Nasi goreng Indonesia	introductions
+food	fd1216	name	Nasi sayur ekonomi	introductions
+food	fd0959	name	Air mata air	introductions
+food	fd2771	name	Kerang kampak	introductions
+food	it1832	name	Sirup mapel asap	introductions
+food	it1899	name	Sidat	introductions
+food	it1466	name	Gula merah tebu	introductions
+food	it1309	name	Kenari (walnut)	introductions
+food	fd2225	name	Ayam kapas (silkie)	introductions
+food	fd4014	name	Tapai	introductions
+food	fd1029	name	Kari kambing	introductions
+food	fd0254	name	Tusuk ayam panggang	introductions
+food	fd0250	name	Babi muda panggang	introductions
+food	fd1415	name	Udang masak kecap	introductions
+food	fd0349	name	Kembang tahu	introductions

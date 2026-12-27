@@ -1,0 +1,44 @@
+{
+ "sense-of-place": {
+  "domain": "whole",
+  "zh": "风土与产地感",
+  "en": "Sense of place",
+  "desc": {
+   "zh": "吃得出从哪儿来：一方水土和做法留在酒、奶酪、蔬菜里的印记，以及它是否忠于产地该有的样子。说的是来历，不是哪一种具体的味道。",
+   "en": "Whether a food or drink tastes of where it comes from: the mark of soil, climate and local practice, and how true it is to the type its origin leads one to expect. It names provenance, not any one taste."
+  },
+  "words": [
+   "fra:terroir",
+   "fra:typicité"
+  ],
+  "why": "Earth and mineral anchors describe an actual smell and ax67 describes harmony. Terroir and typicité are central to how French speakers judge wine, cheese and vegetables, and neither is a note, a structure or a liking."
+ },
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没有甜味”为内容的说法，说酒里残糖少。",
+   "en": "The absence of sweetness as a quality in its own right, graded in wine and cider."
+  },
+  "words": [
+   "fra:sec#2",
+   "fra:brut"
+  ],
+  "why": "Supports the proposal already made under the same key by eng_a: French grades dryness with several legal label terms, and mapping them to sweet hides their meaning."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰镇也不加热，就是所处环境的温度。",
+   "en": "Neither chilled nor heated, at the temperature of the place."
+  },
+  "words": [
+   "fra:chambré",
+   "fra:à température ambiante"
+  ],
+  "why": "Supports the proposal already made under the same key by spa_a: French even has a dedicated verb, chambrer, for bringing red wine to this state."
+ }
+}

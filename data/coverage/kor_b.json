@@ -1,0 +1,1392 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "kor:기름지다",
+   "kor:크리미하다",
+   "kor:녹진하다",
+   "kor:느끼하다"
+  ],
+  "note": "Neutral rich/oily adjective, a dedicated part A word for cloying grease, and a loan for creamy."
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X gireum (dwaeji gireum, lard; ollibeu gireum, olive oil), X hyang."
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "kor:전 내"
+  ],
+  "note": "Only the oxidised side is named. No word for the taste of fatty acids."
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "kor:크리미하다",
+   "kor:녹진하다",
+   "kor:꾸덕하다"
+  ],
+  "note": "Creamy itself is a loan; native words add thickness or cling."
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "kor:기름지다",
+   "kor:느끼하다",
+   "kor:녹진하다"
+  ],
+  "note": "Rich, cloying and unctuous are separate."
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "kor:떫다",
+   "kor:떨떠름하다"
+  ],
+  "note": "Part A cards; Korean treats astringency as a taste."
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named by source: tteoreun gam (unripe persimmon), tannin."
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "kor:떫다",
+   "kor:떨떠름하다",
+   "kor:거칠다"
+  ],
+  "note": "Grades of astringency are few; geochilda serves for coarse tannin in wine writing."
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "kor:퍽퍽하다",
+   "kor:팍팍하다",
+   "kor:버석버석하다",
+   "kor:깔깔하다"
+  ],
+  "note": "Dryness is fused with difficulty in swallowing or with roughness."
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "kor:퍽퍽하다",
+   "kor:팍팍하다",
+   "kor:버석버석하다",
+   "kor:깔깔하다"
+  ],
+  "note": "Dryness is fused with difficulty in swallowing or with roughness."
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "kor:육즙"
+  ],
+  "note": "Nouns do the work: yukjeup for meat, gwajeup for fruit. No everyday adjective for juicy."
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "kor:육즙"
+  ],
+  "note": "Nouns do the work: yukjeup for meat, gwajeup for fruit. No everyday adjective for juicy."
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "kor:미끌미끌하다",
+   "kor:매끄럽다"
+  ],
+  "note": "Slimy and clean-smooth are a vowel-contrast pair (mikk-, maekk-)."
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "kor:미끌미끌하다",
+   "kor:매끄럽다"
+  ],
+  "note": "Slimy and clean-smooth are a vowel-contrast pair (mikk-, maekk-)."
+ },
+ "ax24": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Comparisons with wax or candle (wakseu, yangcho gatda) are ad hoc."
+ },
+ "ax24.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Comparisons with wax or candle (wakseu, yangcho gatda) are ad hoc."
+ },
+ "ax25": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: garu gatda (like powder), bunpil gatda (like chalk). Part A teopteophada covers the dull coated feel after powdery drinks, not the powder."
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: garu gatda (like powder), bunpil gatda (like chalk). Part A teopteophada covers the dull coated feel after powdery drinks, not the powder."
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "kor:단단하다",
+   "kor:딱딱하다",
+   "kor:말랑하다",
+   "kor:물렁하다",
+   "kor:말캉하다",
+   "kor:물컹하다",
+   "kor:부드럽다",
+   "kor:무르다",
+   "kor:뻣뻣하다",
+   "kor:오돌오돌하다",
+   "kor:꼬들꼬들하다",
+   "kor:굳다"
+  ],
+  "note": "Densely graded at the soft end, where vowel and consonant shifts separate pleasant from unpleasant."
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "kor:단단하다",
+   "kor:딱딱하다",
+   "kor:말랑하다",
+   "kor:물렁하다",
+   "kor:말캉하다",
+   "kor:물컹하다",
+   "kor:부드럽다",
+   "kor:무르다",
+   "kor:뻣뻣하다",
+   "kor:오돌오돌하다",
+   "kor:꼬들꼬들하다",
+   "kor:굳다"
+  ],
+  "note": "Densely graded at the soft end, where vowel and consonant shifts separate pleasant from unpleasant."
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "kor:바삭하다",
+   "kor:빠삭하다",
+   "kor:파삭하다",
+   "kor:아삭하다",
+   "kor:사각사각",
+   "kor:와삭",
+   "kor:아작아작",
+   "kor:사근사근하다"
+  ],
+  "note": "Dry crispness and moist crispness never share a word."
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "kor:바삭하다",
+   "kor:빠삭하다",
+   "kor:파삭하다",
+   "kor:아삭하다",
+   "kor:사각사각",
+   "kor:와삭",
+   "kor:아작아작",
+   "kor:사근사근하다"
+  ],
+  "note": "Dry crispness and moist crispness never share a word."
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "kor:파삭하다",
+   "kor:부스러지다"
+  ],
+  "note": "Shattering is named; layering itself is only described (gyeobgyeobi, layer on layer)."
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "kor:파삭하다",
+   "kor:부스러지다"
+  ],
+  "note": "Shattering is named; layering itself is only described (gyeobgyeobi, layer on layer)."
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "kor:탱탱하다",
+   "kor:탱글탱글하다",
+   "kor:쫄깃하다",
+   "kor:탄력",
+   "kor:쫀쫀하다"
+  ],
+  "note": "Core field."
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "kor:탱탱하다",
+   "kor:탱글탱글하다",
+   "kor:쫄깃하다",
+   "kor:탄력",
+   "kor:쫀쫀하다"
+  ],
+  "note": "Core field."
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "kor:쫄깃하다",
+   "kor:쫀득하다",
+   "kor:질깃하다",
+   "kor:질기다",
+   "kor:질겅질겅",
+   "kor:씹는 맛",
+   "kor:꼬들꼬들하다",
+   "kor:꾸덕꾸덕하다"
+  ],
+  "note": "Central field of praise, with jilgida reserved for blame."
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "kor:쫄깃하다",
+   "kor:쫀득하다",
+   "kor:질깃하다",
+   "kor:질기다",
+   "kor:질겅질겅",
+   "kor:씹는 맛",
+   "kor:꼬들꼬들하다",
+   "kor:꾸덕꾸덕하다"
+  ],
+  "note": "Central field of praise, with jilgida reserved for blame."
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "kor:차지다",
+   "kor:찰기",
+   "kor:쫀득하다",
+   "kor:찐득하다",
+   "kor:끈적끈적하다"
+  ],
+  "note": "Welcome starchy cohesion, chew and messy stickiness all have separate words."
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "kor:차지다",
+   "kor:찰기",
+   "kor:쫀득하다",
+   "kor:찐득하다",
+   "kor:끈적끈적하다"
+  ],
+  "note": "Welcome starchy cohesion, chew and messy stickiness all have separate words."
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "kor:걸쭉하다",
+   "kor:되직하다",
+   "kor:꾸덕하다",
+   "kor:뻑뻑하다",
+   "kor:묽다",
+   "kor:멀겋다"
+  ],
+  "note": "Full scale from watery to stiff."
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "kor:걸쭉하다",
+   "kor:되직하다",
+   "kor:꾸덕하다",
+   "kor:뻑뻑하다",
+   "kor:묽다",
+   "kor:멀겋다"
+  ],
+  "note": "Full scale from watery to stiff."
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "kor:탱글탱글하다",
+   "kor:말캉하다",
+   "kor:몽글몽글하다"
+  ],
+  "note": "Named by wobble, yield or curd, not by a word for gel."
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "kor:탱글탱글하다",
+   "kor:말캉하다",
+   "kor:몽글몽글하다"
+  ],
+  "note": "Named by wobble, yield or curd, not by a word for gel."
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "kor:억세다",
+   "kor:쇠다",
+   "kor:결"
+  ],
+  "note": "A dedicated verb for greens gone woody."
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "kor:억세다",
+   "kor:쇠다",
+   "kor:결"
+  ],
+  "note": "A dedicated verb for greens gone woody."
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "kor:지금거리다",
+   "kor:알갱이",
+   "kor:거칠다",
+   "kor:멍울",
+   "kor:까끌까끌하다",
+   "kor:서걱거리다"
+  ],
+  "note": "A dedicated verb for sand in clams or greens."
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "kor:지금거리다",
+   "kor:알갱이",
+   "kor:거칠다",
+   "kor:멍울",
+   "kor:까끌까끌하다",
+   "kor:서걱거리다"
+  ],
+  "note": "A dedicated verb for sand in clams or greens."
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "kor:포슬포슬하다",
+   "kor:타박하다",
+   "kor:푸석푸석하다",
+   "kor:퍼석퍼석하다"
+  ],
+  "note": "Praise for potato and chestnut, blame for apple and radish."
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "kor:포슬포슬하다",
+   "kor:타박하다",
+   "kor:푸석푸석하다",
+   "kor:퍼석퍼석하다"
+  ],
+  "note": "Praise for potato and chestnut, blame for apple and radish."
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "kor:폭신하다",
+   "kor:푹신하다"
+  ],
+  "note": "Bright and dark vowel pair, small and large cushion."
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "kor:폭신하다",
+   "kor:푹신하다"
+  ],
+  "note": "Bright and dark vowel pair, small and large cushion."
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "kor:부드럽다",
+   "kor:보들보들하다",
+   "kor:매끄럽다",
+   "kor:부들부들하다"
+  ],
+  "note": "Soft and smooth largely share a word."
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "kor:부드럽다",
+   "kor:보들보들하다",
+   "kor:매끄럽다",
+   "kor:부들부들하다"
+  ],
+  "note": "Soft and smooth largely share a word."
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "kor:살살 녹다"
+  ],
+  "note": "A fixed phrase; the mimetic sareureu is an alternative."
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "kor:살살 녹다"
+  ],
+  "note": "A fixed phrase; the mimetic sareureu is an alternative."
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "kor:살살 녹다"
+  ],
+  "note": "Shares the melting phrase; everyday Korean has no separate word for dissolving in saliva."
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "kor:살살 녹다"
+  ],
+  "note": "Shares the melting phrase; everyday Korean has no separate word for dissolving in saliva."
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "kor:톡톡 터지다",
+   "kor:육즙"
+  ],
+  "note": "Popping beads and bursting meat juice."
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "kor:톡톡 터지다",
+   "kor:육즙"
+  ],
+  "note": "Popping beads and bursting meat juice."
+ },
+ "ax42": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Cheese is said to jjukjjuk neureonada, stretch out long, an ordinary free description."
+ },
+ "ax42.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Cheese is said to jjukjjuk neureonada, stretch out long, an ordinary free description."
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "kor:텁텁하다"
+  ],
+  "note": "Part A card: a dull coating left in the mouth. A panel study of makgeolli uses the technical phrase iban janyeogam, residue in the mouth."
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "kor:텁텁하다"
+  ],
+  "note": "Part A card: a dull coating left in the mouth. A panel study of makgeolli uses the technical phrase iban janyeogam, residue in the mouth."
+ },
+ "ax72": {
+  "status": "word",
+  "words": [
+   "kor:아삭하다"
+  ],
+  "note": "Clean brisk bite is fused with moist crispness; no separate word."
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "kor:연하다",
+   "kor:야들야들하다",
+   "kor:질기다",
+   "kor:쇠다",
+   "kor:흐물흐물하다",
+   "kor:설익다"
+  ],
+  "note": "Tender, tough, over-mature and underdone each have a word."
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "kor:단단하다",
+   "kor:쫀쫀하다",
+   "kor:차지다",
+   "kor:푸슬푸슬하다",
+   "kor:고슬고슬하다",
+   "kor:꾸덕하다"
+  ],
+  "note": "Cohesion of rice and dough is especially well served."
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "kor:촉촉하다",
+   "kor:축축하다",
+   "kor:질다",
+   "kor:질척하다"
+  ],
+  "note": "Vowel contrast separates pleasantly moist from wet."
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "kor:눅눅하다",
+   "kor:물러지다",
+   "kor:축축하다"
+  ],
+  "note": "Dry goods gone limp in damp air and kimchi gone soft are separate words."
+ },
+ "ax77": {
+  "status": "none",
+  "words": [],
+  "note": "Looked for a term for residue left after chewing. Only free phrases such as jjikkeogi-ga namda, bits are left."
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "kor:목 넘김",
+   "kor:퍽퍽하다",
+   "kor:목이 메다",
+   "kor:깔깔하다"
+  ],
+  "note": "A noun for the swallow itself and words for food that lodges."
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "kor:겉바속촉"
+  ],
+  "note": "A clipped blend, productive in current speech."
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "kor:바사삭",
+   "kor:사각사각",
+   "kor:와삭",
+   "kor:아작아작",
+   "kor:와작와작",
+   "kor:오독오독",
+   "kor:우적우적",
+   "kor:뽀득뽀득하다",
+   "kor:후루룩"
+  ],
+  "note": "Sound words double as texture words."
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). Yuja hyang, gyul hyang. Part A sangkeumhada (fresh and tart) goes with citrus but does not name it."
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). orenji hyang, gyul hyang."
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). remon hyang."
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). raim hyang."
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). yuja hyang, common in teas and desserts."
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). siteureoseu hyang in wine, beer and coffee writing."
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). ttalgi hyang; beri hyang in coffee and wine writing."
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). ttalgi hyang (strawberry)."
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). beullugberi hyang."
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). bokbunja hyang, omija hyang."
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). podo hyang."
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). jaem hyang."
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). yeoldae gwail hyang."
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). mango hyang, painaepeul hyang."
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). kokoneot hyang."
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). banana hyang, also a note given for makgeolli."
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). chamoe hyang, mellon hyang; the sweet scent of ripe melon is also dannae."
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). yeoldae gwail hyang."
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gwail hyang."
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). boksunga hyang, maesil hyang."
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). sagwa hyang, bae hyang."
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). maesilcheong hyang."
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). daechu hyang."
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). geonpodo hyang."
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). daechu hyang."
+ },
+ "ax48.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). maesil hyang."
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). mallin gwail hyang in wine writing."
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "kor:꽃향기",
+   "kor:향긋하다",
+   "kor:은은하다"
+  ],
+  "note": "A dictionary noun for floral scent; the adjectives suit flowers but name none."
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). jaseumin hyang."
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). jangmi hyang."
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). rabendeo hyang."
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). yuchae kkot hyang; kkul hyang."
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gukhwa hyang."
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). binu naemsae, hwajangpum naemsae; bunnae, face-powder smell, is in the dictionary but is not food vocabulary, so no card."
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are chemistry terms only."
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "kor:풋내",
+   "kor:풋풋하다"
+  ],
+  "note": "One root, two verdicts: raw greenness and fresh greenness."
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "kor:풋풋하다"
+  ],
+  "note": "Fresh side. Cut grass itself is pul naemsae."
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "kor:풋내"
+  ],
+  "note": "Leafy vegetables bruised in handling."
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "kor:풋내",
+   "kor:날내",
+   "kor:비린내"
+  ],
+  "note": "Unripe, uncooked and raw-bean smells are three words."
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are chemistry terms only."
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). saessak hyang, nokcha hyang."
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "kor:향긋하다"
+  ],
+  "note": "The usual adjective for herbs and spring greens; each herb goes by X hyang."
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). heobeu hyang, bajil hyang."
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). bakha hyang, minteu hyang; the cooling feel is part A hwahada."
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). ssuk hyang, kkaennip hyang, minari hyang; all usually praised with hyanggeutada."
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). hanyak naemsae, insam hyang; the dictionary noun yangnae (medicine smell) is little used."
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). heobeucha hyang."
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). X naemsae for raw or strong vegetables."
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). maneul naemsae, pa hyang; part A alssahada names the sting, not the smell."
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). mu naemsae, baechu naemsae."
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). ueong hyang, deodeok hyang."
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). oi hyang, gochu hyang."
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). minari hyang, ssukgat hyang, chamnamul hyang."
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). juksun hyang; aseuparageoseu hyang."
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "kor:흙내",
+   "kor:곰팡내",
+   "kor:퀴퀴하다",
+   "kor:쿰쿰하다"
+  ],
+  "note": "Soil and mould have set nouns."
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). songi hyang, pyogo hyang."
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "kor:흙내",
+   "kor:물비린내"
+  ],
+  "note": "Soil, and the smell of rain and fresh water."
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "kor:흙내"
+  ],
+  "note": "Said of burdock and ginseng."
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "kor:곰팡내",
+   "kor:퀴퀴하다",
+   "kor:쿰쿰하다",
+   "kor:묵은내"
+  ],
+  "note": "Neutral noun, disgusted adjective, forgiving adjective, and a noun for old grain."
+ },
+ "ax53.s4": {
+  "status": "unsure",
+  "words": [],
+  "note": "No settled expression found for caves, compost and the like."
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "kor:솔향기"
+  ],
+  "note": "Pine only; other woods by source."
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "kor:솔향기"
+  ],
+  "note": "Pine has a dictionary noun; pyeonbaek and jatnamu by X hyang."
+ },
+ "ax54.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). namu hyang, okeu hyang."
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). baekdanhyang (sandalwood) and other perfumery names."
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gajuk naemsae."
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). sup naemsae."
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gyepi hyang."
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gyepi hyang, jeonghyang."
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). palgak hyang."
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). banilla hyang."
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). hyangsillyo hyang."
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). sujeonggwa hyang."
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "kor:매캐하다",
+   "kor:코를 찌르다"
+  ],
+  "note": "Only the attack on the nose is lexicalised; spices go by source."
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gochu hyang; frying chillies are maekaehada."
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). huchu hyang, chopi hyang, sancho hyang."
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). saenggang hyang, wasabi hyang."
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). deulkkae hyang, kare naemsae."
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "kor:매캐하다",
+   "kor:코를 찌르다",
+   "kor:알싸하다",
+   "kor:싸하다"
+  ],
+  "note": "The last two are part A cards."
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "kor:고소하다"
+  ],
+  "note": "The central aroma word of Korean food; it covers nuts, sesame, fat and toasting."
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). jat hyang, hodu hyang; quality word gosohada."
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "kor:고소하다"
+  ],
+  "note": "Also of roasted soya flour (konggaru)."
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "kor:고소하다"
+  ],
+  "note": "Sesame oil is its reference food."
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "kor:전 내",
+   "kor:고소하다"
+  ],
+  "note": "Rancid against freshly roasted."
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "kor:고소하다",
+   "kor:구수하다",
+   "kor:불향",
+   "kor:단내"
+  ],
+  "note": "Bright and dark toasted notes form a vowel pair; the second is a part A card."
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). ppang naemsae."
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "kor:구수하다",
+   "kor:묵은내"
+  ],
+  "note": "Scorched rice and barley tea; and the smell of old rice. Cooked rice itself: bap naemsae."
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). keopi hyang, kokoa hyang."
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "kor:불향",
+   "kor:고소하다"
+  ],
+  "note": "Flame aroma has its own recent word."
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). gwaja naemsae."
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "kor:단내"
+  ],
+  "note": "Sweet smell in general; caramel, honey and syrup by source."
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). kaereomel hyang, dalgona hyang."
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). jocheong hyang, heukseoltang hyang."
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). kkul hyang."
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). satang hyang, somsatang naemsae."
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). X hyang after cooking; no settled term."
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names are chemistry terms only."
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "kor:젖비린내",
+   "kor:고소하다"
+  ],
+  "note": "The disliked or babyish side is named; good milk is simply gosohada."
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "kor:젖비린내",
+   "kor:고소하다"
+  ],
+  "note": "As above."
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "kor:고린내",
+   "kor:쿰쿰하다"
+  ],
+  "note": "Strong cheese only, by comparison with feet or ferments."
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). yogureuteu hyang."
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). uyu hyang, bunyu hyang."
+ },
+ "ax60.s4": {
+  "status": "word",
+  "words": [
+   "kor:비린내"
+  ],
+  "note": "Undercooked soya milk; good soya milk is gosohada."
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "kor:쿰쿰하다",
+   "kor:누룩향",
+   "kor:군내",
+   "kor:술내",
+   "kor:쉰내"
+  ],
+  "note": "Ferments are judged along a line from welcome funk to staleness and spoilage."
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). wain hyang."
+ },
+ "ax61.s1": {
+  "status": "word",
+  "words": [
+   "kor:누룩향",
+   "kor:술내"
+  ],
+  "note": "A trade term for the starter culture."
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "kor:술내"
+  ],
+  "note": "Smell of drink in general."
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "kor:누룩향"
+  ],
+  "note": "Yeast and starter together; beer notes by source (hop hyang)."
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "kor:군내",
+   "kor:시큼하다"
+  ],
+  "note": "A dedicated noun for kimchi kept too long; vinegar by source (sikcho naemsae)."
+ },
+ "ax61.s5": {
+  "status": "word",
+  "words": [
+   "kor:쿰쿰하다",
+   "kor:구수하다"
+  ],
+  "note": "Fermented soya: the funky side and the mellow side."
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). cha hyang, nokcha hyang."
+ },
+ "ax61.s7": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). aseton naemsae, gyeran sseogeun naemsae (rotten egg)."
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "kor:쉰내",
+   "kor:퀴퀴하다",
+   "kor:시척지근하다"
+  ],
+  "note": "Exact match for Mandarin sou; the last is a part A card."
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "kor:누린내",
+   "kor:잡내",
+   "kor:비린내"
+  ],
+  "note": "Only off-odours are lexicalised; the good smell of meat goes by source or gosohada."
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "kor:누린내"
+  ],
+  "note": "Fatty rankness of pork, mutton and beef."
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "kor:비린내"
+  ],
+  "note": "Raw egg is birida; chicken by source (dak naemsae)."
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "kor:비린내",
+   "kor:지린내",
+   "kor:누린내"
+  ],
+  "note": "Blood, kidney and bone each lean to a different word."
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "kor:불향"
+  ],
+  "note": "Grilled meat; otherwise gogi gumneun naemsae, smell of grilling meat."
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "kor:누린내"
+  ],
+  "note": "Muttony and animal smells."
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "kor:지린내",
+   "kor:구린내",
+   "kor:고린내",
+   "kor:젖비린내"
+  ],
+  "note": "Urine, dung, feet and babies each have a noun. Sweat (ttamnae) and armpit (amnae) also have nouns, not carded as non-food."
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "kor:탄내",
+   "kor:불향",
+   "kor:매캐하다",
+   "kor:스모키하다"
+  ],
+  "note": "Burnt, flame-kissed, acrid and smoked are kept apart."
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "kor:탄내",
+   "kor:화독내",
+   "kor:불향",
+   "kor:매캐하다",
+   "kor:단내"
+  ],
+  "note": "Five words around heat and smoke."
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "kor:스모키하다"
+  ],
+  "note": "A loan; smoked foods are labelled hunje."
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). dambae naemsae."
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "kor:향"
+  ],
+  "note": "Hyang is itself incense; hyangnae also means the smell of incense."
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "kor:누린내"
+  ],
+  "note": "Only for burnt hair or protein; rubber and plastic by source."
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "kor:비린내",
+   "kor:비릿하다",
+   "kor:갯내",
+   "kor:물비린내",
+   "kor:쇳내"
+  ],
+  "note": "Fish, trace, tidal flat, fresh water and metal are all nouns or adjectives of their own."
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "kor:갯내",
+   "kor:물비린내"
+  ],
+  "note": "Shore and fresh water are distinguished."
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "kor:비린내",
+   "kor:비리다",
+   "kor:비릿하다"
+  ],
+  "note": "Strong and faint degrees."
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "kor:갯내",
+   "kor:비릿하다"
+  ],
+  "note": "Oyster and sea squirt; grilled prawn is gosohada."
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "kor:쇳내"
+  ],
+  "note": "Metal only; stone notes are a wine loan (mineral)."
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X hyang (welcome) or X naemsae (neutral or unwelcome). seogyu naemsae, gireum naemsae, sodongnyak naemsae."
+ }
+}

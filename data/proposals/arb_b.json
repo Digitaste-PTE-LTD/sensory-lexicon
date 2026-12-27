@@ -1,0 +1,34 @@
+{
+ "raw-animal-odour": {
+  "domain": "aroma",
+  "zh": "生腥膻臊",
+  "en": "Raw animal odour",
+  "desc": {
+   "zh": "生鱼、生禽、生肉、鸡蛋和血共有的那股气味，沾手沾锅，做饭时要设法去掉。说的是“未经烹制的动物气”，不管来自鱼还是肉。",
+   "en": "The smell shared by raw fish, poultry, meat, egg and blood, which clings to hands and pans and which the cook works to remove. It names uncooked animal matter as such, whether fish or flesh."
+  },
+  "words": [
+   "arb:زفر",
+   "arb:زفارة",
+   "arb:زهومة",
+   "arb:سهك"
+  ],
+  "why": "The base splits this smell between fish (ax64.s1), poultry (ax62.s1), red meat (ax62.s0) and blood (ax62.s2). Arabic, like Mandarin 腥, treats it as one quality, and at least four words need it."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的扩散与留驻",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样动：能不能飘远、一动就散、附在衣物屋子里不走。与“什么气味”和“有多浓”都不同。",
+   "en": "How a scent behaves: whether it carries, is released by movement, or clings to cloth and rooms. This is separate from what it smells of and from how strong it is."
+  },
+  "words": [
+   "arb:فواح",
+   "arb:فوحان",
+   "arb:تضوع",
+   "arb:عبق"
+  ],
+  "why": "Every aroma anchor is a source and ax65 measures strength only. Perfume and incense culture has a whole set of words for how scent travels and stays, both classical and in the trade today."
+ }
+}

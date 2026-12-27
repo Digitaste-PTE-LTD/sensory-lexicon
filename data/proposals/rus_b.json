@@ -1,0 +1,44 @@
+{
+ "texture-general": {
+  "domain": "texture",
+  "zh": "口感统称",
+  "en": "General texture terms",
+  "desc": {
+   "zh": "统称质地和口感的词，只说“这个食物摸起来、嚼起来怎样”这件事本身，不指某一种口感。",
+   "en": "Cover terms for how a food feels to the hand and in the mouth. They name the dimension itself and not any one texture."
+  },
+  "words": [
+   "rus:консистенция",
+   "rus:текстура"
+  ],
+  "why": "Supports the proposal already made under the same key by Japanese, Korean and Italian. ax70 holds cover terms for taste and smell only."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的扩散与留驻",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样动：从哪儿飘来、在人身后拖多长、附在衣物上走不走。与“什么气味”和“有多浓”都不同。",
+   "en": "How a scent behaves: where it drifts from, how long a trail it leaves, whether it clings to cloth and hair. This is separate from what it smells of and from how strong it is."
+  },
+  "words": [
+   "rus:тянуть",
+   "rus:шлейф",
+   "rus:въедливый"
+  ],
+  "why": "Supports the Arabic, Hindi and Korean proposal under the same key. Every aroma anchor is a source and ax65 measures strength only."
+ },
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡胀发软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "面包干、面皮、麦片等吸进汤水，涨烂而失去形状和脆劲。",
+   "en": "What happens to croutons, pastry or cereal that takes up liquid: it swells, collapses and loses its bite."
+  },
+  "words": [
+   "rus:размокший"
+  ],
+  "why": "Supports the Japanese, Korean and Portuguese proposal under the same key. Russian separates food gone soft in damp air, отсыревший, from food soaked in liquid, размокший, and ax76 names only the first."
+ }
+}

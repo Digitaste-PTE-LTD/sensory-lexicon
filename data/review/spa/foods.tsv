@@ -1,0 +1,4621 @@
+it0005	rock sugar	Azúcar piedra
+it0044	sour candy	Golosina ácida
+it0072	bitter medicine	Medicina amarga
+it0086	rock salt	Sal de roca
+it0087	fleur de sel	Flor de sal
+it0088	soy sauce salt	Salado de salsa de soja
+it0089	bamboo salt	Sal de bambú
+it0109	yeast extract	Extracto de levadura
+it0110	hydrolyzed protein	Proteína hidrolizada
+it0111	kombu	Kombu
+it0117	bonito flakes	Copos de bonito seco
+it0118	dry-aged beef	Carne de vaca madurada en seco
+it0130	aged cheese	Queso curado
+it0137	tin can	Lata de conserva
+it0141	bread crumb	Miga de pan
+it0146	hard water	Agua dura
+it0149	baking soda	Bicarbonato sódico
+it0150	alkaline noodles	Fideos alcalinos
+it0153	lye water	Agua alcalina de kansui
+it0160	strong alcohol	Alcohol fuerte
+it0216	moderate alcohol	Alcohol moderado
+it0220	soft drinks	Refrescos
+it0223	beer foam	Espuma de cerveza
+it0225	popping candy	Caramelos explosivos
+it0237	ice cube	Cubito de hielo
+it0239	shaved ice	Hielo raspado
+it0240	ice water	Agua con hielo
+it0241	crushed ice	Hielo picado
+it0243	chilled drink	Bebida fría
+it0244	cold noodles	Fideos fríos
+it0245	cold soup	Sopa fría
+it0252	hot soup	Sopa caliente
+it0253	hot tea	Té caliente
+it0255	warm milk	Leche templada
+it0257	warm wine	Vino de arroz templado
+it0258	hot pot	Hot pot
+it0271	oxidized fat	Grasa oxidada
+it0275	whole milk	Leche entera
+it0285	red wine tannin	Tanino de vino tinto
+it0287	unripe persimmon	Caqui verde
+it0289	walnut skin	Piel de nuez
+it0297	dry bread	Pan seco
+it0298	cocoa powder	Cacao en polvo
+it0299	protein powder	Batido de proteínas en polvo
+it0302	orange	Naranja
+it0303	juicy steak	Bistec jugoso
+it0308	grated yam	Ñame rallado
+it0311	bird’s nest	Nido de golondrina
+it0312	cocoa butter bloom	Eflorescencia de la manteca de cacao
+it0314	non-dairy creamer	Crema no láctea
+it0316	calcium tablet	Pastilla de calcio
+it0317	protein powder	Proteína en polvo
+it0318	raw starch	Almidón crudo
+it0319	matcha powder	Matcha en polvo
+it0321	pudding	Pudin
+it0323	nuts	Frutos secos
+it0324	cartilage	Cartílago
+it0327	raw apple	Manzana cruda
+it0328	fried chicken skin	Piel de pollo frita
+it0330	puff pastry	Hojaldre
+it0335	beef tendon ball	Bola de tendón de ternera
+it0336	rice cake	Pastel de arroz
+it0337	gummy candy	Gominola
+it0338	udon	Udon
+it0341	mochi	Mochi
+it0342	bagel	Bagel
+it0348	ciba	Ciba (pastel de arroz glutinoso)
+it0349	water	Agua
+it0354	jelly	Gelatina
+it0355	konjac	Konjac
+it0356	grass jelly	Gelatina de hierba
+it0357	guilinggao	Guilinggao
+it0358	agar	Agar
+it0360	brisket	Falda de ternera
+it0365	coarse sugar	Azúcar grueso
+it0368	floury potato	Patata harinosa
+it0369	cooked chestnut	Castaña cocida
+it0371	boiled beans	Legumbres cocidas
+it0373	mousse	Mousse
+it0374	soufflé	Suflé
+it0375	meringue	Merengue
+it0377	velouté	Velouté
+it0379	mayonnaise	Mayonesa
+it0380	silky chocolate	Chocolate sedoso
+it0382	fatty pork	Tocino
+it0386	sugar cube	Terrón de azúcar
+it0387	instant powder	Polvo instantáneo
+it0388	edible rice paper	Papel de arroz comestible
+it0389	popping boba	Perlas explosivas
+it0391	soup dumpling	Xiaolongbao
+it0393	molten cheese	Queso fundido
+it0396	maltose syrup	Sirope de malta
+it0402	sweet orange	Naranja dulce
+it0403	blood orange	Naranja sanguina
+it0404	navel orange	Naranja navel
+it0405	mandarin	Mandarina
+it0406	sugar tangerine	Mandarina azucarada
+it0407	satsuma	Satsuma
+it0408	clementine	Clementina
+it0409	green mandarin	Mandarina verde
+it0410	orange peel	Piel de naranja
+it0411	citrus pith	Albedo de cítrico
+it0412	orange juice	Zumo de naranja
+it0414	candied orange peel	Piel de naranja confitada
+it0415	orange gummy	Gominola de naranja
+it0416	orange soda	Refresco de naranja
+it0417	aged tangerine peel	Piel de mandarina añeja
+it0418	mandarin pith	Hebras blancas de mandarina
+it0419	lemon	Limón
+it0420	lemon peel	Piel de limón
+it0421	lemon juice	Zumo de limón
+it0422	citron	Cidra
+it0423	finger lime	Limón caviar
+it0424	Meyer lemon	Limón Meyer
+it0425	lemon sorbet	Sorbete de limón
+it0426	lemon drop candy	Caramelo de limón
+it0429	lemon-lime soda	Refresco de lima-limón
+it0430	lemon cake	Bizcocho de limón
+it0431	lemon curd	Crema de limón
+it0432	lemon tea	Té con limón
+it0433	lime	Lima
+it0434	lime zest	Ralladura de lima
+it0435	kaffir lime leaf	Hoja de lima kaffir
+it0436	lime juice	Zumo de lima
+it0437	kumquat	Kumquat
+it0438	mojito	Mojito
+it0439	grapefruit	Pomelo
+it0440	pink grapefruit	Pomelo rosado
+it0441	grapefruit peel	Piel de pomelo
+it0442	grapefruit juice	Zumo de pomelo
+it0443	pomelo	Pampelmusa
+it0444	pomelo peel	Piel de pampelmusa
+it0445	yuzu	Yuzu
+it0446	yuzu tea	Té de yuzu
+it0447	bitter orange	Naranja amarga
+it0448	bergamot	Bergamota
+it0449	hyuganatsu	Hyuganatsu
+it0453	citrus vinegar	Vinagre de cítricos
+it0455	citrus hard candy	Caramelo de cítricos
+it0456	citrus slush	Granizado de cítricos
+it0457	lemongrass candy	Caramelo de hierba limón
+it0458	strawberry	Fresa
+it0459	wild strawberry	Fresa silvestre
+it0460	green strawberry	Fresa verde
+it0461	overripe strawberry	Fresa pasada
+it0462	strawberry jam	Mermelada de fresa
+it0463	strawberry candy	Caramelo de fresa
+it0464	strawberry milkshake	Batido de fresa
+it0465	raspberry	Frambuesa
+it0466	raspberry jam	Mermelada de frambuesa
+it0468	redcurrant	Grosella roja
+it0469	cranberry	Arándano rojo americano
+it0470	cranberry juice	Zumo de arándano rojo
+it0471	red fruit candy	Caramelo de frutos rojos
+it0472	red berry jelly	Gelatina de frutos rojos
+it0473	mixed berry compote	Compota de bayas
+it0474	blackberry	Mora
+it0475	blackberry jam	Mermelada de mora
+it0476	blackcurrant	Grosella negra
+it0477	blackcurrant bud	Yema de grosellero negro
+it0478	blackcurrant cordial	Refresco de grosella negra
+it0479	cassis liqueur	Licor de casis
+it0480	blueberry	Arándano
+it0481	blueberry jam	Mermelada de arándano
+it0482	mulberry	Mora de árbol
+it0483	elderberry	Baya de saúco
+it0484	boysenberry	Boysenberry
+it0485	loganberry	Loganberry
+it0486	haskap	Madreselva azul
+it0487	sea buckthorn	Espino amarillo
+it0488	goji berry	Baya de goji
+it0489	gooseberry	Uva espina
+it0490	cloudberry	Mora ártica
+it0491	lingonberry	Arándano rojo
+it0492	rowan berry	Serba
+it0493	schisandra	Schisandra
+it0494	yangmei	Yangmei
+it0495	pomegranate	Granada
+it0496	grenadine	Granadina
+it0497	grape	Uva
+it0498	Kyoho grape	Uva Kyoho
+it0499	Muscat grape	Uva moscatel
+it0500	green grape	Uva blanca
+it0501	grape skin	Piel de uva
+it0502	grape juice	Zumo de uva
+it0503	grape candy	Caramelo de uva
+it0504	grape seed	Pepita de uva
+it0505	berry liqueur	Licor de bayas
+it0506	berry smoothie	Batido helado de bayas
+it0507	berry yogurt	Yogur de bayas
+it0508	berry tea	Infusión de bayas
+it0509	freeze-dried berries	Bayas liofilizadas
+it0510	candied raspberry	Frambuesa confitada
+it0511	pineapple	Piña
+it0512	ripe pineapple	Piña madura
+it0513	canned pineapple	Piña en almíbar
+it0514	pineapple juice	Zumo de piña
+it0515	mango	Mango
+it0516	green mango	Mango verde
+it0517	mango juice	Zumo de mango
+it0518	mango smoothie	Batido helado de mango
+it0519	papaya	Papaya
+it0520	papaya seed	Semilla de papaya
+it0521	guava	Guayaba
+it0522	pink guava	Guayaba rosada
+it0523	guava paste	Pasta de guayaba
+it0524	passion fruit	Fruta de la pasión
+it0525	passion fruit syrup	Sirope de fruta de la pasión
+it0526	lychee	Lichi
+it0527	lychee soda	Refresco de lichi
+it0528	longan	Longan
+it0529	rambutan	Rambután
+it0530	mangosteen	Mangostán
+it0531	durian	Durián
+it0532	jackfruit	Yaca
+it0533	starfruit	Carambola
+it0534	dragon fruit	Pitahaya
+it0535	sugar apple	Anón
+it0536	soursop	Guanábana
+it0537	salak	Salak
+it0538	wax apple	Manzana de Java
+it0539	sapodilla	Chicozapote
+it0540	wampee	Wampi
+it0541	canistel	Canistel
+it0542	kiwi	Kiwi
+it0543	golden kiwi	Kiwi amarillo
+it0544	fresh fig	Higo fresco
+it0545	prickly pear	Higo chumbo
+it0546	tamarind	Tamarindo
+it0547	noni	Noni
+it0548	feijoa	Feijoa
+it0549	breadfruit	Fruta del pan
+it0550	avocado	Aguacate
+it0551	plantain	Plátano macho
+it0552	coconut	Coco
+it0553	coconut water	Agua de coco
+it0554	coconut milk	Leche de coco
+it0555	toasted coconut	Coco tostado
+it0556	desiccated coconut	Coco rallado
+it0557	coconut oil	Aceite de coco
+it0558	piña colada	Piña colada
+it0560	banana	Plátano
+it0561	overripe banana	Plátano muy maduro
+it0562	green banana	Plátano verde
+it0563	banana candy	Caramelo de plátano
+it0565	banana chips	Chips de plátano
+it0566	banana bread	Pan de plátano
+it0568	cantaloupe	Melón cantalupo
+it0569	honeydew melon	Melón verde
+it0570	watermelon	Sandía
+it0572	muskmelon	Melón reticulado
+it0573	oriental melon	Melón oriental
+it0575	tropical fruit punch	Ponche de frutas tropicales
+it0576	tropical fruit candy	Caramelo de frutas tropicales
+it0577	dried pineapple	Piña seca
+it0578	dried mango	Mango seco
+it0579	mango pudding	Pudin de mango
+it0580	coconut sago	Sagú con leche de coco
+it0584	peach	Melocotón
+it0585	white peach	Melocotón blanco
+it0586	yellow peach	Melocotón amarillo
+it0587	honey peach	Melocotón de agua
+it0588	peach skin	Piel de melocotón
+it0589	canned peach	Melocotón en almíbar
+it0590	peach soda	Refresco de melocotón
+it0591	peach yogurt	Yogur de melocotón
+it0592	nectarine	Nectarina
+it0593	apricot	Albaricoque
+it0594	apricot jam	Mermelada de albaricoque
+it0595	plum	Ciruela
+it0596	black plum	Ciruela negra
+it0597	red plum	Ciruela roja
+it0598	green plum	Ciruela verde
+it0599	ume	Ume
+it0600	cherry	Cereza
+it0601	black cherry	Cereza negra
+it0602	sour cherry	Guinda
+it0603	kirsch	Kirsch
+it0604	cherry candy	Caramelo de cereza
+it0605	cherry pit	Hueso de cereza
+it0606	loquat	Níspero
+it0609	apple	Manzana
+it0610	green apple	Manzana verde
+it0611	red apple	Manzana roja
+it0612	ripe apple	Manzana madura
+it0613	apple skin	Piel de manzana
+it0614	apple juice	Zumo de manzana
+it0615	apple sauce	Compota de manzana
+it0616	baked apple	Manzana asada
+it0617	apple core	Corazón de manzana
+it0618	pear	Pera
+it0619	Bartlett pear	Pera Williams
+it0620	snow pear	Pera de nieve
+it0621	pear juice	Zumo de pera
+it0622	quince	Membrillo
+it0623	hawthorn	Fruto del espino
+it0624	persimmon	Caqui
+it0625	crabapple	Manzana silvestre
+it0627	apple candy	Caramelo de manzana
+it0628	peach cobbler	Cobbler de melocotón
+it0629	apricot almond jam	Mermelada de albaricoque y almendra
+it0630	plum sauce	Salsa de ciruela
+it0631	cherry pie	Tarta de cereza
+it0632	plum candy	Caramelo de ciruela
+it0635	ripe pulp	Pulpa madura
+it0637	raisin	Pasa
+it0638	golden raisin	Pasa dorada
+it0639	dried currant	Pasa de Corinto
+it0640	prune	Ciruela pasa
+it0641	dried fig	Higo seco
+it0642	dried apricot	Orejón de albaricoque
+it0643	dried cranberry	Arándano rojo seco
+it0644	dried apple	Manzana seca
+it0645	dried persimmon	Caqui seco
+it0646	dried mulberry	Mora de árbol seca
+it0647	dried blueberry	Arándano seco
+it0648	dried cherry	Cereza seca
+it0649	glacé cherry	Cereza confitada
+it0650	mixed dried fruit	Mezcla de fruta desecada
+it0651	candied fruit	Fruta confitada
+it0652	red date	Azufaifa roja
+it0653	black date	Azufaifa negra
+it0654	candied date	Azufaifa confitada
+it0655	medjool date	Dátil medjoul
+it0656	date syrup	Sirope de dátil
+it0657	date paste	Pasta de azufaifa
+it0658	dried longan	Longan seco
+it0659	salted dried plum	Ciruela seca salada
+it0660	smoked dark plum	Ciruela negra ahumada
+it0661	sour plum drink	Bebida de ciruela ácida
+it0662	sour plum powder	Polvo de ciruela ácida
+it0663	hawthorn flakes	Láminas de espino
+it0664	hawthorn cake	Pasta dulce de espino
+it0665	hawthorn roll	Rollito de espino
+it0666	dried rosehip	Escaramujo seco
+it0667	monk fruit	Fruta del monje
+it0668	dried fruit tea	Infusión de frutas
+it0669	Christmas pudding	Pudin de Navidad
+it0670	fruitcake	Pastel de frutas
+it0671	raisin bread	Pan de pasas
+it0672	jam	Mermelada
+it0674	pomace	Orujo
+it0676	late-harvest grape	Uva de vendimia tardía
+it0677	botrytis	Botrytis
+it0678	raisin wine	Vino de pasas
+it0679	toasted dried fruit	Fruta desecada tostada
+it0680	trail mix	Mezcla de frutos secos y pasas
+it0681	dried apple rings	Aros de manzana seca
+it0682	candied ginger	Jengibre confitado
+it0683	candied peel	Piel confitada
+it0684	dried ume	Ume seco
+it0685	aged fruit chutney	Chutney de fruta añejo
+it0686	jam tart	Tartaleta de mermelada
+it0703	jasmine tea	Té de jazmín
+it0713	rose water	Agua de rosas
+it0716	rose candy	Caramelo de rosa
+it0717	rose jam	Mermelada de rosas
+it0731	violet candy	Caramelo de violeta
+it0739	osmanthus	Osmanto
+it0740	osmanthus syrup	Sirope de osmanto
+it0741	mimosa	Mimosa
+it0742	linden blossom	Flor de tilo
+it0743	calendula	Caléndula
+it0744	sunflower	Girasol
+it0745	rapeseed blossom	Flor de colza
+it0746	wintersweet	Macasar
+it0747	beeswax	Cera de abeja
+it0748	nectar	Néctar
+it0749	pollen	Polen
+it0752	chrysanthemum	Crisantemo
+it0754	chrysanthemum tea	Infusión de crisantemo
+it0755	elderflower	Flor de saúco
+it0758	roselle	Rosa de Jamaica
+it0799	green leaf	Hoja verde
+it0800	young leaves	Hojas tiernas
+it0804	tomato leaf	Hoja de tomatera
+it0806	fig leaf	Hoja de higuera
+it0807	vine leaf	Hoja de parra
+it0810	lotus leaf	Hoja de loto
+it0811	banana leaf	Hoja de plátano
+it0812	bamboo wrapper leaf	Hoja de bambú para envolver
+it0813	fern	Helecho
+it0814	nettle	Ortiga
+it0815	dandelion greens	Hojas de diente de león
+it0817	green walnut husk	Cáscara verde de nuez
+it0818	corn silk	Barbas de maíz
+it0819	corn husk	Hoja de mazorca
+it0820	sugarcane	Caña de azúcar
+it0822	unripe fruit	Fruta sin madurar
+it0823	green tomato	Tomate verde
+it0824	cucumber	Pepino
+it0825	cucumber peel	Piel de pepino
+it0826	green pea pod	Vaina de guisante verde
+it0827	pea shoots	Brotes de guisante
+it0828	sprouts	Brotes
+it0829	wheatgrass juice	Zumo de hierba de trigo
+it0830	matcha	Matcha
+it0831	grassy olive oil	Aceite de oliva herbáceo
+it0832	raw soybeans	Soja cruda
+it0842	aloe vera	Aloe vera
+it0847	mung bean soup	Sopa de judía mungo
+it0848	pea soup	Sopa de guisantes
+it0850	basil	Albahaca
+it0851	Thai basil	Albahaca tailandesa
+it0852	thyme	Tomillo
+it0853	lemon thyme	Tomillo limón
+it0854	rosemary	Romero
+it0855	oregano	Orégano
+it0856	marjoram	Mejorana
+it0857	sage	Salvia
+it0858	bay leaf	Laurel
+it0859	tarragon	Estragón
+it0860	dill	Eneldo
+it0861	parsley	Perejil
+it0862	chervil	Perifollo
+it0863	cilantro	Cilantro
+it0864	fennel fronds	Hojas de hinojo
+it0865	fennel	Hinojo
+it0866	hyssop	Hisopo
+it0867	savory	Ajedrea
+it0868	rue	Ruda
+it0869	borage	Borraja
+it0870	herbes de Provence	Hierbas provenzales
+it0871	dried herbs	Hierbas secas
+it0873	mint	Menta
+it0874	spearmint	Hierbabuena
+it0875	peppermint	Menta piperita
+it0877	wintergreen	Gaulteria
+it0878	mint candy	Caramelo de menta
+it0879	mint tea	Té de menta
+it0882	lemon balm	Melisa
+it0883	shiso	Shiso
+it0884	lemongrass	Hierba limón
+it0885	culantro	Culantro
+it0886	laksa leaf	Cilantro vietnamita
+it0887	curry leaf	Hoja de curri
+it0888	pandan	Pandan
+it0889	mugwort	Artemisa
+it0890	houttuynia	Houttuynia
+it0891	Korean mint	Menta coreana
+it0894	chamomile	Manzanilla
+it0895	licorice root	Raíz de regaliz
+it0896	ginseng	Ginseng
+it0897	dang gui	Dang gui (angélica china)
+it0898	astragalus	Astrágalo
+it0899	Chinese herbal medicine	Medicina herbal china
+it0901	wormwood	Ajenjo
+it0902	verbena	Verbena
+it0903	lemon verbena	Hierbaluisa
+it0904	yarrow	Milenrama
+it0906	eucalyptus	Eucalipto
+it0910	herbal tea	Infusión de hierbas
+it0911	cooling herbal tea	Infusión refrescante china
+it0912	bitter herbs	Hierbas amargas
+it0913	gentian	Genciana
+it0914	cinchona	Quina
+it0915	tonic water	Tónica
+it0916	bitters	Bíter aromático
+it0917	juniper berry	Baya de enebro
+it0918	dandelion root	Raíz de diente de león
+it0919	goji leaf	Hoja de goji
+it0920	ginkgo leaf	Hoja de ginkgo
+it0921	schizonepeta	Schizonepeta
+it0922	herb butter	Mantequilla de hierbas
+it0923	pesto	Pesto
+it0924	herb bread	Pan de hierbas
+it0925	rosemary potatoes	Patatas al romero
+it0926	herb salt	Sal de hierbas
+it0927	herbal liqueur	Licor de hierbas
+it0928	Chartreuse	Chartreuse
+it0931	mint chocolate	Chocolate con menta
+it0932	herbal syrup	Jarabe de hierbas
+it0933	loquat syrup	Jarabe chino de níspero
+it0934	thyme honey	Miel de tomillo
+it0935	thyme tea	Infusión de tomillo
+it0937	onion	Cebolla
+it0938	raw onion	Cebolla cruda
+it0939	sautéed onion	Cebolla pochada
+it0940	garlic	Ajo
+it0941	raw garlic	Ajo crudo
+it0942	roasted garlic	Ajo asado
+it0943	garlic oil	Aceite de ajo
+it0944	garlic sprouts	Ajetes
+it0945	Chinese chives	Cebollino chino
+it0946	chives	Cebollino
+it0947	scallion	Cebolleta
+it0948	shallot	Chalota
+it0949	yellow chives	Cebollino chino amarillo
+it0952	onion soup	Sopa de cebolla
+it0953	cabbage	Repollo
+it0954	boiled cabbage	Repollo hervido
+it0955	broccoli	Brócoli
+it0956	cauliflower	Coliflor
+it0957	Brussels sprouts	Coles de Bruselas
+it0958	kale	Col rizada
+it0959	napa cabbage	Col china
+it0960	bok choy	Bok choy
+it0961	mustard greens	Hojas de mostaza
+it0962	Chinese broccoli	Brócoli chino
+it0963	yu choy	Yu choy
+it0964	daikon	Daikon
+it0965	radish	Rabanito
+it0966	turnip	Nabo
+it0967	watercress	Berro
+it0968	arugula	Rúcula
+it0969	carrot	Zanahoria
+it0970	potato	Patata
+it0971	raw potato	Patata cruda
+it0972	boiled potato	Patata cocida
+it0973	mashed potato	Puré de patata
+it0974	sweet potato	Boniato
+it0975	roasted sweet potato	Boniato asado
+it0976	celeriac	Apionabo
+it0977	parsnip	Chirivía
+it0978	yam	Ñame
+it0979	taro	Taro
+it0980	lotus root	Raíz de loto
+it0981	bamboo shoot	Brote de bambú
+it0982	rhubarb	Ruibarbo
+it0983	tomato	Tomate
+it0984	ripe tomato	Tomate maduro
+it0985	tomato sauce	Salsa de tomate
+it0986	tomato paste	Concentrado de tomate
+it0987	sun-dried tomato	Tomate seco
+it0988	eggplant	Berenjena
+it0989	roasted eggplant	Berenjena asada
+it0990	green bell pepper	Pimiento verde
+it0991	red bell pepper	Pimiento rojo
+it0992	roasted bell pepper	Pimiento asado
+it0994	zucchini	Calabacín
+it0995	pumpkin	Calabaza
+it0996	winter melon	Calabaza blanca china
+it0997	bitter melon	Melón amargo
+it0998	luffa	Lufa
+it0999	okra	Okra
+it1000	corn	Maíz
+it1001	sweet corn	Maíz dulce
+it1002	boiled corn	Maíz cocido
+it1003	canned corn	Maíz en lata
+it1004	green peas	Guisantes
+it1005	canned peas	Guisantes en lata
+it1006	fava bean	Haba
+it1007	green beans	Judías verdes
+it1008	edamame	Edamame
+it1009	bean sprouts	Brotes de soja
+it1010	spinach	Espinaca
+it1011	lettuce	Lechuga
+it1012	endive	Escarola
+it1013	chicory	Achicoria
+it1014	celery	Apio
+it1015	celtuce	Lechuga de tallo
+it1016	water spinach	Espinaca de agua
+it1017	chrysanthemum greens	Hojas de crisantemo
+it1018	toon shoots	Brotes de toona
+it1019	shepherd's purse	Bolsa de pastor
+it1020	purslane	Verdolaga
+it1021	amaranth greens	Hojas de amaranto
+it1022	asparagus	Espárrago
+it1023	artichoke	Alcachofa
+it1024	green olive	Aceituna verde
+it1025	black olive	Aceituna negra
+it1026	caper	Alcaparra
+it1027	tofu	Tofu
+it1028	vegetable broth	Caldo de verduras
+it1029	boiled vegetables	Verduras hervidas
+it1030	vegetable juice	Zumo de verduras
+it1031	canned vegetables	Verduras en conserva
+it1032	roasted vegetables	Verduras asadas
+it1033	vegetable stew	Guiso de verduras
+it1036	cold dressed vegetables	Verduras aliñadas en frío
+it1037	garden salad	Ensalada verde
+it1038	stir-fried greens	Verduras salteadas
+it1039	mushroom	Champiñón
+it1040	raw mushroom	Champiñón crudo
+it1041	sautéed mushroom	Setas salteadas
+it1042	shiitake	Shiitake
+it1043	dried shiitake	Shiitake seco
+it1044	porcini	Boletus
+it1045	dried porcini	Boletus seco
+it1046	matsutake	Matsutake
+it1047	chanterelle	Rebozuelo
+it1048	morel	Colmenilla
+it1049	oyster mushroom	Seta de ostra
+it1050	enoki	Enoki
+it1051	wood ear	Oreja de madera
+it1052	snow fungus	Hongo de nieve
+it1053	bamboo fungus	Hongo de bambú
+it1054	truffle	Trufa
+it1055	black truffle	Trufa negra
+it1056	white truffle	Trufa blanca
+it1057	truffle oil	Aceite de trufa
+it1058	mushroom soup	Sopa de setas
+it1059	mycelium	Micelio
+it1081	beetroot	Remolacha
+it1082	burdock root	Raíz de bardana
+it1083	potato skin	Piel de patata
+it1086	pu-erh	Pu-erh
+it1195	cinnamon	Canela
+it1196	cassia	Casia
+it1197	Ceylon cinnamon	Canela de Ceilán
+it1198	cinnamon sugar	Azúcar con canela
+it1200	clove	Clavo
+it1202	nutmeg	Nuez moscada
+it1203	mace	Macis
+it1204	allspice	Pimienta de Jamaica
+it1205	cardamom	Cardamomo
+it1206	black cardamom	Cardamomo negro
+it1207	star anise	Anís estrellado
+it1208	aniseed	Anís en grano
+it1209	fennel seed	Semillas de hinojo
+it1210	licorice candy	Caramelo de regaliz
+it1211	anise liqueur	Licor de anís
+it1212	caraway	Alcaravea
+it1213	dill seed	Semillas de eneldo
+it1214	coriander seed	Semillas de cilantro
+it1215	vanilla	Vainilla
+it1216	vanilla bean	Vaina de vainilla
+it1218	tonka bean	Haba tonka
+it1220	saffron	Azafrán
+it1221	gingerbread spice	Especias para pan de jengibre
+it1222	pumpkin spice	Especias para calabaza
+it1223	five-spice	Cinco especias
+it1224	chai spice	Especias para chai
+it1225	mulled wine spice	Especias para vino caliente
+it1226	Christmas spices	Especias de Navidad
+it1227	garam masala	Garam masala
+it1228	ras el hanout	Ras el hanout
+it1229	baharat	Baharat
+it1232	cinnamon apple	Manzana con canela
+it1233	spiced honey	Miel especiada
+it1234	spiced tea	Té especiado
+it1235	spiced rum	Ron especiado
+it1236	spice cookies	Galletas de especias
+it1237	clove-studded orange	Naranja con clavos
+it1238	cinnamon tea	Té de canela
+it1239	cardamom coffee	Café con cardamomo
+it1240	vanilla milkshake	Batido de vainilla
+it1241	vanilla latte	Latte de vainilla
+it1242	cinnamon toast	Tostada con canela
+it1243	chili pepper	Chile
+it1244	dried chili	Chile seco
+it1245	chili powder	Chile en polvo
+it1246	red pepper flakes	Chile rojo en escamas
+it1247	chipotle	Chipotle
+it1248	smoked paprika	Pimentón ahumado
+it1249	paprika	Pimentón
+it1250	cayenne	Cayena
+it1251	habanero	Habanero
+it1252	bird's eye chili	Chile ojo de pájaro
+it1253	green chili	Chile verde
+it1254	chili oil	Aceite de chile
+it1255	hot sauce	Salsa picante
+it1257	black pepper	Pimienta negra
+it1258	white pepper	Pimienta blanca
+it1259	green peppercorn	Pimienta verde
+it1260	pink peppercorn	Pimienta rosa
+it1261	long pepper	Pimienta larga
+it1262	Sichuan pepper	Pimienta de Sichuan
+it1263	green Sichuan pepper	Pimienta de Sichuan verde
+it1264	sansho	Sansho
+it1265	cubeb	Cubeba
+it1267	ginger	Jengibre
+it1268	dried ginger	Jengibre seco
+it1269	ginger candy	Caramelo de jengibre
+it1270	ginger tea	Té de jengibre
+it1271	galangal	Galanga
+it1272	turmeric	Cúrcuma
+it1273	sand ginger	Kencur
+it1274	horseradish	Rábano picante
+it1275	mustard	Mostaza
+it1276	yellow mustard	Mostaza amarilla
+it1277	Dijon mustard	Mostaza de Dijon
+it1278	mustard seed	Grano de mostaza
+it1279	wasabi	Wasabi
+it1280	mustard oil	Aceite de mostaza
+it1281	cumin	Comino
+it1282	nigella	Neguilla
+it1283	fenugreek	Fenogreco
+it1284	celery seed	Semillas de apio
+it1285	asafoetida	Asafétida
+it1286	curry powder	Curri en polvo
+it1287	curry	Curri
+it1288	red curry paste	Pasta de curri rojo
+it1289	green curry paste	Pasta de curri verde
+it1290	mala	Mala
+it1291	hotpot base	Base para hot pot
+it1292	thirteen-spice	Trece especias
+it1294	horseradish sauce	Salsa de rábano picante
+it1295	salt and pepper	Sal y pimienta
+it1296	harissa	Harissa
+it1297	gochugaru	Gochugaru
+it1298	spicy peanuts	Cacahuetes picantes
+it1299	chili candy	Caramelo de chile
+it1300	chili chocolate	Chocolate con chile
+it1301	chili threads	Hebras de chile
+it1302	pickled chili chicken feet	Patas de pollo con chile encurtido
+it1303	almond	Almendra
+it1304	toasted almond	Almendra tostada
+it1305	bitter almond	Almendra amarga
+it1307	marzipan	Mazapán
+it1308	almond milk	Leche de almendras
+it1309	walnut	Nuez
+it1310	hazelnut	Avellana
+it1311	roasted hazelnut	Avellana tostada
+it1312	hazelnut spread	Crema de avellanas
+it1313	cashew	Anacardo
+it1314	pistachio	Pistacho
+it1315	pine nut	Piñón
+it1316	macadamia	Macadamia
+it1317	pecan	Nuez pecana
+it1318	Brazil nut	Nuez de Brasil
+it1319	chestnut	Castaña
+it1320	roasted chestnut	Castaña asada
+it1321	sugar-roasted chestnut	Castaña tostada con azúcar
+it1322	chestnut purée	Puré de castañas
+it1323	ginkgo nut	Nuez de ginkgo
+it1324	peanut	Cacahuete
+it1325	roasted peanut	Cacahuete tostado
+it1326	peanut butter	Crema de cacahuete
+it1328	peanut brittle	Guirlache de cacahuete
+it1329	peanut oil	Aceite de cacahuete
+it1330	soybean	Soja en grano
+it1331	roasted soybean	Soja tostada
+it1332	kinako	Kinako
+it1333	chickpea	Garbanzo
+it1334	lentil	Lenteja
+it1335	red bean	Judía azuki
+it1336	red bean paste	Pasta de azuki
+it1337	mung bean	Judía mungo
+it1338	sesame	Sésamo
+it1339	toasted sesame	Sésamo tostado
+it1340	black sesame	Sésamo negro
+it1341	sesame oil	Aceite de sésamo
+it1342	tahini	Tahini
+it1343	sunflower seeds	Pipas de girasol
+it1344	pumpkin seeds	Pipas de calabaza
+it1345	poppy seed	Semillas de amapola
+it1346	flaxseed	Semillas de lino
+it1347	walnut oil	Aceite de nuez
+it1348	rapeseed oil	Aceite de colza
+it1349	olive oil	Aceite de oliva
+it1350	sunflower oil	Aceite de girasol
+it1351	raw nuts	Frutos secos crudos
+it1352	rancid nuts	Frutos secos rancios
+it1353	nut skin	Piel de fruto seco
+it1355	nut cake	Pastel de frutos secos
+it1356	nut chocolate	Chocolate con frutos secos
+it1357	almond biscotti	Biscotti de almendra
+it1358	peanut soup	Sopa de cacahuete
+it1359	walnut pastry	Pasta de nuez
+it1360	black sesame paste	Crema de sésamo negro
+it1361	nutty granola	Granola con frutos secos
+it1362	bread	Pan
+it1363	bread crust	Corteza de pan
+it1364	toast	Tostada
+it1365	baguette	Baguette
+it1366	whole wheat bread	Pan integral
+it1367	rye bread	Pan de centeno
+it1368	steamed bun	Panecillo al vapor
+it1370	dough	Masa
+it1371	biscuit	Galleta seca
+it1372	cookie	Galleta tipo cookie
+it1373	cracker	Galleta salada
+it1374	waffle	Gofre
+it1375	pancake	Tortita
+it1376	cake	Pastel
+it1377	sponge cake	Bizcocho
+it1378	egg tart	Tartaleta de huevo
+it1379	croissant	Cruasán
+it1380	pie crust	Masa quebrada
+it1381	apple pie	Tarta de manzana
+it1382	cinnamon roll	Rollo de canela
+it1383	blueberry muffin	Muffin de arándanos
+it1384	tortilla	Tortilla de maíz
+it1385	flatbread	Pan plano
+it1386	sesame flatbread	Pan plano con sésamo
+it1387	youtiao	Youtiao
+it1388	cooked rice	Arroz cocido
+it1389	scorched rice	Arroz pegado tostado
+it1390	jasmine rice	Arroz jazmín
+it1391	glutinous rice	Arroz glutinoso
+it1392	popcorn	Palomitas de maíz
+it1393	oatmeal	Copos de avena cocidos
+it1394	porridge	Gachas de avena
+it1395	cereal	Cereales
+it1396	cornflakes	Copos de maíz
+it1397	rice bran	Salvado de arroz
+it1398	malt	Malta
+it1399	toasted malt	Malta tostada
+it1401	wheat	Trigo
+it1402	flour	Harina
+it1403	buckwheat	Trigo sarraceno
+it1404	soba	Soba
+it1405	roasted buckwheat tea	Té de trigo sarraceno tostado
+it1406	genmaicha	Genmaicha
+it1407	roasted barley tea	Té de cebada tostada
+it1408	toasted oats	Avena tostada
+it1409	roasted corn	Maíz asado
+it1410	hojicha	Hojicha
+it1411	coffee	Café
+it1412	roasted coffee beans	Granos de café tostados
+it1413	freshly ground coffee	Café recién molido
+it1414	espresso	Espresso
+it1415	dark roast coffee	Café de tueste oscuro
+it1416	light roast coffee	Café de tueste claro
+it1417	cold brew	Café de extracción en frío
+it1418	instant coffee	Café instantáneo
+it1419	coffee grounds	Posos de café
+it1421	cocoa	Cacao
+it1422	cocoa bean	Grano de cacao
+it1423	chocolate	Chocolate
+it1424	dark chocolate	Chocolate negro
+it1425	milk chocolate	Chocolate con leche
+it1426	hot chocolate	Chocolate caliente
+it1427	cacao nibs	Nibs de cacao
+it1428	pizza	Pizza
+it1429	baked potato	Patata asada
+it1430	french fries	Patatas fritas
+it1431	potato chips	Patatas fritas de bolsa
+it1432	fried food	Fritura
+it1433	fried dough	Masa frita
+it1434	doughnut	Dónut
+it1435	frying oil	Aceite de freír
+it1438	mooncake	Pastel de luna
+it1439	Chinese shortbread	Galleta china de manteca
+it1440	egg roll wafer	Barquillo de huevo
+it1441	wafer	Barquillo
+it1442	scone	Scone
+it1443	butter cookie	Galleta de mantequilla
+it1444	gingerbread	Pan de jengibre
+it1445	brownie	Brownie
+it1446	pretzel	Pretzel
+it1447	bagel	Bagel
+it1448	English muffin	Muffin inglés
+it1449	crumpet	Crumpet
+it1450	meringue	Merengue
+it1451	macaron	Macaron
+it1452	sesame ball	Bola de sésamo
+it1453	fried dumpling	Empanadilla china a la plancha
+it1454	baked bun	Bollo relleno al horno
+it1455	scallion pancake	Torta de cebolleta
+it1456	caramel	Caramelo
+it1457	light caramel	Caramelo claro
+it1458	dark caramel	Caramelo oscuro
+it1459	caramelized sugar	Azúcar caramelizado
+it1460	caramel sauce	Salsa de caramelo
+it1461	toffee	Tofe
+it1462	butterscotch	Butterscotch
+it1463	nougat	Turrón blando
+it1464	crème brûlée	Crème brûlée
+it1465	burnt sugar	Azúcar quemado
+it1466	brown sugar	Azúcar moreno
+it1467	muscovado	Azúcar mascabado
+it1468	maple syrup	Sirope de arce
+it1469	maple sugar	Azúcar de arce
+it1470	molasses	Melaza
+it1471	syrup	Sirope
+it1472	golden syrup	Sirope dorado
+it1473	maltose	Maltosa
+it1474	cane sugar	Azúcar de caña
+it1475	sugarcane juice	Jugo de caña
+it1476	palm sugar	Azúcar de palma
+it1478	brown sugar boba	Perlas de tapioca con azúcar moreno
+it1479	icing	Glaseado de azúcar
+it1480	glaze	Glaseado de miel
+it1481	honey	Miel
+it1482	buckwheat honey	Miel de trigo sarraceno
+it1483	acacia honey	Miel de acacia
+it1484	honeycomb	Panal
+it1485	mead	Hidromiel
+it1486	honey cake	Bizcocho de miel
+it1487	longan honey	Miel de longan
+it1488	manuka honey	Miel de manuka
+it1489	candy	Caramelos
+it1490	hard candy	Caramelo duro
+it1491	cotton candy	Algodón de azúcar
+it1492	marshmallow	Nube de azúcar
+it1493	toasted marshmallow	Nube tostada
+it1494	gummy candy	Gominola
+it1495	milk candy	Caramelo de leche
+it1496	candied hawthorn	Espino caramelizado
+it1497	candied nuts	Frutos secos garrapiñados
+it1498	toffee apple	Manzana de caramelo
+it1499	pulled sugar	Azúcar estirado
+it1500	dragon beard candy	Barba de dragón
+it1501	caramel popcorn	Palomitas con caramelo
+it1502	caramelized onion	Cebolla caramelizada
+it1503	caramelized banana	Plátano caramelizado
+it1504	grilled pineapple	Piña a la parrilla
+it1505	caramel apple	Manzana cubierta de caramelo
+it1506	candied sweet potato	Boniato caramelizado en hebras
+it1507	roasted carrot	Zanahoria asada
+it1508	roasted pumpkin	Calabaza asada
+it1509	caramel milk tea	Té con leche y caramelo
+it1510	caramel macchiato	Macchiato de caramelo
+it1516	milk	Leche
+it1517	warm milk	Leche caliente
+it1518	scalded milk	Leche hervida
+it1519	milk powder	Leche en polvo
+it1520	condensed milk	Leche condensada
+it1521	evaporated milk	Leche evaporada
+it1522	cream	Nata
+it1523	whipped cream	Nata montada
+it1524	sour cream	Nata agria
+it1525	butter	Mantequilla
+it1526	melted butter	Mantequilla derretida
+it1527	brown butter	Mantequilla avellanada
+it1528	ghee	Ghee
+it1530	milk fat	Grasa láctea
+it1531	milk skin	Tela de la leche
+it1533	goat milk	Leche de cabra
+it1534	breast milk	Leche materna
+it1535	infant formula	Leche de fórmula infantil
+it1536	cheese	Queso
+it1537	fresh cheese	Queso fresco
+it1538	cheddar	Cheddar
+it1539	Parmesan	Parmesano
+it1540	Brie	Brie
+it1541	Camembert	Camembert
+it1542	blue cheese	Queso azul
+it1543	goat cheese	Queso de cabra
+it1544	sheep cheese	Queso de oveja
+it1545	mozzarella	Mozzarella
+it1546	cream cheese	Queso crema
+it1547	Swiss cheese	Queso suizo
+it1548	washed-rind cheese	Queso de corteza lavada
+it1549	stinky cheese	Queso apestoso
+it1550	cheese rind	Corteza de queso
+it1551	melted cheese	Queso derretido
+it1552	baked cheese	Queso gratinado
+it1553	cheesecake	Tarta de queso
+it1554	fondue	Fondue
+it1555	dried milk curd	Cuajada seca de leche
+it1556	yogurt	Yogur
+it1557	fruit yogurt	Yogur de frutas
+it1558	kefir	Kéfir
+it1559	buttermilk	Suero de mantequilla
+it1560	whey	Suero de leche
+it1561	kumis	Kumis
+it1562	sour milk	Leche agria
+it1563	spoiled milk	Leche estropeada
+it1564	milkshake	Batido de leche
+it1565	ice cream	Helado
+it1566	vanilla ice cream	Helado de vainilla
+it1567	milk tea	Té con leche
+it1568	latte	Latte
+it1569	custard	Crema pastelera
+it1570	custard pudding	Flan
+it1571	cream cake	Pastel de nata
+it1572	cream puff	Profiterol
+it1573	vanilla cream	Crema de vainilla
+it1574	cream soup	Sopa de crema
+it1575	béchamel	Bechamel
+it1576	butter tea	Té con mantequilla
+it1577	milk pudding	Pudin de leche
+it1578	creamy pasta	Pasta con nata
+it1580	soy milk	Bebida de soja
+it1581	oat milk	Bebida de avena
+it1582	rice milk	Bebida de arroz
+it1583	cashew milk	Bebida de anacardo
+it1584	wine	Vino
+it1585	red wine	Vino tinto
+it1586	white wine	Vino blanco
+it1587	sparkling wine	Vino espumoso
+it1588	champagne	Champán
+it1589	lees	Lías
+it1590	aged wine	Vino envejecido
+it1591	sherry	Jerez
+it1592	port	Oporto
+it1593	Madeira	Madeira
+it1594	vermouth	Vermut
+it1595	cider	Sidra
+it1596	perry	Sidra de pera
+it1597	umeshu	Umeshu
+it1598	fruit wine	Vino de frutas
+it1599	Brettanomyces	Brettanomyces
+it1600	volatile acidity	Acidez volátil
+it1602	rice wine	Vino de arroz
+it1603	Shaoxing wine	Vino de Shaoxing
+it1604	sake	Sake
+it1605	sweet fermented rice	Arroz dulce fermentado
+it1606	makgeolli	Makgeolli
+it1607	baijiu	Baijiu
+it1608	sauce-aroma baijiu	Baijiu de aroma a salsa de soja
+it1609	strong-aroma baijiu	Baijiu de aroma intenso
+it1610	light-aroma baijiu	Baijiu de aroma ligero
+it1611	sorghum spirit	Aguardiente de sorgo
+it1612	shochu	Shochu
+it1613	whisky	Whisky
+it1614	bourbon	Bourbon
+it1615	rum	Ron
+it1616	brandy	Brandy
+it1617	cognac	Coñac
+it1618	gin	Ginebra
+it1619	vodka	Vodka
+it1620	tequila	Tequila
+it1621	liqueur	Licor
+it1625	beer	Cerveza
+it1626	lager	Lager
+it1627	ale	Ale
+it1628	IPA	IPA
+it1629	stout	Stout
+it1630	wheat beer	Cerveza de trigo
+it1631	sour beer	Cerveza ácida
+it1632	hops	Lúpulo
+it1633	yeast	Levadura
+it1634	baker's yeast	Levadura de panadería
+it1635	brewer's yeast	Levadura de cerveza
+it1636	yeast extract	Extracto de levadura
+it1637	sourdough	Masa madre
+it1638	rising dough	Masa en fermentación
+it1639	spent grain	Bagazo de cerveza
+it1640	kvass	Kvas
+it1642	vinegar	Vinagre
+it1643	white vinegar	Vinagre blanco
+it1644	rice vinegar	Vinagre de arroz
+it1645	aged black vinegar	Vinagre negro añejo
+it1646	balsamic vinegar	Vinagre balsámico
+it1647	apple cider vinegar	Vinagre de manzana
+it1648	red wine vinegar	Vinagre de vino tinto
+it1650	sauerkraut	Chucrut
+it1651	kimchi	Kimchi
+it1652	pickles	Pepinillos en vinagre
+it1653	pickled chili	Chile encurtido
+it1654	fermented bamboo shoot	Brote de bambú fermentado
+it1655	pickled long beans	Judías largas encurtidas
+it1656	preserved mustard greens	Hojas de mostaza en conserva
+it1657	zha cai	Zha cai
+it1658	dried radish pickle	Rábano seco encurtido
+it1659	sour broth	Caldo ácido
+it1660	kombucha	Kombucha
+it1661	soy sauce	Salsa de soja
+it1662	light soy sauce	Salsa de soja clara
+it1663	dark soy sauce	Salsa de soja oscura
+it1664	miso	Miso
+it1665	doubanjiang	Doubanjiang
+it1666	fermented black beans	Judías negras fermentadas
+it1667	fermented tofu	Tofu fermentado
+it1668	stinky tofu	Tofu apestoso
+it1669	natto	Natto
+it1670	tempeh	Tempeh
+it1671	sweet bean paste	Salsa dulce de harina fermentada
+it1672	yellow soybean paste	Pasta de soja amarilla
+it1673	green tea	Té verde
+it1674	black tea	Té negro
+it1675	oolong	Oolong
+it1676	Tieguanyin	Tieguanyin
+it1677	rock oolong	Oolong de roca
+it1678	white tea	Té blanco
+it1679	dark tea	Té oscuro
+it1680	Earl Grey	Earl Grey
+it1681	yerba mate	Yerba mate
+it1682	aged tea	Té añejo
+it1683	tea egg	Huevo al té
+it1701	fermented batter	Masa líquida fermentada
+it1702	mash	Mosto de fermentación
+it1703	beef	Carne de vacuno
+it1704	raw beef	Carne de vacuno cruda
+it1705	roast beef	Rosbif
+it1706	steak	Bistec
+it1707	seared steak	Bistec sellado
+it1708	beef broth	Caldo de carne
+it1709	beef tallow	Sebo de vacuno
+it1710	beef jerky	Cecina de vacuno
+it1711	lamb	Cordero
+it1713	grilled lamb	Cordero a la parrilla
+it1714	pork	Cerdo
+it1715	roast pork	Cerdo asado
+it1716	lard	Manteca de cerdo
+it1717	pork belly	Panceta de cerdo
+it1718	bacon	Beicon
+it1719	ham	Jamón
+it1720	Jinhua ham	Jamón de Jinhua
+it1721	jamón ibérico	Jamón ibérico
+it1722	sausage	Salchicha
+it1723	Chinese sausage	Salchicha china
+it1724	salami	Salami
+it1725	pork floss	Hebras secas de cerdo
+it1726	dried meat slices	Láminas de carne seca
+it1727	venison	Carne de ciervo
+it1728	game	Carne de caza
+it1729	chicken	Pollo
+it1730	roast chicken	Pollo asado
+it1731	chicken soup	Sopa de pollo
+it1732	chicken skin	Piel de pollo
+it1733	fried chicken	Pollo frito
+it1734	duck	Pato
+it1735	roast duck	Pato asado
+it1736	foie gras	Foie gras
+it1737	egg	Huevo
+it1738	boiled egg	Huevo cocido
+it1739	fried egg	Huevo frito
+it1740	egg yolk	Yema de huevo
+it1741	salted egg	Huevo salado
+it1742	century egg	Huevo centenario
+it1743	offal	Casquería
+it1744	liver	Hígado
+it1745	blood	Sangre
+it1746	bone	Hueso
+it1747	bone broth	Caldo de huesos
+it1748	stock	Fondo de cocina
+it1749	gravy	Salsa de asado
+it1750	braising liquid	Caldo especiado para brasear
+it1751	braised pork	Cerdo braseado
+it1752	red-braised pork	Panceta guisada en salsa de soja
+it1753	stewed meat	Carne estofada
+it1754	minced meat	Carne picada
+it1755	hamburger	Hamburguesa
+it1756	barbecue	Barbacoa
+it1757	kebab	Brocheta de carne
+it1758	raw meat	Carne cruda
+it1760	animal fat	Grasa animal
+it1762	chicken bouillon	Caldo de pollo en polvo
+it1819	liquid smoke	Humo líquido
+it1820	smoked meat	Carne ahumada
+it1821	smoked cured pork	Panceta curada y ahumada
+it1822	smoked fish	Pescado ahumado
+it1823	smoked salmon	Salmón ahumado
+it1824	smoked cheese	Queso ahumado
+it1825	lapsang souchong	Lapsang souchong
+it1826	peaty whisky	Whisky turbado
+it1827	peat smoke	Humo de turba
+it1828	mezcal	Mezcal
+it1829	smoked salt	Sal ahumada
+it1830	tea-smoked duck	Pato ahumado al té
+it1831	smoked almonds	Almendras ahumadas
+it1832	smoked maple	Arce ahumado
+it1833	smoked olive oil	Aceite de oliva ahumado
+it1871	sea salt	Sal marina
+it1874	seaweed	Algas marinas
+it1875	nori	Nori
+it1876	kelp	Alga kelp
+it1877	wakame	Wakame
+it1885	ice	Hielo
+it1891	fish	Pescado
+it1892	raw fish	Pescado crudo
+it1894	salmon	Salmón
+it1895	tuna	Atún
+it1896	sardine	Sardina
+it1897	anchovy	Anchoa
+it1898	mackerel	Caballa
+it1899	eel	Anguila
+it1900	grilled fish	Pescado a la parrilla
+it1901	poached fish	Pescado hervido
+it1902	fish soup	Sopa de pescado
+it1903	fish sauce	Salsa de pescado
+it1904	dried fish	Pescado seco
+it1905	salted fish	Pescado en salazón
+it1906	fish roe	Huevas de pescado
+it1907	caviar	Caviar
+it1908	mentaiko	Mentaiko
+it1909	fish oil	Aceite de pescado
+it1911	fermented fish	Pescado fermentado
+it1912	rotten fish	Pescado podrido
+it1913	freshwater fish	Pescado de agua dulce
+it1915	sushi	Sushi
+it1916	fish ball	Bola de pescado
+it1917	shrimp	Gamba
+it1918	grilled shrimp	Gamba a la plancha
+it1919	dried shrimp	Gambas secas
+it1920	shrimp paste	Pasta de gambas
+it1921	crab	Cangrejo
+it1922	crab roe	Huevas de cangrejo
+it1923	lobster	Langosta
+it1924	shellfish	Moluscos con concha
+it1925	oyster	Ostra
+it1926	oyster sauce	Salsa de ostras
+it1927	clam	Almeja
+it1928	scallop	Vieira
+it1929	mussel	Mejillón
+it1930	squid	Calamar
+it1931	grilled squid	Calamar a la plancha
+it1932	octopus	Pulpo
+it1933	sea urchin	Erizo de mar
+it1934	sea cucumber	Pepino de mar
+it1937	seafood bisque	Crema de marisco
+it1946	salt	Sal
+it1953	mineral water	Agua mineral
+it1954	sparkling water	Agua con gas
+fd0001	brown rice	Arroz integral
+fd0002	fried rice	Arroz frito
+fd0003	egg fried rice	Arroz frito con huevo
+fd0004	sushi rice	Arroz para sushi
+fd0005	rice ball	Bola de arroz
+fd0006	rice bowl with topping	Bol de arroz con guarnición
+fd0007	curry rice	Arroz con curri
+fd0008	bibimbap	Bibimbap
+fd0009	claypot rice	Arroz en cazuela de barro
+fd0010	Hainanese chicken rice	Arroz con pollo de Hainan
+fd0011	coconut rice (nasi lemak)	Nasi lemak (arroz con coco)
+fd0012	biryani	Biryani
+fd0013	pilaf	Arroz pilaf
+fd0014	paella	Paella
+fd0015	risotto	Risotto
+fd0016	sticky rice	Arroz glutinoso al vapor
+fd0017	eight-treasure rice	Arroz de los ocho tesoros
+fd0018	zongzi	Zongzi
+fd0019	black rice	Arroz de grano negro
+fd0020	mixed-grain rice	Arroz con cereales
+fd0021	turmeric rice	Arroz con cúrcuma
+fd0022	saffron rice	Arroz con azafrán
+fd0023	rice and beans	Arroz con alubias
+fd0024	tomato rice (jollof)	Arroz jollof
+fd0025	rice with tea (ochazuke)	Ochazuke (arroz con té)
+fd0026	day-old rice	Arroz del día anterior
+fd0027	sliced rice cake	Láminas de pastel de arroz
+fd0028	stuffed vine leaves	Hojas de parra rellenas
+fd0029	rice in a leaf parcel	Arroz envuelto en hoja
+fd0030	wheat noodles	Fideos de trigo
+fd0031	ramen	Ramen
+fd0032	hand-pulled beef noodles	Fideos estirados de Lanzhou
+fd0033	beef noodle soup	Sopa de fideos con ternera
+fd0034	knife-cut noodles	Fideos cortados a cuchillo
+fd0035	noodles with soybean paste	Fideos con pasta de soja
+fd0036	dandan noodles	Fideos dandan
+fd0037	hot dry noodles	Fideos con sésamo de Wuhan
+fd0038	Korean cold noodles	Fideos fríos coreanos
+fd0039	fried noodles	Fideos fritos
+fd0040	instant noodles	Fideos instantáneos
+fd0041	rice noodles	Fideos de arroz
+fd0042	rice vermicelli	Fideos finos de arroz
+fd0043	flat rice noodles	Fideos anchos de arroz
+fd0044	pho	Pho
+fd0045	pad thai	Pad thai
+fd0046	laksa	Laksa
+fd0047	glass noodles	Fideos de cristal
+fd0048	somen noodles	Fideos somen
+fd0049	cold soba	Soba fría
+fd0050	hot and sour noodles	Fideos agripicantes
+fd0051	river snail noodles	Fideos con caldo de caracol de río
+fd0052	spaghetti	Espaguetis
+fd0053	macaroni	Macarrones
+fd0054	lasagne	Lasaña
+fd0055	pasta with tomato sauce	Pasta con salsa de tomate
+fd0056	spaghetti bolognese	Espaguetis a la boloñesa
+fd0057	carbonara	Pasta a la carbonara
+fd0058	pasta with pesto	Pasta al pesto
+fd0059	garlic and oil pasta	Pasta con ajo y aceite
+fd0060	macaroni cheese	Macarrones con queso
+fd0061	tortellini	Tortellini
+fd0062	ravioli	Raviolis
+fd0063	gnocchi	Ñoquis
+fd0064	couscous	Cuscús
+fd0065	egg noodles	Fideos al huevo
+fd0066	spätzle	Spätzle
+fd0067	dumplings	Empanadillas chinas
+fd0069	steamed dumplings	Empanadillas chinas al vapor
+fd0070	wonton	Wonton
+fd0071	pan-fried pork buns	Bollos de cerdo a la sartén
+fd0072	steamed stuffed buns	Bollos rellenos al vapor
+fd0073	barbecue pork buns	Bollos de cerdo char siu
+fd0074	red bean buns	Bollos de azuki al vapor
+fd0075	steamed twisted rolls	Bollos trenzados al vapor
+fd0076	shumai	Shumai
+fd0077	prawn dumplings	Empanadillas de gamba al vapor
+fd0078	rice noodle rolls	Rollitos de pasta de arroz
+fd0079	pelmeni	Pelmeni
+fd0080	pierogi	Pierogi
+fd0081	khinkali	Jinkali
+fd0082	manti	Manti
+fd0083	momo	Momo
+fd0084	samosa	Samosa
+fd0085	empanada	Empanada
+fd0086	tamales	Tamales
+fd0087	spring rolls	Rollitos de primavera
+fd0088	fresh summer rolls	Rollitos vietnamitas frescos
+fd0089	piroshki	Pirozhki
+fd0090	white bread	Pan blanco
+fd0092	sourdough bread	Pan de masa madre
+fd0093	brioche	Brioche
+fd0094	ciabatta	Chapata
+fd0095	focaccia	Focaccia
+fd0096	pita	Pan de pita
+fd0097	naan	Naan
+fd0098	chapati	Chapati
+fd0099	roti canai	Roti canai
+fd0100	dosa	Dosa
+fd0101	tacos	Tacos
+fd0102	burrito	Burrito
+fd0103	quesadilla	Quesadilla
+fd0104	jianbing	Jianbing (crepe chino)
+fd0105	flaky scallion pancake	Torta hojaldrada de cebolleta
+fd0106	roujiamo	Roujiamo (bocadillo chino)
+fd0107	sandwich	Sándwich
+fd0108	ham sandwich	Sándwich de jamón
+fd0109	grilled cheese sandwich	Sándwich de queso a la plancha
+fd0110	baguette sandwich	Bocadillo
+fd0111	banh mi	Banh mi
+fd0112	club sandwich	Sándwich club
+fd0113	avocado toast	Tostada de aguacate
+fd0114	garlic bread	Pan de ajo
+fd0115	cornbread	Pan de maíz
+fd0116	rusks	Biscotes
+fd0117	breadcrumbs	Pan rallado
+fd0118	croutons	Picatostes
+fd0119	leavened flatbread	Pan plano con levadura
+fd0120	savoury egg crepe	Crepe salado de huevo
+fd0121	crepes	Crepes
+fd0122	French toast	Tostada francesa
+fd0123	tea sandwiches	Sándwiches para el té
+fd0124	calzone	Calzone
+fd0125	pide	Pide
+fd0126	simit	Simit
+fd0127	plain rice porridge	Gachas de arroz
+fd0128	century egg and pork congee	Gachas de arroz con cerdo y huevo centenario
+fd0129	millet porridge	Gachas de mijo
+fd0130	eight-treasure porridge	Gachas de los ocho tesoros
+fd0131	mung bean porridge	Gachas de judía mungo
+fd0132	maize porridge	Gachas de maíz
+fd0133	polenta	Polenta
+fd0134	semolina porridge	Gachas de sémola
+fd0135	buckwheat kasha	Kasha de trigo sarraceno
+fd0136	ground rice gruel	Crema de arroz molido
+fd0137	oatmeal with milk	Avena con leche
+fd0138	overnight oats	Avena remojada en frío
+fd0139	muesli	Muesli
+fd0140	granola	Granola
+fd0141	breakfast cereal	Cereales de desayuno
+fd0142	tsampa	Tsampa
+fd0143	clear broth	Caldo claro
+fd0144	tomato and egg soup	Sopa de tomate y huevo
+fd0145	seaweed egg soup	Sopa de nori y huevo
+fd0146	hot and sour soup	Sopa agripicante
+fd0147	miso soup	Sopa de miso
+fd0148	sweetcorn soup	Crema de maíz
+fd0149	pumpkin soup	Crema de calabaza
+fd0150	cream of mushroom soup	Crema de champiñones
+fd0151	tomato soup	Sopa de tomate
+fd0152	potato soup	Sopa de patata
+fd0153	gazpacho	Gazpacho
+fd0154	borscht	Borsch
+fd0155	clam chowder	Crema de almejas
+fd0156	bisque	Bisque de marisco
+fd0157	bouillabaisse	Bullabesa
+fd0158	tom yum	Tom yum
+fd0159	coconut chicken soup	Sopa de pollo con coco
+fd0160	minestrone	Minestrone
+fd0161	lentil soup	Sopa de lentejas
+fd0162	bean soup	Sopa de alubias
+fd0163	pork rib soup	Sopa de costilla de cerdo
+fd0164	oxtail soup	Sopa de rabo de buey
+fd0165	ginseng chicken soup	Sopa de pollo con ginseng
+fd0166	tripe soup	Sopa de callos
+fd0167	mutton soup	Sopa de cordero
+fd0168	fish head soup	Sopa de cabeza de pescado
+fd0169	harira	Harira
+fd0170	yoghurt soup	Sopa de yogur
+fd0171	soup with dough pieces	Sopa con trozos de masa
+fd0172	French onion soup with cheese	Sopa de cebolla gratinada
+fd0173	beef stew	Estofado de ternera
+fd0174	beef bourguignon	Buey a la borgoñona
+fd0175	goulash	Gulasch
+fd0176	braised beef brisket	Falda de ternera guisada en soja
+fd0177	beef and potato stew	Ternera guisada con patatas
+fd0178	chicken and mushroom stew	Pollo guisado con setas
+fd0179	coq au vin	Pollo al vino tinto
+fd0180	tagine	Tajín
+fd0181	tofu in clay pot	Tofu en cazuela de barro
+fd0182	doenjang jjigae	Guiso coreano de doenjang
+fd0183	kimchi stew	Guiso de kimchi
+fd0184	army stew	Guiso coreano del ejército
+fd0185	soft tofu stew	Guiso coreano de tofu tierno
+fd0186	sukiyaki	Sukiyaki
+fd0187	oden	Oden
+fd0188	cassoulet	Cassoulet
+fd0189	feijoada	Feijoada
+fd0190	chilli con carne	Chile con carne
+fd0191	Irish stew	Estofado irlandés
+fd0192	ratatouille	Ratatouille
+fd0193	mixed vegetable stew	Guiso de verduras variadas
+fd0194	pork belly with preserved greens	Panceta con mostaza china en conserva
+fd0195	steamed pork with rice flour	Cerdo al vapor con harina de arroz
+fd0196	braised pork meatballs	Albóndigas cabeza de león
+fd0197	stewed beans	Alubias estofadas
+fd0198	chickpea stew	Potaje de garbanzos
+fd0199	cassava leaf stew	Guiso de hojas de yuca
+fd0200	groundnut stew	Guiso de cacahuete
+fd0201	casserole	Guiso a la cazuela
+fd0202	clear-broth hotpot	Hot pot de caldo claro
+fd0203	mala hotpot	Hot pot mala
+fd0204	malatang	Malatang
+fd0205	lamb hotpot	Hot pot de cordero
+fd0206	shabu-shabu	Shabu-shabu
+fd0207	maocai	Maocai
+fd0208	Japanese curry	Curri japonés
+fd0209	butter chicken	Pollo a la mantequilla
+fd0210	chicken tikka masala	Pollo tikka masala
+fd0211	green curry with chicken	Curri verde de pollo
+fd0212	red curry with beef	Curri rojo de ternera
+fd0213	massaman curry	Curri massaman
+fd0214	rendang	Rendang
+fd0215	dal	Dal
+fd0216	palak paneer	Palak paneer
+fd0217	chana masala	Chana masala
+fd0218	fish curry	Curri de pescado
+fd0219	aloo gobi	Aloo gobi
+fd0220	sweet and sour ribs	Costillas agridulces
+fd0221	sweet and sour pork	Cerdo agridulce
+fd0222	twice-cooked pork	Panceta cocinada dos veces
+fd0223	shredded pork in garlic sauce	Tiras de cerdo en salsa de ajo
+fd0224	kung pao chicken	Pollo kung pao
+fd0225	chicken with dried chillies	Pollo con chiles secos
+fd0226	three-cup chicken	Pollo a las tres tazas
+fd0227	poached chicken	Pollo escalfado
+fd0228	salt-baked chicken	Pollo a la sal
+fd0229	chicken in chilli oil	Pollo en aceite de chile
+fd0230	char siu	Char siu
+fd0231	Peking duck	Pato pekinés
+fd0232	Dongpo pork	Cerdo Dongpo
+fd0233	pork with green peppers	Cerdo con pimientos verdes
+fd0234	cumin lamb	Cordero al comino
+fd0235	beef in chilli broth	Ternera en caldo picante
+fd0236	sizzling beef	Ternera en plancha caliente
+fd0237	tonkatsu	Tonkatsu
+fd0238	schnitzel	Escalope vienés
+fd0239	meatballs	Albóndigas
+fd0240	meat loaf	Rollo de carne picada
+fd0241	hamburg steak	Hamburguesa al plato
+fd0242	teriyaki chicken	Pollo teriyaki
+fd0243	fried chicken pieces	Trozos de pollo frito
+fd0244	karaage	Karaage
+fd0245	Korean barbecue	Barbacoa coreana
+fd0246	grilled ribs	Costillas a la parrilla
+fd0247	lamb chops	Chuletas de cordero
+fd0248	pork chop	Chuleta de cerdo
+fd0249	roast leg of lamb	Pierna de cordero asada
+fd0250	roast suckling pig	Cochinillo asado
+fd0251	roast pork knuckle	Codillo asado
+fd0252	doner kebab	Döner kebab
+fd0253	shawarma	Shawarma
+fd0254	chicken skewers	Brochetas de pollo
+fd0255	satay	Satay
+fd0256	tandoori chicken	Pollo tandoori
+fd0257	lemon chicken	Pollo al limón
+fd0258	pig's trotters	Manitas de cerdo
+fd0259	chicken feet	Patas de pollo
+fd0260	beef tongue	Lengua de ternera
+fd0261	tripe	Callos
+fd0262	pig's ears	Oreja de cerdo
+fd0263	chicken breast	Pechuga de pollo
+fd0264	chicken thigh	Muslo de pollo
+fd0265	chicken wings	Alitas de pollo
+fd0266	turkey	Pavo
+fd0267	goose	Ganso
+fd0268	rabbit	Conejo
+fd0269	veal	Ternera lechal
+fd0270	marbled beef	Carne de vacuno veteada
+fd0271	beef shank	Morcillo de ternera
+fd0272	beef tendon	Tendón de ternera
+fd0273	duck breast	Magret de pato
+fd0274	beef carpaccio	Carpaccio de ternera
+fd0275	steak tartare	Steak tartar
+fd0276	blood sausage	Morcilla
+fd0277	liver pâté	Paté de hígado
+fd0278	luncheon meat	Fiambre de cerdo en lata
+fd0279	prosciutto	Prosciutto
+fd0280	mortadella	Mortadela
+fd0281	chorizo	Chorizo
+fd0282	frankfurter	Salchicha de Frankfurt
+fd0283	Sunday roast	Asado de los domingos
+fd0284	camel meat	Carne de camello
+fd0285	steamed fish	Pescado al vapor
+fd0286	braised fish in soy sauce	Pescado guisado en salsa de soja
+fd0287	fish with pickled mustard greens	Pescado con mostaza encurtida
+fd0288	fish in chilli oil	Pescado en aceite de chile
+fd0289	grilled eel	Anguila a la parrilla
+fd0290	sashimi	Sashimi
+fd0291	tempura	Tempura
+fd0292	fish and chips	Fish and chips
+fd0293	ceviche	Ceviche
+fd0294	pan-fried salmon	Salmón a la plancha
+fd0295	cod	Bacalao fresco
+fd0296	salt cod	Bacalao en salazón
+fd0297	sea bream	Dorada
+fd0298	sea bass	Lubina
+fd0299	sole	Lenguado
+fd0300	carp	Carpa
+fd0301	catfish	Siluro
+fd0302	trout	Trucha
+fd0303	herring	Arenque
+fd0304	tinned tuna	Atún en lata
+fd0305	fried prawns	Gambas fritas
+fd0306	garlic prawns	Gambas al ajillo
+fd0307	crayfish	Cangrejos de río
+fd0308	shelled prawns	Gambas peladas
+fd0309	crab meat	Carne de cangrejo
+fd0310	fried squid rings	Calamares a la romana
+fd0311	cuttlefish	Sepia
+fd0312	jellyfish	Medusa
+fd0313	abalone	Abulón
+fd0314	river snails	Caracoles de río
+fd0315	fish cake	Pastel de pescado
+fd0316	crab sticks	Palitos de cangrejo
+fd0317	fish tofu	Tofu de pescado
+fd0318	salmon roe	Huevas de salmón
+fd0319	mussels in cream	Mejillones a la crema
+fd0320	clams with garlic	Almejas al ajillo
+fd0321	fish fillet	Filete de pescado
+fd0322	fish fingers	Varitas de pescado
+fd0323	fish maw	Vejiga natatoria de pescado
+fd0324	prawn crackers	Pan de gamba
+fd0325	fish floss	Hebras secas de pescado
+fd0326	fish skin	Piel de pescado
+fd0327	soft-boiled egg	Huevo pasado por agua
+fd0329	scrambled eggs	Huevos revueltos
+fd0330	omelette	Tortilla francesa
+fd0331	steamed egg custard	Flan salado de huevo al vapor
+fd0332	poached egg	Huevo escalfado
+fd0333	tomatoes and scrambled eggs	Huevos revueltos con tomate
+fd0334	shakshuka	Shakshuka
+fd0335	rolled omelette	Tamagoyaki
+fd0336	eggs Benedict	Huevos Benedict
+fd0337	soy-braised egg	Huevo guisado en soja
+fd0338	egg white	Clara de huevo
+fd0339	quail eggs	Huevos de codorniz
+fd0340	tortilla española	Tortilla de patatas
+fd0341	mapo tofu	Mapo tofu
+fd0342	home-style fried tofu	Tofu frito casero
+fd0343	silken tofu	Tofu sedoso
+fd0344	firm tofu	Tofu firme
+fd0345	fried tofu	Tofu frito
+fd0346	frozen tofu	Tofu congelado
+fd0347	pressed tofu	Tofu prensado
+fd0348	dried tofu skin	Yuba seca
+fd0349	tofu pudding	Tofu tierno en cuenco
+fd0350	vegetarian chicken	Pollo vegetariano de soja
+fd0351	braised wheat gluten	Gluten de trigo guisado
+fd0352	plant-based meat	Carne vegetal
+fd0353	greens with garlic	Verdura de hoja con ajo
+fd0354	dry-fried green beans	Judías verdes salteadas en seco
+fd0355	fried potato, aubergine and pepper	Patata, berenjena y pimiento fritos
+fd0356	aubergine in garlic sauce	Berenjena en salsa de ajo
+fd0357	shredded potato with vinegar	Tiras de patata al vinagre
+fd0358	hand-torn cabbage	Repollo troceado a mano
+fd0359	smashed cucumber salad	Ensalada de pepino machacado
+fd0360	wood ear salad	Ensalada de oreja de madera
+fd0361	seaweed salad	Ensalada de algas
+fd0362	Caesar salad	Ensalada César
+fd0363	Greek salad	Ensalada griega
+fd0364	potato salad	Ensalada de patata
+fd0365	salade niçoise	Ensalada nizarda
+fd0366	tabbouleh	Tabulé
+fd0367	coleslaw	Ensalada de col
+fd0368	caprese salad	Ensalada caprese
+fd0369	green papaya salad	Ensalada de papaya verde
+fd0370	fruit salad	Macedonia de frutas
+fd0371	roast potatoes	Patatas al horno
+fd0372	hash browns	Tortita de patata rallada
+fd0373	croquettes	Croquetas
+fd0374	gratin	Gratinado
+fd0375	baba ghanoush	Baba ganush
+fd0376	stuffed peppers	Pimientos rellenos
+fd0377	vegetable fritters	Buñuelos de verduras
+fd0378	stuffed courgettes	Calabacines rellenos
+fd0379	blanched greens	Verdura de hoja escaldada
+fd0380	braised bamboo shoots	Brotes de bambú guisados
+fd0381	stir-fried bean sprouts	Brotes de soja salteados
+fd0382	boiled broccoli	Brócoli cocido
+fd0383	grilled asparagus	Espárragos a la plancha
+fd0384	blanched choy sum	Choy sum escaldado
+fd0385	banchan side dishes	Banchan (platillos coreanos)
+fd0386	spinach with sesame	Espinacas con sésamo
+fd0387	stewed cabbage	Col china guisada
+fd0388	braised sauerkraut	Chucrut guisado
+fd0389	takoyaki	Takoyaki
+fd0390	okonomiyaki	Okonomiyaki
+fd0391	taiyaki	Taiyaki
+fd0392	tteokbokki	Tteokbokki
+fd0393	gimbap	Kimbap
+fd0394	egg waffle	Gofre de huevo de Hong Kong
+fd0395	fried stinky tofu	Tofu apestoso frito
+fd0396	cold skin noodles	Fideos fríos liangpi
+fd0397	mutton soup with bread	Sopa de cordero con pan
+fd0398	meat skewers	Pinchos de carne
+fd0399	corn on the cob	Mazorca de maíz
+fd0400	sugar painting	Dibujo de caramelo
+fd0401	fried rice cake	Pastel de arroz frito
+fd0402	rolling donkey rice cake	Rollito de arroz con harina de soja
+fd0403	falafel	Falafel
+fd0404	hummus	Hummus
+fd0405	fried cheese	Queso frito
+fd0406	churros	Churros
+fd0407	arancini	Arancini
+fd0408	cheese bread (pão de queijo)	Pan de queso brasileño
+fd0409	fried banana	Plátano frito
+fd0410	cassava chips	Chips de yuca
+fd0411	pani puri	Pani puri
+fd0412	onion bhaji	Bhaji de cebolla
+fd0413	spicy snails	Caracoles picantes
+fd0414	nachos	Nachos con queso
+fd0415	currywurst	Currywurst
+fd0416	Scotch egg	Huevo escocés
+fd0417	roast chestnuts on the street	Castañas asadas de puesto
+fd0418	beef burger	Hamburguesa de ternera
+fd0419	cheeseburger	Hamburguesa con queso
+fd0420	hot dog	Perrito caliente
+fd0421	chicken nuggets	Nuggets de pollo
+fd0422	onion rings	Aros de cebolla
+fd0423	fries with cheese	Patatas fritas con queso
+fd0424	pepperoni pizza	Pizza de pepperoni
+fd0425	margherita pizza	Pizza margarita
+fd0426	fried chicken burger	Hamburguesa de pollo frito
+fd0427	corn dog	Salchicha rebozada con palo
+fd0428	frozen pizza	Pizza congelada
+fd0429	bento lunch box	Bento
+fd0430	airline meal	Comida de avión
+fd0431	canteen food	Comida de comedor
+fd0432	salted crisps	Patatas de bolsa con sal
+fd0433	barbecue crisps	Patatas de bolsa sabor barbacoa
+fd0434	corn chips	Chips de maíz
+fd0435	prawn sticks	Palitos de gamba
+fd0436	puffed snacks	Aperitivos inflados
+fd0437	rice crackers	Galletas de arroz
+fd0438	puffed rice squares	Barritas de arroz inflado
+fd0439	seaweed snack	Algas para picar
+fd0440	spicy gluten strips	Tiras picantes de gluten
+fd0441	salted crackers	Galletitas saladas
+fd0442	cheese crackers	Galletitas de queso
+fd0443	mixed nuts	Cóctel de frutos secos
+fd0444	salted cashews	Anacardos con sal
+fd0445	energy bar	Barrita energética
+fd0446	protein bar	Barrita de proteínas
+fd0447	crispy rice snack	Arroz tostado crujiente de bolsa
+fd0448	salted popcorn	Palomitas saladas
+fd0449	sweet popcorn	Palomitas dulces
+fd0450	pork crackling	Cortezas de cerdo
+fd0451	shredded dried squid	Tiras de calamar seco
+fd0452	vegetable crisps	Chips de verduras
+fd0453	sandwich biscuits	Galletas rellenas
+fd0454	chocolate biscuits	Galletas de chocolate
+fd0455	digestive biscuits	Galletas digestive
+fd0456	oat biscuits	Galletas de avena
+fd0457	chocolate wafer bar	Barrita de barquillo y chocolate
+fd0458	salted plum sweets	Caramelos de ciruela salada
+fd0459	chocolate cake	Tarta de chocolate
+fd0460	chiffon cake	Bizcocho chiffon
+fd0461	pound cake	Bizcocho cuatro cuartos
+fd0462	carrot cake	Tarta de zanahoria
+fd0463	red velvet cake	Tarta red velvet
+fd0464	tiramisu	Tiramisú
+fd0465	Black Forest cake	Tarta Selva Negra
+fd0466	strawberry shortcake	Tarta de fresas con nata
+fd0467	cupcakes	Cupcakes
+fd0468	mille-feuille	Milhojas
+fd0469	éclairs	Eclairs
+fd0470	fruit tart	Tartaleta de frutas
+fd0471	lemon tart	Tarta de limón
+fd0472	pain au chocolat	Napolitana de chocolate
+fd0473	Danish pastry	Hojaldre danés
+fd0474	apple strudel	Strudel de manzana
+fd0475	madeleines	Magdalenas francesas
+fd0476	financiers	Financiers
+fd0477	waffles with cream	Gofres con nata
+fd0478	soufflé pancakes	Tortitas suflé
+fd0479	dorayaki	Dorayaki
+fd0480	mung bean cake	Pastelito de judía mungo
+fd0481	pineapple cake	Pastelito de piña
+fd0482	sweetheart cake	Pastel de la esposa
+fd0483	egg yolk pastry	Pastelito de yema salada
+fd0484	steamed sponge cake	Bizcocho al vapor
+fd0485	sweet rice cake	Pastel dulce de arroz
+fd0486	baklava	Baklava
+fd0487	kunafa	Kunafa
+fd0488	halva	Halva
+fd0489	rum baba	Babá al ron
+fd0490	panettone	Panettone
+fd0491	stollen	Stollen
+fd0492	banana cake	Bizcocho de plátano
+fd0493	cheese tart	Tartaleta de queso
+fd0494	cream bun	Bollo de nata
+fd0495	pineapple bun	Bollo piña de Hong Kong
+fd0496	red bean bread	Bollo de azuki al horno
+fd0497	lemon meringue pie	Tarta de limón y merengue
+fd0498	pumpkin pie	Tarta de calabaza
+fd0499	pecan pie	Tarta de nueces pecanas
+fd0500	rice pudding	Arroz con leche
+fd0501	crème caramel	Flan de huevo
+fd0502	panna cotta	Panna cotta
+fd0503	chocolate mousse	Mousse de chocolate
+fd0504	chocolate pudding	Pudin de chocolate
+fd0505	bread pudding	Pudin de pan
+fd0506	eggnog	Ponche de huevo
+fd0507	sorbet	Sorbete
+fd0508	gelato	Helado italiano
+fd0509	chocolate ice cream	Helado de chocolate
+fd0510	strawberry ice cream	Helado de fresa
+fd0511	matcha ice cream	Helado de matcha
+fd0512	ice lolly	Polo
+fd0513	ice cream bar	Helado de palo
+fd0514	slush	Granizado de sabores
+fd0515	shaved ice with red beans	Hielo raspado con azuki
+fd0516	milk shaved ice	Hielo raspado de leche
+fd0517	sundae	Sundae
+fd0518	frozen yoghurt	Yogur helado
+fd0519	almond jelly	Gelatina de almendra
+fd0520	coconut jelly	Gelatina de coco
+fd0521	mango pomelo sago	Sagú con mango y pampelmusa
+fd0522	mango sticky rice	Arroz glutinoso con mango
+fd0523	glutinous rice balls in syrup	Bolitas de arroz en almíbar
+fd0524	taro balls	Bolitas de taro
+fd0525	red bean soup	Sopa dulce de azuki
+fd0526	snow fungus soup	Sopa dulce de hongo de nieve
+fd0527	sweet tofu pudding	Tofu tierno dulce
+fd0528	starch jelly	Gelatina de almidón
+fd0529	yokan	Yokan
+fd0530	gulab jamun	Gulab jamun
+fd0531	rasgulla	Rasgulla
+fd0532	fruit in syrup	Fruta en almíbar
+fd0533	white chocolate	Chocolate blanco
+fd0534	chocolate truffles	Trufas de chocolate
+fd0535	filled chocolates	Bombones rellenos
+fd0536	chocolate spread	Crema de chocolate para untar
+fd0537	chewing gum	Chicle
+fd0538	bubble gum	Chicle de globo
+fd0539	fruit drops	Caramelos de frutas
+fd0540	gummy bears	Ositos de gominola
+fd0542	milk sweets	Caramelos blandos de leche
+fd0543	salted caramel	Caramelo salado
+fd0544	sesame brittle	Guirlache de sésamo
+fd0545	Turkish delight	Delicias turcas
+fd0546	fudge	Fudge
+fd0547	sugared almonds	Peladillas
+fd0548	throat lozenges	Pastillas para la garganta
+fd0549	sour gummies	Gominolas ácidas
+fd0550	lollipop	Piruleta
+fd0551	jelly sweets	Gominolas de gelatina
+fd0552	drinking water	Agua potable
+fd0553	tap water	Agua del grifo
+fd0554	bottled water	Agua embotellada
+fd0555	soda water	Soda
+fd0556	fizzy drink	Refresco con gas
+fd0557	cola	Refresco de cola
+fd0558	diet cola	Refresco de cola light
+fd0559	ginger ale	Ginger ale
+fd0560	energy drink	Bebida energética
+fd0561	sports drink	Bebida isotónica
+fd0562	lemonade	Limonada
+fd0563	fruit juice	Zumo de fruta
+fd0564	tomato juice	Zumo de tomate
+fd0565	carrot juice	Zumo de zanahoria
+fd0566	green juice	Zumo verde
+fd0567	smoothie	Smoothie
+fd0568	almond drink	Bebida de almendra
+fd0569	sweetcorn drink	Bebida de maíz dulce
+fd0570	coconut milk drink	Bebida de leche de coco
+fd0571	yoghurt drink	Yogur líquido
+fd0572	fermented milk drink	Bebida láctea fermentada
+fd0573	lassi	Lassi
+fd0574	ayran	Ayran
+fd0575	malted milk drink	Leche malteada
+fd0576	chocolate milk	Leche con chocolate
+fd0577	strawberry milk	Leche con sabor a fresa
+fd0578	protein shake	Batido de proteínas
+fd0579	iced herbal drink	Infusión fría de hierbas
+fd0580	tamarind drink	Agua de tamarindo
+fd0581	hibiscus tea	Infusión de hibisco
+fd0583	sweet fermented rice soup	Sopa dulce de arroz fermentado
+fd0584	strong tea	Té cargado
+fd0585	weak tea	Té flojo
+fd0586	iced tea	Té helado
+fd0587	sencha	Sencha
+fd0588	gyokuro	Gyokuro
+fd0589	Longjing tea	Té Longjing
+fd0590	Biluochun tea	Té Biluochun
+fd0592	Darjeeling tea	Té Darjeeling
+fd0593	Assam tea	Té de Assam
+fd0594	Ceylon tea	Té de Ceilán
+fd0595	green tea with milk	Té verde con leche
+fd0596	bubble tea	Té de burbujas
+fd0597	Thai iced tea	Té tailandés helado
+fd0598	masala chai	Masala chai
+fd0599	English tea with milk	Té inglés con leche
+fd0600	iced lemon tea	Té helado con limón
+fd0601	fruit tea	Té de frutas
+fd0602	matcha latte	Matcha latte
+fd0603	Moroccan mint tea	Té moruno
+fd0604	honey citron tea	Té de yuzu con miel
+fd0605	rooibos	Rooibos
+fd0607	black coffee	Café solo
+fd0608	filter coffee	Café de filtro
+fd0609	americano	Café americano
+fd0610	cappuccino	Capuchino
+fd0611	mocha	Café moca
+fd0612	flat white	Flat white
+fd0613	iced coffee	Café con hielo
+fd0614	Turkish coffee	Café turco
+fd0615	Vietnamese iced coffee	Café vietnamita con hielo
+fd0616	affogato	Affogato
+fd0617	three-in-one coffee	Café soluble tres en uno
+fd0618	decaf coffee	Café descafeinado
+fd0619	rosé wine	Vino rosado
+fd0620	dry white wine	Vino blanco seco
+fd0621	sweet wine	Vino dulce
+fd0622	prosecco	Prosecco
+fd0623	fortified wine	Vino generoso
+fd0624	mulled wine	Vino caliente especiado
+fd0625	sangria	Sangría
+fd0626	cocktail	Cóctel
+fd0627	gin and tonic	Gin-tonic
+fd0628	margarita	Cóctel margarita
+fd0629	Bloody Mary	Bloody mary
+fd0630	bitter aperitif	Aperitivo amargo
+fd0631	pilsner	Cerveza pilsen
+fd0632	dark beer	Cerveza negra
+fd0633	draught beer	Cerveza de barril
+fd0634	alcohol-free beer	Cerveza sin alcohol
+fd0635	fruit beer	Cerveza de frutas
+fd0636	hard seltzer	Agua con gas alcohólica
+fd0637	highland barley spirit	Aguardiente tibetano de cebada
+fd0638	raki and ouzo	Raki y ouzo
+fd0639	cachaça	Cachaza
+fd0640	pisco	Pisco
+fd0641	grappa	Grappa
+fd0642	absinthe	Absenta
+fd0643	Irish cream liqueur	Crema de whisky irlandesa
+fd0644	sparkling cider	Sidra espumosa
+fd0645	ketchup	Kétchup
+fd0646	tomato and basil sauce	Salsa de tomate y albahaca
+fd0647	meat sauce	Salsa de carne picada
+fd0649	hollandaise	Salsa holandesa
+fd0650	aioli	Alioli
+fd0651	tartare sauce	Salsa tártara
+fd0652	Thousand Island dressing	Salsa mil islas
+fd0653	Caesar dressing	Salsa César
+fd0654	vinaigrette	Vinagreta
+fd0655	barbecue sauce	Salsa barbacoa
+fd0656	teriyaki sauce	Salsa teriyaki
+fd0657	Worcestershire sauce	Salsa Worcestershire
+fd0658	hot pepper vinegar sauce	Salsa de chile y vinagre
+fd0659	sriracha	Sriracha
+fd0660	sweet chilli sauce	Salsa de chile dulce
+fd0661	gochujang	Gochujang
+fd0662	doenjang	Doenjang
+fd0663	chilli crisp	Chile crujiente en aceite
+fd0664	sambal	Sambal
+fd0665	guacamole	Guacamole
+fd0666	salsa	Salsa mexicana
+fd0667	chutney	Chutney
+fd0668	mint sauce	Salsa de menta
+fd0669	tzatziki	Tzatziki
+fd0670	sesame dressing	Aliño de sésamo
+fd0671	peanut sauce	Salsa de cacahuete
+fd0672	hoisin sauce	Salsa hoisin
+fd0673	shacha sauce	Salsa shacha
+fd0674	XO sauce	Salsa XO
+fd0675	ponzu	Ponzu
+fd0676	mentaiko mayonnaise	Mayonesa de mentaiko
+fd0677	cheese sauce	Salsa de queso
+fd0678	cranberry sauce	Salsa de arándanos rojos
+fd0679	dulce de leche	Dulce de leche
+fd0680	bread and jam	Pan con mermelada
+fd0681	hazelnut chocolate spread	Crema de cacao y avellanas
+fd0682	yeast extract spread	Extracto de levadura para untar
+fd0683	tapenade	Tapenade
+fd0684	cream cheese dip	Salsa de queso crema
+fd0685	granulated sugar	Azúcar blanco
+fd0686	icing sugar	Azúcar glas
+fd0687	table salt	Sal de mesa
+fd0688	coarse sea salt	Sal marina gruesa
+fd0689	monosodium glutamate	Glutamato
+fd0690	stock cube	Pastilla de caldo
+fd0691	curry roux block	Pastilla de curri
+fd0692	scallion oil	Aceite de cebolleta
+fd0693	ginger juice	Zumo de jengibre
+fd0694	cooking wine	Vino para cocinar
+fd0695	mirin	Mirin
+fd0696	lemon zest	Ralladura de limón
+fd0697	vanilla extract	Extracto de vainilla
+fd0698	baking powder	Levadura química
+fd0699	starch	Almidón
+fd0700	dried yeast	Levadura seca
+fd0701	gelatine	Gelatina neutra
+fd0702	artificial sweetener	Edulcorante artificial
+fd0703	shichimi	Shichimi
+fd0704	spiced salt	Sal especiada
+fd0705	za'atar	Zaatar
+fd0706	sumac	Zumaque
+fd0707	cooking oil	Aceite de cocina
+fd0708	palm oil	Aceite de palma
+fd0709	margarine	Margarina
+fd0710	vegetable shortening	Manteca vegetal
+fd0711	chicken fat	Grasa de pollo
+fd0712	duck fat	Grasa de pato
+fd0713	pickled ginger	Jengibre encurtido
+fd0714	pickled onions	Cebollitas en vinagre
+fd0715	salted pickled vegetables	Verduras en salazón
+fd0716	pickled daikon (takuan)	Takuan (daikon encurtido)
+fd0717	taramasalata	Taramosalata
+fd0718	nutritional yeast	Levadura nutricional
+fd0719	cassava flour	Harina de yuca
+fd0720	tapioca pearls	Perlas de tapioca
+fd0721	dried strawberries	Fresas deshidratadas
+fd0722	roxburgh rose fruit	Fruto de la rosa de Roxburgh
+fd0723	physalis	Physalis
+fd0724	jabuticaba	Jabuticaba
+fd0725	açaí	Pulpa de açaí
+fd0726	maqui berry	Maqui
+fd0727	custard apple	Chirimoya
+fd0728	atemoya	Atemoya
+fd0729	camu camu	Camu camu
+fd0730	cashew apple	Manzana de marañón
+fd0731	açaí berries	Bayas de açaí
+fd0732	langsat	Langsat
+fd0733	rambai fruit	Rambai
+fd0734	rose apple	Pomarrosa
+fd0735	chilled melon	Melón frío
+fd0736	seedless watermelon	Sandía sin pepitas
+fd0737	dekopon	Dekopon
+fd0738	blood orange juice	Zumo de naranja sanguina
+fd0739	orah mandarin	Mandarina orah
+fd0740	yuzu kosho	Yuzu kosho
+fd0741	sudachi	Sudachi
+fd0742	bitter pomelo	Pampelmusa amarga
+fd0743	flat peach	Paraguaya
+fd0744	apricot fruit leather	Láminas de albaricoque seco
+fd0745	Gala apple	Manzana Gala
+fd0746	Fuji apple	Manzana Fuji
+fd0747	crisp persimmon	Caqui duro
+fd0748	soft persimmon	Caqui blando
+fd0749	Korla pear	Pera de Korla
+fd0750	medlar	Níspero europeo
+fd0751	rose petal pastry	Pastelito de pétalos de rosa
+fd0752	bee pollen	Polen de abeja
+fd0753	mangetout	Guisantes mollares
+fd0754	snow peas	Tirabeques
+fd0755	fresh basil leaves	Hojas frescas de albahaca
+fd0756	wild garlic	Ajo silvestre
+fd0757	raw red onion	Cebolla morada cruda
+fd0758	pearl onions	Cebollitas francesas
+fd0759	chopped spring onion	Cebolleta picada
+fd0760	red cabbage	Lombarda
+fd0761	baby napa cabbage	Col china mini
+fd0763	kohlrabi	Colirrábano
+fd0764	potherb mustard	Mostaza china xuelihong
+fd0765	broccolini	Bimi
+fd0766	romanesco	Romanesco
+fd0767	broccoli stem	Tallo de brócoli
+fd0768	purple sweet potato	Boniato morado
+fd0769	new potatoes	Patatas nuevas
+fd0770	cassava	Yuca
+fd0771	water chestnut	Castaña de agua
+fd0772	arrowhead tuber	Tubérculo de sagitaria
+fd0773	Jerusalem artichoke	Tupinambo
+fd0774	jicama	Jícama
+fd0775	lily bulb	Bulbo de lirio
+fd0776	konjac noodles	Fideos de konjac
+fd0777	cherry tomatoes	Tomates cherry
+fd0778	mung bean sprouts	Brotes de judía mungo
+fd0779	soybean sprouts	Brotes de soja amarilla
+fd0780	yard-long beans	Judías largas chinas
+fd0781	fuzzy melon	Calabaza peluda china
+fd0782	chayote	Chayote
+fd0783	kabocha squash	Calabaza kabocha
+fd0784	butternut squash	Calabaza cacahuete
+fd0785	baby cucumbers	Pepinos mini
+fd0786	baby corn	Mazorquitas de maíz
+fd0787	courgette flowers	Flores de calabacín
+fd0788	kidney beans	Alubias rojas
+fd0789	black beans	Alubias negras
+fd0790	white beans	Alubias blancas
+fd0791	roasted broad beans	Habas tostadas
+fd0792	romaine-type lettuce	Lechuga romana
+fd0793	sweet potato leaves	Hojas de boniato
+fd0794	Malabar spinach	Espinaca de Malabar
+fd0795	sesame leaves (perilla)	Hojas de perilla
+fd0796	kale crisps	Chips de col rizada
+fd0797	Swiss chard	Acelgas
+fd0798	celery leaves	Hojas de apio
+fd0799	stir-fried greens with chilli	Verdura de hoja salteada con chile
+fd0800	iceberg lettuce	Lechuga iceberg
+fd0801	mixed salad leaves	Mézclum
+fd0802	wild greens	Verduras silvestres
+fd0803	tofu skin	Yuba (piel de tofu)
+fd0804	taro stems	Tallos de taro
+fd0805	water bamboo	Bambú de agua
+fd0806	tinned asparagus	Espárragos en conserva
+fd0807	frozen vegetables	Verduras congeladas
+fd0808	pickled beans with pork	Judías encurtidas con cerdo
+fd0809	marinated olives	Aceitunas aliñadas
+fd0810	palm hearts	Palmitos
+fd0811	nopales	Nopales
+fd0812	daylily buds	Capullos de lirio de día
+fd0813	king oyster mushroom	Seta de cardo
+fd0814	shimeji mushrooms	Shimeji
+fd0815	button mushrooms	Champiñones blancos
+fd0816	maitake	Maitake
+fd0817	lion's mane mushroom	Melena de león
+fd0818	tea tree mushroom	Seta de chopo
+fd0819	termite mushroom	Seta de termitero
+fd0820	nameko	Nameko
+fd0821	straw mushroom	Seta de paja de arroz
+fd0822	pickled mushrooms	Setas en vinagre
+fd0823	walnut halves	Nueces peladas
+fd0824	roasted cashews	Anacardos tostados
+fd0825	candied pecans	Nueces pecanas garrapiñadas
+fd0826	flaked almonds	Almendras laminadas
+fd0827	toasted coconut flakes	Láminas de coco tostado
+fd0828	torreya nuts	Nueces de torreya
+fd0829	lotus seeds	Semillas de loto
+fd0830	pistachio paste	Crema de pistacho
+fd0831	boiled peanuts	Cacahuetes cocidos
+fd0832	roasted chickpeas	Garbanzos tostados
+fd0833	red lentils	Lentejas rojas
+fd0834	split pea cake	Pastel de guisante amarillo
+fd0835	chia seeds	Semillas de chía
+fd0836	quinoa	Quinoa
+fd0837	sesame salt	Gomasio
+fd0838	grapeseed oil	Aceite de pepita de uva
+fd0839	black sesame filling	Relleno de sésamo negro
+fd0840	semolina	Sémola
+fd0841	millet	Mijo
+fd0842	pearl barley	Cebada perlada
+fd0843	bulgur	Bulgur
+fd0844	black rice grains	Arroz negro sin cocer
+fd0845	Job's tears	Lágrimas de Job
+fd0846	puffed rice	Arroz inflado
+fd0848	cornmeal	Harina de maíz
+fd0849	basmati rice	Arroz basmati
+fd0850	new-crop rice	Arroz de la nueva cosecha
+fd0851	date molasses	Melaza de dátil
+fd0852	pomegranate molasses	Melaza de granada
+fd0853	agave syrup	Sirope de agave
+fd0854	brown sugar syrup	Sirope de azúcar moreno
+fd0855	wildflower honey	Miel de mil flores
+fd0856	crystallised honey	Miel cristalizada
+fd0857	eucalyptus honey	Miel de eucalipto
+fd0858	honey water	Agua con miel
+fd0859	skimmed milk	Leche desnatada
+fd0860	UHT milk	Leche UHT
+fd0861	camel milk	Leche de camella
+fd0862	milk foam	Espuma de leche
+fd0863	clotted cream	Nata cuajada inglesa
+fd0864	cheese foam topping	Espuma de queso para té
+fd0865	feta	Feta
+fd0866	gouda	Gouda
+fd0867	emmental	Emmental
+fd0868	gruyère	Gruyer
+fd0869	ricotta	Ricotta
+fd0870	burrata	Burrata
+fd0871	mascarpone	Mascarpone
+fd0872	halloumi	Halloumi
+fd0873	cottage cheese	Queso cottage
+fd0874	processed cheese slices	Queso en lonchas
+fd0875	paneer	Paneer
+fd0876	Roquefort	Roquefort
+fd0877	Gorgonzola	Gorgonzola
+fd0878	manchego	Queso manchego
+fd0879	pecorino	Pecorino
+fd0880	string cheese	Queso en hebras
+fd0881	grated cheese powder	Queso rallado en polvo
+fd0882	cheese sticks	Palitos de queso
+fd0883	milk skin snack	Tela de leche seca
+fd0884	Greek yoghurt	Yogur griego
+fd0885	plain yoghurt	Yogur natural
+fd0886	strawberry yoghurt	Yogur de fresa
+fd0887	skyr	Skyr
+fd0888	labneh	Labneh
+fd0889	dried curd (kurt)	Kurt (bolas de yogur seco)
+fd0890	pickled snow vegetable	Mostaza xuecai encurtida
+fd0891	gherkins	Pepinillos
+fd0892	pickled radish	Rábano encurtido
+fd0893	radish kimchi	Kimchi de rábano
+fd0894	preserved lemon	Limón en salmuera
+fd0895	pickled herring	Arenque en vinagre
+fd0896	umeboshi	Umeboshi
+fd0897	sweet pickled garlic	Ajo dulce encurtido
+fd0898	cabbage kimchi	Kimchi de col china
+fd0899	sliced fatty beef	Lonchas de ternera con grasa
+fd0900	rack of lamb	Costillar de cordero
+fd0901	pork loin	Lomo de cerdo
+fd0902	smoked sausage	Salchicha ahumada
+fd0903	biltong	Biltong
+fd0904	pork blood curd	Sangre de cerdo cuajada
+fd0905	bone marrow	Tuétano
+fd0906	lamb offal	Asadura de cordero
+fd0907	pig's liver	Hígado de cerdo
+fd0908	chicken liver	Hígado de pollo
+fd0909	kidneys	Riñones
+fd0910	chicken hearts	Corazones de pollo
+fd0911	chicken gizzards	Mollejas de pollo
+fd0912	sea grapes	Uvas de mar
+fd0913	sea lettuce	Lechuga de mar
+fd0914	hijiki	Hijiki
+fd0915	roasted seaweed sheets	Láminas de nori tostadas
+fd0916	Pacific saury	Paparda del Pacífico
+fd0917	flounder	Platija
+fd0918	ribbonfish	Pez sable
+fd0919	yellow croaker	Corvina amarilla
+fd0920	tinned anchovies	Anchoas en lata
+fd0921	tinned sardines	Sardinas en lata
+fd0922	dried fish slices	Láminas de pescado seco
+fd0923	kippers	Arenques ahumados
+fd0924	tilapia	Tilapia
+fd0925	shrimp in the shell	Gambas con cáscara
+fd0926	mantis shrimp	Galeras
+fd0927	carpet shell clams	Almejas
+fd0928	razor clams	Navajas
+fd0929	dried squid	Calamar seco
+fd0930	dried scallops	Vieiras secas
+fd0931	king crab	Cangrejo real
+fd0932	hairy crab	Cangrejo peludo de Shanghái
+fd0933	escargots	Caracoles
+fd0934	Sauvignon Blanc	Sauvignon blanc
+fd0935	Chardonnay	Chardonnay
+fd0936	Riesling	Riesling
+fd0937	Cabernet Sauvignon	Cabernet sauvignon
+fd0938	Merlot	Merlot
+fd0939	Pinot Noir	Pinot noir
+fd0940	Syrah	Syrah
+fd0941	Gewürztraminer	Gewürztraminer
+fd0942	Chablis	Chablis
+fd0943	Rioja	Rioja
+fd0944	Barolo	Barolo
+fd0945	Sauternes	Sauternes
+fd0946	cava	Cava
+fd0947	crémant	Crémant
+fd0948	Beaujolais	Beaujolais
+fd0949	fruit liqueur	Licor de frutas
+fd0950	craft beer	Cerveza artesanal
+fd0951	light lager	Cerveza rubia ligera
+fd0952	pale ale	Pale ale
+fd0953	rice spirit	Aguardiente de arroz
+fd0954	home-made spirit	Aguardiente casero
+fd0955	advocaat	Licor de huevo
+fd0956	single malt whisky	Whisky de malta
+fd0957	daiquiri	Daiquiri
+fd0958	shandy	Clara con limón
+fd0959	spring water	Agua de manantial
+fd0960	well water	Agua de pozo
+fd0961	boiled water	Agua hervida
+fd0962	sparkling mineral water	Agua mineral con gas
+fd0963	fruit soda	Refresco de frutas
+fd0964	pomegranate juice	Zumo de granada
+fd0965	peach juice	Zumo de melocotón
+fd0966	watermelon juice	Zumo de sandía
+fd0967	aloe drink	Bebida de aloe vera
+fd0968	grass jelly drink	Bebida de gelatina de hierba
+fd0969	banana milk	Batido de plátano
+fd0970	palm toddy	Vino de palma
+fd0971	speciality coffee	Café de especialidad
+fd0972	natural-process coffee	Café de proceso natural
+fd0973	washed coffee	Café lavado
+fd0974	over-extracted coffee	Café sobreextraído
+fd0975	latte macchiato	Latte macchiato
+fd0976	French press coffee	Café de prensa francesa
+fd0977	capsule coffee	Café de cápsula
+fd0978	robusta coffee	Café robusta
+fd0979	arabica coffee	Café arábica
+fd0980	leftover rice	Sobras de arroz
+fd0981	rice cooked with mixed ingredients	Arroz con ingredientes variados
+fd0982	bamboo rice	Arroz en caña de bambú
+fd0983	lamb with rice	Arroz con cordero
+fd0984	couscous salad	Ensalada de cuscús
+fd0985	rice salad	Ensalada de arroz
+fd0986	wide starch noodles	Fideos anchos de almidón
+fd0987	noodle soup	Sopa de fideos
+fd0988	plain noodles in broth	Fideos en caldo claro
+fd0989	chicken noodle soup	Sopa de pollo con fideos
+fd0990	fusilli	Fusilli
+fd0991	penne	Penne
+fd0992	pasta salad	Ensalada de pasta
+fd0993	udon-style thick noodles	Fideos gruesos de trigo
+fd0995	fried wontons	Wonton frito
+fd0996	rice flour dumplings	Bolitas de harina de arroz
+fd0997	bread dumplings	Knödel de pan
+fd0998	deep-fried dumplings	Empanadillas chinas fritas
+fd0999	varenyky	Varéniki
+fd1000	bread rolls	Panecillos
+fd1001	breadsticks	Colines
+fd1002	country bread	Pan de pueblo
+fd1003	milk bread	Pan de leche
+fd1004	puri	Puri
+fd1005	roti	Roti
+fd1006	lavash	Lavash
+fd1007	khachapuri	Jachapuri
+fd1008	meat pie	Pastel de carne
+fd1009	börek	Börek
+fd1010	quiche	Quiche
+fd1011	savoury pancake	Tortita salada
+fd1012	potato pancakes	Tortitas de patata
+fd1013	vegetable soup	Sopa de verduras
+fd1014	cabbage soup	Sopa de repollo
+fd1015	beef consommé	Consomé de ternera
+fd1016	tinned soup	Sopa de lata
+fd1017	winter melon soup	Sopa de calabaza blanca china
+fd1019	cream of chicken soup	Crema de pollo
+fd1020	bean sprout soup	Sopa de brotes de soja
+fd1021	okra stew	Guiso de okra
+fd1022	lentil stew	Lentejas estofadas
+fd1023	cream stew	Guiso con nata
+fd1024	braised ox cheek	Carrillera de ternera guisada
+fd1025	braised lamb shank	Jarrete de cordero guisado
+fd1026	chicken in mole	Pollo con mole
+fd1027	braised chicken with potatoes	Pollo guisado con patatas
+fd1028	coconut curry	Curri de coco
+fd1029	goat curry	Curri de cabra
+fd1030	korma	Korma
+fd1031	fillet steak	Filete de solomillo
+fd1032	ribeye steak	Entrecot
+fd1033	pepper steak	Bistec a la pimienta
+fd1034	pulled pork	Cerdo desmechado
+fd1035	duck confit	Confit de pato
+fd1036	roast goose	Ganso asado
+fd1037	turkey breast	Pechuga de pavo
+fd1038	pork intestines	Tripas de cerdo
+fd1039	chicken cartilage	Cartílago de pollo
+fd1040	wild boar	Jabalí
+fd1041	pheasant	Faisán
+fd1042	hare	Liebre
+fd1043	wild duck	Pato salvaje
+fd1044	aspic	Áspic
+fd1045	chicken Kiev	Pollo a la Kiev
+fd1046	grilled sausage	Salchicha a la parrilla
+fd1047	'nduja	Nduja
+fd1048	marinated meat	Carne adobada
+fd1049	lean pork	Magro de cerdo
+fd1050	beef tenderloin	Solomillo de ternera
+fd1051	pork neck	Aguja de cerdo
+fd1052	chicken tenders	Tiras de pollo
+fd1053	pork balls	Bolas de carne de cerdo
+fd1054	fatty tuna	Ventresca de atún
+fd1055	flying fish roe	Huevas de pez volador
+fd1056	poached cod	Bacalao escalfado
+fd1057	skate	Raya
+fd1058	loach	Locha
+fd1059	river fish	Pescado de río
+fd1060	salted anchovies	Anchoas en salazón
+fd1061	tuna in oil	Atún en aceite
+fd1062	salt cod fritters	Buñuelos de bacalao
+fd1063	seafood platter	Mariscada
+fd1064	drunken shrimp	Gambas borrachas
+fd1065	pan-fried fish	Pescado a la plancha
+fd1066	salted egg yolk	Yema de huevo salada
+fd1067	raw egg	Huevo crudo
+fd1068	soft scrambled eggs	Huevos revueltos cremosos
+fd1069	runny egg yolk	Yema líquida
+fd1070	soya pulp	Okara (pulpa de soja)
+fd1071	cheese omelette	Tortilla de queso
+fd1072	tomato salad	Ensalada de tomate
+fd1073	Olivier salad	Ensaladilla rusa
+fd1074	aligot	Aligot (puré de patata con queso)
+fd1075	fried aubergine	Berenjenas fritas
+fd1076	fried cassava	Yuca frita
+fd1077	cauliflower cheese	Coliflor gratinada
+fd1078	steamed sweet potato	Boniato al vapor
+fd1079	steamed pumpkin	Calabaza al vapor
+fd1080	steamed potato	Patata al vapor
+fd1081	pickled vegetable plate	Surtido de encurtidos
+fd1082	potato wedges	Patatas gajo
+fd1083	Padrón peppers	Pimientos de Padrón
+fd1084	raita	Raita
+fd1085	grilled skewered seafood	Brochetas de marisco a la parrilla
+fd1086	fried starch sausage	Salchicha de almidón frita
+fd1087	spicy fried chicken	Pollo frito picante
+fd1088	bhel puri	Bhel puri
+fd1089	cheese puffs	Gusanitos de queso
+fd1090	salted biscuits	Galletas con sal marina
+fd1091	betel nut	Nuez de betel
+fd1092	roasted sunflower seeds	Pipas de girasol tostadas
+fd1093	sugar-free gum	Chicle sin azúcar
+fd1094	chocolate with puffed cereal	Chocolate con cereales inflados
+fd1095	Portuguese custard tart	Pastel de Belém
+fd1096	canelés	Canelés
+fd1098	molten chocolate cake	Coulant de chocolate
+fd1099	tres leches cake	Tarta de tres leches
+fd1100	Japanese cheesecake	Tarta de queso japonesa
+fd1101	yoghurt cake	Bizcocho de yogur
+fd1102	shortbread	Galletas escocesas de mantequilla
+fd1103	soft cookies	Galletas blandas
+fd1104	pandan layer cake	Pastel de capas de pandan
+fd1105	cassava cake	Pastel de yuca
+fd1106	petits fours	Petits fours
+fd1107	speculaas	Galletas speculoos
+fd1108	buttercream	Crema de mantequilla
+fd1109	fondant icing	Fondant
+fd1110	chocolate ganache	Ganache de chocolate
+fd1111	filo pastry	Masa filo
+fd1112	shortcrust pastry	Masa brisa
+fd1113	milk biscuits	Galletas de leche
+fd1114	chilled rice cake	Pastel de arroz frío
+fd1115	fruit jelly	Gelatina de frutas
+fd1116	fruit compote	Compota de frutas
+fd1117	granita	Granita siciliana
+fd1118	chia pudding	Pudin de chía
+fd1119	banana split	Banana split
+fd1120	coconut ice cream	Helado de coco
+fd1121	tapioca pudding	Pudin de tapioca
+fd1122	quince jelly	Jalea de membrillo
+fd1123	agar jelly	Gelatina de agar
+fd1124	liqueur chocolates	Bombones de licor
+fd1125	rum balls	Bolitas de ron
+fd1126	cinder toffee	Tofe de panal
+fd1127	tamarind sweets	Dulces de tamarindo
+fd1128	strawberry sweets	Golosinas de fresa
+fd1129	filled boiled sweets	Caramelos duros rellenos
+fd1130	compound chocolate	Sucedáneo de chocolate
+fd1131	sherbet powder	Pica-pica en polvo
+fd1132	chocolate-coated almonds	Almendras con chocolate
+fd1133	chilli sauce	Salsa de chile
+fd1134	salad dressing	Aliño para ensalada
+fd1135	sweet and sour sauce	Salsa agridulce
+fd1136	cream sauce	Salsa de nata
+fd1137	butter sauce	Salsa de mantequilla
+fd1138	ajvar	Ajvar
+fd1139	chocolate sauce	Salsa de chocolate
+fd1140	raspberry coulis	Coulis de frambuesa
+fd1141	marinade	Adobo
+fd1142	almond butter	Crema de almendra
+fd1143	curry ketchup	Kétchup al curri
+fd1144	habanero sauce	Salsa de habanero
+fd1145	dipping sauce	Salsa para mojar
+fd1146	mole sauce	Mole
+fd1147	squid ink sauce	Salsa de tinta de calamar
+fd1148	garlic powder	Ajo en polvo
+fd1149	onion powder	Cebolla en polvo
+fd1150	pickle brine	Líquido de los pepinillos
+fd1151	fried shallots	Chalota frita
+fd1152	fried garlic	Ajo frito
+fd1153	avocado oil	Aceite de aguacate
+fd1154	hazelnut oil	Aceite de avellana
+fd1155	lamb tail fat	Grasa de cola de cordero
+fd1156	verjuice	Agraz
+fd1157	pickled chilli brine	Salmuera de chile encurtido
+fd1158	Himalayan salt	Sal rosa del Himalaya
+fd1159	fine salt	Sal fina
+fd1161	leeks	Puerros
+fd1162	garden cress	Mastuerzo
+fd1163	bracken shoots	Brotes de helecho
+fd1164	sorrel	Acedera
+fd1165	baby artichokes	Alcachofas mini
+fd1166	stink beans	Habas petai
+fd1167	acorn jelly	Gelatina de bellota
+fd1168	astringent persimmon	Caqui astringente
+fd1169	tart fruit	Fruta ácida
+fd1170	linden tea	Tila
+fd1171	chamomile tea	Infusión de manzanilla
+fd1172	cough syrup	Jarabe para la tos
+fd1173	hard cheese	Queso duro
+fd1174	soft cheese	Queso de pasta blanda
+fd1175	alpine cheese	Queso alpino
+fd1176	taleggio	Taleggio
+fd1177	Grana Padano	Grana padano
+fd1178	Havarti	Havarti
+fd1179	quark	Quark
+fd1180	Munster	Munster
+fd1181	kaymak	Kaymak
+fd1187	uncooked rice	Arroz crudo
+fd1182	spelt	Espelta
+fd1183	amaranth grain	Amaranto
+fd1184	oat bran	Salvado de avena
+fd1185	royal jelly	Jalea real
+fd1186	seafood salad	Ensalada de marisco
+fd1188	Sichuan pickles	Encurtidos de Sichuan
+fd1189	Yangzhou fried rice	Arroz frito de Yangzhou
+fd1190	rice with cured meats	Arroz con carnes curadas chinas
+fd1191	Taiwanese braised pork rice	Arroz con cerdo guisado taiwanés
+fd1192	pork knuckle rice	Arroz con codillo de cerdo
+fd1193	roast duck rice	Arroz con pato asado
+fd1194	char siu rice	Arroz con char siu
+fd1195	Shanghai sticky rice roll	Rollo de arroz glutinoso de Shanghái
+fd1196	sticky rice with chicken in lotus leaf	Arroz glutinoso con pollo en hoja de loto
+fd1197	Hong Kong baked pork chop rice	Arroz gratinado con chuleta de cerdo
+fd1198	gyudon	Gyudon
+fd1199	oyakodon	Oyakodon
+fd1200	katsudon	Katsudon
+fd1201	unagi rice	Arroz con anguila (unadon)
+fd1202	kaisendon	Kaisendon
+fd1203	omurice	Omurice
+fd1204	katsu curry	Arroz con tonkatsu y curri
+fd1205	tamago kake gohan	Arroz con huevo crudo (tamago kake gohan)
+fd1206	inari sushi	Inari sushi
+fd1207	nigiri sushi	Nigiri
+fd1208	temaki	Temaki
+fd1209	dolsot bibimbap	Bibimbap en cuenco de piedra
+fd1210	kimchi fried rice	Arroz frito con kimchi
+fd1211	gukbap	Gukbap (sopa coreana con arroz)
+fd1212	com tam	Com tam (arroz partido vietnamita)
+fd1213	khao pad	Arroz frito tailandés
+fd1214	pineapple fried rice	Arroz frito con piña
+fd1215	nasi goreng	Nasi goreng
+fd1216	economy rice	Arroz con platos variados a elegir
+fd1217	sinangag	Sinangag (arroz frito con ajo)
+fd1218	scallion oil noodles	Fideos con aceite de cebolleta
+fd1219	Chongqing spicy noodles	Fideos picantes de Chongqing
+fd1220	biangbiang noodles	Fideos biangbiang
+fd1221	Shaanxi saozi noodles	Fideos saozi de Shaanxi
+fd1222	Henan stewed noodles	Fideos guisados de Henan
+fd1223	noodles with thick gravy	Fideos con salsa espesa
+fd1224	tomato and egg noodles	Fideos con tomate y huevo
+fd1225	noodles with snow vegetable and pork	Fideos con cerdo y mostaza encurtida
+fd1226	wonton noodles	Sopa de wonton con fideos
+fd1227	beef brisket noodles	Fideos con falda de ternera
+fd1228	beef chow fun	Fideos de arroz salteados con ternera
+fd1229	Singapore-style fried vermicelli	Fideos de Singapur
+fd1230	crossing-the-bridge noodles	Fideos de arroz cruzando el puente
+fd1231	Guilin rice noodles	Fideos de arroz de Guilin
+fd1232	Hunan rice noodle soup	Sopa de fideos de arroz de Hunan
+fd1233	oyster vermicelli	Fideos finos con ostras
+fd1234	laghman	Laghman
+fd1235	braised noodles with green beans	Fideos estofados con judías verdes
+fd1236	Hong Kong cart noodles	Fideos de carrito de Hong Kong
+fd1237	instant noodles with luncheon meat and egg	Fideos instantáneos con fiambre y huevo
+fd1238	potato starch noodles	Fideos de almidón de patata
+fd1239	yakisoba	Yakisoba
+fd1240	shoyu ramen	Ramen de soja (shoyu)
+fd1241	tonkotsu ramen	Ramen tonkotsu
+fd1242	miso ramen	Ramen de miso
+fd1243	tsukemen	Tsukemen
+fd1244	curry udon	Udon con curri
+fd1245	kitsune udon	Kitsune udon
+fd1246	hiyashi chuka	Ramen frío (hiyashi chuka)
+fd1247	mentaiko spaghetti	Espaguetis con mentaiko
+fd1248	spaghetti Napolitan	Espaguetis Napolitan japoneses
+fd1249	japchae	Japchae
+fd1250	kalguksu	Kalguksu
+fd1251	jajangmyeon	Jajangmyeon
+fd1252	jjamppong	Jjamppong
+fd1253	bun cha	Bun cha
+fd1254	bun bo Hue	Bun bo Hue
+fd1255	bun rieu	Bun rieu
+fd1256	pad see ew	Pad see ew
+fd1257	pad kee mao	Pad kee mao
+fd1258	boat noodles	Fideos de barco tailandeses
+fd1259	khao soi	Khao soi
+fd1260	mie goreng	Mie goreng
+fd1261	mie ayam	Mie ayam
+fd1262	char kway teow	Char kway teow
+fd1263	prawn noodle soup	Sopa de fideos con gambas
+fd1264	Singapore Hokkien mee	Hokkien mee de Singapur
+fd1265	mee rebus	Mee rebus
+fd1266	assam laksa	Assam laksa
+fd1267	pan mee	Pan mee
+fd1268	bak chor mee	Bak chor mee
+fd1269	pancit canton	Pancit canton
+fd1270	wontons in chilli oil	Wonton en aceite de chile
+fd1271	Chinese chive pockets	Empanadas de cebollino chino
+fd1272	custard buns	Bollos de crema al vapor
+fd1273	salted egg yolk lava buns	Bollos fundentes de yema salada
+fd1274	vegetable buns	Bollos de verduras al vapor
+fd1275	gua bao	Gua bao
+fd1276	fried glutinous rice dumplings	Empanadillas fritas de arroz glutinoso
+fd1277	steamed corn buns	Panecillos de maíz al vapor
+fd1278	Taiwanese ba-wan	Ba-wan taiwanés
+fd1279	mandu	Mandu
+fd1280	banh cuon	Banh cuon
+fd1281	cha gio	Rollitos vietnamitas fritos
+fd1282	popiah	Popiah
+fd1283	curry puff	Empanadilla de curri
+fd1284	lumpia	Lumpia
+fd1285	guokui	Guokui
+fd1286	egg-filled pancake	Torta china rellena de huevo
+fd1287	spicy sauce flatbread	Pan plano con salsa picante
+fd1288	pan-fried beef pie	Torta de ternera a la sartén
+fd1289	Taiwanese pepper bun	Bollo taiwanés de cerdo y pimienta
+fd1290	pineapple bun with butter	Bollo piña con mantequilla
+fd1291	Hong Kong French toast	Tostada francesa de Hong Kong
+fd1292	Macau pork chop bun	Bocadillo de chuleta de cerdo de Macao
+fd1293	yakisoba bread	Bocadillo de yakisoba
+fd1294	Japanese curry bread	Pan de curri japonés
+fd1295	egg sandwich	Sándwich de huevo
+fd1296	katsu sandwich	Sándwich de tonkatsu
+fd1297	kaya toast	Tostada con kaya
+fd1298	murtabak	Murtabak
+fd1299	pandesal	Pandesal
+fd1300	sliced fish congee	Gachas de arroz con pescado
+fd1301	Chaoshan clay pot congee	Gachas de arroz en cazuela de Chaoshan
+fd1302	shredded chicken congee	Gachas de arroz con pollo
+fd1303	sweet potato congee	Gachas de arroz con boniato
+fd1304	pumpkin porridge	Gachas de calabaza
+fd1305	rice in hot broth	Arroz en caldo caliente
+fd1306	hobakjuk	Hobakjuk (gachas coreanas de calabaza)
+fd1307	abalone porridge	Gachas de arroz con abulón
+fd1308	bubur ayam	Bubur ayam
+fd1309	arroz caldo	Arroz caldo filipino
+fd1310	Henan peppery soup	Sopa picante de Henan
+fd1311	dough drop soup	Sopa china de grumos de masa
+fd1312	egg drop soup	Sopa de huevo
+fd1313	crucian carp and tofu soup	Sopa de carpín y tofu
+fd1314	sweetcorn and pork rib soup	Sopa de costilla de cerdo y maíz
+fd1315	lotus root and pork rib soup	Sopa de costilla de cerdo y raíz de loto
+fd1316	winter melon and meatball soup	Sopa de calabaza blanca y albóndigas
+fd1317	salted pork and bamboo shoot soup	Sopa de cerdo curado y bambú
+fd1318	silkie chicken soup	Sopa de gallina sedosa
+fd1319	chicken and sweetcorn soup	Sopa de pollo y maíz
+fd1320	fish ball soup	Sopa de bolas de pescado
+fd1321	duck blood and glass noodle soup	Sopa de sangre de pato con fideos de cristal
+fd1322	lamb offal soup	Sopa de asadura de cordero
+fd1323	tonjiru	Tonjiru
+fd1324	tteokguk	Tteokguk
+fd1325	miyeokguk	Miyeokguk
+fd1326	seolleongtang	Seolleongtang
+fd1327	yukgaejang	Yukgaejang
+fd1328	canh chua	Canh chua
+fd1329	soto ayam	Soto ayam
+fd1330	rawon	Rawon
+fd1331	bakso	Bakso
+fd1332	sayur asem	Sayur asem
+fd1333	bak kut teh	Bak kut teh
+fd1334	sinigang	Sinigang
+fd1335	tinola	Tinola
+fd1336	Xinjiang big plate chicken	Pollo en plato grande de Xinjiang
+fd1337	braised chicken with shiitake	Pollo guisado con shiitake
+fd1338	beef brisket with tomato	Falda de ternera con tomate
+fd1339	braised lamb	Cordero guisado en soja
+fd1340	duck braised in beer	Pato a la cerveza
+fd1341	pork stewed with glass noodles	Cerdo guisado con fideos de cristal
+fd1342	chicken braised with chestnuts	Pollo guisado con castañas
+fd1343	braised pig's trotters in soy sauce	Manitas de cerdo guisadas en soja
+fd1344	duck blood and tripe in chilli broth	Sangre de pato y callos en caldo picante
+fd1345	aubergine and salted fish in clay pot	Berenjena con pescado salado en cazuela
+fd1346	Buddha jumps over the wall	Buda salta el muro
+fd1347	nikujaga	Nikujaga
+fd1348	gamjatang	Gamjatang
+fd1349	galbi-jjim	Galbi-jjim
+fd1350	jjimdak	Jjimdak
+fd1351	bo kho	Bo kho
+fd1352	thit kho	Thit kho
+fd1353	gudeg	Gudeg
+fd1354	sayur lodeh	Sayur lodeh
+fd1355	adobo	Adobo filipino
+fd1356	kare-kare	Kare-kare
+fd1357	mala dry pot	Salteado mala en wok
+fd1358	Chaoshan beef hotpot	Hot pot de ternera de Chaoshan
+fd1359	tomato hotpot	Hot pot de tomate
+fd1360	coconut water chicken hotpot	Hot pot de pollo con agua de coco
+fd1361	chuanchuan hotpot skewers	Brochetas chuanchuan
+fd1362	Guizhou sour soup fish	Pescado en sopa ácida de Guizhou
+fd1363	mookata	Mookata
+fd1364	curry beef brisket	Falda de ternera al curri
+fd1365	panang curry	Curri panang
+fd1366	Thai yellow curry	Curri amarillo tailandés
+fd1367	chicken curry with potatoes	Curri de pollo con patatas
+fd1368	fish head curry	Curri de cabeza de pescado
+fd1369	shredded pork in sweet bean sauce	Tiras de cerdo en salsa dulce de soja
+fd1370	guobaorou	Guobaorou (cerdo crujiente agridulce)
+fd1371	moo shu pork	Cerdo moo shu
+fd1372	Hunan stir-fried pork with chillies	Salteado de cerdo con chiles de Hunan
+fd1373	crispy fried pork strips	Tiras de cerdo fritas crujientes
+fd1374	sliced pork with garlic sauce	Lonchas de cerdo con salsa de ajo
+fd1375	sliced beef and tripe in chilli oil	Ternera y callos en aceite de chile
+fd1376	soy-braised beef shank	Morcillo de ternera en salsa de soja
+fd1377	lamb stir-fried with scallions	Cordero salteado con cebolleta
+fd1378	glass noodles with minced pork	Fideos de cristal con cerdo picado
+fd1379	pork with celery	Cerdo salteado con apio
+fd1380	beef in oyster sauce	Ternera en salsa de ostras
+fd1381	beef strips with black pepper	Tiras de ternera a la pimienta negra
+fd1382	steamed ribs with black beans	Costillas al vapor con soja negra
+fd1383	cola chicken wings	Alitas de pollo a la cola
+fd1384	soy sauce chicken	Pollo en salsa de soja
+fd1385	Taiwanese popcorn chicken	Pollo frito taiwanés en bocaditos
+fd1386	Taiwanese fried chicken cutlet	Filete de pollo frito taiwanés
+fd1387	dim sum chicken feet	Patas de pollo con soja negra
+fd1388	Nanjing salted duck	Pato salado de Nankín
+fd1389	crispy roast pork belly	Panceta asada crujiente
+fd1390	stir-fried pork liver	Hígado de cerdo salteado
+fd1391	soy-braised pork ribs	Costillas de cerdo guisadas en soja
+fd1392	Chinese salt-cured pork	Cerdo chino en salazón
+fd1393	spicy braised duck neck	Cuello de pato picante
+fd1394	shogayaki	Cerdo al jengibre (shogayaki)
+fd1395	bulgogi	Bulgogi
+fd1396	samgyeopsal	Samgyeopsal
+fd1397	jeyuk bokkeum	Jeyuk bokkeum
+fd1398	dakgalbi	Dakgalbi
+fd1399	bossam	Bossam
+fd1400	yangnyeom chicken	Pollo frito coreano picante y dulce
+fd1401	soondae	Soondae (morcilla coreana)
+fd1402	cha lua	Cha lua (embutido vietnamita de cerdo)
+fd1403	pad kra pao	Pad kra pao
+fd1404	larb	Larb
+fd1405	gai yang	Gai yang (pollo asado tailandés)
+fd1406	moo ping	Moo ping (brochetas de cerdo tailandesas)
+fd1407	ayam goreng	Ayam goreng
+fd1408	ayam geprek	Ayam geprek
+fd1409	sisig	Sisig
+fd1410	longganisa	Longganisa filipina
+fd1411	fish head with chopped chillies	Cabeza de pescado con chile picado
+fd1412	squirrel-shaped sweet and sour fish	Pez mandarín agridulce en forma de ardilla
+fd1413	Chongqing grilled fish in chilli sauce	Pescado a la brasa de Chongqing
+fd1414	braised ribbonfish	Pez sable guisado en soja
+fd1415	braised prawns in soy and sugar	Langostinos guisados en soja y azúcar
+fd1416	plain boiled prawns	Gambas cocidas
+fd1417	salt and pepper prawns	Gambas a la sal y pimienta
+fd1418	mala crayfish	Cangrejos de río mala
+fd1419	steamed scallops with garlic and glass noodles	Vieiras al vapor con ajo y fideos
+fd1420	crab with ginger and scallion	Cangrejo con jengibre y cebolleta
+fd1421	clams stir-fried with chilli	Almejas salteadas con chile
+fd1422	oyster omelette	Tortilla de ostras
+fd1423	tinned dace with black beans	Carpa frita en lata con soja negra
+fd1424	minced prawn balls for hotpot	Pasta de gamba para hot pot
+fd1425	mackerel simmered in miso	Caballa guisada en miso
+fd1426	Japanese fried oysters	Ostras fritas empanadas
+fd1427	ojingeo bokkeum	Ojingeo bokkeum (calamar picante coreano)
+fd1428	ganjang gejang	Ganjang gejang
+fd1429	ca kho to	Ca kho to
+fd1430	tod mun pla	Pastelitos de pescado tailandeses (tod mun pla)
+fd1431	crab in yellow curry sauce	Cangrejo al curri amarillo
+fd1432	otak-otak	Otak-otak
+fd1433	chilli crab	Cangrejo al chile de Singapur
+fd1434	cereal prawns	Gambas con cereales
+fd1435	sambal stingray	Raya a la parrilla con sambal
+fd1436	eggs with Chinese chives	Huevos revueltos con cebollino chino
+fd1437	bitter melon with eggs	Huevos revueltos con melón amargo
+fd1438	shrimp with scrambled eggs	Huevos revueltos con gambas
+fd1439	steamed egg with minced pork	Flan salado de huevo con cerdo picado
+fd1440	cold tofu with scallions	Tofu frío con cebolleta
+fd1441	cold tofu with century egg	Tofu frío con huevo centenario
+fd1442	Hakka stuffed tofu	Tofu relleno hakka
+fd1443	pressed tofu with green peppers	Tofu prensado con pimientos verdes
+fd1444	chawanmushi	Chawanmushi
+fd1445	agedashi tofu	Agedashi tofu
+fd1446	khai jiao	Tortilla tailandesa (khai jiao)
+fd1447	tempe goreng	Tempeh frito
+fd1448	blistered green peppers	Pimientos verdes tostados en sartén
+fd1449	braised aubergine in soy sauce	Berenjena guisada en soja
+fd1450	grilled aubergine with garlic	Berenjena a la parrilla con ajo
+fd1451	napa cabbage with vinegar	Col china salteada al vinagre
+fd1452	dry pot cauliflower	Coliflor picante en wok
+fd1453	lettuce in oyster sauce	Lechuga en salsa de ostras
+fd1454	baby cabbage in broth	Col china mini en caldo
+fd1455	sweetcorn with pine nuts	Maíz dulce con piñones
+fd1456	Buddha's delight	Delicia de Buda
+fd1457	lotus root salad	Ensalada de raíz de loto
+fd1458	lotus root stuffed with sticky rice	Raíz de loto rellena de arroz glutinoso
+fd1459	peanuts in black vinegar	Cacahuetes en vinagre negro
+fd1460	houttuynia root salad	Ensalada de raíz de houttuynia
+fd1461	fried lotus root sandwiches	Sándwiches fritos de raíz de loto
+fd1462	kinpira gobo	Kinpira gobo
+fd1463	gado-gado	Gado-gado
+fd1464	rojak	Rojak
+fd1465	water spinach with shrimp paste	Espinaca de agua con pasta de gambas
+fd1466	yum woon sen	Yum woon sen
+fd1467	pinakbet	Pinakbet
+fd1468	lamb skewers	Pinchos de cordero
+fd1469	Dongbei grilled cold noodles	Fideos fríos a la plancha
+fd1470	spicy crinkle-cut fried potatoes	Patatas fritas onduladas picantes
+fd1471	grilled gluten skewers	Brochetas de gluten a la parrilla
+fd1472	deep-fried skewers	Brochetas fritas
+fd1473	grilled oysters with garlic	Ostras a la parrilla con ajo
+fd1474	curry fish balls	Bolas de pescado al curri
+fd1475	beef offal with daikon	Casquería de vacuno con daikon
+fd1476	turnip cake	Pastel de rábano
+fd1477	Taiwanese sausage in sticky rice sausage	Salchicha taiwanesa en salchicha de arroz
+fd1478	Wuhan doupi	Doupi de Wuhan
+fd1479	Beijing offal stew with bread	Guiso de casquería con pan de Pekín
+fd1480	kimchi pancake	Tortita de kimchi
+fd1481	haemul pajeon	Tortita coreana de marisco y cebolleta (haemul pajeon)
+fd1482	hotteok	Hotteok
+fd1483	gyeran-ppang	Gyeran-ppang (pan de huevo coreano)
+fd1484	banh xeo	Banh xeo
+fd1485	Singapore fried carrot cake	Pastel de rábano frito de Singapur
+fd1486	pempek	Pempek
+fd1487	turon	Turon (rollito de plátano frito)
+fd1488	balut	Balut
+fd1489	fried dough twists	Trenzas de masa frita
+fd1490	crunchy coated peanuts	Cacahuetes recubiertos crujientes
+fd1491	spicy konjac strips	Tiras picantes de konjac
+fd1492	kaki no tane	Kaki no tane
+fd1493	salted egg fish skin	Piel de pescado con yema salada
+fd1494	qingtuan	Qingtuan
+fd1495	sachima	Sachima
+fd1496	Cantonese steamed brown sugar cake	Bizcocho cantonés al vapor de azúcar moreno
+fd1497	osmanthus cake	Pastel de osmanto
+fd1498	fried ciba with brown sugar	Ciba frito con azúcar moreno
+fd1499	snow skin mochi with cream	Mochi de piel de nieve con nata
+fd1500	pork mooncake	Pastel de luna de cerdo
+fd1501	snow skin mooncake	Pastel de luna de piel de nieve
+fd1502	taro pastry	Hojaldre de taro
+fd1503	daifuku	Daifuku
+fd1504	mitarashi dango	Mitarashi dango
+fd1505	warabi mochi	Warabi mochi
+fd1506	melon pan	Melon pan
+fd1507	imagawayaki	Imagawayaki
+fd1508	injeolmi	Injeolmi
+fd1509	yakgwa	Yakgwa
+fd1510	khanom krok	Khanom krok
+fd1511	martabak manis	Martabak dulce
+fd1512	klepon	Klepon
+fd1513	kuih lapis	Kuih lapis
+fd1514	bibingka	Bibingka
+fd1515	ginger milk curd	Cuajada de leche con jengibre
+fd1516	rice balls in sweet fermented rice	Bolitas de arroz en arroz dulce fermentado
+fd1517	Sichuan ice jelly	Gelatina de hielo de Sichuan
+fd1518	sweet taro paste	Crema dulce de taro
+fd1519	pear stewed with rock sugar	Pera cocida con azúcar piedra
+fd1520	zenzai	Zenzai
+fd1521	che	Chè
+fd1522	bananas in coconut milk	Plátano en leche de coco
+fd1523	cendol	Cendol
+fd1524	bubur cha cha	Bubur cha cha
+fd1525	halo-halo	Halo-halo
+fd1526	ube halaya	Ube halaya
+fd1527	Valencia orange	Naranja Valencia
+fd1528	Bingtang orange	Naranja Bingtang
+fd1529	Cara Cara orange	Naranja Cara Cara
+fd1530	Ehime jelly orange	Naranja gelatina de Ehime
+fd1531	ponkan	Mandarina ponkan
+fd1532	Harumi mandarin	Mandarina Harumi
+fd1533	Murcott mandarin	Mandarina Murcott
+fd1534	Gonggan mandarin	Mandarina Gonggan
+fd1535	Nanfeng tangerine	Mandarina de Nanfeng
+fd1536	canned mandarin segments	Gajos de mandarina en almíbar
+fd1537	mandarin juice	Zumo de mandarina
+fd1538	orange squash	Concentrado de naranja para diluir
+fd1539	marmalade	Mermelada de naranja
+fd1540	liquorice tangerine peel	Piel de mandarina con regaliz
+fd1541	sweet lime (mosambi)	Lima dulce
+fd1542	Buddha's hand	Mano de Buda
+fd1543	dried lemon slices	Rodajas de limón deshidratado
+fd1544	honey-soaked lemon slices	Rodajas de limón en miel
+fd1545	lemon and rock sugar syrup	Jarabe espeso de limón y azúcar piedra
+fd1546	calamansi	Calamondín
+fd1547	shikuwasa	Shikuwasa
+fd1548	dried black lime (loomi)	Lima negra seca (loomi)
+fd1549	lime cordial	Concentrado de lima
+fd1550	nimbu pani	Limonada india (nimbu pani)
+fd1551	salted kumquat	Kumquat en salazón
+fd1552	candied kumquat	Kumquat confitado
+fd1553	lime pickle	Encurtido indio de lima
+fd1554	Shatian pomelo	Pampelmusa de Shatian
+fd1555	red-fleshed pomelo	Pampelmusa roja
+fd1556	wendan pomelo	Pampelmusa wendan
+fd1557	Changshan huyou	Huyou de Changshan
+fd1558	kabosu	Kabosu
+fd1559	candied pomelo peel	Piel de pampelmusa confitada
+fd1560	pineberry	Fresa blanca
+fd1561	Amaou strawberry	Fresa Amaou
+fd1562	Benihoppe strawberry	Fresa Benihoppe
+fd1563	golden raspberry	Frambuesa amarilla
+fd1564	whitecurrant	Grosella blanca
+fd1565	strawberry juice	Zumo de fresa
+fd1566	strawberry syrup	Sirope de fresa
+fd1567	raspberry syrup	Sirope de frambuesa
+fd1568	redcurrant jelly	Jalea de grosella roja
+fd1569	strawberry tanghulu	Brocheta de fresas caramelizadas
+fd1570	chocolate-dipped strawberries	Fresas con chocolate
+fd1571	bilberry	Arándano silvestre
+fd1572	aronia berry	Aronia
+fd1573	black raspberry	Frambuesa negra
+fd1574	white mulberry	Mora blanca de árbol
+fd1575	black goji berry	Baya de goji negra
+fd1576	blackcurrant jam	Mermelada de grosella negra
+fd1577	blueberry juice	Zumo de arándanos
+fd1578	mulberry juice	Zumo de moras de árbol
+fd1579	elderberry syrup	Sirope de saúco
+fd1580	amla	Amla (grosella india)
+fd1581	cornelian cherry	Cornejo macho
+fd1582	guelder rose berry	Baya de mundillo
+fd1583	acerola	Acerola
+fd1584	pitanga	Pitanga
+fd1585	phalsa berry	Baya de phalsa
+fd1586	oleaster fruit	Fruto del árbol del paraíso
+fd1587	raisin tree fruit	Fruto del árbol de las pasas
+fd1588	akebia	Akebia
+fd1589	sea buckthorn juice	Zumo de espino amarillo
+fd1590	roxburgh rose juice	Zumo de rosa de Roxburgh
+fd1591	yangmei juice	Zumo de yangmei
+fd1592	omija tea	Té coreano de omija
+fd1593	amla murabba	Amla en almíbar (murabba)
+fd1594	Shine Muscat grape	Uva Shine Muscat
+fd1595	Summer Black grape	Uva Summer Black
+fd1596	Red Globe grape	Uva Red Globe
+fd1597	Thompson Seedless grape	Uva Thompson sin pepitas
+fd1598	black finger grape	Uva negra alargada
+fd1599	Concord grape	Uva Concord
+fd1600	mare's teat grape	Uva teta de yegua
+fd1601	grape jelly	Jalea de uva
+fd1602	grape molasses	Arrope de uva
+fd1603	frozen mixed berries	Frutos rojos congelados
+fd1604	mors	Mors (bebida rusa de bayas)
+fd1605	lingonberry jam	Mermelada de arándano rojo
+fd1606	cloudberry jam	Mermelada de mora ártica
+fd1607	rosehip jam	Mermelada de escaramujo
+fd1608	rote Grütze	Rote Grütze (compota de frutos rojos)
+fd1609	kissel	Kissel
+fd1610	varenye	Varenye (confitura rusa)
+fd1611	açaí bowl	Bol de açaí
+fd1612	Alphonso mango	Mango Alphonso
+fd1613	Nam Dok Mai mango	Mango Nam Dok Mai
+fd1614	Tainong mango	Mango Tainong
+fd1615	Irwin mango	Mango Irwin
+fd1616	Ataulfo mango	Mango Ataulfo
+fd1617	golden pineapple	Piña dorada
+fd1618	snack pineapple	Piña para comer a gajos
+fd1619	Musang King durian	Durián Musang King
+fd1620	Monthong durian	Durián Monthong
+fd1621	cempedak	Cempedak
+fd1622	young jackfruit	Yaca verde
+fd1623	jackfruit seeds	Semillas de yaca
+fd1624	santol	Santol
+fd1625	star apple	Caimito
+fd1626	ambarella	Ambarella
+fd1627	red dragon fruit	Pitahaya roja
+fd1628	yellow dragon fruit	Pitahaya amarilla
+fd1629	tamarillo	Tamarillo
+fd1630	sweet granadilla	Granadilla
+fd1631	lulo (naranjilla)	Lulo
+fd1632	pepino melon	Pepino dulce
+fd1633	mamey sapote	Mamey
+fd1634	cherimoya	Chirimoya
+fd1635	cupuaçu	Cupuaçu
+fd1636	cajá	Cajá
+fd1637	bael fruit	Bael
+fd1638	peach palm fruit (pupunha)	Chontaduro
+fd1639	green papaya	Papaya verde
+fd1640	passion fruit juice	Zumo de fruta de la pasión
+fd1641	guava juice	Zumo de guayaba
+fd1642	lychee juice	Zumo de lichi
+fd1643	soursop juice	Zumo de guanábana
+fd1644	papaya milk	Batido de papaya
+fd1645	avocado shake	Batido de aguacate
+fd1646	canned lychees	Lichis en almíbar
+fd1647	canned longans	Longan en almíbar
+fd1648	mango purée (aamras)	Puré de mango (aamras)
+fd1649	aam panna	Bebida india de mango verde
+fd1650	mango lassi	Lassi de mango
+fd1651	young coconut	Coco tierno
+fd1652	fresh coconut flesh	Pulpa de coco fresca
+fd1653	coconut milk powder	Leche de coco en polvo
+fd1654	nata de coco	Nata de coco
+fd1655	coconut candy	Caramelo de coco
+fd1656	kaya jam	Kaya (crema dulce de coco)
+fd1657	toddy palm fruit	Fruto de la palmera de Palmira
+fd1658	attap seeds	Semillas de palma nipa
+fd1659	cocada	Cocada
+fd1660	lady finger banana	Plátano baby
+fd1661	red banana	Plátano rojo
+fd1662	apple banana	Plátano manzana
+fd1663	pisang awak banana	Plátano pisang awak
+fd1664	plantain chips	Chips de plátano macho
+fd1665	banana blossom	Flor de plátano
+fd1666	yellow watermelon	Sandía amarilla
+fd1667	Bailan melon	Melón Bailan
+fd1668	horn-shaped crisp melon	Melón crujiente cuerno de cabra
+fd1669	Yubari melon	Melón Yubari
+fd1670	Charentais melon	Melón Charentais
+fd1671	Piel de Sapo melon	Melón piel de sapo
+fd1672	kiwano	Kiwano
+fd1673	melon soda	Refresco de melón
+fd1674	pickled watermelon	Sandía encurtida
+fd1675	winter melon tea	Té de calabaza blanca china
+fd1676	durian paste sweet	Dulce de pasta de durián
+fd1677	jackfruit chips	Chips de yaca
+fd1678	dried papaya	Papaya seca
+fd1679	pineapple jam	Mermelada de piña
+fd1680	mango chutney	Chutney de mango
+fd1681	mango pickle	Encurtido indio de mango
+fd1682	mango leather	Láminas de mango seco
+fd1683	amchur	Mango verde en polvo (amchur)
+fd1684	tamarind paste	Pasta de tamarindo
+fd1685	agua fresca	Agua fresca
+fd1686	mango with chilli and salt	Mango con chile y sal
+fd1687	rujak	Rujak (fruta con salsa picante)
+fd1688	guaraná soda	Refresco de guaraná
+fd1689	eagle-beak peach	Melocotón pico de águila
+fd1690	mirabelle plum	Ciruela mirabel
+fd1691	greengage	Ciruela claudia
+fd1692	damson	Ciruela damascena
+fd1693	Italian prune plum	Ciruela italiana
+fd1694	Sanhua plum	Ciruela Sanhua
+fd1695	crisp green plum	Ciruela verde crujiente
+fd1696	cherry plum	Ciruela mirobolano
+fd1697	can erik (sour green plums)	Ciruelas verdes ácidas turcas
+fd1698	Bing cherry	Cereza Bing
+fd1699	Rainier cherry	Cereza Rainier
+fd1700	Indian jujube (ber)	Azufaifa india
+fd1701	peach gum	Goma de melocotonero
+fd1702	Red Delicious apple	Manzana Red Delicious
+fd1703	Golden Delicious apple	Manzana Golden
+fd1704	Cripps Pink apple	Manzana Pink Lady
+fd1705	Honeycrisp apple	Manzana Honeycrisp
+fd1706	Ralls Janet apple	Manzana Ralls Janet
+fd1707	Bramley apple	Manzana Bramley
+fd1708	Cox's Orange Pippin apple	Manzana Cox
+fd1709	Antonovka apple	Manzana Antonovka
+fd1710	Ya pear	Pera Ya
+fd1711	Huangguan pear	Pera Huangguan
+fd1712	Nanguo pear	Pera Nanguo
+fd1713	nashi pear	Pera nashi
+fd1714	Conference pear	Pera Conferencia
+fd1715	Bosc pear	Pera Bosc
+fd1716	frozen black pear	Pera negra congelada
+fd1717	frozen persimmon	Caqui congelado
+fd1718	tejocote	Tejocote
+fd1719	apple spritzer (Apfelschorle)	Zumo de manzana con gas
+fd1720	hot spiced apple cider	Zumo de manzana caliente con especias
+fd1721	apple butter	Crema de manzana especiada
+fd1722	soaked apples	Manzanas fermentadas en agua
+fd1723	canned pears	Peras en almíbar
+fd1725	autumn pear syrup	Jarabe chino de pera
+fd1726	quince paste (membrillo)	Dulce de membrillo
+fd1727	canned hawthorn	Espino chino en almíbar
+fd1728	hawthorn juice	Zumo de espino chino
+fd1729	sugar-coated hawthorn balls	Bolitas de espino azucaradas
+fd1730	peach jam	Mermelada de melocotón
+fd1731	cherry jam	Mermelada de cereza
+fd1732	plum butter (powidl)	Powidl (pasta de ciruela)
+fd1733	sour cherry juice	Zumo de guindas
+fd1734	apricot nectar	Néctar de albaricoque
+fd1735	prune juice	Zumo de ciruelas pasas
+fd1736	green plum syrup (maesil)	Sirope coreano de ciruela verde
+fd1737	crunchy pickled green plum	Ciruela verde crujiente encurtida
+fd1738	maraschino cherries	Cerezas al marrasquino
+fd1739	canned apricots	Albaricoques en almíbar
+fd1740	kompot	Kompot
+fd1741	green raisin	Pasas verdes
+fd1742	dried lychee	Lichi seco
+fd1743	dried peach	Melocotón seco
+fd1744	dried kiwi	Kiwi seco
+fd1745	dried Hami melon	Melón Hami seco
+fd1746	candied cherry tomatoes	Tomates cherry confitados
+fd1747	candied winter melon	Calabaza blanca confitada
+fd1748	grape leather (pestil)	Láminas de uva (pestil)
+fd1749	churchkhela	Churchkhela
+fd1750	fresh jujube	Azufaifa fresca
+fd1751	winter jujube	Azufaifa de invierno
+fd1752	Deglet Nour dates	Dátiles Deglet Nour
+fd1753	Ajwa dates	Dátiles Ajwa
+fd1754	fresh Barhi dates	Dátiles Barhi frescos
+fd1755	crispy dried jujube	Azufaifas crujientes
+fd1756	ejiao jujubes	Azufaifas con ejiao
+fd1757	walnut-stuffed jujube	Azufaifas rellenas de nuez
+fd1758	jujube tea	Té de azufaifa
+fd1759	date and walnut candy	Dulce de azufaifa y nuez
+fd1760	dried yangmei	Yangmei seco
+fd1761	jiayingzi preserved plum	Ciruela jiayingzi en conserva
+fd1762	tangerine peel plums	Ciruelas con piel de mandarina
+fd1763	sugar-frosted preserved plum	Ciruela seca escarchada
+fd1764	Chinese white olive	Oliva blanca china
+fd1765	chamoy	Chamoy
+fd1766	fig jam	Mermelada de higo
+fd1767	mincemeat	Relleno navideño de frutas y especias
+fd1768	pâtes de fruits	Pasta de frutas
+fd1769	pastila	Pastila
+fd1770	qamar al-din drink	Bebida de albaricoque qamar al-din
+fd1771	Dunhuang dried apricot drink	Bebida de albaricoque seco de Dunhuang
+fd1772	dried fruit kompot (uzvar)	Kompot de frutas secas
+fd1774	orange blossom water	Agua de azahar
+fd1779	rosebud tea	Infusión de capullos de rosa
+fd1782	cherry blossom tea	Infusión de flor de cerezo
+fd1786	butterfly pea tea	Infusión de flor de guisante azul
+fd1787	osmanthus tea	Infusión de osmanto
+fd1792	five-flower tea	Infusión de cinco flores
+fd1793	Chinese hickory nut	Nuez de nogal americano chino
+fd1794	black walnut	Nuez negra
+fd1795	fresh walnut	Nuez fresca
+fd1796	green almonds	Almendras verdes
+fd1797	sweet apricot kernels	Semillas dulces de albaricoque
+fd1798	candlenut	Nuez de la India (kemiri)
+fd1799	olive kernels	Piñones de oliva china
+fd1800	acorn	Bellota
+fd1801	fox nuts	Semillas de nenúfar espinoso
+fd1802	roasted makhana	Makhana tostado
+fd1803	water caltrop	Castaña de agua de dos cuernos
+fd1804	carob	Algarroba
+fd1805	carob molasses	Melaza de algarroba
+fd1806	tiger nuts	Chufas
+fd1807	salted pistachios	Pistachos con sal
+fd1808	salted almonds	Almendras saladas
+fd1809	honey butter almonds	Almendras con miel y mantequilla
+fd1810	sugar-roasted almonds	Almendras garrapiñadas
+fd1811	candied walnuts	Nueces caramelizadas
+fd1812	marrons glacés	Marrón glacé
+fd1813	milk-flavoured macadamias	Macadamias con sabor a leche
+fd1814	cashew butter	Crema de anacardo
+fd1815	praline paste	Praliné
+fd1816	orgeat	Horchata de almendra (sirope orgeat)
+fd1817	turrón	Turrón
+fd1818	gianduja	Gianduja
+fd1819	fried peanuts	Cacahuetes fritos
+fd1820	five-spice peanuts	Cacahuetes con cinco especias
+fd1821	garlic peanuts	Cacahuetes con ajo
+fd1822	crunchy peanut butter	Crema de cacahuete crujiente
+fd1823	peanut crisp candy	Dulce crujiente de cacahuete
+fd1824	paçoca	Paçoca
+fd1825	mazapán de cacahuate	Mazapán de cacahuate
+fd1826	lupin beans	Altramuces
+fd1827	roasted watermelon seeds	Pipas de sandía tostadas
+fd1828	five-spice sunflower seeds	Pipas de girasol con cinco especias
+fd1829	hemp seeds	Semillas de cáñamo
+fd1830	perilla seeds	Semillas de perilla
+fd1831	basil seeds	Semillas de albahaca
+fd1832	honey locust seeds	Semillas de acacia china
+fd1833	pumpkin seed oil	Aceite de semillas de calabaza
+fd1834	sunflower halva	Halva de pipas de girasol
+fd1835	kozinaki	Kozinaki (guirlache de pipas)
+fd1836	black sesame balls	Bolitas de sésamo negro
+fd1837	nut bar	Barrita de frutos secos
+fd1838	dukkah	Dukkah
+fd1839	walnut milk	Bebida de nuez
+fd1840	peanut milk	Bebida de cacahuete
+fd1841	horchata de chufa	Horchata de chufa
+fd1842	short-grain japonica rice	Arroz japónica de grano corto
+fd1843	long-grain indica rice	Arroz índica de grano largo
+fd1844	Arborio rice	Arroz arborio
+fd1845	red rice	Arroz rojo
+fd1846	black glutinous rice	Arroz negro glutinoso
+fd1847	sprouted brown rice	Arroz integral germinado
+fd1848	wild rice	Arroz salvaje
+fd1849	flattened rice (poha)	Copos de arroz (poha)
+fd1850	sorghum grain	Sorgo
+fd1851	glutinous millet	Mijo glutinoso
+fd1852	finger millet	Mijo africano (ragi)
+fd1853	pearl millet	Mijo perla
+fd1854	highland barley	Cebada tibetana
+fd1855	steel-cut oats	Avena cortada
+fd1856	wheat berries	Granos de trigo
+fd1857	freekeh	Freekeh
+fd1858	wheat germ	Germen de trigo
+fd1859	wheat bran	Salvado de trigo
+fd1860	cracked corn	Maíz partido
+fd1861	hominy	Maíz pelado (mote)
+fd1862	bread flour	Harina de fuerza
+fd1863	cake flour	Harina de repostería
+fd1864	whole wheat flour	Harina integral
+fd1865	self-raising flour	Harina con levadura
+fd1866	rye flour	Harina de centeno
+fd1867	buckwheat flour	Harina de trigo sarraceno
+fd1868	oat flour	Harina de avena
+fd1869	naked oat flour	Harina de avena desnuda
+fd1870	rice flour	Harina de arroz
+fd1871	glutinous rice flour	Harina de arroz glutinoso
+fd1872	masa harina	Masa harina (maíz nixtamalizado)
+fd1873	cornstarch	Almidón de maíz
+fd1874	potato starch	Fécula de patata
+fd1875	sweet potato starch	Almidón de boniato
+fd1876	tapioca starch	Almidón de yuca
+fd1877	wheat starch	Almidón de trigo
+fd1878	mung bean starch	Almidón de judía mungo
+fd1879	kudzu starch	Almidón de kudzu
+fd1880	lotus root starch	Almidón de raíz de loto
+fd1881	water chestnut starch	Almidón de castaña de agua
+fd1882	sago pearls	Perlas de sagú
+fd1883	toasted rice powder	Polvo de arroz tostado
+fd1884	pancake mix	Preparado para tortitas
+fd1885	tempura flour	Harina para tempura
+fd1886	toasted flour gruel	Gachas de harina tostada
+fd1887	misugaru	Misugaru
+fd1888	instant cereal drink	Bebida instantánea de cereales
+fd1889	bran flakes	Copos de salvado
+fd1890	wheat biscuit cereal	Galletas de trigo para desayuno
+fd1891	shredded wheat	Cereales de trigo hilado
+fd1892	frosted corn flakes	Copos de maíz azucarados
+fd1893	crisped rice cereal	Cereales de arroz inflado
+fd1894	honey oat rings	Aros de avena con miel
+fd1895	chocolate cereal	Cereales de chocolate
+fd1896	cinnamon squares cereal	Cereales de canela
+fd1897	multigrain bread	Pan multicereales
+fd1898	pumpernickel	Pan pumpernickel
+fd1899	Borodinsky bread	Pan Borodinsky
+fd1900	Irish soda bread	Pan de soda irlandés
+fd1901	hamburger bun	Pan de hamburguesa
+fd1902	hot dog bun	Pan de perrito caliente
+fd1903	kaiser roll	Panecillo kaiser
+fd1904	rye crispbread	Pan crujiente de centeno
+fd1905	pão francês	Pan francés brasileño
+fd1906	bolillo	Bolillo
+fd1907	concha	Concha mexicana (pan dulce)
+fd1908	challah	Jalá
+fd1909	matzo	Matzá
+fd1910	taralli	Taralli
+fd1911	salt butter roll	Panecillo japonés de mantequilla y sal
+fd1912	cream cheese garlic bread	Pan coreano de ajo y queso crema
+fd1913	coconut bun	Bollo de coco
+fd1914	panko	Panko
+fd1915	fried dough strands	Tiras de masa fritas
+fd1916	fried dough cake	Torta de masa frita
+fd1917	griddled cornmeal cake	Torta de maíz a la plancha
+fd1918	baiji flatbread bun	Pan baiji
+fd1919	layered flatbread	Pan plano de capas
+fd1920	thin spring pancakes	Crepes finos de primavera
+fd1921	sticky rice roll with youtiao	Youtiao envuelto en arroz glutinoso
+fd1922	paratha	Paratha
+fd1923	aloo paratha	Aloo paratha
+fd1924	makki roti	Makki roti (roti de maíz)
+fd1925	idli	Idli
+fd1926	uttapam	Uttapam
+fd1927	appam	Appam
+fd1928	dhokla	Dhokla
+fd1929	papadum	Papadum
+fd1930	flour tortilla	Tortilla de trigo
+fd1931	tostada	Tostada mexicana
+fd1932	taco shell	Tortilla crujiente para tacos
+fd1933	arepa	Arepa
+fd1934	pupusa	Pupusa
+fd1935	gordita	Gordita
+fd1936	sopaipilla	Sopaipilla
+fd1937	piadina	Piadina
+fd1938	tarte flambée	Tarte flambée (flammkuchen)
+fd1939	galette bretonne	Galette bretona
+fd1940	blini	Blinis
+fd1941	oladyi	Oladyi
+fd1942	lahmacun	Lahmacun
+fd1943	gözleme	Gözleme
+fd1944	bazlama	Bazlama
+fd1945	poğaça	Poğaça
+fd1946	aish baladi	Aish baladi
+fd1947	manakish	Manakish
+fd1948	saj bread	Pan saj
+fd1949	khobz	Khobz
+fd1950	msemen	Msemen
+fd1951	pajeon	Pajeon
+fd1952	bindaetteok	Bindaetteok
+fd1953	martabak	Martabak
+fd1954	brown sugar steamed triangles	Triángulos al vapor con azúcar moreno
+fd1955	dumpling wrappers	Obleas para empanadillas chinas
+fd1956	wonton wrappers	Obleas para wonton
+fd1957	spring roll wrappers	Obleas para rollitos de primavera
+fd1958	rice paper wrappers	Obleas de arroz
+fd1959	Maultaschen	Maultaschen
+fd1960	potato dumplings (Knödel)	Knödel de patata
+fd1961	Schupfnudeln	Schupfnudeln
+fd1962	taro cake	Pastel de taro
+fd1963	kirimochi	Kirimochi
+fd1964	ketupat	Ketupat
+fd1965	lontong	Lontong
+fd1966	rice with vermicelli	Arroz con fideos
+fd1967	koshari	Koshari
+fd1968	khichdi	Khichdi
+fd1969	dried wheat noodles	Fideos de trigo secos
+fd1970	hand-rolled noodles	Fideos amasados a mano
+fd1971	yi mein	Fideos yi mein
+fd1972	thin salted wheat vermicelli	Fideos finos de trigo salados
+fd1974	cat's ear noodles	Fideos orejas de gato
+fd1975	buckwheat pressed noodles	Fideos prensados de trigo sarraceno
+fd1976	steamed oat noodle rolls	Rollitos de avena al vapor
+fd1977	sweet potato noodles	Fideos de boniato
+fd1978	mung bean sheet jelly	Láminas de almidón de judía mungo
+fd1979	rice pin noodles	Fideos cortos de arroz
+fd1980	jjolmyeon	Jjolmyeon
+fd1981	sujebi	Sujebi
+fd1982	wholemeal pasta	Pasta integral
+fd1983	angel hair pasta	Fideos cabello de ángel
+fd1984	linguine	Linguine
+fd1985	tagliatelle	Tallarines al huevo (tagliatelle)
+fd1986	fettuccine	Fettuccine
+fd1987	bucatini	Bucatini
+fd1988	farfalle	Lazos (farfalle)
+fd1989	conchiglie	Conchas de pasta
+fd1990	orecchiette	Orecchiette
+fd1991	orzo	Orzo
+fd1992	rigatoni	Rigatoni
+fd1993	cannelloni	Canelones
+fd1994	fideos	Fideos para fideuá
+fd1995	alphabet pasta	Sopa de letras
+fd1996	pearl couscous	Cuscús perlado
+fd1997	grits	Grits (sémola de maíz)
+fd1998	pearl barley porridge	Gachas de cebada perlada
+fd1999	upma	Upma
+fd2000	atole	Atole
+fd2001	demerara sugar	Azúcar demerara
+fd2002	panela	Panela
+fd2003	jaggery	Jaggery (panela india)
+fd2004	vanilla sugar	Azúcar avainillado
+fd2005	corn syrup	Sirope de maíz
+fd2006	high-fructose corn syrup	Jarabe de maíz alto en fructosa
+fd2007	rice syrup	Sirope de arroz
+fd2008	sugar beet syrup	Sirope de remolacha
+fd2009	erythritol	Eritritol
+fd2010	xylitol	Xilitol
+fd2011	stevia sweetener	Estevia
+fd2012	sugar sprinkles	Fideos de azúcar de colores
+fd2013	cookie dough	Masa de galletas
+fd2014	pizza dough	Masa de pizza
+fd2015	custard powder	Crema pastelera en polvo
+fd2016	cream of tartar	Cremor tártaro
+fd2017	almond extract	Extracto de almendra
+fd2018	fresh yeast	Levadura fresca
+fd2019	gram flour	Harina de garbanzo
+fd2020	urad beans	Judías urad
+fd2021	soybean oil	Aceite de soja
+fd2022	almond flour	Harina de almendra
+fd2023	corn oil	Aceite de maíz
+fd2024	rice bran oil	Aceite de salvado de arroz
+fd2025	safflower oil	Aceite de cártamo
+fd2026	camellia oil	Aceite de camelia
+fd2027	linseed oil	Aceite de linaza
+fd2028	perilla oil	Aceite de perilla
+fd2029	tahini sauce	Salsa de tahini
+fd2030	furikake	Furikake
+fd2031	coconut cream	Crema de coco
+fd2032	coconut chutney	Chutney de coco
+fd2033	Chinkiang vinegar	Vinagre negro de Zhenjiang
+fd2034	Japanese black vinegar	Vinagre negro japonés
+fd2035	sushi vinegar	Vinagre para sushi
+fd2036	white wine vinegar	Vinagre de vino blanco
+fd2037	sherry vinegar	Vinagre de Jerez
+fd2038	malt vinegar	Vinagre de malta
+fd2039	chopped salted chillies	Chile picado en salazón
+fd2040	pickled jalapeños	Jalapeños encurtidos
+fd2041	sweet pickle relish	Relish dulce de pepinillo
+fd2042	piccalilli	Piccalilli
+fd2043	tamari	Tamari
+fd2044	seasoned soy sauce for steamed fish	Salsa de soja para pescado al vapor
+fd2045	kecap manis	Kecap manis (salsa de soja dulce)
+fd2046	thick soy paste	Salsa de soja espesa
+fd2047	Korean soup soy sauce	Salsa de soja coreana para sopa
+fd2048	mentsuyu	Mentsuyu (caldo japonés para fideos)
+fd2049	red miso	Miso rojo
+fd2050	white miso	Miso blanco
+fd2051	ssamjang	Ssamjang
+fd2052	cheonggukjang	Cheonggukjang
+fd2053	chu hou paste	Salsa chu hou
+fd2054	red fermented bean curd	Tofu rojo fermentado
+fd2055	Thai fermented soybean paste	Pasta de soja fermentada tailandesa
+fd2056	rice koji	Koji de arroz
+fd2057	shio koji	Shio koji
+fd2058	red yeast rice	Arroz de levadura roja
+fd2059	sake lees	Poso de sake
+fd2060	okonomiyaki sauce	Salsa okonomiyaki
+fd2061	tonkatsu sauce	Salsa tonkatsu
+fd2062	yakiniku sauce	Salsa yakiniku
+fd2063	seitan	Seitán
+fd2064	Japanese soy dressing	Aliño japonés de soja
+fd2065	passata	Tomate tamizado (passata)
+fd2066	canned chopped tomatoes	Tomate troceado en lata
+fd2067	pizza sauce	Salsa para pizza
+fd2068	pico de gallo	Pico de gallo
+fd2069	salsa verde	Salsa verde de tomatillo
+fd2070	sofrito	Sofrito
+fd2071	Turkish pepper paste	Pasta de pimiento turca
+fd2072	cocktail sauce	Salsa cóctel
+fd2073	brown sauce	Salsa marrón inglesa
+fd2074	chimichurri	Chimichurri
+fd2075	green chutney	Chutney verde de cilantro y menta
+fd2076	ginger scallion sauce	Salsa de jengibre y cebolleta
+fd2077	Italian seasoning	Hierbas italianas
+fd2078	Frankfurt green sauce	Salsa verde de Fráncfort
+fd2079	rémoulade	Salsa rémoulade
+fd2080	chive flower paste	Pasta de flor de cebollino chino
+fd2081	dried fenugreek leaves	Hojas secas de fenogreco
+fd2082	Italian dressing	Aliño italiano
+fd2083	ranch dressing	Salsa ranchera americana
+fd2084	blue cheese dressing	Salsa de queso azul
+fd2085	alfredo sauce	Salsa Alfredo
+fd2086	béarnaise sauce	Salsa bearnesa
+fd2087	demi-glace	Salsa demi-glace
+fd2088	gravy granules	Salsa de carne en gránulos
+fd2089	onion gravy	Salsa de cebolla para carne
+fd2090	dashi	Dashi
+fd2091	dried anchovy broth	Caldo de anchoas secas
+fd2092	fish stock	Caldo de pescado
+fd2093	abalone sauce	Salsa de abulón
+fd2094	kala namak	Sal negra india
+fd2095	vegetarian oyster sauce	Salsa de ostras vegetariana
+fd2096	mushroom seasoning powder	Condimento de setas en polvo
+fd2097	ajwain	Ajwain
+fd2098	tsaoko	Tsaoko (cardamomo rojo chino)
+fd2099	braising spice bag	Bolsita de especias para guisar
+fd2100	Aleppo pepper flakes	Pimienta de Alepo
+fd2101	ancho chilli	Chile ancho
+fd2102	guajillo chilli	Chile guajillo
+fd2103	Buffalo sauce	Salsa Buffalo
+fd2104	piri-piri sauce	Salsa piri-piri
+fd2105	garlic chilli sauce	Salsa de chile y ajo
+fd2106	nam prik pao	Pasta de chile tailandesa (nam prik pao)
+fd2107	enchilada sauce	Salsa para enchiladas
+fd2108	adjika	Adjika
+fd2109	Sichuan pepper oil	Aceite de pimienta de Sichuan
+fd2110	mountain pepper (litsea)	Pimienta de montaña (litsea)
+fd2111	black pepper sauce	Salsa de pimienta negra
+fd2112	lemon pepper	Pimienta con limón
+fd2113	wholegrain mustard	Mostaza en grano
+fd2114	honey mustard	Mostaza con miel
+fd2115	Bavarian sweet mustard	Mostaza dulce bávara
+fd2116	karashi mustard	Mostaza japonesa karashi
+fd2117	mustard powder	Mostaza en polvo
+fd2118	yellow curry paste	Pasta de curri amarillo
+fd2119	panang curry paste	Pasta de curri panang
+fd2120	chaat masala	Chaat masala
+fd2121	sambar powder	Especias para sambar
+fd2122	tandoori masala	Tandoori masala
+fd2123	panch phoron	Panch phoron (cinco especias bengalíes)
+fd2124	taco seasoning	Condimento para tacos
+fd2125	Cajun seasoning	Condimento cajún
+fd2126	barbecue skewer spice	Especias para brochetas a la parrilla
+fd2127	annatto	Achiote
+fd2128	garlic salt	Sal de ajo
+fd2129	toum	Toum (crema de ajo libanesa)
+fd2130	tamarind chutney	Chutney de tamarindo
+fd2131	tkemali sauce	Tkemali
+fd2132	Japanese mayonnaise	Mayonesa japonesa
+fd2133	sirloin steak	Bistec de lomo bajo
+fd2134	T-bone steak	Chuletón T-bone
+fd2135	tomahawk steak	Chuletón tomahawk
+fd2136	rump steak	Filete de cadera
+fd2137	flank steak	Bistec de falda
+fd2138	skirt steak	Entraña
+fd2139	picanha	Picaña
+fd2140	beef chuck	Aguja de ternera
+fd2141	beef short ribs	Costillas de ternera
+fd2142	oxtail	Rabo de buey
+fd2143	beef cheek	Carrillera de ternera
+fd2144	minced beef	Carne picada de vacuno
+fd2145	wagyu	Wagyu
+fd2146	buffalo meat	Carne de búfalo
+fd2147	yak meat	Carne de yak
+fd2148	horse meat	Carne de caballo
+fd2149	donkey meat	Carne de burro
+fd2150	kangaroo meat	Carne de canguro
+fd2151	mutton	Carnero
+fd2152	goat meat	Carne de cabra
+fd2153	lamb shoulder	Paletilla de cordero
+fd2154	lamb spine	Espinazo de cordero
+fd2155	thin-sliced lamb rolls	Lonchas enrolladas de cordero
+fd2156	pork spare ribs	Costillas de cerdo
+fd2157	pork shoulder	Paleta de cerdo
+fd2158	pork hock	Codillo de cerdo
+fd2159	fresh pork leg	Pierna de cerdo fresca
+fd2160	pork tenderloin	Solomillo de cerdo
+fd2161	pork jowl	Papada de cerdo
+fd2162	minced pork	Carne picada de cerdo
+fd2163	black pig pork	Carne de cerdo negro
+fd2164	pork back fat	Tocino dorsal de cerdo
+fd2165	cooked ham	Jamón cocido
+fd2166	jamón serrano	Jamón serrano
+fd2167	presunto	Presunto portugués
+fd2168	Xuanwei ham	Jamón de Xuanwei
+fd2169	gammon	Jamón curado para cocer (gammon)
+fd2170	honey-glazed ham	Jamón glaseado con miel
+fd2171	turkey ham	Jamón de pavo
+fd2172	back bacon	Beicon de lomo
+fd2173	turkey bacon	Beicon de pavo
+fd2174	lardons	Taquitos de beicon
+fd2175	pancetta	Panceta italiana
+fd2176	guanciale	Guanciale
+fd2177	salo	Salo (tocino curado ucraniano)
+fd2178	coppa	Coppa
+fd2179	bresaola	Bresaola
+fd2180	pastirma	Pastirma
+fd2181	carne seca	Carne seca brasileña
+fd2182	dendeng	Dendeng (cecina dulce indonesia)
+fd2183	beef floss	Hebras secas de ternera
+fd2184	bratwurst	Bratwurst
+fd2185	Weisswurst	Weisswurst
+fd2186	Mettwurst	Mettwurst
+fd2187	bologna sausage	Salchicha de Bolonia
+fd2188	salsiccia	Salsiccia italiana
+fd2189	pepperoni	Pepperoni
+fd2190	saucisson sec	Salchichón francés
+fd2191	merguez	Merguez
+fd2192	andouillette	Andouillette
+fd2193	boudin blanc	Boudin blanc
+fd2194	salchichón	Salchichón
+fd2195	Mexican chorizo	Chorizo mexicano
+fd2196	chorizo criollo	Chorizo criollo
+fd2197	linguiça	Linguiça
+fd2198	doktorskaya sausage	Salchicha Doktorskaya
+fd2199	servelat	Servelat
+fd2200	kabanos	Kabanos
+fd2201	kielbasa	Kielbasa
+fd2202	sucuk	Sucuk
+fd2203	makanek	Makanek
+fd2204	British banger	Salchicha inglesa
+fd2205	breakfast sausage	Salchicha americana de desayuno
+fd2206	andouille	Andouille
+fd2207	Harbin red sausage	Salchicha roja de Harbin
+fd2208	Chinese ham sausage	Salchicha china de jamón
+fd2209	starch sausage	Salchicha de almidón
+fd2210	cocktail sausages	Salchichas de cóctel
+fd2211	Taiwanese sausage	Salchicha taiwanesa
+fd2212	Sichuan mala sausage	Salchicha mala de Sichuan
+fd2213	Cantonese liver sausage	Salchicha cantonesa de hígado
+fd2214	sai ua	Sai ua (salchicha del norte de Tailandia)
+fd2215	naem	Naem (salchicha ácida tailandesa)
+fd2216	sai krok Isan	Salchicha de Isan
+fd2217	mu yo	Mu yo (embutido tailandés de cerdo)
+fd2218	chicken sausage	Salchicha de pollo
+fd2219	kazy horse sausage	Kazy (salchicha de caballo)
+fd2220	chicken drumstick	Jamoncito de pollo
+fd2221	chicken drumettes	Muslito de ala de pollo
+fd2222	minced chicken	Carne picada de pollo
+fd2223	free-range chicken	Pollo de corral
+fd2224	yellow-feathered chicken	Pollo amarillo chino
+fd2225	silkie chicken	Gallina sedosa
+fd2226	stewing hen	Gallina para caldo
+fd2227	poussin	Picantón
+fd2228	guinea fowl	Pintada
+fd2229	squab	Pichón
+fd2230	quail	Codorniz
+fd2231	duck leg	Muslo de pato
+fd2232	turkey leg	Muslo de pavo
+fd2233	duck egg	Huevo de pato
+fd2234	goose egg	Huevo de ganso
+fd2235	pigeon egg	Huevo de paloma
+fd2236	free-range egg	Huevo de corral
+fd2237	Korean roasted eggs	Huevos asados coreanos
+fd2238	pickled eggs	Huevos encurtidos
+fd2239	carton liquid egg	Huevo líquido pasteurizado
+fd2240	Nanjing pressed duck	Pato prensado de Nankín
+fd2241	soy-cured duck	Pato curado en salsa de soja
+fd2242	air-cured duck	Pato curado al aire
+fd2243	ready-to-eat chicken breast	Pechuga de pollo lista para comer
+fd2244	canned chicken	Pollo en lata
+fd2245	pig's heart	Corazón de cerdo
+fd2246	pork stomach	Estómago de cerdo
+fd2247	pig's brain	Sesos de cerdo
+fd2248	pork tongue	Lengua de cerdo
+fd2249	pork skin	Piel de cerdo
+fd2250	pig's tail	Rabo de cerdo
+fd2251	pig's head meat	Carne de cabeza de cerdo
+fd2252	pork leg bone	Hueso de caña de cerdo
+fd2253	pork tendons	Tendones de cerdo
+fd2254	caul fat	Redaño de cerdo
+fd2255	beef liver	Hígado de vacuno
+fd2256	calf's liver	Hígado de ternera lechal
+fd2257	beef heart	Corazón de ternera
+fd2258	honeycomb tripe	Callos de redecilla
+fd2259	beef aorta	Aorta de vacuno
+fd2260	beef small intestine	Intestino delgado de vacuno
+fd2261	cow foot	Pata de vacuno
+fd2262	sweetbreads	Mollejas de ternera
+fd2263	lamb's liver	Hígado de cordero
+fd2264	lamb kidneys	Riñones de cordero
+fd2265	lamb tripe	Callos de cordero
+fd2266	lamb brains	Sesos de cordero
+fd2267	lamb trotters	Manitas de cordero
+fd2268	lamb blood curd	Sangre de cordero cuajada
+fd2269	duck blood curd	Sangre de pato cuajada
+fd2270	duck gizzards	Mollejas de pato
+fd2271	duck intestines	Intestinos de pato
+fd2272	duck tongues	Lenguas de pato
+fd2273	duck feet	Patas de pato
+fd2274	duck head	Cabeza de pato
+fd2275	duck liver	Hígado de pato
+fd2276	chicken neck	Cuello de pollo
+fd2277	chicken intestines	Intestinos de pollo
+fd2278	chicken tail	Rabadilla de pollo
+fd2279	chicken giblets	Menudillos de pollo
+fd2280	goose fat	Grasa de ganso
+fd2281	beef suet	Grasa de riñonada de vacuno
+fd2282	lard scraps	Chicharrones de manteca
+fd2283	corned beef	Carne de vacuno en salmuera
+fd2284	tinned corned beef	Corned beef en lata
+fd2285	tushonka	Tushonka (carne guisada en lata)
+fd2286	tinned braised pork	Cerdo guisado en lata
+fd2287	rillettes	Rillettes
+fd2288	pâté de campagne	Paté de campaña
+fd2289	head cheese	Cabeza de jabalí (fiambre)
+fd2290	liverwurst	Embutido de hígado
+fd2291	Leberkäse	Leberkäse
+fd2292	haggis	Haggis
+fd2293	pork pie	Pastel de cerdo inglés
+fd2294	kavurma	Kavurma
+fd2295	khlea	Khlii (carne confitada marroquí)
+fd2296	kokoreç	Kokoreç
+fd2297	lamb intestines	Tripas de cordero
+fd2298	buzhenina	Buzhenina (cerdo asado frío)
+fd2299	kholodets	Kholodets (carne en gelatina)
+fd2301	pig's blood rice cake	Pastel de arroz con sangre de cerdo
+fd2302	Zhenjiang jellied pork	Cerdo en gelatina de Zhenjiang
+fd2303	beef balls	Bolas de carne de ternera
+fd2304	chicken meatballs	Albóndigas de pollo
+fd2305	burger patty	Carne de hamburguesa
+fd2306	chashu	Chashu
+fd2307	cold cuts	Surtido de fiambres
+fd2308	basashi	Basashi (sashimi de caballo)
+fd2309	cow skin crackers	Cortezas de piel de vaca
+fd2310	cow skin	Piel de vaca
+fd2311	pastrami	Pastrami
+fd2312	Texas smoked brisket	Brisket ahumado de Texas
+fd2313	smoked chicken	Pollo ahumado
+fd2314	smoked turkey	Pavo ahumado
+fd2315	smoked ham	Jamón ahumado
+fd2316	Black Forest ham	Jamón de la Selva Negra
+fd2317	speck	Speck
+fd2318	Kassler	Kassler (lomo de cerdo ahumado)
+fd2319	smoked ham hock	Codillo ahumado
+fd2320	smoked ribs	Costillas ahumadas
+fd2321	cured pork ribs	Costillas de cerdo curadas
+fd2322	smoked eggs	Huevos ahumados
+fd2323	semi-skimmed milk	Leche semidesnatada
+fd2324	raw milk	Leche cruda
+fd2325	lactose-free milk	Leche sin lactosa
+fd2326	buffalo milk	Leche de búfala
+fd2327	sheep's milk	Leche de oveja
+fd2328	yak milk	Leche de yak
+fd2329	baked milk	Leche horneada rusa
+fd2330	skimmed milk powder	Leche desnatada en polvo
+fd2331	pressed milk tablets	Pastillas de leche
+fd2332	double cream	Nata para montar
+fd2333	single cream	Nata para cocinar
+fd2334	crème fraîche	Crème fraîche
+fd2335	crema mexicana	Crema mexicana
+fd2336	smetana	Smetana
+fd2337	aerosol whipped cream	Nata en espray
+fd2338	salted butter	Mantequilla con sal
+fd2339	cultured butter	Mantequilla fermentada
+fd2340	garlic butter	Mantequilla de ajo
+fd2341	malai	Malai (nata india)
+fd2342	khoya	Khoya (leche reducida)
+fd2343	buffalo mozzarella	Mozzarella de búfala
+fd2344	provolone	Provolone
+fd2345	fontina	Fontina
+fd2346	Asiago	Asiago
+fd2347	Comté	Comté
+fd2348	Reblochon	Reblochon
+fd2349	raclette cheese	Queso raclette
+fd2350	Mimolette	Mimolette
+fd2351	fromage blanc	Queso fresco batido
+fd2352	petit-suisse	Petit suisse
+fd2353	garlic and herb cheese	Queso con ajo y hierbas
+fd2354	Stilton	Stilton
+fd2355	Red Leicester	Red Leicester
+fd2356	Wensleydale	Wensleydale
+fd2357	Monterey Jack	Monterey Jack
+fd2358	pepper jack	Pepper Jack
+fd2359	cheese curds	Queso en grano
+fd2360	cheese spread	Queso para untar
+fd2361	Limburger	Limburger
+fd2362	Butterkäse	Butterkäse
+fd2363	Edam	Edam
+fd2364	Maasdam	Maasdam
+fd2365	brunost	Brunost (queso marrón noruego)
+fd2366	queso fresco	Queso fresco mexicano
+fd2367	cotija	Cotija
+fd2368	Oaxaca cheese	Queso Oaxaca
+fd2369	panela cheese	Queso panela
+fd2370	Minas cheese	Queso de Minas
+fd2371	queijo coalho	Queso de cuajo brasileño
+fd2372	requeijão	Requesón cremoso brasileño
+fd2373	beyaz peynir	Queso blanco turco
+fd2374	kaşar	Kaşar
+fd2375	tulum cheese	Queso tulum
+fd2376	lor	Lor (requesón turco)
+fd2377	Akkawi	Akkawi
+fd2378	Nabulsi	Nabulsi
+fd2379	Domiati	Domiati
+fd2380	Rumi cheese	Queso rumi
+fd2381	tvorog	Tvorog
+fd2382	Adyghe cheese	Queso adigué
+fd2383	sulguni	Suluguni
+fd2384	bryndza	Bryndza
+fd2385	rushan	Láminas de queso de Yunnan (rushan)
+fd2386	rubing	Queso de cabra de Yunnan (rubing)
+fd2387	chhena	Chhena
+fd2388	set yoghurt	Yogur cuajado
+fd2389	vanilla yoghurt	Yogur de vainilla
+fd2390	honey yoghurt	Yogur con miel
+fd2391	yoghurt with granola	Yogur con granola
+fd2392	mishti doi	Mishti doi
+fd2393	ryazhenka	Ryazhenka
+fd2394	laban	Laban
+fd2395	chaas	Chaas (suero de mantequilla especiado)
+fd2396	Beijing milk curd	Cuajada de leche de Pekín
+fd2397	fried milk custard	Leche frita
+fd2398	glazed curd bar	Barrita de tvorog con chocolate
+fd2399	shrikhand	Shrikhand
+fd2400	rabri	Rabri
+fd2401	peda	Peda
+fd2402	pea milk	Bebida de guisante
+fd2403	hazelnut milk	Bebida de avellana
+fd2404	black soya milk	Bebida de soja negra
+fd2405	plant-based whipping cream	Nata vegetal para montar
+fd2406	vegan cheese	Queso vegano
+fd2407	soya yoghurt	Yogur de soja
+fd2408	coconut yoghurt	Yogur de coco
+fd2409	onsen egg	Huevo onsen
+fd2410	tiger-skin eggs	Huevos cocidos y fritos en soja
+fd2411	egg dumplings	Empanadillas de huevo
+fd2412	egg tofu	Tofu de huevo
+fd2413	gyeran-jjim	Gyeran-jjim
+fd2414	ramen egg	Huevo marinado para ramen
+fd2415	devilled eggs	Huevos rellenos picantes
+fd2416	egg salad	Ensalada de huevo
+fd2417	frittata	Frittata
+fd2418	menemen	Menemen
+fd2419	huevos rancheros	Huevos rancheros
+fd2420	egg bhurji	Bhurji de huevo
+fd2421	son-in-law eggs	Huevos fritos con salsa de tamarindo
+fd2422	telur balado	Telur balado
+fd2423	egg foo young	Tortilla china foo young
+fd2424	plant-based burger patty	Carne de hamburguesa vegetal
+fd2425	vegetarian sausage	Salchicha vegetariana
+fd2426	vegetarian ham	Jamón vegetariano
+fd2427	mock duck	Pato vegetariano
+fd2428	plant-based nuggets	Nuggets vegetales
+fd2429	vegetarian floss	Hebras secas vegetarianas
+fd2430	textured soya protein	Soja texturizada
+fd2431	fried gluten puffs	Bolas de gluten fritas
+fd2432	pulled jackfruit	Yaca desmechada
+fd2433	aburaage	Aburaage
+fd2434	smoked tofu	Tofu ahumado
+fd2435	oncom	Oncom
+fd2436	lemon rice	Arroz al limón
+fd2437	curd rice	Arroz con yogur
+fd2438	poha	Poha
+fd2439	mujaddara	Mujaddara
+fd2440	maqluba	Maqluba
+fd2441	kabsa	Kabsa
+fd2442	mandi	Mandi
+fd2443	mansaf	Mansaf
+fd2444	tahdig	Tahdig
+fd2445	sabzi polo	Sabzi polo (arroz persa con hierbas)
+fd2446	chickpea pilaf	Pilaf con garbanzos
+fd2447	thieboudienne	Thieboudienne
+fd2448	beshbarmak	Beshbarmak
+fd2449	macarona bechamel	Macarrones con bechamel egipcios
+fd2450	navy-style macaroni	Macarrones con carne a la marinera rusa
+fd2451	chebureki	Cheburek
+fd2452	belyashi	Belyashi
+fd2453	cherry varenyky	Varéniki de cereza
+fd2454	kibbeh	Kibbeh
+fd2455	spinach fatayer	Fatayer de espinacas
+fd2456	pastilla	Pastela marroquí
+fd2457	kachori	Kachori
+fd2458	bhatura	Bhatura
+fd2459	garlic naan	Naan de ajo
+fd2460	masala dosa	Masala dosa
+fd2461	besan chilla	Besan chilla (tortita de garbanzo)
+fd2462	kati roll	Kati roll
+fd2463	sfiha	Sfiha
+fd2464	dürüm	Dürüm
+fd2465	balık ekmek	Bocadillo de pescado turco
+fd2466	Ossetian pie	Empanada osetia
+fd2467	cheese blintzes	Blintzes de queso
+fd2468	banitsa	Banitsa
+fd2469	lángos	Lángos
+fd2470	zapiekanka	Zapiekanka
+fd2471	bublik	Bublik
+fd2472	injera	Injera
+fd2473	Ugandan rolex	Rolex ugandés (tortilla en chapati)
+fd2474	bunny chow	Bunny chow
+fd2475	haleem	Haleem
+fd2476	pumpkin millet porridge	Gachas de mijo y calabaza
+fd2477	ugali	Ugali
+fd2478	fufu	Fufu
+fd2479	pounded yam	Puré de ñame machacado
+fd2480	garri	Garri
+fd2481	attiéké	Attiéké
+fd2482	rasam	Rasam
+fd2483	thukpa	Thukpa
+fd2484	molokhia	Molokhia
+fd2485	tarhana soup	Sopa tarhana
+fd2486	ezogelin soup	Sopa ezogelin
+fd2487	ash reshteh	Ash reshteh
+fd2488	khash	Khash
+fd2489	kharcho	Jarchó
+fd2490	shurpa	Shurpa
+fd2491	solyanka	Solianka
+fd2492	ukha	Ujá
+fd2493	rassolnik	Rassolnik
+fd2494	okroshka	Okroshka
+fd2495	cold beetroot soup	Sopa fría de remolacha
+fd2496	sorrel soup	Sopa de acedera
+fd2497	sauerkraut soup	Sopa de chucrut
+fd2498	żurek	Żurek
+fd2499	meatball soup	Sopa de albóndigas
+fd2500	tarator	Tarator
+fd2501	milk noodle soup	Sopa de leche con fideos
+fd2502	egusi soup	Sopa de egusi
+fd2503	pepper soup	Sopa de pimienta africana
+fd2504	palm nut soup	Sopa de nuez de palma
+fd2505	ful medames	Ful medames
+fd2506	fatteh	Fatteh
+fd2507	couscous with lamb and vegetables	Cuscús con cordero y verduras
+fd2508	kefta tagine	Tajín de kefta
+fd2509	ghormeh sabzi	Ghormeh sabzi
+fd2510	fesenjan	Fesenjan
+fd2511	abgoosht	Abgoosht
+fd2512	kuru fasulye	Kuru fasulye
+fd2513	chakhokhbili	Chajojbili
+fd2514	lobio	Lobio
+fd2515	beef stroganoff	Ternera Stroganoff
+fd2516	pot-roasted beef with potatoes	Ternera en ollita con patatas
+fd2517	bigos	Bigos
+fd2518	chicken paprikash	Pollo al pimentón húngaro
+fd2519	stuffed cabbage rolls	Rollitos de repollo rellenos
+fd2520	doro wat	Doro wat
+fd2521	shiro wat	Shiro wat
+fd2522	misir wat	Misir wat
+fd2523	chicken yassa	Pollo yassa
+fd2524	efo riro	Efo riro
+fd2525	red red	Red red (guiso ghanés de carillas)
+fd2526	chakalaka	Chakalaka
+fd2527	rogan josh	Rogan josh
+fd2528	vindaloo	Vindaloo
+fd2529	dal makhani	Dal makhani
+fd2530	rajma	Rajma
+fd2531	sambar	Sambar
+fd2532	kadhi	Kadhi
+fd2533	keema	Keema
+fd2534	nihari	Nihari
+fd2535	egg curry	Curri de huevo
+fd2536	prawn curry	Curri de gambas
+fd2537	matar paneer	Matar paneer
+fd2538	paneer butter masala	Paneer a la mantequilla
+fd2539	chicken karahi	Pollo karahi
+fd2540	seekh kebab	Seekh kebab
+fd2541	chicken tikka	Pollo tikka
+fd2542	chilli chicken	Pollo al chile indochino
+fd2543	shish tawook	Shish tawook
+fd2544	joojeh kabab	Joojeh kabab
+fd2545	kabab koobideh	Kabab koobideh
+fd2546	Adana kebab	Adana kebab
+fd2547	İskender kebab	İskender kebab
+fd2548	köfte	Köfte
+fd2549	karnıyarık	Karnıyarık
+fd2550	moussaka	Musaka
+fd2551	musakhan	Musakhan
+fd2552	kotlety	Kotlety (filetes rusos)
+fd2553	ćevapi	Ćevapi
+fd2554	suya	Suya
+fd2555	piri-piri chicken	Pollo piri-piri
+fd2556	nyama choma	Nyama choma
+fd2557	boerewors	Boerewors
+fd2558	midye dolma	Mejillones rellenos de arroz
+fd2559	vobla	Vobla (pescado seco ruso)
+fd2560	smoked sprats in oil	Espadines ahumados en aceite
+fd2561	dressed herring salad	Ensalada rusa de arenque y remolacha
+fd2562	stuffed eggs	Huevos rellenos
+fd2563	baingan bharta	Baingan bharta
+fd2564	bhindi masala	Bhindi masala
+fd2565	jeera aloo	Patatas al comino (jeera aloo)
+fd2566	gobi manchurian	Gobi manchurian
+fd2567	fattoush	Fattoush
+fd2568	batata harra	Batata harra
+fd2569	green beans in olive oil	Judías verdes en aceite de oliva
+fd2570	imam bayıldı	Imam bayıldı
+fd2571	shepherd's salad	Ensalada turca de pastor
+fd2572	çiğ köfte	Çiğ köfte
+fd2573	zaalouk	Zaalouk
+fd2574	vinegret	Vinegret (ensalada rusa de remolacha)
+fd2575	mimosa salad	Ensalada mimosa
+fd2576	crab stick salad	Ensalada de palitos de cangrejo
+fd2577	Korean-style carrot salad	Ensalada de zanahoria a la coreana
+fd2578	Shopska salad	Ensalada shopska
+fd2579	eggplant caviar	Caviar de berenjena
+fd2580	squash caviar	Caviar de calabacín
+fd2581	sukuma wiki	Sukuma wiki
+fd2582	pakora	Pakora
+fd2583	aloo tikki	Aloo tikki
+fd2584	vada pav	Vada pav
+fd2585	pav bhaji	Pav bhaji
+fd2586	chole bhature	Chole bhature
+fd2587	medu vada	Medu vada
+fd2588	dahi vada	Dahi vada
+fd2589	papdi chaat	Papdi chaat
+fd2590	paneer tikka	Paneer tikka
+fd2591	kottu roti	Kottu roti
+fd2592	hawawshi	Hawawshi
+fd2593	kumpir	Kumpir
+fd2594	baursak	Baursak
+fd2595	syrniki	Syrniki
+fd2596	akara	Akara
+fd2597	moin moin	Moin moin
+fd2598	fried sweet plantain	Plátano macho maduro frito
+fd2599	puff-puff	Puff-puff
+fd2600	mandazi	Mandazi
+fd2601	sev	Sev
+fd2602	murukku	Murukku
+fd2603	chivda	Chivda
+fd2604	paan	Paan
+fd2605	sushki	Sushki
+fd2606	rye croutons	Picatostes de centeno
+fd2607	chin chin	Chin chin
+fd2608	maamoul	Maamoul
+fd2609	ghraybeh	Ghraybeh
+fd2610	basbousa	Basbousa
+fd2611	qatayef	Qatayef
+fd2612	chebakia	Chebakia
+fd2613	jalebi	Jalebi
+fd2614	lokma	Lokma
+fd2615	chak-chak	Chak-chak
+fd2616	angel wings	Alas de ángel (masa frita con azúcar)
+fd2617	bird's milk cake	Tarta leche de pájaro
+fd2618	kartoshka cake	Pastelito kartoshka
+fd2619	pryanik	Pryanik
+fd2620	vatrushka	Vatrushka
+fd2621	tvorog zapekanka	Zapekanka de tvorog
+fd2622	sharlotka	Sharlotka (bizcocho de manzana)
+fd2623	oreshki	Oreshki (nueces rellenas de dulce de leche)
+fd2624	kulich	Kulich
+fd2625	pączki	Pączki
+fd2626	poppy seed roll	Rollo de semillas de amapola
+fd2627	babka	Babka
+fd2628	chimney cake	Pastel chimenea
+fd2629	milk tart	Tarta de leche sudafricana
+fd2630	kulfi	Kulfi
+fd2631	ras malai	Ras malai
+fd2632	gajar ka halwa	Gajar ka halwa
+fd2633	sooji halwa	Sooji halwa
+fd2634	muhallebi	Muhallebi
+fd2635	sütlaç	Sütlaç
+fd2636	ashure	Ashure
+fd2637	dondurma	Dondurma
+fd2638	umm ali	Umm ali
+fd2639	paskha	Pasja
+fd2640	barfi	Barfi
+fd2641	kaju katli	Kaju katli
+fd2642	besan laddu	Besan laddu
+fd2643	soan papdi	Soan papdi
+fd2644	pişmaniye	Pişmaniye
+fd2646	zefir	Zefir
+fd2647	krówki	Krówki
+fd2648	sirene	Sirene
+fd2649	kashkaval	Kashkaval
+fd2650	chechil	Chechil
+fd2652	falooda	Falooda
+fd2653	turmeric milk	Leche dorada con cúrcuma
+fd2654	sahlab	Sahlab
+fd2655	noon chai	Té rosa de Cachemira
+fd2656	Turkish tea	Té turco
+fd2657	Arabic coffee	Café árabe
+fd2658	South Indian filter coffee	Café de filtro del sur de la India
+fd2661	lemon mint juice	Limonada con menta
+fd2662	West African ginger drink	Bebida de jengibre africana
+fd2663	sbiten	Sbiten (bebida caliente de miel y especias)
+fd2664	fireweed tea	Infusión de adelfilla
+fd2665	birch sap	Savia de abedul
+fd2666	tarragon soda	Refresco de estragón
+fd2667	boza	Boza
+fd2668	slivovitz	Slivovitz (aguardiente de ciruela)
+fd2669	şalgam	Şalgam (zumo de nabo fermentado)
+fd2670	pink pickled turnips	Nabos encurtidos rosas
+fd2671	pickled tomatoes	Tomates encurtidos
+fd2673	muhammara	Muhammara
+fd2674	zhug	Zhug
+fd2675	baobab fruit	Fruto del baobab
+fd2676	berbere	Berbere
+fd2677	chana dal	Chana dal (garbanzo partido)
+fd2678	pigeon peas	Gandules
+fd2679	egusi seeds	Semillas de egusi
+fd2681	teff	Teff
+fd2682	vermicelli noodles	Fideos finos de trigo
+fd2683	drumstick pods	Vainas de moringa
+fd2684	bottle gourd	Calabaza de peregrino
+fd2685	jute leaves	Hojas de yute
+fd2686	grass carp	Carpa herbívora
+fd2687	crucian carp	Carpín
+fd2688	bighead carp	Carpa cabezona
+fd2689	mandarin fish	Pez mandarín
+fd2690	Wuchang bream	Brema de Wuchang
+fd2691	snakehead fish	Pez cabeza de serpiente
+fd2692	ricefield eel	Anguila de arrozal
+fd2693	pomfret	Palometa plateada
+fd2694	grouper	Mero
+fd2695	turbot	Rodaballo
+fd2696	halibut	Fletán
+fd2697	plaice	Solla
+fd2698	tongue sole	Lengua (pez plano)
+fd2699	Spanish mackerel	Carita (caballa española)
+fd2700	horse mackerel	Jurel
+fd2701	yellowtail	Pez limón
+fd2702	skipjack tuna	Listado
+fd2703	red snapper	Pargo rojo
+fd2704	grey mullet	Mújol
+fd2705	swordfish	Pez espada
+fd2706	monkfish	Rape
+fd2707	haddock	Eglefino
+fd2708	Alaska pollock	Abadejo de Alaska
+fd2709	hake	Merluza
+fd2710	black cod	Bacalao negro
+fd2711	capelin (shishamo)	Capelán (shishamo)
+fd2712	milkfish	Chano
+fd2713	pangasius	Panga
+fd2714	barramundi	Barramundi
+fd2715	rohu	Rohu
+fd2716	hilsa	Hilsa
+fd2717	sturgeon	Esturión
+fd2718	zander	Lucioperca
+fd2719	freshwater perch	Perca de río
+fd2720	smelt	Eperlano
+fd2721	icefish	Pez de hielo chino
+fd2722	gilt-head bream	Dorada
+fd2723	bluefish	Anjova
+fd2724	Atlantic bonito	Bonito
+fd2725	stingray	Raya pastinaca
+fd2726	smoked eel	Anguila ahumada
+fd2727	smoked mackerel	Caballa ahumada
+fd2728	smoked trout	Trucha ahumada
+fd2729	smoked sprats	Espadines ahumados
+fd2730	gravlax	Gravlax
+fd2731	sardines in tomato sauce	Sardinas en tomate
+fd2732	tinned mackerel	Caballa en lata
+fd2733	tinned salmon	Salmón en lata
+fd2735	tinned cod liver	Hígado de bacalao en lata
+fd2737	salted cod roe (tarako)	Tarako (huevas de abadejo en salazón)
+fd2738	bottarga	Bottarga
+fd2739	matjes herring	Matjes (arenque tierno holandés)
+fd2740	salted herring	Arenque en salazón
+fd2742	stockfish	Bacalao seco sin sal
+fd2743	dried pollock (hwangtae)	Abadejo seco coreano (hwangtae)
+fd2744	dried anchovies	Anchoas secas
+fd2745	conger eel	Congrio
+fd2746	mud carp	Carpa de fango
+fd2747	sprat	Espadín
+fd2748	anchovies in vinegar (boquerones)	Boquerones en vinagre
+fd2749	pla ra	Pla ra (pescado fermentado tailandés)
+fd2750	anchovy paste	Pasta de anchoas
+fd2751	chikuwa	Chikuwa
+fd2752	kamaboko	Kamaboko
+fd2753	fish sausage	Salchicha de pescado
+fd2754	Fuzhou stuffed fish balls	Bolas de pescado rellenas de Fuzhou
+fd2755	crispy fried fish skin	Piel de pescado frita
+fd2756	fish crackers (kerupuk ikan)	Pan de pescado indonesio (kerupuk)
+fd2757	tiger prawn	Langostino tigre
+fd2758	sweet shrimp (amaebi)	Gamba dulce (amaebi)
+fd2759	northern prawn	Camarón boreal
+fd2760	small river shrimp	Camarones de río
+fd2761	giant river prawn	Langostino gigante de río
+fd2762	brown shrimp	Quisquilla gris
+fd2763	langoustine	Cigala
+fd2764	swimming crab	Cangrejo nadador
+fd2765	mud crab	Cangrejo de manglar
+fd2766	brown crab	Buey de mar
+fd2767	snow crab	Cangrejo de las nieves
+fd2768	soft-shell crab	Cangrejo de caparazón blando
+fd2769	blood cockles	Berberechos de sangre
+fd2770	freshwater clams	Almejas de agua dulce
+fd2771	pen shell scallop	Callo de hacha
+fd2772	surf clam	Almeja blanca del Atlántico
+fd2773	whelk	Bocina
+fd2774	babylon snail	Caracola babilonia
+fd2775	baby octopus	Pulpitos
+fd2776	baby squid	Chipirones
+fd2777	tiny dried shrimp	Camarones secos diminutos
+fd2778	dried cuttlefish	Sepia seca
+fd2779	salted fermented shrimp (saeujeot)	Camarones fermentados coreanos (saeujeot)
+fd2780	prawn balls	Bolas de gamba
+fd2781	cuttlefish balls	Bolas de sepia
+fd2783	sweet and sour fish	Pescado agridulce
+fd2784	West Lake fish in vinegar sauce	Pescado al vinagre del Lago del Oeste
+fd2785	fish fillets in tomato broth	Filetes de pescado en caldo de tomate
+fd2787	steamed hairy crab	Cangrejo peludo al vapor
+fd2788	drunken crab	Cangrejo borracho
+fd2789	stir-fried squid	Calamares salteados
+fd2790	steamed egg with clams	Flan salado de huevo con almejas
+fd2791	yusheng raw fish salad	Yusheng (ensalada de pescado crudo)
+fd2792	salt-grilled fish (shioyaki)	Pescado a la sal a la parrilla (shioyaki)
+fd2793	teriyaki yellowtail	Pez limón teriyaki
+fd2794	fish simmered in sweet soy (nitsuke)	Pescado guisado a la japonesa (nitsuke)
+fd2795	breaded fried horse mackerel (aji fry)	Jurel empanado frito
+fd2797	spicy stir-fried octopus (nakji bokkeum)	Pulpo salteado picante coreano
+fd2798	spicy braised ribbonfish (galchi jorim)	Pez sable guisado picante coreano
+fd2799	grilled mackerel	Caballa a la parrilla
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	Anchoas secas salteadas
+fd2801	stir-fried fish cake (eomuk bokkeum)	Pastel de pescado salteado
+fd2803	pulpo a la gallega	Pulpo a la gallega
+fd2804	fried small fish (pescaíto frito)	Pescaíto frito
+fd2805	fish escabeche	Pescado en escabeche
+fd2806	aguachile	Aguachile
+fd2807	Mexican shrimp cocktail	Cóctel de camarones mexicano
+fd2808	grilled sardines	Sardinas asadas
+fd2809	moules marinières	Mejillones a la marinera
+fd2810	moules-frites	Mejillones con patatas fritas
+fd2811	sole meunière	Lenguado a la meunière
+fd2812	brandade	Brandada de bacalao
+fd2813	fritto misto di mare	Fritura de marisco italiana
+fd2814	masala fish fry	Pescado frito al masala
+fd2815	fish tikka	Pescado tikka
+fd2816	masgouf	Masgouf
+fd2817	ikan bakar	Ikan bakar
+fd2818	pepes ikan	Pepes ikan
+fd2819	pecel lele	Pecel lele
+fd2820	sambal prawns	Gambas con sambal
+fd2821	Thai steamed fish with lime	Pescado al vapor con lima tailandés
+fd2823	yum talay	Yum talay (ensalada tailandesa de marisco)
+fd2824	bacalhau à Brás	Bacalao dorado (à Brás)
+fd2825	bacalhau com natas	Bacalao con nata gratinado
+fd2827	fish in aspic (zalivnaya ryba)	Pescado en gelatina
+fd2828	fish cutlets (kotlety)	Filetes rusos de pescado
+fd2829	herring in cream sauce	Arenque en salsa de nata
+fd2831	fried mussels (midye tava)	Mejillones fritos
+fd2832	fried anchovies (hamsi tava)	Boquerones fritos
+fd2833	grilled octopus	Pulpo a la parrilla
+fd2834	salt-baked fish	Pescado a la sal
+fd2835	shrimp casserole (karides güveç)	Cazuela turca de gambas
+fd2836	fish pie	Pastel de pescado inglés con puré
+fd2837	potato fishcakes	Tortitas de pescado y patata
+fd2838	prawn cocktail	Cóctel de gambas
+fd2839	crab cakes	Pastelitos de cangrejo
+fd2840	tuna salad	Ensalada de atún
+fd2841	seafood boil	Mariscada cocida con especias
+fd2842	spicy fish stew (maeuntang)	Maeuntang (guiso picante de pescado)
+fd2843	dried pollock soup (bugeoguk)	Sopa de abadejo seco
+fd2844	fish cake soup (eomuk tang)	Sopa de pastel de pescado
+fd2845	miso soup with clams	Sopa de miso con almejas
+fd2846	moqueca	Moqueca
+fd2847	caldeirada	Caldeirada
+fd2848	fish tagine with chermoula	Tajín de pescado con chermula
+fd2849	seafood hotpot	Hot pot de marisco
+fd2850	Bengali mustard fish curry	Curri bengalí de pescado con mostaza
+fd2851	asam pedas fish	Asam pedas (pescado ácido y picante)
+fd2852	maki rolls	Maki
+fd2853	chirashi sushi	Chirashi
+fd2854	California roll	California roll
+fd2855	tempura rice bowl (tendon)	Tendon (arroz con tempura)
+fd2856	tuna mayonnaise rice ball	Onigiri de atún con mayonesa
+fd2857	raw fish bibimbap (hoedeopbap)	Bibimbap de pescado crudo
+fd2858	poke bowl	Poke
+fd2859	prawn fried rice	Arroz frito con gambas
+fd2860	fried rice with salted fish and chicken	Arroz frito con pescado salado y pollo
+fd2861	black rice with squid ink (arroz negro)	Arroz negro
+fd2862	seafood risotto	Risotto de marisco
+fd2863	arroz de marisco	Arroz caldoso de marisco portugués
+fd2864	sayadieh	Sayadieh (arroz árabe con pescado)
+fd2865	prawn biryani	Biryani de gambas
+fd2866	jambalaya	Jambalaya
+fd2867	prawn wonton noodles	Sopa de fideos con wonton de gamba
+fd2868	fish ball noodles	Sopa de fideos con bolas de pescado
+fd2869	clam glass noodles	Fideos de cristal con almejas
+fd2871	clam knife-cut noodles (bajirak kalguksu)	Kalguksu con almejas
+fd2872	spaghetti with clams (vongole)	Espaguetis con almejas
+fd2873	seafood spaghetti	Espaguetis con marisco
+fd2874	tuna pasta bake	Pasta gratinada con atún
+fd2875	fideuà	Fideuá
+fd2876	Spanish mackerel dumplings	Empanadillas chinas de carita
+fd2877	crab roe soup dumplings	Xiaolongbao con huevas de cangrejo
+fd2878	tuna sandwich	Sándwich de atún
+fd2879	bagel with smoked salmon	Bagel con salmón ahumado
+fd2880	lobster roll	Lobster roll (bocadillo de bogavante)
+fd2881	herring sandwich (Fischbrötchen)	Bocadillo de arenque
+fd2882	fish tacos	Tacos de pescado
+fd2883	tuna empanada	Empanada de atún
+fd2884	rasstegai	Rasstegai
+fd2885	blini with caviar	Blinis con caviar
+fd2886	prawn toast	Tostada de gambas
+fd2888	griddled squid skewers	Brochetas de calamar a la plancha
+fd2889	acarajé	Acarajé
+fd2890	fish burger	Hamburguesa de pescado
+fd2891	garlic scapes	Tallos de ajo
+fd2892	blanched garlic shoots	Brotes de ajo blanqueados
+fd2893	Chinese chive flowers	Flores de cebollino chino
+fd2894	rakkyo bulbs	Bulbos de rakkyo
+fd2895	wild Chinese garlic	Ajo silvestre chino
+fd2896	Mongolian chives	Cebollino mongol
+fd2897	single-clove garlic	Ajo de un solo diente
+fd2898	black garlic	Ajo negro
+fd2899	sweet onion	Cebolla dulce
+fd2900	ramps	Ajo silvestre americano (ramps)
+fd2901	calçots	Calçots
+fd2902	Shanghai bok choy	Bok choy de Shanghái
+fd2903	baby pak choi greens	Brotes tiernos de bok choy
+fd2904	tatsoi	Tatsoi
+fd2905	purple choy sum	Choy sum morado
+fd2906	broccoli rabe	Grelos italianos
+fd2907	baby mustard buds	Brotes de mostaza china
+fd2908	fresh mustard stem	Tallo de mostaza fresco
+fd2909	root mustard	Raíz de mostaza china
+fd2910	heading mustard	Mostaza china de cogollo
+fd2911	pointed cabbage	Repollo picudo
+fd2912	savoy cabbage	Col de Milán
+fd2913	spring greens	Berza tierna
+fd2914	collard greens	Berza
+fd2915	cavolo nero	Col negra toscana
+fd2916	purple sprouting broccoli	Brócoli morado
+fd2917	loose-curd cauliflower	Coliflor de tallo largo
+fd2918	mizuna	Mizuna
+fd2919	komatsuna	Komatsuna
+fd2920	radish greens	Hojas de rábano
+fd2921	green radish	Rábano verde chino
+fd2922	watermelon radish	Rábano sandía
+fd2923	chonggak radish	Rábano coreano chonggak
+fd2924	swede	Colinabo
+fd2925	radish sprouts	Germinados de rábano
+fd2926	broccoli sprouts	Germinados de brócoli
+fd2927	wild rocket	Rúcula silvestre
+fd2928	frozen broccoli	Brócoli congelado
+fd2929	eddoes	Taro pequeño
+fd2930	betel-nut taro	Taro de Lipu
+fd2931	ube	Ube (ñame morado)
+fd2932	honey sweet potato	Boniato meloso
+fd2933	white-fleshed sweet potato	Boniato blanco
+fd2934	waxy potato	Patata de carne firme
+fd2935	purple potato	Patata morada
+fd2936	chuño	Chuño
+fd2937	instant mashed potato	Puré de patata instantáneo
+fd2938	frozen chips	Patatas fritas congeladas
+fd2939	baby carrots	Zanahorias baby
+fd2940	purple carrot	Zanahoria morada
+fd2941	arrowroot	Arrurruz
+fd2942	kudzu root	Raíz de kudzu
+fd2943	yacon	Yacón
+fd2944	arracacha	Arracacha
+fd2945	oca	Oca
+fd2946	salsify	Salsifí
+fd2947	parsley root	Raíz de perejil
+fd2948	lotus rootlets	Brotes de loto
+fd2949	Chinese artichoke	Crosnes
+fd2950	bellflower root	Raíz de campanilla china (doraji)
+fd2951	yam bulbils	Bulbillos de ñame
+fd2952	dried Chinese yam slices	Ñame chino seco en láminas
+fd2953	dried shredded daikon	Daikon seco en tiras
+fd2954	winter bamboo shoots	Brotes de bambú de invierno
+fd2955	spring bamboo shoots	Brotes de bambú de primavera
+fd2956	dried bamboo shoots	Brotes de bambú secos
+fd2957	tinned bamboo shoots	Brotes de bambú en lata
+fd2958	menma	Menma (bambú para ramen)
+fd2959	beefsteak tomato	Tomate de ensalada
+fd2960	plum tomato	Tomate de pera
+fd2961	heirloom tomato	Tomate de variedad antigua
+fd2962	tinned tomatoes	Tomates en lata
+fd2963	tomatillo	Tomatillo
+fd2964	yellow bell pepper	Pimiento amarillo
+fd2965	roasted peppers in a jar	Pimientos asados en conserva
+fd2966	piquillo peppers	Pimientos del piquillo
+fd2967	long Chinese aubergine	Berenjena china larga
+fd2968	round aubergine	Berenjena redonda
+fd2969	Thai eggplant	Berenjena tailandesa
+fd2970	pea eggplant	Berenjena guisante
+fd2971	jiló	Jiló
+fd2972	dried aubergine shells	Berenjena seca para rellenar
+fd2973	ridge gourd	Lufa angulosa
+fd2974	snake gourd	Calabaza serpiente
+fd2975	ivy gourd	Calabaza hiedra
+fd2976	pointed gourd	Parwal (calabaza puntiaguda)
+fd2977	tinda	Tinda (calabaza redonda india)
+fd2978	white bitter melon	Melón amargo blanco
+fd2979	kanpyo	Kanpyo (tiras de calabaza secas)
+fd2980	pattypan squash	Calabaza patisón
+fd2981	spaghetti squash	Calabaza espagueti
+fd2982	red kuri squash	Calabaza potimarrón
+fd2983	tinned pumpkin purée	Puré de calabaza en lata
+fd2984	English cucumber	Pepino holandés
+fd2985	northern Chinese field cucumber	Pepino de campo chino
+fd2986	old cucumber	Pepino maduro
+fd2987	snake melon	Alficoz
+fd2988	maxixe	Maxixe (pepinillo de las Antillas)
+fd2989	waxy corn	Maíz ceroso
+fd2990	vacuum-packed corn cob	Mazorca de maíz envasada al vacío
+fd2991	frozen sweetcorn	Maíz dulce congelado
+fd2992	tinned hominy	Maíz pozolero en lata
+fd2993	choclo	Choclo
+fd2994	frozen peas	Guisantes congelados
+fd2995	sugar snap peas	Guisantes dulces en vaina
+fd2996	haricots verts	Judías verdes finas
+fd2997	wax beans	Judías amarillas
+fd2998	romano beans	Judías verdes planas
+fd2999	northeast Chinese fat beans	Judías gruesas del noreste de China
+fd3000	runner beans	Judía escarlata
+fd3001	tinned green beans	Judías verdes en conserva
+fd3002	dried long beans	Judías largas secas
+fd3003	hyacinth beans	Judías de Egipto
+fd3004	winged beans	Judías aladas
+fd3005	romaine lettuce	Lechuga romana
+fd3006	butterhead lettuce	Lechuga mantecosa
+fd3007	little gem lettuce	Cogollos de lechuga
+fd3008	lamb's lettuce	Canónigos
+fd3009	radicchio	Radicchio
+fd3010	Belgian endive	Endibia
+fd3011	escarole	Escarola de hoja ancha
+fd3012	celtuce leaves	Hojas de lechuga de tallo
+fd3013	dried celtuce stems	Lechuga de tallo seca
+fd3014	ice plant	Planta de hielo
+fd3015	baby spinach	Espinacas baby
+fd3016	frozen spinach	Espinacas congeladas
+fd3017	beet greens	Hojas de remolacha
+fd3018	red amaranth	Amaranto rojo
+fd3019	Okinawan spinach	Espinaca de Okinawa
+fd3020	katuk	Katuk
+fd3021	cassava leaves	Hojas de yuca
+fd3022	papaya leaves	Hojas de papaya
+fd3023	taro leaves	Hojas de taro
+fd3024	pumpkin vine tips	Brotes de calabaza
+fd3025	moringa leaves	Hojas de moringa
+fd3026	fresh fenugreek leaves	Hojas frescas de fenogreco
+fd3027	gongura	Gongura (hojas de hibisco ácido)
+fd3028	water snowflake stems	Tallos de nenúfar de agua
+fd3029	water shield	Brasenia
+fd3030	cardoon	Cardo
+fd3031	Chinese celery	Apio chino
+fd3032	water dropwort	Perejil japonés (minari)
+fd3033	seleng wormwood stems	Tallos de artemisa de río
+fd3034	Nanking chrysanthemum leaves	Hojas de crisantemo de Nankín
+fd3035	bur clover greens	Hojas de trébol de carretilla
+fd3036	jambu	Jambú
+fd3037	white asparagus	Espárragos blancos
+fd3038	samphire	Salicornia
+fd3039	agretti	Agretti (barrilla)
+fd3040	cattail shoots	Brotes de espadaña
+fd3041	fennel bulb	Bulbo de hinojo
+fd3042	artichoke hearts in oil	Corazones de alcachofa en aceite
+fd3043	caperberries	Alcaparrones
+fd3044	black bean sprouts	Brotes de soja negra
+fd3045	alfalfa sprouts	Germinados de alfalfa
+fd3046	peanut sprouts	Brotes de cacahuete
+fd3047	microgreens	Microbrotes
+fd3048	Kalamata olives	Aceitunas Kalamata
+fd3049	stuffed olives	Aceitunas rellenas
+fd3050	dried vegetable flakes	Verduras deshidratadas
+fd3051	portobello mushroom	Portobello
+fd3052	chestnut mushroom	Champiñón marrón
+fd3053	phoenix oyster mushroom	Seta de ostra pequeña
+fd3054	golden oyster mushroom	Seta de ostra dorada
+fd3055	white beech mushroom	Shimeji blanco
+fd3056	seafood mushroom	Shimeji de tallo largo
+fd3057	almond mushroom	Champiñón almendra
+fd3058	honey mushroom	Seta de miel
+fd3059	saffron milk cap	Níscalo
+fd3060	bluing bolete	Boleto que azulea
+fd3061	ganba fungus	Hongo ganba
+fd3062	desert truffle	Trufa del desierto
+fd3063	cordyceps flowers	Flores de cordyceps
+fd3064	golden ear fungus	Hongo de oro
+fd3065	nostoc	Nostoc
+fd3066	fat choy	Fat choy (alga cabello)
+fd3067	tinned mushrooms	Champiñones en lata
+fd3068	crispy shiitake chips	Chips de shiitake
+fd3069	lima beans	Garrofones
+fd3070	cannellini beans	Alubias cannellini
+fd3071	navy beans	Alubias blancas pequeñas
+fd3072	pinto beans	Alubias pintas
+fd3073	carioca beans	Alubias carioca
+fd3074	borlotti beans	Alubias borlotti
+fd3075	gigantes beans	Alubias gigantes griegas
+fd3076	black-eyed peas	Alubias carillas
+fd3077	green lentils	Lentejas verdes
+fd3078	Puy lentils	Lentejas de Puy
+fd3079	dried peas	Guisantes secos
+fd3080	split peas	Guisantes partidos
+fd3081	dried fava beans	Habas secas
+fd3082	mushy peas	Puré de guisantes inglés
+fd3083	refried beans	Frijoles refritos
+fd3084	baked beans in tomato sauce	Alubias en salsa de tomate
+fd3085	tinned chickpeas	Garbanzos en conserva
+fd3086	tinned kidney beans	Alubias rojas en conserva
+fd3087	tinned mixed beans	Mezcla de legumbres en conserva
+fd3088	dried mixed beans	Mezcla de legumbres secas
+fd3090	Indian aster greens	Brotes de áster indio
+fd3091	lamb's quarters	Cenizo
+fd3092	sow thistle	Cerraja
+fd3093	cudweed	Gnafalio
+fd3094	elm seeds	Semillas de olmo
+fd3096	mallow leaves	Hojas de malva
+fd3097	aralia shoots	Brotes de aralia
+fd3098	fuki stalks	Tallos de fuki
+fd3099	ostrich fern fiddleheads	Brotes de helecho avestruz
+fd3100	vegetable fern	Helecho comestible
+fd3101	cha-om	Cha-om (brotes de acacia)
+fd3102	gotu kola	Centella asiática
+fd3103	flat-leaf parsley	Perejil liso
+fd3104	curly parsley	Perejil rizado
+fd3105	dried oregano	Orégano seco
+fd3106	dried mint	Menta seca
+fd3107	huacatay	Huacatay
+fd3108	holy basil	Albahaca sagrada
+fd3109	lemon basil	Albahaca limón
+fd3110	rice paddy herb	Hierba de arrozal
+fd3111	mitsuba	Mitsuba
+fd3112	red shiso	Shiso rojo
+fd3113	wild betel leaf	Hoja de lolot
+fd3114	betel leaf	Hoja de betel
+fd3115	coriander root	Raíz de cilantro
+fd3116	salam leaves	Hoja de salam
+fd3117	epazote	Epazote
+fd3118	hoja santa	Hoja santa
+fd3119	long green pepper	Pimiento verde alargado
+fd3120	twisted green chilli	Chile verde retorcido
+fd3121	Hangzhou pepper	Pimiento de Hangzhou
+fd3122	thin long chilli	Chile largo y fino
+fd3123	shishito peppers	Pimientos shishito
+fd3124	erjingtiao chilli	Chile erjingtiao
+fd3125	jalapeño	Jalapeño
+fd3126	poblano	Chile poblano
+fd3127	Scotch bonnet	Chile Scotch bonnet
+fd3128	ají amarillo	Ají amarillo
+fd3129	pepperoncini	Pepperoncini en vinagre
+fd3130	young ginger	Jengibre tierno
+fd3131	myoga	Myoga
+fd3132	fingerroot	Krachai
+fd3133	fresh turmeric	Cúrcuma fresca
+fd3134	suan cai	Suan cai (col china fermentada)
+fd3135	pickled mustard greens	Hojas de mostaza encurtidas
+fd3136	preserved root mustard	Raíz de mostaza en salazón
+fd3137	Tianjin preserved cabbage	Col en conserva de Tianjin
+fd3138	Yibin yacai	Yacai de Yibin
+fd3139	preserved olive vegetable	Conserva china de aceituna y mostaza
+fd3140	soy-pickled cucumber	Pepino encurtido en soja
+fd3141	assorted soy pickles	Encurtidos variados en soja
+fd3142	Sichuan pickled ginger	Jengibre encurtido de Sichuan
+fd3143	pickled rakkyo	Rakkyo encurtido
+fd3144	beni shoga	Jengibre rojo encurtido (beni shoga)
+fd3145	fukujinzuke	Fukujinzuke
+fd3146	nukazuke	Encurtidos en salvado de arroz (nukazuke)
+fd3147	asazuke	Encurtidos rápidos japoneses (asazuke)
+fd3148	narazuke	Encurtidos en poso de sake (narazuke)
+fd3149	cucumber kimchi	Kimchi de pepino
+fd3150	green onion kimchi	Kimchi de cebolleta
+fd3151	white kimchi	Kimchi blanco
+fd3152	dongchimi	Dongchimi (kimchi de rábano en agua)
+fd3153	pickled perilla leaves	Hojas de perilla encurtidas
+fd3154	giardiniera	Giardiniera
+fd3155	bread and butter pickles	Rodajas de pepinillo agridulce
+fd3156	lightly salted cucumbers	Pepinos poco salados
+fd3157	pickled beetroot	Remolacha encurtida
+fd3158	pickled red cabbage	Lombarda encurtida
+fd3159	pickled turnips	Nabos encurtidos
+fd3160	pickled aubergine	Berenjenas encurtidas
+fd3161	makdous	Makdous (berenjenas rellenas en aceite)
+fd3162	brined vine leaves	Hojas de parra en salmuera
+fd3163	curtido	Curtido
+fd3164	acar	Acar (encurtido indonesio)
+fd3165	kelp knots	Nudos de alga kelp
+fd3166	wakame stems	Tallos de alga wakame
+fd3167	mekabu	Mekabu (brotes de wakame)
+fd3168	mozuku	Mozuku
+fd3169	aonori	Aonori
+fd3170	dried green laver	Alga verde seca
+fd3171	arame	Arame
+fd3172	tengusa	Tengusa
+fd3173	eucheuma	Eucheuma
+fd3174	dulse	Dulse
+fd3175	shio kombu	Kombu salado (shio kombu)
+fd3176	nori tsukudani	Nori cocida en soja (tsukudani)
+fd3177	laverbread	Puré de algas galés (laverbread)
+fd3178	risotto alla milanese	Risotto a la milanesa
+fd3179	mushroom risotto	Risotto de setas
+fd3180	Mexican red rice	Arroz rojo mexicano
+fd3181	arroz con pollo	Arroz con pollo
+fd3182	gallo pinto	Gallo pinto
+fd3183	cacio e pepe	Cacio e pepe
+fd3184	penne all'arrabbiata	Penne all'arrabbiata
+fd3185	amatriciana	Pasta a la amatriciana
+fd3186	fettuccine Alfredo	Fettuccine Alfredo
+fd3187	spaghetti and meatballs	Espaguetis con albóndigas
+fd3188	pasta alla Norma	Pasta alla Norma
+fd3189	Käsespätzle	Spätzle con queso
+fd3190	tinned spaghetti	Espaguetis en lata
+fd3191	spaghetti alla puttanesca	Espaguetis a la puttanesca
+fd3192	spinach and ricotta ravioli	Raviolis de espinacas y ricotta
+fd3193	coxinha	Coxinha
+fd3194	pastel	Pastel brasileño
+fd3195	BLT sandwich	Sándwich BLT
+fd3196	egg mayonnaise sandwich	Sándwich de huevo con mayonesa
+fd3197	chicken sandwich	Sándwich de pollo
+fd3198	turkey sandwich	Sándwich de pavo
+fd3199	peanut butter and jelly sandwich	Sándwich de crema de cacahuete y mermelada
+fd3200	Reuben sandwich	Sándwich Reuben
+fd3201	Philly cheesesteak	Philly cheesesteak
+fd3202	submarine sandwich	Sándwich submarino
+fd3203	panini	Panini
+fd3204	Cuban sandwich	Sándwich cubano
+fd3205	croque-monsieur	Croque-monsieur
+fd3206	bacon sandwich	Sándwich de beicon
+fd3207	breakfast muffin sandwich	Muffin de desayuno
+fd3208	chicken wrap	Wrap de pollo
+fd3209	cheese on toast	Tostada con queso fundido
+fd3210	beans on toast	Tostada con alubias en tomate
+fd3211	bruschetta	Bruschetta
+fd3212	pan con tomate	Pan con tomate
+fd3213	smørrebrød	Smørrebrød
+fd3214	bifana	Bifana
+fd3215	choripán	Choripán
+fd3216	torta	Torta mexicana
+fd3217	fajitas	Fajitas
+fd3218	enchiladas	Enchiladas
+fd3219	Brazilian tapioca crepe	Tapioca brasileña
+fd3220	Cornish pasty	Empanada de Cornualles
+fd3221	steak and kidney pie	Pastel de ternera y riñones
+fd3222	chicken pot pie	Pastel de pollo
+fd3223	sausage roll	Hojaldre de salchicha
+fd3224	Yorkshire pudding	Pudin de Yorkshire
+fd3225	buttermilk biscuits	Biscuits americanos
+fd3226	tuna melt	Sándwich caliente de atún y queso
+fd3227	pastrami on rye	Sándwich de pastrami
+fd3228	French dip sandwich	French dip (bocadillo de rosbif)
+fd3229	sloppy joe	Sloppy joe
+fd3230	po' boy	Po' boy (bocadillo de gambas fritas)
+fd3231	croque-madame	Croque-madame
+fd3232	chip butty	Sándwich de patatas fritas
+fd3233	Welsh rarebit	Tostada galesa con queso
+fd3234	taquitos	Taquitos fritos
+fd3235	breakfast burrito	Burrito de desayuno
+fd3236	cachapa	Cachapa
+fd3237	vol-au-vent	Volován
+fd3238	oatcakes	Galletas de avena escocesas
+fd3239	leek and potato soup	Sopa de puerro y patata
+fd3240	creamy salmon soup	Sopa cremosa de salmón
+fd3241	broccoli cheese soup	Sopa de brócoli y queso
+fd3242	carrot soup	Crema de zanahoria
+fd3243	caldo verde	Caldo verde
+fd3244	salmorejo	Salmorejo
+fd3245	tortilla soup	Sopa de tortilla
+fd3246	pozole	Pozole
+fd3247	black bean soup	Sopa de alubias negras
+fd3248	Scotch broth	Caldo escocés de cordero y cebada
+fd3249	cream of asparagus soup	Crema de espárragos
+fd3250	cauliflower soup	Crema de coliflor
+fd3251	pasta e fagioli	Pasta e fagioli
+fd3252	tortellini in brodo	Tortellini en caldo
+fd3253	ajiaco	Ajiaco
+fd3254	beef and ale stew	Estofado de ternera a la cerveza
+fd3255	pot roast	Asado de ternera a la cazuela
+fd3256	gumbo	Gumbo
+fd3257	blanquette de veau	Blanqueta de ternera
+fd3258	pot-au-feu	Pot-au-feu
+fd3259	osso buco	Ossobuco
+fd3260	chicken cacciatore	Pollo a la cazadora
+fd3261	sauerbraten	Sauerbraten
+fd3262	beef rouladen	Rouladen de ternera
+fd3263	fårikål	Fårikål
+fd3264	cocido madrileño	Cocido madrileño
+fd3265	fabada	Fabada asturiana
+fd3266	birria	Birria
+fd3267	ají de gallina	Ají de gallina
+fd3268	Lancashire hotpot	Guiso de cordero de Lancashire
+fd3269	sausage casserole	Guiso de salchichas
+fd3270	chicken and dumplings	Guiso de pollo con bolas de masa
+fd3271	choucroute garnie	Chucrut alsaciano con carnes
+fd3272	Tafelspitz	Tafelspitz
+fd3273	locro	Locro
+fd3274	full English breakfast	Desayuno inglés completo
+fd3275	shepherd's pie	Pastel de pastor (cordero y puré)
+fd3276	cottage pie	Pastel de ternera y puré
+fd3277	bangers and mash	Salchichas con puré de patata
+fd3278	toad in the hole	Toad in the hole (salchichas en masa horneada)
+fd3279	beef Wellington	Solomillo Wellington
+fd3280	bacon and cabbage	Beicon con repollo irlandés
+fd3281	steak frites	Filete con patatas fritas
+fd3282	cotoletta alla milanese	Chuleta a la milanesa
+fd3283	chicken parmigiana	Pollo a la parmesana
+fd3284	Frikadellen	Frikadellen
+fd3285	Zürcher Geschnetzeltes	Ternera a la crema de Zúrich
+fd3286	Swedish meatballs	Albóndigas suecas
+fd3287	flæskesteg	Cerdo asado danés con corteza
+fd3288	buffalo wings	Alitas Buffalo
+fd3289	stuffing	Relleno de pan para aves
+fd3290	carnitas	Carnitas
+fd3291	al pastor	Carne al pastor
+fd3292	carne asada	Carne asada mexicana
+fd3293	asado	Asado argentino
+fd3294	lomo saltado	Lomo saltado
+fd3295	pollo a la brasa	Pollo a la brasa peruano
+fd3296	corned beef hash	Salteado de corned beef con patata
+fd3297	coronation chicken	Pollo de la coronación
+fd3298	saltimbocca	Saltimbocca
+fd3299	Jägerschnitzel	Jägerschnitzel
+fd3300	chicken-fried steak	Filete empanado con salsa blanca
+fd3301	biscuits and gravy	Biscuits con salsa de salchicha
+fd3302	chicken and waffles	Pollo frito con gofres
+fd3303	pigs in blankets	Salchichitas envueltas en beicon
+fd3304	ropa vieja	Ropa vieja
+fd3305	cordon bleu	Cordon bleu
+fd3306	rollmops	Rollmops
+fd3307	bacon and eggs	Huevos con beicon
+fd3308	ham and cheese omelette	Tortilla de jamón y queso
+fd3309	chilaquiles	Chilaquiles
+fd3310	Cobb salad	Ensalada Cobb
+fd3311	Waldorf salad	Ensalada Waldorf
+fd3312	chicken salad	Ensalada de pollo
+fd3313	grated carrot salad	Ensalada de zanahoria rallada
+fd3314	German cucumber salad	Ensalada alemana de pepino
+fd3315	colcannon	Colcannon
+fd3316	braised red cabbage	Lombarda estofada
+fd3317	creamed spinach	Espinacas a la crema
+fd3318	crispy fried onions	Cebolla frita crujiente
+fd3319	gratin dauphinois	Gratén dauphinois
+fd3320	rösti	Rösti
+fd3321	Bratkartoffeln	Patatas salteadas alemanas
+fd3322	patatas bravas	Patatas bravas
+fd3323	aubergine parmigiana	Berenjenas a la parmesana
+fd3324	caponata	Caponata
+fd3325	tostones	Tostones
+fd3326	farofa	Farofa
+fd3327	papa a la huancaína	Papa a la huancaína
+fd3328	three-bean salad	Ensalada de tres legumbres
+fd3329	celeriac remoulade	Ensalada de apionabo rémoulade
+fd3330	panzanella	Panzanella
+fd3331	bubble and squeak	Bubble and squeak (patata y repollo fritos)
+fd3332	creamed corn	Maíz a la crema
+fd3333	green bean casserole	Judías verdes gratinadas
+fd3334	sweet potato casserole	Boniato gratinado con nubes
+fd3335	stuffed mushrooms	Champiñones rellenos
+fd3336	chiles rellenos	Chiles rellenos
+fd3337	elote	Elote
+fd3338	mozzarella sticks	Palitos de mozzarella
+fd3339	raclette	Raclette
+fd3340	esquites	Esquites
+fd3341	tequeños	Tequeños
+fd3342	salchipapas	Salchipapas
+fd3343	poutine	Poutine
+fd3344	chilli cheese fries	Patatas fritas con chili y queso
+fd3345	sweet potato fries	Boniato frito
+fd3346	potato tots	Bocaditos de patata rallada (tater tots)
+fd3347	popcorn chicken	Palomitas de pollo
+fd3348	veggie burger	Hamburguesa vegetariana
+fd3349	Hawaiian pizza	Pizza hawaiana
+fd3350	quattro formaggi pizza	Pizza cuatro quesos
+fd3351	mushroom pizza	Pizza de champiñones
+fd3352	deep-dish pizza	Pizza de molde de Chicago
+fd3353	chilli dog	Perrito caliente con chili
+fd3354	salt and vinegar crisps	Patatas de bolsa con sal y vinagre
+fd3355	cheese and onion crisps	Patatas de bolsa sabor queso y cebolla
+fd3356	sour cream and onion crisps	Patatas de bolsa sabor nata agria y cebolla
+fd3357	pretzel sticks	Palitos de pretzel
+fd3358	peanut puffs	Ganchitos de cacahuete
+fd3359	buttered popcorn	Palomitas con mantequilla
+fd3360	honey roasted peanuts	Cacahuetes tostados con miel
+fd3361	granola bar	Barrita de granola
+fd3362	crispy rice treats	Barritas de arroz inflado con nubes
+fd3363	Victoria sponge	Bizcocho Victoria
+fd3364	lemon drizzle cake	Bizcocho glaseado de limón
+fd3365	coffee and walnut cake	Tarta de café y nueces
+fd3366	Swiss roll	Brazo de gitano
+fd3367	jam doughnut	Berlina rellena de mermelada
+fd3368	mince pies	Pastelitos navideños de frutas (mince pies)
+fd3369	hot cross buns	Hot cross buns (bollos de Pascua)
+fd3370	flapjack	Flapjack (barrita de avena y sirope)
+fd3371	apple crumble	Crumble de manzana
+fd3372	banoffee pie	Tarta banoffee
+fd3373	jaffa cakes	Galletas de naranja y chocolate
+fd3374	ginger biscuits	Galletas de jengibre
+fd3375	tarte tatin	Tarta tatin
+fd3376	galette des rois	Galette des rois
+fd3377	yule log	Tronco de Navidad
+fd3378	opera cake	Tarta ópera
+fd3379	clafoutis	Clafoutis
+fd3380	palmiers	Palmeras
+fd3381	almond croissant	Cruasán de almendra
+fd3382	Mont Blanc	Mont Blanc
+fd3383	Sachertorte	Tarta Sacher
+fd3384	Kaiserschmarrn	Kaiserschmarrn
+fd3385	Vanillekipferl	Vanillekipferl
+fd3386	Baumkuchen	Baumkuchen
+fd3387	streusel cake	Streuselkuchen
+fd3388	lebkuchen	Lebkuchen
+fd3389	cannoli	Cannoli
+fd3390	amaretti	Amaretti
+fd3391	ladyfingers	Bizcochos de soletilla
+fd3392	roscón de reyes	Roscón de Reyes
+fd3393	Basque cheesecake	Tarta de queso vasca
+fd3394	cardamom buns	Rollos de cardamomo
+fd3395	semla	Semla
+fd3396	chocolate chip cookies	Cookies con pepitas de chocolate
+fd3397	oatmeal raisin cookies	Galletas de avena y pasas
+fd3398	s'mores	S'mores
+fd3399	graham crackers	Galletas graham
+fd3400	chocolate muffin	Muffin de chocolate
+fd3401	angel food cake	Bizcocho de ángel
+fd3402	New York cheesecake	Tarta de queso Nueva York
+fd3403	key lime pie	Tarta de lima
+fd3404	blueberry pie	Tarta de arándanos
+fd3405	butter tarts	Tartaletas de mantequilla canadienses
+fd3406	alfajores	Alfajores
+fd3407	lamington	Lamington
+fd3408	pavlova	Pavlova
+fd3409	Anzac biscuits	Galletas Anzac
+fd3410	Bakewell tart	Tarta Bakewell
+fd3411	treacle tart	Tarta de melaza inglesa
+fd3412	fig rolls	Galletas rellenas de higo
+fd3413	pandoro	Pandoro
+fd3414	peanut butter cookies	Galletas de crema de cacahuete
+fd3415	snickerdoodles	Snickerdoodles (galletas de canela)
+fd3416	pineapple upside-down cake	Tarta invertida de piña
+fd3417	beignets	Beignets
+fd3418	pain aux raisins	Caracola de pasas
+fd3419	gugelhupf	Gugelhupf
+fd3420	sticky toffee pudding	Pudin de dátiles con tofe
+fd3421	trifle	Trifle
+fd3422	Eton mess	Eton mess (fresas, nata y merengue)
+fd3423	crema catalana	Crema catalana
+fd3424	passion fruit mousse	Mousse de fruta de la pasión
+fd3425	ice cream sandwich	Sándwich de helado
+fd3426	mint chocolate chip ice cream	Helado de menta con chocolate
+fd3427	rum and raisin ice cream	Helado de ron con pasas
+fd3428	pistachio ice cream	Helado de pistacho
+fd3429	coffee ice cream	Helado de café
+fd3430	île flottante	Isla flotante
+fd3431	pears in red wine	Peras al vino tinto
+fd3432	brigadeiro	Brigadeiro
+fd3433	peanut butter cups	Bombones de crema de cacahuete
+fd3434	chocolate peppermint creams	Chocolate relleno de crema de menta
+fd3435	candy cane	Bastón de caramelo
+fd3436	jelly beans	Gominolas jelly beans
+fd3437	salty liquorice	Regaliz salado
+fd3438	chocolate-coated raisins	Pasas con chocolate
+fd3439	espresso macchiato	Café cortado (espresso macchiato)
+fd3440	cortado	Cortado
+fd3441	café au lait	Café con leche
+fd3442	iced latte	Latte con hielo
+fd3443	Irish coffee	Café irlandés
+fd3444	moka pot coffee	Café de cafetera italiana
+fd3445	chicory coffee	Café de achicoria
+fd3446	pumpkin spice latte	Latte de calabaza especiado
+fd3447	Viennese coffee	Café vienés
+fd3448	ice cream float	Refresco con bola de helado
+fd3449	Mexican horchata	Horchata de arroz mexicana
+fd3450	limeade	Limonada de lima
+fd3451	grapefruit soda	Refresco de pomelo
+fd3452	pink lemonade	Limonada rosa
+fd3453	cherry cola	Refresco de cola con cereza
+fd3454	cream soda	Refresco de vainilla (cream soda)
+fd3455	ginger beer	Cerveza de jengibre
+fd3456	root beer	Cerveza de raíz
+fd3457	iced peach tea	Té helado de melocotón
+fd3458	English breakfast tea	Té English breakfast
+fd3459	spritz	Spritz
+fd3460	mimosa cocktail	Cóctel mimosa
+fd3461	kir	Kir
+fd3462	tinto de verano	Tinto de verano
+fd3463	Bellini	Bellini
+fd3464	English bitter	Cerveza bitter inglesa
+fd3465	porter	Cerveza porter
+fd3466	Kölsch	Cerveza Kölsch
+fd3467	michelada	Michelada
+fd3468	Scotch whisky	Whisky escocés
+fd3469	Irish whiskey	Whiskey irlandés
+fd3470	dark rum	Ron negro
+fd3471	calvados	Calvados
+fd3472	akvavit	Akvavit
+fd3473	fruit schnapps	Aguardiente de frutas alemán
+fd3474	amaro	Amaro
+fd3475	limoncello	Limoncello
+fd3476	amaretto	Amaretto
+fd3477	coffee liqueur	Licor de café
+fd3478	triple sec	Triple seco
+fd3479	pastis	Pastis
+fd3480	dry martini	Dry martini
+fd3481	Negroni	Negroni
+fd3482	old fashioned	Old fashioned
+fd3483	Manhattan cocktail	Cóctel Manhattan
+fd3484	whisky sour	Whisky sour
+fd3485	Moscow mule	Moscow mule
+fd3486	cosmopolitan	Cosmopolitan
+fd3487	Long Island iced tea	Long Island iced tea
+fd3488	Cuba libre	Cubalibre
+fd3489	espresso martini	Espresso martini
+fd3490	caipirinha	Caipiriña
+fd3491	pisco sour	Pisco sour
+fd3492	hot toddy	Ponche caliente de whisky
+fd3493	White Russian	Ruso blanco

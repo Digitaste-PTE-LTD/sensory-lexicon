@@ -1,0 +1,521 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "eng:sweet",
+   "eng:cloying",
+   "eng:sickly",
+   "eng:saccharine"
+  ],
+  "note": "Sweet is an exact one-word match."
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:sugary"
+  ],
+  "note": "Named by the sugar source plus -y or -ed: sugary, syrupy, treacly, honeyed. No separate words for the taste of individual sugars."
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:saccharine"
+  ],
+  "note": "Saccharine is now mostly figurative; otherwise people say it tastes of sweetener or tastes artificial."
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "eng:cloying",
+   "eng:sickly",
+   "eng:bittersweet",
+   "eng:off-dry"
+  ],
+  "note": "Rich at the too-sweet end. No word for sweetness that returns after bitterness, and none for a clean light sweetness as such."
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "eng:sour",
+   "eng:acidic",
+   "eng:acidity"
+  ],
+  "note": "Sour is an exact one-word match."
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:acidity"
+  ],
+  "note": "Individual acids are named chemically (lactic, malic, acetic); only trade tasters use them as taste words."
+ },
+ "ax01.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:vinegary",
+   "eng:tangy"
+  ],
+  "note": "Source plus -y: vinegary, lemony, yoghurty. Unripe sourness is called green or tart."
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "eng:mouth-puckering"
+  ],
+  "note": "Puckering names the reflex exactly. The tooth effect is only a phrase, sets your teeth on edge."
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "eng:tart",
+   "eng:tangy",
+   "eng:sharp",
+   "eng:crisp#2",
+   "eng:bright",
+   "eng:racy",
+   "eng:zingy"
+  ],
+  "note": "The most finely divided part of English taste vocabulary; most terms are praise."
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "eng:bitter"
+  ],
+  "note": "Bitter is an exact one-word match."
+ },
+ "ax02.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Compounds are named by source: hoppy, tastes of quinine. Hoppy is mainly an aroma word and belongs to part B if carded."
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:bittersweet"
+  ],
+  "note": "Said as bitter plus source, like black coffee or burnt toast. Bittersweet names a grade of chocolate in American use."
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "eng:harsh",
+   "eng:bittersweet",
+   "eng:acrid"
+  ],
+  "note": "Words exist for harsh bitterness only (acrid is carded in part B). Pleasant or light bitterness needs a phrase (pleasantly bitter); bitter turning sweet has none."
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "eng:salty"
+  ],
+  "note": "Salty is an exact one-word match, though built on the source."
+ },
+ "ax03.s0": {
+  "status": "none",
+  "words": [],
+  "note": "Kinds of salt are product names, not taste words."
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:briny"
+  ],
+  "note": "Briny is settled for sea and pickling salt; other sources use a noun, such as anchovy or bacon."
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "eng:brackish",
+   "eng:sweet and salty",
+   "eng:savoury"
+  ],
+  "note": "Slightly salty has only brackish, limited to water. Oversalted food is just too salty."
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "eng:umami",
+   "eng:savoury"
+  ],
+  "note": "The exact match is a loanword of the last few decades; the native word savoury is broader and also means not sweet."
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "Only chemical names and brand talk (MSG)."
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:umami",
+   "eng:savoury"
+  ],
+  "note": "Source plus -y: brothy, meaty, mushroomy, cheesy."
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "eng:mouth-watering",
+   "eng:savoury",
+   "eng:mouth-filling"
+  ],
+  "note": "No single word for umami with sweetness or with saltiness."
+ },
+ "ax05": {
+  "status": "word",
+  "words": [
+   "eng:kokumi",
+   "eng:depth",
+   "eng:mouth-filling",
+   "eng:body"
+  ],
+  "note": "Kokumi is a technical loan. Lay speakers use body, depth or richness, none of which is exact."
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No words for the exemplar stimuli as a taste."
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "eng:metallic",
+   "eng:tinny"
+  ],
+  "note": "Metallic fits exactly."
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:tinny",
+   "eng:metallic"
+  ],
+  "note": "Source plus -y: tinny; tastes of blood, coppery."
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [
+   "eng:starchy"
+  ],
+  "note": "Starchy names the food class and the feel first; no word for the taste alone."
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:starchy"
+  ],
+  "note": "Source plus -y: floury, bready, potatoey."
+ },
+ "ax08": {
+  "status": "none",
+  "words": [],
+  "note": "No settled taste word for calcium. Hard water names a property of the water; chalky is a texture word."
+ },
+ "ax08.s0": {
+  "status": "none",
+  "words": [],
+  "note": "As above; mineral is used loosely in tasting notes but does not single out calcium."
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "eng:alkaline",
+   "eng:soapy"
+  ],
+  "note": "Alkaline fits exactly but is technical. Everyday speech says soapy or tastes of bicarb."
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:soapy"
+  ],
+  "note": "Source plus -y: soapy."
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "eng:hot#2",
+   "eng:spicy",
+   "eng:heat"
+  ],
+  "note": "No unshared native word: hot is also temperature and spicy is also aroma."
+ },
+ "ax10.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:peppery",
+   "eng:boozy",
+   "eng:burn"
+  ],
+  "note": "Source plus -y (peppery, gingery, garlicky) or the X heat of chilli."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "eng:mild",
+   "eng:hot#2",
+   "eng:heat"
+  ],
+  "note": "A menu scale of mild, medium, hot, extra hot; only mild is a distinct word."
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "eng:kick",
+   "eng:burn"
+  ],
+  "note": "Timing is named (kick, slow burn); place in the mouth needs a phrase (at the back of the throat)."
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "eng:pungent",
+   "eng:sinus-clearing",
+   "eng:bite#2",
+   "eng:nippy"
+  ],
+  "note": "No everyday adjective separates mustard heat from chilli heat. Pungent (carded in part B) is mostly a smell word outside sensory science."
+ },
+ "ax11.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:sinus-clearing",
+   "eng:bite#2"
+  ],
+  "note": "Named by source: mustardy, oniony, like horseradish."
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "eng:mala",
+   "eng:tingly"
+  ],
+  "note": "No dedicated native word. Tingly is borrowed from skin sensation; mala is a recent loan covering tingle plus heat."
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "eng:mala"
+  ],
+  "note": "Loanword only."
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "eng:tingly"
+  ],
+  "note": "One general word; no terms for lip, tongue or electric tingle."
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "eng:numbing"
+  ],
+  "note": "Numbing is also used on menus for the Sichuan pepper tingle."
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No words for the exemplar stimuli beyond their names."
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "eng:cooling"
+  ],
+  "note": "Cooling also covers relief from heat. Minty is source-based and mainly aroma (part B)."
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Source plus -y: minty, mentholated."
+ },
+ "ax14.s1": {
+  "status": "none",
+  "words": [],
+  "note": "No settled words for where or how the cooling is felt."
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "eng:warming"
+  ],
+  "note": "Warming fits exactly."
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "eng:warming",
+   "eng:boozy"
+  ],
+  "note": "One word for all sources."
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "eng:fizzy",
+   "eng:sparkling"
+  ],
+  "note": "Fizzy fits exactly."
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "eng:sparkling",
+   "eng:fizzy"
+  ],
+  "note": "The choice of word follows the drink: fizzy pop, sparkling wine, lively beer."
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "eng:pétillant",
+   "eng:spritzy",
+   "eng:flat"
+  ],
+  "note": "Light fizz uses loans; loss of fizz has the native word flat. Fine and coarse bubbles need a phrase."
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "eng:ice-cold",
+   "eng:cold"
+  ],
+  "note": "Ice-cold fits exactly."
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "eng:cold",
+   "eng:cool",
+   "eng:chilled",
+   "eng:ice-cold",
+   "eng:stone-cold",
+   "eng:lukewarm",
+   "eng:tepid"
+  ],
+  "note": "A full scale of single words. Teeth-chilling cold has no settled word."
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "eng:brain freeze"
+  ],
+  "note": "Forms of cold are food names; only the headache they cause has its own expression."
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "eng:hot"
+  ],
+  "note": "Hot fits exactly but is shared with chilli heat."
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "eng:warm",
+   "eng:lukewarm",
+   "eng:tepid",
+   "eng:piping hot",
+   "eng:scalding"
+  ],
+  "note": "A full scale; two near-synonyms for barely warm."
+ },
+ "ax18.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:piping hot"
+  ],
+  "note": "Fresh from the pan, oven or grill is a regular phrase, not a word."
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "eng:bland",
+   "eng:insipid",
+   "eng:tasteless",
+   "eng:wishy-washy",
+   "eng:wersh",
+   "eng:weak",
+   "eng:strong",
+   "eng:delicate",
+   "eng:punchy",
+   "eng:flavourful"
+  ],
+  "note": "Well graded at both ends, so the anchor note that many languages stop at weak and strong does not hold for English."
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "eng:full-bodied",
+   "eng:body",
+   "eng:rounded",
+   "eng:mellow",
+   "eng:smooth#2",
+   "eng:thin#2",
+   "eng:rich",
+   "eng:harsh"
+  ],
+  "note": "Full set of words, all metaphors, most from wine and spirits."
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "eng:balanced",
+   "eng:complex",
+   "eng:layered",
+   "eng:depth",
+   "eng:one-note",
+   "eng:clean"
+  ],
+  "note": "Full set of words, all metaphors."
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "eng:finish",
+   "eng:aftertaste",
+   "eng:lingering"
+  ],
+  "note": "Good vocabulary for length; no word for a pleasant sweetness returning after bitterness or for sensation felt in the throat after tea."
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "eng:moreish",
+   "eng:mouth-watering",
+   "eng:appetising",
+   "eng:refreshing",
+   "eng:cut through",
+   "eng:palate cleanser",
+   "eng:hearty"
+  ],
+  "note": "Words exist for appetite and for cutting richness. None for food that helps rice or bread go down, and none for flavour that has soaked right in."
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "eng:flavour",
+   "eng:taste",
+   "eng:delicious",
+   "eng:disgusting",
+   "eng:minging",
+   "eng:shiok",
+   "eng:lekker",
+   "eng:off"
+  ],
+  "note": "Flavour and taste overlap in ordinary speech. No neutral everyday word covers pleasant smell alone."
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "eng:mature",
+   "eng:mellow",
+   "eng:sharp",
+   "eng:off"
+  ],
+  "note": "Mature for the good side; the bad side is stale, carded in part B, and off. No aroma noun for the scent of age itself."
+ }
+}

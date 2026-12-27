@@ -1,0 +1,328 @@
+@ax52.s0
+蒜薹/garlic scapes:ho,cr,green
+蒜黄/blanched garlic shoots:ho,ju
+韭菜花/Chinese chive flowers:ho,cr
+藠头/rakkyo bulbs:ho,cr
+薤白/wild Chinese garlic:ho,bi
+沙葱/Mongolian chives:ho,ju,green
+独头蒜/single-clove garlic:ho,ju
+黑蒜/black garlic:sw,um,sk
+甜洋葱/sweet onion:sw,ju,cr
+北美野韭/ramps:ho,green
+加泰罗尼亚烤葱/calçots:sw,sl,smoke
+@ax52.s1
+上海青/Shanghai bok choy:ju,cr,veg
+鸡毛菜/baby pak choi greens:ju,green
+乌塌菜/tatsoi:sw,green
+红菜薹/purple choy sum:sw,cr
+西洋菜薹/broccoli rabe:bi,green
+儿菜/baby mustard buds:bi,sw,cr
+青菜头/fresh mustard stem:cr,ju,bi
+大头菜/root mustard:ho,cr,sa
+包心芥菜/heading mustard:bi,cr,ho
+尖头甘蓝/pointed cabbage:sw,cr
+皱叶甘蓝/savoy cabbage:sw,veg
+春甘蓝/spring greens:bi,veg
+散叶甘蓝/collard greens:bi,veg
+黑甘蓝/cavolo nero:bi,veg
+紫芽西兰花/purple sprouting broccoli:sw,veg
+松花菜/loose-curd cauliflower:sw,cr
+水菜/mizuna:cr,ho,ju
+小松菜/komatsuna:sw,green
+萝卜叶/radish greens:bi,ho,fib
+青萝卜/green radish:cr,ho,ju
+心里美萝卜/watermelon radish:cr,sw,ju
+韩国小萝卜/chonggak radish:ho,cr
+芜菁甘蓝/swede:sw,earth
+萝卜苗/radish sprouts:ho,cr
+西兰花芽/broccoli sprouts:bi,cr
+野芝麻菜/wild rocket:ho,bi,nut
+冷冻西兰花/frozen broccoli:veg,ju=西兰花
+@ax52.s2
+小芋头/eddoes:sl,st,sk
+荔浦芋头/betel-nut taro:me,st,nut
+紫山药/ube:sw,st,nut
+蜜薯/honey sweet potato:sw,sk,sm
+白心红薯/white-fleshed sweet potato:st,sw,me
+蜡质土豆/waxy potato:sm,st
+紫土豆/purple potato:st,earth
+安第斯冻干土豆/chuño:st,earth,dryt=土豆
+速食土豆泥粉/instant mashed potato:st,sm=土豆
+冷冻薯条/frozen chips:st,fa=土豆
+小胡萝卜/baby carrots:sw,cr,ju
+紫胡萝卜/purple carrot:sw,earth,cr
+竹芋/arrowroot:st,fib
+葛根/kudzu root:st,fib,bi
+雪莲果/yacon:sw,ju,cr
+秘鲁胡萝卜/arracacha:st,sw,nut
+酢浆薯/oca:so,st,cr
+婆罗门参/salsify:sw,earth,nut
+欧芹根/parsley root:herb,sw,earth
+菱角/water caltrop:st,sw,cr
+藕带/lotus rootlets:cr,ju,sl
+甘露子/Chinese artichoke:cr,sw,nut
+桔梗根/bellflower root:bi,fib,cr
+山药豆/yam bulbils:st,me,earth
+淮山干/dried Chinese yam slices:st,mepow=山药
+切干大根/dried shredded daikon:sw,ch=萝卜
+冬笋/winter bamboo shoots:cr,sw,um
+春笋/spring bamboo shoots:cr,ju,um
+笋干/dried bamboo shoots:fib,um,ch=竹笋
+罐头竹笋/tinned bamboo shoots:cr,so=竹笋
+拉面笋干/menma:ch,um,ferm=竹笋
+@ax52.s3
+牛番茄/beefsteak tomato:ju,so,um
+罗马番茄/plum tomato:um,so
+传家宝番茄/heirloom tomato:sw,so,ju
+罐头番茄/tinned tomatoes:so,um,ju=番茄
+番茄泥/passata:so,um,vi=番茄
+粘果酸浆/tomatillo:so,green,ju
+黄甜椒/yellow bell pepper:sw,cr,ju
+罐装烤红椒/roasted peppers in a jar:sw,sl,smoke=红甜椒
+皮基略椒/piquillo peppers:sw,smoke,sl
+长茄子/long Chinese aubergine:sm,sw
+圆茄子/round aubergine:sp,bi
+泰国圆茄/Thai eggplant:cr,bi
+水茄/pea eggplant:bi,bu
+苦茄/jiló:bi,sp
+茄子干/dried aubergine shells:ch,earth=茄子
+瓠子/bottle gourd:ju,sw,sm
+棱角丝瓜/ridge gourd:ju,sw,sp
+蛇瓜/snake gourd:ju,veg
+茅瓜/ivy gourd:cr,ju
+尖瓜/pointed gourd:ju,veg
+印度圆瓜/tinda:ju,sm
+白玉苦瓜/white bitter melon:bi,ju,cr
+葫芦干/kanpyo:ch,sw=瓠子
+飞碟瓜/pattypan squash:sw,ju
+金丝瓜/spaghetti squash:str,sw,cr
+红栗南瓜/red kuri squash:sw,nut,me
+南瓜泥罐头/tinned pumpkin purée:sw,sm,vi=南瓜
+英国黄瓜/English cucumber:ju,cr
+旱黄瓜/northern Chinese field cucumber:ju,cr,green
+老黄瓜/old cucumber:ju,so
+菜瓜/snake melon:cr,ju
+西印度小黄瓜/maxixe:ju,green
+青木瓜/green papaya:cr,green
+嫩菠萝蜜/young jackfruit:fib,st
+糯玉米/waxy corn:sk,ch,sw
+真空熟玉米/vacuum-packed corn cob:sw,ch=糯玉米
+冷冻玉米粒/frozen sweetcorn:sw,ju=甜玉米
+罐头去皮玉米粒/tinned hominy:st,ch=玉米
+秘鲁大粒玉米/choclo:st,ch,sw
+冷冻豌豆/frozen peas:sw,green=豌豆
+甜脆豌豆/sugar snap peas:sw,cr,ju
+细四季豆/haricots verts:green,cr
+黄四季豆/wax beans:sw,cr
+扁四季豆/romano beans:sw,veg
+油豆角/northeast Chinese fat beans:me,veg,st
+红花菜豆/runner beans:green,fib
+罐头四季豆/tinned green beans:sa,veg=四季豆
+干豆角/dried long beans:ch,um=豇豆
+峨眉豆/hyacinth beans:green,cr
+四棱豆/winged beans:cr,green
+辣木荚/moringa pods:fib,veg
+@ax52.s4
+罗马生菜/romaine lettuce:cr,ju,bi
+黄油生菜/butterhead lettuce:sm,sw
+小宝石生菜/little gem lettuce:cr,sw,ju
+羊莴苣/lamb's lettuce:nut,sm,sw
+红菊苣/radicchio:bi,cr
+比利时菊苣/Belgian endive:bi,cr,ju
+宽叶苦苣/escarole:bi,cr
+莴笋叶/celtuce leaves:bi,green
+贡菜/dried celtuce stems:cr,ch=莴笋
+冰菜/ice plant:sa,ju,cr
+嫩菠菜/baby spinach:sw,green
+冷冻菠菜/frozen spinach:green,metal=菠菜
+甜菜叶/beet greens:earth,sw
+红苋菜/red amaranth:sw,earth,ju
+紫背天葵/Okinawan spinach:sl,earth
+守宫木/katuk:sw,nut,green
+埃及国王菜/molokhia:sl,green,vi
+木薯叶/cassava leaves:bi,green,fib
+木瓜叶/papaya leaves:bi,green
+芋头叶/taro leaves:sm,earth
+南瓜藤尖/pumpkin vine tips:green,fib
+辣木叶/moringa leaves:bi,green,ho
+葫芦巴叶/fresh fenugreek leaves:bi,herb
+洛神葵叶/gongura:so,green
+水莲/water snowflake stems:cr,ju
+莼菜/water shield:sl,ge
+刺菜蓟/cardoon:bi,fib,ju
+旱芹/Chinese celery:herb,cr,bi
+水芹菜/water dropwort:herb,cr,green
+芦蒿/seleng wormwood stems:herb,cr
+菊花脑/Nanking chrysanthemum leaves:bi,cool,herb
+金花菜/bur clover greens:sw,green
+金钮扣叶/jambu:ti,as,green
+@ax52.s5
+白芦笋/white asparagus:sw,bi,ju
+海蓬子/samphire:sa,cr,ju
+碱猪毛菜/agretti:sa,green,cr
+蒲菜/cattail shoots:cr,ju,sw
+球茎茴香/fennel bulb:herb,cr,sw
+芭蕉花/banana blossom:as,fib
+油浸朝鲜蓟/artichoke hearts in oil:sa,so,fa=朝鲜蓟,橄榄油
+酸豆果/caperberries:sa,so
+大花田菁花/sesbania flowers:bi,cr
+黑豆芽/black bean sprouts:cr,nut
+苜蓿芽/alfalfa sprouts:cr,green
+花生芽/peanut sprouts:cr,nut,ju
+迷你菜苗/microgreens:green,cr
+卡拉马塔橄榄/Kalamata olives:sa,fa,so
+夹心橄榄/stuffed olives:sa,so=橄榄,红甜椒
+脱水蔬菜/dried vegetable flakes:cr,veg,sa=胡萝卜,卷心菜
+@ax53.s0
+波特菇/portobello mushroom:um,earth,ju
+褐蘑菇/chestnut mushroom:um,earth
+秀珍菇/phoenix oyster mushroom:um,sl
+榆黄蘑/golden oyster mushroom:um,nut
+白玉菇/white beech mushroom:um,cr
+海鲜菇/seafood mushroom:um,cr
+姬松茸/almond mushroom:nut,um,earth
+榛蘑/honey mushroom:um,earth,sl
+松乳菇/saffron milk cap:nut,um,cr
+见手青/bluing bolete:um,sl,fa
+干巴菌/ganba fungus:um,ch,meat
+沙漠松露/desert truffle:earth,nut
+虫草花/cordyceps flowers:um,cr,earth
+金耳/golden ear fungus:ge,sl
+地皮菜/nostoc:ge,earth
+发菜/fat choy:sl,earth
+罐头蘑菇/tinned mushrooms:um,sa,sl=口蘑
+香菇脆/crispy shiitake chips:cr,um,fa=香菇
+@ax57.s1
+利马豆/lima beans:st,sm,me
+白腰豆/cannellini beans:st,sm
+海军豆/navy beans:st,sm
+斑豆/pinto beans:st,earth
+卡里奥卡豆/carioca beans:st,earth
+博罗特豆/borlotti beans:st,nut,sm
+希腊巨豆/gigantes beans:st,sm
+黑眼豆/black-eyed peas:st,earth
+木豆/pigeon peas:nut,st,earth
+黑吉豆/urad beans:earth,sk,st
+鹰嘴豆瓣/chana dal:nut,st
+绿扁豆/green lentils:earth,st
+勒皮扁豆/Puy lentils:earth,ho,nut
+干豌豆/dried peas:st,sw
+豌豆瓣/split peas:st,me,sw
+羽扇豆/lupini beans:bi,sa,sm
+干蚕豆/dried fava beans:st,earth
+大豌豆糊/mushy peas:me,vi,sw=豌豆
+墨西哥豆泥/refried beans:vi,fa,st=斑豆,猪油
+茄汁焗豆/baked beans in tomato sauce:sw,um,vi=海军豆,番茄酱
+罐头鹰嘴豆/tinned chickpeas:st,nut,sa=鹰嘴豆
+罐头芸豆/tinned kidney beans:st,sa=芸豆
+罐头杂豆/tinned mixed beans:st,sa=芸豆,白豆,鹰嘴豆
+杂豆/dried mixed beans:st,earth=绿豆,红豆,黑豆
+鹰嘴豆粉/chickpea flour:nut,mepow,earth=鹰嘴豆
+芡实/gorgon nuts:st,ch,as
+爆芡实/makhana:ai,cr,nut=芡实
+@ax50.s1
+马兰头/Indian aster greens:herb,bi,cool
+灰灰菜/lamb's quarters:green,earth
+苦苣菜/sow thistle:bi,green
+鼠曲草/cudweed:herb,sk
+榆钱/elm seeds:sw,green
+槐花/locust blossoms:sw,flower
+锦葵叶/mallow leaves:sl,green
+楤木芽/aralia shoots:bi,cr,herb
+款冬/fuki stalks:bi,cr,herb
+荚果蕨/ostrich fern fiddleheads:green,cr
+过沟菜蕨/vegetable fern:sl,cr
+臭菜/cha-om:ho,herb
+积雪草/gotu kola:bi,green
+@ax51.s0
+平叶欧芹/flat-leaf parsley:herb,green
+卷叶欧芹/curly parsley:herb,bi
+旱金莲/nasturtium leaves:ho,green
+干牛至/dried oregano:herb,ho=牛至
+@ax51.s1
+干薄荷/dried mint:cool,herb=薄荷
+秘鲁黑薄荷/huacatay:herb,bi
+@ax51.s2
+圣罗勒/holy basil:herb,ho,spice
+柠檬罗勒/lemon basil:ci,herb
+稻田草/rice paddy herb:ci,herb
+鸭儿芹/mitsuba:herb,green
+红紫苏/red shiso:herb,as
+假蒟/wild betel leaf:herb,bi
+蒌叶/betel leaf:ho,herb,bi
+香菜根/coriander root:herb,earth
+印尼月桂叶/salam leaves:herb,wood
+干葫芦巴叶/kasuri methi:bi,herb,earth=葫芦巴叶
+土荆芥/epazote:herb,bi
+墨西哥胡椒叶/hoja santa:herb,sw
+@ax56.s0
+尖椒/long green pepper:green,ho,cr
+螺丝椒/twisted green chilli:ho,green,cr
+杭椒/Hangzhou pepper:ho,green
+线椒/thin long chilli:ho,green
+狮子椒/shishito peppers:sw,green
+二荆条/erjingtiao chilli:ho,spice
+墨西哥辣椒/jalapeño:ho,green,cr
+波布拉诺辣椒/poblano:earth,green,ho
+苏格兰帽椒/Scotch bonnet:ho,trop
+秘鲁黄辣椒/ají amarillo:ho,trop
+腌墨西哥辣椒/pickled jalapeños:ho,so,cr=墨西哥辣椒,醋
+意式腌青椒/pepperoncini:so,ho,cr=青辣椒,醋
+@ax56.s2
+子姜/young ginger:ho,cr,ju
+蘘荷/myoga:herb,cr,ho
+凹唇姜/fingerroot:herb,ho,earth
+鲜姜黄/fresh turmeric:earth,bi
+@ax61.s4
+东北酸菜/suan cai:so,cr,ferm=白菜,盐
+四川泡菜/Sichuan pickled vegetables:so,sa,cr=萝卜,卷心菜,盐
+酸芥菜/pickled mustard greens:so,sa,cr=芥菜,盐
+腌大头菜/preserved root mustard:sa,cr,um=大头菜,盐
+冬菜/Tianjin preserved cabbage:sa,um,ho=白菜,大蒜,盐
+芽菜/Yibin yacai:sa,sw,um=芥菜,红糖
+橄榄菜/preserved olive vegetable:sa,fa,um=橄榄,芥菜
+酱黄瓜/soy-pickled cucumber:sa,um,cr=黄瓜,酱油
+什锦酱菜/assorted soy pickles:sa,sw,cr=黄瓜,莴笋,甜面酱
+泡姜/Sichuan pickled ginger:ho,so,cr=子姜,盐
+糖醋藠头/pickled rakkyo:sw,so,cr=藠头,醋
+韭花酱/chive flower paste:sa,ho,um=韭菜花,盐
+红姜丝/beni shoga:so,sa,ho=生姜,梅干腌
+福神渍/fukujinzuke:sw,sa,cr=萝卜,莲藕,酱油
+米糠腌菜/nukazuke:so,sa,cr=黄瓜,米糠
+浅渍/asazuke:sa,cr,ju=黄瓜,白菜,盐
+奈良渍/narazuke:sw,sa,ferm=菜瓜,酒糟
+黄瓜泡菜/cucumber kimchi:ho,cr,ju=黄瓜,辣白菜粉
+葱泡菜/green onion kimchi:ho,sa,um=大葱,辣白菜粉
+白泡菜/white kimchi:so,cr,ju=白菜,梨
+水萝卜泡菜/dongchimi:so,cold,cr=萝卜,盐
+紫苏叶泡菜/pickled perilla leaves:sa,herb,ho=芝麻叶,酱油
+芒果酸辣腌菜/mango pickle:so,ho,spice=青芒果,芥子油
+青柠酸辣腌菜/lime pickle:so,ho,bi=青柠,芥子油
+意式什锦腌菜/giardiniera:so,cr,sa=花椰菜,胡萝卜,醋
+英式芥末腌菜/piccalilli:so,ho,cr=花椰菜,黄芥末,姜黄
+甜酸黄瓜片/bread and butter pickles:sw,so,cr=黄瓜,洋葱,醋
+甜酸黄瓜碎/pickle relish:sw,so,cr=黄瓜,醋
+微盐黄瓜/lightly salted cucumbers:sa,cr,herb=黄瓜,莳萝,盐
+腌甜菜根/pickled beetroot:sw,so,earth=甜菜根,醋
+腌紫甘蓝/pickled red cabbage:so,sw,cr=紫甘蓝,醋
+腌芜菁/pickled turnips:so,sa,cr=芜菁,甜菜根
+腌茄子/pickled aubergine:so,sa,sm=茄子,醋
+油浸酿茄子/makdous:fa,so,nut=茄子,核桃,橄榄油
+腌番茄/pickled tomatoes:so,sa,ju=番茄,莳萝,盐
+腌葡萄叶/brined vine leaves:sa,so=葡萄叶,盐
+萨尔瓦多酸卷心菜/curtido:so,cr,ho=卷心菜,胡萝卜,醋
+印尼酸甜腌菜/acar:so,sw,cr=黄瓜,胡萝卜,醋
+@ax64.s0
+海带结/kelp knots:sea,ch,um=海带
+裙带菜茎/wakame stems:cr,sa,sea
+裙带菜根/mekabu:sl,vi,sea
+海蕴/mozuku:sl,so,sea
+青海苔/aonori:sea,um,green
+苔条/dried green laver:sea,um,sa
+黑海带丝/arame:sea,sw,ch
+石花菜/tengusa:ge,sea
+麒麟菜/eucheuma:cr,ge,sea
+红皮藻/dulse:sa,um,sea
+盐昆布/shio kombu:sa,um,ch=昆布,酱油
+海苔佃煮/nori tsukudani:sw,sa,um=紫菜,酱油
+威尔士紫菜糊/laverbread:sea,vi,sa=紫菜

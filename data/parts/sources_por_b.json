@@ -1,0 +1,152 @@
+{
+ "michaelis": {
+  "cite": "Michaelis: Dicionário Brasileiro da Língua Portuguesa, on-line. Editora Melhoramentos.",
+  "url": "https://michaelis.uol.com.br/moderno-portugues/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_por": {
+  "cite": "Compiler's judgement from general current Portuguese usage in Portugal and Brazil (menus, food media, everyday speech), December 2026. Used where a word or regional nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "pdg_cob": {
+  "cite": "Perfect Daily Grind em português. Classificação do café no Brasil explicada: análise sensorial e de qualidade de bebida, 2022 (summarises the official COB grades).",
+  "url": "https://perfectdailygrind.com/pt/2022/08/16/classificacao-do-cafe-no-brasil-explicada-analise-sensorial-e-de-qualidade-de-bebida/",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aulete": {
+  "cite": "Dicionário Caldas Aulete digital, on-line. Lexikon Editora Digital.",
+  "url": "https://www.aulete.com.br/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infopedia_estaladico": {
+  "cite": "Infopédia: Dicionários Porto Editora, Dicionário da Língua Portuguesa, on-line, entry estaladiço.",
+  "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/estaladiço",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infopedia_malandrinho": {
+  "cite": "Infopédia: Dicionários Porto Editora, Dicionário da Língua Portuguesa, on-line, entry malandrinho.",
+  "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/malandrinho",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infopedia_catinga": {
+  "cite": "Infopédia: Dicionários Porto Editora, Dicionário da Língua Portuguesa, on-line, entry catinga.",
+  "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/catinga",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infopedia_pivete": {
+  "cite": "Infopédia: Dicionários Porto Editora, Dicionário da Língua Portuguesa, on-line, entry pivete.",
+  "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/pivete",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infopedia_cheirete": {
+  "cite": "Infopédia: Dicionários Porto Editora, Dicionário da Língua Portuguesa, on-line, entry cheirete.",
+  "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/cheirete",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "infopedia_esturro": {
+  "cite": "Infopédia: Dicionários Porto Editora, Dicionário da Língua Portuguesa, on-line, entry esturro.",
+  "url": "https://www.infopedia.pt/dicionarios/lingua-portuguesa/esturro",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ufpa_pitiu": {
+  "cite": "Cardoso, I. T. O. A variação lexical da expressão mau cheiro no município de Bragança/PA. Universidade Federal do Pará, Campus de Bragança, about 2026.",
+  "url": "https://bdm.ufpa.br/bitstreams/268ad814-db64-4e85-a8de-cc52b19037c5/download",
+  "type": "undergraduate research paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "embrapa_miele": {
+  "cite": "Miele, A. Terminologia na análise sensorial de vinhos. Revista ADEGA, 12 March 2007. Embrapa repository.",
+  "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/542290/1/TerminologianaanalisesensorialdevinhosRevistaADEGA.pdf",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "embrapa_guerra": {
+  "cite": "Guerra, C. C. Aromas: parte essencial da qualidade dos vinhos. Bon Vivant, 2006. Embrapa repository.",
+  "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/541543/1/GuerraBonVivantv8n93p42006.pdf",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wset_pt": {
+  "cite": "Wine & Spirit Education Trust. WSET Level 2 Award in Wines: systematic approach to tasting and wine lexicon, Portuguese version, 2026.",
+  "url": "https://www.wsetglobal.com/media/18971/wset_l2wines_sat_pt_aug2026_issue21.pdf",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rv2015": {
+  "cite": "Revista de Vinhos. Os melhores do ano: excelência (tasting notes on 30 Portuguese wines of 2015), 2016.",
+  "url": "https://www.clubevinhosportugueses.pt/wp-content/uploads/2016/02/rv-oma-2015-prc3a9mios-excelc3aancia-pc3a1ginas-da-revista-de-vinhos.pdf",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "azeite_iseki": {
+  "cite": "Sassetti, S. O. Análises ao azeite: qualidade. Associação dos Agricultores do Ribatejo, 7 June 2016.",
+  "url": "https://db.iseki-food.net/sites/default/files/digital_library_attachments/susana_sassetti_201606_0.pdf",
+  "type": "technical presentation",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "paoqueijo_ufu": {
+  "cite": "Silva, M. C. R. da. Pão de queijo: fundamentos práticos para produção. Universidade Federal de Uberlândia, Patos de Minas, 2022.",
+  "url": "https://repositorio.ufu.br/bitstream/123456789/37947/2/PaoQueijoFundamentos.pdf",
+  "type": "technical manual",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coalho_ufba": {
+  "cite": "Mamede, M. E. de O.; Viana, A. C.; Souza, A. L. C.; Farias, S. A. de O.; Araujo, P. A. de. Estudo das características sensoriais e da composição química de queijo de coalho industrializado. Revista do Instituto Adolfo Lutz, 2010.",
+  "url": "https://ri.ufs.br/jspui/bitstream/riufs/602/1/EstudoQueijoCoalho.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bial_termos": {
+  "cite": "Rodas, M. A. de B.; Tavares, M.; Marsiglia, D. A. P. Avaliação das características sensoriais de alimentos sob o ângulo da legislação brasileira. BIAL, Instituto Adolfo Lutz.",
+  "url": "https://periodicos.saude.sp.gov.br/BIAL/article/download/41497/38763/52176",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rcaap_queijo": {
+  "cite": "Pinheiro, C.; Machado, G.; Bettencourt, C.; Matos, C. Avaliação sensorial do queijo: definição dos atributos de qualidade. Revista de Ciências Agrárias, 351-357.",
+  "url": "https://revistas.rcaap.pt/rca/article/download/15422/12658/50643",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "oeste_arroz": {
+  "cite": "Revista Oeste. Arroz soltinho: evite quatro erros que deixam o grão empapado.",
+  "url": "https://revistaoeste.com/variedades/arroz-soltinho-evite-quatro-erros-que-deixam-o-grao-empapado/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "band_solado": {
+  "cite": "Band. Adeus, bolo solado! Aprenda 5 dicas para nunca mais embatumar sua massa, 2025.",
+  "url": "https://www.band.com.br/receitas/noticias/adeus-bolo-solado-aprenda-dicas-para-nunca-mais-embatumar-o-seu-202510141846",
+  "type": "media article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tudogostoso_pururuca": {
+  "cite": "TudoGostoso. Como fazer pururuca de pele de porco crocante, sequinha e sem se queimar.",
+  "url": "https://www.tudogostoso.com.br/noticias/como-fazer-pururuca-de-pele-de-porco-crocante-sequinha-e-sem-se-queimar-a24595.htm",
+  "type": "recipe article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "correio_caju": {
+  "cite": "Correio Braziliense, CB Radar. Por que o caju amarra a boca? Entenda e aproveite.",
+  "url": "https://www.correiobraziliense.com.br/cbradar/por-que-o-caju-amarra-a-boca-entenda-e-aproveite/",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "teleculinaria_pontos": {
+  "cite": "TeleCulinária. Conheça todos os pontos de açúcar.",
+  "url": "https://teleculinaria.pt/blog/conheca-todos-os-pontos-de-acucar",
+  "type": "recipe article",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

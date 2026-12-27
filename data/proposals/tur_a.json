@@ -1,0 +1,61 @@
+{
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没有甜味”为内容的说法：咖啡、茶不放糖，酒里残糖少。",
+   "en": "The absence of sweetness as a quality in its own right: coffee or tea without sugar, wine with little of it left."
+  },
+  "words": [
+   "tur:sade",
+   "tur:şekersiz",
+   "tur:acı kahve",
+   "tur:sek"
+  ],
+  "why": "Supports the proposal already made under the same key by eng_a. The first question of a Turkish coffee order is the sugar grade, and its zero point has its own word, sade; mapping it to sweet hides that."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够：缺盐、正好、过量。说的是调味的度，不是咸味的种类。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. It judges the seasoning, not a kind of saltiness."
+  },
+  "words": [
+   "tur:tuzsuz",
+   "tur:kararında",
+   "tur:şap gibi"
+  ],
+  "why": "Supports the proposal already made under the same key by spa_a. Turkish has a settled expression for each of the three points."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰镇也不加热，就是所处环境的温度。",
+   "en": "Neither chilled nor heated, at the temperature of the place."
+  },
+  "words": [
+   "tur:oda sıcaklığında"
+  ],
+  "why": "Supports the proposal already made under the same key by spa_a. A whole class of Turkish dishes, vegetables cooked in olive oil, is defined by being served this way."
+ },
+ "water-taste": {
+  "domain": "taste",
+  "zh": "水的味道",
+  "en": "Taste of water",
+  "desc": {
+   "zh": "水本身好不好喝：从没有盐味的“甜水”，到含石灰、含矿物而发硬发苦的水。",
+   "en": "How water itself tastes: from salt-free sweet water to water made hard or bitter by lime and minerals."
+  },
+  "words": [
+   "tur:tatlı su",
+   "tur:acı su",
+   "tur:kireçli"
+  ],
+  "why": "Supports the proposal already made under the same key by arb_a. Turkish sorts springs and wells into sweet and bitter water, with no sugar meant in the first."
+ }
+}

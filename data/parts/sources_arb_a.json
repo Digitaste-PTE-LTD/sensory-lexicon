@@ -1,0 +1,146 @@
+{
+ "lap": {
+  "cite": "The Living Arabic Project. Online dictionaries of Classical, Levantine, Egyptian, Maghrebi, Gulf, Iraqi, Sudanese and Yemeni Arabic. Lughatuna LLC.",
+  "url": "https://www.livingarabic.com/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "derja": {
+  "cite": "Derja Ninja. Tunisian Arabic to English dictionary.",
+  "url": "https://derja.ninja/",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "tahanawi": {
+  "cite": "al-Tahānawī, Muḥammad ʿAlī. Kashshāf iṣṭilāḥāt al-funūn wa-l-ʿulūm (18th century), entry on tastes (al-ṭuʿūm). Read at the Arabic Lexicon.",
+  "url": "https://arabiclexicon.hawramani.com/%d8%a7%d9%84%d8%b7%d8%b9%d9%88%d9%85/",
+  "type": "historical encyclopedia",
+  "licence": "public domain text"
+ },
+ "asas_balagha": {
+  "cite": "al-Zamakhsharī. Asās al-balāgha (12th century), root b-n-n. Read in search results at the Arabic Lexicon.",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "historical dictionary",
+  "licence": "public domain text"
+ },
+ "bh_ar": {
+  "cite": "Barista Hustle. بروتوكولات تذوق القهوة [Coffee cupping protocols, Arabic edition]. 2020.",
+  "url": "https://www.baristahustle.com/arabic/images/Barista-Hustle-Cupping-Protocols-21-04-2020.pdf",
+  "type": "trade tasting vocabulary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ahram_coffee": {
+  "cite": "بوابة الأهرام. مزاج المصريين .. القهوة.",
+  "url": "https://gate.ahram.org.eg/News/2845837.aspx",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "shbabbek": {
+  "cite": "شبابيك. «فريسكا» و«على بوسته» و«سرياقوسي».. كلمة السر بينك وبين «القهوجي».",
+  "url": "https://shbabbek.com/show/140780",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "qafilah": {
+  "cite": "القافلة، عبر العربية.نت. حامض، حلو، مالح، أومامي وكوكومي.. كم مذاقًا يمكننا أن نميّز؟ 15 March 2018.",
+  "url": "https://www.alarabiya.net/qafilah/2018/03/15/%D8%AD%D8%A7%D9%85%D8%B6%D8%8C-%D8%AD%D9%84%D9%88%D8%8C-%D9%85%D8%A7%D9%84%D8%AD%D8%8C-%D8%A3%D9%88%D9%85%D8%A7%D9%85%D9%8A-%D9%88%D9%83%D9%88%D9%83%D9%88%D9%85%D9%8A-%D9%83%D9%85-%D9%85%D8%B0%D8%A7%D9%82%D8%A7%D9%8B-%D9%8A%D9%85%D9%83%D9%86%D9%86%D8%A7-%D8%A3%D9%86-%D9%86%D9%85%D9%8A%D9%91%D8%B2%D8%9F",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "saudipedia": {
+  "cite": "سعوديبيديا. ما الهماج في اللهجة السعودية؟",
+  "url": "https://saudipedia.com/%D9%85%D8%A7-%D8%A7%D9%84%D9%87%D9%85%D8%A7%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D9%84%D9%87%D8%AC%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9%D8%9F",
+  "type": "encyclopedia",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "latakia_pom": {
+  "cite": "Morphological and biochemical study of some pomegranate (Punica granatum) cultivars grown in Latakia governorate. Latakia (formerly Tishreen) University Journal, Biological Sciences Series. In Arabic.",
+  "url": "https://journal.latakia-univ.edu.sy/index.php/bioscnc/article/view/4624",
+  "type": "research article",
+  "licence": "cited as reference only"
+ },
+ "usage_arb": {
+  "cite": "Compiler's attestation from current Arabic usage (menus, packaging, recipes, everyday speech), December 2026. Used where a word circulates widely but no reference was opened that lists it in this sense.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "wp_levantine": {
+  "cite": "Wikipedia. Levantine cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Levantine_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_syrian": {
+  "cite": "Wikipedia. Syrian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Syrian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_lebanese": {
+  "cite": "Wikipedia. Lebanese cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Lebanese_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_palestinian": {
+  "cite": "Wikipedia. Palestinian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Palestinian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_egyptian": {
+  "cite": "Wikipedia. Egyptian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Egyptian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_iraqi": {
+  "cite": "Wikipedia. Iraqi cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Iraqi_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_gulf": {
+  "cite": "Wikipedia. Eastern Arabian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Eastern_Arabian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_yemeni": {
+  "cite": "Wikipedia. Yemeni cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Yemeni_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_saudi": {
+  "cite": "Wikipedia. Saudi Arabian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Saudi_Arabian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_moroccan": {
+  "cite": "Wikipedia. Moroccan cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Moroccan_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_algerian": {
+  "cite": "Wikipedia. Algerian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Algerian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_tunisian": {
+  "cite": "Wikipedia. Tunisian cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Tunisian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_sudanese": {
+  "cite": "Wikipedia. Sudanese cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Sudanese_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ }
+}

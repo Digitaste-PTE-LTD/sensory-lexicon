@@ -1,0 +1,110 @@
+{
+ "duden": {
+  "cite": "Dudenredaktion. Duden online.",
+  "url": "https://www.duden.de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dwds": {
+  "cite": "Berlin-Brandenburgische Akademie der Wissenschaften. DWDS, Digitales Wörterbuch der deutschen Sprache.",
+  "url": "https://www.dwds.de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "schlinter2010": {
+  "cite": "Schlinter M. Die sensorische Fachsprache: neue Wege zur besseren Kommunikation auf dem Gebiet der Sensorik. Diplomarbeit, Universität Wien, 2010 (attribute tables 15 to 41).",
+  "url": "https://utheses-gateway.univie.ac.at/api/document/get/file/10282",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vargova2009": {
+  "cite": "Vargova. Terminologie der Weinsensorik unter Berücksichtigung der Weinfachausdrücke. Deutsch-Tschechisch. Diplomarbeit, Universität Wien, 2009.",
+  "url": "https://utheses-gateway.univie.ac.at/api/document/get/file/5631",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_deu": {
+  "cite": "Compiler's judgement from general current German usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "yumda_ws": {
+  "cite": "Yumda Lexikon. Weinsprache (alphabetical list of German wine terms).",
+  "url": "https://www.yumda.com/de/lexikon/Weinsprache.html",
+  "type": "encyclopedia article",
+  "licence": "cited as reference only"
+ },
+ "yumda_wf": {
+  "cite": "Yumda Lexikon. Weinfehler.",
+  "url": "https://www.yumda.com/de/lexikon/Weinfehler.html",
+  "type": "encyclopedia article",
+  "licence": "cited as reference only"
+ },
+ "weinplus": {
+  "cite": "wein.plus Glossary. Lactic acid stain (entry on the fault called Milchsäurestich in German; English page read).",
+  "url": "https://glossary.wein.plus/lactic-acid-stain",
+  "type": "encyclopedia article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wset_spirits": {
+  "cite": "WSET. Level 2 Spirituosen: Systematischer Ansatz zur Verkostung (German edition), Issue 2.1, August 2026.",
+  "url": "https://www.wsetglobal.com/media/18949/wset_l2spirits_sat_de_aug2026_issue21.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "zurbuchen2024": {
+  "cite": "Zurbuchen L., Vainik E. Describing smell: A comparative analysis of active smell lexicon in Estonian and German. Open Linguistics 10(1), 2024 (German terms, Table A1).",
+  "url": "https://www.degruyterbrill.com/document/doi/10.1515/opli-2022-0268/html",
+  "type": "journal article",
+  "licence": "CC BY 4.0"
+ },
+ "bieler2010": {
+  "cite": "Bieler L., Runte M. Semantik der Sinne: Die lexikografische Erfassung von Geschmacksadjektiven. Lexicographica, 2010.",
+  "url": "https://srv-clst-301-data66.zhaw.ch/bitstream/11475/5981/2/Lexicographica_Semantik_der_Sinne.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dlg_eber": {
+  "cite": "DLG e.V. Eberfleisch, Teil 2: Sensorik. DLG-Expertenwissen 9/2016.",
+  "url": "https://www.dlg.org/fileadmin/Downloads/Expertenwissen/lebensmittelsensorik/2016_9_Expertenwissen_Eberfleisch_2_Sensorik.pdf",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lpraxis": {
+  "cite": "Lebensmittel Praxis. Die richtigen Worte finden: Käse beschreiben und verkaufen.",
+  "url": "https://lebensmittelpraxis.de/handel-aktuell/warenkunden/1735-kaese-beschreiben-und-verkaufen.html?showall=1",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "oekotest": {
+  "cite": "Öko-Test. 16 Biersorten im Überblick: von Alt bis Zwickel.",
+  "url": "https://www.oekotest.de/essen-trinken/16-Biersorten-im-Ueberblick--von-Alt-bis-Zwickel_12782_1.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "heumilch": {
+  "cite": "ARGE Heumilch. Käsesprache: Käseverkostung leicht gemacht, Schulungsunterlage (with glossary).",
+  "url": "https://www.heumilch.com/wp-content/uploads/2021/07/kaesesprache-kaeseschulung-schulungsunterlagen.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "brotsprache_at": {
+  "cite": "Bundesinnung der Lebensmittelgewerbe, WKO. Die Umsetzung der Österreichischen Brot(an)sprache in der Bäckerei (attribute lists for smell, taste and texture).",
+  "url": "https://www.wko.at/gewerbe-handwerk/lebensmittelgewerbe/baecker/die-umsetzung-der-brotansprache-in-der-baeckerei",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "roastmarket": {
+  "cite": "Roastmarket Magazin. Das Kaffee-Aromarad.",
+  "url": "https://www.roastmarket.de/magazin/das-kaffee-aromarad/",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dlg_fleisch": {
+  "cite": "DLG e.V. Sensorik Fleisch. DLG-Expertenwissen 1/2014.",
+  "url": "https://typo3.dlg.org/fileadmin/downloads/lebensmittel/themen/publikationen/expertenwissen/lebensmittelsensorik/2014_1_Expertenwissen_Sensorik_Fleisch.pdf",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

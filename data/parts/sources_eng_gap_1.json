@@ -1,0 +1,14 @@
+{
+ "foodsense": {
+  "cite": "FoodSense. Free descriptions of the taste, smell, texture and sound of food photos (dataset). Used to find words not yet in the atlas.",
+  "url": "",
+  "type": "dataset",
+  "licence": "CC BY 4.0"
+ },
+ "horberg2022": {
+  "cite": "Hörberg et al. 2022. The semantic organization of the English odor vocabulary. Open data on OSF. Used to find words not yet in the atlas.",
+  "url": "https://osf.io/354tr",
+  "type": "journal article with open data",
+  "licence": "cited as reference only"
+ }
+}

@@ -1,0 +1,256 @@
+{"id": "eng:acidic", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0031", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0985", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:acidity", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it0048", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:acrid", "items": [{"id": "it0181", "rel": "cause"}, {"id": "it1858", "rel": "names"}, {"id": "it1807", "rel": "names"}, {"id": "it1866", "rel": "said_of"}, {"id": "it1436", "rel": "said_of"}]}
+{"id": "eng:aftertaste", "items": [{"id": "it0127", "rel": "names"}, {"id": "it0138", "rel": "names"}, {"id": "it0077", "rel": "names"}, {"id": "it1744", "rel": "said_of"}]}
+{"id": "eng:airy", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "eng:al dente", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "eng:alkaline", "items": [{"id": "itx058", "rel": "cause"}, {"id": "it0149", "rel": "names"}, {"id": "it0153", "rel": "names"}, {"id": "it0150", "rel": "said_of"}, {"id": "it0151", "rel": "said_of"}, {"id": "it1446", "rel": "said_of"}]}
+{"id": "eng:appetising", "items": [{"id": "it0123", "rel": "names"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1900", "rel": "said_of"}, {"id": "it1037", "rel": "said_of"}]}
+{"id": "eng:aroma", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1705", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "eng:astringent", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0288", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0286", "rel": "said_of"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0285", "rel": "said_of"}, {"id": "it0289", "rel": "said_of"}]}
+{"id": "eng:balanced", "items": []}
+{"id": "eng:barnyard", "items": [{"id": "itx068", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "it1770", "rel": "names"}, {"id": "it1769", "rel": "names"}, {"id": "it1782", "rel": "names"}, {"id": "it1543", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:bite", "items": [{"id": "it0955", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1401", "rel": "said_of"}]}
+{"id": "eng:bite#2", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "it0965", "rel": "said_of"}, {"id": "it1538", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}]}
+{"id": "eng:bitter", "items": [{"id": "it0054", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0058", "rel": "cause"}, {"id": "it0059", "rel": "cause"}, {"id": "it0065", "rel": "names"}, {"id": "it0915", "rel": "said_of"}, {"id": "it1013", "rel": "said_of"}, {"id": "it0068", "rel": "said_of"}]}
+{"id": "eng:bittersweet", "items": [{"id": "it0064", "rel": "cause"}, {"id": "it0025", "rel": "names"}, {"id": "it1424", "rel": "said_of"}, {"id": "it0916", "rel": "said_of"}, {"id": "it0447", "rel": "said_of"}]}
+{"id": "eng:bitty", "items": [{"id": "it0412", "rel": "said_of"}, {"id": "it1562", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "eng:bland", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "eng:body", "items": [{"id": "it0124", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "eng:boozy", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0160", "rel": "names"}, {"id": "it1615", "rel": "said_of"}, {"id": "it1235", "rel": "said_of"}, {"id": "it1591", "rel": "said_of"}]}
+{"id": "eng:bouncy", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0334", "rel": "said_of"}, {"id": "it0389", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it0337", "rel": "said_of"}]}
+{"id": "eng:bouquet", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1592", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:brackish", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0098", "rel": "names"}, {"id": "it1870", "rel": "said_of"}, {"id": "it0146", "rel": "said_of"}]}
+{"id": "eng:brain freeze", "items": [{"id": "it0238", "rel": "names"}, {"id": "it0235", "rel": "names"}, {"id": "it0242", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "eng:bright", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it1416", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "eng:briny", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0094", "rel": "names"}, {"id": "it0091", "rel": "names"}, {"id": "it1925", "rel": "said_of"}, {"id": "it1026", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "eng:brittle", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0375", "rel": "said_of"}, {"id": "it1328", "rel": "said_of"}, {"id": "it1465", "rel": "said_of"}]}
+{"id": "eng:brut", "items": [{"id": "it1588", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "eng:burn", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it0160", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it1251", "rel": "said_of"}]}
+{"id": "eng:burnt", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it0071", "rel": "names"}, {"id": "it1867", "rel": "said_of"}, {"id": "it1465", "rel": "said_of"}, {"id": "it1866", "rel": "said_of"}]}
+{"id": "eng:buttery", "items": [{"id": "it1529", "rel": "cause"}, {"id": "it1525", "rel": "names"}, {"id": "it0261", "rel": "names"}, {"id": "it1443", "rel": "said_of"}, {"id": "it1379", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:chalky", "items": [{"id": "it0316", "rel": "names"}, {"id": "it1942", "rel": "names"}, {"id": "it0317", "rel": "said_of"}, {"id": "it1540", "rel": "said_of"}, {"id": "it0291", "rel": "said_of"}]}
+{"id": "eng:cheesy", "items": [{"id": "it1784", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1536", "rel": "names"}, {"id": "it1539", "rel": "names"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1790", "rel": "said_of"}]}
+{"id": "eng:chewy", "items": [{"id": "itx060", "rel": "cause"}, {"id": "itx061", "rel": "cause"}, {"id": "it0342", "rel": "said_of"}, {"id": "it0341", "rel": "said_of"}, {"id": "it0339", "rel": "said_of"}, {"id": "it0346", "rel": "said_of"}, {"id": "it0343", "rel": "said_of"}, {"id": "it0578", "rel": "said_of"}]}
+{"id": "eng:chilled", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0243", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0245", "rel": "said_of"}]}
+{"id": "eng:citrusy", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0427", "rel": "cause"}, {"id": "it0419", "rel": "names"}, {"id": "it0402", "rel": "names"}, {"id": "it0439", "rel": "names"}, {"id": "it1214", "rel": "said_of"}, {"id": "it1628", "rel": "said_of"}]}
+{"id": "eng:claggy", "items": [{"id": "it0345", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "eng:clean", "items": [{"id": "it1626", "rel": "said_of"}, {"id": "it1915", "rel": "said_of"}, {"id": "it1731", "rel": "said_of"}]}
+{"id": "eng:cloying", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0018", "rel": "names"}, {"id": "it1425", "rel": "said_of"}, {"id": "it0676", "rel": "said_of"}, {"id": "it1479", "rel": "said_of"}]}
+{"id": "eng:cold", "items": [{"id": "it0234", "rel": "names"}, {"id": "it0233", "rel": "names"}, {"id": "it0350", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "eng:complex", "items": [{"id": "it1613", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "eng:cool", "items": [{"id": "it0234", "rel": "names"}, {"id": "it0329", "rel": "said_of"}, {"id": "it1627", "rel": "said_of"}]}
+{"id": "eng:cooling", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0875", "rel": "said_of"}, {"id": "it0824", "rel": "said_of"}]}
+{"id": "eng:corked", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1090", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}, {"id": "it1161", "rel": "said_of"}]}
+{"id": "eng:crackly", "items": [{"id": "it0328", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}, {"id": "it1464", "rel": "said_of"}, {"id": "it1732", "rel": "said_of"}]}
+{"id": "eng:creamy", "items": [{"id": "it0276", "rel": "names"}, {"id": "it0273", "rel": "names"}, {"id": "it0265", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "eng:crisp", "items": [{"id": "it0327", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}, {"id": "it1718", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "eng:crisp#2", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "eng:crispy", "items": [{"id": "it1733", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1735", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}]}
+{"id": "eng:crumbly", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1442", "rel": "said_of"}, {"id": "it1543", "rel": "said_of"}, {"id": "it1439", "rel": "said_of"}]}
+{"id": "eng:crunchy", "items": [{"id": "it0969", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}, {"id": "it1361", "rel": "said_of"}, {"id": "it1303", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}]}
+{"id": "eng:crusty", "items": [{"id": "it1363", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}, {"id": "it1637", "rel": "said_of"}]}
+{"id": "eng:cut through", "items": [{"id": "it1642", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it0615", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "eng:dank", "items": [{"id": "itx005", "rel": "cause"}, {"id": "it1064", "rel": "cause"}, {"id": "it1093", "rel": "names"}, {"id": "it1104", "rel": "names"}, {"id": "it1628", "rel": "said_of"}, {"id": "it1092", "rel": "said_of"}]}
+{"id": "eng:delicate", "items": [{"id": "it1678", "rel": "said_of"}, {"id": "it0755", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}]}
+{"id": "eng:delicious", "items": []}
+{"id": "eng:dense", "items": [{"id": "it1367", "rel": "said_of"}, {"id": "it1553", "rel": "said_of"}, {"id": "it1445", "rel": "said_of"}]}
+{"id": "eng:depth", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0128", "rel": "cause"}, {"id": "it1753", "rel": "said_of"}, {"id": "it0952", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}]}
+{"id": "eng:disgusting", "items": [{"id": "it1693", "rel": "said_of"}, {"id": "it1563", "rel": "said_of"}, {"id": "it1700", "rel": "said_of"}]}
+{"id": "eng:doughy", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "eng:dry", "items": [{"id": "it1591", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:dry#2", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it0326", "rel": "said_of"}, {"id": "it1442", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "eng:earthy", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1061", "rel": "names"}, {"id": "it1062", "rel": "names"}, {"id": "it1081", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:fall-off-the-bone", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it1756", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "eng:fatty", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it0266", "rel": "names"}, {"id": "it1760", "rel": "names"}, {"id": "it0264", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}, {"id": "it1895", "rel": "said_of"}]}
+{"id": "eng:fetid", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1074", "rel": "said_of"}, {"id": "it1034", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "eng:fibrous", "items": [{"id": "it0359", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}, {"id": "it0361", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it0362", "rel": "said_of"}]}
+{"id": "eng:finish", "items": [{"id": "it0122", "rel": "names"}, {"id": "it0127", "rel": "names"}, {"id": "it1613", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:firm", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}]}
+{"id": "eng:fishy", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1893", "rel": "names"}, {"id": "it1891", "rel": "names"}, {"id": "it1909", "rel": "said_of"}, {"id": "it1898", "rel": "said_of"}, {"id": "it1935", "rel": "said_of"}]}
+{"id": "eng:fizzy", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0222", "rel": "names"}, {"id": "it0220", "rel": "names"}, {"id": "it0429", "rel": "said_of"}, {"id": "it0416", "rel": "said_of"}]}
+{"id": "eng:flabby", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "eng:flaky", "items": [{"id": "it0330", "rel": "said_of"}, {"id": "it0333", "rel": "said_of"}, {"id": "it1379", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}]}
+{"id": "eng:flat", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "eng:flavour", "items": []}
+{"id": "eng:flavourful", "items": [{"id": "it0984", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}]}
+{"id": "eng:flinty", "items": [{"id": "itx045", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1939", "rel": "names"}, {"id": "it1938", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:floral", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0778", "rel": "cause"}, {"id": "it0687", "rel": "names"}, {"id": "it0711", "rel": "names"}, {"id": "it0703", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:floury", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it1429", "rel": "said_of"}, {"id": "it0296", "rel": "said_of"}, {"id": "it1575", "rel": "said_of"}]}
+{"id": "eng:fluffy", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1388", "rel": "said_of"}, {"id": "it0973", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}]}
+{"id": "eng:fragrance", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0759", "rel": "names"}, {"id": "it0694", "rel": "said_of"}, {"id": "it0703", "rel": "said_of"}, {"id": "it1413", "rel": "said_of"}]}
+{"id": "eng:fragrant", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it1390", "rel": "said_of"}, {"id": "it0884", "rel": "said_of"}, {"id": "it0711", "rel": "said_of"}]}
+{"id": "eng:fruity", "items": [{"id": "it0567", "rel": "cause"}, {"id": "itx001", "rel": "cause"}, {"id": "it0473", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "eng:full-bodied", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1629", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "eng:funky", "items": [{"id": "it1784", "rel": "cause"}, {"id": "itx068", "rel": "cause"}, {"id": "it1542", "rel": "said_of"}, {"id": "it1903", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1548", "rel": "said_of"}]}
+{"id": "eng:fusty", "items": [{"id": "it1087", "rel": "names"}, {"id": "it1099", "rel": "said_of"}, {"id": "it1095", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "eng:gamy", "items": [{"id": "itx007", "rel": "cause"}, {"id": "itx006", "rel": "cause"}, {"id": "it1728", "rel": "names"}, {"id": "it1712", "rel": "names"}, {"id": "it1727", "rel": "said_of"}]}
+{"id": "eng:gelatinous", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0354", "rel": "names"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1746", "rel": "said_of"}]}
+{"id": "eng:gloopy", "items": [{"id": "it0318", "rel": "said_of"}, {"id": "it1480", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "eng:gooey", "items": [{"id": "it0393", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1382", "rel": "said_of"}, {"id": "it1445", "rel": "said_of"}]}
+{"id": "eng:grainy", "items": [{"id": "it0366", "rel": "said_of"}, {"id": "it0274", "rel": "said_of"}, {"id": "it1421", "rel": "said_of"}]}
+{"id": "eng:grassy", "items": [{"id": "it0833", "rel": "cause"}, {"id": "itx031", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0786", "rel": "names"}, {"id": "it0787", "rel": "names"}, {"id": "it0831", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:greasy", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}, {"id": "it1435", "rel": "said_of"}]}
+{"id": "eng:green", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0835", "rel": "cause"}, {"id": "it0993", "rel": "cause"}, {"id": "it0821", "rel": "names"}, {"id": "it0799", "rel": "names"}, {"id": "it0823", "rel": "said_of"}, {"id": "it0831", "rel": "said_of"}]}
+{"id": "eng:gristly", "items": [{"id": "it0324", "rel": "names"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "eng:gritty", "items": [{"id": "it0364", "rel": "names"}, {"id": "it1927", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}]}
+{"id": "eng:gummy", "items": [{"id": "itx061", "rel": "cause"}, {"id": "itx060", "rel": "cause"}, {"id": "it1370", "rel": "said_of"}, {"id": "it0973", "rel": "said_of"}, {"id": "it1393", "rel": "said_of"}]}
+{"id": "eng:hard", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}]}
+{"id": "eng:harsh", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0078", "rel": "names"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:hearty", "items": [{"id": "it1753", "rel": "said_of"}, {"id": "it1033", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "eng:heat", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1243", "rel": "said_of"}, {"id": "it1251", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "eng:herbaceous", "items": [{"id": "it0993", "rel": "cause"}, {"id": "it0833", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0872", "rel": "said_of"}, {"id": "it1618", "rel": "said_of"}]}
+{"id": "eng:hot", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it0254", "rel": "said_of"}]}
+{"id": "eng:hot#2", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it0167", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "eng:ice-cold", "items": [{"id": "it0232", "rel": "names"}, {"id": "it1626", "rel": "said_of"}, {"id": "it0416", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}]}
+{"id": "eng:insipid", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0458", "rel": "said_of"}]}
+{"id": "eng:juicy", "items": [{"id": "it0301", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}, {"id": "it0304", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}]}
+{"id": "eng:kick", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it1267", "rel": "said_of"}, {"id": "it1300", "rel": "said_of"}]}
+{"id": "eng:kokumi", "items": [{"id": "it0128", "rel": "cause"}, {"id": "it0129", "rel": "cause"}, {"id": "it0130", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}, {"id": "it0131", "rel": "said_of"}]}
+{"id": "eng:layered", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "eng:leathery", "items": [{"id": "it1744", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it0578", "rel": "said_of"}]}
+{"id": "eng:lekker", "items": [{"id": "it1756", "rel": "said_of"}]}
+{"id": "eng:lemony", "items": [{"id": "it0427", "rel": "cause"}, {"id": "it0450", "rel": "cause"}, {"id": "it0419", "rel": "names"}, {"id": "it0420", "rel": "names"}, {"id": "it0884", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}]}
+{"id": "eng:limp", "items": [{"id": "it1011", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}, {"id": "it0359", "rel": "said_of"}]}
+{"id": "eng:lingering", "items": [{"id": "it0280", "rel": "names"}, {"id": "it0122", "rel": "names"}, {"id": "it0130", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}, {"id": "it1675", "rel": "said_of"}]}
+{"id": "eng:lukewarm", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "eng:lumpy", "items": [{"id": "it1749", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it0973", "rel": "said_of"}]}
+{"id": "eng:mala", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0190", "rel": "names"}, {"id": "it1290", "rel": "names"}, {"id": "it1291", "rel": "said_of"}, {"id": "it1262", "rel": "said_of"}]}
+{"id": "eng:malty", "items": [{"id": "itx020", "rel": "cause"}, {"id": "it1398", "rel": "names"}, {"id": "it1399", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1629", "rel": "said_of"}]}
+{"id": "eng:mature", "items": [{"id": "it0130", "rel": "said_of"}, {"id": "it1538", "rel": "said_of"}, {"id": "it1592", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "eng:mealy", "items": [{"id": "it0370", "rel": "names"}, {"id": "it0305", "rel": "said_of"}, {"id": "it0368", "rel": "said_of"}]}
+{"id": "eng:meaty", "items": [{"id": "it1763", "rel": "cause"}, {"id": "itx013", "rel": "cause"}, {"id": "it1705", "rel": "names"}, {"id": "it1039", "rel": "said_of"}, {"id": "it1895", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "eng:medicinal", "items": [{"id": "it1880", "rel": "cause"}, {"id": "it0905", "rel": "cause"}, {"id": "it1879", "rel": "names"}, {"id": "it1971", "rel": "names"}, {"id": "it1826", "rel": "said_of"}]}
+{"id": "eng:mellow", "items": [{"id": "it0942", "rel": "said_of"}, {"id": "it1615", "rel": "said_of"}, {"id": "it1675", "rel": "said_of"}]}
+{"id": "eng:melt-in-the-mouth", "items": [{"id": "it0384", "rel": "names"}, {"id": "it1423", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it0332", "rel": "said_of"}]}
+{"id": "eng:metallic", "items": [{"id": "it0134", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it1947", "rel": "names"}, {"id": "it1949", "rel": "names"}, {"id": "it1744", "rel": "said_of"}, {"id": "it0136", "rel": "said_of"}]}
+{"id": "eng:mild", "items": [{"id": "it0165", "rel": "names"}, {"id": "it1538", "rel": "said_of"}, {"id": "it0995", "rel": "said_of"}]}
+{"id": "eng:minging", "items": [{"id": "it0954", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}, {"id": "it1563", "rel": "said_of"}]}
+{"id": "eng:minty", "items": [{"id": "it0876", "rel": "cause"}, {"id": "it0199", "rel": "cause"}, {"id": "it0873", "rel": "names"}, {"id": "it0874", "rel": "names"}, {"id": "it0880", "rel": "said_of"}, {"id": "it0878", "rel": "said_of"}]}
+{"id": "eng:moist", "items": [{"id": "it1376", "rel": "said_of"}, {"id": "it0566", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "eng:moreish", "items": [{"id": "it1392", "rel": "said_of"}, {"id": "it1313", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "eng:mouth-coating", "items": [{"id": "it0279", "rel": "names"}, {"id": "it0399", "rel": "names"}, {"id": "it1747", "rel": "said_of"}, {"id": "it1522", "rel": "said_of"}, {"id": "it1740", "rel": "said_of"}]}
+{"id": "eng:mouth-filling", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}, {"id": "it1627", "rel": "said_of"}]}
+{"id": "eng:mouth-puckering", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0044", "rel": "said_of"}, {"id": "it0982", "rel": "said_of"}, {"id": "it0489", "rel": "said_of"}]}
+{"id": "eng:mouth-watering", "items": [{"id": "it0123", "rel": "names"}, {"id": "it1713", "rel": "said_of"}, {"id": "it1718", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}]}
+{"id": "eng:mouthfeel", "items": []}
+{"id": "eng:mushy", "items": [{"id": "it0561", "rel": "said_of"}, {"id": "it1005", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}]}
+{"id": "eng:musky", "items": [{"id": "itx010", "rel": "cause"}, {"id": "itx011", "rel": "cause"}, {"id": "it1778", "rel": "names"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0499", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "eng:musty", "items": [{"id": "it1091", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1088", "rel": "names"}, {"id": "it1101", "rel": "said_of"}, {"id": "it1402", "rel": "said_of"}, {"id": "it1092", "rel": "said_of"}]}
+{"id": "eng:nippy", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it1538", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}, {"id": "it0938", "rel": "said_of"}]}
+{"id": "eng:nose", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "eng:numbing", "items": [{"id": "it0196", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0198", "rel": "cause"}, {"id": "it0197", "rel": "names"}, {"id": "it0200", "rel": "names"}, {"id": "it1262", "rel": "said_of"}]}
+{"id": "eng:nutty", "items": [{"id": "it1354", "rel": "cause"}, {"id": "itx037", "rel": "cause"}, {"id": "it1303", "rel": "names"}, {"id": "it1310", "rel": "names"}, {"id": "it1547", "rel": "said_of"}, {"id": "it1527", "rel": "said_of"}, {"id": "it1591", "rel": "said_of"}]}
+{"id": "eng:oaky", "items": [{"id": "itx039", "rel": "cause"}, {"id": "it1217", "rel": "cause"}, {"id": "it1139", "rel": "names"}, {"id": "it1140", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1614", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:odour", "items": [{"id": "it0531", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "eng:off", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1910", "rel": "cause"}, {"id": "it1563", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "eng:off-dry", "items": [{"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0023", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1596", "rel": "said_of"}]}
+{"id": "eng:oily", "items": [{"id": "it0278", "rel": "names"}, {"id": "it1898", "rel": "said_of"}, {"id": "it1309", "rel": "said_of"}, {"id": "it1895", "rel": "said_of"}]}
+{"id": "eng:one-note", "items": [{"id": "it0923", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}]}
+{"id": "eng:oozy", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it1541", "rel": "said_of"}, {"id": "it0393", "rel": "said_of"}]}
+{"id": "eng:palate cleanser", "items": [{"id": "it0425", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "eng:peaty", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx009", "rel": "cause"}, {"id": "it1827", "rel": "names"}, {"id": "it1071", "rel": "names"}, {"id": "it1826", "rel": "said_of"}, {"id": "it1822", "rel": "said_of"}]}
+{"id": "eng:peppery", "items": [{"id": "new:rotundone", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1257", "rel": "names"}, {"id": "it0968", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:petrichor", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1063", "rel": "names"}, {"id": "it0789", "rel": "names"}, {"id": "it1062", "rel": "said_of"}]}
+{"id": "eng:piping hot", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1429", "rel": "said_of"}]}
+{"id": "eng:piquant", "items": [{"id": "it1026", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "eng:pong", "items": [{"id": "it1784", "rel": "cause"}, {"id": "it1541", "rel": "said_of"}, {"id": "it0531", "rel": "said_of"}, {"id": "it1790", "rel": "said_of"}]}
+{"id": "eng:punchy", "items": [{"id": "it1651", "rel": "said_of"}, {"id": "it1026", "rel": "said_of"}]}
+{"id": "eng:pungent", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0159", "rel": "cause"}, {"id": "it0941", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}]}
+{"id": "eng:putrid", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1912", "rel": "names"}]}
+{"id": "eng:pétillant", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it1595", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "eng:racy", "items": [{"id": "it0028", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:rancid", "items": [{"id": "itx070", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it0271", "rel": "names"}, {"id": "it1352", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}, {"id": "it1435", "rel": "said_of"}]}
+{"id": "eng:rank", "items": [{"id": "it1074", "rel": "said_of"}, {"id": "it1435", "rel": "said_of"}, {"id": "it1782", "rel": "said_of"}]}
+{"id": "eng:reek", "items": [{"id": "it0940", "rel": "said_of"}, {"id": "it1839", "rel": "said_of"}, {"id": "it1838", "rel": "said_of"}]}
+{"id": "eng:refreshing", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0201", "rel": "cause"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1630", "rel": "said_of"}, {"id": "it0432", "rel": "said_of"}]}
+{"id": "eng:resinous", "items": [{"id": "it1172", "rel": "cause"}, {"id": "new:myrcene", "rel": "cause"}, {"id": "it1126", "rel": "names"}, {"id": "it1112", "rel": "names"}, {"id": "it0854", "rel": "said_of"}, {"id": "it1628", "rel": "said_of"}]}
+{"id": "eng:rich", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it1747", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "eng:rounded", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1646", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}]}
+{"id": "eng:rubbery", "items": [{"id": "it1857", "rel": "names"}, {"id": "it0340", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}, {"id": "it1738", "rel": "said_of"}]}
+{"id": "eng:runny", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}]}
+{"id": "eng:saccharine", "items": [{"id": "itx049", "rel": "cause"}, {"id": "it0012", "rel": "cause"}, {"id": "it0138", "rel": "names"}, {"id": "it0416", "rel": "said_of"}, {"id": "it1471", "rel": "said_of"}]}
+{"id": "eng:salty", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0085", "rel": "names"}, {"id": "it1431", "rel": "said_of"}, {"id": "it1897", "rel": "said_of"}, {"id": "it1661", "rel": "said_of"}]}
+{"id": "eng:sandy", "items": [{"id": "it0003", "rel": "cause"}, {"id": "it0365", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "eng:savoury", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0100", "rel": "names"}, {"id": "it1722", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "eng:scalding", "items": [{"id": "it0248", "rel": "names"}, {"id": "it0251", "rel": "names"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1436", "rel": "said_of"}]}
+{"id": "eng:scent", "items": [{"id": "it0776", "rel": "cause"}, {"id": "it0711", "rel": "names"}, {"id": "it0690", "rel": "said_of"}, {"id": "it1188", "rel": "said_of"}]}
+{"id": "eng:sharp", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0047", "rel": "names"}, {"id": "it1538", "rel": "said_of"}, {"id": "it0421", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "eng:shiok", "items": [{"id": "it1475", "rel": "said_of"}, {"id": "it1921", "rel": "said_of"}]}
+{"id": "eng:short", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1380", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}]}
+{"id": "eng:sickly", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0024", "rel": "names"}, {"id": "it1564", "rel": "said_of"}, {"id": "it1479", "rel": "said_of"}]}
+{"id": "eng:silky", "items": [{"id": "it0380", "rel": "names"}, {"id": "it0320", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:sinus-clearing", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0178", "rel": "said_of"}, {"id": "it0179", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}]}
+{"id": "eng:skunky", "items": [{"id": "new:3-methyl-2-butene-1-thiol", "rel": "cause"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1842", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "eng:slimy", "items": [{"id": "it0306", "rel": "said_of"}, {"id": "it0307", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}]}
+{"id": "eng:slippery", "items": [{"id": "it0309", "rel": "said_of"}, {"id": "it0526", "rel": "said_of"}, {"id": "it1925", "rel": "said_of"}]}
+{"id": "eng:smell", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1957", "rel": "said_of"}]}
+{"id": "eng:smelly", "items": [{"id": "it1784", "rel": "cause"}, {"id": "it1785", "rel": "said_of"}, {"id": "it1548", "rel": "said_of"}, {"id": "it1765", "rel": "said_of"}]}
+{"id": "eng:smoky", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1797", "rel": "names"}, {"id": "it1798", "rel": "names"}, {"id": "it1248", "rel": "said_of"}, {"id": "it1718", "rel": "said_of"}, {"id": "it1825", "rel": "said_of"}]}
+{"id": "eng:smooth", "items": [{"id": "it0378", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "eng:smooth#2", "items": [{"id": "it1417", "rel": "said_of"}, {"id": "it1619", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}]}
+{"id": "eng:snap", "items": [{"id": "it1424", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "eng:soapy", "items": [{"id": "it0152", "rel": "names"}, {"id": "it1970", "rel": "names"}, {"id": "it0863", "rel": "said_of"}, {"id": "it0729", "rel": "said_of"}]}
+{"id": "eng:soft", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1540", "rel": "said_of"}, {"id": "it1738", "rel": "said_of"}]}
+{"id": "eng:soggy", "items": [{"id": "it1380", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}, {"id": "it1396", "rel": "said_of"}]}
+{"id": "eng:sour", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0042", "rel": "names"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0045", "rel": "said_of"}, {"id": "it1562", "rel": "said_of"}]}
+{"id": "eng:sparkling", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0221", "rel": "names"}, {"id": "it1954", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}]}
+{"id": "eng:spicy", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1199", "rel": "cause"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1250", "rel": "said_of"}, {"id": "it1444", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "eng:spongy", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "eng:springy", "items": [{"id": "itx065", "rel": "cause"}, {"id": "itx060", "rel": "cause"}, {"id": "it0334", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}]}
+{"id": "eng:spritzy", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "eng:squeaky", "items": [{"id": "it1545", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1555", "rel": "said_of"}]}
+{"id": "eng:squelchy", "items": [{"id": "it0305", "rel": "said_of"}, {"id": "it0461", "rel": "said_of"}]}
+{"id": "eng:squidgy", "items": [{"id": "it1445", "rel": "said_of"}, {"id": "it0544", "rel": "said_of"}, {"id": "it1492", "rel": "said_of"}]}
+{"id": "eng:stale", "items": [{"id": "itx021", "rel": "cause"}, {"id": "it0297", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "eng:starchy", "items": [{"id": "it0139", "rel": "cause"}, {"id": "it0318", "rel": "names"}, {"id": "it0142", "rel": "said_of"}, {"id": "it0562", "rel": "said_of"}, {"id": "it0972", "rel": "said_of"}]}
+{"id": "eng:stench", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "eng:sticky", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0346", "rel": "names"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0347", "rel": "said_of"}, {"id": "it1756", "rel": "said_of"}]}
+{"id": "eng:stink", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1690", "rel": "said_of"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "eng:stodgy", "items": [{"id": "it0669", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1453", "rel": "said_of"}]}
+{"id": "eng:stone-cold", "items": [{"id": "it0253", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}, {"id": "it1364", "rel": "said_of"}]}
+{"id": "eng:stringy", "items": [{"id": "it0359", "rel": "said_of"}, {"id": "it0515", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}]}
+{"id": "eng:stringy#2", "items": [{"id": "it0394", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}]}
+{"id": "eng:strong", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}]}
+{"id": "eng:succulent", "items": [{"id": "it1711", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "eng:sugary", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0005", "rel": "names"}, {"id": "it0365", "rel": "names"}, {"id": "it1489", "rel": "said_of"}, {"id": "it1479", "rel": "said_of"}, {"id": "it0416", "rel": "said_of"}]}
+{"id": "eng:sulphurous", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "itx044", "rel": "cause"}, {"id": "it1853", "rel": "names"}, {"id": "it1690", "rel": "names"}, {"id": "it0954", "rel": "said_of"}, {"id": "it1849", "rel": "said_of"}, {"id": "it1951", "rel": "said_of"}]}
+{"id": "eng:sweet", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0515", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "eng:sweet and salty", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0101", "rel": "names"}, {"id": "it1392", "rel": "said_of"}, {"id": "it1456", "rel": "said_of"}]}
+{"id": "eng:sweet and sour", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0052", "rel": "names"}, {"id": "it0546", "rel": "said_of"}, {"id": "it0514", "rel": "said_of"}]}
+{"id": "eng:swicy", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it1299", "rel": "said_of"}]}
+{"id": "eng:syrupy", "items": [{"id": "it0351", "rel": "names"}, {"id": "it0007", "rel": "names"}, {"id": "it1471", "rel": "names"}, {"id": "it1646", "rel": "said_of"}, {"id": "it0589", "rel": "said_of"}]}
+{"id": "eng:tangy", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0037", "rel": "names"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1637", "rel": "said_of"}, {"id": "it1756", "rel": "said_of"}]}
+{"id": "eng:tannic", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0285", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:tart", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0469", "rel": "said_of"}, {"id": "it0982", "rel": "said_of"}, {"id": "it0602", "rel": "said_of"}]}
+{"id": "eng:taste", "items": []}
+{"id": "eng:tasteless", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0388", "rel": "said_of"}]}
+{"id": "eng:tender", "items": [{"id": "it1711", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}, {"id": "it0994", "rel": "said_of"}]}
+{"id": "eng:tepid", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0349", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "eng:thick", "items": [{"id": "it0352", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "eng:thin", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "eng:thin#2", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}, {"id": "it0350", "rel": "said_of"}]}
+{"id": "eng:tingly", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0185", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0191", "rel": "names"}, {"id": "it0192", "rel": "names"}, {"id": "it1262", "rel": "said_of"}, {"id": "it0225", "rel": "said_of"}, {"id": "it0880", "rel": "said_of"}]}
+{"id": "eng:tinny", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0137", "rel": "names"}, {"id": "it0985", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "eng:toasty", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1364", "rel": "names"}, {"id": "it1408", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}, {"id": "it1339", "rel": "said_of"}]}
+{"id": "eng:toothsome", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1401", "rel": "said_of"}]}
+{"id": "eng:tough", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it0969", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}]}
+{"id": "eng:umami", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0113", "rel": "names"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1664", "rel": "said_of"}, {"id": "it1044", "rel": "said_of"}]}
+{"id": "eng:unctuous", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0283", "rel": "names"}, {"id": "it0264", "rel": "said_of"}, {"id": "it1746", "rel": "said_of"}]}
+{"id": "eng:velvety", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0377", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "eng:vinegary", "items": [{"id": "it1649", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1642", "rel": "names"}, {"id": "it0035", "rel": "names"}, {"id": "it1647", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "eng:viscous", "items": [{"id": "it0351", "rel": "names"}, {"id": "it0347", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0263", "rel": "said_of"}]}
+{"id": "eng:warm", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "eng:warming", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it1225", "rel": "said_of"}, {"id": "it1270", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}]}
+{"id": "eng:watery", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "eng:waxy", "items": [{"id": "it1978", "rel": "names"}, {"id": "it0313", "rel": "names"}, {"id": "it0312", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "eng:waxy#2", "items": [{"id": "it0142", "rel": "said_of"}, {"id": "it0972", "rel": "said_of"}]}
+{"id": "eng:weak", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1418", "rel": "said_of"}, {"id": "it0478", "rel": "said_of"}]}
+{"id": "eng:well-seasoned", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "eng:wersh", "items": [{"id": "it1394", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0489", "rel": "said_of"}]}
+{"id": "eng:whiff", "items": [{"id": "it0940", "rel": "said_of"}, {"id": "it1642", "rel": "said_of"}, {"id": "it1835", "rel": "said_of"}]}
+{"id": "eng:wishy-washy", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it0478", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "eng:woody", "items": [{"id": "it1170", "rel": "cause"}, {"id": "it1171", "rel": "cause"}, {"id": "it1135", "rel": "names"}, {"id": "it1148", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}]}
+{"id": "eng:woody#2", "items": [{"id": "it1022", "rel": "said_of"}, {"id": "it0977", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}]}
+{"id": "eng:yeasty", "items": [{"id": "it1633", "rel": "names"}, {"id": "it1634", "rel": "names"}, {"id": "it1638", "rel": "said_of"}, {"id": "it1630", "rel": "said_of"}, {"id": "it1588", "rel": "said_of"}]}
+{"id": "eng:zingy", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0436", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}, {"id": "it0431", "rel": "said_of"}]}

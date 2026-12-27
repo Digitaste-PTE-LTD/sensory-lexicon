@@ -1,0 +1,152 @@
+{
+ "duden": {
+  "cite": "Dudenredaktion. Duden online.",
+  "url": "https://www.duden.de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dwds": {
+  "cite": "Berlin-Brandenburgische Akademie der Wissenschaften. DWDS, Digitales Wörterbuch der deutschen Sprache.",
+  "url": "https://www.dwds.de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dwi_sem": {
+  "cite": "Deutsches Weininstitut. Deutsche Weine: Seminarhandbuch (grape descriptions, tasting vocabulary, glossary).",
+  "url": "https://deutscheWeine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yumda_ws": {
+  "cite": "Yumda Lexikon. Weinsprache (alphabetical list of German wine terms).",
+  "url": "https://www.yumda.com/de/lexikon/Weinsprache.html",
+  "type": "encyclopedia article",
+  "licence": "cited as reference only"
+ },
+ "gwg_wein": {
+  "cite": "G wie Gastro. Weinbeschreibung leicht gemacht: So beschreiben Sie Weine professionell.",
+  "url": "https://g-wie-gastro.de/abteilungen/service/wein-wissen/weinbeschreibung/",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wpde_wein": {
+  "cite": "Wikipedia (German). Weinsprache.",
+  "url": "https://de.wikipedia.org/wiki/Weinsprache",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA 4.0"
+ },
+ "eu2019_33": {
+  "cite": "Commission Delegated Regulation (EU) 2019/33, Annex III: terms for sugar content of sparkling and other wines.",
+  "url": "https://legislation.gov.uk/eur/2019/33/annex/III/2018-10-17/data.xht",
+  "type": "regulation",
+  "licence": "public legal text"
+ },
+ "schuetzengarten": {
+  "cite": "Brauerei Schützengarten, St. Gallen. Anleitung zur Bierdegustation.",
+  "url": "https://www.schuetzengarten.ch/downloads/bierdegustation-anleitung.pdf",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "srf_bier": {
+  "cite": "SRF Kassensturz Espresso. Das Bier-Glossar.",
+  "url": "https://www.srf.ch/sendungen/kassensturz-espresso/services/das-bier-glossar",
+  "type": "broadcaster glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "doemens_drink": {
+  "cite": "Doemens. Drinkability in der Praxis. Brauwelt 15/2026.",
+  "url": "https://doemens.org//uploads/2026/07/bw-15_2026_drinkability-in-der-praxis.pdf",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dlg_sinne": {
+  "cite": "DLG e.V. Sinnesphysiologie. DLG-Expertenwissen 1/2009.",
+  "url": "https://typo3.dlg.org/fileadmin/downloads/lebensmittel/themen/publikationen/expertenwissen/lebensmittelsensorik/2009_1_Expertenwissen_Sinnesphysiologie.pdf",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "appenzeller": {
+  "cite": "Sortenorganisation Appenzeller Käse. Factsheet Räss-Käse, 2024.",
+  "url": "https://cms.appenzeller.ch/fileadmin/data/user_upload/APP_Factsheet_Raesskaese_A4_d_2024.pdf",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lto_bier": {
+  "cite": "Legal Tribune Online. BGH zur Lebensmittelwerbung: Bier darf nicht als bekömmlich angepriesen werden (BGH, 17 May 2018, I ZR 252/16).",
+  "url": "https://www.lto.de/recht/hintergruende/h/bgh-izr25216-werbung-bier-bekoemmlich-gesundheitsbezogene-angabe-alkohol",
+  "type": "legal news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "utopia_hirn": {
+  "cite": "Utopia. Hirnfrost: Warum du Kältekopfschmerz bekommst und wie du dich schützt.",
+  "url": "https://utopia.de/ratgeber/hirnfrost-warum-du-kaeltekopfschmerz-bekommst-und-wie-du-dich-schuetzt_387775",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wp_sh": {
+  "cite": "Wikipedia (English). Schleswig-Holstein cuisine.",
+  "url": "https://en.wikipedia.org/wiki/Schleswig-Holstein_cuisine",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA 4.0"
+ },
+ "deutschland_bl": {
+  "cite": "deutschland.de. Deutschland: Bundesländer, kulinarische Rundreise (Schleswig-Holstein, Thüringen, Rheinland-Pfalz).",
+  "url": "https://www.deutschland.de/de/topic/leben/deutschland-bundeslaender-kulinarische-rundreise",
+  "type": "government portal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wpde_rhein": {
+  "cite": "Wikipedia (German). Rheinische Küche.",
+  "url": "https://de.wikipedia.org/wiki/Rheinische_K%C3%BCche",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wpde_frank": {
+  "cite": "Wikipedia (German). Fränkische Küche.",
+  "url": "https://de.wikipedia.org/wiki/Fr%C3%A4nkische_K%C3%BCche",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wpde_schwaeb": {
+  "cite": "Wikipedia (German). Schwäbische Küche.",
+  "url": "https://de.wikipedia.org/wiki/Schw%C3%A4bische_K%C3%BCche",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wpde_saechs": {
+  "cite": "Wikipedia (German). Sächsische Küche.",
+  "url": "https://de.wikipedia.org/wiki/S%C3%A4chsische_K%C3%BCche",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA 4.0"
+ },
+ "tasteatlas_bay": {
+  "cite": "TasteAtlas. Most popular food in Bavaria.",
+  "url": "https://www.tasteatlas.com/most-popular-food-in-bavaria",
+  "type": "food database",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aforum_oest": {
+  "cite": "Austria-Forum, AustriaWiki. Österreichische Küche.",
+  "url": "https://austria-forum.org/af/AustriaWiki/%C3%96sterreichische_K%C3%BCche",
+  "type": "encyclopedia article",
+  "licence": "CC BY-SA"
+ },
+ "eda_ch": {
+  "cite": "Federal Department of Foreign Affairs, Switzerland. About Switzerland: regional specialities.",
+  "url": "https://www.aboutswitzerland.eda.admin.ch/en/regional-specialities",
+  "type": "government portal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_deu": {
+  "cite": "Compiler's judgement from general current German usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "compiler_deu": {
+  "cite": "Compiler's synthesis (cuisines of the German-speaking area): sensory description written from general knowledge; the opened reference pages cover dishes and ingredients only.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

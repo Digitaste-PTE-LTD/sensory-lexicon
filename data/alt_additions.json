@@ -1,0 +1,963 @@
+{
+ "ind": {
+  "kriuk": [
+   "keriuk"
+  ],
+  "sangit": [
+   "sengit"
+  ],
+  "lembek": [
+   "lembik"
+  ],
+  "suam-suam kuku": [
+   "suam"
+  ]
+ },
+ "hin": {
+  "पनीला": [
+   "पनियाल"
+  ],
+  "खुरदरा": [
+   "खुरखुरा"
+  ],
+  "लिसलिसा": [
+   "लिस्सापन"
+  ],
+  "गमकना": [
+   "गमक",
+   "गमकीला"
+  ],
+  "महकना": [
+   "महकीला"
+  ],
+  "कुरकुरा": [
+   "कुरकुराहट"
+  ],
+  "बदमज़ा": [
+   "बदज़ायका"
+  ],
+  "खौलता हुआ": [
+   "उबलता हुआ"
+  ],
+  "एक तार की चाशनी": [
+   "दो तार की चाशनी"
+  ],
+  "सड़ायँध": [
+   "सड़ांध"
+  ],
+  "भुना": [
+   "भुनी"
+  ],
+  "जला हुआ": [
+   "जली"
+  ]
+ },
+ "rus": {
+  "пресный": [
+   "пресноватый"
+  ],
+  "терпкий": [
+   "терпковатый",
+   "терпкость"
+  ],
+  "вкусный": [
+   "вкусненький"
+  ],
+  "вонь": [
+   "вонючий"
+  ],
+  "благоухание": [
+   "благоухать"
+  ],
+  "ароматный": [
+   "благоуханный"
+  ],
+  "малосольный": [
+   "слабосолёный"
+  ],
+  "склизкий": [
+   "осклизлый",
+   "ослизлый"
+  ],
+  "лежалый": [
+   "залежалый"
+  ],
+  "заветренный": [
+   "обветренный"
+  ],
+  "гармоничный": [
+   "сбалансированный"
+  ],
+  "сивушный": [
+   "сивуха"
+  ],
+  "резиновый": [
+   "резинистый"
+  ],
+  "солёный": [
+   "солёность"
+  ]
+ },
+ "spa": {
+  "astringente": [
+   "astringencia"
+  ],
+  "áspero": [
+   "aspereza"
+  ],
+  "duro": [
+   "dureza"
+  ],
+  "firme": [
+   "firmeza"
+  ],
+  "elástico": [
+   "elasticidad"
+  ],
+  "jugoso": [
+   "jugosidad",
+   "zumoso"
+  ],
+  "crujiente": [
+   "crujencia"
+  ],
+  "crocante": [
+   "crocancia"
+  ],
+  "picoso": [
+   "picosidad"
+  ],
+  "hedor": [
+   "hediondez"
+  ],
+  "fétido": [
+   "fetidez"
+  ],
+  "apestar": [
+   "apestoso"
+  ],
+  "hediondo": [
+   "hediento"
+  ],
+  "almizclado": [
+   "almizcle"
+  ],
+  "fibroso": [
+   "hebroso"
+  ],
+  "mazacotudo": [
+   "amazacotado"
+  ],
+  "pútrido": [
+   "putrefacto"
+  ],
+  "avinagrado": [
+   "vinagroso"
+  ]
+ },
+ "por": {
+  "bodum": [
+   "budum"
+  ],
+  "mofo": [
+   "mofado",
+   "mofento"
+  ],
+  "bafio": [
+   "bafiento"
+  ],
+  "ranço": [
+   "rançoso"
+  ],
+  "frutado": [
+   "frutal"
+  ],
+  "inhaca": [
+   "nhaca"
+  ],
+  "macio": [
+   "maciez"
+  ],
+  "cremoso": [
+   "cremosidade"
+  ],
+  "dormência": [
+   "dormente"
+  ],
+  "esfarelento": [
+   "esfarelar"
+  ],
+  "empapado": [
+   "empapar"
+  ],
+  "fedorento": [
+   "malcheiroso"
+  ]
+ },
+ "arb": {
+  "شهي": [
+   "مشهي"
+  ],
+  "فواح": [
+   "فايح"
+  ],
+  "خنين": [
+   "خنة"
+  ],
+  "عفن": [
+   "مخمج"
+  ],
+  "زنخ": [
+   "سنخ"
+  ],
+  "هلامي": [
+   "جيلاتيني"
+  ],
+  "بالشطة": [
+   "مشطشط"
+  ],
+  "مكمكم": [
+   "مكمخ"
+  ]
+ },
+ "ita": {
+  "croccante": [
+   "croccantezza"
+  ],
+  "piccante": [
+   "piccantezza"
+  ],
+  "scrocchiare": [
+   "scrocchiante",
+   "crocchiare"
+  ],
+  "stopposo": [
+   "stoppaccioso"
+  ],
+  "dolce": [
+   "dolcezza"
+  ],
+  "aspro": [
+   "asprezza"
+  ],
+  "acerbo": [
+   "acerbità"
+  ],
+  "sapido": [
+   "sapidità"
+  ],
+  "saporito": [
+   "saporoso"
+  ],
+  "appiccicoso": [
+   "appiccicaticcio"
+  ],
+  "agrumato": [
+   "agrumoso"
+  ],
+  "tanfo": [
+   "tanfata",
+   "tanfoso"
+  ],
+  "muffa": [
+   "ammuffito"
+  ],
+  "rancido": [
+   "irrancidito"
+  ],
+  "allappare": [
+   "allappante"
+  ],
+  "moscio": [
+   "ammosciato"
+  ],
+  "corposo": [
+   "di corpo"
+  ],
+  "filante": [
+   "filare"
+  ],
+  "ossidato": [
+   "maderizzato"
+  ],
+  "raschiare la gola": [
+   "graffiare la gola",
+   "raspare la gola"
+  ],
+  "pulire la bocca": [
+   "sgrassare la bocca"
+  ],
+  "erbaceo": [
+   "erboso"
+  ],
+  "minerale": [
+   "mineralità"
+  ],
+  "attacco": [
+   "ingresso"
+  ],
+  "finale": [
+   "chiusura"
+  ],
+  "goudron": [
+   "catrame"
+  ],
+  "granuloso": [
+   "granelloso"
+  ],
+  "sabbioso": [
+   "renoso"
+  ],
+  "lievito": [
+   "lievitoso"
+  ],
+  "appestare": [
+   "appestante"
+  ],
+  "floreale": [
+   "fiorito"
+  ],
+  "fruttato": [
+   "fruttoso"
+  ],
+  "maleodorante": [
+   "maleodoroso",
+   "maleolente"
+  ],
+  "mentolato": [
+   "mentoso"
+  ],
+  "olezzo": [
+   "olezzante"
+  ]
+ },
+ "eng": {
+  "gloopy": [
+   "gloppy"
+  ],
+  "silky": [
+   "silken"
+  ],
+  "snap": [
+   "snappy"
+  ],
+  "barnyard": [
+   "barny"
+  ],
+  "tasteless": [
+   "savourless"
+  ],
+  "fusty": [
+   "frowsty"
+  ],
+  "limp": [
+   "flaccid"
+  ],
+  "strong": [
+   "powerful"
+  ],
+  "reek": [
+   "reeking"
+  ],
+  "squashy": [
+   "smushy",
+   "smooshy"
+  ],
+  "rotten": [
+   "rotted"
+  ]
+ },
+ "fra": {
+  "acide": [
+   "acidité malique",
+   "acidité citrique"
+  ],
+  "aigre": [
+   "aigreur"
+  ],
+  "astringent": [
+   "astringence"
+  ],
+  "tendre": [
+   "tendreté"
+  ],
+  "juteux": [
+   "jutosité"
+  ],
+  "onctueux": [
+   "onctuosité"
+  ],
+  "fade": [
+   "fadasse",
+   "fadeur"
+  ],
+  "tiède": [
+   "tiédasse"
+  ],
+  "croustillant": [
+   "croustiller",
+   "croustillance"
+  ],
+  "filant": [
+   "filer"
+  ],
+  "arracher la gueule": [
+   "ça arrache"
+  ],
+  "bouchonné": [
+   "goût de bouchon"
+  ],
+  "arrière-goût": [
+   "après-goût",
+   "rétrogoût"
+  ],
+  "tremblotant": [
+   "tremblant"
+  ],
+  "tannique": [
+   "tanin"
+  ],
+  "équilibré": [
+   "équilibre"
+  ]
+ },
+ "jpn": {
+  "脂っこい": [
+   "油っぽい"
+  ],
+  "カチカチ": [
+   "かちんこちん"
+  ],
+  "シャキシャキ": [
+   "しゃっきり"
+  ],
+  "ふっくら": [
+   "ふっくり"
+  ],
+  "ほくほく": [
+   "ほくっ"
+  ],
+  "きしきし": [
+   "ギシギシ"
+  ],
+  "こく": [
+   "コク深い"
+  ],
+  "ぷりぷり": [
+   "ぷりっ",
+   "ぷりん",
+   "ぷりんぷりん"
+  ],
+  "ぷるぷる": [
+   "ぷるん",
+   "ぷるんぷるん"
+  ],
+  "ぷにぷに": [
+   "ぷにゅぷにゅ",
+   "ぷにょぷにょ"
+  ],
+  "もちもち": [
+   "もちっ"
+  ],
+  "しこしこ": [
+   "しこっ"
+  ],
+  "ふかふか": [
+   "ふかっ"
+  ],
+  "ぶよぶよ": [
+   "ぶよっ",
+   "ぶわぶわ"
+  ],
+  "くにゃくにゃ": [
+   "くにゃっ",
+   "くにゃり",
+   "くにょくにょ"
+  ],
+  "ぬるぬる": [
+   "ぬるっ",
+   "ぬるり",
+   "ぬめっ",
+   "ぬたっ"
+  ],
+  "ねばねば": [
+   "ねばつく",
+   "ねばっ"
+  ],
+  "べたべた": [
+   "べとつく"
+  ],
+  "にちゃにちゃ": [
+   "にちゃっ",
+   "ねちゃっ",
+   "ねちょねちょ"
+  ],
+  "べちゃべちゃ": [
+   "べちゃり",
+   "べちょっ",
+   "ぺちゃっ",
+   "ぺちゃり"
+  ],
+  "ざらざら": [
+   "ざらり"
+  ],
+  "とろり": [
+   "とろっ"
+  ],
+  "さらさら": [
+   "さらっ"
+  ],
+  "じゅわっと": [
+   "ジュワジュワ"
+  ],
+  "しゅわしゅわ": [
+   "シュワッ"
+  ],
+  "コリコリ": [
+   "コリッ"
+  ],
+  "ゴリゴリ": [
+   "ゴリッ"
+  ],
+  "ザクザク": [
+   "ザクッ"
+  ],
+  "シャリシャリ": [
+   "シャリッ"
+  ],
+  "ジャリジャリ": [
+   "ジャリッ"
+  ],
+  "ぱさぱさ": [
+   "ぱさっ"
+  ],
+  "ぼそぼそ": [
+   "ぼそっ",
+   "ぽそっ"
+  ],
+  "もそもそ": [
+   "もそっ"
+  ],
+  "ふんわり": [
+   "ふんわか"
+  ],
+  "ふわふわ": [
+   "ぷわぷわ"
+  ],
+  "ねとねと": [
+   "ぬとっ"
+  ],
+  "しっとり": [
+   "しとっ"
+  ],
+  "きれ": [
+   "ピン",
+   "はね"
+  ],
+  "ぬくい": [
+   "ぬくとい"
+  ],
+  "硫黄臭": [
+   "腐卵臭",
+   "硫化水素臭"
+  ],
+  "ひんやり": [
+   "冷やっと"
+  ],
+  "泥臭い": [
+   "土臭"
+  ]
+ },
+ "tur": {
+  "tatlımsı": [
+   "tatlıca"
+  ],
+  "acımsı": [
+   "acırak",
+   "acımtrak"
+  ],
+  "zehir gibi": [
+   "ağı gibi"
+  ],
+  "tatsız tuzsuz": [
+   "tadı tuzu yok"
+  ],
+  "baharatlı": [
+   "baharlı",
+   "baharatımsı"
+  ],
+  "sımsıcak": [
+   "sıcacık"
+  ],
+  "pütürlü": [
+   "pürtüklü"
+  ],
+  "tel tel": [
+   "lif lif"
+  ],
+  "sünger gibi": [
+   "süngerimsi",
+   "süngersi"
+  ],
+  "kat kat": [
+   "yaprak yaprak"
+  ],
+  "katı": [
+   "kaskatı"
+  ],
+  "kuru": [
+   "kupkuru"
+  ],
+  "cıvık": [
+   "cıvımak"
+  ],
+  "koyu": [
+   "koyulaşmak"
+  ],
+  "kütür kütür": [
+   "kütürdemek",
+   "küyür küyür"
+  ],
+  "kıtır": [
+   "kıtırdamak"
+  ],
+  "yapışkan": [
+   "epişik"
+  ],
+  "hamur gibi": [
+   "hamursu",
+   "hamurumsu"
+  ],
+  "bayat": [
+   "bayatlamak"
+  ],
+  "odunsu": [
+   "ağaçsı",
+   "odunumsu"
+  ],
+  "akışkan": [
+   "akıcı"
+  ],
+  "sakız gibi": [
+   "sakızımsı"
+  ],
+  "lapa": [
+   "lapamsı"
+  ],
+  "lastik gibi": [
+   "lastiğimsi"
+  ],
+  "küf kokmak": [
+   "küfümsü"
+  ],
+  "toprak kokusu": [
+   "toprağımsı"
+  ],
+  "topaklanmak": [
+   "topaklı"
+  ],
+  "kof": [
+   "fıs"
+  ],
+  "yumuşacık": [
+   "yumuş yumuş"
+  ],
+  "rayiha": [
+   "rayihalı"
+  ],
+  "burcu burcu": [
+   "burcu"
+  ],
+  "ıtırlı": [
+   "ıtır"
+  ],
+  "serin": [
+   "serinlik"
+  ],
+  "ferah": [
+   "ferahlık"
+  ],
+  "şekerlenmek": [
+   "şekerlenme"
+  ],
+  "ilacımsı": [
+   "ilaç kokusu",
+   "medikal"
+  ],
+  "midesi bulanmak": [
+   "mide bulandırıcı"
+  ],
+  "leş gibi": [
+   "leş"
+  ],
+  "mis gibi": [
+   "mis"
+  ],
+  "rutubet kokusu": [
+   "rutubetli"
+  ],
+  "isli": [
+   "dumanlı"
+  ]
+ },
+ "tha": {
+  "หนุบหนับ": [
+   "หนุบ ๆ"
+  ],
+  "อบอวล": [
+   "อวล"
+  ],
+  "ติดปลายลิ้น": [
+   "ติดลิ้น"
+  ],
+  "แข็งโป๊ก": [
+   "แข็งเป๊ก"
+  ],
+  "เหนอะหนะ": [
+   "เหนียวเหนอะหนะ"
+  ],
+  "ลื่น": [
+   "ลื่นปรื๊ด"
+  ],
+  "กระด้าง": [
+   "แข็งกระด้าง"
+  ],
+  "หอมหวาน": [
+   "หวานหอม"
+  ],
+  "ถึงเครื่อง": [
+   "เครื่องถึง"
+  ],
+  "เปรี้ยวจี๊ด": [
+   "เปรี้ยวปี๋"
+  ],
+  "ฉุน": [
+   "ฉุนกึก"
+  ],
+  "ขื่น": [
+   "ฮืน"
+  ]
+ },
+ "deu": {
+  "klitschig": [
+   "klietschig"
+  ],
+  "Petrolton": [
+   "petrolig"
+  ],
+  "Korkton": [
+   "Korkgeschmack"
+  ],
+  "eklig": [
+   "ekelig"
+  ],
+  "stinken": [
+   "stinkig"
+  ],
+  "kribbeln": [
+   "kribbelig"
+  ],
+  "brennen": [
+   "brennend"
+  ],
+  "müffeln": [
+   "muffelig",
+   "müffelnd"
+  ],
+  "dumpf": [
+   "dumpfig"
+  ],
+  "Mief": [
+   "miefig"
+  ],
+  "gärig": [
+   "gärend"
+  ],
+  "faulig": [
+   "verfault"
+  ],
+  "gammelig": [
+   "gammlig"
+  ],
+  "letschert": [
+   "lätschig"
+  ]
+ },
+ "kor": {
+  "달콤하다": [
+   "달곰하다",
+   "다달하다"
+  ],
+  "달큼하다": [
+   "달금하다"
+  ],
+  "다디달다": [
+   "달디달다"
+  ],
+  "달짝지근하다": [
+   "달짜근하다"
+  ],
+  "달보드레하다": [
+   "들부드레하다"
+  ],
+  "달콤쌉싸름하다": [
+   "달곰쌉쌀하다",
+   "달곰씁쓸하다"
+  ],
+  "새콤달콤하다": [
+   "새큼달큼하다",
+   "달콤새큼하다"
+  ],
+  "시척지근하다": [
+   "시지근하다"
+  ],
+  "쌉싸름하다": [
+   "씁쓰름하다",
+   "씁쓰레하다"
+  ],
+  "떨떠름하다": [
+   "떫더름하다"
+  ],
+  "떫다": [
+   "떫디떫다",
+   "떫은맛"
+  ],
+  "짭조름하다": [
+   "짭짜름하다",
+   "짭짜래하다"
+  ],
+  "간간하다": [
+   "간간짭짤하다"
+  ],
+  "찝찔하다": [
+   "찝찌름하다"
+  ],
+  "매콤하다": [
+   "매큼하다",
+   "매옴하다"
+  ],
+  "얼큰하다": [
+   "알큰하다",
+   "얼근하다"
+  ],
+  "맛있다": [
+   "맛나다"
+  ],
+  "맛깔스럽다": [
+   "맛깔지다"
+  ],
+  "제맛": [
+   "참맛",
+   "본맛"
+  ],
+  "비릿하다": [
+   "비리척지근하다"
+  ],
+  "설익다": [
+   "설다"
+  ],
+  "질척하다": [
+   "질퍽하다"
+  ],
+  "물컹하다": [
+   "몰캉하다"
+  ],
+  "아작아작": [
+   "아그작아그작"
+  ],
+  "달다": [
+   "단맛"
+  ],
+  "짜다": [
+   "짠맛"
+  ],
+  "시다": [
+   "신맛"
+  ],
+  "쓰다": [
+   "쓴맛"
+  ],
+  "산패": [
+   "기름산패취"
+  ],
+  "소독내": [
+   "소독약냄새"
+  ],
+  "콩 비린내": [
+   "콩비린맛"
+  ],
+  "화하다": [
+   "화한맛"
+  ],
+  "화끈하다": [
+   "화끈거리다"
+  ],
+  "기름내": [
+   "기름냄새"
+  ],
+  "전 내": [
+   "기름 쩐내"
+  ],
+  "녹진하다": [
+   "눅진눅진하다"
+  ],
+  "살살 녹다": [
+   "사르르"
+  ],
+  "쫀득하다": [
+   "쫀득거리다"
+  ],
+  "들러붙다": [
+   "이에 붙다"
+  ]
+ },
+ "cmn": {
+  "酸甜": [
+   "甜酸"
+  ],
+  "臊": [
+   "骚",
+   "骚味"
+  ],
+  "筋道": [
+   "筋斗"
+  ],
+  "爽滑": [
+   "滑爽"
+  ],
+  "蓬松": [
+   "膨松"
+  ],
+  "脆嫩": [
+   "嫩脆"
+  ],
+  "脆嘣嘣": [
+   "脆崩"
+  ],
+  "收敛性": [
+   "收敛感"
+  ],
+  "水滋滋": [
+   "水渍渍"
+  ],
+  "有嚼头": [
+   "有嚼劲"
+  ],
+  "热乎": [
+   "热乎乎"
+  ],
+  "受潮": [
+   "回潮"
+  ],
+  "层次": [
+   "层次感"
+  ],
+  "唇齿留香": [
+   "口齿生香",
+   "满口留香"
+  ],
+  "冲鼻": [
+   "攻鼻"
+  ]
+ }
+}

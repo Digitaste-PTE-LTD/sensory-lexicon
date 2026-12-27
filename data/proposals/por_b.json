@@ -1,0 +1,15 @@
+{
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡胀发软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "米饭、面包、炸物等淀粉食物吸进太多水或汤汁，涨烂而失去形状和口感。",
+   "en": "What happens to rice, bread or fried food that takes up too much water or sauce: it swells, collapses and loses its bite."
+  },
+  "words": [
+   "por:empapado"
+  ],
+  "why": "Same key as the Japanese proposal, which this supports. Empapado is the first complaint about rice in Brazil and also covers soaked bread and batter. ax76 is about crisp food in damp air, ax74 about how grains hold together, and neither names the excess water."
+ }
+}

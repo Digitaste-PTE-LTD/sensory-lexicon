@@ -1,0 +1,23 @@
+{
+ "ax06.s0": {"status": "word", "words": ["hin:कसाना", "hin:तँबियाना", "hin:पितराना", "hin:लोहाना"], "note": "Bronze, copper, brass and now iron each have a verb. Blood and tins still go by source."},
+ "ax09": {"status": "word", "words": ["hin:खार", "hin:क्षारीय"], "note": "The technical adjective now has a card beside the noun."},
+ "ax10.s0": {"status": "word", "words": ["hin:मिर्चीला"], "note": "Was source_only. Chilli has a settled adjective; ginger, black pepper and garlic heat still go by source."},
+ "ax16": {"status": "word", "words": ["hin:बुलबुलेदार", "hin:सुरसुराहट"], "note": "Was source_only. Term of the published Hindi snack-texture lexicon; speech mostly says gais vālā."},
+ "ax16.s0": {"status": "word", "words": ["hin:बुलबुलेदार", "hin:फेनिल"], "note": "Was source_only. फेनिल पेय is the glossary term for a fizzy drink."},
+ "ax16.s1": {"status": "word", "words": ["hin:गैस निकल जाना", "hin:सुरसुराहट", "hin:सनसनाहट"], "note": "The prickle of bubbles now has a word; fine and coarse bubbles do not."},
+ "ax19.s1": {"status": "word", "words": ["hin:विकृतगंधिता"], "note": "Was unsure. School and glossary term for rancidity, unknown in kitchen speech, which only says that the oil smells old."},
+ "ax24": {"status": "word", "words": ["hin:मोमी"], "note": "Was source_only. Dictionary adjective; its food use rests on the Hindi snack-texture lexicon."},
+ "ax25": {"status": "word", "words": ["hin:पाउडर जैसा", "hin:आटे जैसा"], "note": "Was source_only. Built on an open pattern, but both are consensus terms of the Hindi focus group."},
+ "ax33": {"status": "word", "words": ["hin:जमना", "hin:जिलेटिनी", "hin:थलथलाना", "hin:थक्का"], "note": "The gel now has a technical adjective, a verb for its wobble and a noun for the firm set piece."},
+ "ax36": {"status": "word", "words": ["hin:आटे जैसा"], "note": "Was unsure. The published lexicon gives आटा सा for mealy; खसखसा touches it from the sandy side."},
+ "ax40": {"status": "word", "words": ["hin:मुँह में घुल जाना", "hin:घुलनशील"], "note": "The property (soluble) beside the act of melting away."},
+ "ax46": {"status": "word", "words": ["hin:अनन्नासी"], "note": "Was source_only. Pineapple alone has a dictionary adjective of taste; mango and the rest go by source."},
+ "ax46.s0": {"status": "word", "words": ["hin:अनन्नासी"], "note": "Was source_only. Pineapple only."},
+ "ax48": {"status": "word", "words": ["hin:किशमिशी"], "note": "Was source_only. Raisin only."},
+ "ax48.s0": {"status": "word", "words": ["hin:किशमिशी"], "note": "Was source_only."},
+ "ax56.s3": {"status": "word", "words": ["hin:छौंक", "hin:तड़का", "hin:बघार", "hin:अचारी", "hin:हिंगाइन"], "note": "Raw asafoetida has a dictionary word of its own, though its currency today is not confirmed."},
+ "ax59": {"status": "word", "words": ["hin:गुड़ीला", "hin:पगना"], "note": "Was source_only. Jaggery sweetness and sugar coating; caramel itself remains a loan."},
+ "ax59.s1": {"status": "word", "words": ["hin:गुड़ीला"], "note": "Was source_only."},
+ "ax59.s3": {"status": "word", "words": ["hin:पगना"], "note": "Was source_only. The word names the candied coat, not a sweet-shop smell."},
+ "ax61": {"status": "word", "words": ["hin:ख़मीरी", "hin:सड़ायँध", "hin:बास", "hin:किण्वित", "hin:बजबजाना"], "note": "A neutral technical word now stands between good ferment and spoilage."}
+}

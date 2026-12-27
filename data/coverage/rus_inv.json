@@ -1,0 +1,265 @@
+{
+ "ax00.s1": {
+  "status": "word",
+  "words": [
+   "rus:сахариновый"
+  ],
+  "note": "adjective of saccharin, a dictionary word that speakers rate as a taste; still nothing for other sweeteners"
+ },
+ "ax19.s0": {
+  "status": "word",
+  "words": [
+   "rus:масляный"
+  ],
+  "note": "butter and vegetable oil share one adjective; lard and other fats still go by name"
+ },
+ "ax44.s0": {
+  "status": "word",
+  "words": [
+   "rus:апельсиновый"
+  ],
+  "note": "listed as a smell descriptor in a 2026 dissertation and as a brandy shade in the wine standard"
+ },
+ "ax44.s1": {
+  "status": "word",
+  "words": [
+   "rus:лимонный"
+  ],
+  "note": "the academic dictionary cites it with запах; taste and smell both"
+ },
+ "ax45.s0": {
+  "status": "word",
+  "words": [
+   "rus:малиновый",
+   "rus:клубничный",
+   "rus:земляничный"
+  ],
+  "note": "garden and wild strawberry are two words; wine standard and dictionary"
+ },
+ "ax45.s1": {
+  "status": "word",
+  "words": [
+   "rus:черносмородиновый"
+  ],
+  "note": "berry and leaf; tea and wine standards"
+ },
+ "ax45.s2": {
+  "status": "word",
+  "words": [
+   "rus:клюквенный",
+   "rus:рябиновый"
+  ],
+  "note": "bog cranberry as sourness, rowan as bitter and tart; other berries by regular adjective"
+ },
+ "ax46.s0": {
+  "status": "word",
+  "words": [
+   "rus:ананасовый"
+  ],
+  "note": "shade of taste in the wine standard"
+ },
+ "ax46.s1": {
+  "status": "word",
+  "words": [
+   "rus:кокосовый"
+  ],
+  "note": "rated as taste and smell by speakers; no trade list found"
+ },
+ "ax46.s2": {
+  "status": "word",
+  "words": [
+   "rus:банановый"
+  ],
+  "note": "rated as taste and smell by speakers; ordinary word for the ester in wheat beer"
+ },
+ "ax46.s3": {
+  "status": "word",
+  "words": [
+   "rus:дынный"
+  ],
+  "note": "shade in the wine and brandy lists"
+ },
+ "ax47.s0": {
+  "status": "word",
+  "words": [
+   "rus:персиковый",
+   "rus:вишнёвый"
+  ],
+  "note": "tea and wine standards; вишня is the sour cherry"
+ },
+ "ax47.s1": {
+  "status": "word",
+  "words": [
+   "rus:яблочный",
+   "rus:грушевый"
+  ],
+  "note": "the dictionary cites яблочный with запах; pear is a wine shade"
+ },
+ "ax48.s0": {
+  "status": "word",
+  "words": [
+   "rus:изюмный"
+  ],
+  "note": "the dictionary cites it with вкус"
+ },
+ "ax48.s1": {
+  "status": "word",
+  "words": [
+   "rus:финиковый"
+  ],
+  "note": "the only word, rated as a taste by speakers; medium confidence"
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "rus:жасминовый",
+   "rus:ландышевый"
+  ],
+  "note": "study list of smell descriptors; the dictionary cites ландышевый with запах"
+ },
+ "ax49.s2": {
+  "status": "word",
+  "words": [
+   "rus:лавандовый",
+   "rus:фиалковый"
+  ],
+  "note": "wine and brandy lists; the dictionary cites фиалковый with запах"
+ },
+ "ax51.s0": {
+  "status": "word",
+  "words": [
+   "rus:укропный",
+   "rus:лавровый"
+  ],
+  "note": "dill and bay are both cited with запах in the dictionary; basil, thyme and rosemary by name"
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "rus:чесночный",
+   "rus:луковый"
+  ],
+  "note": "smell of onion and taste of onion are both dictionary examples; garlic in a study list and as a milk taint"
+ },
+ "ax52.s1": {
+  "status": "word",
+  "words": [
+   "rus:капустный"
+  ],
+  "note": "boiled or soured cabbage; sauerkraut is a listed wine taint"
+ },
+ "ax52.s2": {
+  "status": "word",
+  "words": [
+   "rus:картофельный"
+  ],
+  "note": "taste-dominant for speakers; also the name of a bread and a coffee fault"
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "rus:томатный"
+  ],
+  "note": "rated as taste and smell by speakers; помидорный for the green smell of the plant"
+ },
+ "ax52.s4": {
+  "status": "word",
+  "words": [
+   "rus:щавелевый"
+  ],
+  "note": "sorrel; the dictionary cites it with вкус"
+ },
+ "ax55.s1": {
+  "status": "word",
+  "words": [
+   "rus:анисовый",
+   "rus:тминный"
+  ],
+  "note": "aniseed and caraway"
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "rus:ванильный"
+  ],
+  "note": "spirits standard, study list, dictionary"
+ },
+ "ax55.s4": {
+  "status": "word",
+  "words": [
+   "rus:пряничный"
+  ],
+  "note": "honey spice cake; пряный is the spice alone"
+ },
+ "ax56.s2": {
+  "status": "word",
+  "words": [
+   "rus:имбирный"
+  ],
+  "note": "spice shade in the brandy list"
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "rus:арахисовый"
+  ],
+  "note": "brandy list; соевый only as a reproach"
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "rus:маковый"
+  ],
+  "note": "poppy seed is a shade of taste in the wine standard; sunflower and sesame by name"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "rus:шоколадный",
+   "rus:кофейный"
+  ],
+  "note": "spirits and wine standards"
+ },
+ "ax58.s4": {
+  "status": "word",
+  "words": [
+   "rus:кондитерский"
+  ],
+  "note": "smell of a pastry shop, rated as taste and smell by speakers"
+ },
+ "ax59.s3": {
+  "status": "word",
+  "words": [
+   "rus:конфетный"
+  ],
+  "note": "rated as taste and smell by speakers"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "rus:сырный"
+  ],
+  "note": "merit in the cheese standard, defect in the butter vocabulary"
+ },
+ "ax61.s6": {
+  "status": "word",
+  "words": [
+   "rus:чайный"
+  ],
+  "note": "rated as taste and smell by speakers"
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "rus:печёночный"
+  ],
+  "note": "liver only; blood and marrow by name"
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "rus:крабовый"
+  ],
+  "note": "mostly surimi sticks; shrimp, oyster and crayfish by name"
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "nutty-rich": {
+  "domain": "taste",
+  "zh": "醇香（坚果椰浆味）",
+  "en": "Nutty-rich taste (man)",
+  "desc": {
+   "zh": "椰浆、炒花生、腰果、芋头、臭豆和脆青芒果共有的圆润醇香，越嚼越想吃。当作一种味道来说，不是油腻，也不限于坚果。",
+   "en": "The rounded, faintly sweet, moreish taste shared by coconut cream, roasted peanuts, cashews, taro, stink beans and crunchy green eating mango. It is spoken of as a taste: not greasiness, and not limited to nuts."
+  },
+  "words": [
+   "tha:มัน",
+   "tha:หวานมัน",
+   "tha:เค็มมัน"
+  ],
+  "why": "ax19 is fat as texture, ax57 is nut aroma, ax46.s1 is coconut aroma, ax07 is starch; none holds a taste that joins them. Thai counts it among its basic tastes, all four regions share it, and speakers rate it more warmly than any other. Part B's tha:หอมมัน is the matching aroma."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐或鱼露放得够不够。",
+   "en": "Whether the salt or fish sauce in a dish falls short of, meets or passes the right point."
+  },
+  "words": [
+   "tha:อ่อนเค็ม",
+   "tha:จืด#2",
+   "tha:เค็มปี๋"
+  ],
+  "why": "Same key as the Spanish, Korean, Hindi, Italian and Portuguese proposals, which it supports. The salty anchors describe only salt that is present."
+ },
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以没加糖为内容的说法，如纯牛奶。泰语用的是范围更大的“没加料的那一种”。",
+   "en": "Absence of sweetness as a quality, as in unsweetened milk. Thai reaches it through a wider sense: the plain member of a pair, which may be unsalted, unsweetened or without chilli."
+  },
+  "words": [
+   "tha:จืด#3"
+  ],
+  "why": "Same key as the English proposal and its followers. Partial support only: the Thai word is broader than not sweet."
+ },
+ "water-taste": {
+  "domain": "taste",
+  "zh": "水的味道",
+  "en": "Taste of water",
+  "desc": {
+   "zh": "水按味道分淡水、半咸水、咸水，各有其名。",
+   "en": "Kinds of water told apart by taste: fresh, brackish and salt, each with its own word."
+  },
+  "words": [
+   "tha:กร่อย",
+   "tha:จืด#3"
+  ],
+  "why": "Same key as the Arabic and Hindi proposals. Thai has a three-way set chuet, kroi, khem for water, and kroi exists for nothing else in its literal sense."
+ },
+ "clean-cloying": {
+  "domain": "whole",
+  "zh": "清爽与腻",
+  "en": "Clean versus cloying",
+  "desc": {
+   "zh": "油、椰浆、糖过了头，让人吃不下去，以及怎样把它切断。",
+   "en": "Fat, coconut or sugar carried past the point where one can go on eating, and the ways of cutting it."
+  },
+  "words": [
+   "tha:เลี่ยน",
+   "tha:เอียน",
+   "tha:ตัดเลี่ยน"
+  ],
+  "why": "Same key as the Japanese and Korean proposals. Thai fills the cloying end with two words, one for fat and one for sugar, plus a verb for the cure."
+ },
+ "acrid-egumi": {
+  "domain": "chem",
+  "zh": "戟喉的生涩",
+  "en": "Acrid throat-catch",
+  "desc": {
+   "zh": "芋梗、没煮透的竹笋、菠萝带来的扎舌刺喉、发痒发苦的感觉，要靠焯水、泡盐水去掉。",
+   "en": "The itch, rasp and queasy rawness of taro stems, under-boiled bamboo shoots and pineapple on tongue and throat, removed by boiling or brining."
+  },
+  "words": [
+   "tha:ขื่น",
+   "tha:คันคอ",
+   "tha:กัดลิ้น"
+  ],
+  "why": "Same key as the Japanese, Korean and Hindi proposals. Thai has a taste adjective for the raw side of it and set phrases for the itch and the bite."
+ },
+ "tangy-spiced": {
+  "domain": "whole",
+  "zh": "酸辣咸香齐来",
+  "en": "Tangy, hot and salty at once",
+  "desc": {
+   "zh": "酸、辣、咸一齐冲上来，过瘾、还想再吃，是一种整体味型。",
+   "en": "Sour, hot and salty arriving together with a thrill and a wish for more: a whole flavour type, not one taste."
+  },
+  "words": [
+   "tha:แซ่บ",
+   "tha:จัดจ้าน"
+  ],
+  "why": "Same key as the Hindi proposal. In standard Thai saep has narrowed to exactly this, and it is the central word of som tam, larb and tom saep."
+ },
+ "body-relief": {
+  "domain": "whole",
+  "zh": "下肚后的舒坦",
+  "en": "Bodily relief after eating",
+  "desc": {
+   "zh": "热汤让喉咙鼻子一松，冷饮让人心里一爽：说的是身体的反应。",
+   "en": "Hot soup that opens throat and nose, a cold drink that revives the heart: the body's response, not taste or temperature."
+  },
+  "words": [
+   "tha:โล่งคอ",
+   "tha:ชื่นใจ"
+  ],
+  "why": "Same key as the Korean proposal. Thai covers both the hot and the cold route to relief."
+ },
+ "thermal-nature": {
+  "domain": "whole",
+  "zh": "食物的寒热之性",
+  "en": "Heating or cooling nature",
+  "desc": {
+   "zh": "食物使人上火还是降火，与入口温度无关。",
+   "en": "Whether a food brings on or relieves internal heat, whatever its serving temperature."
+  },
+  "words": [
+   "tha:แก้ร้อนใน"
+  ],
+  "why": "Same key as the Hindi proposal. Everyday speech in Thailand has ron nai, internal heat, and a class of drinks sold to relieve it."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰也不热的饮料，点单时要专门说明。",
+   "en": "A drink neither chilled nor hot, which has to be asked for."
+  },
+  "words": [
+   "tha:ไม่เย็น"
+  ],
+  "why": "Same key as the Spanish, French, Italian, Portuguese and Hindi proposals. Thai names it by denying the default: not cold."
+ }
+}

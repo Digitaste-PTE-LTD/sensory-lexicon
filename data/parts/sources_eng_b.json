@@ -1,0 +1,140 @@
+{
+ "camb": {
+  "cite": "Cambridge Dictionary (online English dictionary). Cambridge University Press & Assessment. Accessed December 2026.",
+  "url": "https://dictionary.cambridge.org/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mw": {
+  "cite": "Merriam-Webster.com Dictionary. Merriam-Webster. Accessed December 2026.",
+  "url": "https://www.merriam-webster.com/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mw_wordplay": {
+  "cite": "Merriam-Webster. Tasty only in afterthought: 6 words that didn't always describe food. Accessed December 2026.",
+  "url": "https://www.merriam-webster.com/wordplay/6-words-that-didnt-always-describe-food",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "szczesniak1963": {
+  "cite": "Szczesniak, A. S. (1963). Classification of textural characteristics. Journal of Food Science, 28(4), 385-389.",
+  "url": "https://doi.org/10.1111/j.1365-2621.1963.tb00215.x",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "spence2015": {
+  "cite": "Spence, C. (2015). Eating with our ears: assessing the importance of the sounds of consumption on our perception and enjoyment of multisensory flavour experiences. Flavour, 4, 3.",
+  "url": "https://doi.org/10.1186/2044-7248-4-3",
+  "type": "journal article",
+  "licence": "CC BY 4.0"
+ },
+ "iastate": {
+  "cite": "Iowa State University Digital Press. Food preparation laboratory manual, Appendix A: terms used in evaluating food products. Accessed December 2026.",
+  "url": "https://iastate.pressbooks.pub/foodpreparationlab/chapter/appendix-a-terms-used-in-evaluating-food-products/",
+  "type": "textbook",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "acs2025": {
+  "cite": "American Cheese Society. Lexicon and glossary of cheese judging terms, May 2025 update.",
+  "url": "https://cheesesociety.org/assets/Lexicon_May-2025-update.pdf",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "beerwheel": {
+  "cite": "Beer flavour wheel, after Meilgaard, M. C., Dalgliesh, C. E., & Clapperton, J. F. (1979), Beer flavour terminology, Journal of the Institute of Brewing, 85(1), 38-42. Term list on brewery.org.",
+  "url": "https://brewery.org/library/FlavW.html",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "asbc": {
+  "cite": "American Society of Brewing Chemists. ASBC beer flavor wheel, second edition: expanded list of terms, 2023.",
+  "url": "https://asbcnet.org/publications/Documents/ASBC%20Wheel%20Chart.pdf",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ioc": {
+  "cite": "International Olive Council. COI/T.20/Doc. No 15/Rev. 11. Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, 2024.",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/07/III-2.2.COI-T20-Doc.-15-REV-11-2024_EN.pdf",
+  "type": "standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "whiskymag": {
+  "cite": "Whisky Magazine. Tasting wheel. Accessed December 2026.",
+  "url": "https://www.whiskymag.com/articles/tasting-wheel/",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lee2001": {
+  "cite": "Lee, K.-Y. M., Paterson, A., Piggott, J. R., & Richardson, G. D. (2001). Origins of flavour in whiskies and a revised flavour wheel: a review. Journal of the Institute of Brewing, 107(5), 287-313.",
+  "url": "https://doi.org/10.1002/j.2050-0416.2001.tb00099.x",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wp_wine": {
+  "cite": "Wikipedia contributors. Wine tasting descriptors. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Wine_tasting_descriptors",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_winefault": {
+  "cite": "Wikipedia contributors. Wine fault. Wikipedia, the free encyclopedia. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Wine_fault",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "awri_flint": {
+  "cite": "Australian Wine Research Institute. Technical note: first steps in understanding the formation and preservation of struck flint aroma in wine. Technical Review.",
+  "url": "https://www.awri.com.au/information_services/technical_review/technical-notes/first-steps-in-understanding-the-formation-and-preservation-of-struck-flint-aroma-in-wine/",
+  "type": "technical note",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nst": {
+  "cite": "Now Smell This. Perfume glossary. Accessed December 2026.",
+  "url": "https://nstperfume.com/perfume-glossary/",
+  "type": "trade lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sbacl2024": {
+  "cite": "Murphy, L. (2024). Stodgy and claggy. Separated by a common language.",
+  "url": "https://separatedbyacommonlanguage.blogspot.com/2024/06/stodgy-and-claggy.html",
+  "type": "blog",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gbc_potato": {
+  "cite": "Great British Chefs. Potato variety guide. Accessed December 2026.",
+  "url": "https://www.greatbritishchefs.com/features/potato-variety-guide",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "huffuk_halloumi": {
+  "cite": "HuffPost UK (2024). I just found out why halloumi squeaks, and it's surprisingly chemical.",
+  "url": "https://huffingtonpost.co.uk/entry/why-halloumi-squeaks_uk_67347eafe4b0c06fd0e3fdc2",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "weber_ribs": {
+  "cite": "Weber. Insider tips from a certified BBQ judge. Accessed December 2026.",
+  "url": "https://www.weber.com/SG/en/blog/burning-questions/insider-tips-from-a-certified-bbq-judge/weber-29758.html",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wp_qtexture": {
+  "cite": "Wikipedia contributors. Q texture. Wikipedia, the free encyclopedia.",
+  "url": "https://en.wikipedia.org/wiki/Q_texture",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wcr": {
+  "cite": "World Coffee Research. Sensory lexicon.",
+  "url": "https://worldcoffeeresearch.org/download/5806d8c7-cd7c-4882-a81a-2850bd6fbd36",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "usage_eng": {
+  "cite": "Editor's judgement of current English usage in menus, recipes, tasting notes and conversation, December 2026. Used where the food sense is in everyday circulation but no reference consulted states it.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

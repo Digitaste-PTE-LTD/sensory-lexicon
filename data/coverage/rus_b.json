@@ -1,0 +1,1360 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "rus:жирный",
+   "rus:маслянистый",
+   "rus:сальный"
+  ],
+  "note": "three steps from neutral to disgusted"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "named by the fat: сливочное масло, свиное сало, гусиный жир; сало itself is a food, not a quality"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "rus:прогорклый",
+   "rus:салистый"
+  ],
+  "note": "two kinds of oxidised fat kept apart; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "rus:сливочный",
+   "rus:кремовый"
+  ],
+  "note": "сливочный for taste and smell, кремовый recently for texture"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "rus:маслянистый",
+   "rus:сальный",
+   "rus:обволакивающий"
+  ],
+  "note": ""
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "rus:терпкий",
+   "rus:вяжущий",
+   "rus:вязать"
+  ],
+  "note": "cards are in part A; вязкий is also said of persimmon"
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "by example: хурма вяжет, крепкий чай, черёмуха; танины in wine"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "rus:вязать",
+   "rus:бархатистый"
+  ],
+  "note": "coarse end вязать, silky end бархатистый; шелковистые танины is a wine phrase"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "rus:сухой",
+   "rus:пересушенный",
+   "rus:заветренный"
+  ],
+  "note": ""
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "rus:сухой",
+   "rus:всухомятку"
+  ],
+  "note": "всухомятку names eating dry food as a habit"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "rus:сочный",
+   "rus:хрумкий"
+  ],
+  "note": "хрумкий joins juice and crunch; water without flavour is водянистый (part A)"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "rus:сочный",
+   "rus:хрумкий"
+  ],
+  "note": "хрумкий joins juice and crunch; water without flavour is водянистый (part A)"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "rus:скользкий",
+   "rus:склизкий"
+  ],
+  "note": "neutral and disgusted; no word of praise"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "rus:скользкий",
+   "rus:склизкий"
+  ],
+  "note": "the local exemplar is the pickled butter mushroom; слизистый is used of invalid gruels"
+ },
+ "ax24": {
+  "status": "source_only",
+  "words": [],
+  "note": "восковой, как воск; no settled food word. The dull waxy side of oxidised butter is салистый"
+ },
+ "ax24.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "восковой налёт на яблоке, как свечка"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "rus:мучнистый"
+  ],
+  "note": "floury dryness; chalk is only a comparison, как мел"
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "как мел, порошковый, вкус порошка"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "rus:твёрдый",
+   "rus:мягкий",
+   "rus:плотный",
+   "rus:крепкий#2",
+   "rus:тугой",
+   "rus:дряблый",
+   "rus:вялый",
+   "rus:ядрёный#2",
+   "rus:чёрствый"
+  ],
+  "note": "full scale, with a separate pair for sound and limp produce"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "rus:твёрдый",
+   "rus:мягкий",
+   "rus:плотный",
+   "rus:крепкий#2",
+   "rus:тугой",
+   "rus:дряблый",
+   "rus:вялый"
+  ],
+  "note": "full scale, with a separate pair for sound and limp produce"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "rus:хрустящий",
+   "rus:хрусткий",
+   "rus:хрумкий",
+   "rus:хрупкий",
+   "rus:хрустящая корочка"
+  ],
+  "note": "sound words against words for breaking; dry and juicy crunch separated in the standard"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "rus:хрустящий",
+   "rus:хрусткий",
+   "rus:хрумкий",
+   "rus:хрупкий"
+  ],
+  "note": "sound words against words for breaking; dry and juicy crunch separated in the standard"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "rus:песочный",
+   "rus:слоёный",
+   "rus:хрупкий"
+  ],
+  "note": "short and layered dough are two named classes"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "rus:песочный",
+   "rus:слоёный"
+  ],
+  "note": ""
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "rus:упругий",
+   "rus:эластичный",
+   "rus:резиновый"
+  ],
+  "note": "plain description or fault; no term that prizes bounce"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "rus:упругий",
+   "rus:эластичный",
+   "rus:резиновый"
+  ],
+  "note": "plain description or fault; no term that prizes bounce"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "rus:жёсткий",
+   "rus:жилистый",
+   "rus:резиновый",
+   "rus:тягучий"
+  ],
+  "note": "only faults or stretch; no word for pleasant chewiness"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "rus:резиновый",
+   "rus:тягучий"
+  ],
+  "note": "squid and soft sweets"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "rus:липкий",
+   "rus:клейкий",
+   "rus:вязкий"
+  ],
+  "note": "surface, self-binding, and dragging stickiness"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "rus:липкий",
+   "rus:клейкий",
+   "rus:вязкий"
+  ],
+  "note": "surface, self-binding, and dragging stickiness"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "rus:густой",
+   "rus:жидкий",
+   "rus:вязкий",
+   "rus:крутой"
+  ],
+  "note": "крутой is the far end, for dough and porridge"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "rus:густой",
+   "rus:жидкий",
+   "rus:вязкий",
+   "rus:крутой"
+  ],
+  "note": "крутой is the far end, for dough and porridge"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "rus:студенистый"
+  ],
+  "note": "from студень, meat jelly; желеобразный is the bookish synonym"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "rus:студенистый"
+  ],
+  "note": "from студень, meat jelly; желеобразный is the bookish synonym"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "rus:волокнистый",
+   "rus:жилистый",
+   "rus:деревянистый"
+  ],
+  "note": "plant fibre, meat sinew and woodiness kept apart"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "rus:волокнистый",
+   "rus:жилистый",
+   "rus:деревянистый"
+  ],
+  "note": "plant fibre, meat sinew and woodiness kept apart"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "rus:зернистый",
+   "rus:песчанистый",
+   "rus:комковатый"
+  ],
+  "note": ""
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "rus:песчанистый",
+   "rus:зернистый",
+   "rus:скрипеть на зубах"
+  ],
+  "note": ""
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "rus:мучнистый",
+   "rus:разваристый",
+   "rus:рассыпчатый",
+   "rus:ватный"
+  ],
+  "note": "praise for potatoes, blame for apples"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "rus:разваристый",
+   "rus:рассыпчатый",
+   "rus:мучнистый"
+  ],
+  "note": ""
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "rus:пышный",
+   "rus:воздушный",
+   "rus:пористый",
+   "rus:ноздреватый"
+  ],
+  "note": "well developed, tied to yeast baking"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "rus:пышный",
+   "rus:воздушный",
+   "rus:пористый",
+   "rus:ноздреватый"
+  ],
+  "note": "well developed, tied to yeast baking"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "rus:однородный",
+   "rus:бархатистый",
+   "rus:кремовый",
+   "rus:нежный"
+  ],
+  "note": ""
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "rus:однородный",
+   "rus:бархатистый",
+   "rus:кремовый",
+   "rus:нежный"
+  ],
+  "note": ""
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "rus:таять во рту"
+  ],
+  "note": "fixed phrase; adjective тающий"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "rus:таять во рту"
+  ],
+  "note": "fixed phrase; adjective тающий"
+ },
+ "ax40": {
+  "status": "none",
+  "words": [],
+  "note": "растворимый only names instant coffee and the like; dissolving on the tongue is described with таять"
+ },
+ "ax40.s0": {
+  "status": "none",
+  "words": [],
+  "note": "растворимый only names instant coffee and the like; dissolving on the tongue is described with таять"
+ },
+ "ax41": {
+  "status": "none",
+  "words": [],
+  "note": "free phrases: лопается во рту, брызжет соком; no settled word, although caviar is a national food"
+ },
+ "ax41.s0": {
+  "status": "none",
+  "words": [],
+  "note": "free phrases: лопается во рту, брызжет соком; no settled word, although caviar is a national food"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "rus:тягучий"
+  ],
+  "note": "also the verb тянуться, said of cheese"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "rus:тягучий"
+  ],
+  "note": "also the verb тянуться, said of cheese"
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "rus:обволакивающий",
+   "rus:сальный",
+   "rus:въедливый"
+  ],
+  "note": "coating, greasy film, clinging smell; aftertaste is in part A"
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "rus:обволакивающий",
+   "rus:сальный"
+  ],
+  "note": ""
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "rus:цитрусовый"
+  ],
+  "note": "tasting and perfume notes"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: апельсиновый, мандариновый; mandarins stand for New Year"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: лимонный, с лимоном"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: лаймовый; the fruit is recent"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: грейпфрутовый, бергамотовый"
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "products by name"
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "rus:ягодный"
+  ],
+  "note": "berries are a class apart from фрукты in Russian"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: клубничный, малиновый, земляничный, клюквенный"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: черничный, ежевичный; чёрная смородина is the wine note"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: облепиховый, брусничный, рябиновый; familiar fruits with no quality word"
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: виноградный, мускатный"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: запах варенья"
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "rus:фруктовый"
+  ],
+  "note": "broad term; тропические фрукты is the tasting group"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: ананасовый, манговый"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: кокосовый"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: банановый"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: дынный, арбузный"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "products by name"
+ },
+ "ax47": {
+  "status": "word",
+  "words": [
+   "rus:фруктовый"
+  ],
+  "note": ""
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: вишнёвый, абрикосовый, сливовый, персиковый"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: яблочный, грушевый; антоновка is a byword for apple scent"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: запах варенья, компота"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах сухофруктов, familiar from dried-fruit compote; no adjective"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: изюмный; тона чернослива in wine"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах фиников"
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression for salted or sour dried fruit"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах кекса с изюмом, цукатов"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "rus:цветочный",
+   "rus:благоухание",
+   "rus:душистый"
+  ],
+  "note": ""
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: жасминовый, ландышевый, запах черёмухи"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: пахнет розой; розовый is a colour first"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: сиреневый is a colour; пахнет сиренью, лавандовый"
+ },
+ "ax49.s3": {
+  "status": "word",
+  "words": [
+   "rus:медовый"
+  ],
+  "note": "honeyed blossom; also липовый, запах липы"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах герани, бузины, хризантем"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "rus:шлейф"
+  ],
+  "note": "sillage; soap and powder by name: пахнет мылом, пудрой"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "rus:травянистый",
+   "rus:духмяный"
+  ],
+  "note": ""
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "rus:травянистый",
+   "rus:духмяный"
+  ],
+  "note": "cut grass and hay are named in full: скошенная трава, сено"
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "rus:банный"
+  ],
+  "note": "steamed birch leaf only; other leaves by name, as смородиновый лист"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "rus:травянистый"
+  ],
+  "note": "unripe fruit is зелёный in tasting talk; огуречный for cucumber"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах ботвы, помидорной рассады"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "rus:мятный",
+   "rus:полынный",
+   "rus:аптечный"
+  ],
+  "note": ""
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: укропный, пахнет укропом, базиликом"
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "rus:мятный",
+   "rus:ментоловый"
+  ],
+  "note": "leaf against crystal menthol; ментоловый is in part A"
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "imported herbs by name"
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "rus:полынный",
+   "rus:аптечный"
+  ],
+  "note": ""
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product: травяной бальзам"
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: овощной"
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: чесночный, луковый; пахнет чесноком"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "пахнет капустой, the proverbial stairwell smell; капустный"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: картофельный, морковный"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: томатный, огуречный"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "пахнет щавелем, зеленью"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "by name"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "rus:грибной",
+   "rus:землистый",
+   "rus:затхлый",
+   "rus:прелый"
+  ],
+  "note": "a strong field"
+ },
+ "ax53.s0": {
+  "status": "word",
+  "words": [
+   "rus:грибной"
+  ],
+  "note": ""
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "rus:землистый",
+   "rus:прелый",
+   "rus:тина",
+   "rus:сырость"
+  ],
+  "note": "pond weed is the reference for muddy fish"
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "rus:землистый"
+  ],
+  "note": ""
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "rus:затхлый",
+   "rus:сырость",
+   "rus:спёртый"
+  ],
+  "note": "musty, damp and stuffy are three words"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "пахнет погребом, болотом"
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "rus:древесный",
+   "rus:хвойный",
+   "rus:смолистый"
+  ],
+  "note": ""
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "rus:хвойный",
+   "rus:смолистый",
+   "rus:ладан"
+  ],
+  "note": "needles and resin separated"
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "rus:древесный",
+   "rus:банный"
+  ],
+  "note": "oak: дубовый"
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "perfumery terms by material"
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "rus:дегтярный"
+  ],
+  "note": "leather itself is кожаный or пахнет кожей"
+ },
+ "ax54.s4": {
+  "status": "word",
+  "words": [
+   "rus:банный"
+  ],
+  "note": ""
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "rus:пряный"
+  ],
+  "note": "card is in part A"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: коричный, гвоздичный, кардамонный"
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: анисовый, тминный, кориандровый"
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: ванильный"
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "rus:пряный"
+  ],
+  "note": "card is in part A"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "пряничный, запах пряников"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "rus:пряный",
+   "rus:перчёный"
+  ],
+  "note": "cards are in part A"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах острого перца"
+ },
+ "ax56.s1": {
+  "status": "word",
+  "words": [
+   "rus:перчёный"
+  ],
+  "note": "part A"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: имбирный, горчичный; пахнет хреном"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах зиры, карри"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "rus:резкий",
+   "rus:едкий"
+  ],
+  "note": "cards are in part A; ammonia also нашатырный"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "rus:ореховый"
+  ],
+  "note": "walnut and hazelnut are the default nut; almond миндальный"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "rus:ореховый"
+  ],
+  "note": "walnut and hazelnut are the default nut; almond миндальный"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: арахисовый, гороховый, бобовый"
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "пахнет семечками, the smell of unrefined sunflower oil; кунжутный"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "rus:прогорклый"
+  ],
+  "note": "rancid nuts only"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "rus:хлебный",
+   "rus:солодовый",
+   "rus:поджаристый"
+  ],
+  "note": ""
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "rus:хлебный",
+   "rus:дух",
+   "rus:духмяный"
+  ],
+  "note": "бисквитный in the tea standard for bread crust"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "rus:солодовый"
+  ],
+  "note": ""
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: кофейный, шоколадный"
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "rus:поджаристый",
+   "rus:чад"
+  ],
+  "note": "appetising crust against choking fumes; жареный by name"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах выпечки"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "rus:медовый",
+   "rus:топлёный"
+  ],
+  "note": ""
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "rus:топлёный"
+  ],
+  "note": "milk only; карамельный is the regular adjective, жаристый the tea tasters' term"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах жжёного сахара, патоки"
+ },
+ "ax59.s2": {
+  "status": "word",
+  "words": [
+   "rus:медовый"
+  ],
+  "note": ""
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: карамельный, пахнет леденцами"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах печёных яблок"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "rus:сливочный",
+   "rus:топлёный"
+  ],
+  "note": ""
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "rus:сливочный",
+   "rus:топлёный"
+  ],
+  "note": "baked milk has a word of its own; молочный for plain milk"
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: сырный"
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "кисломолочный names the food class and appears in the cheese standard as a note"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "by dish"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by plant"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "rus:букет",
+   "rus:прокиснуть",
+   "rus:квашеный"
+  ],
+  "note": "the taste side is in part A"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "rus:букет"
+  ],
+  "note": "винный запах for wine in general"
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "drinks not part of the food culture"
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "rus:сивушный",
+   "rus:перегар"
+  ],
+  "note": "raw spirit and the morning after"
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "regular pattern: relative adjective in -ный or -овый with запах or вкус, or пахнуть plus instrumental: дрожжевой, пивной, квасной"
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "rus:квашеный"
+  ],
+  "note": "part A; уксусный for vinegar"
+ },
+ "ax61.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах соевого соуса"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах чая; tea standard terms name defects, as мешочный, sackcloth"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "rus:тухлый",
+   "rus:сивушный"
+  ],
+  "note": "rotten egg and fusel; ацетоновый by name"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "rus:тухлый",
+   "rus:душок",
+   "rus:прелый",
+   "rus:прокиснуть"
+  ],
+  "note": "from the first whiff to rot; прокиснуть is in part A"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "rus:палёный",
+   "rus:псина",
+   "rus:душок"
+  ],
+  "note": "animal and taint only; no quality word for good meat smell"
+ },
+ "ax62.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах мяса, баранины; бараний"
+ },
+ "ax62.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах курицы, яиц; no word for raw egg smell"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "пахнет кровью, печёнкой"
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "rus:душок"
+  ],
+  "note": "only for meat that is turning; шашлык by name"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "rus:псина",
+   "rus:палёный"
+  ],
+  "note": "псина is wet dog in one word; козлиный, мускусный by source"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "rus:перегар",
+   "rus:разить",
+   "rus:спёртый",
+   "rus:амбре"
+  ],
+  "note": "sweat is named: запах пота"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "rus:дымный",
+   "rus:с дымком",
+   "rus:гарь",
+   "rus:чад",
+   "rus:копчёный"
+  ],
+  "note": "the most finely divided aroma field"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "rus:гарь",
+   "rus:дымный",
+   "rus:с дымком",
+   "rus:чад",
+   "rus:дегтярный"
+  ],
+  "note": "pleasant smoke, burning, and fumes each have a word"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "rus:копчёный",
+   "rus:дымный"
+  ],
+  "note": ""
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "табачный; прокуренный is a room or clothes full of stale smoke"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "rus:ладан"
+  ],
+  "note": "candle and match: пахнет воском, серой"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "rus:палёный",
+   "rus:гарь"
+  ],
+  "note": ""
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "rus:тина",
+   "rus:аптечный"
+  ],
+  "note": "narrow; the sea itself is named by source"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "rus:аптечный"
+  ],
+  "note": "iodine side only; пахнет морем, йодом; снегом, грозой"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "rus:тина",
+   "rus:душок",
+   "rus:тухлый"
+  ],
+  "note": "pond taint and spoilage; пахнет рыбой is the plain phrase, with no word for fishiness as such"
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "запах креветок, раков"
+ },
+ "ax64.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "минеральный in wine notes; the taste words металлический and железистый are in part A"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "пахнет бензином, хлоркой, краской; химией for anything artificial"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "свежий and хрустящий each cover a part; no word for a clean, brisk bite"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "rus:нежный",
+   "rus:жёсткий",
+   "rus:всмятку",
+   "rus:в мешочек",
+   "rus:вкрутую",
+   "rus:аль денте",
+   "rus:как подошва",
+   "rus:отходить от кости",
+   "rus:разваренный"
+  ],
+  "note": "three named grades of boiled egg"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "rus:плотный",
+   "rus:рыхлый",
+   "rus:рассыпчатый",
+   "rus:крошливый",
+   "rus:слипшийся",
+   "rus:клёклый",
+   "rus:размазня",
+   "rus:закал"
+  ],
+  "note": "rich field built round porridge and bread"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "rus:влажный"
+  ],
+  "note": "recent as praise, mostly for cakes"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "rus:отсыревший",
+   "rus:размокший",
+   "rus:вялый"
+  ],
+  "note": "damp air and actual liquid are told apart"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "rus:жилистый",
+   "rus:костлявый"
+  ],
+  "note": "only through its cause, sinew or fish bones; no word for residue itself or its absence"
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "rus:всухомятку"
+  ],
+  "note": "names eating without liquid; free phrases: в горло не лезет, стоит колом в горле"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "rus:хрустящая корочка",
+   "rus:в мешочек"
+  ],
+  "note": "no idiom for crisp outside and tender within; the crust phrase stands in"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "rus:хруст",
+   "rus:хрустящий",
+   "rus:скрипеть на зубах"
+  ],
+  "note": "noun, verb and adjective from one sound root"
+ }
+}

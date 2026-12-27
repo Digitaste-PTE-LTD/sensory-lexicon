@@ -1,0 +1,271 @@
+@ax58.s0
+鹰嘴豆发酵面包/chickpea bread:ferm,nut,bake=面粉,鹰嘴豆
+土豆面包/potato bread:me,bake=面粉,土豆
+塞浦路斯哈罗米奶酪面包/hellimli:sa,dairy,herb=面粉,哈罗米,薄荷
+捷克圣诞辫子面包/vánočka:sw,ai,dry=面粉,黄油,葡萄干,杏仁
+格鲁吉亚圆形窑烤面包/tonis puri:cr,ch,bake=面粉,酵母
+格鲁吉亚船形窑烤面包/shotis puri:cr,ch,bake=面粉,酵母
+米面包/rice bread:ch,sm=粘米粉,酵母
+发芽谷物面包/sprouted grain bread:nut,ch,sw=小麦
+啤酒面包/beer bread:ferm,bake=面粉,啤酒
+胡萝卜面包/carrot bread:sw,veg,ai=面粉,胡萝卜
+航海硬饼干/hardtack:dryt,crunchy=面粉
+潜艇三明治面包胚/hoagie roll:ch,ai=面粉,酵母
+牙买加香料果干面包/Jamaican spiced bun:sw,swsp,dry=面粉,葡萄干,糖蜜
+港式花生酱面包/peanut butter bun:sw,ai,nut=面粉,花生酱
+也门犹太慢烤黄油面包/kubaneh:fa,ai,bake=面粉,黄油,酵母
+摩洛哥茴香芝麻小甜面包/krachel:sw,ai,spice=面粉,黄油,芝麻,茴香籽
+犹太洋葱凹心面包/bialy:ch,sa,veg=面粉,洋葱,罂粟籽
+克拉科夫扭绳面包圈/obwarzanek krakowski:ch,sa,bake=面粉,罂粟籽,芝麻
+乌克兰蒜香小面包/pampushky:ai,fa,veg=面粉,大蒜,葵花籽油
+乌克兰白圆面包/palianytsia:cr,ai,bake=面粉,酵母
+@ax58.s4
+阿塞拜疆姜黄咸酥饼/shorgoghal:sa,fl,spice=面粉,黄油,姜黄,茴香籽
+@ax60.s1
+采法特鲜奶酪/Tzfat cheese:sa,sp,dairy=牛奶
+@ax61.s1
+东南亚甜发酵糯米/tapai:sw,so,ferm=糯米,米曲
+@ax62.s0
+保加利亚扁形孜然肠/lukanka:sa,spice,meat=猪肉,牛肉,孜然
+格鲁吉亚辣味鲜肠/kupati:ho,ju,meat=猪肉,洋葱,辣椒
+@ax62.s2
+哈萨克煮马大肠/qarta:fa,ch,meat=马肉
+@ax64.s1
+埃及发酵咸鲻鱼/fesikh:sa,ferm,sea=鲻鱼
+什切青番茄鱼米酱罐头/Szczecin paprikash:um,so,sea=鱼,大米,番茄糊,甜椒粉
+俄式风干鲟鱼背/balyk:sa,fa,sea=鲟鱼
+@ax95.s0
+福建炒饭/Hokkien fried rice:um,vi,sea=米饭,虾仁,干贝,香菇
+以色列番茄白豆饭/orez shu'it:me,so=大米,白豆,番茄酱
+日式牛肉烩饭/hayashi rice:um,sw,meat=牛肉,洋葱,米饭,番茄酱
+日式掺菜饭/katemeshi:um,earth=米饭,胡萝卜,香菇,日式油豆皮
+天妇罗虾饭团/tenmusu:um,cr,sea=米饭,虾,海苔
+金枪鱼生鱼片盖饭/tekkadon:um,sea,so=寿司饭,金枪鱼,海苔
+日式木盒蒸饭/wappameshi:um,wood,sea=大米,三文鱼,三文鱼籽
+台湾筒仔米糕/Taiwanese tube rice pudding:um,sk,meat=糯米,猪肉,香菇,红葱酥
+@ax95.s1
+广式捞面/lo mein:um,sp=鸡蛋面,蚝油,大葱
+苏式汤面/Suzhou-style noodle soup:um,sm,meat=细面条,五花肉,酱油
+小樽浇汁炒面/Otaru ankake yakisoba:vi,um,sea=面条,虾,白菜,猪肉
+天妇罗荞麦面/tempura soba:um,cr,sea=荞麦面,虾,天妇罗粉
+日式油拌拉面/abura soba:um,fa,sp=面条,酱油,猪油,日式叉烧
+德岛拉面/Tokushima ramen:um,sw,fa=面条,五花肉,生鸡蛋,酱油
+韩式辣拌素面/bibim guksu:ho,so,cold=素面,韩式辣酱,黄瓜,泡菜
+韩式宴席汤面/janchi guksu:um,sm,sea=素面,干鳀鱼高汤,蛋,西葫芦
+担仔面/danzai noodles:um,meat,sea=面条,猪肉末,虾
+油泼面/oil-splashed noodles:ho,ch,fa=面条,辣椒粉,醋
+宜宾燃面/Yibin burning noodles:ho,fa,nut=面条,芽菜,花生,辣椒油
+肥肠粉/sweet potato noodles with pork intestines:ho,sl,meat=红薯粉条,猪大肠,辣椒油
+贵州羊肉粉/Guizhou mutton rice noodles:um,ho,meat=米粉,羊肉
+沙茶面/shacha noodles:um,nut,sea=面条,沙茶酱,虾,炸豆腐
+南昌拌粉/Nanchang mixed rice noodles:ho,sp,nut=米粉,花生,辣椒油
+炒米粉/stir-fried rice vermicelli:um,sp=米粉,豆芽,蛋
+炒饼/stir-fried shredded flatbread:ch,fa,veg=烙饼,豆芽,猪肉
+长崎强棒面/champon:um,sea,veg=面条,虾,卷心菜,猪肉
+韩式豆浆冷面/kongguksu:nut,sm,cold=黄豆,素面
+土耳其手切蛋面/kesme:ch=面粉,蛋
+@ax95.s2
+鸡球大包/da bao:um,ai,meat=面粉,鸡肉,猪肉,蛋
+莲蓉包/lotus seed bun:sw,ai,sm=面粉,莲子
+寿桃包/longevity peach buns:sw,ai=面粉,莲子,白砂糖
+水煎包/water-fried stuffed buns:cr,ju,meat=面粉,猪肉末,韭菜
+福州肉燕/Fuzhou meat-skin wontons:sp,um,meat=猪肉,红薯淀粉
+蒙古羊肉蒸包/buuz:ju,fa,meat=面粉,羊肉,洋葱
+立陶宛肉馅土豆团/cepelinai:sk,st,meat=土豆,猪肉末,酸奶油
+@ax95.s3
+摩洛哥蜂窝煎饼/baghrir:sp,ai,sw=粗麦粉,酵母,蜂蜜
+藏式平锅青稞饼/balep korkun:nut,ch=青稞,面粉
+港式火腿蛋面包/ham and egg bun:sa,ai,meat=面粉,火腿,蛋
+埃及葫芦巴玉米薄饼/eish merahrah:corn,spice,ch=玉米面,葫芦巴
+港式牛肉餐包/Hong Kong beef bun:um,ai,meat=面粉,牛肉末,洋葱
+匈牙利红椒肉馅薄饼/Hortobágyi palacsinta:sm,so,meat=面粉,小牛肉,酸奶油,甜椒粉
+伊拉克大软饼/laffa:ch,bake=面粉,酵母
+以色列芝麻奶酪酥角/bourekas:sa,fl,dairy=酥皮,奶酪,芝麻
+罗马尼亚炸奶酪面饼/scovardă:cr,fa,dairy=面粉,奶酪
+鞑靼土豆牛肉三角包/echpochmak:ju,um,meat=面粉,牛肉,土豆,洋葱
+鞑靼土豆泥折饼/kystyby:sm,me,dairy=面粉,土豆,黄油
+台式蛋饼/danbing:sp,fa=面粉,蛋,大葱
+驴肉火烧/donkey meat in flaky bun:fl,meat,sa=驴肉,烧饼
+阿塞拜疆香草折饼/qutab:herb,ch,green=面粉,菠菜,香菜
+伊兹密尔油酥面包/boyoz:fl,fa,nut=面粉,葵花籽油,芝麻酱
+土耳其腌牛肉奶酪炸酥卷/paçanga böreği:cr,sa,meat=薄饼皮,土耳其香料腌牛肉,卡沙尔奶酪
+菠菜奶酪酥皮派/savory spinach pie:sa,fl,green=菠菜,薄饼皮,菲达奶酪
+黑海德裔炸牛肉饼/fleischkuekle:cr,ju,meat=面粉,牛肉末,洋葱
+犹太土豆馅饼/knish:me,sa,bake=土豆,面粉,洋葱
+中亚南瓜三角烤包/bichak:sw,fl,veg=面粉,南瓜,洋葱
+也门犹太慢烤酥面卷/jachnun:fa,ch,cara=面粉,黄油
+@ax95.s4
+日式杂炊粥/zosui:um,sm,hot=米饭,蛋,日式出汁
+七草粥/nanakusa-gayu:green,sm,bi=大米,荠菜,水芹菜
+韩式红豆粥/patjuk:me,earth,sa=红豆,糯米粉
+@ax96.s0
+阿塞拜疆瓦罐羊肉鹰嘴豆汤/piti:um,fa,meat=羊肉,鹰嘴豆,栗子,番红花
+阿塞拜疆香草酸奶汤/dovga:so,herb,dairy=酸奶,大米,香菜,莳萝
+保加利亚薄荷白豆汤/bob chorba:me,herb,veg=白豆,番茄,胡萝卜,薄荷
+阿伊努鲑鱼蔬菜汤/ohaw:um,veg,sea=三文鱼,土豆,胡萝卜,昆布
+波兰香料牛肚汤/flaki:ch,spice,meat=金钱肚,胡萝卜,马郁兰
+突尼斯鹰嘴豆面包汤/lablabi:me,spice,ho=鹰嘴豆,面包,孜然,辣椒粉酱
+猪肚鸡/pork stomach and chicken soup:ho,um,meat=猪肚,鸡肉,白胡椒
+韩式牛排骨汤/galbitang:um,fa,meat=牛小排,萝卜,粉丝
+韩式醒酒汤/haejangguk:um,ho,meat=牛肉,豆芽,白菜
+土耳其米粒肉丸汤/sulu köfte:um,so,meat=牛肉末,大米,土豆,番茄糊
+@ax96.s1
+北非羊蹄浓炖/harqma:ge,meat,spice=羊蹄,面粉,鹰嘴豆
+尼日利亚椰奶豆糊/frejon:sm,sw,trop=黑眼豆,椰奶
+匈牙利浓稠炖蔬菜/főzelék:vi,veg,so=豌豆,酸奶油,面粉
+匈牙利红椒洋葱焖肉/pörkölt:um,meat,spice=牛肉,洋葱,甜椒粉
+犹太胡萝卜果干甜炖/tzimmes:sw,dry,veg=胡萝卜,红薯,西梅干,蜂蜜
+中亚羊肉土豆煎炖/kuurdak:fa,um,meat=羊肉,土豆,洋葱
+摩洛哥蜂蜜葡萄干炖羊肉/mrouzia:sw,swsp,meat=羊肉,葡萄干,杏仁,蜂蜜
+罗马尼亚番茄洋葱炖肉/tocană:um,so,meat=猪肉,洋葱,番茄
+罗马尼亚蒜香番茄炖鸡/ostropel:so,um,meat=鸡肉,番茄,大蒜
+罗马尼亚熏肠焖豆/fasole cu cârnați:me,smoke,meat=白豆,熏香肠,番茄糊
+姜母鸭/ginger duck:ho,um,meat=鸭肉,生姜,芝麻油
+筑前煮/chikuzenni:sw,um,earth=鸡肉,莲藕,牛蒡,香菇
+捷克奶油蔬菜酱牛肉/svíčková:sm,sw,meat=牛肉,芹菜根,胡萝卜,奶油
+土耳其番茄炖卷心菜/kapuska:so,veg,ho=卷心菜,番茄糊,牛肉末
+土耳其什锦炖蔬菜/türlü:veg,so,ju=茄子,西葫芦,土豆,番茄
+也门葫芦巴泡沫炖肉/saltah:hot,spice,meat=羊肉,葫芦巴,番茄
+@ax96.s2
+河豚锅/fugu chiri:um,ge,sea=河豚,豆腐,白菜,昆布
+鲸肉水菜锅/harihari-nabe:cr,um,meat=鲸肉,水菜,日式出汁
+石狩三文鱼味噌锅/Ishikari-nabe:um,fa,sea=三文鱼,味噌,土豆,卷心菜
+日式汤豆腐/yudofu:sm,um,hot=豆腐,昆布,柚子醋
+博多鸡肉水炊锅/mizutaki:um,ju,meat=鸡肉,白菜,豆腐,柚子醋
+博多牛肠锅/motsunabe:fa,um,meat=牛肠,卷心菜,韭菜
+@ax97.s0
+犹太酿鸡颈/helzel:fa,sa,meat=鸡皮,面粉,鸡油,洋葱
+阿塞拜疆核桃洋葱酿鸡/lavangi:nut,so,meat=鸡肉,核桃,洋葱
+山竹牛肉球/steamed beef meatballs:sp,ju,meat=牛肉末,腐竹,荸荠
+英式炸肉末饼/rissoles:cr,fa,meat=牛肉末,面包糠,洋葱
+摩洛哥缠肠烤羊肚串/ahriche:fa,smoke,meat=羊肚,羊肠,羊尾油
+罗马尼亚香草羊杂糕/drob:herb,meat,fa=羊杂,蛋,莳萝,大葱
+叫花鸡/beggar's chicken:ju,um,meat=鸡肉,荷叶,香菇
+九转大肠/braised intestines in brown sauce:sw,so,meat=猪大肠,醋,白砂糖
+手抓羊肉/hand-grabbed mutton:fa,um,meat=羊肉,洋葱
+南蛮炸鸡/chicken nanban:so,ju,meat=鸡肉,塔塔酱,醋
+韩式酱猪蹄/jokbal:ge,um,meat=猪蹄,酱油
+韩式生拌牛肉/yukhoe:sw,sm,meat=生牛肉,梨,蛋黄,芝麻油
+俄式烤肉串/shashlik:smoke,so,meat=羊肉,洋葱,醋
+格鲁吉亚核桃酱鸡/satsivi:nut,vi,meat=鸡肉,核桃,大蒜
+波兰炸猪排/kotlet schabowy:cr,fa,meat=猪里脊,面包糠,蛋
+罗马尼亚无皮烤肉肠/mici:ju,smoke,meat=牛肉末,猪肉末,大蒜
+土耳其茄子肉丸烤串/patlıcanlı kebap:smoke,sm,meat=羊肉,茄子
+土耳其米饭酿羊排/stuffed lamb ribs:fa,swsp,meat=羊排,大米
+@ax97.s1
+蒸蛤蜊配黄油/steamed clams:um,ch,sea=蛤蜊,黄油
+酿鱿鱼/stuffed squid:ch,um,sea=鱿鱼,大米,番茄
+萨摩炸鱼饼/satsuma-age:sw,sp,sea=鳕鱼,胡萝卜,牛蒡
+葱烧海参/sea cucumber braised with scallions:ge,um,veg=海参,大葱,酱油
+徽州臭鳜鱼/Huizhou stinky mandarin fish:ferm,um,sea=鳜鱼,五花肉
+西京味噌烤鱼/saikyo-yaki:sw,um,sea=银鳕鱼,白味噌
+@ax97.s2
+保加利亚彩椒奶酪炒蛋/mish-mash:sa,veg,dairy=蛋,红甜椒,番茄,保加利亚白奶酪
+保加利亚酸奶水波蛋/Panagyurishte-style eggs:so,dairy,fa=蛋,酸奶,保加利亚白奶酪,甜椒粉
+鲜虾腐皮卷/tofu skin rolls:cr,um,sea=豆皮,虾,猪肉末
+平桥豆腐/Huai'an Pingqiao tofu:um,sm,vi=嫩豆腐,鸡肉,香菇,虾米
+阿拉伯香草厚蛋饼/eggah:herb,fa=蛋,欧芹,洋葱
+面包窝煎蛋/egg in the basket:fa,cr=面包,蛋,黄油
+瓷杯隔水嫩蛋/coddled eggs:sm,fa=蛋,黄油
+土耳其蒜味酸奶水波蛋/çılbır:so,fa,dairy=蛋,酸奶,大蒜,黄油
+@ax97.s3
+酿酸模叶卷/stuffed sorrel leaves:so,green,meat=酸模,羊肉,大米
+亚美尼亚果干米饭酿南瓜/ghapama:sw,veg,dry=南瓜,大米,杏干,核桃
+格鲁吉亚核桃酱茄子卷/badrijani:nut,fa,sm=茄子,核桃,大蒜
+酿黄瓜/stuffed cucumber:ju,um,green=黄瓜,猪肉末
+红糖黄油胡萝卜/candied carrots:sw,fa,veg=胡萝卜,红糖,黄油
+土耳其白豆沙拉/piyaz:so,me,herb=白豆,洋葱,欧芹
+日式什锦天妇罗饼/kakiage:cr,fa,veg=洋葱,胡萝卜,虾,天妇罗粉
+冲绳苦瓜炒豆腐/goya champuru:bi,um=苦瓜,豆腐,蛋,午餐肉
+突尼斯烤椒番茄沙拉/mechouia salad:smoke,ho,veg=青椒,番茄,洋葱,金枪鱼
+土耳其西葫芦煎饼/mücver:cr,herb,veg=西葫芦,面粉,蛋,莳萝
+奥斯曼肉馅酿蜜瓜/stuffed melon:sw,meat,swsp=蜜瓜,羊肉,大米
+肉馅酿苹果/meat-stuffed apples:sw,so,meat=苹果,羊肉,大米
+肉馅酿榅桲/stuffed quinces:so,sw,meat=榅桲,羊肉,大米
+酿番茄/stuffed tomatoes:ju,so,herb=番茄,大米,牛肉末
+酿锦葵叶卷/stuffed mallow leaves:green,sl,meat=锦葵叶,大米,羊肉
+@ax98.s0
+藏式辣凉粉/laping:ho,sl,so=绿豆淀粉,油辣椒,醋
+双胞胎炸面/shuangbaotai:sw,fa,sp=面粉,糯米粉,白砂糖
+炸两/zhaliang:sl,cr,um=粘米粉,油条
+黎凡特孜然鹰嘴豆/balila:me,spice,so=鹰嘴豆,孜然,大蒜,柠檬汁
+咸馅小酥包/croline:sa,fl,dairy=酥皮,奶酪
+日式酱油烤年糕/yakimochi:ch,cr,um=日式方年糕,酱油,海苔
+什切青炸夹馅酵母卷/pasztecik szczeciński:cr,fa,meat=面粉,牛肉末,酵母
+西班牙炸面球/buñuelos:cr,ai,fa=面粉,蛋,白砂糖
+淡水阿给/a-gei:sp,um,sea=炸豆腐,粉丝,鳕鱼
+云南饵块/Yunnan erkuai rice cake:ch=大米
+钵钵鸡/cold chicken skewers in chilli oil:ho,ti,cold=鸡肉,辣椒油,花椒,芝麻
+文字烧/monjayaki:um,cr,sk=面粉,卷心菜,日式出汁
+突尼斯炸蛋酥饼/brik:cr,fa,sea=薄饼皮,蛋,金枪鱼
+土耳其扁豆麦饼/mercimek köftesi:me,herb,spice=红扁豆,布格麦,大葱
+@ax98.s2
+膨化大米圆饼/puffed rice cakes:ai,cr,dryt=米花
+@ax99.s0
+亚美尼亚黄油核桃酥卷/nazook:sw,fl,nut=面粉,黄油,核桃
+犹太蝴蝶结脆饼/kichel:sw,cr,ai=面粉,蛋,白砂糖
+松糕/song gao:sw,ai,sk=粘米粉,糯米粉,红豆沙
+白糖糕/white sugar sponge cake:sw,sp,ferm=粘米粉,白砂糖
+绿豆椪/Taiwanese mung bean pastry:sw,fl,me=绿豆,面粉,猪油
+台式奶油酥饼/naiyou subing:sw,fl,dairy=面粉,黄油,麦芽糖
+太阳饼/suncake:sw,fl,ch=面粉,麦芽糖,猪油
+老式鸡蛋糕/Chinese egg cake:sw,ai,bake=面粉,蛋,白砂糖
+藏式糌粑奶渣酥油糕/masan:sw,nut,dairy=藏式糌粑,酥油,奶豆腐,红糖
+软心巧克力布朗尼曲奇/fudge cookies:sw,ch,bi=面粉,黑巧克力,黄油
+瑞典黄油拼接甜面包/butterkaka:sw,ai,dairy=面粉,黄油,卡仕达
+吐司机果酱夹心酥饼/toaster pastries:sw,cr,berry=面粉,果酱
+水果酥角/fruit turnovers:sw,fl,pome=酥皮,苹果
+树莓派/raspberry pie:so,sw,berry=覆盆子,面粉,黄油
+草莓派/strawberry pie:sw,ju,berry=草莓,面粉,黄油
+核桃派/walnut pie:sw,nut,cara=核桃,面粉,糖浆
+焦糖坚果黏面包卷/sticky buns:sw,sk,cara=面粉,红糖,碧根果,黄油
+日惹绿豆酥饼/bakpia pathok:sw,fl,me=绿豆,面粉
+伊拉克椰枣卷饼干/kleicha:sw,swsp,dry=面粉,枣泥,小豆蔻
+犹太三角罂粟籽饼/hamantaschen:sw,cr,nut=面粉,罂粟籽
+芝麻酱曲奇/tahini cookies:sw,nut,mel=面粉,芝麻酱,黄油
+年糕华夫饼/moffle:ch,cr=日式方年糕
+冲绳猪油酥饼/chinsukō:sw,fa,mel=面粉,猪油,白砂糖
+日式三色菱饼/hishi mochi:sk,ch,sw=糯米
+枫叶馒头/momiji manjū:sw,ai,me=面粉,红豆沙,蛋
+韩式红豆蒸糕/siru-tteok:me,ch,sw=粘米粉,糯米粉,红豆
+韩式彩虹蒸糕/mujigae-tteok:sw,ai,sk=粘米粉,白砂糖
+庆州红豆小饼/hwangnam-ppang:sw,me,bake=红豆沙,面粉,蛋
+波兰苹果发面小煎饼/racuchy:sw,ai,pome=面粉,苹果,酵母
+托伦姜饼/Toruń gingerbread:sw,swsp,ch=面粉,蜂蜜,肉桂,丁香
+犹太奶油奶酪酥卷/rugelach:sw,fl,nut=面粉,奶油奶酪,核桃,果酱
+罗马尼亚果酱月牙酥/cornulețe:sw,mel,pome=面粉,猪油,果酱
+罗马尼亚奶渣甜甜圈/papanași:sw,so,dairy=特沃罗格,面粉,酸奶油,果酱
+罗马尼亚八字蜂蜜核桃面包/sfințișori:sw,ai,nut=面粉,核桃,蜂蜜
+罗马尼亚复活节奶酪面包/pască:sw,ai,dairy=面粉,特沃罗格,葡萄干,蛋
+里加树莓酥饼/Alexandertorte:sw,mel,berry=面粉,黄油,覆盆子
+甑糕/Xi'an steamed date and rice cake:sw,sk,dry=糯米,红枣,芸豆
+澳门杏仁饼/Macau almond cookies:sw,cr,nut=绿豆,杏仁,猪油
+长崎蛋糕/castella:sw,ai,sp=面粉,蛋,蜂蜜,白砂糖
+日式最中/monaka:sw,cr,me=红豆沙,糯米
+韩式松片/songpyeon:sw,ch,nut=粘米粉,芝麻,蜂蜜
+土耳其苦杏仁蛋白饼/acıbadem kurabiyesi:sw,ch,nut=杏仁,蛋白,白砂糖
+土耳其黄油酥饼/flour kurabiye:sw,mel,dairy=面粉,黄油,糖粉
+土耳其凹心糖浆炸面团/lady's navel:sw,ju,fa=面粉,蛋,糖浆
+奶油馅开心果酥角/şöbiyet:sw,cr,dairy=薄饼皮,开心果,奶油,糖浆
+犹太杏仁脆饼/mandelbrot:sw,crunchy,nut=面粉,杏仁,蛋
+幸运签饼/fortune cookies:sw,cr=面粉,白砂糖,蛋白
+@ax99.s1
+马蹄糕/water chestnut cake:sw,sp,crunchy=荸荠,马蹄粉,冰糖
+红豆糕/red bean cake:sw,sp,me=红豆,马蹄粉,白砂糖
+炭烤巧克力棉花糖香蕉/banana boat:sw,mel,trop=香蕉,巧克力,棉花软糖
+胡萝卜蒸布丁/carrot pudding:sw,swsp,dry=胡萝卜,面粉,葡萄干
+黑芝麻卷/black sesame roll:sw,sp,nut=黑芝麻,马蹄粉,白砂糖
+水信玄饼/raindrop cake:sl,sw,ge=寒天,黑糖水,黄豆粉
+日式蜜豆红豆沙/anmitsu:sw,ge,cold=寒天,红豆沙,糖水水果,黑糖水
+日式葛饼/kuzumochi:sp,sl,nut=葛根粉,黄豆粉,黑糖水
+突尼斯松籽糊奶羹/assidat zgougou:sw,sm,nut=松子,白砂糖,奶油
+核桃酿无花果/walnut-stuffed figs:sw,ch,nut=无花果干,核桃
+@ax99.s2
+犹太蜂蜜核桃糖/nunt:sw,sk,nut=核桃,蜂蜜,白砂糖
+求肥/gyūhi:sw,ch,sm=糯米粉,白砂糖,麦芽糖浆
+土耳其胡萝卜坚果软糖/cezerye:sw,ch,nut=胡萝卜,核桃,椰蓉
+@ax100.s0
+豆汁/fermented mung bean drink:so,ferm,sm=绿豆
+韩式甜米露/sikhye:sw,gr,cold=米饭,麦芽
+@ax101.s1
+突尼斯芫荽籽混合香料/tabil:spice,ho=芫荽籽,葛缕子,大蒜,辣椒

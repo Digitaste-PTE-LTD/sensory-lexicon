@@ -1,0 +1,172 @@
+{
+ "food": {
+  "n": "Gündelik yiyecekler",
+  "desc": "Her günün yemekleri, temel gıdaları, tatlıları, içecekleri ve sosları. Her biri kendi tadına, dokusuna ve aromasına bağlanır."
+ },
+ "ax44": {
+  "n": "Narenciye meyveleri"
+ },
+ "ax45": {
+  "n": "Üzümsü ve orman meyveleri"
+ },
+ "ax46": {
+  "n": "Tropikal meyveler"
+ },
+ "ax47": {
+  "n": "Sert ve yumuşak çekirdekli meyveler"
+ },
+ "ax48": {
+  "n": "Kuru meyveler"
+ },
+ "ax49": {
+  "n": "Çiçekler"
+ },
+ "ax50": {
+  "n": "Çimen ve yeşil yapraklar"
+ },
+ "ax51": {
+  "n": "Otlar"
+ },
+ "ax52": {
+  "n": "Sebzeler"
+ },
+ "ax53": {
+  "n": "Mantarlar ve toprak"
+ },
+ "ax54": {
+  "n": "Odun ve reçine"
+ },
+ "ax55": {
+  "n": "Tatlı baharatlar"
+ },
+ "ax56": {
+  "n": "Acı ve keskin baharatlar"
+ },
+ "ax57": {
+  "n": "Kuruyemişler ve tohumlar"
+ },
+ "ax58": {
+  "n": "Tahıllar ve fırın ürünleri"
+ },
+ "ax59": {
+  "n": "Şeker ve karamel"
+ },
+ "ax60": {
+  "n": "Süt ve süt ürünleri"
+ },
+ "ax61": {
+  "n": "Fermente yiyecekler ve alkol"
+ },
+ "ax62": {
+  "n": "Et, yumurta ve hayvanlar"
+ },
+ "ax63": {
+  "n": "Duman ve tütsülenmiş yiyecekler"
+ },
+ "ax64": {
+  "n": "Deniz ve mineraller"
+ },
+ "ax95": {
+  "n": "Temel gıdalar",
+  "desc": "Pilav, erişte, mantı, ekmek ve lapa: çoğu insanın her gün yediği şeyler."
+ },
+ "ax96": {
+  "n": "Çorbalar ve sulu yemekler",
+  "desc": "Çorbalar, ağır ateşte pişen yahniler ve tek tencere yemekleri."
+ },
+ "ax97": {
+  "n": "Yemekler",
+  "desc": "Sote, tava, fırın, buharda ve soğuk: her günün ev yemekleri."
+ },
+ "ax98": {
+  "n": "Atıştırmalıklar ve hazır yemek",
+  "desc": "Sokak lezzetleri, ayaküstü yenenler ve paketli atıştırmalıklar."
+ },
+ "ax99": {
+  "n": "Tatlılar ve şekerlemeler",
+  "desc": "Pastalar, dondurmalar, pudingler ve şekerlemeler."
+ },
+ "ax100": {
+  "n": "İçecekler",
+  "desc": "Su, çay, kahve, meyve suyu ve alkol."
+ },
+ "ax101": {
+  "n": "Soslar ve çeşniler",
+  "desc": "Soslar, salata sosları, yağlar, sirkeler ve baharat karışımları."
+ },
+ "ax95.s0": {
+  "n": "Pilavlar ve pirinç yemekleri"
+ },
+ "ax95.s1": {
+  "n": "Erişte ve makarna"
+ },
+ "ax95.s2": {
+  "n": "Mantılar ve içli çörekler"
+ },
+ "ax95.s3": {
+  "n": "Ekmekler, dürümler ve sandviçler"
+ },
+ "ax95.s4": {
+  "n": "Lapalar"
+ },
+ "ax96.s0": {
+  "n": "Çorbalar"
+ },
+ "ax96.s1": {
+  "n": "Yahniler ve güveçler"
+ },
+ "ax96.s2": {
+  "n": "Hot pot"
+ },
+ "ax96.s3": {
+  "n": "Köriler"
+ },
+ "ax97.s0": {
+  "n": "Et yemekleri"
+ },
+ "ax97.s1": {
+  "n": "Balık ve deniz ürünleri"
+ },
+ "ax97.s2": {
+  "n": "Yumurta ve tofu yemekleri"
+ },
+ "ax97.s3": {
+  "n": "Sebze yemekleri ve salatalar"
+ },
+ "ax98.s0": {
+  "n": "Sokak lezzetleri"
+ },
+ "ax98.s1": {
+  "n": "Hazır yemek"
+ },
+ "ax98.s2": {
+  "n": "Paketli atıştırmalıklar"
+ },
+ "ax99.s0": {
+  "n": "Pastalar ve hamur tatlıları"
+ },
+ "ax99.s1": {
+  "n": "Pudingler ve dondurmalar"
+ },
+ "ax99.s2": {
+  "n": "Şekerler ve çikolata"
+ },
+ "ax100.s0": {
+  "n": "Su ve alkolsüz içecekler"
+ },
+ "ax100.s1": {
+  "n": "Çaylar"
+ },
+ "ax100.s2": {
+  "n": "Kahveler"
+ },
+ "ax100.s3": {
+  "n": "Alkollü içecekler"
+ },
+ "ax101.s0": {
+  "n": "Soslar"
+ },
+ "ax101.s1": {
+  "n": "Çeşniler ve malzemeler"
+ }
+}

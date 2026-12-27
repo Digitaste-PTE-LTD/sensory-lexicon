@@ -1,0 +1,16 @@
+{
+ "ax45.s4": {
+  "status": "word",
+  "words": [
+   "fra:confituré"
+  ],
+  "note": "jammy: in Coutier's wine dictionary, as quoted by Clément 2007, and fruits confiturés on the Comté wheel; the other processed berries are named by product only"
+ },
+ "ax63.s2": {
+  "status": "word",
+  "words": [
+   "fra:tabacé"
+  ],
+  "note": "wine and perfume writing only (Pitar 2017); everyday French keeps odeur de tabac, de tabac froid"
+ }
+}

@@ -1,0 +1,258 @@
+{"id": "jpn:甘い", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0006", "rel": "names"}, {"id": "it1376", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}]}
+{"id": "jpn:甘み", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0953", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "jpn:甘酸っぱい", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0052", "rel": "names"}, {"id": "it0458", "rel": "said_of"}, {"id": "it0602", "rel": "said_of"}]}
+{"id": "jpn:甘辛い", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0101", "rel": "names"}, {"id": "it1661", "rel": "said_of"}, {"id": "it1899", "rel": "said_of"}]}
+{"id": "jpn:甘じょっぱい", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0101", "rel": "names"}, {"id": "it1456", "rel": "said_of"}]}
+{"id": "jpn:甘ったるい", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0018", "rel": "names"}, {"id": "it0024", "rel": "names"}, {"id": "it0351", "rel": "said_of"}]}
+{"id": "jpn:甘塩", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0098", "rel": "names"}, {"id": "it1894", "rel": "said_of"}]}
+{"id": "jpn:酸っぱい", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0042", "rel": "said_of"}, {"id": "it0043", "rel": "said_of"}, {"id": "it0599", "rel": "said_of"}]}
+{"id": "jpn:酸い", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0599", "rel": "said_of"}, {"id": "it0043", "rel": "said_of"}]}
+{"id": "jpn:酸味", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0053", "rel": "names"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "jpn:苦い", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0058", "rel": "cause"}, {"id": "itx053", "rel": "cause"}, {"id": "it0068", "rel": "said_of"}, {"id": "it0065", "rel": "names"}, {"id": "it0072", "rel": "names"}]}
+{"id": "jpn:ほろ苦い", "items": [{"id": "it0058", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0079", "rel": "names"}, {"id": "it0081", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1456", "rel": "said_of"}]}
+{"id": "jpn:渋い", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0286", "rel": "said_of"}, {"id": "it0289", "rel": "said_of"}]}
+{"id": "jpn:苦渋味", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0080", "rel": "names"}, {"id": "it1673", "rel": "said_of"}]}
+{"id": "jpn:収斂味", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0288", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}]}
+{"id": "jpn:えぐい", "items": [{"id": "new:homogentisic-acid", "rel": "cause"}, {"id": "itx066", "rel": "cause"}, {"id": "it0981", "rel": "said_of"}, {"id": "it0979", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}]}
+{"id": "jpn:灰汁", "items": [{"id": "new:homogentisic-acid", "rel": "cause"}, {"id": "it0062", "rel": "cause"}, {"id": "itx066", "rel": "cause"}, {"id": "it0981", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it1082", "rel": "said_of"}]}
+{"id": "jpn:しょっぱい", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1661", "rel": "said_of"}, {"id": "it0091", "rel": "said_of"}, {"id": "it1905", "rel": "said_of"}, {"id": "it0095", "rel": "said_of"}]}
+{"id": "jpn:塩辛い", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "jpn:塩気", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0098", "rel": "names"}]}
+{"id": "jpn:塩味", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0085", "rel": "names"}]}
+{"id": "jpn:塩角", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1664", "rel": "said_of"}]}
+{"id": "jpn:水くさい", "items": [{"id": "it1748", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}]}
+{"id": "jpn:金気", "items": [{"id": "it0134", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it1947", "rel": "names"}, {"id": "it1950", "rel": "names"}, {"id": "it0137", "rel": "said_of"}]}
+{"id": "jpn:ミネラル感", "items": [{"id": "it0102", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1953", "rel": "said_of"}, {"id": "it1871", "rel": "said_of"}, {"id": "it1940", "rel": "names"}]}
+{"id": "jpn:うま味", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0111", "rel": "names"}, {"id": "it0117", "rel": "names"}, {"id": "it0116", "rel": "names"}, {"id": "it1043", "rel": "said_of"}]}
+{"id": "jpn:旨い", "items": []}
+{"id": "jpn:旨口", "items": [{"id": "it0033", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:旨辛", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it1651", "rel": "said_of"}, {"id": "it1291", "rel": "said_of"}]}
+{"id": "jpn:辛い", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1287", "rel": "said_of"}, {"id": "it0178", "rel": "said_of"}]}
+{"id": "jpn:辛味", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0964", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}]}
+{"id": "jpn:辛口", "items": [{"id": "it1604", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "jpn:甘口", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}, {"id": "it1664", "rel": "said_of"}]}
+{"id": "jpn:中辛", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0166", "rel": "names"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "jpn:激辛", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it0169", "rel": "names"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "jpn:ピリ辛", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0165", "rel": "names"}, {"id": "it1298", "rel": "said_of"}, {"id": "it0355", "rel": "said_of"}]}
+{"id": "jpn:ぴりっと", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1264", "rel": "said_of"}, {"id": "it1257", "rel": "said_of"}, {"id": "it0170", "rel": "names"}]}
+{"id": "jpn:ぴりぴり", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it1651", "rel": "said_of"}, {"id": "it0186", "rel": "said_of"}, {"id": "it0228", "rel": "names"}]}
+{"id": "jpn:ひりひり", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it0173", "rel": "names"}, {"id": "it1252", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "jpn:びりびり", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0193", "rel": "names"}, {"id": "it0186", "rel": "said_of"}, {"id": "it0189", "rel": "said_of"}, {"id": "it0227", "rel": "said_of"}]}
+{"id": "jpn:しびれる", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0189", "rel": "names"}, {"id": "it0186", "rel": "names"}, {"id": "it0190", "rel": "said_of"}]}
+{"id": "jpn:シビ辛", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0190", "rel": "names"}, {"id": "it0186", "rel": "said_of"}]}
+{"id": "jpn:つんと", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0178", "rel": "names"}, {"id": "it0177", "rel": "names"}, {"id": "it0043", "rel": "said_of"}]}
+{"id": "jpn:鼻に抜ける", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0178", "rel": "said_of"}, {"id": "it0873", "rel": "said_of"}]}
+{"id": "jpn:じわじわ", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0171", "rel": "names"}, {"id": "it1287", "rel": "said_of"}, {"id": "it1254", "rel": "said_of"}]}
+{"id": "jpn:すーすー", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0212", "rel": "names"}, {"id": "it0210", "rel": "names"}, {"id": "it0878", "rel": "said_of"}]}
+{"id": "jpn:清涼感", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0873", "rel": "said_of"}]}
+{"id": "jpn:しゅわしゅわ", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0226", "rel": "names"}, {"id": "it0221", "rel": "said_of"}, {"id": "it0222", "rel": "names"}, {"id": "it1954", "rel": "said_of"}, {"id": "it0231", "rel": "said_of"}]}
+{"id": "jpn:気が抜ける", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "jpn:かっと", "items": [{"id": "it0158", "rel": "cause"}, {"id": "it0216", "rel": "names"}, {"id": "it0172", "rel": "names"}, {"id": "it1612", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}, {"id": "it1270", "rel": "said_of"}]}
+{"id": "jpn:ぽかぽか", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it0158", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it0217", "rel": "names"}, {"id": "it1270", "rel": "said_of"}, {"id": "it1639", "rel": "said_of"}]}
+{"id": "jpn:いがらっぽい", "items": [{"id": "itx066", "rel": "cause"}, {"id": "it0978", "rel": "said_of"}, {"id": "it0979", "rel": "said_of"}, {"id": "it0172", "rel": "names"}, {"id": "it1797", "rel": "said_of"}]}
+{"id": "jpn:冷たい", "items": [{"id": "it0240", "rel": "names"}, {"id": "it0233", "rel": "names"}, {"id": "it0243", "rel": "said_of"}]}
+{"id": "jpn:ひんやり", "items": [{"id": "it0234", "rel": "names"}, {"id": "it0233", "rel": "names"}, {"id": "it1027", "rel": "said_of"}, {"id": "it1336", "rel": "said_of"}]}
+{"id": "jpn:きんきん", "items": [{"id": "it0232", "rel": "names"}, {"id": "it0235", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0243", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}]}
+{"id": "jpn:冷や", "items": [{"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:花冷え", "items": [{"id": "it0233", "rel": "names"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:常温", "items": [{"id": "it1604", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "jpn:人肌", "items": [{"id": "it0257", "rel": "names"}, {"id": "it0256", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:ぬるい", "items": [{"id": "it0246", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "jpn:ぬる燗", "items": [{"id": "it0257", "rel": "names"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:熱燗", "items": [{"id": "it0257", "rel": "names"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:温かい", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0255", "rel": "said_of"}]}
+{"id": "jpn:熱い", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0253", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "jpn:熱々", "items": [{"id": "it0250", "rel": "names"}, {"id": "it0254", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0251", "rel": "said_of"}]}
+{"id": "jpn:ほかほか", "items": [{"id": "it0250", "rel": "names"}, {"id": "it0254", "rel": "names"}, {"id": "it1388", "rel": "said_of"}, {"id": "it0975", "rel": "said_of"}, {"id": "it1368", "rel": "said_of"}]}
+{"id": "jpn:はふはふ", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0248", "rel": "names"}, {"id": "it0964", "rel": "said_of"}, {"id": "it1552", "rel": "said_of"}]}
+{"id": "jpn:猫舌", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0253", "rel": "said_of"}]}
+{"id": "jpn:おいしい", "items": []}
+{"id": "jpn:まずい", "items": []}
+{"id": "jpn:風味", "items": []}
+{"id": "jpn:素材の味", "items": [{"id": "it0305", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}]}
+{"id": "jpn:濃い", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "jpn:薄い", "items": [{"id": "it1748", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "jpn:濃厚", "items": [{"id": "it1516", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}]}
+{"id": "jpn:淡い", "items": [{"id": "it0023", "rel": "names"}]}
+{"id": "jpn:淡白", "items": [{"id": "it1891", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "jpn:薄味", "items": [{"id": "it0098", "rel": "names"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "jpn:水っぽい", "items": [{"id": "it0301", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}]}
+{"id": "jpn:あっさり", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}]}
+{"id": "jpn:さっぱり", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it1036", "rel": "said_of"}, {"id": "it0445", "rel": "said_of"}, {"id": "it0964", "rel": "said_of"}, {"id": "it0043", "rel": "said_of"}]}
+{"id": "jpn:すっきり", "items": [{"id": "it1604", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}, {"id": "it1417", "rel": "said_of"}]}
+{"id": "jpn:さわやか", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0402", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0798", "rel": "said_of"}]}
+{"id": "jpn:こってり", "items": [{"id": "it0281", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}, {"id": "it0401", "rel": "said_of"}]}
+{"id": "jpn:しつこい", "items": [{"id": "it0281", "rel": "names"}, {"id": "it0382", "rel": "said_of"}, {"id": "it0273", "rel": "said_of"}, {"id": "it0018", "rel": "names"}]}
+{"id": "jpn:くどい", "items": [{"id": "it0018", "rel": "names"}, {"id": "it0281", "rel": "names"}, {"id": "it0024", "rel": "said_of"}]}
+{"id": "jpn:もたれる", "items": [{"id": "it1432", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}]}
+{"id": "jpn:重い", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}]}
+{"id": "jpn:軽い", "items": [{"id": "it1626", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}]}
+{"id": "jpn:こく", "items": [{"id": "it0128", "rel": "cause"}, {"id": "it0129", "rel": "cause"}, {"id": "it0130", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "jpn:深み", "items": [{"id": "it0124", "rel": "names"}, {"id": "it1287", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}]}
+{"id": "jpn:まろやか", "items": [{"id": "it1673", "rel": "said_of"}, {"id": "it1740", "rel": "said_of"}, {"id": "it1644", "rel": "said_of"}]}
+{"id": "jpn:まるい", "items": [{"id": "it1604", "rel": "said_of"}, {"id": "it0085", "rel": "said_of"}, {"id": "it1612", "rel": "said_of"}]}
+{"id": "jpn:まったり", "items": [{"id": "it1664", "rel": "said_of"}, {"id": "it0319", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}]}
+{"id": "jpn:やさしい", "items": [{"id": "it1394", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "jpn:上品", "items": [{"id": "it1748", "rel": "said_of"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:はんなり", "items": [{"id": "it1664", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "jpn:ふくよか", "items": [{"id": "it1604", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1664", "rel": "said_of"}, {"id": "it0121", "rel": "names"}]}
+{"id": "jpn:余韻", "items": [{"id": "it0127", "rel": "names"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}]}
+{"id": "jpn:後味", "items": [{"id": "it0127", "rel": "names"}, {"id": "it0077", "rel": "names"}]}
+{"id": "jpn:きれ", "items": [{"id": "it1626", "rel": "said_of"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1612", "rel": "said_of"}]}
+{"id": "jpn:雑味", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:癖", "items": [{"id": "it1711", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}, {"id": "it1669", "rel": "said_of"}, {"id": "it0863", "rel": "said_of"}]}
+{"id": "jpn:隠し味", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1661", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "jpn:だしが効いている", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0111", "rel": "said_of"}, {"id": "it0117", "rel": "said_of"}, {"id": "it0115", "rel": "names"}, {"id": "it1739", "rel": "said_of"}]}
+{"id": "jpn:塩梅", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "jpn:調和", "items": []}
+{"id": "jpn:淡麗", "items": [{"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:濃醇", "items": [{"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:なれる", "items": [{"id": "it1664", "rel": "said_of"}, {"id": "it1911", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}]}
+{"id": "jpn:ひねる", "items": [{"id": "itx016", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "jpn:味がしみる", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "jpn:引き締まる", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0042", "rel": "said_of"}]}
+{"id": "jpn:尖る", "items": [{"id": "it0047", "rel": "names"}, {"id": "it1604", "rel": "said_of"}, {"id": "it0043", "rel": "said_of"}]}
+{"id": "jpn:後を引く", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it1298", "rel": "said_of"}]}
+{"id": "jpn:箸が進む", "items": [{"id": "it1388", "rel": "said_of"}]}
+{"id": "jpn:口直し", "items": [{"id": "it0682", "rel": "said_of"}]}
+{"id": "jpn:ほっぺたが落ちる", "items": [{"id": "it1046", "rel": "said_of"}, {"id": "it1921", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "jpn:あじくーたー", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}, {"id": "it0117", "rel": "said_of"}]}
+{"id": "jpn:もちもち", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0336", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1453", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}]}
+{"id": "jpn:もっちり", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0342", "rel": "said_of"}, {"id": "it0344", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "jpn:ぷりぷり", "items": [{"id": "itx065", "rel": "cause"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1928", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "jpn:ぷるぷる", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0354", "rel": "said_of"}, {"id": "it0321", "rel": "said_of"}, {"id": "it1732", "rel": "said_of"}]}
+{"id": "jpn:ぷにぷに", "items": [{"id": "it0337", "rel": "said_of"}, {"id": "it0355", "rel": "said_of"}, {"id": "it0354", "rel": "said_of"}]}
+{"id": "jpn:しこしこ", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1404", "rel": "said_of"}, {"id": "it0334", "rel": "said_of"}]}
+{"id": "jpn:こし", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1404", "rel": "said_of"}]}
+{"id": "jpn:弾力", "items": [{"id": "itx065", "rel": "cause"}, {"id": "itx060", "rel": "cause"}, {"id": "it0334", "rel": "said_of"}, {"id": "it0355", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}]}
+{"id": "jpn:くにゃくにゃ", "items": [{"id": "it0355", "rel": "said_of"}, {"id": "it0337", "rel": "said_of"}]}
+{"id": "jpn:ゴムのような", "items": [{"id": "it1857", "rel": "names"}, {"id": "it1930", "rel": "said_of"}, {"id": "it1932", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "jpn:コリコリ", "items": [{"id": "it0324", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}, {"id": "it1934", "rel": "said_of"}]}
+{"id": "jpn:ゴリゴリ", "items": [{"id": "it1082", "rel": "said_of"}, {"id": "it0981", "rel": "said_of"}, {"id": "it0970", "rel": "said_of"}]}
+{"id": "jpn:シャキシャキ", "items": [{"id": "it1011", "rel": "said_of"}, {"id": "it0953", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it0937", "rel": "said_of"}, {"id": "it1009", "rel": "said_of"}]}
+{"id": "jpn:シャリシャリ", "items": [{"id": "it0242", "rel": "names"}, {"id": "it0239", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "jpn:ジャリジャリ", "items": [{"id": "it1927", "rel": "said_of"}, {"id": "it0365", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}]}
+{"id": "jpn:シャクシャク", "items": [{"id": "it0327", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}]}
+{"id": "jpn:サクサク", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it0330", "rel": "said_of"}, {"id": "it0333", "rel": "said_of"}]}
+{"id": "jpn:ザクザク", "items": [{"id": "it1371", "rel": "said_of"}, {"id": "it1361", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}]}
+{"id": "jpn:カリカリ", "items": [{"id": "it1718", "rel": "said_of"}, {"id": "it1364", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}]}
+{"id": "jpn:ガリガリ", "items": [{"id": "it0237", "rel": "said_of"}, {"id": "it0322", "rel": "said_of"}]}
+{"id": "jpn:パリパリ", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it1875", "rel": "said_of"}, {"id": "it1453", "rel": "said_of"}, {"id": "it1732", "rel": "said_of"}]}
+{"id": "jpn:バリバリ", "items": [{"id": "it1371", "rel": "said_of"}, {"id": "it0953", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}]}
+{"id": "jpn:ポリポリ", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "jpn:パキパキ", "items": [{"id": "it0381", "rel": "said_of"}]}
+{"id": "jpn:からっと", "items": [{"id": "it1733", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}]}
+{"id": "jpn:カチカチ", "items": [{"id": "it0237", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}]}
+{"id": "jpn:外はカリッと中はふんわり", "items": [{"id": "it1364", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1365", "rel": "said_of"}]}
+{"id": "jpn:ふわふわ", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it0385", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}, {"id": "it0239", "rel": "said_of"}]}
+{"id": "jpn:ふんわり", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}]}
+{"id": "jpn:ふっくら", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it0371", "rel": "said_of"}, {"id": "it1899", "rel": "said_of"}, {"id": "it1368", "rel": "said_of"}]}
+{"id": "jpn:ふかふか", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1368", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "jpn:ふわとろ", "items": [{"id": "it1739", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}]}
+{"id": "jpn:ぶよぶよ", "items": [{"id": "it1732", "rel": "said_of"}, {"id": "it0624", "rel": "said_of"}]}
+{"id": "jpn:すかすか", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it0405", "rel": "said_of"}]}
+{"id": "jpn:す", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it1570", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "jpn:とろとろ", "items": [{"id": "it1551", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}, {"id": "it0379", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}]}
+{"id": "jpn:とろり", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it0347", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}]}
+{"id": "jpn:どろどろ", "items": [{"id": "it1287", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}]}
+{"id": "jpn:とろみ", "items": [{"id": "it1753", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}, {"id": "it0353", "rel": "said_of"}]}
+{"id": "jpn:とろける", "items": [{"id": "it0382", "rel": "said_of"}, {"id": "it1895", "rel": "said_of"}, {"id": "it0381", "rel": "said_of"}, {"id": "it0384", "rel": "names"}, {"id": "it1551", "rel": "said_of"}]}
+{"id": "jpn:口溶け", "items": [{"id": "it0381", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}, {"id": "it0386", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}]}
+{"id": "jpn:もったり", "items": [{"id": "it1569", "rel": "said_of"}, {"id": "it1336", "rel": "said_of"}, {"id": "it1701", "rel": "said_of"}]}
+{"id": "jpn:さらさら", "items": [{"id": "it0349", "rel": "names"}, {"id": "it0244", "rel": "said_of"}, {"id": "it1871", "rel": "said_of"}]}
+{"id": "jpn:クリーミー", "items": [{"id": "it0276", "rel": "names"}, {"id": "it1925", "rel": "said_of"}, {"id": "it1933", "rel": "said_of"}, {"id": "it0229", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "jpn:なめらか", "items": [{"id": "it0321", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it0377", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}]}
+{"id": "jpn:きめ細かい", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}, {"id": "it0229", "rel": "names"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "jpn:ねばねば", "items": [{"id": "new:polyglutamic-acid", "rel": "cause"}, {"id": "it0307", "rel": "said_of"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0308", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}]}
+{"id": "jpn:ねっとり", "items": [{"id": "it0979", "rel": "said_of"}, {"id": "it0265", "rel": "said_of"}, {"id": "it0975", "rel": "said_of"}, {"id": "it1895", "rel": "said_of"}]}
+{"id": "jpn:にちゃにちゃ", "items": [{"id": "it0346", "rel": "said_of"}, {"id": "it0352", "rel": "said_of"}, {"id": "it1495", "rel": "said_of"}]}
+{"id": "jpn:べたべた", "items": [{"id": "it0347", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}, {"id": "it1489", "rel": "said_of"}]}
+{"id": "jpn:べちゃべちゃ", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}]}
+{"id": "jpn:糸を引く", "items": [{"id": "new:polyglutamic-acid", "rel": "cause"}, {"id": "it0307", "rel": "said_of"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0394", "rel": "said_of"}]}
+{"id": "jpn:ぬるぬる", "items": [{"id": "it0308", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}, {"id": "it0306", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "jpn:ぬめり", "items": [{"id": "it0979", "rel": "said_of"}, {"id": "it1932", "rel": "said_of"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}]}
+{"id": "jpn:つるつる", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it1404", "rel": "said_of"}, {"id": "it0358", "rel": "said_of"}, {"id": "it0354", "rel": "said_of"}]}
+{"id": "jpn:つるん", "items": [{"id": "it0354", "rel": "said_of"}, {"id": "it0344", "rel": "said_of"}]}
+{"id": "jpn:のどごし", "items": [{"id": "it1404", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0358", "rel": "said_of"}]}
+{"id": "jpn:しっとり", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1486", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "jpn:しんなり", "items": [{"id": "it1502", "rel": "said_of"}, {"id": "it0939", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0959", "rel": "said_of"}]}
+{"id": "jpn:くたくた", "items": [{"id": "it0959", "rel": "said_of"}, {"id": "it0947", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}]}
+{"id": "jpn:ほくほく", "items": [{"id": "it0369", "rel": "names"}, {"id": "it0368", "rel": "names"}, {"id": "it0975", "rel": "said_of"}, {"id": "it0995", "rel": "said_of"}]}
+{"id": "jpn:ほろほろ", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it1753", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}]}
+{"id": "jpn:ぱさぱさ", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "jpn:ぼそぼそ", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1404", "rel": "said_of"}]}
+{"id": "jpn:もそもそ", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it0975", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}]}
+{"id": "jpn:ぼろぼろ", "items": [{"id": "it1371", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "jpn:ぽろぽろ", "items": [{"id": "it1754", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}, {"id": "it1372", "rel": "said_of"}]}
+{"id": "jpn:ぱらぱら", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it0637", "rel": "said_of"}]}
+{"id": "jpn:もろい", "items": [{"id": "it1443", "rel": "said_of"}, {"id": "it1489", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "jpn:みずみずしい", "items": [{"id": "it0304", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "jpn:ジューシー", "items": [{"id": "it0303", "rel": "names"}, {"id": "it0302", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}]}
+{"id": "jpn:じゅわっと", "items": [{"id": "it1027", "rel": "said_of"}, {"id": "it0964", "rel": "said_of"}, {"id": "it0303", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}]}
+{"id": "jpn:ぷちぷち", "items": [{"id": "it0390", "rel": "said_of"}, {"id": "it1906", "rel": "said_of"}, {"id": "it1908", "rel": "said_of"}, {"id": "it1907", "rel": "said_of"}]}
+{"id": "jpn:つぶつぶ", "items": [{"id": "it0462", "rel": "said_of"}, {"id": "it1278", "rel": "said_of"}, {"id": "it1907", "rel": "said_of"}]}
+{"id": "jpn:ざらざら", "items": [{"id": "it0365", "rel": "names"}, {"id": "it0366", "rel": "said_of"}, {"id": "it0367", "rel": "said_of"}, {"id": "it0239", "rel": "said_of"}]}
+{"id": "jpn:粉っぽい", "items": [{"id": "it0296", "rel": "names"}, {"id": "it0317", "rel": "said_of"}, {"id": "it0318", "rel": "names"}, {"id": "it0370", "rel": "said_of"}]}
+{"id": "jpn:だま", "items": [{"id": "it0318", "rel": "names"}, {"id": "it1575", "rel": "said_of"}, {"id": "it1402", "rel": "said_of"}]}
+{"id": "jpn:きしきし", "items": [{"id": "it0148", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}, {"id": "it1082", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}]}
+{"id": "jpn:筋っぽい", "items": [{"id": "it0359", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it0361", "rel": "said_of"}]}
+{"id": "jpn:歯ごたえ", "items": [{"id": "it1658", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}]}
+{"id": "jpn:噛みごたえ", "items": [{"id": "it0340", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}, {"id": "it0342", "rel": "said_of"}]}
+{"id": "jpn:歯切れ", "items": [{"id": "it1658", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}]}
+{"id": "jpn:舌触り", "items": [{"id": "it1027", "rel": "said_of"}, {"id": "it1570", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}]}
+{"id": "jpn:口当たり", "items": []}
+{"id": "jpn:食感", "items": []}
+{"id": "jpn:硬い", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "jpn:柔らかい", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "jpn:こわい", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}, {"id": "it0344", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "jpn:湿気る", "items": [{"id": "it1371", "rel": "said_of"}, {"id": "it1875", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}]}
+{"id": "jpn:のびる", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it1404", "rel": "said_of"}]}
+{"id": "jpn:ふやける", "items": [{"id": "it1393", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}]}
+{"id": "jpn:芯がある", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it0964", "rel": "said_of"}]}
+{"id": "jpn:脂っこい", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1432", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}]}
+{"id": "jpn:ぎとぎと", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1716", "rel": "said_of"}, {"id": "it1453", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}]}
+{"id": "jpn:ずっしり", "items": [{"id": "it1367", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it0995", "rel": "said_of"}]}
+{"id": "jpn:ぎっしり", "items": [{"id": "it1336", "rel": "said_of"}, {"id": "it1915", "rel": "said_of"}, {"id": "it1438", "rel": "said_of"}]}
+{"id": "jpn:舌に残る", "items": [{"id": "it0399", "rel": "names"}, {"id": "it0138", "rel": "names"}, {"id": "it0077", "rel": "names"}]}
+{"id": "jpn:香り", "items": []}
+{"id": "jpn:匂い", "items": []}
+{"id": "jpn:臭い", "items": [{"id": "it1668", "rel": "said_of"}, {"id": "it1669", "rel": "said_of"}, {"id": "it1790", "rel": "said_of"}]}
+{"id": "jpn:臭み", "items": [{"id": "it1910", "rel": "cause"}, {"id": "itx006", "rel": "cause"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1744", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "jpn:香ばしい", "items": [{"id": "it1354", "rel": "cause"}, {"id": "it1400", "rel": "cause"}, {"id": "itx018", "rel": "cause"}, {"id": "it1389", "rel": "names"}, {"id": "it1339", "rel": "names"}, {"id": "it1410", "rel": "names"}]}
+{"id": "jpn:芳しい", "items": [{"id": "it0739", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}]}
+{"id": "jpn:かぐわしい", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0694", "rel": "said_of"}, {"id": "it0739", "rel": "said_of"}, {"id": "it0846", "rel": "said_of"}]}
+{"id": "jpn:香り高い", "items": [{"id": "it1046", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "jpn:馥郁", "items": [{"id": "it1616", "rel": "said_of"}, {"id": "it0739", "rel": "said_of"}, {"id": "it0687", "rel": "said_of"}]}
+{"id": "jpn:ぷんぷん", "items": [{"id": "it0759", "rel": "said_of"}, {"id": "it0940", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "jpn:鼻をつく", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it1293", "rel": "cause"}, {"id": "it1643", "rel": "said_of"}]}
+{"id": "jpn:移り香", "items": [{"id": "it1183", "rel": "said_of"}, {"id": "it1124", "rel": "said_of"}, {"id": "it0761", "rel": "said_of"}]}
+{"id": "jpn:生臭い", "items": [{"id": "it1910", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it1892", "rel": "names"}, {"id": "it1893", "rel": "names"}, {"id": "it1745", "rel": "said_of"}]}
+{"id": "jpn:青臭い", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it0833", "rel": "cause"}, {"id": "itx031", "rel": "cause"}, {"id": "it0823", "rel": "names"}, {"id": "it0832", "rel": "names"}, {"id": "it0329", "rel": "said_of"}]}
+{"id": "jpn:磯の香り", "items": [{"id": "it1692", "rel": "cause"}, {"id": "it1880", "rel": "cause"}, {"id": "it1869", "rel": "names"}, {"id": "it1875", "rel": "said_of"}, {"id": "it1925", "rel": "said_of"}]}
+{"id": "jpn:磯臭い", "items": [{"id": "it1692", "rel": "cause"}, {"id": "it1910", "rel": "cause"}, {"id": "it1873", "rel": "names"}, {"id": "it1874", "rel": "names"}, {"id": "it1877", "rel": "said_of"}]}
+{"id": "jpn:かび臭い", "items": [{"id": "it1091", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1064", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1088", "rel": "names"}, {"id": "it1090", "rel": "names"}, {"id": "it1099", "rel": "said_of"}]}
+{"id": "jpn:焦げ臭い", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1389", "rel": "said_of"}, {"id": "it1867", "rel": "names"}]}
+{"id": "jpn:きな臭い", "items": [{"id": "it1807", "rel": "names"}, {"id": "it1850", "rel": "names"}, {"id": "it1859", "rel": "names"}]}
+{"id": "jpn:泥臭い", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1914", "rel": "names"}, {"id": "it1913", "rel": "said_of"}, {"id": "it1061", "rel": "names"}]}
+{"id": "jpn:獣臭い", "items": [{"id": "itx006", "rel": "cause"}, {"id": "itx007", "rel": "cause"}, {"id": "it1711", "rel": "said_of"}, {"id": "it1727", "rel": "said_of"}, {"id": "it1728", "rel": "said_of"}]}
+{"id": "jpn:乳臭い", "items": [{"id": "it1516", "rel": "names"}, {"id": "it1534", "rel": "names"}, {"id": "it1519", "rel": "said_of"}]}
+{"id": "jpn:酒臭い", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1688", "rel": "cause"}, {"id": "it1789", "rel": "names"}, {"id": "it1639", "rel": "said_of"}]}
+{"id": "jpn:油臭い", "items": [{"id": "itx019", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1435", "rel": "names"}, {"id": "it1352", "rel": "said_of"}]}
+{"id": "jpn:薬臭い", "items": [{"id": "itx009", "rel": "cause"}, {"id": "it1971", "rel": "names"}, {"id": "it0899", "rel": "names"}, {"id": "it1826", "rel": "said_of"}]}
+{"id": "jpn:饐える", "items": [{"id": "it1649", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it1693", "rel": "names"}, {"id": "it1694", "rel": "names"}]}
+{"id": "jpn:草いきれ", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0786", "rel": "names"}, {"id": "it0787", "rel": "names"}, {"id": "it1881", "rel": "names"}]}
+{"id": "jpn:木の香", "items": [{"id": "it1170", "rel": "cause"}, {"id": "it1124", "rel": "names"}, {"id": "it1121", "rel": "names"}, {"id": "it1135", "rel": "names"}, {"id": "it1136", "rel": "names"}]}
+{"id": "jpn:吟醸香", "items": [{"id": "itx001", "rel": "cause"}, {"id": "it0567", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}, {"id": "it0609", "rel": "names"}, {"id": "it0560", "rel": "names"}]}
+{"id": "jpn:新酒香", "items": [{"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:老香", "items": [{"id": "itx016", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:熟成香", "items": [{"id": "it1514", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}, {"id": "it0130", "rel": "said_of"}]}
+{"id": "jpn:樽香", "items": [{"id": "itx039", "rel": "cause"}, {"id": "it1140", "rel": "names"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}]}
+{"id": "jpn:上立ち香", "items": [{"id": "itx001", "rel": "cause"}, {"id": "it0567", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:含み香", "items": [{"id": "it1604", "rel": "said_of"}]}
+{"id": "jpn:日光臭", "items": [{"id": "new:3-methyl-2-butene-1-thiol", "rel": "cause"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "jpn:火香", "items": [{"id": "it1354", "rel": "cause"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1410", "rel": "said_of"}]}
+{"id": "jpn:覆い香", "items": [{"id": "it1692", "rel": "cause"}, {"id": "it1875", "rel": "names"}, {"id": "it1673", "rel": "said_of"}, {"id": "it0830", "rel": "said_of"}]}
+{"id": "jpn:むれ臭", "items": [{"id": "it1673", "rel": "said_of"}, {"id": "it0846", "rel": "said_of"}]}
+{"id": "jpn:フルーティー", "items": [{"id": "itx001", "rel": "cause"}, {"id": "it0567", "rel": "cause"}, {"id": "it0022", "rel": "names"}, {"id": "it1604", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "jpn:フローラル", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0767", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "jpn:スモーキー", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1826", "rel": "said_of"}, {"id": "it1820", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}, {"id": "it1824", "rel": "said_of"}]}

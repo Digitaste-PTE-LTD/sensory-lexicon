@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>感官词语图鉴</title>
+<meta name="description" content="An open atlas of sensory words in 15 languages, built on foods: how each language describes them, where a word exists and where none does.">
+<meta name="theme-color" content="#F4F4F2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F4F2'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%235C7FA8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="about/info.css">
+<script>(function(d){d.classList.add('js');try{var k=new URLSearchParams(location.search).get('skin')||JSON.parse(localStorage.getItem('atlas-of-sensory-words')||'{}').skin;if(k==='dark')d.dataset.skin=k}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="stage">
+  <canvas id="net" width="1080" height="1920"></canvas>
+  <div class="vig"></div>
+  <div class="grain"></div>
+  <div id="labels"></div>
+  <canvas id="gf" aria-hidden="true"></canvas>
+  <svg id="lead" aria-hidden="true" viewBox="0 0 1080 1920"><polyline id="leadLine" fill="none" stroke-width="2" points=""/></svg>
+  <div class="ring" id="ring"></div>
+  <div class="ring hov" id="ring2"></div>
+  <button id="call" class="halo" type="button"><span class="nm" id="callNm"></span><span class="go" id="callGo"></span></button>
+
+  <header class="halo">
+    <a id="logo" href="https://digitaste.ai" target="_blank" rel="noopener" aria-label="Digitaste"><img class="l" src="logo-colour.svg" alt="Digitaste" width="258" height="76"><img class="d" src="logo-white.svg" alt="Digitaste" width="258" height="76"></a>
+    <h1 id="ttl" data-t="title">感官词语图鉴</h1>
+    <p class="sub" data-t="sub"></p>
+    <div class="status" id="status" role="status">…</div>
+  </header>
+
+  <div id="tools" class="halo">
+    <button type="button" id="aOpen" class="ib" data-ta="aOpen" aria-expanded="false" aria-controls="ask"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="M4 5h26v19H14l-7 6v-6H4z"/><circle cx="17" cy="14.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="11" cy="14.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="23" cy="14.5" r="1.6" fill="currentColor" stroke="none"/></svg><span class="dot"></span></button>
+    <button type="button" id="lxBtn" class="tb" aria-expanded="false" aria-controls="lxPanel"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 7.5h15M11 3.5v4M6 7.5c1.6 5.2 5.2 9.6 10.5 11.5M16 7.5c-1.4 5.2-5 9.6-11.5 11.5M17.5 30.5l6.5-16 6.5 16M19.8 25h8.4"/></svg><span id="lxName"></span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 5l6 6 6-6"/></svg></button>
+    <button type="button" id="skBtn" class="ib" data-ta="skin"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="15" cy="15" r="11"/><path d="M15 4a11 11 0 0 1 0 22z" fill="currentColor" stroke="none"/></svg></button>
+    <button type="button" id="sBtn" class="ib" data-ta="search" aria-expanded="false" aria-controls="find"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12.5" cy="12.5" r="9"/><path d="M19.5 19.5L28 28"/></svg></button>
+  </div>
+
+  <div class="side halo">
+    <div class="tot" id="tot"></div>
+    <div class="totl" id="totl"></div>
+    <button type="button" id="clr" hidden></button>
+  </div>
+
+  <footer class="halo">
+    <div class="filters">
+      <div class="fg vw"><span class="fgl" data-t="fView"></span><div class="seg" id="segView" role="group"></div></div>
+      <div class="f2"><div class="fg fo ly"><span class="fgl" data-t="fLy"></span><div class="seg" id="segLy" role="group"></div></div><div class="fg fo lc" id="fgLc"><span class="fgl" data-t="fLoc"></span><div class="seg" id="segLc" role="group"></div></div>
+      <div class="fg wo md"><span class="fgl" id="fModL"></span><div class="seg" id="segMod" role="group"></div></div>
+      <div class="fg wo hw2"><span class="fgl" data-t="kGrp"></span><div class="seg" id="segHow" role="group"></div></div>
+      <div class="fg go"><span class="fgl" data-t="fGap"></span><div class="gapleg" id="gapLeg" role="group"></div></div></div>
+    </div>
+    <div class="foot"><span class="fl2"><button type="button" id="mot" aria-pressed="false"></button><span data-t="hint"></span></span><span class="fr"><span data-t="disc"></span><button type="button" id="ab" data-t="ab" aria-haspopup="dialog"></button></span></div>
+  </footer>
+
+  <div id="lgd" class="halo">
+    <div id="lgPanel" hidden><div class="lgh"><span data-t="layers"></span><span data-t="lgCount"></span></div><div class="legend" id="legend"></div><p class="lgf" data-t="lgHint"></p></div>
+    <button type="button" id="lgBtn" aria-expanded="false" aria-controls="lgPanel"><span class="sw" id="lgSw" aria-hidden="true"></span><span data-t="layers"></span></button>
+  </div>
+
+  <section id="fc" aria-hidden="true">
+    <div class="fct"><div class="fhd"><div class="hl"><span class="hw" id="fHw"></span><span class="hr" id="fRom"></span></div><div class="hv" id="fAlt"></div></div><button type="button" id="fcClose" data-ta="back2"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 44 44"><path d="M6 6L38 38M38 6L6 38" stroke="currentColor" stroke-width="3.5"/></svg></button></div>
+    <div class="tags" id="fTags"></div>
+    <div id="fBody"></div>
+  </section>
+
+  <section id="ask" aria-labelledby="aTi" aria-hidden="true">
+    <div class="ah"><h2 id="aTi" data-t="aTitle"></h2><div class="x"><button type="button" id="aNew" data-ta="aNew"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M27 12A11 11 0 1 0 28 19"/><path d="M28 4v8h-8"/></svg></button><button type="button" id="aClose" data-ta="close"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 44 44"><path d="M6 6L38 38M38 6L6 38" stroke="currentColor" stroke-width="3.5"/></svg></button></div></div>
+    <div id="aLog" aria-live="polite"><div id="aSug"></div></div>
+    <div class="af"><div class="ar"><textarea id="aq" rows="1" maxlength="600" spellcheck="false"></textarea><button type="button" id="aSend" data-ta="aSend" disabled><svg aria-hidden="true" width="26" height="26" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 17h22M19 8l9 9-9 9"/></svg></button></div><p class="an" data-t="aDisc"></p></div>
+  </section>
+
+  <div id="find" hidden>
+    <div class="fbar"><input id="q" type="search" autocomplete="off" spellcheck="false"><button type="button" id="fClose" data-ta="closeS"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 44 44"><path d="M6 6L38 38M38 6L6 38" stroke="currentColor" stroke-width="3"/></svg></button></div>
+    <div id="res"></div>
+  </div>
+
+
+  <div id="lxPanel" hidden>
+    <div class="lgh"><span data-t="lxTitle"></span><span id="lxCount"></span></div>
+    <div id="lxList"></div>
+  </div>
+
+</div>
+<noscript><p style="position:fixed;left:21px;top:21px;color:#1E1F20;font:16px Georgia,serif">This atlas needs JavaScript and WebGL.</p></noscript>
+<script src="vendor/three.min.js"></script>
+<div id="iv" role="dialog" aria-modal="true" aria-labelledby="ab" hidden><div class="ic"><div class="ivh"><button type="button" id="ivx"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 3l12 12M15 3L3 15"/></svg></button></div><div class="info" id="ivb"></div></div></div>
+<script src="about/info.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+ "dewiki": {
+  "cite": "Wikipedia (German), text dump of 1 November 2023 in the wikimedia/wikipedia dataset. Compiler's own collocate count: words found beside Geschmack, Geruch, Duft, Aroma, Konsistenz, schmecken, riechen, duften.",
+  "url": "https://huggingface.co/datasets/wikimedia/wikipedia",
+  "type": "corpus evidence",
+  "licence": "CC BY-SA 3.0 and GFDL"
+ },
+ "agroscope_wheel": {
+  "cite": "Agroscope. Geruchs- und Aromarad für Hart- und Halbhartkäse. Bern, 2012 (German edition, eight families, 71 descriptors).",
+  "url": "https://ira.agroscope.ch/de-CH/publication/33405",
+  "type": "research institute lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "agroscope_grappa": {
+  "cite": "Agroscope. Aromarad Grappa und Marc (seven categories, 68 attributes).",
+  "url": "https://www.agroscope.admin.ch/dam/agroscope/de/dokumente/themen/lebensmittel/destillate/aromarad-grappa-marc.pdf.download.pdf/Aromarad%20Grappa.pdf",
+  "type": "research institute lexicon",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "agroscope2023": {
+  "cite": "Guggenbühl B., Beutler E., Joye C., Haldemann J., Fehér N. Sensorische Beurteilung von Käse. Agroscope, slides, Rütti, 7 February 2023.",
+  "url": "https://ira.agroscope.ch/de-CH/publication/55061",
+  "type": "research institute teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kleinert2009": {
+  "cite": "Kleinert M., Bongartz A., Raemy E. Entwicklung eines Aromarades für Brot. Getreidetechnologie (Cereal Technology), March 2009 (bread aroma wheel, text and figure).",
+  "url": "https://digitalcollection.zhaw.ch/handle/11475/4272",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "iso5492de": {
+  "cite": "ISO 5492:2008 Sensory analysis, Vocabulary: German terms, read from the German alphabetical index printed in GOST ISO 5492-2014. The DIN edition itself was not opened.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/18/gost_ISO_5492-2014_mezhgosudarstvennyy_standart.html",
+  "type": "standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dlr_honig2009": {
+  "cite": "Beckh G., Camps G. Neue Spezifikationen für Trachthonige. Deutsche Lebensmittel-Rundschau 105(2), 2009, 105 ff. (sensory descriptions of varietal honeys).",
+  "url": "https://www.tentamus.com/legacy-uploads/sites/11/2018/01/30_DLR-2009-105-2-Sortenspezifikationen.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "oschatz2022": {
+  "cite": "Oschatz M.-L., Krisai-Greilhuber I. Pilzduft- und Pilzgeruchsfamilien, eine Klassifikation für Pilzgerüche. Österreichische Zeitschrift für Pilzkunde 30, 2022, 23 ff.",
+  "url": "https://myk.univie.ac.at/wp-content/uploads/2022/11/OZP30_Oschatz_final.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "poeltner2012": {
+  "cite": "Pöltner-Roth K. Sensorische, ernährungsphysiologische und rheologische Eigenschaften der Vorarlberger Bergkäse. Universität Wien, 2012.",
+  "url": "https://utheses-gateway.univie.ac.at/api/document/get/file/17863",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wak": {
+  "cite": "Weinakademie Österreich. Weinakademiker Diploma, Degustationscheckliste Wein.",
+  "url": "https://www.weinakademie.at/pdf/WAK_Degustationscheckliste_Weine.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wset_wak": {
+  "cite": "Weinakademie Österreich. WSET Degustationscheckliste Wein, Unit 3, 5 und 6 (German edition).",
+  "url": "https://weinakademie.at/pdf/Degu_Wein.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "zurbuchen_iclc": {
+  "cite": "Zurbuchen K. Describing taste: A comparative study of taste terms in Estonian and German. ICLC16 abstract 338.",
+  "url": "https://iclc16.github.io/abstracts/ICLC16_paper_338.pdf",
+  "type": "conference abstract",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "kbbi_data": {
+  "cite": "Badan Pengembangan dan Pembinaan Bahasa. Kamus Besar Bahasa Indonesia (KBBI), current online edition, entries read in a public data export (Lyon28, kamus-besar-bahasa-indonesia, Hugging Face), 146,000 rows with class, region and usage labels.",
+  "url": "https://huggingface.co/datasets/Lyon28/kamus-besar-bahasa-indonesia",
+  "type": "dictionary",
+  "licence": "dictionary text copyrighted, cited as reference only"
+ },
+ "teh_leksikon": {
+  "cite": "Cecilia, C., Adawiyah, D. R. and Hunaefi, D. Penyusunan leksikon sensori sebagai dasar pengembangan standar mutu sensori teh hitam Indonesia. Jurnal Teknologi dan Industri Pangan 37(1), 67-76, 2026.",
+  "url": "https://journal.ipb.ac.id/jtip/article/view/63896",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tesa": {
+  "cite": "Badan Pengembangan dan Pembinaan Bahasa. Tesaurus Tematis Bahasa Indonesia, 2016.",
+  "url": "https://tesaurus.kemendikdasmen.go.id/tematis/",
+  "type": "thesaurus",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idn_bau45": {
+  "cite": "Damanhuri, R. 45 kosakata Indonesia untuk bebauan spesifik, tahu kohong? IDN Times Sulsel, 2 April 2026.",
+  "url": "https://sulsel.idntimes.com/news/sulawesi-selatan/45-kosakata-indonesia-untuk-bebauan-spesifik-00-961bt-krcp7z",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "uad_inderawi": {
+  "cite": "Rahayu, W. M. Handout mata kuliah uji inderawi. Universitas Ahmad Dahlan, Yogyakarta.",
+  "url": "https://eprints.uad.ac.id/30580/1/Rahayu%20-%20Handout%20Matakuliah%20Uji%20Inderawi.pdf",
+  "type": "teaching handout",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

@@ -1,0 +1,49 @@
+card	tha:ลุ่มลึก	ex	กาแฟคั่วเข้มตัวนี้รสลุ่มลึก ยิ่งจิบยิ่งเจออะไรใหม่ ๆ	example used another word (ล้ำลึก), not the headword
+card	tha:เด็ด	ex	น้ำจิ้มซีฟู้ดร้านนี้เด็ดมาก ใครมาก็ต้องขอเพิ่ม	example showed the noun ทีเด็ด, not the adjective เด็ด
+card	tha:ยางมะตูม	ex	ขอไข่ต้มยางมะตูมหนึ่งฟอง อย่าให้ไข่แดงแข็งนะ	example asked for a runny yolk (เยิ้ม), which contradicts the definition (does not run)
+card	tha:เสียรส	def	รสที่ดีอยู่แล้วด้อยลงหรือผิดไป	definition was causative (makes the taste worse); example and English gloss are intransitive
+card	tha:เสียรส	gloss	รสดี ๆ ด้อยลงหรือผิดไป	same: intransitive, to match the example and the English gloss
+card	tha:หวานจ๋อย	note	จ๋อย ที่ใช้เน้นความเข้ม ใช้คู่กับ หวาน และ เหลือง ส่วน หน้าจ๋อย เป็นอีกความหมายหนึ่ง คือหน้าเศร้าสลด	note said จ๋อย can modify only two words; หน้าจ๋อย is common
+card	tha:รสมือ	note	ฝีมือ ใช้กับความชำนาญทุกอย่าง ส่วน รสมือ มักใช้กับการทำอาหาร	'only for cooking' is too absolute
+food	it0382	name	หมูติดมัน	มันหมู is pork fat by itself, not fatty pork
+food	it0425	name	ซอร์เบตเลมอน	เชอร์เบต is sherbet; sorbet is ซอร์เบต, as in fd0507
+food	it0976	name	เซเลอรีแอก	misspelt; fd3329 already has เซเลอรีแอก
+food	it1014	name	ขึ้นฉ่ายฝรั่ง	plain ขึ้นฉ่าย is the thin Chinese celery; Western celery is ขึ้นฉ่ายฝรั่ง
+food	it1290	name	หม่าล่า	all other entries and the card write หม่าล่า; หมาล่า suggests 'dog'
+food	it1295	name	เกลือพริกไทย	พริกเกลือ alone is the chilli and salt dip for fruit
+food	it1528	name	เนยกี	กี alone is not understood; fd2609 already has เนยกี
+food	it1630	name	เบียร์ข้าวสาลี	เบียร์วีต is a half translation in the wrong order
+food	fd0166	name	ซุปผ้าขี้ริ้ว	tripe is ผ้าขี้ริ้ว everywhere else; เครื่องใน is offal in general
+food	fd0733	name	ละไม	rambai (Baccaurea motleyana) is ละไม; มะไฟ is another species
+food	fd1590	name	น้ำผลกุหลาบร็อกซ์เบิร์ก	without ผล it reads as rose water; the fruit is ผลกุหลาบร็อกซ์เบิร์ก in fd0722
+food	fd2198	name	ดอกเตอร์สกายา (ไส้กรอกต้มรัสเซีย)	literal 'Russian doctor sausage' that nobody uses
+food	fd3040	name	หน่อธูปฤๅษี	misspelt: ฤๅษี takes ๅ, not า
+food	fd0799	name	ผัดยอดมันเทศ	introductions
+food	it1395	name	ธัญพืช	introductions
+food	fd0734	name	ชมพู่น้ำดอกไม้	introductions
+food	fd0727	name	น้อยโหน่ง	introductions
+food	it0336	name	ต๊อกและขนมแป้งข้าวเอเชีย	introductions
+food	it0960	name	กวางตุ้งขาว	introductions
+food	fd0778	name	ถั่วงอกถั่วเขียว	introductions
+food	it0337	name	เยลลี่กัมมี่คิวคิว	introductions
+food	it1532	name	กรดแล็กติก	introductions
+food	it1978	name	ไข (แวกซ์)	introductions
+food	it1809	name	น้ำมันดิน	introductions
+food	it1710	name	เนื้อแห้ง (บีฟเจอร์กี้)	introductions
+food	fd2223	name	ไก่เลี้ยงปล่อย	introductions
+food	fd2227	name	ลูกไก่อ่อน (ปูแซ็ง)	introductions
+food	fd1793	name	ฮิกคอรีจีน	introductions
+food	it1393	name	ข้าวโอ๊ต	introductions
+food	it1450	name	เมอแรงก์อบ	introductions
+food	it1454	name	ซัมซาอุยกูร์	introductions
+food	fd0033	name	บะหมี่เนื้อ	introductions
+food	fd0038	name	แนงมยอน (บะหมี่เย็นเกาหลี)	introductions
+food	fd4917	name	ซุปซี่โครงวัวสีดำ	introductions
+food	it1927	name	หอยกาบ	introductions
+food	fd0699	name	แป้งสตาร์ช	introductions
+food	fd0019	name	ข้าวดำ	introductions
+food	fd2258	name	รังผึ้ง	introductions
+food	it1930	name	หมึกกล้วย	introductions
+food	fd0193	name	ผักตุ๋นรวมจีนตะวันออกเฉียงเหนือ	introductions
+food	fd0349	name	เต้าฮวย	introductions
+food	fd0330	name	ออมเล็ต	introductions

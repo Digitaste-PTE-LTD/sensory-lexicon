@@ -1,0 +1,4621 @@
+it0005	rock sugar	얼음 설탕
+it0044	sour candy	신맛 사탕
+it0072	bitter medicine	쓴 약
+it0086	rock salt	암염
+it0087	fleur de sel	플뢰르 드 셀
+it0088	soy sauce salt	간장 짠맛
+it0089	bamboo salt	죽염
+it0109	yeast extract	효모 추출물
+it0110	hydrolyzed protein	가수분해 단백질
+it0111	kombu	다시마
+it0117	bonito flakes	가쓰오부시
+it0118	dry-aged beef	건식 숙성 소고기
+it0130	aged cheese	숙성 치즈
+it0137	tin can	깡통
+it0141	bread crumb	빵 속살
+it0146	hard water	센물
+it0149	baking soda	베이킹 소다
+it0150	alkaline noodles	알칼리 국수
+it0153	lye water	잿물
+it0160	strong alcohol	독한 알코올
+it0216	moderate alcohol	중간 도수의 알코올
+it0220	soft drinks	청량음료
+it0223	beer foam	맥주 거품
+it0225	popping candy	톡톡 튀는 사탕
+it0237	ice cube	얼음
+it0239	shaved ice	빙수
+it0240	ice water	얼음물
+it0241	crushed ice	간 얼음
+it0243	chilled drink	찬 음료
+it0244	cold noodles	찬 국수
+it0245	cold soup	차가운 수프
+it0252	hot soup	뜨거운 국
+it0253	hot tea	뜨거운 차
+it0255	warm milk	따뜻한 우유
+it0257	warm wine	데운 술
+it0258	hot pot	훠궈
+it0271	oxidized fat	산화된 지방
+it0275	whole milk	전유
+it0285	red wine tannin	레드 와인 타닌
+it0287	unripe persimmon	땡감
+it0289	walnut skin	호두 속껍질
+it0297	dry bread	마른 빵
+it0298	cocoa powder	코코아 가루
+it0299	protein powder	단백질 가루
+it0302	orange	오렌지
+it0303	juicy steak	육즙 많은 스테이크
+it0308	grated yam	간 마
+it0311	bird’s nest	제비집
+it0312	cocoa butter bloom	카카오버터 블룸
+it0314	non-dairy creamer	식물성 크리머
+it0316	calcium tablet	칼슘 정제
+it0317	protein powder	단백질 가루
+it0318	raw starch	생전분
+it0319	matcha powder	말차 가루
+it0321	pudding	푸딩
+it0323	nuts	견과류
+it0324	cartilage	오도독뼈
+it0327	raw apple	생사과
+it0328	fried chicken skin	튀긴 닭 껍질
+it0330	puff pastry	퍼프 페이스트리
+it0335	beef tendon ball	소 힘줄 완자
+it0336	rice cake	떡
+it0337	gummy candy	젤리 사탕
+it0338	udon	우동
+it0341	mochi	모찌
+it0342	bagel	베이글
+it0348	ciba	츠바(중국식 찰떡)
+it0349	water	물
+it0354	jelly	젤리
+it0355	konjac	곤약
+it0356	grass jelly	선초 젤리
+it0357	guilinggao	귀령고
+it0358	agar	한천
+it0360	brisket	양지머리
+it0365	coarse sugar	굵은 설탕
+it0368	floury potato	분질 감자
+it0369	cooked chestnut	익힌 밤
+it0371	boiled beans	삶은 콩
+it0373	mousse	무스
+it0374	soufflé	수플레
+it0375	meringue	머랭
+it0377	velouté	블루테
+it0379	mayonnaise	마요네즈
+it0380	silky chocolate	실크 같은 초콜릿
+it0382	fatty pork	돼지비계
+it0386	sugar cube	각설탕
+it0387	instant powder	인스턴트 가루
+it0388	edible rice paper	식용 라이스페이퍼
+it0389	popping boba	팝핑 보바
+it0391	soup dumpling	샤오룽바오
+it0393	molten cheese	녹아 흐르는 치즈
+it0396	maltose syrup	물엿
+it0402	sweet orange	스위트 오렌지
+it0403	blood orange	블러드 오렌지
+it0404	navel orange	네이블오렌지
+it0405	mandarin	만다린
+it0406	sugar tangerine	사탕귤
+it0407	satsuma	온주밀감
+it0408	clementine	클레멘타인
+it0409	green mandarin	풋귤
+it0410	orange peel	오렌지 껍질
+it0411	citrus pith	감귤 속껍질
+it0412	orange juice	오렌지 주스
+it0414	candied orange peel	설탕에 절인 오렌지 껍질
+it0415	orange gummy	오렌지 젤리 사탕
+it0416	orange soda	오렌지 소다
+it0417	aged tangerine peel	진피
+it0418	mandarin pith	귤락
+it0419	lemon	레몬
+it0420	lemon peel	레몬 껍질
+it0421	lemon juice	레몬즙
+it0422	citron	시트론
+it0423	finger lime	핑거라임
+it0424	Meyer lemon	메이어 레몬
+it0425	lemon sorbet	레몬 소르베
+it0426	lemon drop candy	레몬 드롭스
+it0429	lemon-lime soda	레몬라임 소다
+it0430	lemon cake	레몬 케이크
+it0431	lemon curd	레몬 커드
+it0432	lemon tea	레몬차
+it0433	lime	라임
+it0434	lime zest	라임 껍질
+it0435	kaffir lime leaf	카피르라임 잎
+it0436	lime juice	라임즙
+it0437	kumquat	금귤
+it0438	mojito	모히토
+it0439	grapefruit	자몽
+it0440	pink grapefruit	핑크 자몽
+it0441	grapefruit peel	자몽 껍질
+it0442	grapefruit juice	자몽 주스
+it0443	pomelo	포멜로
+it0444	pomelo peel	포멜로 껍질
+it0445	yuzu	유자
+it0446	yuzu tea	유자차
+it0447	bitter orange	광귤
+it0448	bergamot	베르가모트
+it0449	hyuganatsu	휴가나쓰
+it0453	citrus vinegar	감귤 식초
+it0455	citrus hard candy	감귤 사탕
+it0456	citrus slush	감귤 슬러시
+it0457	lemongrass candy	레몬그라스 사탕
+it0458	strawberry	딸기
+it0459	wild strawberry	야생 딸기
+it0460	green strawberry	풋딸기
+it0461	overripe strawberry	농익은 딸기
+it0462	strawberry jam	딸기잼
+it0463	strawberry candy	딸기 사탕
+it0464	strawberry milkshake	딸기 밀크셰이크
+it0465	raspberry	라즈베리
+it0466	raspberry jam	라즈베리잼
+it0468	redcurrant	레드커런트
+it0469	cranberry	크랜베리
+it0470	cranberry juice	크랜베리 주스
+it0471	red fruit candy	붉은 과일 사탕
+it0472	red berry jelly	붉은 베리 젤리
+it0473	mixed berry compote	모둠 베리 콤포트
+it0474	blackberry	블랙베리
+it0475	blackberry jam	블랙베리잼
+it0476	blackcurrant	블랙커런트
+it0477	blackcurrant bud	블랙커런트 순
+it0478	blackcurrant cordial	블랙커런트 음료
+it0479	cassis liqueur	카시스 리큐어
+it0480	blueberry	블루베리
+it0481	blueberry jam	블루베리잼
+it0482	mulberry	오디
+it0483	elderberry	엘더베리
+it0484	boysenberry	보이즌베리
+it0485	loganberry	로건베리
+it0486	haskap	댕댕이나무 열매
+it0487	sea buckthorn	산자나무 열매
+it0488	goji berry	구기자
+it0489	gooseberry	구스베리
+it0490	cloudberry	클라우드베리
+it0491	lingonberry	링곤베리
+it0492	rowan berry	마가목 열매
+it0493	schisandra	오미자
+it0494	yangmei	양매
+it0495	pomegranate	석류
+it0496	grenadine	그레나딘 시럽
+it0497	grape	포도
+it0498	Kyoho grape	거봉
+it0499	Muscat grape	머스캣
+it0500	green grape	청포도
+it0501	grape skin	포도 껍질
+it0502	grape juice	포도 주스
+it0503	grape candy	포도 사탕
+it0504	grape seed	포도씨
+it0505	berry liqueur	베리 리큐어
+it0506	berry smoothie	베리 스무디
+it0507	berry yogurt	베리 요구르트
+it0508	berry tea	베리 차
+it0509	freeze-dried berries	동결 건조 베리
+it0510	candied raspberry	설탕에 절인 라즈베리
+it0511	pineapple	파인애플
+it0512	ripe pineapple	익은 파인애플
+it0513	canned pineapple	파인애플 통조림
+it0514	pineapple juice	파인애플 주스
+it0515	mango	망고
+it0516	green mango	풋망고
+it0517	mango juice	망고 주스
+it0518	mango smoothie	망고 스무디
+it0519	papaya	파파야
+it0520	papaya seed	파파야 씨
+it0521	guava	구아바
+it0522	pink guava	핑크 구아바
+it0523	guava paste	구아바 페이스트
+it0524	passion fruit	패션프루트
+it0525	passion fruit syrup	패션프루트 시럽
+it0526	lychee	리치
+it0527	lychee soda	리치 소다
+it0528	longan	용안
+it0529	rambutan	람부탄
+it0530	mangosteen	망고스틴
+it0531	durian	두리안
+it0532	jackfruit	잭프루트
+it0533	starfruit	스타프루트
+it0534	dragon fruit	용과
+it0535	sugar apple	석가
+it0536	soursop	가시여지
+it0537	salak	살락
+it0538	wax apple	왁스애플
+it0539	sapodilla	사포딜라
+it0540	wampee	황피
+it0541	canistel	카니스텔
+it0542	kiwi	키위
+it0543	golden kiwi	골드키위
+it0544	fresh fig	생무화과
+it0545	prickly pear	백년초 열매
+it0546	tamarind	타마린드
+it0547	noni	노니
+it0548	feijoa	페이조아
+it0549	breadfruit	빵나무 열매
+it0550	avocado	아보카도
+it0551	plantain	플랜테인
+it0552	coconut	코코넛
+it0553	coconut water	코코넛 워터
+it0554	coconut milk	코코넛 밀크
+it0555	toasted coconut	구운 코코넛
+it0556	desiccated coconut	코코넛 가루
+it0557	coconut oil	코코넛 오일
+it0558	piña colada	피냐 콜라다
+it0560	banana	바나나
+it0561	overripe banana	농익은 바나나
+it0562	green banana	풋바나나
+it0563	banana candy	바나나 사탕
+it0565	banana chips	바나나칩
+it0566	banana bread	바나나 브레드
+it0568	cantaloupe	캔털루프 멜론
+it0569	honeydew melon	허니듀 멜론
+it0570	watermelon	수박
+it0572	muskmelon	머스크멜론
+it0573	oriental melon	참외
+it0575	tropical fruit punch	열대 과일 펀치
+it0576	tropical fruit candy	열대 과일 사탕
+it0577	dried pineapple	말린 파인애플
+it0578	dried mango	말린 망고
+it0579	mango pudding	망고 푸딩
+it0580	coconut sago	코코넛 사고
+it0584	peach	복숭아
+it0585	white peach	백도
+it0586	yellow peach	황도
+it0587	honey peach	수밀도
+it0588	peach skin	복숭아 껍질
+it0589	canned peach	복숭아 통조림
+it0590	peach soda	복숭아 소다
+it0591	peach yogurt	복숭아 요구르트
+it0592	nectarine	천도복숭아
+it0593	apricot	살구
+it0594	apricot jam	살구잼
+it0595	plum	자두
+it0596	black plum	검은 자두
+it0597	red plum	붉은 자두
+it0598	green plum	청매실
+it0599	ume	매실
+it0600	cherry	체리
+it0601	black cherry	블랙 체리
+it0602	sour cherry	사워 체리
+it0603	kirsch	키르슈
+it0604	cherry candy	체리 사탕
+it0605	cherry pit	체리 씨
+it0606	loquat	비파
+it0609	apple	사과
+it0610	green apple	풋사과
+it0611	red apple	빨간 사과
+it0612	ripe apple	익은 사과
+it0613	apple skin	사과 껍질
+it0614	apple juice	사과 주스
+it0615	apple sauce	사과 소스
+it0616	baked apple	구운 사과
+it0617	apple core	사과 속
+it0618	pear	배
+it0619	Bartlett pear	서양배
+it0620	snow pear	설리(중국 배)
+it0621	pear juice	배 주스
+it0622	quince	마르멜로
+it0623	hawthorn	산사
+it0624	persimmon	감
+it0625	crabapple	꽃사과
+it0627	apple candy	사과 사탕
+it0628	peach cobbler	복숭아 코블러
+it0629	apricot almond jam	살구 아몬드잼
+it0630	plum sauce	자두 소스
+it0631	cherry pie	체리 파이
+it0632	plum candy	매실 사탕
+it0635	ripe pulp	무르익은 과육
+it0637	raisin	건포도
+it0638	golden raisin	골든 건포도
+it0639	dried currant	말린 커런트
+it0640	prune	푸룬
+it0641	dried fig	말린 무화과
+it0642	dried apricot	말린 살구
+it0643	dried cranberry	말린 크랜베리
+it0644	dried apple	말린 사과
+it0645	dried persimmon	곶감
+it0646	dried mulberry	말린 오디
+it0647	dried blueberry	말린 블루베리
+it0648	dried cherry	말린 체리
+it0649	glacé cherry	설탕에 절인 체리
+it0650	mixed dried fruit	모둠 말린 과일
+it0651	candied fruit	설탕에 절인 과일
+it0652	red date	붉은 대추
+it0653	black date	검은 대추
+it0654	candied date	꿀에 절인 대추
+it0655	medjool date	메줄 대추야자
+it0656	date syrup	대추야자 시럽
+it0657	date paste	대추소
+it0658	dried longan	말린 용안
+it0659	salted dried plum	화메이(절여 말린 매실)
+it0660	smoked dark plum	오매
+it0661	sour plum drink	쏸메이탕(오매 음료)
+it0662	sour plum powder	새콤한 매실 가루
+it0663	hawthorn flakes	산사편
+it0664	hawthorn cake	산사떡
+it0665	hawthorn roll	산사 말이
+it0666	dried rosehip	말린 로즈힙
+it0667	monk fruit	나한과
+it0668	dried fruit tea	말린 과일차
+it0669	Christmas pudding	크리스마스 푸딩
+it0670	fruitcake	과일 케이크
+it0671	raisin bread	건포도빵
+it0672	jam	잼
+it0674	pomace	과일 찌꺼기
+it0676	late-harvest grape	늦수확 포도
+it0677	botrytis	귀부
+it0678	raisin wine	건포도 와인
+it0679	toasted dried fruit	구운 말린 과일
+it0680	trail mix	트레일 믹스
+it0681	dried apple rings	사과 링 말랭이
+it0682	candied ginger	설탕에 절인 생강
+it0683	candied peel	설탕에 절인 감귤 껍질
+it0684	dried ume	말린 매실
+it0685	aged fruit chutney	숙성 과일 처트니
+it0686	jam tart	잼 타르트
+it0703	jasmine tea	재스민차
+it0713	rose water	장미수
+it0716	rose candy	장미 사탕
+it0717	rose jam	장미잼
+it0731	violet candy	제비꽃 사탕
+it0739	osmanthus	금목서
+it0740	osmanthus syrup	금목서 시럽
+it0741	mimosa	미모사
+it0742	linden blossom	보리수꽃
+it0743	calendula	금잔화
+it0744	sunflower	해바라기
+it0745	rapeseed blossom	유채꽃
+it0746	wintersweet	납매
+it0747	beeswax	밀랍
+it0748	nectar	꽃꿀
+it0749	pollen	꽃가루
+it0752	chrysanthemum	국화
+it0754	chrysanthemum tea	국화차
+it0755	elderflower	엘더플라워
+it0758	roselle	로젤
+it0799	green leaf	푸른 잎
+it0800	young leaves	어린잎
+it0804	tomato leaf	토마토 잎
+it0806	fig leaf	무화과 잎
+it0807	vine leaf	포도 잎
+it0810	lotus leaf	연잎
+it0811	banana leaf	바나나 잎
+it0812	bamboo wrapper leaf	쭝쯔 싸는 댓잎
+it0813	fern	고사리
+it0814	nettle	쐐기풀
+it0815	dandelion greens	민들레 잎
+it0817	green walnut husk	풋호두 겉껍질
+it0818	corn silk	옥수수수염
+it0819	corn husk	옥수수 껍질
+it0820	sugarcane	사탕수수
+it0822	unripe fruit	덜 익은 과일
+it0823	green tomato	풋토마토
+it0824	cucumber	오이
+it0825	cucumber peel	오이 껍질
+it0826	green pea pod	풋완두 꼬투리
+it0827	pea shoots	완두 순
+it0828	sprouts	새싹
+it0829	wheatgrass juice	밀싹즙
+it0830	matcha	말차
+it0831	grassy olive oil	풀 향 올리브유
+it0832	raw soybeans	날콩
+it0842	aloe vera	알로에
+it0847	mung bean soup	녹두탕
+it0848	pea soup	완두 수프
+it0850	basil	바질
+it0851	Thai basil	타이 바질
+it0852	thyme	타임
+it0853	lemon thyme	레몬타임
+it0854	rosemary	로즈메리
+it0855	oregano	오레가노
+it0856	marjoram	마조람
+it0857	sage	세이지
+it0858	bay leaf	월계수 잎
+it0859	tarragon	타라곤
+it0860	dill	딜
+it0861	parsley	파슬리
+it0862	chervil	처빌
+it0863	cilantro	고수
+it0864	fennel fronds	펜넬 잎
+it0865	fennel	펜넬
+it0866	hyssop	히솝
+it0867	savory	세이버리
+it0868	rue	루타
+it0869	borage	보리지
+it0870	herbes de Provence	에르브 드 프로방스
+it0871	dried herbs	말린 허브
+it0873	mint	민트
+it0874	spearmint	스피어민트
+it0875	peppermint	페퍼민트
+it0877	wintergreen	윈터그린
+it0878	mint candy	박하사탕
+it0879	mint tea	민트차
+it0882	lemon balm	레몬밤
+it0883	shiso	차조기
+it0884	lemongrass	레몬그라스
+it0885	culantro	쿨란트로
+it0886	laksa leaf	라크사 잎
+it0887	curry leaf	커리 잎
+it0888	pandan	판단 잎
+it0889	mugwort	쑥
+it0890	houttuynia	어성초
+it0891	Korean mint	배초향
+it0894	chamomile	캐모마일
+it0895	licorice root	감초
+it0896	ginseng	인삼
+it0897	dang gui	당귀
+it0898	astragalus	황기
+it0899	Chinese herbal medicine	한약
+it0901	wormwood	쓴쑥
+it0902	verbena	버베나
+it0903	lemon verbena	레몬버베나
+it0904	yarrow	서양톱풀
+it0906	eucalyptus	유칼립투스
+it0910	herbal tea	허브차
+it0911	cooling herbal tea	량차(중국 약초차)
+it0912	bitter herbs	쓴 약초
+it0913	gentian	용담
+it0914	cinchona	키나나무 껍질
+it0915	tonic water	토닉 워터
+it0916	bitters	비터스
+it0917	juniper berry	노간주 열매
+it0918	dandelion root	민들레 뿌리
+it0919	goji leaf	구기자 잎
+it0920	ginkgo leaf	은행잎
+it0921	schizonepeta	형개
+it0922	herb butter	허브 버터
+it0923	pesto	페스토
+it0924	herb bread	허브빵
+it0925	rosemary potatoes	로즈메리 감자
+it0926	herb salt	허브 소금
+it0927	herbal liqueur	허브 리큐어
+it0928	Chartreuse	샤르트뢰즈
+it0931	mint chocolate	민트 초콜릿
+it0932	herbal syrup	허브 시럽
+it0933	loquat syrup	비파 시럽
+it0934	thyme honey	타임 꿀
+it0935	thyme tea	타임차
+it0937	onion	양파
+it0938	raw onion	생양파
+it0939	sautéed onion	볶은 양파
+it0940	garlic	마늘
+it0941	raw garlic	생마늘
+it0942	roasted garlic	구운 마늘
+it0943	garlic oil	마늘 기름
+it0944	garlic sprouts	마늘종
+it0945	Chinese chives	부추
+it0946	chives	차이브
+it0947	scallion	대파
+it0948	shallot	샬롯
+it0949	yellow chives	노랑 부추
+it0952	onion soup	양파 수프
+it0953	cabbage	양배추
+it0954	boiled cabbage	삶은 양배추
+it0955	broccoli	브로콜리
+it0956	cauliflower	콜리플라워
+it0957	Brussels sprouts	방울양배추
+it0958	kale	케일
+it0959	napa cabbage	배추
+it0960	bok choy	청경채
+it0961	mustard greens	갓
+it0962	Chinese broccoli	카이란
+it0963	yu choy	채심
+it0964	daikon	무
+it0965	radish	래디시
+it0966	turnip	순무
+it0967	watercress	물냉이
+it0968	arugula	루콜라
+it0969	carrot	당근
+it0970	potato	감자
+it0971	raw potato	생감자
+it0972	boiled potato	삶은 감자
+it0973	mashed potato	으깬 감자
+it0974	sweet potato	고구마
+it0975	roasted sweet potato	군고구마
+it0976	celeriac	셀러리악
+it0977	parsnip	파스닙
+it0978	yam	마
+it0979	taro	토란
+it0980	lotus root	연근
+it0981	bamboo shoot	죽순
+it0982	rhubarb	루바브
+it0983	tomato	토마토
+it0984	ripe tomato	익은 토마토
+it0985	tomato sauce	토마토소스
+it0986	tomato paste	토마토 페이스트
+it0987	sun-dried tomato	말린 토마토
+it0988	eggplant	가지
+it0989	roasted eggplant	구운 가지
+it0990	green bell pepper	피망
+it0991	red bell pepper	빨간 파프리카
+it0992	roasted bell pepper	구운 파프리카
+it0994	zucchini	주키니
+it0995	pumpkin	호박
+it0996	winter melon	동아
+it0997	bitter melon	여주
+it0998	luffa	수세미오이
+it0999	okra	오크라
+it1000	corn	옥수수
+it1001	sweet corn	단옥수수
+it1002	boiled corn	삶은 옥수수
+it1003	canned corn	옥수수 통조림
+it1004	green peas	완두콩
+it1005	canned peas	완두콩 통조림
+it1006	fava bean	누에콩
+it1007	green beans	껍질콩
+it1008	edamame	풋콩
+it1009	bean sprouts	콩나물과 숙주
+it1010	spinach	시금치
+it1011	lettuce	상추
+it1012	endive	엔다이브
+it1013	chicory	치커리
+it1014	celery	셀러리
+it1015	celtuce	줄기상추
+it1016	water spinach	공심채
+it1017	chrysanthemum greens	쑥갓
+it1018	toon shoots	참죽 순
+it1019	shepherd's purse	냉이
+it1020	purslane	쇠비름
+it1021	amaranth greens	비름나물
+it1022	asparagus	아스파라거스
+it1023	artichoke	아티초크
+it1024	green olive	그린 올리브
+it1025	black olive	블랙 올리브
+it1026	caper	케이퍼
+it1027	tofu	두부
+it1028	vegetable broth	채소 국물
+it1029	boiled vegetables	삶은 채소
+it1030	vegetable juice	채소 주스
+it1031	canned vegetables	채소 통조림
+it1032	roasted vegetables	구운 채소
+it1033	vegetable stew	채소 스튜
+it1036	cold dressed vegetables	채소 무침
+it1037	garden salad	채소 샐러드
+it1038	stir-fried greens	푸른 채소 볶음
+it1039	mushroom	버섯
+it1040	raw mushroom	생버섯
+it1041	sautéed mushroom	볶은 버섯
+it1042	shiitake	표고버섯
+it1043	dried shiitake	말린 표고버섯
+it1044	porcini	포르치니
+it1045	dried porcini	말린 포르치니
+it1046	matsutake	송이버섯
+it1047	chanterelle	꾀꼬리버섯
+it1048	morel	곰보버섯
+it1049	oyster mushroom	느타리버섯
+it1050	enoki	팽이버섯
+it1051	wood ear	목이버섯
+it1052	snow fungus	흰목이버섯
+it1053	bamboo fungus	망태버섯
+it1054	truffle	트러플
+it1055	black truffle	블랙 트러플
+it1056	white truffle	화이트 트러플
+it1057	truffle oil	트러플 오일
+it1058	mushroom soup	버섯 수프
+it1059	mycelium	균사
+it1081	beetroot	비트
+it1082	burdock root	우엉
+it1083	potato skin	감자 껍질
+it1086	pu-erh	보이차
+it1195	cinnamon	계피
+it1196	cassia	카시아 계피
+it1197	Ceylon cinnamon	실론 계피
+it1198	cinnamon sugar	계피 설탕
+it1200	clove	정향
+it1202	nutmeg	육두구
+it1203	mace	메이스
+it1204	allspice	올스파이스
+it1205	cardamom	카다몬
+it1206	black cardamom	블랙 카다몬
+it1207	star anise	팔각
+it1208	aniseed	아니스 씨
+it1209	fennel seed	회향 씨
+it1210	licorice candy	감초 사탕
+it1211	anise liqueur	아니스 술
+it1212	caraway	캐러웨이
+it1213	dill seed	딜 씨
+it1214	coriander seed	고수 씨
+it1215	vanilla	바닐라
+it1216	vanilla bean	바닐라 빈
+it1218	tonka bean	통카 빈
+it1220	saffron	사프란
+it1221	gingerbread spice	진저브레드 향신료
+it1222	pumpkin spice	펌킨 스파이스
+it1223	five-spice	오향 가루
+it1224	chai spice	차이 향신료
+it1225	mulled wine spice	뱅쇼 향신료
+it1226	Christmas spices	크리스마스 향신료
+it1227	garam masala	가람 마살라
+it1228	ras el hanout	라스 엘 하누트
+it1229	baharat	바하라트
+it1232	cinnamon apple	계피 사과
+it1233	spiced honey	향신료 꿀
+it1234	spiced tea	향신료 차
+it1235	spiced rum	스파이스드 럼
+it1236	spice cookies	향신료 쿠키
+it1237	clove-studded orange	정향을 꽂은 오렌지
+it1238	cinnamon tea	계피차
+it1239	cardamom coffee	카다몬 커피
+it1240	vanilla milkshake	바닐라 밀크셰이크
+it1241	vanilla latte	바닐라 라테
+it1242	cinnamon toast	시나몬 토스트
+it1243	chili pepper	고추
+it1244	dried chili	마른 고추
+it1245	chili powder	고춧가루
+it1246	red pepper flakes	굵은 고춧가루
+it1247	chipotle	치폴레
+it1248	smoked paprika	훈제 파프리카 가루
+it1249	paprika	파프리카 가루
+it1250	cayenne	카옌페퍼
+it1251	habanero	하바네로
+it1252	bird's eye chili	쥐똥고추
+it1253	green chili	풋고추
+it1254	chili oil	고추기름
+it1255	hot sauce	핫소스
+it1257	black pepper	검은 후추
+it1258	white pepper	흰 후추
+it1259	green peppercorn	녹색 통후추
+it1260	pink peppercorn	분홍 통후추
+it1261	long pepper	필발
+it1262	Sichuan pepper	화자오
+it1263	green Sichuan pepper	풋화자오
+it1264	sansho	산초
+it1265	cubeb	쿠베브
+it1267	ginger	생강
+it1268	dried ginger	말린 생강
+it1269	ginger candy	생강 사탕
+it1270	ginger tea	생강차
+it1271	galangal	갈랑갈
+it1272	turmeric	강황
+it1273	sand ginger	산내
+it1274	horseradish	홀스래디시
+it1275	mustard	겨자
+it1276	yellow mustard	옐로 머스터드
+it1277	Dijon mustard	디종 머스터드
+it1278	mustard seed	겨자씨
+it1279	wasabi	와사비
+it1280	mustard oil	겨자기름
+it1281	cumin	쿠민
+it1282	nigella	니겔라
+it1283	fenugreek	페누그릭
+it1284	celery seed	셀러리 씨
+it1285	asafoetida	아위
+it1286	curry powder	카레 가루
+it1287	curry	카레
+it1288	red curry paste	레드 커리 페이스트
+it1289	green curry paste	그린 커리 페이스트
+it1290	mala	마라
+it1291	hotpot base	훠궈 양념
+it1292	thirteen-spice	십삼향
+it1294	horseradish sauce	홀스래디시 소스
+it1295	salt and pepper	소금과 후추
+it1296	harissa	하리사
+it1297	gochugaru	한국 고춧가루
+it1298	spicy peanuts	매운 땅콩
+it1299	chili candy	고추 사탕
+it1300	chili chocolate	고추 초콜릿
+it1301	chili threads	실고추
+it1302	pickled chili chicken feet	고추절임 닭발
+it1303	almond	아몬드
+it1304	toasted almond	볶은 아몬드
+it1305	bitter almond	쓴 아몬드
+it1307	marzipan	마지팬
+it1308	almond milk	아몬드 우유
+it1309	walnut	호두
+it1310	hazelnut	헤이즐넛
+it1311	roasted hazelnut	볶은 헤이즐넛
+it1312	hazelnut spread	헤이즐넛 스프레드
+it1313	cashew	캐슈너트
+it1314	pistachio	피스타치오
+it1315	pine nut	잣
+it1316	macadamia	마카다미아
+it1317	pecan	피칸
+it1318	Brazil nut	브라질너트
+it1319	chestnut	밤
+it1320	roasted chestnut	군밤
+it1321	sugar-roasted chestnut	설탕에 볶은 밤
+it1322	chestnut purée	밤 퓌레
+it1323	ginkgo nut	은행
+it1324	peanut	땅콩
+it1325	roasted peanut	볶은 땅콩
+it1326	peanut butter	땅콩버터
+it1328	peanut brittle	땅콩 브리틀
+it1329	peanut oil	땅콩기름
+it1330	soybean	대두
+it1331	roasted soybean	볶은 콩
+it1332	kinako	콩가루
+it1333	chickpea	병아리콩
+it1334	lentil	렌틸콩
+it1335	red bean	팥
+it1336	red bean paste	팥소
+it1337	mung bean	녹두
+it1338	sesame	참깨
+it1339	toasted sesame	볶은 참깨
+it1340	black sesame	검은깨
+it1341	sesame oil	참기름
+it1342	tahini	타히니
+it1343	sunflower seeds	해바라기씨
+it1344	pumpkin seeds	호박씨
+it1345	poppy seed	양귀비 씨
+it1346	flaxseed	아마씨
+it1347	walnut oil	호두 기름
+it1348	rapeseed oil	유채 기름
+it1349	olive oil	올리브유
+it1350	sunflower oil	해바라기유
+it1351	raw nuts	생견과
+it1352	rancid nuts	전 견과
+it1353	nut skin	견과 속껍질
+it1355	nut cake	견과 케이크
+it1356	nut chocolate	견과 초콜릿
+it1357	almond biscotti	아몬드 비스코티
+it1358	peanut soup	땅콩 수프
+it1359	walnut pastry	중국식 호두 과자
+it1360	black sesame paste	검은깨죽
+it1361	nutty granola	견과 그래놀라
+it1362	bread	빵
+it1363	bread crust	빵 껍질
+it1364	toast	토스트
+it1365	baguette	바게트
+it1366	whole wheat bread	통밀빵
+it1367	rye bread	호밀빵
+it1368	steamed bun	찐빵(만터우)
+it1370	dough	반죽
+it1371	biscuit	비스킷
+it1372	cookie	쿠키
+it1373	cracker	크래커
+it1374	waffle	와플
+it1375	pancake	팬케이크
+it1376	cake	케이크
+it1377	sponge cake	스펀지케이크
+it1378	egg tart	에그타르트
+it1379	croissant	크루아상
+it1380	pie crust	파이 껍질
+it1381	apple pie	애플파이
+it1382	cinnamon roll	시나몬 롤
+it1383	blueberry muffin	블루베리 머핀
+it1384	tortilla	토르티야
+it1385	flatbread	납작빵
+it1386	sesame flatbread	참깨 납작빵
+it1387	youtiao	유탸오
+it1388	cooked rice	쌀밥
+it1389	scorched rice	누룽지
+it1390	jasmine rice	재스민 쌀
+it1391	glutinous rice	찹쌀
+it1392	popcorn	팝콘
+it1393	oatmeal	오트밀
+it1394	porridge	귀리죽
+it1395	cereal	시리얼
+it1396	cornflakes	콘플레이크
+it1397	rice bran	쌀겨
+it1398	malt	맥아
+it1399	toasted malt	볶은 맥아
+it1401	wheat	밀
+it1402	flour	밀가루
+it1403	buckwheat	메밀
+it1404	soba	소바
+it1405	roasted buckwheat tea	메밀차
+it1406	genmaicha	현미녹차
+it1407	roasted barley tea	보리차
+it1408	toasted oats	볶은 귀리
+it1409	roasted corn	구운 옥수수
+it1410	hojicha	호지차
+it1411	coffee	커피
+it1412	roasted coffee beans	볶은 커피콩
+it1413	freshly ground coffee	갓 간 커피
+it1414	espresso	에스프레소
+it1415	dark roast coffee	강배전 커피
+it1416	light roast coffee	약배전 커피
+it1417	cold brew	콜드 브루
+it1418	instant coffee	인스턴트커피
+it1419	coffee grounds	커피 찌꺼기
+it1421	cocoa	코코아
+it1422	cocoa bean	카카오 콩
+it1423	chocolate	초콜릿
+it1424	dark chocolate	다크 초콜릿
+it1425	milk chocolate	밀크 초콜릿
+it1426	hot chocolate	핫초콜릿
+it1427	cacao nibs	카카오닙스
+it1428	pizza	피자
+it1429	baked potato	통감자구이
+it1430	french fries	감자튀김
+it1431	potato chips	감자칩
+it1432	fried food	튀김
+it1433	fried dough	튀긴 반죽
+it1434	doughnut	도넛
+it1435	frying oil	튀김 기름
+it1438	mooncake	월병
+it1439	Chinese shortbread	중국식 쇼트브레드
+it1440	egg roll wafer	에그롤 과자
+it1441	wafer	웨이퍼
+it1442	scone	스콘
+it1443	butter cookie	버터 쿠키
+it1444	gingerbread	진저브레드
+it1445	brownie	브라우니
+it1446	pretzel	프레첼
+it1447	bagel	베이글
+it1448	English muffin	잉글리시 머핀
+it1449	crumpet	크럼핏
+it1450	meringue	머랭
+it1451	macaron	마카롱
+it1452	sesame ball	참깨 경단
+it1453	fried dumpling	군만두
+it1454	baked bun	구운 바오쯔
+it1455	scallion pancake	총유빙
+it1456	caramel	캐러멜
+it1457	light caramel	옅은 캐러멜
+it1458	dark caramel	짙은 캐러멜
+it1459	caramelized sugar	캐러멜화한 설탕
+it1460	caramel sauce	캐러멜 소스
+it1461	toffee	토피
+it1462	butterscotch	버터스카치
+it1463	nougat	누가
+it1464	crème brûlée	크렘 브륄레
+it1465	burnt sugar	탄 설탕
+it1466	brown sugar	황설탕
+it1467	muscovado	흑설탕
+it1468	maple syrup	메이플 시럽
+it1469	maple sugar	메이플 설탕
+it1470	molasses	당밀
+it1471	syrup	시럽
+it1472	golden syrup	골든 시럽
+it1473	maltose	엿
+it1474	cane sugar	사탕수수 설탕
+it1475	sugarcane juice	사탕수수즙
+it1476	palm sugar	야자 설탕
+it1478	brown sugar boba	흑당 버블
+it1479	icing	아이싱
+it1480	glaze	달콤한 윤기 양념
+it1481	honey	꿀
+it1482	buckwheat honey	메밀꿀
+it1483	acacia honey	아카시아꿀
+it1484	honeycomb	벌집
+it1485	mead	벌꿀술
+it1486	honey cake	꿀 케이크
+it1487	longan honey	용안꿀
+it1488	manuka honey	마누카꿀
+it1489	candy	사탕
+it1490	hard candy	딱딱한 사탕
+it1491	cotton candy	솜사탕
+it1492	marshmallow	마시멜로
+it1493	toasted marshmallow	구운 마시멜로
+it1494	gummy candy	젤리 사탕
+it1495	milk candy	우유 사탕
+it1496	candied hawthorn	탕후루
+it1497	candied nuts	설탕 입힌 견과
+it1498	toffee apple	토피 애플
+it1499	pulled sugar	잡아당긴 설탕 공예
+it1500	dragon beard candy	용수당
+it1501	caramel popcorn	캐러멜 팝콘
+it1502	caramelized onion	캐러멜라이즈한 양파
+it1503	caramelized banana	캐러멜 바나나
+it1504	grilled pineapple	구운 파인애플
+it1505	caramel apple	캐러멜 사과
+it1506	candied sweet potato	중국식 고구마맛탕
+it1507	roasted carrot	구운 당근
+it1508	roasted pumpkin	구운 호박
+it1509	caramel milk tea	캐러멜 밀크티
+it1510	caramel macchiato	캐러멜 마키아토
+it1516	milk	우유
+it1517	warm milk	따뜻한 우유
+it1518	scalded milk	끓인 우유
+it1519	milk powder	분유
+it1520	condensed milk	연유
+it1521	evaporated milk	무당연유
+it1522	cream	크림
+it1523	whipped cream	휘핑크림
+it1524	sour cream	사워크림
+it1525	butter	버터
+it1526	melted butter	녹인 버터
+it1527	brown butter	브라운 버터
+it1528	ghee	기
+it1530	milk fat	유지방
+it1531	milk skin	우유 막
+it1533	goat milk	염소젖
+it1534	breast milk	모유
+it1535	infant formula	조제분유
+it1536	cheese	치즈
+it1537	fresh cheese	생치즈
+it1538	cheddar	체더
+it1539	Parmesan	파르메산
+it1540	Brie	브리
+it1541	Camembert	카망베르
+it1542	blue cheese	블루치즈
+it1543	goat cheese	염소젖 치즈
+it1544	sheep cheese	양젖 치즈
+it1545	mozzarella	모차렐라
+it1546	cream cheese	크림치즈
+it1547	Swiss cheese	스위스 치즈
+it1548	washed-rind cheese	세척 외피 치즈
+it1549	stinky cheese	냄새나는 치즈
+it1550	cheese rind	치즈 껍질
+it1551	melted cheese	녹인 치즈
+it1552	baked cheese	구운 치즈
+it1553	cheesecake	치즈케이크
+it1554	fondue	퐁뒤
+it1555	dried milk curd	말린 우유 응고물
+it1556	yogurt	요구르트
+it1557	fruit yogurt	과일 요구르트
+it1558	kefir	케피르
+it1559	buttermilk	버터밀크
+it1560	whey	유청
+it1561	kumis	마유주
+it1562	sour milk	쉰 우유
+it1563	spoiled milk	상한 우유
+it1564	milkshake	밀크셰이크
+it1565	ice cream	아이스크림
+it1566	vanilla ice cream	바닐라 아이스크림
+it1567	milk tea	밀크티
+it1568	latte	라테
+it1569	custard	커스터드
+it1570	custard pudding	커스터드푸딩
+it1571	cream cake	크림 케이크
+it1572	cream puff	슈크림
+it1573	vanilla cream	바닐라 크림
+it1574	cream soup	크림수프
+it1575	béchamel	베샤멜소스
+it1576	butter tea	버터차
+it1577	milk pudding	광둥식 우유 푸딩
+it1578	creamy pasta	크림 파스타
+it1580	soy milk	두유
+it1581	oat milk	귀리 우유
+it1582	rice milk	쌀 우유
+it1583	cashew milk	캐슈너트 우유
+it1584	wine	와인
+it1585	red wine	레드 와인
+it1586	white wine	화이트 와인
+it1587	sparkling wine	스파클링 와인
+it1588	champagne	샴페인
+it1589	lees	효모 앙금
+it1590	aged wine	숙성 와인
+it1591	sherry	셰리
+it1592	port	포트와인
+it1593	Madeira	마데이라
+it1594	vermouth	베르무트
+it1595	cider	시드르
+it1596	perry	페리(배술)
+it1597	umeshu	매실주
+it1598	fruit wine	과실주
+it1599	Brettanomyces	브레타노미세스
+it1600	volatile acidity	휘발산
+it1602	rice wine	쌀술
+it1603	Shaoxing wine	사오싱주
+it1604	sake	사케
+it1605	sweet fermented rice	주냥(중국식 단술)
+it1606	makgeolli	막걸리
+it1607	baijiu	바이주
+it1608	sauce-aroma baijiu	장향형 바이주
+it1609	strong-aroma baijiu	농향형 바이주
+it1610	light-aroma baijiu	청향형 바이주
+it1611	sorghum spirit	고량주
+it1612	shochu	쇼추
+it1613	whisky	위스키
+it1614	bourbon	버번
+it1615	rum	럼
+it1616	brandy	브랜디
+it1617	cognac	코냑
+it1618	gin	진
+it1619	vodka	보드카
+it1620	tequila	테킬라
+it1621	liqueur	리큐어
+it1625	beer	맥주
+it1626	lager	라거
+it1627	ale	에일
+it1628	IPA	IPA
+it1629	stout	스타우트
+it1630	wheat beer	밀맥주
+it1631	sour beer	사워 맥주
+it1632	hops	홉
+it1633	yeast	효모
+it1634	baker's yeast	제빵 효모
+it1635	brewer's yeast	맥주 효모
+it1636	yeast extract	효모 추출물
+it1637	sourdough	사워도
+it1638	rising dough	부풀어 오르는 반죽
+it1639	spent grain	맥주박
+it1640	kvass	크바스
+it1642	vinegar	식초
+it1643	white vinegar	백식초
+it1644	rice vinegar	쌀식초
+it1645	aged black vinegar	숙성 흑초
+it1646	balsamic vinegar	발사믹 식초
+it1647	apple cider vinegar	사과 식초
+it1648	red wine vinegar	레드 와인 식초
+it1650	sauerkraut	자우어크라우트
+it1651	kimchi	김치
+it1652	pickles	피클
+it1653	pickled chili	고추 절임
+it1654	fermented bamboo shoot	삭힌 죽순
+it1655	pickled long beans	줄기콩 절임
+it1656	preserved mustard greens	메이간차이(말린 갓 절임)
+it1657	zha cai	자차이
+it1658	dried radish pickle	무말랭이 절임
+it1659	sour broth	신 국물
+it1660	kombucha	콤부차
+it1661	soy sauce	간장
+it1662	light soy sauce	생추(중국 연한 간장)
+it1663	dark soy sauce	노추(중국 진한 간장)
+it1664	miso	미소
+it1665	doubanjiang	두반장
+it1666	fermented black beans	더우츠
+it1667	fermented tofu	삭힌 두부
+it1668	stinky tofu	취두부
+it1669	natto	낫토
+it1670	tempeh	템페
+it1671	sweet bean paste	첨면장
+it1672	yellow soybean paste	황장(중국 콩장)
+it1673	green tea	녹차
+it1674	black tea	홍차
+it1675	oolong	우롱차
+it1676	Tieguanyin	철관음
+it1677	rock oolong	암차
+it1678	white tea	백차
+it1679	dark tea	흑차
+it1680	Earl Grey	얼그레이
+it1681	yerba mate	마테차
+it1682	aged tea	묵은 차
+it1683	tea egg	찻잎 달걀
+it1701	fermented batter	발효 반죽
+it1702	mash	술덧
+it1703	beef	쇠고기
+it1704	raw beef	생쇠고기
+it1705	roast beef	로스트비프
+it1706	steak	스테이크
+it1707	seared steak	겉을 지진 스테이크
+it1708	beef broth	쇠고기 국물
+it1709	beef tallow	우지
+it1710	beef jerky	육포
+it1711	lamb	양고기
+it1713	grilled lamb	양고기구이
+it1714	pork	돼지고기
+it1715	roast pork	돼지고기 구이
+it1716	lard	라드
+it1717	pork belly	삼겹살
+it1718	bacon	베이컨
+it1719	ham	햄
+it1720	Jinhua ham	진화 햄
+it1721	jamón ibérico	하몬 이베리코
+it1722	sausage	소시지
+it1723	Chinese sausage	중국식 소시지
+it1724	salami	살라미
+it1725	pork floss	돼지고기 플로스
+it1726	dried meat slices	달콤한 육포
+it1727	venison	사슴고기
+it1728	game	야생 고기
+it1729	chicken	닭고기
+it1730	roast chicken	구운 닭
+it1731	chicken soup	닭고기 수프
+it1732	chicken skin	닭 껍질
+it1733	fried chicken	닭튀김
+it1734	duck	오리고기
+it1735	roast duck	구운 오리
+it1736	foie gras	푸아그라
+it1737	egg	달걀
+it1738	boiled egg	삶은 달걀
+it1739	fried egg	달걀 프라이
+it1740	egg yolk	달걀노른자
+it1741	salted egg	소금에 절인 알
+it1742	century egg	피단
+it1743	offal	내장
+it1744	liver	간
+it1745	blood	피
+it1746	bone	뼈
+it1747	bone broth	뼈 국물
+it1748	stock	육수
+it1749	gravy	그레이비
+it1750	braising liquid	루수이(중국식 조림장)
+it1751	braised pork	간장 돼지조림
+it1752	red-braised pork	홍소육
+it1753	stewed meat	고기 찜
+it1754	minced meat	다진 고기
+it1755	hamburger	햄버거
+it1756	barbecue	바비큐
+it1757	kebab	케밥
+it1758	raw meat	생고기
+it1760	animal fat	동물 지방
+it1762	chicken bouillon	닭고기 조미료
+it1819	liquid smoke	목초액
+it1820	smoked meat	훈제 고기
+it1821	smoked cured pork	라러우(중국식 훈제 돼지고기)
+it1822	smoked fish	훈제 생선
+it1823	smoked salmon	훈제 연어
+it1824	smoked cheese	훈제 치즈
+it1825	lapsang souchong	랍상소우총
+it1826	peaty whisky	피트 위스키
+it1827	peat smoke	피트 연기
+it1828	mezcal	메스칼
+it1829	smoked salt	훈제 소금
+it1830	tea-smoked duck	차 훈제 오리
+it1831	smoked almonds	훈제 아몬드
+it1832	smoked maple	훈제 메이플
+it1833	smoked olive oil	훈제 올리브유
+it1871	sea salt	바닷소금
+it1874	seaweed	해조류
+it1875	nori	김
+it1876	kelp	다시마
+it1877	wakame	미역
+it1885	ice	얼음
+it1891	fish	생선
+it1892	raw fish	날생선
+it1894	salmon	연어
+it1895	tuna	참치
+it1896	sardine	정어리
+it1897	anchovy	안초비
+it1898	mackerel	고등어
+it1899	eel	장어
+it1900	grilled fish	생선구이
+it1901	poached fish	데친 생선
+it1902	fish soup	생선 국
+it1903	fish sauce	액젓
+it1904	dried fish	말린 생선
+it1905	salted fish	소금에 절인 생선
+it1906	fish roe	생선알
+it1907	caviar	캐비아
+it1908	mentaiko	명란젓
+it1909	fish oil	생선 기름
+it1911	fermented fish	삭힌 생선
+it1912	rotten fish	썩은 생선
+it1913	freshwater fish	민물고기
+it1915	sushi	초밥
+it1916	fish ball	어묵
+it1917	shrimp	새우
+it1918	grilled shrimp	새우구이
+it1919	dried shrimp	마른 새우
+it1920	shrimp paste	새우젓 페이스트
+it1921	crab	게
+it1922	crab roe	게알
+it1923	lobster	바닷가재
+it1924	shellfish	조개류
+it1925	oyster	굴
+it1926	oyster sauce	굴소스
+it1927	clam	바지락
+it1928	scallop	가리비
+it1929	mussel	홍합
+it1930	squid	오징어
+it1931	grilled squid	오징어구이
+it1932	octopus	문어
+it1933	sea urchin	성게알
+it1934	sea cucumber	해삼
+it1937	seafood bisque	해산물 비스크
+it1946	salt	소금
+it1953	mineral water	미네랄워터
+it1954	sparkling water	탄산수
+fd0001	brown rice	현미밥
+fd0002	fried rice	볶음밥
+fd0003	egg fried rice	달걀볶음밥
+fd0004	sushi rice	초밥용 밥
+fd0005	rice ball	주먹밥
+fd0006	rice bowl with topping	덮밥
+fd0007	curry rice	카레라이스
+fd0008	bibimbap	비빔밥
+fd0009	claypot rice	홍콩식 뚝배기밥
+fd0010	Hainanese chicken rice	하이난 치킨라이스
+fd0011	coconut rice (nasi lemak)	나시 르막
+fd0012	biryani	비리야니
+fd0013	pilaf	필라프
+fd0014	paella	파에야
+fd0015	risotto	리소토
+fd0016	sticky rice	찰밥
+fd0017	eight-treasure rice	팔보반(중국식 약밥)
+fd0018	zongzi	쭝쯔
+fd0019	black rice	흑미밥
+fd0020	mixed-grain rice	잡곡밥
+fd0021	turmeric rice	강황밥
+fd0022	saffron rice	사프란 라이스
+fd0023	rice and beans	콩밥
+fd0024	tomato rice (jollof)	졸로프 라이스
+fd0025	rice with tea (ochazuke)	오차즈케
+fd0026	day-old rice	하루 지난 밥
+fd0027	sliced rice cake	떡국떡
+fd0028	stuffed vine leaves	돌마(포도잎 쌈)
+fd0029	rice in a leaf parcel	쌈밥
+fd0030	wheat noodles	밀국수
+fd0031	ramen	라멘
+fd0032	hand-pulled beef noodles	란저우 라몐
+fd0033	beef noodle soup	우육면
+fd0034	knife-cut noodles	도삭면
+fd0035	noodles with soybean paste	중국식 자장면
+fd0036	dandan noodles	탄탄면
+fd0037	hot dry noodles	러간몐(우한 비빔국수)
+fd0038	Korean cold noodles	냉면
+fd0039	fried noodles	볶음국수
+fd0040	instant noodles	라면
+fd0041	rice noodles	쌀국수
+fd0042	rice vermicelli	가는 쌀국수
+fd0043	flat rice noodles	넓은 쌀국수
+fd0044	pho	베트남 쌀국수
+fd0045	pad thai	팟타이
+fd0046	laksa	락사
+fd0047	glass noodles	당면
+fd0048	somen noodles	소면
+fd0049	cold soba	냉소바
+fd0050	hot and sour noodles	쏸라펀(시고 매운 당면)
+fd0051	river snail noodles	뤄쓰펀(우렁이 쌀국수)
+fd0052	spaghetti	스파게티
+fd0053	macaroni	마카로니
+fd0054	lasagne	라자냐
+fd0055	pasta with tomato sauce	토마토 파스타
+fd0056	spaghetti bolognese	볼로네제 스파게티
+fd0057	carbonara	카르보나라
+fd0058	pasta with pesto	바질 페스토 파스타
+fd0059	garlic and oil pasta	알리오 올리오
+fd0060	macaroni cheese	맥앤치즈
+fd0061	tortellini	토르텔리니
+fd0062	ravioli	라비올리
+fd0063	gnocchi	뇨키
+fd0064	couscous	쿠스쿠스
+fd0065	egg noodles	달걀면
+fd0066	spätzle	슈페츨레
+fd0067	dumplings	만두
+fd0069	steamed dumplings	찐만두
+fd0070	wonton	완탕
+fd0071	pan-fried pork buns	성젠바오(지진 고기만두)
+fd0072	steamed stuffed buns	바오쯔
+fd0073	barbecue pork buns	차슈바오
+fd0074	red bean buns	단팥 찐빵
+fd0075	steamed twisted rolls	꽃빵
+fd0076	shumai	슈마이
+fd0077	prawn dumplings	하가우(새우 딤섬)
+fd0078	rice noodle rolls	창펀
+fd0079	pelmeni	펠메니
+fd0080	pierogi	피에로기
+fd0081	khinkali	힌칼리
+fd0082	manti	만티
+fd0083	momo	모모(네팔 만두)
+fd0084	samosa	사모사
+fd0085	empanada	엠파나다
+fd0086	tamales	타말레
+fd0087	spring rolls	춘권
+fd0088	fresh summer rolls	월남쌈
+fd0089	piroshki	피로시키
+fd0090	white bread	흰 빵
+fd0092	sourdough bread	사워도 빵
+fd0093	brioche	브리오슈
+fd0094	ciabatta	치아바타
+fd0095	focaccia	포카치아
+fd0096	pita	피타 빵
+fd0097	naan	난
+fd0098	chapati	차파티
+fd0099	roti canai	로티 차나이
+fd0100	dosa	도사
+fd0101	tacos	타코
+fd0102	burrito	부리토
+fd0103	quesadilla	케사디야
+fd0104	jianbing	젠빙
+fd0105	flaky scallion pancake	서우좌빙(겹겹이 부친 전병)
+fd0106	roujiamo	러우자모(중국식 고기 빵)
+fd0107	sandwich	샌드위치
+fd0108	ham sandwich	햄 샌드위치
+fd0109	grilled cheese sandwich	그릴드 치즈 샌드위치
+fd0110	baguette sandwich	바게트 샌드위치
+fd0111	banh mi	반미
+fd0112	club sandwich	클럽 샌드위치
+fd0113	avocado toast	아보카도 토스트
+fd0114	garlic bread	마늘빵
+fd0115	cornbread	옥수수빵
+fd0116	rusks	러스크
+fd0117	breadcrumbs	빵가루
+fd0118	croutons	크루통
+fd0119	leavened flatbread	부풀린 납작빵
+fd0120	savoury egg crepe	달걀 전병
+fd0121	crepes	크레이프
+fd0122	French toast	프렌치토스트
+fd0123	tea sandwiches	애프터눈 티 샌드위치
+fd0124	calzone	칼초네
+fd0125	pide	피데(튀르키예식 피자)
+fd0126	simit	시미트(참깨 고리빵)
+fd0127	plain rice porridge	흰죽
+fd0128	century egg and pork congee	피단 살코기 죽
+fd0129	millet porridge	좁쌀죽
+fd0130	eight-treasure porridge	팔보죽
+fd0131	mung bean porridge	녹두죽
+fd0132	maize porridge	옥수수죽
+fd0133	polenta	폴렌타
+fd0134	semolina porridge	세몰리나 죽
+fd0135	buckwheat kasha	카샤(메밀죽)
+fd0136	ground rice gruel	미음
+fd0137	oatmeal with milk	우유 오트밀
+fd0138	overnight oats	오버나이트 오트밀
+fd0139	muesli	뮤즐리
+fd0140	granola	그래놀라
+fd0141	breakfast cereal	아침 식사용 시리얼
+fd0142	tsampa	참파(티베트 보리 미숫가루)
+fd0143	clear broth	맑은 육수
+fd0144	tomato and egg soup	토마토 달걀국
+fd0145	seaweed egg soup	김 달걀국
+fd0146	hot and sour soup	산라탕
+fd0147	miso soup	일본식 된장국
+fd0148	sweetcorn soup	옥수수 수프
+fd0149	pumpkin soup	호박 수프
+fd0150	cream of mushroom soup	버섯 크림수프
+fd0151	tomato soup	토마토 수프
+fd0152	potato soup	감자 수프
+fd0153	gazpacho	가스파초
+fd0154	borscht	보르시
+fd0155	clam chowder	클램 차우더
+fd0156	bisque	비스크
+fd0157	bouillabaisse	부야베스
+fd0158	tom yum	똠얌꿍
+fd0159	coconut chicken soup	코코넛 닭고기 수프
+fd0160	minestrone	미네스트로네
+fd0161	lentil soup	렌틸콩 수프
+fd0162	bean soup	콩 수프
+fd0163	pork rib soup	돼지갈비탕
+fd0164	oxtail soup	꼬리곰탕
+fd0165	ginseng chicken soup	삼계탕
+fd0166	tripe soup	내장탕
+fd0167	mutton soup	양고기탕
+fd0168	fish head soup	생선머리탕
+fd0169	harira	하리라(모로코 콩 수프)
+fd0170	yoghurt soup	요구르트 수프
+fd0171	soup with dough pieces	중국식 수제비
+fd0172	French onion soup with cheese	프렌치 어니언 수프
+fd0173	beef stew	비프스튜
+fd0174	beef bourguignon	뵈프 부르기뇽
+fd0175	goulash	굴라시
+fd0176	braised beef brisket	양지머리 간장조림
+fd0177	beef and potato stew	소고기 감자 스튜
+fd0178	chicken and mushroom stew	닭고기 버섯찜
+fd0179	coq au vin	코코뱅
+fd0180	tagine	타진
+fd0181	tofu in clay pot	두부 뚝배기
+fd0182	doenjang jjigae	된장찌개
+fd0183	kimchi stew	김치찌개
+fd0184	army stew	부대찌개
+fd0185	soft tofu stew	순두부찌개
+fd0186	sukiyaki	스키야키
+fd0187	oden	일본식 어묵탕
+fd0188	cassoulet	카술레
+fd0189	feijoada	페이조아다
+fd0190	chilli con carne	칠리 콘 카르네
+fd0191	Irish stew	아이리시 스튜
+fd0192	ratatouille	라타투유
+fd0193	mixed vegetable stew	모둠 채소 스튜
+fd0194	pork belly with preserved greens	말린 갓 삼겹살찜
+fd0195	steamed pork with rice flour	쌀가루 돼지고기찜
+fd0196	braised pork meatballs	사자두(중국식 대왕 완자)
+fd0197	stewed beans	콩 스튜
+fd0198	chickpea stew	병아리콩 스튜
+fd0199	cassava leaf stew	카사바 잎 스튜
+fd0200	groundnut stew	땅콩 스튜
+fd0201	casserole	캐서롤
+fd0202	clear-broth hotpot	맑은 육수 훠궈
+fd0203	mala hotpot	마라 훠궈
+fd0204	malatang	마라탕
+fd0205	lamb hotpot	양고기 샤부샤부
+fd0206	shabu-shabu	샤부샤부
+fd0207	maocai	마오차이(쓰촨식 마라 모둠탕)
+fd0208	Japanese curry	일본식 카레
+fd0209	butter chicken	버터 치킨 커리
+fd0210	chicken tikka masala	치킨 티카 마살라
+fd0211	green curry with chicken	그린 커리 치킨
+fd0212	red curry with beef	레드 커리 소고기
+fd0213	massaman curry	마사만 커리
+fd0214	rendang	렌당
+fd0215	dal	달(인도 콩 커리)
+fd0216	palak paneer	팔라크 파니르
+fd0217	chana masala	차나 마살라
+fd0218	fish curry	생선 커리
+fd0219	aloo gobi	알루 고비
+fd0220	sweet and sour ribs	새콤달콤한 돼지갈비
+fd0221	sweet and sour pork	탕수육
+fd0222	twice-cooked pork	회과육
+fd0223	shredded pork in garlic sauce	어향육사
+fd0224	kung pao chicken	쿵파오 치킨
+fd0225	chicken with dried chillies	라즈지(마른 고추 닭튀김)
+fd0226	three-cup chicken	싼베이지(대만식 닭조림)
+fd0227	poached chicken	백숙
+fd0228	salt-baked chicken	닭 소금구이
+fd0229	chicken in chilli oil	커우수이지(고추기름 냉닭)
+fd0230	char siu	차슈
+fd0231	Peking duck	베이징덕
+fd0232	Dongpo pork	동파육
+fd0233	pork with green peppers	고추잡채
+fd0234	cumin lamb	쯔란 양고기볶음
+fd0235	beef in chilli broth	쓰촨식 매운 소고기탕
+fd0236	sizzling beef	철판 소고기
+fd0237	tonkatsu	돈가스
+fd0238	schnitzel	슈니첼
+fd0239	meatballs	미트볼
+fd0240	meat loaf	미트로프
+fd0241	hamburg steak	함박스테이크
+fd0242	teriyaki chicken	데리야키 치킨
+fd0243	fried chicken pieces	프라이드치킨
+fd0244	karaage	가라아게
+fd0245	Korean barbecue	고기구이
+fd0246	grilled ribs	갈비구이
+fd0247	lamb chops	양갈비구이
+fd0248	pork chop	돼지 뼈등심구이
+fd0249	roast leg of lamb	양 다리 구이
+fd0250	roast suckling pig	새끼 돼지 통구이
+fd0251	roast pork knuckle	슈바인스학세
+fd0252	doner kebab	되네르 케밥
+fd0253	shawarma	샤와르마
+fd0254	chicken skewers	닭꼬치
+fd0255	satay	사테
+fd0256	tandoori chicken	탄두리 치킨
+fd0257	lemon chicken	레몬 치킨
+fd0258	pig's trotters	족발
+fd0259	chicken feet	닭발
+fd0260	beef tongue	우설
+fd0261	tripe	소 양
+fd0262	pig's ears	돼지 귀
+fd0263	chicken breast	닭가슴살
+fd0264	chicken thigh	닭다리살
+fd0265	chicken wings	닭날개
+fd0266	turkey	칠면조
+fd0267	goose	거위고기
+fd0268	rabbit	토끼고기
+fd0269	veal	송아지고기
+fd0270	marbled beef	마블링 좋은 소고기
+fd0271	beef shank	사태
+fd0272	beef tendon	스지
+fd0273	duck breast	오리 가슴살
+fd0274	beef carpaccio	소고기 카르파초
+fd0275	steak tartare	스테이크 타르타르
+fd0276	blood sausage	순대
+fd0277	liver pâté	간 파테
+fd0278	luncheon meat	런천미트
+fd0279	prosciutto	프로슈토
+fd0280	mortadella	모르타델라
+fd0281	chorizo	초리소
+fd0282	frankfurter	프랑크 소시지
+fd0283	Sunday roast	영국식 오븐 고기구이
+fd0284	camel meat	낙타고기
+fd0285	steamed fish	생선찜
+fd0286	braised fish in soy sauce	생선 간장조림
+fd0287	fish with pickled mustard greens	쏸차이위(갓절임 생선탕)
+fd0288	fish in chilli oil	쓰촨식 매운 생선탕
+fd0289	grilled eel	장어구이
+fd0290	sashimi	생선회
+fd0291	tempura	덴푸라
+fd0292	fish and chips	피시 앤드 칩스
+fd0293	ceviche	세비체
+fd0294	pan-fried salmon	연어구이
+fd0295	cod	대구
+fd0296	salt cod	염장 대구
+fd0297	sea bream	도미
+fd0298	sea bass	농어
+fd0299	sole	서대
+fd0300	carp	잉어
+fd0301	catfish	메기
+fd0302	trout	송어
+fd0303	herring	청어
+fd0304	tinned tuna	참치 통조림
+fd0305	fried prawns	새우튀김
+fd0306	garlic prawns	마늘 새우볶음
+fd0307	crayfish	민물가재
+fd0308	shelled prawns	깐 새우
+fd0309	crab meat	게살
+fd0310	fried squid rings	오징어링 튀김
+fd0311	cuttlefish	갑오징어
+fd0312	jellyfish	해파리
+fd0313	abalone	전복
+fd0314	river snails	우렁이
+fd0315	fish cake	어묵
+fd0316	crab sticks	게맛살
+fd0317	fish tofu	생선 두부
+fd0318	salmon roe	연어알
+fd0319	mussels in cream	크림소스 홍합
+fd0320	clams with garlic	마늘 바지락볶음
+fd0321	fish fillet	생선 필레
+fd0322	fish fingers	피시핑거
+fd0323	fish maw	생선 부레
+fd0324	prawn crackers	새우칩
+fd0325	fish floss	생선 플로스
+fd0326	fish skin	생선 껍질
+fd0327	soft-boiled egg	반숙 달걀
+fd0329	scrambled eggs	스크램블드에그
+fd0330	omelette	오믈렛
+fd0331	steamed egg custard	달걀찜
+fd0332	poached egg	수란
+fd0333	tomatoes and scrambled eggs	토마토 달걀볶음
+fd0334	shakshuka	샥슈카
+fd0335	rolled omelette	달걀말이
+fd0336	eggs Benedict	에그 베네딕트
+fd0337	soy-braised egg	달걀장조림
+fd0338	egg white	달걀흰자
+fd0339	quail eggs	메추리알
+fd0340	tortilla española	스페인식 감자 오믈렛
+fd0341	mapo tofu	마파두부
+fd0342	home-style fried tofu	중국 가정식 두부볶음
+fd0343	silken tofu	연두부
+fd0344	firm tofu	단단한 두부
+fd0345	fried tofu	튀긴 두부
+fd0346	frozen tofu	언두부
+fd0347	pressed tofu	눌러 말린 두부
+fd0348	dried tofu skin	푸주
+fd0349	tofu pudding	중국식 순두부
+fd0350	vegetarian chicken	쑤지(두부 채식 닭)
+fd0351	braised wheat gluten	밀고기 조림
+fd0352	plant-based meat	식물성 고기
+fd0353	greens with garlic	마늘 채소볶음
+fd0354	dry-fried green beans	줄기콩볶음
+fd0355	fried potato, aubergine and pepper	지삼선(감자 가지 피망 볶음)
+fd0356	aubergine in garlic sauce	어향가지
+fd0357	shredded potato with vinegar	식초 감자채볶음
+fd0358	hand-torn cabbage	손으로 찢은 양배추볶음
+fd0359	smashed cucumber salad	두드린 오이무침
+fd0360	wood ear salad	목이버섯 무침
+fd0361	seaweed salad	해초무침
+fd0362	Caesar salad	시저 샐러드
+fd0363	Greek salad	그리스식 샐러드
+fd0364	potato salad	감자 샐러드
+fd0365	salade niçoise	니스식 샐러드
+fd0366	tabbouleh	타불레
+fd0367	coleslaw	코울슬로
+fd0368	caprese salad	카프레제
+fd0369	green papaya salad	쏨땀(그린 파파야 샐러드)
+fd0370	fruit salad	과일 샐러드
+fd0371	roast potatoes	오븐 감자구이
+fd0372	hash browns	해시 브라운
+fd0373	croquettes	크로켓
+fd0374	gratin	그라탱
+fd0375	baba ghanoush	바바가누시(구운 가지 딥)
+fd0376	stuffed peppers	속 채운 피망
+fd0377	vegetable fritters	채소튀김
+fd0378	stuffed courgettes	속 채운 주키니
+fd0379	blanched greens	데친 푸른 채소
+fd0380	braised bamboo shoots	죽순조림
+fd0381	stir-fried bean sprouts	숙주볶음
+fd0382	boiled broccoli	삶은 브로콜리
+fd0383	grilled asparagus	구운 아스파라거스
+fd0384	blanched choy sum	데친 채심
+fd0385	banchan side dishes	반찬
+fd0386	spinach with sesame	시금치나물
+fd0387	stewed cabbage	배추찜
+fd0388	braised sauerkraut	자우어크라우트찜
+fd0389	takoyaki	다코야키
+fd0390	okonomiyaki	오코노미야키
+fd0391	taiyaki	붕어빵
+fd0392	tteokbokki	떡볶이
+fd0393	gimbap	김밥
+fd0394	egg waffle	홍콩식 에그 와플
+fd0395	fried stinky tofu	튀긴 취두부
+fd0396	cold skin noodles	량피
+fd0397	mutton soup with bread	양러우파오모(빵 넣은 양고기탕)
+fd0398	meat skewers	고기꼬치
+fd0399	corn on the cob	통옥수수구이
+fd0400	sugar painting	설탕 그림 과자
+fd0401	fried rice cake	튀긴 찹쌀떡
+fd0402	rolling donkey rice cake	뤼다군(콩고물 팥말이떡)
+fd0403	falafel	팔라펠
+fd0404	hummus	후무스
+fd0405	fried cheese	튀긴 치즈
+fd0406	churros	추로스
+fd0407	arancini	아란치니
+fd0408	cheese bread (pão de queijo)	브라질 치즈빵
+fd0409	fried banana	바나나튀김
+fd0410	cassava chips	카사바 칩
+fd0411	pani puri	파니 푸리
+fd0412	onion bhaji	인도식 양파튀김
+fd0413	spicy snails	매운 우렁이볶음
+fd0414	nachos	나초
+fd0415	currywurst	커리부어스트
+fd0416	Scotch egg	스카치 에그
+fd0417	roast chestnuts on the street	길거리 군밤
+fd0418	beef burger	소고기 버거
+fd0419	cheeseburger	치즈버거
+fd0420	hot dog	미국식 핫도그
+fd0421	chicken nuggets	치킨너깃
+fd0422	onion rings	어니언링
+fd0423	fries with cheese	치즈 감자튀김
+fd0424	pepperoni pizza	페퍼로니 피자
+fd0425	margherita pizza	마르게리타 피자
+fd0426	fried chicken burger	치킨버거
+fd0427	corn dog	콘도그
+fd0428	frozen pizza	냉동 피자
+fd0429	bento lunch box	도시락
+fd0430	airline meal	기내식
+fd0431	canteen food	구내식당 밥
+fd0432	salted crisps	짭짤한 감자칩
+fd0433	barbecue crisps	바비큐맛 감자칩
+fd0434	corn chips	옥수수칩
+fd0435	prawn sticks	새우 스낵
+fd0436	puffed snacks	뻥튀기 과자
+fd0437	rice crackers	쌀과자
+fd0438	puffed rice squares	쌀강정
+fd0439	seaweed snack	김 스낵
+fd0440	spicy gluten strips	라탸오(매운 밀가루 스낵)
+fd0441	salted crackers	짭짤한 크래커
+fd0442	cheese crackers	치즈 크래커
+fd0443	mixed nuts	믹스넛
+fd0444	salted cashews	짭짤한 캐슈너트
+fd0445	energy bar	에너지바
+fd0446	protein bar	단백질바
+fd0447	crispy rice snack	누룽지 과자
+fd0448	salted popcorn	소금 팝콘
+fd0449	sweet popcorn	달콤한 팝콘
+fd0450	pork crackling	돼지 껍데기 과자
+fd0451	shredded dried squid	진미채
+fd0452	vegetable crisps	채소칩
+fd0453	sandwich biscuits	크림 샌드 비스킷
+fd0454	chocolate biscuits	초콜릿 비스킷
+fd0455	digestive biscuits	다이제스티브 비스킷
+fd0456	oat biscuits	귀리 비스킷
+fd0457	chocolate wafer bar	초콜릿 웨이퍼
+fd0458	salted plum sweets	짭짤한 매실 사탕
+fd0459	chocolate cake	초콜릿 케이크
+fd0460	chiffon cake	시폰케이크
+fd0461	pound cake	파운드케이크
+fd0462	carrot cake	당근 케이크
+fd0463	red velvet cake	레드벨벳 케이크
+fd0464	tiramisu	티라미수
+fd0465	Black Forest cake	블랙 포레스트 케이크
+fd0466	strawberry shortcake	딸기 생크림 케이크
+fd0467	cupcakes	컵케이크
+fd0468	mille-feuille	밀푀유
+fd0469	éclairs	에클레르
+fd0470	fruit tart	과일 타르트
+fd0471	lemon tart	레몬 타르트
+fd0472	pain au chocolat	팽 오 쇼콜라
+fd0473	Danish pastry	데니시 페이스트리
+fd0474	apple strudel	애플 슈트루델
+fd0475	madeleines	마들렌
+fd0476	financiers	피낭시에
+fd0477	waffles with cream	생크림 와플
+fd0478	soufflé pancakes	수플레 팬케이크
+fd0479	dorayaki	도라야키
+fd0480	mung bean cake	녹두떡
+fd0481	pineapple cake	펑리수
+fd0482	sweetheart cake	라오포빙(동아 소 과자)
+fd0483	egg yolk pastry	단황쑤(노른자 과자)
+fd0484	steamed sponge cake	파가오(중국식 술빵)
+fd0485	sweet rice cake	달콤한 떡
+fd0486	baklava	바클라바
+fd0487	kunafa	크나페
+fd0488	halva	할바
+fd0489	rum baba	럼 바바
+fd0490	panettone	파네토네
+fd0491	stollen	슈톨렌
+fd0492	banana cake	바나나 케이크
+fd0493	cheese tart	치즈 타르트
+fd0494	cream bun	크림빵
+fd0495	pineapple bun	파인애플 번
+fd0496	red bean bread	단팥빵
+fd0497	lemon meringue pie	레몬 머랭 파이
+fd0498	pumpkin pie	호박 파이
+fd0499	pecan pie	피칸 파이
+fd0500	rice pudding	라이스 푸딩
+fd0501	crème caramel	캐러멜 푸딩
+fd0502	panna cotta	판나코타
+fd0503	chocolate mousse	초콜릿 무스
+fd0504	chocolate pudding	초콜릿 푸딩
+fd0505	bread pudding	브레드 푸딩
+fd0506	eggnog	에그노그
+fd0507	sorbet	소르베
+fd0508	gelato	젤라토
+fd0509	chocolate ice cream	초콜릿 아이스크림
+fd0510	strawberry ice cream	딸기 아이스크림
+fd0511	matcha ice cream	말차 아이스크림
+fd0512	ice lolly	아이스바
+fd0513	ice cream bar	아이스크림 바
+fd0514	slush	슬러시
+fd0515	shaved ice with red beans	팥빙수
+fd0516	milk shaved ice	눈꽃빙수
+fd0517	sundae	선디 아이스크림
+fd0518	frozen yoghurt	프로즌 요거트
+fd0519	almond jelly	행인두부(아몬드 젤리)
+fd0520	coconut jelly	코코넛 젤리
+fd0521	mango pomelo sago	망고 포멜로 사고
+fd0522	mango sticky rice	망고 찰밥
+fd0523	glutinous rice balls in syrup	탕위안(찹쌀 경단탕)
+fd0524	taro balls	타로 경단
+fd0525	red bean soup	단팥죽
+fd0526	snow fungus soup	달콤한 흰목이버섯탕
+fd0527	sweet tofu pudding	달콤한 순두부 디저트
+fd0528	starch jelly	전분묵
+fd0529	yokan	양갱
+fd0530	gulab jamun	굴랍 자문
+fd0531	rasgulla	라스굴라
+fd0532	fruit in syrup	시럽에 담근 과일
+fd0533	white chocolate	화이트 초콜릿
+fd0534	chocolate truffles	초콜릿 트러플
+fd0535	filled chocolates	속을 채운 초콜릿
+fd0536	chocolate spread	초콜릿 스프레드
+fd0537	chewing gum	껌
+fd0538	bubble gum	풍선껌
+fd0539	fruit drops	과일 사탕
+fd0540	gummy bears	곰 젤리
+fd0542	milk sweets	말랑한 우유 사탕
+fd0543	salted caramel	솔티드 캐러멜
+fd0544	sesame brittle	깨강정
+fd0545	Turkish delight	로쿰
+fd0546	fudge	퍼지
+fd0547	sugared almonds	설탕 입힌 아몬드
+fd0548	throat lozenges	목캔디
+fd0549	sour gummies	새콤한 젤리
+fd0550	lollipop	막대사탕
+fd0551	jelly sweets	말랑한 과일 젤리
+fd0552	drinking water	마시는 물
+fd0553	tap water	수돗물
+fd0554	bottled water	생수
+fd0555	soda water	소다수
+fd0556	fizzy drink	탄산음료
+fd0557	cola	콜라
+fd0558	diet cola	제로 콜라
+fd0559	ginger ale	진저에일
+fd0560	energy drink	에너지 음료
+fd0561	sports drink	스포츠 음료
+fd0562	lemonade	레모네이드
+fd0563	fruit juice	과일 주스
+fd0564	tomato juice	토마토 주스
+fd0565	carrot juice	당근 주스
+fd0566	green juice	녹즙
+fd0567	smoothie	스무디
+fd0568	almond drink	아몬드 음료
+fd0569	sweetcorn drink	옥수수 음료
+fd0570	coconut milk drink	코코넛 밀크 음료
+fd0571	yoghurt drink	마시는 요구르트
+fd0572	fermented milk drink	유산균 음료
+fd0573	lassi	라씨
+fd0574	ayran	아이란
+fd0575	malted milk drink	맥아 우유 음료
+fd0576	chocolate milk	초코 우유
+fd0577	strawberry milk	딸기 우유
+fd0578	protein shake	단백질 셰이크
+fd0579	iced herbal drink	아이스 허브차
+fd0580	tamarind drink	타마린드 음료
+fd0581	hibiscus tea	히비스커스차
+fd0583	sweet fermented rice soup	따끈한 주냥탕(중국식 단술)
+fd0584	strong tea	진한 차
+fd0585	weak tea	연한 차
+fd0586	iced tea	아이스티
+fd0587	sencha	센차
+fd0588	gyokuro	교쿠로
+fd0589	Longjing tea	용정차
+fd0590	Biluochun tea	벽라춘
+fd0592	Darjeeling tea	다르질링 홍차
+fd0593	Assam tea	아삼 홍차
+fd0594	Ceylon tea	실론 홍차
+fd0595	green tea with milk	녹차 밀크티
+fd0596	bubble tea	버블티
+fd0597	Thai iced tea	타이 밀크티
+fd0598	masala chai	마살라 차이
+fd0599	English tea with milk	영국식 밀크티
+fd0600	iced lemon tea	레몬 아이스티
+fd0601	fruit tea	과일차
+fd0602	matcha latte	말차 라테
+fd0603	Moroccan mint tea	모로코 민트차
+fd0604	honey citron tea	꿀유자차
+fd0605	rooibos	루이보스차
+fd0607	black coffee	블랙커피
+fd0608	filter coffee	핸드드립 커피
+fd0609	americano	아메리카노
+fd0610	cappuccino	카푸치노
+fd0611	mocha	카페모카
+fd0612	flat white	플랫화이트
+fd0613	iced coffee	아이스커피
+fd0614	Turkish coffee	튀르키예 커피
+fd0615	Vietnamese iced coffee	베트남 아이스커피
+fd0616	affogato	아포가토
+fd0617	three-in-one coffee	믹스커피
+fd0618	decaf coffee	디카페인 커피
+fd0619	rosé wine	로제 와인
+fd0620	dry white wine	드라이 화이트 와인
+fd0621	sweet wine	스위트 와인
+fd0622	prosecco	프로세코
+fd0623	fortified wine	주정강화 와인
+fd0624	mulled wine	뱅쇼
+fd0625	sangria	상그리아
+fd0626	cocktail	칵테일
+fd0627	gin and tonic	진토닉
+fd0628	margarita	마르가리타
+fd0629	Bloody Mary	블러디 메리
+fd0630	bitter aperitif	쌉쌀한 식전주
+fd0631	pilsner	필스너
+fd0632	dark beer	흑맥주
+fd0633	draught beer	생맥주
+fd0634	alcohol-free beer	무알코올 맥주
+fd0635	fruit beer	과일 맥주
+fd0636	hard seltzer	하드 셀처
+fd0637	highland barley spirit	칭커주(티베트 보리술)
+fd0638	raki and ouzo	라크와 우조
+fd0639	cachaça	카샤사
+fd0640	pisco	피스코
+fd0641	grappa	그라파
+fd0642	absinthe	압생트
+fd0643	Irish cream liqueur	아이리시 크림 리큐어
+fd0644	sparkling cider	스파클링 시드르
+fd0645	ketchup	케첩
+fd0646	tomato and basil sauce	토마토 바질 소스
+fd0647	meat sauce	미트소스
+fd0649	hollandaise	홀랜다이즈 소스
+fd0650	aioli	아이올리
+fd0651	tartare sauce	타르타르소스
+fd0652	Thousand Island dressing	사우전드 아일랜드 드레싱
+fd0653	Caesar dressing	시저 드레싱
+fd0654	vinaigrette	비네그레트
+fd0655	barbecue sauce	바비큐 소스
+fd0656	teriyaki sauce	데리야키 소스
+fd0657	Worcestershire sauce	우스터소스
+fd0658	hot pepper vinegar sauce	고추 식초 소스
+fd0659	sriracha	스리라차
+fd0660	sweet chilli sauce	스위트 칠리소스
+fd0661	gochujang	고추장
+fd0662	doenjang	된장
+fd0663	chilli crisp	칠리 크리스프
+fd0664	sambal	삼발
+fd0665	guacamole	과카몰레
+fd0666	salsa	살사
+fd0667	chutney	처트니
+fd0668	mint sauce	민트 소스
+fd0669	tzatziki	차지키
+fd0670	sesame dressing	참깨 드레싱
+fd0671	peanut sauce	땅콩 소스
+fd0672	hoisin sauce	해선장
+fd0673	shacha sauce	사차장
+fd0674	XO sauce	XO 소스
+fd0675	ponzu	폰즈
+fd0676	mentaiko mayonnaise	명란 마요네즈
+fd0677	cheese sauce	치즈 소스
+fd0678	cranberry sauce	크랜베리 소스
+fd0679	dulce de leche	둘세 데 레체
+fd0680	bread and jam	잼 바른 빵
+fd0681	hazelnut chocolate spread	헤이즐넛 초콜릿 스프레드
+fd0682	yeast extract spread	효모 스프레드
+fd0683	tapenade	타프나드
+fd0684	cream cheese dip	크림치즈 딥
+fd0685	granulated sugar	백설탕
+fd0686	icing sugar	슈거 파우더
+fd0687	table salt	식탁염
+fd0688	coarse sea salt	굵은 천일염
+fd0689	monosodium glutamate	MSG 조미료
+fd0690	stock cube	고형 육수
+fd0691	curry roux block	고형 카레
+fd0692	scallion oil	파기름
+fd0693	ginger juice	생강즙
+fd0694	cooking wine	맛술
+fd0695	mirin	미림
+fd0696	lemon zest	레몬 제스트
+fd0697	vanilla extract	바닐라 익스트랙트
+fd0698	baking powder	베이킹파우더
+fd0699	starch	전분
+fd0700	dried yeast	드라이 이스트
+fd0701	gelatine	젤라틴
+fd0702	artificial sweetener	인공 감미료
+fd0703	shichimi	시치미
+fd0704	spiced salt	오향 소금
+fd0705	za'atar	자타르
+fd0706	sumac	수막 향신료
+fd0707	cooking oil	식용유
+fd0708	palm oil	팜유
+fd0709	margarine	마가린
+fd0710	vegetable shortening	쇼트닝
+fd0711	chicken fat	닭기름
+fd0712	duck fat	오리기름
+fd0713	pickled ginger	초생강
+fd0714	pickled onions	양파 피클
+fd0715	salted pickled vegetables	짠지
+fd0716	pickled daikon (takuan)	단무지
+fd0717	taramasalata	타라마살라타(생선알 딥)
+fd0718	nutritional yeast	뉴트리셔널 이스트
+fd0719	cassava flour	카사바 가루
+fd0720	tapioca pearls	타피오카 펄
+fd0721	dried strawberries	말린 딸기
+fd0722	roxburgh rose fruit	츠리(중국 들장미 열매)
+fd0723	physalis	식용 꽈리
+fd0724	jabuticaba	자보티카바
+fd0725	açaí	아사이 퓌레
+fd0726	maqui berry	마키베리
+fd0727	custard apple	커스터드애플
+fd0728	atemoya	아테모야
+fd0729	camu camu	카무카무
+fd0730	cashew apple	캐슈애플
+fd0731	açaí berries	아사이베리
+fd0732	langsat	랑삿
+fd0733	rambai fruit	람바이
+fd0734	rose apple	로즈애플
+fd0735	chilled melon	차게 식힌 멜론
+fd0736	seedless watermelon	씨 없는 수박
+fd0737	dekopon	한라봉
+fd0738	blood orange juice	블러드 오렌지 주스
+fd0739	orah mandarin	오라 만다린
+fd0740	yuzu kosho	유즈코쇼(유자 고추 양념)
+fd0741	sudachi	스다치
+fd0742	bitter pomelo	쓴 포멜로
+fd0743	flat peach	납작복숭아
+fd0744	apricot fruit leather	살구 과일포
+fd0745	Gala apple	갈라 사과
+fd0746	Fuji apple	부사
+fd0747	crisp persimmon	단감
+fd0748	soft persimmon	홍시
+fd0749	Korla pear	쿠얼러 배
+fd0750	medlar	서양모과
+fd0751	rose petal pastry	장미꽃 과자(셴화빙)
+fd0752	bee pollen	벌 화분
+fd0753	mangetout	깍지완두
+fd0754	snow peas	납작 깍지완두
+fd0755	fresh basil leaves	생바질 잎
+fd0756	wild garlic	산마늘
+fd0757	raw red onion	생적양파
+fd0758	pearl onions	꼬마 양파
+fd0759	chopped spring onion	송송 썬 파
+fd0760	red cabbage	적양배추
+fd0761	baby napa cabbage	알배추
+fd0763	kohlrabi	콜라비
+fd0764	potherb mustard	설리훙(중국 갓)
+fd0765	broccolini	브로콜리니
+fd0766	romanesco	로마네스코
+fd0767	broccoli stem	브로콜리 줄기
+fd0768	purple sweet potato	자색고구마
+fd0769	new potatoes	햇감자
+fd0770	cassava	카사바
+fd0771	water chestnut	물밤
+fd0772	arrowhead tuber	쇠귀나물 뿌리
+fd0773	Jerusalem artichoke	돼지감자
+fd0774	jicama	히카마
+fd0775	lily bulb	백합 뿌리
+fd0776	konjac noodles	실곤약
+fd0777	cherry tomatoes	방울토마토
+fd0778	mung bean sprouts	숙주
+fd0779	soybean sprouts	콩나물
+fd0780	yard-long beans	갓끈동부
+fd0781	fuzzy melon	털동아
+fd0782	chayote	차요테
+fd0783	kabocha squash	단호박
+fd0784	butternut squash	땅콩호박
+fd0785	baby cucumbers	미니 오이
+fd0786	baby corn	베이비콘
+fd0787	courgette flowers	호박꽃
+fd0788	kidney beans	강낭콩
+fd0789	black beans	검은콩
+fd0790	white beans	흰강낭콩
+fd0791	roasted broad beans	볶은 누에콩
+fd0792	romaine-type lettuce	유맥채(중국 상추)
+fd0793	sweet potato leaves	고구마 잎
+fd0794	Malabar spinach	말라바 시금치
+fd0795	sesame leaves (perilla)	깻잎
+fd0796	kale crisps	케일칩
+fd0797	Swiss chard	근대
+fd0798	celery leaves	셀러리 잎
+fd0799	stir-fried greens with chilli	매콤한 푸른 채소볶음
+fd0800	iceberg lettuce	양상추
+fd0801	mixed salad leaves	모둠 샐러드 채소
+fd0802	wild greens	산나물
+fd0803	tofu skin	두부피
+fd0804	taro stems	토란대
+fd0805	water bamboo	줄풀 줄기
+fd0806	tinned asparagus	아스파라거스 통조림
+fd0807	frozen vegetables	냉동 채소
+fd0808	pickled beans with pork	줄기콩 절임 돼지고기볶음
+fd0809	marinated olives	양념 올리브
+fd0810	palm hearts	야자순
+fd0811	nopales	노팔(식용 선인장)
+fd0812	daylily buds	원추리 꽃봉오리
+fd0813	king oyster mushroom	새송이버섯
+fd0814	shimeji mushrooms	만가닥버섯
+fd0815	button mushrooms	양송이버섯
+fd0816	maitake	잎새버섯
+fd0817	lion's mane mushroom	노루궁뎅이버섯
+fd0818	tea tree mushroom	버들송이버섯
+fd0819	termite mushroom	흰개미버섯
+fd0820	nameko	나메코버섯
+fd0821	straw mushroom	초고버섯
+fd0822	pickled mushrooms	버섯 절임
+fd0823	walnut halves	호두 반태
+fd0824	roasted cashews	볶은 캐슈너트
+fd0825	candied pecans	설탕 입힌 피칸
+fd0826	flaked almonds	아몬드 슬라이스
+fd0827	toasted coconut flakes	구운 코코넛 칩
+fd0828	torreya nuts	비자 열매
+fd0829	lotus seeds	연자육
+fd0830	pistachio paste	피스타치오 페이스트
+fd0831	boiled peanuts	삶은 땅콩
+fd0832	roasted chickpeas	구운 병아리콩
+fd0833	red lentils	붉은 렌틸콩
+fd0834	split pea cake	완두 양갱(완더우황)
+fd0835	chia seeds	치아시드
+fd0836	quinoa	퀴노아
+fd0837	sesame salt	깨소금
+fd0838	grapeseed oil	포도씨유
+fd0839	black sesame filling	검은깨 소
+fd0840	semolina	세몰리나
+fd0841	millet	좁쌀
+fd0842	pearl barley	보리쌀
+fd0843	bulgur	불구르
+fd0844	black rice grains	흑미
+fd0845	Job's tears	율무
+fd0846	puffed rice	튀밥
+fd0848	cornmeal	옥수숫가루
+fd0849	basmati rice	바스마티 쌀
+fd0850	new-crop rice	햅쌀
+fd0851	date molasses	대추야자 당밀
+fd0852	pomegranate molasses	석류 당밀
+fd0853	agave syrup	아가베 시럽
+fd0854	brown sugar syrup	흑설탕 시럽
+fd0855	wildflower honey	잡화꿀
+fd0856	crystallised honey	굳은 꿀
+fd0857	eucalyptus honey	유칼립투스꿀
+fd0858	honey water	꿀물
+fd0859	skimmed milk	무지방 우유
+fd0860	UHT milk	멸균우유
+fd0861	camel milk	낙타유
+fd0862	milk foam	우유 거품
+fd0863	clotted cream	클로티드 크림
+fd0864	cheese foam topping	치즈폼
+fd0865	feta	페타 치즈
+fd0866	gouda	고다 치즈
+fd0867	emmental	에멘탈 치즈
+fd0868	gruyère	그뤼예르 치즈
+fd0869	ricotta	리코타 치즈
+fd0870	burrata	부라타 치즈
+fd0871	mascarpone	마스카르포네
+fd0872	halloumi	할루미 치즈
+fd0873	cottage cheese	코티지치즈
+fd0874	processed cheese slices	슬라이스 치즈
+fd0875	paneer	파니르
+fd0876	Roquefort	로크포르 치즈
+fd0877	Gorgonzola	고르곤졸라 치즈
+fd0878	manchego	만체고 치즈
+fd0879	pecorino	페코리노 치즈
+fd0880	string cheese	스트링 치즈
+fd0881	grated cheese powder	치즈 가루
+fd0882	cheese sticks	치즈스틱
+fd0883	milk skin snack	말린 우유 막 간식
+fd0884	Greek yoghurt	그릭 요거트
+fd0885	plain yoghurt	플레인 요거트
+fd0886	strawberry yoghurt	딸기 요거트
+fd0887	skyr	스키르
+fd0888	labneh	라브네
+fd0889	dried curd (kurt)	쿠르트(말린 요구르트)
+fd0890	pickled snow vegetable	설리훙 절임
+fd0891	gherkins	작은 오이피클
+fd0892	pickled radish	무절임
+fd0893	radish kimchi	깍두기
+fd0894	preserved lemon	레몬 절임
+fd0895	pickled herring	청어 식초 절임
+fd0896	umeboshi	우메보시
+fd0897	sweet pickled garlic	달콤한 마늘장아찌
+fd0898	cabbage kimchi	배추김치
+fd0899	sliced fatty beef	우삼겹
+fd0900	rack of lamb	양갈비
+fd0901	pork loin	돼지 등심
+fd0902	smoked sausage	훈제 소시지
+fd0903	biltong	빌통(남아프리카 육포)
+fd0904	pork blood curd	돼지 선지
+fd0905	bone marrow	골수
+fd0906	lamb offal	양 내장
+fd0907	pig's liver	돼지 간
+fd0908	chicken liver	닭 간
+fd0909	kidneys	콩팥
+fd0910	chicken hearts	닭 염통
+fd0911	chicken gizzards	닭똥집
+fd0912	sea grapes	바다포도
+fd0913	sea lettuce	갈파래
+fd0914	hijiki	톳
+fd0915	roasted seaweed sheets	구운 김
+fd0916	Pacific saury	꽁치
+fd0917	flounder	광어
+fd0918	ribbonfish	갈치
+fd0919	yellow croaker	조기
+fd0920	tinned anchovies	안초비 통조림
+fd0921	tinned sardines	정어리 통조림
+fd0922	dried fish slices	어포
+fd0923	kippers	훈제 청어
+fd0924	tilapia	틸라피아
+fd0925	shrimp in the shell	껍질째 새우
+fd0926	mantis shrimp	갯가재
+fd0927	carpet shell clams	바지락
+fd0928	razor clams	맛조개
+fd0929	dried squid	마른오징어
+fd0930	dried scallops	말린 관자
+fd0931	king crab	킹크랩
+fd0932	hairy crab	중국참게
+fd0933	escargots	에스카르고
+fd0934	Sauvignon Blanc	소비뇽 블랑
+fd0935	Chardonnay	샤르도네
+fd0936	Riesling	리슬링
+fd0937	Cabernet Sauvignon	카베르네 소비뇽
+fd0938	Merlot	메를로
+fd0939	Pinot Noir	피노 누아
+fd0940	Syrah	시라
+fd0941	Gewürztraminer	게뷔르츠트라미너
+fd0942	Chablis	샤블리
+fd0943	Rioja	리오하 와인
+fd0944	Barolo	바롤로
+fd0945	Sauternes	소테른
+fd0946	cava	카바
+fd0947	crémant	크레망
+fd0948	Beaujolais	보졸레
+fd0949	fruit liqueur	과일 리큐어
+fd0950	craft beer	수제 맥주
+fd0951	light lager	라이트 맥주
+fd0952	pale ale	페일 에일
+fd0953	rice spirit	쌀소주
+fd0954	home-made spirit	집에서 내린 술
+fd0955	advocaat	아드보카트(달걀 리큐어)
+fd0956	single malt whisky	싱글 몰트 위스키
+fd0957	daiquiri	다이키리
+fd0958	shandy	샌디(레몬 맥주)
+fd0959	spring water	샘물
+fd0960	well water	우물물
+fd0961	boiled water	끓인 물
+fd0962	sparkling mineral water	탄산 미네랄워터
+fd0963	fruit soda	과일맛 탄산음료
+fd0964	pomegranate juice	석류 주스
+fd0965	peach juice	복숭아 주스
+fd0966	watermelon juice	수박 주스
+fd0967	aloe drink	알로에 음료
+fd0968	grass jelly drink	선초 젤리 음료
+fd0969	banana milk	바나나 우유
+fd0970	palm toddy	야자술
+fd0971	speciality coffee	스페셜티 커피
+fd0972	natural-process coffee	내추럴 가공 커피
+fd0973	washed coffee	워시드 가공 커피
+fd0974	over-extracted coffee	과추출된 커피
+fd0975	latte macchiato	라테 마키아토
+fd0976	French press coffee	프렌치프레스 커피
+fd0977	capsule coffee	캡슐 커피
+fd0978	robusta coffee	로부스타 커피
+fd0979	arabica coffee	아라비카 커피
+fd0980	leftover rice	남은 밥
+fd0981	rice cooked with mixed ingredients	영양밥
+fd0982	bamboo rice	대통밥
+fd0983	lamb with rice	양고기밥
+fd0984	couscous salad	쿠스쿠스 샐러드
+fd0985	rice salad	쌀 샐러드
+fd0986	wide starch noodles	넓적당면
+fd0987	noodle soup	국물 국수
+fd0988	plain noodles in broth	맑은 국물 국수
+fd0989	chicken noodle soup	치킨 누들 수프
+fd0990	fusilli	푸실리
+fd0991	penne	펜네
+fd0992	pasta salad	파스타 샐러드
+fd0993	udon-style thick noodles	굵은 국수
+fd0995	fried wontons	튀긴 완탕
+fd0996	rice flour dumplings	경단
+fd0997	bread dumplings	크뇌델(빵 경단)
+fd0998	deep-fried dumplings	튀김만두
+fd0999	varenyky	바레니키
+fd1000	bread rolls	모닝빵
+fd1001	breadsticks	그리시니
+fd1002	country bread	캉파뉴
+fd1003	milk bread	우유 식빵
+fd1004	puri	푸리(인도식 튀긴 빵)
+fd1005	roti	로티
+fd1006	lavash	라바시
+fd1007	khachapuri	하차푸리
+fd1008	meat pie	미트 파이
+fd1009	börek	뵈레크
+fd1010	quiche	키슈
+fd1011	savoury pancake	부침개
+fd1012	potato pancakes	감자전
+fd1013	vegetable soup	채소 수프
+fd1014	cabbage soup	배춧국
+fd1015	beef consommé	소고기 콩소메
+fd1016	tinned soup	통조림 수프
+fd1017	winter melon soup	동아국
+fd1019	cream of chicken soup	치킨 크림수프
+fd1020	bean sprout soup	콩나물국
+fd1021	okra stew	오크라 스튜
+fd1022	lentil stew	렌틸콩 스튜
+fd1023	cream stew	크림 스튜
+fd1024	braised ox cheek	소볼살찜
+fd1025	braised lamb shank	양 정강이찜
+fd1026	chicken in mole	몰레 치킨
+fd1027	braised chicken with potatoes	감자 닭조림
+fd1028	coconut curry	코코넛 커리
+fd1029	goat curry	염소고기 커리
+fd1030	korma	코르마
+fd1031	fillet steak	안심 스테이크
+fd1032	ribeye steak	꽃등심 스테이크
+fd1033	pepper steak	후추 스테이크
+fd1034	pulled pork	풀드포크
+fd1035	duck confit	오리 콩피
+fd1036	roast goose	거위구이
+fd1037	turkey breast	칠면조 가슴살
+fd1038	pork intestines	돼지 곱창
+fd1039	chicken cartilage	닭 연골
+fd1040	wild boar	멧돼지고기
+fd1041	pheasant	꿩고기
+fd1042	hare	산토끼고기
+fd1043	wild duck	들오리고기
+fd1044	aspic	아스픽(고기 젤리)
+fd1045	chicken Kiev	키이우 치킨
+fd1046	grilled sausage	구운 소시지
+fd1047	'nduja	은두야(매운 스프레드 소시지)
+fd1048	marinated meat	양념에 재운 고기
+fd1049	lean pork	돼지 살코기
+fd1050	beef tenderloin	소고기 안심
+fd1051	pork neck	돼지 목살
+fd1052	chicken tenders	치킨텐더
+fd1053	pork balls	돼지고기 완자
+fd1054	fatty tuna	참치 뱃살
+fd1055	flying fish roe	날치알
+fd1056	poached cod	삶은 대구
+fd1057	skate	홍어
+fd1058	loach	미꾸라지
+fd1059	river fish	민물생선
+fd1060	salted anchovies	소금에 절인 안초비
+fd1061	tuna in oil	기름에 담근 참치
+fd1062	salt cod fritters	염장 대구 튀김
+fd1063	seafood platter	모둠 해산물
+fd1064	drunken shrimp	술에 재운 새우
+fd1065	pan-fried fish	팬에 구운 생선
+fd1066	salted egg yolk	소금에 절인 노른자
+fd1067	raw egg	날달걀
+fd1068	soft scrambled eggs	부드러운 스크램블드에그
+fd1069	runny egg yolk	반숙 노른자
+fd1070	soya pulp	비지
+fd1071	cheese omelette	치즈 오믈렛
+fd1072	tomato salad	토마토 샐러드
+fd1073	Olivier salad	올리비에 샐러드
+fd1074	aligot	알리고(치즈 감자 퓌레)
+fd1075	fried aubergine	가지튀김
+fd1076	fried cassava	카사바튀김
+fd1077	cauliflower cheese	콜리플라워 치즈 구이
+fd1078	steamed sweet potato	찐 고구마
+fd1079	steamed pumpkin	찐 호박
+fd1080	steamed potato	찐 감자
+fd1081	pickled vegetable plate	모둠 채소절임
+fd1082	potato wedges	웨지 감자
+fd1083	Padrón peppers	파드론 고추
+fd1084	raita	라이타
+fd1085	grilled skewered seafood	해산물 꼬치구이
+fd1086	fried starch sausage	튀긴 전분 소시지
+fd1087	spicy fried chicken	매운 치킨
+fd1088	bhel puri	벨 푸리(인도식 튀밥 간식)
+fd1089	cheese puffs	치즈볼
+fd1090	salted biscuits	소금 비스킷
+fd1091	betel nut	빈랑
+fd1092	roasted sunflower seeds	볶은 해바라기씨
+fd1093	sugar-free gum	무설탕 껌
+fd1094	chocolate with puffed cereal	크런치 초콜릿
+fd1095	Portuguese custard tart	포르투갈식 에그타르트
+fd1096	canelés	카늘레
+fd1098	molten chocolate cake	퐁당 쇼콜라
+fd1099	tres leches cake	트레스 레체스 케이크
+fd1100	Japanese cheesecake	일본식 치즈케이크
+fd1101	yoghurt cake	요거트 케이크
+fd1102	shortbread	쇼트브레드 쿠키
+fd1103	soft cookies	촉촉한 쿠키
+fd1104	pandan layer cake	판단 레이어 케이크
+fd1105	cassava cake	카사바 케이크
+fd1106	petits fours	프티 푸르
+fd1107	speculaas	스페퀼로스
+fd1108	buttercream	버터크림
+fd1109	fondant icing	폰던트 아이싱
+fd1110	chocolate ganache	초콜릿 가나슈
+fd1111	filo pastry	필로 페이스트리
+fd1112	shortcrust pastry	타르트 반죽
+fd1113	milk biscuits	우유 비스킷
+fd1114	chilled rice cake	차게 먹는 떡
+fd1115	fruit jelly	과일 젤리
+fd1116	fruit compote	과일 콤포트
+fd1117	granita	그라니타
+fd1118	chia pudding	치아 푸딩
+fd1119	banana split	바나나 스플릿
+fd1120	coconut ice cream	코코넛 아이스크림
+fd1121	tapioca pudding	타피오카 푸딩
+fd1122	quince jelly	마르멜로 젤리
+fd1123	agar jelly	우무
+fd1124	liqueur chocolates	위스키 봉봉
+fd1125	rum balls	럼볼
+fd1126	cinder toffee	달고나
+fd1127	tamarind sweets	타마린드 사탕
+fd1128	strawberry sweets	딸기맛 사탕
+fd1129	filled boiled sweets	속이 든 사탕
+fd1130	compound chocolate	준초콜릿
+fd1131	sherbet powder	톡 쏘는 가루 사탕
+fd1132	chocolate-coated almonds	아몬드 초콜릿
+fd1133	chilli sauce	칠리소스
+fd1134	salad dressing	샐러드드레싱
+fd1135	sweet and sour sauce	탕수육 소스
+fd1136	cream sauce	크림소스
+fd1137	butter sauce	버터소스
+fd1138	ajvar	아이바르(구운 파프리카 소스)
+fd1139	chocolate sauce	초콜릿 소스
+fd1140	raspberry coulis	라즈베리 쿨리
+fd1141	marinade	재움 양념
+fd1142	almond butter	아몬드버터
+fd1143	curry ketchup	카레 케첩
+fd1144	habanero sauce	하바네로 소스
+fd1145	dipping sauce	찍어 먹는 소스
+fd1146	mole sauce	몰레 소스
+fd1147	squid ink sauce	오징어 먹물 소스
+fd1148	garlic powder	마늘 가루
+fd1149	onion powder	양파 가루
+fd1150	pickle brine	피클 국물
+fd1151	fried shallots	튀긴 샬롯
+fd1152	fried garlic	튀긴 마늘
+fd1153	avocado oil	아보카도 오일
+fd1154	hazelnut oil	헤이즐넛 오일
+fd1155	lamb tail fat	양 꼬리 기름
+fd1156	verjuice	베르쥐(풋포도즙)
+fd1157	pickled chilli brine	고추절임 국물
+fd1158	Himalayan salt	히말라야 핑크 소금
+fd1159	fine salt	고운 소금
+fd1161	leeks	서양대파
+fd1162	garden cress	가든크레스
+fd1163	bracken shoots	고사리순
+fd1164	sorrel	소렐(수영)
+fd1165	baby artichokes	미니 아티초크
+fd1166	stink beans	페타이콩
+fd1167	acorn jelly	도토리묵
+fd1168	astringent persimmon	떫은 감
+fd1169	tart fruit	신 과일
+fd1170	linden tea	린덴차
+fd1171	chamomile tea	캐모마일차
+fd1172	cough syrup	기침약 시럽
+fd1173	hard cheese	경성 치즈
+fd1174	soft cheese	연성 치즈
+fd1175	alpine cheese	알프스 치즈
+fd1176	taleggio	탈레조 치즈
+fd1177	Grana Padano	그라나 파다노 치즈
+fd1178	Havarti	하바티 치즈
+fd1179	quark	크바르크
+fd1180	Munster	묑스테르 치즈
+fd1181	kaymak	카이막
+fd1187	uncooked rice	쌀
+fd1182	spelt	스펠트밀
+fd1183	amaranth grain	아마란스
+fd1184	oat bran	귀리겨
+fd1185	royal jelly	로열젤리
+fd1186	seafood salad	해산물 샐러드
+fd1188	Sichuan pickles	파오차이(쓰촨식 채소절임)
+fd1189	Yangzhou fried rice	양저우 볶음밥
+fd1190	rice with cured meats	광둥식 말린 고기 솥밥
+fd1191	Taiwanese braised pork rice	루러우판(대만식 돼지고기 덮밥)
+fd1192	pork knuckle rice	족발 덮밥
+fd1193	roast duck rice	광둥식 오리구이 덮밥
+fd1194	char siu rice	차슈 덮밥
+fd1195	Shanghai sticky rice roll	츠판퇀(상하이식 찹쌀 주먹밥)
+fd1196	sticky rice with chicken in lotus leaf	뤄마이까이(연잎 찹쌀 닭고기밥)
+fd1197	Hong Kong baked pork chop rice	홍콩식 폭찹 치즈 오븐밥
+fd1198	gyudon	규동
+fd1199	oyakodon	오야코동
+fd1200	katsudon	가쓰동
+fd1201	unagi rice	장어덮밥
+fd1202	kaisendon	가이센동
+fd1203	omurice	오므라이스
+fd1204	katsu curry	돈가스 카레라이스
+fd1205	tamago kake gohan	날달걀밥
+fd1206	inari sushi	유부초밥
+fd1207	nigiri sushi	생선초밥
+fd1208	temaki	데마키(손말이 초밥)
+fd1209	dolsot bibimbap	돌솥비빔밥
+fd1210	kimchi fried rice	김치볶음밥
+fd1211	gukbap	국밥
+fd1212	com tam	껌땀(베트남 부순 쌀밥)
+fd1213	khao pad	카오팟(태국식 볶음밥)
+fd1214	pineapple fried rice	파인애플 볶음밥
+fd1215	nasi goreng	나시 고렝
+fd1216	economy rice	이코노미 라이스(골라 담는 반찬 덮밥)
+fd1217	sinangag	시낭악(필리핀 마늘 볶음밥)
+fd1218	scallion oil noodles	충유반몐(파기름 비빔국수)
+fd1219	Chongqing spicy noodles	충칭 샤오몐(매운 국수)
+fd1220	biangbiang noodles	뱡뱡면
+fd1221	Shaanxi saozi noodles	싸오쯔몐(산시식 고기 고명 국수)
+fd1222	Henan stewed noodles	허난 후이몐(양고기탕 국수)
+fd1223	noodles with thick gravy	다루몐(걸쭉한 국물 국수)
+fd1224	tomato and egg noodles	토마토 달걀 국수
+fd1225	noodles with snow vegetable and pork	설리훙 돼지고기 국수
+fd1226	wonton noodles	완탕면
+fd1227	beef brisket noodles	소고기 양지 국수
+fd1228	beef chow fun	간차오뉴허(소고기 볶음 쌀국수)
+fd1229	Singapore-style fried vermicelli	싱가포르식 볶음 쌀국수
+fd1230	crossing-the-bridge noodles	궈차오미셴(윈난 쌀국수)
+fd1231	Guilin rice noodles	구이린 쌀국수
+fd1232	Hunan rice noodle soup	후난 쌀국수
+fd1233	oyster vermicelli	굴 국수(대만식 어아몐셴)
+fd1234	laghman	라그만(신장식 비빔국수)
+fd1235	braised noodles with green beans	줄기콩 찜국수
+fd1236	Hong Kong cart noodles	홍콩 수레 국수(처짜이몐)
+fd1237	instant noodles with luncheon meat and egg	런천미트 달걀 라면
+fd1238	potato starch noodles	감자 전분 국수
+fd1239	yakisoba	야키소바
+fd1240	shoyu ramen	쇼유 라멘
+fd1241	tonkotsu ramen	돈코쓰 라멘
+fd1242	miso ramen	미소 라멘
+fd1243	tsukemen	쓰케멘
+fd1244	curry udon	카레 우동
+fd1245	kitsune udon	유부 우동
+fd1246	hiyashi chuka	히야시추카(일본식 중화냉면)
+fd1247	mentaiko spaghetti	명란 파스타
+fd1248	spaghetti Napolitan	나폴리탄 스파게티
+fd1249	japchae	잡채
+fd1250	kalguksu	칼국수
+fd1251	jajangmyeon	짜장면
+fd1252	jjamppong	짬뽕
+fd1253	bun cha	분짜
+fd1254	bun bo Hue	분보후에
+fd1255	bun rieu	분지에우(베트남 게살 토마토 쌀국수)
+fd1256	pad see ew	팟씨유
+fd1257	pad kee mao	팟키마오
+fd1258	boat noodles	보트 누들(태국 쌀국수)
+fd1259	khao soi	카오소이
+fd1260	mie goreng	미고렝
+fd1261	mie ayam	미 아얌(인도네시아 닭고기 국수)
+fd1262	char kway teow	차퀘티아우
+fd1263	prawn noodle soup	새우탕면(프론 미)
+fd1264	Singapore Hokkien mee	싱가포르 호키엔미
+fd1265	mee rebus	미 르부스(말레이 고구마 소스 국수)
+fd1266	assam laksa	아삼 락사
+fd1267	pan mee	판미(말레이시아 수제 국수)
+fd1268	bak chor mee	박초미(다진 고기 국수)
+fd1269	pancit canton	판싯 칸톤(필리핀 볶음국수)
+fd1270	wontons in chilli oil	홍유 완탕(고추기름 완탕)
+fd1271	Chinese chive pockets	부추 군만두(주차이허쯔)
+fd1272	custard buns	커스터드 찐빵
+fd1273	salted egg yolk lava buns	류사바오(노른자 크림 찐빵)
+fd1274	vegetable buns	채소 바오쯔
+fd1275	gua bao	과바오
+fd1276	fried glutinous rice dumplings	함수이곡(튀긴 찹쌀 만두)
+fd1277	steamed corn buns	워워터우(옥수수 찐빵)
+fd1278	Taiwanese ba-wan	바완(대만식 고기 떡만두)
+fd1279	mandu	한국식 만두
+fd1280	banh cuon	반꾸온(베트남 쌀피 롤)
+fd1281	cha gio	짜조
+fd1282	popiah	포피아(얇은 전병 쌈)
+fd1283	curry puff	커리 퍼프
+fd1284	lumpia	룸피아(필리핀 춘권)
+fd1285	guokui	궈쿠이(중국식 화덕 빵)
+fd1286	egg-filled pancake	지단관빙(달걀 넣은 전병)
+fd1287	spicy sauce flatbread	장샹빙(매콤한 장 바른 전병)
+fd1288	pan-fried beef pie	소고기 셴빙(중국식 고기 전병)
+fd1289	Taiwanese pepper bun	후자오빙(대만 후추빵)
+fd1290	pineapple bun with butter	버터 끼운 파인애플 번
+fd1291	Hong Kong French toast	홍콩식 프렌치토스트
+fd1292	Macau pork chop bun	마카오 폭찹 번
+fd1293	yakisoba bread	야키소바빵
+fd1294	Japanese curry bread	카레빵
+fd1295	egg sandwich	달걀 샌드위치
+fd1296	katsu sandwich	돈가스 샌드위치
+fd1297	kaya toast	카야 토스트
+fd1298	murtabak	무르타박(고기 넣은 전병)
+fd1299	pandesal	판데살(필리핀 모닝빵)
+fd1300	sliced fish congee	생선살 죽
+fd1301	Chaoshan clay pot congee	차오산식 뚝배기 죽
+fd1302	shredded chicken congee	닭죽
+fd1303	sweet potato congee	고구마죽
+fd1304	pumpkin porridge	중국식 호박죽
+fd1305	rice in hot broth	국물에 만 밥(파오판)
+fd1306	hobakjuk	호박죽
+fd1307	abalone porridge	전복죽
+fd1308	bubur ayam	부부르 아얌(인도네시아 닭죽)
+fd1309	arroz caldo	아로스 칼도(필리핀 생강 닭죽)
+fd1310	Henan peppery soup	후라탕(허난 후추탕)
+fd1311	dough drop soup	거다탕(중국식 수제비)
+fd1312	egg drop soup	달걀국
+fd1313	crucian carp and tofu soup	붕어 두부탕
+fd1314	sweetcorn and pork rib soup	옥수수 갈비탕
+fd1315	lotus root and pork rib soup	연근 갈비탕
+fd1316	winter melon and meatball soup	동아 완자탕
+fd1317	salted pork and bamboo shoot soup	옌두셴(염장 돼지고기 죽순탕)
+fd1318	silkie chicken soup	오골계탕
+fd1319	chicken and sweetcorn soup	닭고기 옥수수 수프
+fd1320	fish ball soup	생선 완자탕
+fd1321	duck blood and glass noodle soup	오리 선지 당면탕
+fd1322	lamb offal soup	양 내장탕
+fd1323	tonjiru	돈지루(돼지고기 된장국)
+fd1324	tteokguk	떡국
+fd1325	miyeokguk	미역국
+fd1326	seolleongtang	설렁탕
+fd1327	yukgaejang	육개장
+fd1328	canh chua	까인쭈어(베트남 새콤한 생선국)
+fd1329	soto ayam	소토 아얌(인도네시아 강황 닭국)
+fd1330	rawon	라원(인도네시아 검은 소고기국)
+fd1331	bakso	박소(인도네시아 완자탕)
+fd1332	sayur asem	사유르 아슴(타마린드 채소국)
+fd1333	bak kut teh	바쿠테
+fd1334	sinigang	시니강
+fd1335	tinola	티놀라(필리핀 생강 닭국)
+fd1336	Xinjiang big plate chicken	다판지(신장식 닭볶음)
+fd1337	braised chicken with shiitake	황먼지(닭고기 표고 간장찜)
+fd1338	beef brisket with tomato	토마토 소고기 양지찜
+fd1339	braised lamb	양고기 간장찜
+fd1340	duck braised in beer	맥주 오리찜
+fd1341	pork stewed with glass noodles	돼지고기 당면찜
+fd1342	chicken braised with chestnuts	밤 닭조림
+fd1343	braised pig's trotters in soy sauce	족발 간장조림
+fd1344	duck blood and tripe in chilli broth	마오쉐왕(오리 선지 마라탕)
+fd1345	aubergine and salted fish in clay pot	염장 생선 가지 뚝배기
+fd1346	Buddha jumps over the wall	불도장
+fd1347	nikujaga	니쿠자가
+fd1348	gamjatang	감자탕
+fd1349	galbi-jjim	갈비찜
+fd1350	jjimdak	안동찜닭
+fd1351	bo kho	보코(베트남 소고기 스튜)
+fd1352	thit kho	팃코(베트남 달걀 돼지고기 조림)
+fd1353	gudeg	구득(인도네시아 잭프루트 조림)
+fd1354	sayur lodeh	사유르 로데(코코넛 채소 조림)
+fd1355	adobo	필리핀식 아도보
+fd1356	kare-kare	카레카레(필리핀 땅콩 소꼬리찜)
+fd1357	mala dry pot	마라샹궈
+fd1358	Chaoshan beef hotpot	차오산 소고기 훠궈
+fd1359	tomato hotpot	토마토 훠궈
+fd1360	coconut water chicken hotpot	코코넛 닭고기 훠궈
+fd1361	chuanchuan hotpot skewers	촨촨샹(꼬치 훠궈)
+fd1362	Guizhou sour soup fish	쏸탕위(구이저우 새콤한 생선탕)
+fd1363	mookata	무카타(태국식 고기 전골구이)
+fd1364	curry beef brisket	소고기 양지 커리
+fd1365	panang curry	파냉 커리
+fd1366	Thai yellow curry	태국식 옐로 커리
+fd1367	chicken curry with potatoes	감자 닭고기 커리
+fd1368	fish head curry	피시 헤드 커리
+fd1369	shredded pork in sweet bean sauce	징장러우쓰(춘장 돼지고기채볶음)
+fd1370	guobaorou	꿔바로우
+fd1371	moo shu pork	무쉬러우(목이버섯 달걀 돼지고기볶음)
+fd1372	Hunan stir-fried pork with chillies	후난식 고추 돼지고기볶음
+fd1373	crispy fried pork strips	샤오쑤러우(돼지고기 튀김)
+fd1374	sliced pork with garlic sauce	마늘 소스 돼지고기 편육
+fd1375	sliced beef and tripe in chilli oil	푸치페이폔(고추기름 소고기 내장 냉채)
+fd1376	soy-braised beef shank	오향장육
+fd1377	lamb stir-fried with scallions	대파 양고기볶음
+fd1378	glass noodles with minced pork	마이상수(다진 고기 당면볶음)
+fd1379	pork with celery	셀러리 돼지고기볶음
+fd1380	beef in oyster sauce	굴소스 소고기볶음
+fd1381	beef strips with black pepper	블랙페퍼 소고기볶음
+fd1382	steamed ribs with black beans	더우츠 갈비찜
+fd1383	cola chicken wings	콜라 닭날개조림
+fd1384	soy sauce chicken	간장 닭(광둥식)
+fd1385	Taiwanese popcorn chicken	옌쑤지(대만식 팝콘 치킨)
+fd1386	Taiwanese fried chicken cutlet	지파이(대만식 닭튀김)
+fd1387	dim sum chicken feet	딤섬 닭발찜
+fd1388	Nanjing salted duck	난징 소금물 오리
+fd1389	crispy roast pork belly	바삭한 삼겹살구이(광둥식)
+fd1390	stir-fried pork liver	돼지 간볶음
+fd1391	soy-braised pork ribs	돼지갈비 간장조림
+fd1392	Chinese salt-cured pork	중국식 염장 돼지고기
+fd1393	spicy braised duck neck	매운 오리 목
+fd1394	shogayaki	쇼가야키(돼지고기 생강구이)
+fd1395	bulgogi	불고기
+fd1396	samgyeopsal	삼겹살구이
+fd1397	jeyuk bokkeum	제육볶음
+fd1398	dakgalbi	닭갈비
+fd1399	bossam	보쌈
+fd1400	yangnyeom chicken	양념치킨
+fd1401	soondae	순대
+fd1402	cha lua	짜루어(베트남 햄)
+fd1403	pad kra pao	팟카파오무쌉(바질 돼지고기볶음)
+fd1404	larb	랍(태국식 다진 고기 샐러드)
+fd1405	gai yang	까이양(태국식 닭구이)
+fd1406	moo ping	무삥(태국식 돼지고기 꼬치)
+fd1407	ayam goreng	아얌 고렝(인도네시아 닭튀김)
+fd1408	ayam geprek	아얌 게프렉(삼발 으깬 닭튀김)
+fd1409	sisig	시시그(필리핀 돼지머리 철판볶음)
+fd1410	longganisa	롱가니사(필리핀 단 소시지)
+fd1411	fish head with chopped chillies	둬자오위터우(다진 고추 생선머리찜)
+fd1412	squirrel-shaped sweet and sour fish	쑹수구이위(새콤달콤 쏘가리 튀김)
+fd1413	Chongqing grilled fish in chilli sauce	충칭식 매운 생선구이
+fd1414	braised ribbonfish	갈치 간장조림
+fd1415	braised prawns in soy and sugar	중국식 새우 간장조림
+fd1416	plain boiled prawns	데친 새우
+fd1417	salt and pepper prawns	소금 후추 새우튀김
+fd1418	mala crayfish	마라룽샤
+fd1419	steamed scallops with garlic and glass noodles	마늘 당면 가리비찜
+fd1420	crab with ginger and scallion	생강 대파 게볶음
+fd1421	clams stir-fried with chilli	매운 바지락볶음
+fd1422	oyster omelette	대만식 굴전
+fd1423	tinned dace with black beans	더우츠 진흙잉어 통조림
+fd1424	minced prawn balls for hotpot	새우 완자(훠궈용 샤화)
+fd1425	mackerel simmered in miso	고등어 된장조림(일본식)
+fd1426	Japanese fried oysters	굴튀김
+fd1427	ojingeo bokkeum	오징어볶음
+fd1428	ganjang gejang	간장게장
+fd1429	ca kho to	까코또(베트남 뚝배기 생선조림)
+fd1430	tod mun pla	텃만쁠라(태국식 어묵튀김)
+fd1431	crab in yellow curry sauce	푸팟퐁커리
+fd1432	otak-otak	오탁오탁(동남아 어묵구이)
+fd1433	chilli crab	칠리크랩
+fd1434	cereal prawns	시리얼 새우
+fd1435	sambal stingray	삼발 가오리구이
+fd1436	eggs with Chinese chives	부추 달걀볶음
+fd1437	bitter melon with eggs	여주 달걀볶음
+fd1438	shrimp with scrambled eggs	새우 스크램블드에그
+fd1439	steamed egg with minced pork	다진 고기 달걀찜
+fd1440	cold tofu with scallions	파 냉두부
+fd1441	cold tofu with century egg	피단 두부
+fd1442	Hakka stuffed tofu	하카식 속 채운 두부
+fd1443	pressed tofu with green peppers	말린 두부 풋고추볶음
+fd1444	chawanmushi	자완무시(일본식 달걀찜)
+fd1445	agedashi tofu	아게다시 두부
+fd1446	khai jiao	카이찌여우(태국식 달걀부침)
+fd1447	tempe goreng	템페 튀김
+fd1448	blistered green peppers	풋고추 구이볶음(후피칭자오)
+fd1449	braised aubergine in soy sauce	가지 간장조림
+fd1450	grilled aubergine with garlic	마늘 가지구이
+fd1451	napa cabbage with vinegar	식초 배추볶음
+fd1452	dry pot cauliflower	간궈 콜리플라워(매콤한 냄비볶음)
+fd1453	lettuce in oyster sauce	굴소스 양상추
+fd1454	baby cabbage in broth	알배추 육수찜
+fd1455	sweetcorn with pine nuts	잣 옥수수볶음
+fd1456	Buddha's delight	나한재(중국 사찰식 채소볶음)
+fd1457	lotus root salad	연근 냉채
+fd1458	lotus root stuffed with sticky rice	계화 찹쌀 연근
+fd1459	peanuts in black vinegar	흑초 땅콩
+fd1460	houttuynia root salad	어성초 뿌리 무침
+fd1461	fried lotus root sandwiches	연근 고기튀김
+fd1462	kinpira gobo	우엉볶음(긴피라 고보)
+fd1463	gado-gado	가도가도
+fd1464	rojak	로작(동남아 과일 채소 무침)
+fd1465	water spinach with shrimp paste	새우 페이스트 공심채볶음
+fd1466	yum woon sen	얌운센(태국식 당면 샐러드)
+fd1467	pinakbet	피낙벳(필리핀 채소볶음)
+fd1468	lamb skewers	양꼬치
+fd1469	Dongbei grilled cold noodles	카오렁몐(구운 냉면)
+fd1470	spicy crinkle-cut fried potatoes	랑야 감자(매콤한 물결 감자튀김)
+fd1471	grilled gluten skewers	글루텐 꼬치구이(카오몐진)
+fd1472	deep-fried skewers	중국식 튀김 꼬치
+fd1473	grilled oysters with garlic	마늘 굴구이
+fd1474	curry fish balls	홍콩식 커리 어묵볼
+fd1475	beef offal with daikon	소 내장 무조림
+fd1476	turnip cake	무떡(뤄보가오)
+fd1477	Taiwanese sausage in sticky rice sausage	대만식 찹쌀 소시지 핫도그
+fd1478	Wuhan doupi	우한 더우피(찹쌀 달걀 전병)
+fd1479	Beijing offal stew with bread	루주훠사오(베이징 내장 빵탕)
+fd1480	kimchi pancake	김치전
+fd1481	haemul pajeon	해물파전
+fd1482	hotteok	호떡
+fd1483	gyeran-ppang	계란빵
+fd1484	banh xeo	반쎄오
+fd1485	Singapore fried carrot cake	싱가포르식 무떡볶음
+fd1486	pempek	펨펙(인도네시아 어묵튀김)
+fd1487	turon	투론(필리핀 바나나 춘권)
+fd1488	balut	발롯
+fd1489	fried dough twists	마화(중국식 꽈배기)
+fd1490	crunchy coated peanuts	바삭한 옷 입힌 땅콩
+fd1491	spicy konjac strips	매운 곤약 스낵
+fd1492	kaki no tane	가키노타네(감씨 쌀과자)
+fd1493	salted egg fish skin	솔티드 에그 생선 껍질
+fd1494	qingtuan	칭퇀(쑥 찹쌀떡)
+fd1495	sachima	사치마(중국식 강정)
+fd1496	Cantonese steamed brown sugar cake	마라가오(광둥식 흑설탕 찐빵)
+fd1497	osmanthus cake	계화떡
+fd1498	fried ciba with brown sugar	흑설탕 찹쌀떡구이(츠바)
+fd1499	snow skin mochi with cream	생크림 찹쌀떡
+fd1500	pork mooncake	돼지고기 월병
+fd1501	snow skin mooncake	빙피 월병
+fd1502	taro pastry	타로 페이스트리(위터우쑤)
+fd1503	daifuku	다이후쿠(일본식 찹쌀떡)
+fd1504	mitarashi dango	미타라시 당고
+fd1505	warabi mochi	와라비모치
+fd1506	melon pan	메론빵
+fd1507	imagawayaki	오방떡
+fd1508	injeolmi	인절미
+fd1509	yakgwa	약과
+fd1510	khanom krok	카놈크록(태국 코코넛 풀빵)
+fd1511	martabak manis	마르타박 마니스(인도네시아 두툼한 팬케이크)
+fd1512	klepon	클레폰(야자당 찹쌀 경단)
+fd1513	kuih lapis	쿠에 라피스(겹겹이 찐 떡)
+fd1514	bibingka	비빙카(필리핀 쌀 케이크)
+fd1515	ginger milk curd	생강즙 우유 푸딩
+fd1516	rice balls in sweet fermented rice	주냥 경단탕(중국식 단술 경단)
+fd1517	Sichuan ice jelly	빙펀(쓰촨식 젤리 빙수)
+fd1518	sweet taro paste	달콤한 토란 페이스트
+fd1519	pear stewed with rock sugar	얼음설탕 배찜
+fd1520	zenzai	젠자이(일본식 떡 단팥죽)
+fd1521	che	쩨(베트남 달콤한 디저트)
+fd1522	bananas in coconut milk	코코넛 밀크 바나나
+fd1523	cendol	첸돌
+fd1524	bubur cha cha	부부르 차차(동남아 코코넛 디저트)
+fd1525	halo-halo	할로할로
+fd1526	ube halaya	우베 할라야(자색 참마 잼)
+fd1527	Valencia orange	발렌시아 오렌지
+fd1528	Bingtang orange	빙탕 오렌지
+fd1529	Cara Cara orange	카라카라 오렌지
+fd1530	Ehime jelly orange	에히메 젤리 오렌지
+fd1531	ponkan	폰칸
+fd1532	Harumi mandarin	하루미(만감류)
+fd1533	Murcott mandarin	머콧 만다린
+fd1534	Gonggan mandarin	궁간 귤(중국 공감귤)
+fd1535	Nanfeng tangerine	난펑 꼬마 귤
+fd1536	canned mandarin segments	귤 통조림
+fd1537	mandarin juice	귤 주스
+fd1538	orange squash	오렌지 스쿼시(희석용 농축 음료)
+fd1539	marmalade	마멀레이드
+fd1540	liquorice tangerine peel	감초 귤껍질 절임
+fd1541	sweet lime (mosambi)	스위트 라임(모삼비)
+fd1542	Buddha's hand	불수감
+fd1543	dried lemon slices	말린 레몬 슬라이스
+fd1544	honey-soaked lemon slices	꿀에 절인 레몬
+fd1545	lemon and rock sugar syrup	레몬 얼음설탕청
+fd1546	calamansi	깔라만시
+fd1547	shikuwasa	시콰사
+fd1548	dried black lime (loomi)	말린 블랙 라임
+fd1549	lime cordial	라임 코디얼
+fd1550	nimbu pani	님부 파니(인도식 라임 음료)
+fd1551	salted kumquat	소금에 절인 금귤
+fd1552	candied kumquat	금귤 정과
+fd1553	lime pickle	인도식 라임 피클
+fd1554	Shatian pomelo	사톈 포멜로
+fd1555	red-fleshed pomelo	홍심 포멜로
+fd1556	wendan pomelo	원단 포멜로
+fd1557	Changshan huyou	후유(중국 창산 자몽)
+fd1558	kabosu	가보스
+fd1559	candied pomelo peel	포멜로 껍질 정과
+fd1560	pineberry	파인베리(흰 딸기)
+fd1561	Amaou strawberry	아마오우 딸기
+fd1562	Benihoppe strawberry	홍옌 딸기(베니홋페)
+fd1563	golden raspberry	노란 라즈베리
+fd1564	whitecurrant	화이트커런트
+fd1565	strawberry juice	딸기 주스
+fd1566	strawberry syrup	딸기 시럽
+fd1567	raspberry syrup	라즈베리 시럽
+fd1568	redcurrant jelly	레드커런트 젤리
+fd1569	strawberry tanghulu	딸기 탕후루
+fd1570	chocolate-dipped strawberries	초콜릿 입힌 딸기
+fd1571	bilberry	빌베리
+fd1572	aronia berry	아로니아
+fd1573	black raspberry	블랙 라즈베리
+fd1574	white mulberry	흰 오디
+fd1575	black goji berry	흑구기자
+fd1576	blackcurrant jam	블랙커런트 잼
+fd1577	blueberry juice	블루베리 주스
+fd1578	mulberry juice	오디 주스
+fd1579	elderberry syrup	엘더베리 시럽
+fd1580	amla	암라(인도 구스베리)
+fd1581	cornelian cherry	서양 산수유
+fd1582	guelder rose berry	백당나무 열매
+fd1583	acerola	아세로라
+fd1584	pitanga	피탕가(수리남 체리)
+fd1585	phalsa berry	팔사 베리
+fd1586	oleaster fruit	사막 보리수 열매(사조)
+fd1587	raisin tree fruit	헛개나무 열매
+fd1588	akebia	으름
+fd1589	sea buckthorn juice	비타민나무 열매 주스
+fd1590	roxburgh rose juice	츠리 주스
+fd1591	yangmei juice	양매 주스
+fd1592	omija tea	오미자차
+fd1593	amla murabba	암라 무라바(인도 구스베리 당절임)
+fd1594	Shine Muscat grape	샤인머스캣
+fd1595	Summer Black grape	서머블랙 포도
+fd1596	Red Globe grape	레드글로브 포도
+fd1597	Thompson Seedless grape	톰슨 시들리스 청포도
+fd1598	black finger grape	블랙 사파이어 포도
+fd1599	Concord grape	콩코드 포도
+fd1600	mare's teat grape	마나이쯔 포도(길쭉한 청포도)
+fd1601	grape jelly	포도 젤리 잼
+fd1602	grape molasses	포도 당밀
+fd1603	frozen mixed berries	냉동 믹스베리
+fd1604	mors	모르스(러시아 베리 음료)
+fd1605	lingonberry jam	링곤베리 잼
+fd1606	cloudberry jam	클라우드베리 잼
+fd1607	rosehip jam	로즈힙 잼
+fd1608	rote Grütze	로테 그뤼체(붉은 베리 푸딩)
+fd1609	kissel	키셀(러시아 과일 전분죽)
+fd1610	varenye	바레니예(러시아식 통과일 잼)
+fd1611	açaí bowl	아사이볼
+fd1612	Alphonso mango	알폰소 망고
+fd1613	Nam Dok Mai mango	남독마이 망고
+fd1614	Tainong mango	타이농 망고
+fd1615	Irwin mango	애플망고(어윈)
+fd1616	Ataulfo mango	아타울포 망고
+fd1617	golden pineapple	골드 파인애플
+fd1618	snack pineapple	뜯어 먹는 스낵 파인애플
+fd1619	Musang King durian	무상킹 두리안
+fd1620	Monthong durian	몬통 두리안
+fd1621	cempedak	쳄페닥
+fd1622	young jackfruit	풋잭프루트
+fd1623	jackfruit seeds	잭프루트 씨
+fd1624	santol	산톨
+fd1625	star apple	스타애플
+fd1626	ambarella	암바렐라
+fd1627	red dragon fruit	적육 용과
+fd1628	yellow dragon fruit	노란 용과
+fd1629	tamarillo	타마릴로
+fd1630	sweet granadilla	그라나디야(스위트 패션프루트)
+fd1631	lulo (naranjilla)	룰로(나랑히야)
+fd1632	pepino melon	페피노 멜론
+fd1633	mamey sapote	마메이 사포테
+fd1634	cherimoya	체리모야
+fd1635	cupuaçu	쿠푸아수
+fd1636	cajá	카자(브라질 노란 열매)
+fd1637	bael fruit	벨 프루트
+fd1638	peach palm fruit (pupunha)	복숭아야자 열매(푸푸냐)
+fd1639	green papaya	그린 파파야
+fd1640	passion fruit juice	패션프루트 주스
+fd1641	guava juice	구아바 주스
+fd1642	lychee juice	리치 주스
+fd1643	soursop juice	그라비올라 주스
+fd1644	papaya milk	파파야 우유
+fd1645	avocado shake	아보카도 셰이크
+fd1646	canned lychees	리치 통조림
+fd1647	canned longans	용안 통조림
+fd1648	mango purée (aamras)	암라스(인도식 망고 퓌레)
+fd1649	aam panna	암 파나(풋망고 음료)
+fd1650	mango lassi	망고 라씨
+fd1651	young coconut	영 코코넛
+fd1652	fresh coconut flesh	생코코넛 과육
+fd1653	coconut milk powder	코코넛 밀크 파우더
+fd1654	nata de coco	나타 데 코코
+fd1655	coconut candy	코코넛 사탕
+fd1656	kaya jam	카야잼
+fd1657	toddy palm fruit	팔미라야자 열매
+fd1658	attap seeds	니파야자 열매
+fd1659	cocada	코카다(브라질 코코넛 과자)
+fd1660	lady finger banana	몽키바나나
+fd1661	red banana	레드 바나나
+fd1662	apple banana	사과 바나나
+fd1663	pisang awak banana	남와 바나나
+fd1664	plantain chips	플랜틴 칩
+fd1665	banana blossom	바나나꽃
+fd1666	yellow watermelon	노란 수박
+fd1667	Bailan melon	바이란 멜론
+fd1668	horn-shaped crisp melon	뿔참외(양자오미)
+fd1669	Yubari melon	유바리 멜론
+fd1670	Charentais melon	샤랑테 멜론
+fd1671	Piel de Sapo melon	피엘 데 사포 멜론
+fd1672	kiwano	키와노
+fd1673	melon soda	메론 소다
+fd1674	pickled watermelon	수박 피클
+fd1675	winter melon tea	동과차(동아 음료)
+fd1676	durian paste sweet	두리안 페이스트 과자
+fd1677	jackfruit chips	잭프루트 칩
+fd1678	dried papaya	말린 파파야
+fd1679	pineapple jam	파인애플 잼
+fd1680	mango chutney	망고 처트니
+fd1681	mango pickle	인도식 망고 피클
+fd1682	mango leather	망고포
+fd1683	amchur	암추르(풋망고 가루)
+fd1684	tamarind paste	타마린드 페이스트
+fd1685	agua fresca	아구아 프레스카(멕시코 과일물)
+fd1686	mango with chilli and salt	고추 소금 뿌린 망고
+fd1687	rujak	루작 소스(인도네시아 과일 무침 소스)
+fd1688	guaraná soda	과라나 소다
+fd1689	eagle-beak peach	매부리 복숭아(잉쭈이타오)
+fd1690	mirabelle plum	미라벨 자두
+fd1691	greengage	그린게이지 자두
+fd1692	damson	댐슨 자두
+fd1693	Italian prune plum	프룬 자두
+fd1694	Sanhua plum	산화 자두
+fd1695	crisp green plum	아삭한 풋자두
+fd1696	cherry plum	체리플럼
+fd1697	can erik (sour green plums)	에리크(튀르키예 풋자두)
+fd1698	Bing cherry	빙 체리
+fd1699	Rainier cherry	레이니어 체리
+fd1700	Indian jujube (ber)	인도대추
+fd1701	peach gum	복숭아나무 진(타오자오)
+fd1702	Red Delicious apple	레드 딜리셔스 사과
+fd1703	Golden Delicious apple	골든 딜리셔스 사과
+fd1704	Cripps Pink apple	핑크레이디 사과
+fd1705	Honeycrisp apple	허니크리스프 사과
+fd1706	Ralls Janet apple	국광 사과
+fd1707	Bramley apple	브램리 사과
+fd1708	Cox's Orange Pippin apple	콕스 오렌지 피핀 사과
+fd1709	Antonovka apple	안토노프카 사과
+fd1710	Ya pear	야리 배(중국 압리)
+fd1711	Huangguan pear	황관 배
+fd1712	Nanguo pear	난궈 배
+fd1713	nashi pear	일본 배
+fd1714	Conference pear	콘퍼런스 배
+fd1715	Bosc pear	보스크 배
+fd1716	frozen black pear	얼린 배(둥리)
+fd1717	frozen persimmon	얼린 감
+fd1718	tejocote	테호코테(멕시코 산사)
+fd1719	apple spritzer (Apfelschorle)	아펠숄레(사과 탄산 주스)
+fd1720	hot spiced apple cider	따뜻한 애플 사이다
+fd1721	apple butter	애플버터
+fd1722	soaked apples	러시아식 사과 절임
+fd1723	canned pears	배 통조림
+fd1725	autumn pear syrup	배 조청(추리가오)
+fd1726	quince paste (membrillo)	멤브리요(마르멜로 페이스트)
+fd1727	canned hawthorn	산사 통조림
+fd1728	hawthorn juice	산사 주스
+fd1729	sugar-coated hawthorn balls	설탕옷 입힌 산사
+fd1730	peach jam	복숭아 잼
+fd1731	cherry jam	체리 잼
+fd1732	plum butter (powidl)	포비들(자두 버터)
+fd1733	sour cherry juice	사워체리 주스
+fd1734	apricot nectar	살구 넥타
+fd1735	prune juice	푸룬 주스
+fd1736	green plum syrup (maesil)	매실청
+fd1737	crunchy pickled green plum	아삭한 매실 절임
+fd1738	maraschino cherries	마라스키노 체리
+fd1739	canned apricots	살구 통조림
+fd1740	kompot	콤포트 음료(러시아식 과일 달인 물)
+fd1741	green raisin	청건포도
+fd1742	dried lychee	말린 리치
+fd1743	dried peach	말린 복숭아
+fd1744	dried kiwi	말린 키위
+fd1745	dried Hami melon	말린 하미과
+fd1746	candied cherry tomatoes	방울토마토 정과
+fd1747	candied winter melon	동아 정과
+fd1748	grape leather (pestil)	페스틸(포도즙 과일포)
+fd1749	churchkhela	추르치헬라(호두 포도즙 과자)
+fd1750	fresh jujube	생대추
+fd1751	winter jujube	겨울대추
+fd1752	Deglet Nour dates	데글레트 누르 대추야자
+fd1753	Ajwa dates	아즈와 대추야자
+fd1754	fresh Barhi dates	생대추야자(바르히)
+fd1755	crispy dried jujube	대추칩
+fd1756	ejiao jujubes	아교 대추
+fd1757	walnut-stuffed jujube	호두 넣은 대추
+fd1758	jujube tea	대추차
+fd1759	date and walnut candy	대추 호두 캐러멜
+fd1760	dried yangmei	말린 양매
+fd1761	jiayingzi preserved plum	자잉쯔(감초 자두 절임)
+fd1762	tangerine peel plums	진피 매실 절임
+fd1763	sugar-frosted preserved plum	설탕 뿌린 매실 절임
+fd1764	Chinese white olive	중국 올리브(청감람)
+fd1765	chamoy	차모이(멕시코 새콤 매콤 과일 소스)
+fd1766	fig jam	무화과 잼
+fd1767	mincemeat	민스미트(말린 과일 소)
+fd1768	pâtes de fruits	파트 드 프뤼
+fd1769	pastila	파스틸라(러시아 사과 과자)
+fd1770	qamar al-din drink	카마르 알딘(아랍식 살구 음료)
+fd1771	Dunhuang dried apricot drink	둔황 말린 살구 음료
+fd1772	dried fruit kompot (uzvar)	우즈바르(말린 과일 달인 물)
+fd1774	orange blossom water	오렌지 꽃물
+fd1779	rosebud tea	장미꽃차
+fd1782	cherry blossom tea	벚꽃차
+fd1786	butterfly pea tea	버터플라이피 차
+fd1787	osmanthus tea	계화차
+fd1792	five-flower tea	오화차(다섯 가지 꽃차)
+fd1793	Chinese hickory nut	중국 히커리 너트
+fd1794	black walnut	흑호두
+fd1795	fresh walnut	햇호두
+fd1796	green almonds	풋아몬드
+fd1797	sweet apricot kernels	단맛 살구씨(남행인)
+fd1798	candlenut	캔들넛
+fd1799	olive kernels	중국 올리브 씨앗
+fd1800	acorn	도토리
+fd1801	fox nuts	가시연밥(감인)
+fd1802	roasted makhana	구운 마카나(가시연밥 튀밥)
+fd1803	water caltrop	마름
+fd1804	carob	캐럽
+fd1805	carob molasses	캐럽 당밀
+fd1806	tiger nuts	타이거너트
+fd1807	salted pistachios	소금 피스타치오
+fd1808	salted almonds	소금 아몬드
+fd1809	honey butter almonds	허니버터 아몬드
+fd1810	sugar-roasted almonds	설탕 볶음 아몬드
+fd1811	candied walnuts	호두강정
+fd1812	marrons glacés	마롱 글라세
+fd1813	milk-flavoured macadamias	밀크맛 마카다미아
+fd1814	cashew butter	캐슈너트 버터
+fd1815	praline paste	프랄린 페이스트
+fd1816	orgeat	오르자(아몬드 시럽)
+fd1817	turrón	투론(스페인 아몬드 누가)
+fd1818	gianduja	잔두야
+fd1819	fried peanuts	튀긴 땅콩
+fd1820	five-spice peanuts	오향 땅콩
+fd1821	garlic peanuts	마늘 땅콩
+fd1822	crunchy peanut butter	크런치 땅콩버터
+fd1823	peanut crisp candy	땅콩엿 과자(화성쑤)
+fd1824	paçoca	파소카(브라질 땅콩 과자)
+fd1825	mazapán de cacahuate	마사판(멕시코 땅콩 과자)
+fd1826	lupin beans	루핀콩
+fd1827	roasted watermelon seeds	볶은 수박씨
+fd1828	five-spice sunflower seeds	오향 해바라기씨
+fd1829	hemp seeds	햄프시드
+fd1830	perilla seeds	들깨
+fd1831	basil seeds	바질시드
+fd1832	honey locust seeds	조각자 씨(설련자)
+fd1833	pumpkin seed oil	호박씨유
+fd1834	sunflower halva	해바라기씨 할바
+fd1835	kozinaki	코지나키(씨앗 강정)
+fd1836	black sesame balls	검은깨 환
+fd1837	nut bar	견과류바
+fd1838	dukkah	두카(이집트 견과 향신료)
+fd1839	walnut milk	호두 음료
+fd1840	peanut milk	땅콩 음료
+fd1841	horchata de chufa	오르차타 데 추파(타이거너트 음료)
+fd1842	short-grain japonica rice	자포니카 쌀
+fd1843	long-grain indica rice	인디카 쌀
+fd1844	Arborio rice	아르보리오 쌀
+fd1845	red rice	홍미
+fd1846	black glutinous rice	흑찹쌀
+fd1847	sprouted brown rice	발아현미
+fd1848	wild rice	와일드라이스
+fd1849	flattened rice (poha)	포하(납작쌀)
+fd1850	sorghum grain	수수쌀
+fd1851	glutinous millet	찰기장
+fd1852	finger millet	손가락조(라기)
+fd1853	pearl millet	진주조
+fd1854	highland barley	쌀보리(칭커)
+fd1855	steel-cut oats	스틸컷 귀리
+fd1856	wheat berries	통밀알
+fd1857	freekeh	프리카(훈제 풋밀)
+fd1858	wheat germ	밀배아
+fd1859	wheat bran	밀기울
+fd1860	cracked corn	옥수수쌀
+fd1861	hominy	호미니(껍질 벗긴 옥수수)
+fd1862	bread flour	강력분
+fd1863	cake flour	박력분
+fd1864	whole wheat flour	통밀가루
+fd1865	self-raising flour	셀프레이징 밀가루
+fd1866	rye flour	호밀가루
+fd1867	buckwheat flour	메밀가루
+fd1868	oat flour	귀릿가루
+fd1869	naked oat flour	쌀귀리 가루(유맥 가루)
+fd1870	rice flour	멥쌀가루
+fd1871	glutinous rice flour	찹쌀가루
+fd1872	masa harina	마사 아리나(토르티야용 옥수숫가루)
+fd1873	cornstarch	옥수수 전분
+fd1874	potato starch	감자 전분
+fd1875	sweet potato starch	고구마 전분
+fd1876	tapioca starch	타피오카 전분
+fd1877	wheat starch	밀 전분
+fd1878	mung bean starch	녹두 전분
+fd1879	kudzu starch	칡 전분
+fd1880	lotus root starch	연근 전분
+fd1881	water chestnut starch	물밤 전분
+fd1882	sago pearls	사고 펄
+fd1883	toasted rice powder	볶은 쌀가루(태국식)
+fd1884	pancake mix	핫케이크 믹스
+fd1885	tempura flour	튀김가루
+fd1886	toasted flour gruel	유차몐(볶은 밀가루 죽)
+fd1887	misugaru	미숫가루
+fd1888	instant cereal drink	즉석 시리얼 음료
+fd1889	bran flakes	밀기울 시리얼
+fd1890	wheat biscuit cereal	통밀 비스킷 시리얼
+fd1891	shredded wheat	슈레디드 휘트
+fd1892	frosted corn flakes	설탕 입힌 콘플레이크
+fd1893	crisped rice cereal	쌀 튀밥 시리얼
+fd1894	honey oat rings	허니 귀리 링 시리얼
+fd1895	chocolate cereal	초코 시리얼
+fd1896	cinnamon squares cereal	시나몬 시리얼
+fd1897	multigrain bread	잡곡빵
+fd1898	pumpernickel	품퍼니켈(독일 흑빵)
+fd1899	Borodinsky bread	보로딘스키 빵(러시아 흑빵)
+fd1900	Irish soda bread	아일랜드 소다빵
+fd1901	hamburger bun	햄버거빵
+fd1902	hot dog bun	핫도그빵
+fd1903	kaiser roll	카이저롤
+fd1904	rye crispbread	호밀 크리스프브레드
+fd1905	pão francês	팡 프란세스(브라질 작은 바게트)
+fd1906	bolillo	볼리요(멕시코 롤빵)
+fd1907	concha	콘차(멕시코 조개빵)
+fd1908	challah	할라(유대식 꽈배기 빵)
+fd1909	matzo	마차(유대교 무교병)
+fd1910	taralli	타랄리(이탈리아 고리 과자)
+fd1911	salt butter roll	소금빵
+fd1912	cream cheese garlic bread	크림치즈 마늘빵
+fd1913	coconut bun	코코넛빵
+fd1914	panko	일본식 빵가루
+fd1915	fried dough strands	싼쯔(가늘게 꼬아 튀긴 과자)
+fd1916	fried dough cake	유빙(중국식 튀긴 빵)
+fd1917	griddled cornmeal cake	톄빙쯔(옥수수 지짐떡)
+fd1918	baiji flatbread bun	바이지모(러우자모용 빵)
+fd1919	layered flatbread	첸청빙(겹겹이 구운 빵)
+fd1920	thin spring pancakes	춘빙(얇은 밀전병)
+fd1921	sticky rice roll with youtiao	찹쌀밥 유탸오 말이
+fd1922	paratha	파라타
+fd1923	aloo paratha	알루 파라타(감자 소 파라타)
+fd1924	makki roti	마키 로티(인도 옥수수 로티)
+fd1925	idli	이들리(인도 쌀 찐빵)
+fd1926	uttapam	우타팜(남인도 두툼한 부침개)
+fd1927	appam	아팜(코코넛 쌀 팬케이크)
+fd1928	dhokla	도클라(병아리콩 찐빵)
+fd1929	papadum	파파덤
+fd1930	flour tortilla	밀 토르티야
+fd1931	tostada	토스타다(바삭한 토르티야)
+fd1932	taco shell	타코 셸
+fd1933	arepa	아레파
+fd1934	pupusa	푸푸사
+fd1935	gordita	고르디타(멕시코 두툼한 토르티야)
+fd1936	sopaipilla	소파이피야(칠레 호박 튀김빵)
+fd1937	piadina	피아디나(이탈리아 납작빵)
+fd1938	tarte flambée	타르트 플랑베(알자스식 얇은 피자)
+fd1939	galette bretonne	갈레트(브르타뉴 메밀 크레이프)
+fd1940	blini	블리니
+fd1941	oladyi	올라디(러시아 도톰한 팬케이크)
+fd1942	lahmacun	라흐마준(튀르키예 얇은 고기 피자)
+fd1943	gözleme	괴즐레메(튀르키예 속 채운 전병)
+fd1944	bazlama	바즐라마(튀르키예 두툼한 빵)
+fd1945	poğaça	포아차(튀르키예 짭짤한 빵)
+fd1946	aish baladi	아이시 발라디(이집트 통밀 빵)
+fd1947	manakish	마나키시(자타르 납작빵)
+fd1948	saj bread	사즈 빵(철판 납작빵)
+fd1949	khobz	콥즈(모로코 둥근 빵)
+fd1950	msemen	므스멘(모로코 네모난 부침빵)
+fd1951	pajeon	파전
+fd1952	bindaetteok	빈대떡
+fd1953	martabak	마르타박 틀로르(인도네시아 달걀 전병)
+fd1954	brown sugar steamed triangles	흑설탕 삼각 찐빵
+fd1955	dumpling wrappers	만두피
+fd1956	wonton wrappers	완탕피
+fd1957	spring roll wrappers	춘권피
+fd1958	rice paper wrappers	라이스페이퍼
+fd1959	Maultaschen	마울타셴(독일식 만두)
+fd1960	potato dumplings (Knödel)	감자 크뇌델
+fd1961	Schupfnudeln	슈프누델(독일식 감자 국수)
+fd1962	taro cake	토란 떡(위터우가오)
+fd1963	kirimochi	기리모치(네모난 찹쌀떡)
+fd1964	ketupat	크투팟(야자잎 쌀떡)
+fd1965	lontong	론통(바나나잎 쌀떡)
+fd1966	rice with vermicelli	버미첼리 쌀밥(중동식)
+fd1967	koshari	쿠샤리(이집트 콩 파스타 밥)
+fd1968	khichdi	키치디(인도 콩죽밥)
+fd1969	dried wheat noodles	말린 밀국수
+fd1970	hand-rolled noodles	손칼국수 면
+fd1971	yi mein	이몐(튀긴 달걀면)
+fd1972	thin salted wheat vermicelli	몐셴(가는 소금 국수)
+fd1974	cat's ear noodles	고양이 귀 국수(마오얼둬)
+fd1975	buckwheat pressed noodles	허러몐(눌러 뽑은 메밀국수)
+fd1976	steamed oat noodle rolls	유몐쥐안(귀리 찜국수)
+fd1977	sweet potato noodles	고구마 당면
+fd1978	mung bean sheet jelly	녹두 묵피(펀피)
+fd1979	rice pin noodles	쌀 올챙이국수(미타이무)
+fd1980	jjolmyeon	쫄면
+fd1981	sujebi	수제비
+fd1982	wholemeal pasta	통밀 파스타
+fd1983	angel hair pasta	엔젤헤어 파스타
+fd1984	linguine	링귀네
+fd1985	tagliatelle	탈리아텔레
+fd1986	fettuccine	페투치네
+fd1987	bucatini	부카티니
+fd1988	farfalle	파르팔레
+fd1989	conchiglie	콘킬리에
+fd1990	orecchiette	오레키에테
+fd1991	orzo	오르초
+fd1992	rigatoni	리가토니
+fd1993	cannelloni	카넬로니
+fd1994	fideos	피데오(짧고 가는 스페인 면)
+fd1995	alphabet pasta	알파벳 파스타
+fd1996	pearl couscous	펄 쿠스쿠스
+fd1997	grits	그리츠(미국 남부 옥수수죽)
+fd1998	pearl barley porridge	통보리죽
+fd1999	upma	우프마(인도 세몰리나 요리)
+fd2000	atole	아톨레(멕시코 옥수수 음료)
+fd2001	demerara sugar	데메라라 설탕
+fd2002	panela	파넬라(중남미 비정제 설탕)
+fd2003	jaggery	재거리(인도 비정제 설탕)
+fd2004	vanilla sugar	바닐라 설탕
+fd2005	corn syrup	콘 시럽
+fd2006	high-fructose corn syrup	액상과당
+fd2007	rice syrup	쌀조청
+fd2008	sugar beet syrup	사탕무 시럽
+fd2009	erythritol	에리스리톨
+fd2010	xylitol	자일리톨
+fd2011	stevia sweetener	스테비아
+fd2012	sugar sprinkles	설탕 스프링클
+fd2013	cookie dough	쿠키 반죽
+fd2014	pizza dough	피자 반죽
+fd2015	custard powder	커스터드 가루
+fd2016	cream of tartar	주석산(크림 오브 타르타르)
+fd2017	almond extract	아몬드 익스트랙트
+fd2018	fresh yeast	생이스트
+fd2019	gram flour	병아리콩 가루
+fd2020	urad beans	우라드콩(검은 녹두)
+fd2021	soybean oil	콩기름
+fd2022	almond flour	아몬드 가루
+fd2023	corn oil	옥수수유
+fd2024	rice bran oil	현미유
+fd2025	safflower oil	홍화씨유
+fd2026	camellia oil	동백기름
+fd2027	linseed oil	아마씨유
+fd2028	perilla oil	들기름
+fd2029	tahini sauce	타히니 소스
+fd2030	furikake	후리카케
+fd2031	coconut cream	코코넛 크림
+fd2032	coconut chutney	코코넛 처트니
+fd2033	Chinkiang vinegar	진강 흑초
+fd2034	Japanese black vinegar	일본 흑초
+fd2035	sushi vinegar	초밥용 식초
+fd2036	white wine vinegar	화이트 와인 식초
+fd2037	sherry vinegar	셰리 식초
+fd2038	malt vinegar	몰트 식초
+fd2039	chopped salted chillies	다진 고추 소금절임
+fd2040	pickled jalapeños	할라페뇨 피클
+fd2041	sweet pickle relish	스위트 피클 렐리시
+fd2042	piccalilli	피칼릴리(영국식 겨자 피클)
+fd2043	tamari	타마리 간장
+fd2044	seasoned soy sauce for steamed fish	생선찜용 간장
+fd2045	kecap manis	케찹 마니스(인도네시아 단간장)
+fd2046	thick soy paste	걸쭉한 대만식 간장
+fd2047	Korean soup soy sauce	국간장
+fd2048	mentsuyu	쯔유
+fd2049	red miso	적된장
+fd2050	white miso	백된장
+fd2051	ssamjang	쌈장
+fd2052	cheonggukjang	청국장
+fd2053	chu hou paste	추허우장(광둥식 콩 양념장)
+fd2054	red fermented bean curd	홍두부(붉은 삭힌 두부)
+fd2055	Thai fermented soybean paste	타오치여우(태국 콩장)
+fd2056	rice koji	쌀누룩
+fd2057	shio koji	소금누룩
+fd2058	red yeast rice	홍국쌀
+fd2059	sake lees	술지게미
+fd2060	okonomiyaki sauce	오코노미야키 소스
+fd2061	tonkatsu sauce	돈가스 소스
+fd2062	yakiniku sauce	일본식 고기구이 소스
+fd2063	seitan	세이탄(밀고기)
+fd2064	Japanese soy dressing	오리엔탈 드레싱
+fd2065	passata	파사타(토마토 퓌레)
+fd2066	canned chopped tomatoes	다진 토마토 통조림
+fd2067	pizza sauce	피자 소스
+fd2068	pico de gallo	피코 데 가요
+fd2069	salsa verde	살사 베르데(토마티요 살사)
+fd2070	sofrito	소프리토
+fd2071	Turkish pepper paste	튀르키예 고추 페이스트
+fd2072	cocktail sauce	칵테일 소스
+fd2073	brown sauce	브라운 소스
+fd2074	chimichurri	치미추리
+fd2075	green chutney	그린 처트니(민트 고수 소스)
+fd2076	ginger scallion sauce	생강 파 소스
+fd2077	Italian seasoning	이탈리안 시즈닝
+fd2078	Frankfurt green sauce	프랑크푸르트 그린 소스
+fd2079	rémoulade	레물라드 소스
+fd2080	chive flower paste	부추꽃장
+fd2081	dried fenugreek leaves	말린 페누그릭 잎
+fd2082	Italian dressing	이탈리안 드레싱
+fd2083	ranch dressing	랜치 드레싱
+fd2084	blue cheese dressing	블루치즈 드레싱
+fd2085	alfredo sauce	알프레도 소스
+fd2086	béarnaise sauce	베아르네즈 소스
+fd2087	demi-glace	데미글라스 소스
+fd2088	gravy granules	그레이비 가루
+fd2089	onion gravy	어니언 그레이비
+fd2090	dashi	다시(일본식 맛국물)
+fd2091	dried anchovy broth	멸치 육수
+fd2092	fish stock	생선 육수
+fd2093	abalone sauce	전복 소스
+fd2094	kala namak	칼라 나마크(인도 검은 소금)
+fd2095	vegetarian oyster sauce	채식 굴소스
+fd2096	mushroom seasoning powder	버섯 조미료 가루
+fd2097	ajwain	아즈와인
+fd2098	tsaoko	초과
+fd2099	braising spice bag	중국식 조림용 향신료 주머니
+fd2100	Aleppo pepper flakes	알레포 고춧가루
+fd2101	ancho chilli	안초 고추
+fd2102	guajillo chilli	과히요 고추
+fd2103	Buffalo sauce	버펄로 소스
+fd2104	piri-piri sauce	피리피리 소스
+fd2105	garlic chilli sauce	마늘 칠리소스
+fd2106	nam prik pao	남프릭 파오(태국식 볶음 고추장)
+fd2107	enchilada sauce	엔칠라다 소스
+fd2108	adjika	아지카(조지아 고추 양념)
+fd2109	Sichuan pepper oil	화자오 기름
+fd2110	mountain pepper (litsea)	산후추(무장쯔)
+fd2111	black pepper sauce	블랙페퍼 소스
+fd2112	lemon pepper	레몬 후추
+fd2113	wholegrain mustard	홀그레인 머스터드
+fd2114	honey mustard	허니 머스터드
+fd2115	Bavarian sweet mustard	바이에른 스위트 머스터드
+fd2116	karashi mustard	일본식 겨자
+fd2117	mustard powder	겨잣가루
+fd2118	yellow curry paste	옐로 커리 페이스트
+fd2119	panang curry paste	파냉 커리 페이스트
+fd2120	chaat masala	차트 마살라
+fd2121	sambar powder	삼바르 가루
+fd2122	tandoori masala	탄두리 마살라
+fd2123	panch phoron	판치 포론(벵골 다섯 씨앗 향신료)
+fd2124	taco seasoning	타코 시즈닝
+fd2125	Cajun seasoning	케이준 시즈닝
+fd2126	barbecue skewer spice	꼬치구이 시즈닝
+fd2127	annatto	아나토 씨
+fd2128	garlic salt	마늘 소금
+fd2129	toum	툼(레바논 마늘 소스)
+fd2130	tamarind chutney	타마린드 처트니
+fd2131	tkemali sauce	트케말리(조지아 자두 소스)
+fd2132	Japanese mayonnaise	일본식 마요네즈
+fd2133	sirloin steak	채끝 스테이크
+fd2134	T-bone steak	티본 스테이크
+fd2135	tomahawk steak	토마호크 스테이크
+fd2136	rump steak	우둔 스테이크
+fd2137	flank steak	치마살 스테이크
+fd2138	skirt steak	안창살 스테이크
+fd2139	picanha	피카냐
+fd2140	beef chuck	소 목심
+fd2141	beef short ribs	소갈비
+fd2142	oxtail	소꼬리
+fd2143	beef cheek	소 볼살
+fd2144	minced beef	다진 소고기
+fd2145	wagyu	와규
+fd2146	buffalo meat	물소고기
+fd2147	yak meat	야크고기
+fd2148	horse meat	말고기
+fd2149	donkey meat	당나귀고기
+fd2150	kangaroo meat	캥거루고기
+fd2151	mutton	머튼(다 자란 양고기)
+fd2152	goat meat	염소고기
+fd2153	lamb shoulder	양 어깨살
+fd2154	lamb spine	양 등뼈
+fd2155	thin-sliced lamb rolls	냉동 대패 양고기
+fd2156	pork spare ribs	돼지갈비
+fd2157	pork shoulder	돼지 앞다리살
+fd2158	pork hock	돼지 사태
+fd2159	fresh pork leg	돼지 뒷다리살
+fd2160	pork tenderloin	돼지 안심
+fd2161	pork jowl	항정살
+fd2162	minced pork	다진 돼지고기
+fd2163	black pig pork	흑돼지고기
+fd2164	pork back fat	돼지 등지방
+fd2165	cooked ham	익힌 햄
+fd2166	jamón serrano	하몽 세라노
+fd2167	presunto	프레준투(포르투갈 생햄)
+fd2168	Xuanwei ham	쉬안웨이 햄
+fd2169	gammon	개먼(영국식 염장 햄)
+fd2170	honey-glazed ham	허니 글레이즈드 햄
+fd2171	turkey ham	칠면조 햄
+fd2172	back bacon	백 베이컨(등심 베이컨)
+fd2173	turkey bacon	칠면조 베이컨
+fd2174	lardons	라르동(깍둑 베이컨)
+fd2175	pancetta	판체타
+fd2176	guanciale	관찰레
+fd2177	salo	살로(돼지비계 염장)
+fd2178	coppa	코파 햄
+fd2179	bresaola	브레사올라(건조 소고기 햄)
+fd2180	pastirma	파스티르마(튀르키예 향신료 육포)
+fd2181	carne seca	카르네 세카(브라질 염장 건조 소고기)
+fd2182	dendeng	덴뎅(인도네시아 달콤한 육포)
+fd2183	beef floss	소고기 플로스
+fd2184	bratwurst	브라트부르스트
+fd2185	Weisswurst	바이스부르스트(뮌헨 흰 소시지)
+fd2186	Mettwurst	메트부르스트
+fd2187	bologna sausage	볼로냐 소시지
+fd2188	salsiccia	살시차(이탈리아 생소시지)
+fd2189	pepperoni	페퍼로니
+fd2190	saucisson sec	소시송 섹(프랑스 건조 소시지)
+fd2191	merguez	메르게즈 소시지
+fd2192	andouillette	앙두예트(내장 소시지)
+fd2193	boudin blanc	부댕 블랑(프랑스 흰 소시지)
+fd2194	salchichón	살치촌(스페인 살라미)
+fd2195	Mexican chorizo	멕시코식 생초리소
+fd2196	chorizo criollo	초리소 크리오요(아르헨티나 소시지)
+fd2197	linguiça	링귀사(포르투갈 훈제 소시지)
+fd2198	doktorskaya sausage	독토르스카야 소시지
+fd2199	servelat	세르벨라트 소시지
+fd2200	kabanos	카바노스(폴란드 가는 소시지)
+fd2201	kielbasa	킬바사(폴란드 소시지)
+fd2202	sucuk	수주크(튀르키예 마늘 소시지)
+fd2203	makanek	마카넥(레바논 꼬마 소시지)
+fd2204	British banger	영국식 생소시지
+fd2205	breakfast sausage	미국식 아침 소시지
+fd2206	andouille	앙두이 소시지
+fd2207	Harbin red sausage	하얼빈 훙창(붉은 소시지)
+fd2208	Chinese ham sausage	중국식 상온 햄 소시지
+fd2209	starch sausage	전분 소시지
+fd2210	cocktail sausages	칵테일 소시지
+fd2211	Taiwanese sausage	대만 소시지
+fd2212	Sichuan mala sausage	쓰촨 마라 소시지
+fd2213	Cantonese liver sausage	광둥식 간 소시지
+fd2214	sai ua	사이우아(태국 북부 소시지)
+fd2215	naem	냄(태국 발효 소시지)
+fd2216	sai krok Isan	사이크록 이산(태국 새콤한 소시지)
+fd2217	mu yo	무여(태국식 돼지고기 햄)
+fd2218	chicken sausage	닭고기 소시지
+fd2219	kazy horse sausage	카지(카자흐 말고기 소시지)
+fd2220	chicken drumstick	닭다리
+fd2221	chicken drumettes	닭봉
+fd2222	minced chicken	다진 닭고기
+fd2223	free-range chicken	토종닭
+fd2224	yellow-feathered chicken	삼황계(중국 노란 닭)
+fd2225	silkie chicken	오골계
+fd2226	stewing hen	노계
+fd2227	poussin	영계
+fd2228	guinea fowl	뿔닭
+fd2229	squab	새끼 비둘기고기
+fd2230	quail	메추라기고기
+fd2231	duck leg	오리 다리
+fd2232	turkey leg	칠면조 다리
+fd2233	duck egg	오리알
+fd2234	goose egg	거위알
+fd2235	pigeon egg	비둘기알
+fd2236	free-range egg	방사 유정란
+fd2237	Korean roasted eggs	맥반석 달걀
+fd2238	pickled eggs	달걀 피클
+fd2239	carton liquid egg	액상 달걀
+fd2240	Nanjing pressed duck	난징식 눌러 말린 오리
+fd2241	soy-cured duck	간장에 절인 오리
+fd2242	air-cured duck	바람에 말린 염장 오리
+fd2243	ready-to-eat chicken breast	즉석 닭가슴살
+fd2244	canned chicken	닭고기 통조림
+fd2245	pig's heart	돼지 염통
+fd2246	pork stomach	돼지 오소리감투
+fd2247	pig's brain	돼지 골
+fd2248	pork tongue	돼지 혀
+fd2249	pork skin	돼지 껍데기
+fd2250	pig's tail	돼지 꼬리
+fd2251	pig's head meat	돼지머리 고기
+fd2252	pork leg bone	돼지 사골
+fd2253	pork tendons	돼지 힘줄
+fd2254	caul fat	돼지 대망(그물 지방)
+fd2255	beef liver	소간
+fd2256	calf's liver	송아지 간
+fd2257	beef heart	소 염통
+fd2258	honeycomb tripe	벌집양
+fd2259	beef aorta	소 대동맥(황허우)
+fd2260	beef small intestine	소곱창
+fd2261	cow foot	우족
+fd2262	sweetbreads	송아지 흉선(스위트브레드)
+fd2263	lamb's liver	양 간
+fd2264	lamb kidneys	양 콩팥
+fd2265	lamb tripe	양의 위
+fd2266	lamb brains	양 골
+fd2267	lamb trotters	양 족발
+fd2268	lamb blood curd	양 선지
+fd2269	duck blood curd	오리 선지
+fd2270	duck gizzards	오리 똥집
+fd2271	duck intestines	오리 창자
+fd2272	duck tongues	오리 혀
+fd2273	duck feet	오리발
+fd2274	duck head	오리 머리
+fd2275	duck liver	오리 간
+fd2276	chicken neck	닭 목
+fd2277	chicken intestines	닭 창자
+fd2278	chicken tail	닭 꼬리살
+fd2279	chicken giblets	닭 내장 모둠
+fd2280	goose fat	거위기름
+fd2281	beef suet	우지(소 지방)
+fd2282	lard scraps	돼지기름 찌꺼기 튀김
+fd2283	corned beef	콘드비프
+fd2284	tinned corned beef	콘드비프 통조림
+fd2285	tushonka	투숀카(러시아 고기 스튜 통조림)
+fd2286	tinned braised pork	돼지고기 간장조림 통조림
+fd2287	rillettes	리예트
+fd2288	pâté de campagne	파테 드 캉파뉴
+fd2289	head cheese	돼지머리 편육
+fd2290	liverwurst	리버부르스트(간 소시지)
+fd2291	Leberkäse	레버케제(독일식 미트로프)
+fd2292	haggis	해기스
+fd2293	pork pie	포크파이
+fd2294	kavurma	카부르마(튀르키예 기름에 졸인 고기)
+fd2295	khlea	클리(모로코 기름 절임 육포)
+fd2296	kokoreç	코코레치(튀르키예 양곱창구이)
+fd2297	lamb intestines	양곱창
+fd2298	buzhenina	부제니나(러시아식 구운 돼지고기 편육)
+fd2299	kholodets	홀로데츠(러시아식 족편)
+fd2301	pig's blood rice cake	돼지 선지 떡(미쉐가오)
+fd2302	Zhenjiang jellied pork	전장 샤오러우(돼지고기 편육)
+fd2303	beef balls	소고기 완자
+fd2304	chicken meatballs	닭고기 완자
+fd2305	burger patty	햄버거 패티
+fd2306	chashu	일본식 차슈
+fd2307	cold cuts	콜드 컷 모둠
+fd2308	basashi	바사시(말고기 육회)
+fd2309	cow skin crackers	소가죽 튀김 과자
+fd2310	cow skin	소가죽
+fd2311	pastrami	파스트라미
+fd2312	Texas smoked brisket	텍사스식 훈제 브리스킷
+fd2313	smoked chicken	훈제 닭고기
+fd2314	smoked turkey	훈제 칠면조
+fd2315	smoked ham	훈제 햄
+fd2316	Black Forest ham	블랙 포레스트 햄
+fd2317	speck	슈페크 햄
+fd2318	Kassler	카슬러(독일 훈제 돼지등심)
+fd2319	smoked ham hock	훈제 돼지족
+fd2320	smoked ribs	훈제 폭립
+fd2321	cured pork ribs	염장 건조 돼지갈비
+fd2322	smoked eggs	훈제란
+fd2323	semi-skimmed milk	저지방 우유
+fd2324	raw milk	원유(살균 전 우유)
+fd2325	lactose-free milk	락토프리 우유
+fd2326	buffalo milk	물소젖
+fd2327	sheep's milk	양젖
+fd2328	yak milk	야크젖
+fd2329	baked milk	토플료노예 몰로코(러시아식 구운 우유)
+fd2330	skimmed milk powder	탈지분유
+fd2331	pressed milk tablets	우유 정과(밀크 태블릿)
+fd2332	double cream	더블 크림
+fd2333	single cream	싱글 크림
+fd2334	crème fraîche	크렘 프레슈
+fd2335	crema mexicana	크레마(멕시코 사워크림)
+fd2336	smetana	스메타나(러시아 사워크림)
+fd2337	aerosol whipped cream	스프레이 휘핑크림
+fd2338	salted butter	가염 버터
+fd2339	cultured butter	발효 버터
+fd2340	garlic butter	갈릭 버터
+fd2341	malai	말라이(인도 유지 크림)
+fd2342	khoya	코야(인도 농축 우유)
+fd2343	buffalo mozzarella	버펄로 모차렐라
+fd2344	provolone	프로볼로네 치즈
+fd2345	fontina	폰티나 치즈
+fd2346	Asiago	아시아고 치즈
+fd2347	Comté	콩테 치즈
+fd2348	Reblochon	르블로숑 치즈
+fd2349	raclette cheese	라클렛 치즈
+fd2350	Mimolette	미몰레트 치즈
+fd2351	fromage blanc	프로마주 블랑
+fd2352	petit-suisse	프티 스위스 치즈
+fd2353	garlic and herb cheese	마늘 허브 치즈
+fd2354	Stilton	스틸턴 치즈
+fd2355	Red Leicester	레드 레스터 치즈
+fd2356	Wensleydale	웬즐리데일 치즈
+fd2357	Monterey Jack	몬터레이 잭 치즈
+fd2358	pepper jack	페퍼 잭 치즈
+fd2359	cheese curds	치즈 커드
+fd2360	cheese spread	발라 먹는 치즈
+fd2361	Limburger	림버거 치즈
+fd2362	Butterkäse	버터케제 치즈
+fd2363	Edam	에담 치즈
+fd2364	Maasdam	마스담 치즈
+fd2365	brunost	브루노스트(노르웨이 갈색 치즈)
+fd2366	queso fresco	케소 프레스코(멕시코 생치즈)
+fd2367	cotija	코티하 치즈
+fd2368	Oaxaca cheese	오아하카 치즈
+fd2369	panela cheese	파넬라 치즈
+fd2370	Minas cheese	미나스 치즈
+fd2371	queijo coalho	케이주 코알류(브라질 구이용 치즈)
+fd2372	requeijão	헤케이장(브라질 크림치즈)
+fd2373	beyaz peynir	베야즈 페이니르(튀르키예 흰 치즈)
+fd2374	kaşar	카샤르 치즈
+fd2375	tulum cheese	툴룸 치즈
+fd2376	lor	로르(튀르키예 유청 치즈)
+fd2377	Akkawi	아카위 치즈
+fd2378	Nabulsi	나불시 치즈
+fd2379	Domiati	돔야티 치즈
+fd2380	Rumi cheese	루미 치즈
+fd2381	tvorog	트보로그
+fd2382	Adyghe cheese	아디게 치즈
+fd2383	sulguni	술구니 치즈
+fd2384	bryndza	브린자 치즈
+fd2385	rushan	루산(윈난 부채 치즈)
+fd2386	rubing	루빙(윈난 염소 치즈)
+fd2387	chhena	체나(인도 생치즈)
+fd2388	set yoghurt	떠먹는 요거트
+fd2389	vanilla yoghurt	바닐라 요거트
+fd2390	honey yoghurt	꿀 요거트
+fd2391	yoghurt with granola	그래놀라 요거트
+fd2392	mishti doi	미슈티 도이(벵골 달콤한 요거트)
+fd2393	ryazhenka	랴젠카(구운 우유 발효유)
+fd2394	laban	라반(아랍 발효유)
+fd2395	chaas	차스(인도식 버터밀크)
+fd2396	Beijing milk curd	베이징식 우유 푸딩
+fd2397	fried milk custard	튀긴 우유
+fd2398	glazed curd bar	초콜릿 입힌 커드 바
+fd2399	shrikhand	슈리칸드(사프란 요거트 디저트)
+fd2400	rabri	라브리(인도 농축 우유 디저트)
+fd2401	peda	페다(인도 우유 과자)
+fd2402	pea milk	완두 음료
+fd2403	hazelnut milk	헤이즐넛 음료
+fd2404	black soya milk	검은콩 두유
+fd2405	plant-based whipping cream	식물성 휘핑크림
+fd2406	vegan cheese	비건 치즈
+fd2407	soya yoghurt	두유 요거트
+fd2408	coconut yoghurt	코코넛 요거트
+fd2409	onsen egg	온천 달걀
+fd2410	tiger-skin eggs	호피 달걀(튀긴 삶은 달걀)
+fd2411	egg dumplings	달걀피 만두(단자오)
+fd2412	egg tofu	달걀두부
+fd2413	gyeran-jjim	뚝배기 달걀찜
+fd2414	ramen egg	라멘용 맛달걀
+fd2415	devilled eggs	데블드 에그
+fd2416	egg salad	에그 샐러드
+fd2417	frittata	프리타타
+fd2418	menemen	메네멘(튀르키예 토마토 달걀볶음)
+fd2419	huevos rancheros	우에보스 란체로스(멕시코식 달걀 토르티야)
+fd2420	egg bhurji	에그 부르지(인도식 스크램블드에그)
+fd2421	son-in-law eggs	카이룩커이(태국식 사위 달걀)
+fd2422	telur balado	텔루르 발라도(인도네시아 매운 달걀)
+fd2423	egg foo young	에그 푸 영(중국식 달걀부침)
+fd2424	plant-based burger patty	식물성 버거 패티
+fd2425	vegetarian sausage	비건 소시지
+fd2426	vegetarian ham	비건 햄
+fd2427	mock duck	채식 오리고기(쑤야)
+fd2428	plant-based nuggets	식물성 너깃
+fd2429	vegetarian floss	채식 플로스
+fd2430	textured soya protein	콩고기(대두 조직단백)
+fd2431	fried gluten puffs	유몐진(튀긴 글루텐 볼)
+fd2432	pulled jackfruit	잭프루트 풀드포크(비건)
+fd2433	aburaage	유부
+fd2434	smoked tofu	훈제 두부
+fd2435	oncom	온쫌(인도네시아 발효 비지)
+fd2436	lemon rice	레몬 라이스
+fd2437	curd rice	커드 라이스(인도 요거트밥)
+fd2438	poha	포하 볶음(인도 납작쌀 요리)
+fd2439	mujaddara	무자다라(렌틸콩 양파밥)
+fd2440	maqluba	마클루바(중동 뒤집은 솥밥)
+fd2441	kabsa	캅사(아랍 닭고기밥)
+fd2442	mandi	만디(예멘 고기밥)
+fd2443	mansaf	만사프(요르단 요거트 양고기밥)
+fd2444	tahdig	타디그(페르시아 누룽지)
+fd2445	sabzi polo	사브지 폴로(페르시아 허브밥)
+fd2446	chickpea pilaf	튀르키예식 병아리콩 필라프
+fd2447	thieboudienne	체부젠(세네갈 생선밥)
+fd2448	beshbarmak	베시바르마크(중앙아시아 고기 국수)
+fd2449	macarona bechamel	이집트식 베샤멜 마카로니
+fd2450	navy-style macaroni	러시아식 다진 고기 마카로니
+fd2451	chebureki	체부레키(크림 타타르 튀김만두)
+fd2452	belyashi	벨랴시(러시아 고기 튀김빵)
+fd2453	cherry varenyky	체리 바레니키
+fd2454	kibbeh	키베(고기 불구르 튀김)
+fd2455	spinach fatayer	시금치 파타예르(중동 삼각 파이)
+fd2456	pastilla	파스티야(모로코 비둘기 파이)
+fd2457	kachori	카초리(인도 콩소 튀김빵)
+fd2458	bhatura	바투라(인도 튀긴 발효빵)
+fd2459	garlic naan	갈릭 난
+fd2460	masala dosa	마살라 도사
+fd2461	besan chilla	베산 칠라(병아리콩 부침개)
+fd2462	kati roll	카티 롤(인도식 꼬치구이 랩)
+fd2463	sfiha	스피하(아랍 고기 빵)
+fd2464	dürüm	뒤륌(튀르키예 케밥 랩)
+fd2465	balık ekmek	발륵 에크멕(튀르키예 고등어 샌드위치)
+fd2466	Ossetian pie	오세티야 파이
+fd2467	cheese blintzes	치즈 블린츠
+fd2468	banitsa	바니차(불가리아 치즈 페이스트리)
+fd2469	lángos	랑고시(헝가리 튀김빵)
+fd2470	zapiekanka	자피에칸카(폴란드식 바게트 피자)
+fd2471	bublik	부블리크(러시아식 고리빵)
+fd2472	injera	인제라
+fd2473	Ugandan rolex	롤렉스(우간다 달걀 차파티 말이)
+fd2474	bunny chow	버니 차우(남아공 빵 그릇 커리)
+fd2475	haleem	할림(고기 밀죽)
+fd2476	pumpkin millet porridge	호박 좁쌀죽
+fd2477	ugali	우갈리(동아프리카 옥수수떡)
+fd2478	fufu	푸푸(서아프리카 카사바떡)
+fd2479	pounded yam	찧은 얌떡
+fd2480	garri	가리(발효 카사바 가루)
+fd2481	attiéké	아티에케(카사바 쿠스쿠스)
+fd2482	rasam	라삼(남인도 후추탕)
+fd2483	thukpa	툭파(티베트 국수)
+fd2484	molokhia	몰로키아 수프
+fd2485	tarhana soup	타르하나 수프(튀르키예 발효 곡물 수프)
+fd2486	ezogelin soup	에조겔린 수프(튀르키예 붉은 렌틸 수프)
+fd2487	ash reshteh	아시 레시테(페르시아 허브 국수)
+fd2488	khash	하시(캅카스 우족탕)
+fd2489	kharcho	하르초(조지아 소고기 쌀 수프)
+fd2490	shurpa	슈르파(중앙아시아 양고기 채소탕)
+fd2491	solyanka	솔랸카(러시아 새콤한 고기 수프)
+fd2492	ukha	우하(러시아 맑은 생선국)
+fd2493	rassolnik	라솔니크(오이피클 보리 수프)
+fd2494	okroshka	오크로시카(크바스 냉수프)
+fd2495	cold beetroot soup	차가운 비트 수프
+fd2496	sorrel soup	소렐 수프
+fd2497	sauerkraut soup	자우어크라우트 수프
+fd2498	żurek	주레크(폴란드 발효 호밀 수프)
+fd2499	meatball soup	미트볼 수프
+fd2500	tarator	타라토르(불가리아 요거트 오이 냉수프)
+fd2501	milk noodle soup	우유 국수 수프
+fd2502	egusi soup	에구시 수프(나이지리아 박씨 수프)
+fd2503	pepper soup	페퍼 수프(서아프리카 매운탕)
+fd2504	palm nut soup	팜넛 수프
+fd2505	ful medames	풀 메다메스(이집트 누에콩 스튜)
+fd2506	fatteh	파테흐(요거트 병아리콩 빵 요리)
+fd2507	couscous with lamb and vegetables	양고기 채소 쿠스쿠스
+fd2508	kefta tagine	케프타 타진(미트볼 달걀 타진)
+fd2509	ghormeh sabzi	고르메 사브지(페르시아 허브 스튜)
+fd2510	fesenjan	페센잔(석류 호두 닭 스튜)
+fd2511	abgoosht	압구시트(페르시아 양고기 콩 스튜)
+fd2512	kuru fasulye	쿠루 파술리예(튀르키예 흰콩 스튜)
+fd2513	chakhokhbili	차호흐빌리(조지아 토마토 닭 스튜)
+fd2514	lobio	로비오(조지아 강낭콩 스튜)
+fd2515	beef stroganoff	비프 스트로가노프
+fd2516	pot-roasted beef with potatoes	감자 소고기 항아리찜
+fd2517	bigos	비고스(폴란드 양배추 고기 스튜)
+fd2518	chicken paprikash	치킨 파프리카시
+fd2519	stuffed cabbage rolls	양배추 롤
+fd2520	doro wat	도로 왓(에티오피아 닭 스튜)
+fd2521	shiro wat	시로 왓(에티오피아 병아리콩 스튜)
+fd2522	misir wat	미시르 왓(에티오피아 매운 렌틸콩)
+fd2523	chicken yassa	야사(세네갈 레몬 양파 닭고기)
+fd2524	efo riro	에포 리로(나이지리아 시금치 스튜)
+fd2525	red red	레드 레드(가나 동부콩 스튜)
+fd2526	chakalaka	차칼라카(남아공 매운 채소 콩 요리)
+fd2527	rogan josh	로간 조시(카슈미르 양고기 커리)
+fd2528	vindaloo	빈달루
+fd2529	dal makhani	달 마카니(버터 검은콩 커리)
+fd2530	rajma	라즈마(인도 강낭콩 커리)
+fd2531	sambar	삼바르(남인도 렌틸 채소 스튜)
+fd2532	kadhi	카디(요거트 커리)
+fd2533	keema	키마(다진 고기 커리)
+fd2534	nihari	니하리(소고기 사태 커리)
+fd2535	egg curry	달걀 커리
+fd2536	prawn curry	새우 커리
+fd2537	matar paneer	마타르 파니르(완두콩 치즈 커리)
+fd2538	paneer butter masala	파니르 버터 마살라
+fd2539	chicken karahi	치킨 카라히
+fd2540	seekh kebab	시크 케밥(인도 다진 고기 꼬치)
+fd2541	chicken tikka	치킨 티카
+fd2542	chilli chicken	칠리 치킨(인도식 중화요리)
+fd2543	shish tawook	시시 타욱(레바논 닭꼬치)
+fd2544	joojeh kabab	주제 카밥(페르시아 사프란 닭꼬치)
+fd2545	kabab koobideh	카밥 쿠비데(페르시아 다진 고기 꼬치)
+fd2546	Adana kebab	아다나 케밥
+fd2547	İskender kebab	이스켄데르 케밥
+fd2548	köfte	쾨프테(튀르키예 미트볼)
+fd2549	karnıyarık	카르느야륵(고기 채운 가지)
+fd2550	moussaka	무사카
+fd2551	musakhan	무사칸(수막 양파 닭고기 빵)
+fd2552	kotlety	코틀레타(러시아식 커틀릿)
+fd2553	ćevapi	체바피(발칸 다진 고기구이)
+fd2554	suya	수야(나이지리아 매운 소고기 꼬치)
+fd2555	piri-piri chicken	피리피리 치킨
+fd2556	nyama choma	냐마 초마(케냐식 고기구이)
+fd2557	boerewors	부르보스(남아공 소시지)
+fd2558	midye dolma	미디예 돌마(쌀 채운 홍합)
+fd2559	vobla	보블라(러시아 말린 생선)
+fd2560	smoked sprats in oil	훈제 스프랫 오일 통조림
+fd2561	dressed herring salad	슈바(러시아식 청어 비트 샐러드)
+fd2562	stuffed eggs	러시아식 속 채운 달걀
+fd2563	baingan bharta	바잉간 바르타(구운 가지 커리)
+fd2564	bhindi masala	빈디 마살라(오크라 볶음)
+fd2565	jeera aloo	지라 알루(커민 감자볶음)
+fd2566	gobi manchurian	고비 만추리안(인도식 콜리플라워 강정)
+fd2567	fattoush	파투시(중동식 빵 샐러드)
+fd2568	batata harra	바타타 하라(레바논 매운 감자)
+fd2569	green beans in olive oil	올리브유 줄기콩찜
+fd2570	imam bayıldı	이맘 바일디(양파 토마토 채운 가지)
+fd2571	shepherd's salad	초반 샐러드(튀르키예 양치기 샐러드)
+fd2572	çiğ köfte	치 쾨프테(튀르키예 매운 불구르 완자)
+fd2573	zaalouk	자알룩(모로코 가지 토마토 샐러드)
+fd2574	vinegret	비네그레트(러시아식 비트 샐러드)
+fd2575	mimosa salad	미모사 샐러드(러시아식 생선 달걀 샐러드)
+fd2576	crab stick salad	게맛살 샐러드
+fd2577	Korean-style carrot salad	당근김치(고려인식 당근 무침)
+fd2578	Shopska salad	숍스카 샐러드(불가리아 치즈 샐러드)
+fd2579	eggplant caviar	가지 이크라(러시아식 가지 스프레드)
+fd2580	squash caviar	주키니 이크라(러시아식 호박 스프레드)
+fd2581	sukuma wiki	수쿠마 위키(케냐식 케일 볶음)
+fd2582	pakora	파코라
+fd2583	aloo tikki	알루 티키(인도 감자 패티)
+fd2584	vada pav	바다 파브(인도 감자튀김 버거)
+fd2585	pav bhaji	파브 바지(채소 커리와 빵)
+fd2586	chole bhature	촐레 바투레(병아리콩 커리와 튀긴 빵)
+fd2587	medu vada	메두 바다(남인도 콩 도넛)
+fd2588	dahi vada	다히 바다(요거트 콩 튀김)
+fd2589	papdi chaat	파프디 차트(인도 요거트 과자)
+fd2590	paneer tikka	파니르 티카
+fd2591	kottu roti	코투 로티(스리랑카 로티 볶음)
+fd2592	hawawshi	하와우시(이집트 고기 빵)
+fd2593	kumpir	쿰피르(튀르키예 속 채운 감자)
+fd2594	baursak	바우르사크(카자흐 튀김빵)
+fd2595	syrniki	시르니키(러시아 치즈 팬케이크)
+fd2596	akara	아카라(서아프리카 동부콩 튀김)
+fd2597	moin moin	모이모이(나이지리아 콩찜)
+fd2598	fried sweet plantain	플랜틴 튀김
+fd2599	puff-puff	퍼프퍼프(서아프리카 도넛)
+fd2600	mandazi	만다지(동아프리카 도넛)
+fd2601	sev	세브(병아리콩 국수 과자)
+fd2602	murukku	무루쿠(인도 쌀 튀김 과자)
+fd2603	chivda	치브다(인도식 짭짤한 스낵 믹스)
+fd2604	paan	판(베텔 잎 쌈)
+fd2605	sushki	수시키(러시아 고리 과자)
+fd2606	rye croutons	마늘 호밀빵 과자
+fd2607	chin chin	친친(서아프리카 튀김 과자)
+fd2608	maamoul	마아물(대추야자 쿠키)
+fd2609	ghraybeh	그라이베(중동 버터 쿠키)
+fd2610	basbousa	바스부사(세몰리나 시럽 케이크)
+fd2611	qatayef	카타이프(라마단 속 채운 팬케이크)
+fd2612	chebakia	셰바키아(모로코 꿀 참깨 과자)
+fd2613	jalebi	잘레비
+fd2614	lokma	로크마(튀르키예 시럽 도넛)
+fd2615	chak-chak	차크차크(타타르 꿀 과자)
+fd2616	angel wings	에인절 윙(얇은 튀김 과자)
+fd2617	bird's milk cake	새의 젖 케이크(프티치예 몰로코)
+fd2618	kartoshka cake	카르토시카(러시아 감자 모양 케이크)
+fd2619	pryanik	프랴니크(러시아 꿀 생강과자)
+fd2620	vatrushka	바트루시카(러시아 치즈 빵)
+fd2621	tvorog zapekanka	트보로그 자페칸카(러시아 치즈 오븐 케이크)
+fd2622	sharlotka	샤를로트카(러시아 사과 케이크)
+fd2623	oreshki	오레시키(러시아 호두 모양 과자)
+fd2624	kulich	쿨리치(러시아 부활절 빵)
+fd2625	pączki	퐁치키(폴란드 도넛)
+fd2626	poppy seed roll	양귀비씨 롤
+fd2627	babka	바브카
+fd2628	chimney cake	굴뚝빵
+fd2629	milk tart	멜크타르트(남아공 우유 타르트)
+fd2630	kulfi	쿨피(인도 아이스크림)
+fd2631	ras malai	라스말라이(인도 우유 치즈 디저트)
+fd2632	gajar ka halwa	가자르 할와(인도 당근 디저트)
+fd2633	sooji halwa	수지 할와(인도 세몰리나 디저트)
+fd2634	muhallebi	무할레비(중동 우유 푸딩)
+fd2635	sütlaç	쉬틀라치(튀르키예 라이스 푸딩)
+fd2636	ashure	아슈레(노아의 푸딩)
+fd2637	dondurma	돈두르마(튀르키예 쫀득 아이스크림)
+fd2638	umm ali	움 알리(이집트 빵 푸딩)
+fd2639	paskha	파스하(러시아 부활절 치즈 디저트)
+fd2640	barfi	바르피(인도 우유 퍼지)
+fd2641	kaju katli	카주 카틀리(인도 캐슈너트 과자)
+fd2642	besan laddu	베산 라두(병아리콩 가루 경단)
+fd2643	soan papdi	손 파프디(인도 실타래 과자)
+fd2644	pişmaniye	피슈마니예(튀르키예 실타래 사탕)
+fd2646	zefir	제피르(러시아 마시멜로)
+fd2647	krówki	크루프키(폴란드 우유 퍼지)
+fd2648	sirene	시레네(불가리아 흰 치즈)
+fd2649	kashkaval	카슈카발 치즈
+fd2650	chechil	체칠(훈제 실타래 치즈)
+fd2652	falooda	팔루다(장미 시럽 우유 국수)
+fd2653	turmeric milk	강황 우유
+fd2654	sahlab	살렙(난초 뿌리 우유 음료)
+fd2655	noon chai	눈 차이(카슈미르 분홍차)
+fd2656	Turkish tea	튀르키예 홍차
+fd2657	Arabic coffee	아랍식 커피
+fd2658	South Indian filter coffee	남인도 필터 커피
+fd2661	lemon mint juice	레몬 민트 주스
+fd2662	West African ginger drink	서아프리카식 생강 음료
+fd2663	sbiten	스비텐(러시아 향신료 꿀차)
+fd2664	fireweed tea	이반차(분홍바늘꽃차)
+fd2665	birch sap	자작나무 수액
+fd2666	tarragon soda	타라곤 소다
+fd2667	boza	보자(발효 곡물 음료)
+fd2668	slivovitz	슬리보비츠(자두 브랜디)
+fd2669	şalgam	샬감(보라 당근 순무 절임 주스)
+fd2670	pink pickled turnips	분홍 순무 피클
+fd2671	pickled tomatoes	토마토 피클
+fd2673	muhammara	무함마라(호두 파프리카 딥)
+fd2674	zhug	주그(예멘 풋고추 소스)
+fd2675	baobab fruit	바오바브 열매
+fd2676	berbere	베르베레(에티오피아 고추 향신료)
+fd2677	chana dal	차나 달(쪼갠 병아리콩)
+fd2678	pigeon peas	비둘기콩
+fd2679	egusi seeds	에구시 씨(서아프리카 박씨)
+fd2681	teff	테프
+fd2682	vermicelli noodles	버미첼리(가는 밀국수)
+fd2683	drumstick pods	모링가 꼬투리
+fd2684	bottle gourd	박
+fd2685	jute leaves	황마 잎(몰로키아)
+fd2686	grass carp	초어
+fd2687	crucian carp	붕어
+fd2688	bighead carp	대두어
+fd2689	mandarin fish	쏘가리
+fd2690	Wuchang bream	우창위(중국 단두방)
+fd2691	snakehead fish	가물치
+fd2692	ricefield eel	드렁허리
+fd2693	pomfret	병어
+fd2694	grouper	우럭바리(그루퍼)
+fd2695	turbot	터봇
+fd2696	halibut	할리벗(큰넙치)
+fd2697	plaice	유럽 가자미
+fd2698	tongue sole	박대
+fd2699	Spanish mackerel	삼치
+fd2700	horse mackerel	전갱이
+fd2701	yellowtail	방어
+fd2702	skipjack tuna	가다랑어
+fd2703	red snapper	적돔
+fd2704	grey mullet	숭어
+fd2705	swordfish	황새치
+fd2706	monkfish	아귀
+fd2707	haddock	해덕대구
+fd2708	Alaska pollock	명태
+fd2709	hake	헤이크(민대구)
+fd2710	black cod	은대구
+fd2711	capelin (shishamo)	열빙어(시샤모)
+fd2712	milkfish	밀크피시(갯농어)
+fd2713	pangasius	팡가시우스
+fd2714	barramundi	바라문디
+fd2715	rohu	로후(인도 잉어)
+fd2716	hilsa	힐사(벵골 청어)
+fd2717	sturgeon	철갑상어
+fd2718	zander	잔더(유럽 강농어)
+fd2719	freshwater perch	유럽 민물 퍼치
+fd2720	smelt	빙어
+fd2721	icefish	뱅어
+fd2722	gilt-head bream	귀족도미
+fd2723	bluefish	블루피시
+fd2724	Atlantic bonito	대서양 줄삼치
+fd2725	stingray	가오리
+fd2726	smoked eel	훈제 장어
+fd2727	smoked mackerel	훈제 고등어
+fd2728	smoked trout	훈제 송어
+fd2729	smoked sprats	훈제 스프랫(작은 청어)
+fd2730	gravlax	그라브락스(딜에 절인 연어)
+fd2731	sardines in tomato sauce	토마토소스 정어리 통조림
+fd2732	tinned mackerel	고등어 통조림
+fd2733	tinned salmon	연어 통조림
+fd2735	tinned cod liver	대구 간 통조림
+fd2737	salted cod roe (tarako)	명란젓
+fd2738	bottarga	어란(보타르가)
+fd2739	matjes herring	마티에스 청어(네덜란드 청어 절임)
+fd2740	salted herring	청어 소금절임
+fd2742	stockfish	스톡피시(말린 대구)
+fd2743	dried pollock (hwangtae)	황태
+fd2744	dried anchovies	마른 멸치
+fd2745	conger eel	붕장어
+fd2746	mud carp	진흙잉어
+fd2747	sprat	스프랫(작은 청어)
+fd2748	anchovies in vinegar (boquerones)	보케로네스(안초비 식초 절임)
+fd2749	pla ra	쁠라라(태국 삭힌 생선장)
+fd2750	anchovy paste	안초비 페이스트
+fd2751	chikuwa	지쿠와
+fd2752	kamaboko	가마보코
+fd2753	fish sausage	어육소시지
+fd2754	Fuzhou stuffed fish balls	푸저우 속 채운 어묵
+fd2755	crispy fried fish skin	바삭한 생선 껍질 튀김
+fd2756	fish crackers (kerupuk ikan)	크루푹 이칸(인도네시아 생선 과자)
+fd2757	tiger prawn	블랙타이거 새우
+fd2758	sweet shrimp (amaebi)	단새우
+fd2759	northern prawn	북쪽분홍새우
+fd2760	small river shrimp	민물새우
+fd2761	giant river prawn	큰징거미새우
+fd2762	brown shrimp	갈색 새우
+fd2763	langoustine	랑구스틴(가시발새우)
+fd2764	swimming crab	꽃게
+fd2765	mud crab	톱날꽃게(머드크랩)
+fd2766	brown crab	브라운 크랩
+fd2767	snow crab	대게
+fd2768	soft-shell crab	소프트셸 크랩
+fd2769	blood cockles	꼬막
+fd2770	freshwater clams	재첩
+fd2771	pen shell scallop	키조개
+fd2772	surf clam	북방대합(홋키가이)
+fd2773	whelk	소라
+fd2774	babylon snail	바빌론 고둥
+fd2775	baby octopus	주꾸미
+fd2776	baby squid	꼴뚜기
+fd2777	tiny dried shrimp	잔새우 말림(샤피)
+fd2778	dried cuttlefish	말린 갑오징어
+fd2779	salted fermented shrimp (saeujeot)	새우젓
+fd2780	prawn balls	새우 완자
+fd2781	cuttlefish balls	갑오징어 완자
+fd2783	sweet and sour fish	탕수어
+fd2784	West Lake fish in vinegar sauce	시후추위(항저우식 식초 생선찜)
+fd2785	fish fillets in tomato broth	토마토 생선탕
+fd2787	steamed hairy crab	털게찜(중국참게)
+fd2788	drunken crab	술에 재운 게
+fd2789	stir-fried squid	오징어 센불볶음(중국식)
+fd2790	steamed egg with clams	바지락 달걀찜
+fd2791	yusheng raw fish salad	위성(동남아식 새해 생선회 샐러드)
+fd2792	salt-grilled fish (shioyaki)	생선 소금구이
+fd2793	teriyaki yellowtail	방어 데리야키
+fd2794	fish simmered in sweet soy (nitsuke)	일본식 생선 간장조림
+fd2795	breaded fried horse mackerel (aji fry)	전갱이튀김
+fd2797	spicy stir-fried octopus (nakji bokkeum)	낙지볶음
+fd2798	spicy braised ribbonfish (galchi jorim)	갈치조림
+fd2799	grilled mackerel	고등어구이
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	멸치볶음
+fd2801	stir-fried fish cake (eomuk bokkeum)	어묵볶음
+fd2803	pulpo a la gallega	갈리시아식 문어(풀포 아 라 가예가)
+fd2804	fried small fish (pescaíto frito)	스페인식 작은 생선 튀김
+fd2805	fish escabeche	에스카베체(초절임 생선튀김)
+fd2806	aguachile	아과칠레(멕시코 매운 라임 새우)
+fd2807	Mexican shrimp cocktail	멕시코식 새우 칵테일
+fd2808	grilled sardines	정어리구이
+fd2809	moules marinières	물 마리니에르(화이트 와인 홍합찜)
+fd2810	moules-frites	물 프리트(홍합과 감자튀김)
+fd2811	sole meunière	서대 뫼니에르
+fd2812	brandade	브랑다드(대구 퓌레)
+fd2813	fritto misto di mare	프리토 미스토(이탈리아 해물 튀김)
+fd2814	masala fish fry	마살라 생선튀김
+fd2815	fish tikka	피시 티카
+fd2816	masgouf	마스구프(이라크 잉어구이)
+fd2817	ikan bakar	이칸 바카르(인도네시아 생선구이)
+fd2818	pepes ikan	페페스 이칸(바나나잎 생선찜)
+fd2819	pecel lele	프첼 렐레(메기튀김과 삼발)
+fd2820	sambal prawns	삼발 새우
+fd2821	Thai steamed fish with lime	태국식 라임 생선찜
+fd2823	yum talay	얌탈레(태국식 해산물 샐러드)
+fd2824	bacalhau à Brás	바칼랴우 아 브라스(대구 감자 달걀볶음)
+fd2825	bacalhau com natas	바칼랴우 콩 나타스(대구 크림 그라탱)
+fd2827	fish in aspic (zalivnaya ryba)	러시아식 생선 젤리
+fd2828	fish cutlets (kotlety)	러시아식 생선 커틀릿
+fd2829	herring in cream sauce	청어 크림소스 절임
+fd2831	fried mussels (midye tava)	홍합튀김
+fd2832	fried anchovies (hamsi tava)	안초비튀김
+fd2833	grilled octopus	문어구이
+fd2834	salt-baked fish	생선 소금 크러스트 구이
+fd2835	shrimp casserole (karides güveç)	튀르키예식 새우 뚝배기
+fd2836	fish pie	영국식 생선 파이
+fd2837	potato fishcakes	감자 생선 크로켓
+fd2838	prawn cocktail	새우 칵테일
+fd2839	crab cakes	크랩 케이크
+fd2840	tuna salad	참치 샐러드
+fd2841	seafood boil	해물 보일(시푸드 보일)
+fd2842	spicy fish stew (maeuntang)	매운탕
+fd2843	dried pollock soup (bugeoguk)	북엇국
+fd2844	fish cake soup (eomuk tang)	어묵탕
+fd2845	miso soup with clams	바지락 된장국
+fd2846	moqueca	모케카(브라질 해물 스튜)
+fd2847	caldeirada	칼데이라다(포르투갈 생선 스튜)
+fd2848	fish tagine with chermoula	모로코식 생선 타진
+fd2849	seafood hotpot	해물전골
+fd2850	Bengali mustard fish curry	벵골식 겨자 생선 커리
+fd2851	asam pedas fish	아삼 프다스(새콤 매콤한 생선찜)
+fd2852	maki rolls	노리마키(김말이 초밥)
+fd2853	chirashi sushi	지라시 초밥
+fd2854	California roll	캘리포니아 롤
+fd2855	tempura rice bowl (tendon)	덴동(튀김덮밥)
+fd2856	tuna mayonnaise rice ball	참치마요 삼각김밥
+fd2857	raw fish bibimbap (hoedeopbap)	회덮밥
+fd2858	poke bowl	포케
+fd2859	prawn fried rice	새우볶음밥
+fd2860	fried rice with salted fish and chicken	염장 생선 닭고기 볶음밥
+fd2861	black rice with squid ink (arroz negro)	아로스 네그로(오징어 먹물밥)
+fd2862	seafood risotto	해산물 리소토
+fd2863	arroz de marisco	아호스 드 마리스쿠(포르투갈 해물밥)
+fd2864	sayadieh	사야디예(아랍 생선밥)
+fd2865	prawn biryani	새우 비리야니
+fd2866	jambalaya	잠발라야
+fd2867	prawn wonton noodles	새우 완탕면
+fd2868	fish ball noodles	어묵 쌀국수
+fd2869	clam glass noodles	바지락 당면
+fd2871	clam knife-cut noodles (bajirak kalguksu)	바지락칼국수
+fd2872	spaghetti with clams (vongole)	봉골레 스파게티
+fd2873	seafood spaghetti	해산물 스파게티
+fd2874	tuna pasta bake	참치 파스타 그라탱
+fd2875	fideuà	피데우아(스페인 해산물 국수)
+fd2876	Spanish mackerel dumplings	삼치 만두
+fd2877	crab roe soup dumplings	게살 샤오룽바오
+fd2878	tuna sandwich	참치 샌드위치
+fd2879	bagel with smoked salmon	훈제 연어 베이글
+fd2880	lobster roll	랍스터 롤
+fd2881	herring sandwich (Fischbrötchen)	피시브뢰트헨(독일 청어 샌드위치)
+fd2882	fish tacos	피시 타코
+fd2883	tuna empanada	참치 엠파나다
+fd2884	rasstegai	라스테가이(러시아 생선 파이)
+fd2885	blini with caviar	캐비아 블리니
+fd2886	prawn toast	멘보샤
+fd2888	griddled squid skewers	오징어 철판 꼬치구이
+fd2889	acarajé	아카라제(브라질 콩튀김 샌드위치)
+fd2890	fish burger	피시버거
+fd2891	garlic scapes	마늘종
+fd2892	blanched garlic shoots	노란 풋마늘대
+fd2893	Chinese chive flowers	부추꽃대
+fd2894	rakkyo bulbs	염교
+fd2895	wild Chinese garlic	달래
+fd2896	Mongolian chives	몽골 부추(사충)
+fd2897	single-clove garlic	통마늘(외쪽마늘)
+fd2898	black garlic	흑마늘
+fd2899	sweet onion	단양파
+fd2900	ramps	램프(북미 산마늘)
+fd2901	calçots	칼솟(카탈루냐 대파)
+fd2902	Shanghai bok choy	청경채
+fd2903	baby pak choi greens	어린 청경채
+fd2904	tatsoi	다채(비타민채)
+fd2905	purple choy sum	자색 채심(홍차이타이)
+fd2906	broccoli rabe	브로콜리 라베
+fd2907	baby mustard buds	얼차이(아기 갓 순)
+fd2908	fresh mustard stem	생자차이 줄기
+fd2909	root mustard	뿌리갓
+fd2910	heading mustard	결구갓
+fd2911	pointed cabbage	고깔양배추
+fd2912	savoy cabbage	사보이 양배추
+fd2913	spring greens	스프링 그린(봄 양배추잎)
+fd2914	collard greens	콜라드 그린
+fd2915	cavolo nero	카볼로 네로(검은 케일)
+fd2916	purple sprouting broccoli	보라 싹 브로콜리
+fd2917	loose-curd cauliflower	송이 느슨한 콜리플라워
+fd2918	mizuna	경수채
+fd2919	komatsuna	고마쓰나(소송채)
+fd2920	radish greens	무청
+fd2921	green radish	청무
+fd2922	watermelon radish	수박무
+fd2923	chonggak radish	총각무
+fd2924	swede	루타바가
+fd2925	radish sprouts	무순
+fd2926	broccoli sprouts	브로콜리싹
+fd2927	wild rocket	와일드 루콜라
+fd2928	frozen broccoli	냉동 브로콜리
+fd2929	eddoes	알토란
+fd2930	betel-nut taro	빈랑 토란(리푸 토란)
+fd2931	ube	우베(자색 참마)
+fd2932	honey sweet potato	꿀고구마
+fd2933	white-fleshed sweet potato	흰 고구마
+fd2934	waxy potato	점질 감자
+fd2935	purple potato	자색 감자
+fd2936	chuño	추뇨(안데스 동결 건조 감자)
+fd2937	instant mashed potato	즉석 매시트포테이토
+fd2938	frozen chips	냉동 감자튀김
+fd2939	baby carrots	베이비 당근
+fd2940	purple carrot	자색 당근
+fd2941	arrowroot	애로루트
+fd2942	kudzu root	칡
+fd2943	yacon	야콘
+fd2944	arracacha	아라카차
+fd2945	oca	오카
+fd2946	salsify	샐서피(서양우엉)
+fd2947	parsley root	파슬리 뿌리
+fd2948	lotus rootlets	어린 연근
+fd2949	Chinese artichoke	초석잠
+fd2950	bellflower root	도라지
+fd2951	yam bulbils	마 구슬눈(영여자)
+fd2952	dried Chinese yam slices	말린 마
+fd2953	dried shredded daikon	무말랭이
+fd2954	winter bamboo shoots	겨울 죽순
+fd2955	spring bamboo shoots	봄 죽순
+fd2956	dried bamboo shoots	말린 죽순
+fd2957	tinned bamboo shoots	죽순 통조림
+fd2958	menma	멘마(라멘용 죽순)
+fd2959	beefsteak tomato	비프스테이크 토마토
+fd2960	plum tomato	플럼 토마토
+fd2961	heirloom tomato	에어룸 토마토
+fd2962	tinned tomatoes	토마토 통조림
+fd2963	tomatillo	토마티요
+fd2964	yellow bell pepper	노란 파프리카
+fd2965	roasted peppers in a jar	구운 파프리카 병조림
+fd2966	piquillo peppers	피키요 고추
+fd2967	long Chinese aubergine	긴 가지
+fd2968	round aubergine	둥근 가지
+fd2969	Thai eggplant	태국 가지
+fd2970	pea eggplant	콩가지
+fd2971	jiló	질로(브라질 쓴 가지)
+fd2972	dried aubergine shells	말린 가지
+fd2973	ridge gourd	각수세미
+fd2974	snake gourd	뱀오이
+fd2975	ivy gourd	아이비 박
+fd2976	pointed gourd	포인티드 고드(파르왈)
+fd2977	tinda	틴다(인도 둥근 박)
+fd2978	white bitter melon	흰 여주
+fd2979	kanpyo	박고지
+fd2980	pattypan squash	패티팬 호박
+fd2981	spaghetti squash	국수호박
+fd2982	red kuri squash	레드쿠리 호박
+fd2983	tinned pumpkin purée	호박 퓌레 통조림
+fd2984	English cucumber	잉글리시 오이
+fd2985	northern Chinese field cucumber	중국 북방 노지 오이
+fd2986	old cucumber	노각
+fd2987	snake melon	월과
+fd2988	maxixe	마시시(브라질 꼬마 오이)
+fd2989	waxy corn	찰옥수수
+fd2990	vacuum-packed corn cob	진공 포장 옥수수
+fd2991	frozen sweetcorn	냉동 옥수수알
+fd2992	tinned hominy	호미니 통조림
+fd2993	choclo	초클로(페루 왕알 옥수수)
+fd2994	frozen peas	냉동 완두콩
+fd2995	sugar snap peas	슈거 스냅 완두
+fd2996	haricots verts	아리코 베르(가는 줄기콩)
+fd2997	wax beans	노란 줄기콩
+fd2998	romano beans	로마노 빈(납작 줄기콩)
+fd2999	northeast Chinese fat beans	둥베이 기름 줄기콩
+fd3000	runner beans	붉은꽃강낭콩 꼬투리
+fd3001	tinned green beans	줄기콩 통조림
+fd3002	dried long beans	말린 갓끈동부
+fd3003	hyacinth beans	편두(까치콩)
+fd3004	winged beans	날개콩
+fd3005	romaine lettuce	로메인 상추
+fd3006	butterhead lettuce	버터헤드 상추
+fd3007	little gem lettuce	리틀젬 상추
+fd3008	lamb's lettuce	마타리상추(콘샐러드)
+fd3009	radicchio	라디키오
+fd3010	Belgian endive	엔다이브
+fd3011	escarole	에스카롤
+fd3012	celtuce leaves	줄기상추 잎
+fd3013	dried celtuce stems	말린 줄기상추(궁채)
+fd3014	ice plant	아이스플랜트
+fd3015	baby spinach	어린잎 시금치
+fd3016	frozen spinach	냉동 시금치
+fd3017	beet greens	비트잎
+fd3018	red amaranth	적비름
+fd3019	Okinawan spinach	오키나와 시금치(금시초)
+fd3020	katuk	카툭 잎
+fd3021	cassava leaves	카사바 잎
+fd3022	papaya leaves	파파야 잎
+fd3023	taro leaves	토란잎
+fd3024	pumpkin vine tips	호박 덩굴순
+fd3025	moringa leaves	모링가 잎
+fd3026	fresh fenugreek leaves	생페누그릭 잎
+fd3027	gongura	공구라(로젤 잎)
+fd3028	water snowflake stems	어리연꽃 줄기(수이롄)
+fd3029	water shield	순채
+fd3030	cardoon	카르둔
+fd3031	Chinese celery	중국 셀러리
+fd3032	water dropwort	미나리
+fd3033	seleng wormwood stems	물쑥 줄기
+fd3034	Nanking chrysanthemum leaves	국화 순(쥐화나오)
+fd3035	bur clover greens	개자리나물
+fd3036	jambu	잠부(브라질 얼얼한 나물)
+fd3037	white asparagus	화이트 아스파라거스
+fd3038	samphire	함초(샘파이어)
+fd3039	agretti	아그레티
+fd3040	cattail shoots	부들 순
+fd3041	fennel bulb	펜넬 구근
+fd3042	artichoke hearts in oil	아티초크 오일절임
+fd3043	caperberries	케이퍼베리
+fd3044	black bean sprouts	검은콩나물
+fd3045	alfalfa sprouts	알팔파싹
+fd3046	peanut sprouts	땅콩나물
+fd3047	microgreens	마이크로그린
+fd3048	Kalamata olives	칼라마타 올리브
+fd3049	stuffed olives	속 채운 올리브
+fd3050	dried vegetable flakes	건조 채소 플레이크
+fd3051	portobello mushroom	포토벨로 버섯
+fd3052	chestnut mushroom	갈색 양송이버섯
+fd3053	phoenix oyster mushroom	여름느타리버섯
+fd3054	golden oyster mushroom	노랑느타리버섯
+fd3055	white beech mushroom	흰만가닥버섯(백만송이)
+fd3056	seafood mushroom	해선고 버섯
+fd3057	almond mushroom	신령버섯
+fd3058	honey mushroom	뽕나무버섯
+fd3059	saffron milk cap	맛젖버섯
+fd3060	bluing bolete	젠서우칭(윈난 그물버섯)
+fd3061	ganba fungus	간바 버섯(윈난 까치버섯)
+fd3062	desert truffle	사막 트러플
+fd3063	cordyceps flowers	동충하초꽃
+fd3064	golden ear fungus	황금 목이버섯
+fd3065	nostoc	구슬말(디피차이)
+fd3066	fat choy	발채(머리카락 모양 조류)
+fd3067	tinned mushrooms	버섯 통조림
+fd3068	crispy shiitake chips	표고버섯 칩
+fd3069	lima beans	리마콩
+fd3070	cannellini beans	카넬리니콩
+fd3071	navy beans	네이비빈
+fd3072	pinto beans	핀토빈
+fd3073	carioca beans	카리오카콩
+fd3074	borlotti beans	보를로티콩
+fd3075	gigantes beans	기간테스콩(그리스 왕콩)
+fd3076	black-eyed peas	동부콩
+fd3077	green lentils	초록 렌틸콩
+fd3078	Puy lentils	퓌 렌틸콩
+fd3079	dried peas	말린 완두콩
+fd3080	split peas	쪼갠 완두콩
+fd3081	dried fava beans	말린 누에콩
+fd3082	mushy peas	머시 피(으깬 완두콩)
+fd3083	refried beans	리프라이드 빈
+fd3084	baked beans in tomato sauce	베이크드 빈
+fd3085	tinned chickpeas	병아리콩 통조림
+fd3086	tinned kidney beans	강낭콩 통조림
+fd3087	tinned mixed beans	모둠콩 통조림
+fd3088	dried mixed beans	말린 모둠콩
+fd3090	Indian aster greens	쑥부쟁이나물(마란터우)
+fd3091	lamb's quarters	명아주
+fd3092	sow thistle	방가지똥
+fd3093	cudweed	떡쑥
+fd3094	elm seeds	느릅나무 열매
+fd3096	mallow leaves	아욱
+fd3097	aralia shoots	두릅
+fd3098	fuki stalks	머위
+fd3099	ostrich fern fiddleheads	청나래고사리 순
+fd3100	vegetable fern	베지터블 펀(채소고사리)
+fd3101	cha-om	차옴(태국 아카시아 순)
+fd3102	gotu kola	병풀
+fd3103	flat-leaf parsley	이탈리안 파슬리
+fd3104	curly parsley	곱슬 파슬리
+fd3105	dried oregano	말린 오레가노
+fd3106	dried mint	말린 민트
+fd3107	huacatay	와카타이(페루 검은 민트)
+fd3108	holy basil	홀리 바질
+fd3109	lemon basil	레몬 바질
+fd3110	rice paddy herb	라이스 패디 허브(베트남 소엽풀)
+fd3111	mitsuba	파드득나물
+fd3112	red shiso	적차조기
+fd3113	wild betel leaf	와일드 베텔 잎(차플루)
+fd3114	betel leaf	베텔 잎
+fd3115	coriander root	고수 뿌리
+fd3116	salam leaves	살람 잎(인도네시아 월계수잎)
+fd3117	epazote	에파소테
+fd3118	hoja santa	오하 산타
+fd3119	long green pepper	긴 풋고추
+fd3120	twisted green chilli	나선형 풋고추
+fd3121	Hangzhou pepper	항저우 고추
+fd3122	thin long chilli	가늘고 긴 중국 고추
+fd3123	shishito peppers	꽈리고추
+fd3124	erjingtiao chilli	얼징탸오 고추
+fd3125	jalapeño	할라페뇨
+fd3126	poblano	포블라노 고추
+fd3127	Scotch bonnet	스카치보넷 고추
+fd3128	ají amarillo	아히 아마리요(페루 노란 고추)
+fd3129	pepperoncini	페페론치니
+fd3130	young ginger	햇생강
+fd3131	myoga	양하
+fd3132	fingerroot	핑거루트(끄라차이)
+fd3133	fresh turmeric	생강황
+fd3134	suan cai	둥베이 쏸차이(배추 절임)
+fd3135	pickled mustard greens	갓 절임(쏸차이)
+fd3136	preserved root mustard	뿌리갓 장아찌
+fd3137	Tianjin preserved cabbage	톈진 배추 절임(둥차이)
+fd3138	Yibin yacai	야차이(이빈 갓 절임)
+fd3139	preserved olive vegetable	올리브 갓 절임(간란차이)
+fd3140	soy-pickled cucumber	오이장아찌
+fd3141	assorted soy pickles	모둠 장아찌
+fd3142	Sichuan pickled ginger	쓰촨식 생강 절임
+fd3143	pickled rakkyo	락교(염교 절임)
+fd3144	beni shoga	베니쇼가(붉은 생강채)
+fd3145	fukujinzuke	후쿠진즈케
+fd3146	nukazuke	누카즈케(쌀겨 절임)
+fd3147	asazuke	아사즈케(일본식 겉절임)
+fd3148	narazuke	나라즈케
+fd3149	cucumber kimchi	오이소박이
+fd3150	green onion kimchi	파김치
+fd3151	white kimchi	백김치
+fd3152	dongchimi	동치미
+fd3153	pickled perilla leaves	깻잎장아찌
+fd3154	giardiniera	자르디니에라(이탈리아 채소 피클)
+fd3155	bread and butter pickles	새콤달콤 오이피클 슬라이스
+fd3156	lightly salted cucumbers	살짝 절인 오이
+fd3157	pickled beetroot	비트 피클
+fd3158	pickled red cabbage	적양배추 피클
+fd3159	pickled turnips	순무 피클
+fd3160	pickled aubergine	가지 피클
+fd3161	makdous	막두스(속 채운 가지 오일절임)
+fd3162	brined vine leaves	포도잎 소금절임
+fd3163	curtido	쿠르티도(엘살바도르 양배추 절임)
+fd3164	acar	아차르(동남아식 새콤달콤 채소절임)
+fd3165	kelp knots	매듭 다시마
+fd3166	wakame stems	미역 줄기
+fd3167	mekabu	미역귀
+fd3168	mozuku	큰실말(모즈쿠)
+fd3169	aonori	아오노리(파래 가루)
+fd3170	dried green laver	감태
+fd3171	arame	대황(아라메)
+fd3172	tengusa	우뭇가사리
+fd3173	eucheuma	유케우마 해초
+fd3174	dulse	덜스(붉은 해조)
+fd3175	shio kombu	시오콘부(소금 다시마)
+fd3176	nori tsukudani	김조림(쓰쿠다니)
+fd3177	laverbread	레이버브레드(웨일스 김 퓌레)
+fd3178	risotto alla milanese	밀라노식 리소토
+fd3179	mushroom risotto	버섯 리소토
+fd3180	Mexican red rice	멕시코식 붉은 쌀밥
+fd3181	arroz con pollo	아로스 콘 포요(중남미 닭고기밥)
+fd3182	gallo pinto	가요 핀토(코스타리카 검은콩 볶음밥)
+fd3183	cacio e pepe	카초 에 페페
+fd3184	penne all'arrabbiata	펜네 아라비아타
+fd3185	amatriciana	아마트리치아나
+fd3186	fettuccine Alfredo	페투치네 알프레도
+fd3187	spaghetti and meatballs	미트볼 스파게티
+fd3188	pasta alla Norma	파스타 알라 노르마(가지 토마토 파스타)
+fd3189	Käsespätzle	케제슈페츨레(독일식 치즈 국수)
+fd3190	tinned spaghetti	스파게티 통조림
+fd3191	spaghetti alla puttanesca	푸타네스카 스파게티
+fd3192	spinach and ricotta ravioli	시금치 리코타 라비올리
+fd3193	coxinha	코시냐(브라질 닭고기 튀김)
+fd3194	pastel	파스텔(브라질 튀김 파이)
+fd3195	BLT sandwich	BLT 샌드위치
+fd3196	egg mayonnaise sandwich	에그마요 샌드위치
+fd3197	chicken sandwich	치킨 샌드위치
+fd3198	turkey sandwich	칠면조 샌드위치
+fd3199	peanut butter and jelly sandwich	땅콩버터 잼 샌드위치
+fd3200	Reuben sandwich	루벤 샌드위치
+fd3201	Philly cheesesteak	필리 치즈 스테이크 샌드위치
+fd3202	submarine sandwich	서브마린 샌드위치
+fd3203	panini	파니니
+fd3204	Cuban sandwich	쿠바 샌드위치
+fd3205	croque-monsieur	크로크무슈
+fd3206	bacon sandwich	베이컨 샌드위치
+fd3207	breakfast muffin sandwich	잉글리시 머핀 샌드위치
+fd3208	chicken wrap	치킨 랩
+fd3209	cheese on toast	치즈 토스트
+fd3210	beans on toast	베이크드 빈 토스트
+fd3211	bruschetta	브루스케타
+fd3212	pan con tomate	판 콘 토마테(스페인 토마토 빵)
+fd3213	smørrebrød	스뫼레브뢰드(덴마크 오픈 샌드위치)
+fd3214	bifana	비파나(포르투갈 돼지고기 샌드위치)
+fd3215	choripán	초리판(아르헨티나 소시지 샌드위치)
+fd3216	torta	토르타(멕시코 샌드위치)
+fd3217	fajitas	파히타
+fd3218	enchiladas	엔칠라다
+fd3219	Brazilian tapioca crepe	타피오카 크레페(브라질식)
+fd3220	Cornish pasty	코니시 패스티(콘월 고기 파이)
+fd3221	steak and kidney pie	스테이크 앤드 키드니 파이
+fd3222	chicken pot pie	치킨 포트 파이
+fd3223	sausage roll	소시지 롤
+fd3224	Yorkshire pudding	요크셔푸딩
+fd3225	buttermilk biscuits	버터밀크 비스킷
+fd3226	tuna melt	참치 치즈 멜트
+fd3227	pastrami on rye	파스트라미 호밀빵 샌드위치
+fd3228	French dip sandwich	프렌치 딥 샌드위치
+fd3229	sloppy joe	슬로피 조(다진 고기 버거)
+fd3230	po' boy	포보이 샌드위치
+fd3231	croque-madame	크로크마담
+fd3232	chip butty	감자튀김 샌드위치
+fd3233	Welsh rarebit	웰시 래빗(웨일스식 치즈 토스트)
+fd3234	taquitos	타키토(멕시코 튀긴 말이)
+fd3235	breakfast burrito	아침 부리토
+fd3236	cachapa	카차파(베네수엘라 옥수수 팬케이크)
+fd3237	vol-au-vent	볼오방
+fd3238	oatcakes	스코틀랜드 귀리 크래커
+fd3239	leek and potato soup	리크 감자 수프
+fd3240	creamy salmon soup	연어 크림수프
+fd3241	broccoli cheese soup	브로콜리 치즈 수프
+fd3242	carrot soup	당근 수프
+fd3243	caldo verde	칼두 베르드(포르투갈 케일 감자 수프)
+fd3244	salmorejo	살모레호(스페인 냉토마토 수프)
+fd3245	tortilla soup	토르티야 수프
+fd3246	pozole	포솔레(멕시코 옥수수 고깃국)
+fd3247	black bean soup	검은콩 수프
+fd3248	Scotch broth	스카치 브로스(양고기 보리 수프)
+fd3249	cream of asparagus soup	아스파라거스 크림수프
+fd3250	cauliflower soup	콜리플라워 수프
+fd3251	pasta e fagioli	파스타 에 파졸리(콩 파스타 수프)
+fd3252	tortellini in brodo	토르텔리니 인 브로도(맑은 토르텔리니 수프)
+fd3253	ajiaco	아히아코(콜롬비아 닭고기 감자 수프)
+fd3254	beef and ale stew	소고기 맥주 스튜
+fd3255	pot roast	포트 로스트(미국식 소고기찜)
+fd3256	gumbo	검보
+fd3257	blanquette de veau	블랑케트 드 보(송아지 크림 스튜)
+fd3258	pot-au-feu	포토푀
+fd3259	osso buco	오소부코
+fd3260	chicken cacciatore	치킨 카차토레
+fd3261	sauerbraten	자우어브라텐(독일식 식초 소고기찜)
+fd3262	beef rouladen	룰라덴(독일식 소고기 말이)
+fd3263	fårikål	포리콜(노르웨이 양고기 양배추 스튜)
+fd3264	cocido madrileño	코시도 마드릴레뇨(마드리드식 병아리콩 스튜)
+fd3265	fabada	파바다(스페인 흰콩 스튜)
+fd3266	birria	비리아(멕시코 매운 고기찜)
+fd3267	ají de gallina	아히 데 가이나(페루 크림 고추 닭 요리)
+fd3268	Lancashire hotpot	랭커셔 핫포트(양고기 감자 오븐찜)
+fd3269	sausage casserole	소시지 캐서롤
+fd3270	chicken and dumplings	치킨 앤드 덤플링
+fd3271	choucroute garnie	슈크루트(알자스식 양배추 고기 모둠)
+fd3272	Tafelspitz	타펠슈피츠(오스트리아 소고기 수육)
+fd3273	locro	로크로(아르헨티나 옥수수 스튜)
+fd3274	full English breakfast	영국식 아침 식사
+fd3275	shepherd's pie	셰퍼드 파이
+fd3276	cottage pie	코티지 파이
+fd3277	bangers and mash	뱅어스 앤드 매시(소시지와 으깬 감자)
+fd3278	toad in the hole	토드 인 더 홀(소시지 반죽 구이)
+fd3279	beef Wellington	비프 웰링턴
+fd3280	bacon and cabbage	베이컨 양배추 수육(아일랜드식)
+fd3281	steak frites	스테이크 프리트(스테이크와 감자튀김)
+fd3282	cotoletta alla milanese	밀라노식 송아지 커틀릿
+fd3283	chicken parmigiana	치킨 파르미자나
+fd3284	Frikadellen	프리카델레(독일식 고기 완자)
+fd3285	Zürcher Geschnetzeltes	취리히식 송아지 크림 스튜
+fd3286	Swedish meatballs	스웨덴식 미트볼
+fd3287	flæskesteg	플레스케스테그(덴마크 껍질 바삭 돼지구이)
+fd3288	buffalo wings	버펄로 윙
+fd3289	stuffing	스터핑(빵 속재료)
+fd3290	carnitas	카르니타스(멕시코 돼지고기 조림)
+fd3291	al pastor	알 파스토르(멕시코 파인애플 돼지구이)
+fd3292	carne asada	카르네 아사다(멕시코 소고기구이)
+fd3293	asado	아사도(아르헨티나 숯불구이)
+fd3294	lomo saltado	로모 살타도(페루 소고기볶음)
+fd3295	pollo a la brasa	포요 아 라 브라사(페루 숯불 통닭)
+fd3296	corned beef hash	콘드비프 해시
+fd3297	coronation chicken	코로네이션 치킨(커리 마요 닭고기)
+fd3298	saltimbocca	살팀보카
+fd3299	Jägerschnitzel	예거슈니첼(버섯 소스 슈니첼)
+fd3300	chicken-fried steak	미국식 소고기 튀김(치킨 프라이드 스테이크)
+fd3301	biscuits and gravy	비스킷 앤드 그레이비
+fd3302	chicken and waffles	치킨 와플
+fd3303	pigs in blankets	베이컨 말이 소시지
+fd3304	ropa vieja	로파 비에하(쿠바 찢은 소고기찜)
+fd3305	cordon bleu	코르동블뢰(치즈 햄 커틀릿)
+fd3306	rollmops	롤몹스(청어 피클 말이)
+fd3307	bacon and eggs	베이컨 에그
+fd3308	ham and cheese omelette	햄 치즈 오믈렛
+fd3309	chilaquiles	칠라킬레스(살사에 버무린 토르티야 칩)
+fd3310	Cobb salad	콥 샐러드
+fd3311	Waldorf salad	월도프 샐러드
+fd3312	chicken salad	치킨 샐러드
+fd3313	grated carrot salad	당근 라페
+fd3314	German cucumber salad	독일식 오이 샐러드
+fd3315	colcannon	콜캐넌(아일랜드 양배추 감자)
+fd3316	braised red cabbage	적양배추찜
+fd3317	creamed spinach	크림 시금치
+fd3318	crispy fried onions	바삭한 양파튀김
+fd3319	gratin dauphinois	도피누아 감자 그라탱
+fd3320	rösti	뢰스티(스위스 감자전)
+fd3321	Bratkartoffeln	독일식 감자볶음
+fd3322	patatas bravas	파타타스 브라바스
+fd3323	aubergine parmigiana	가지 파르미자나
+fd3324	caponata	카포나타
+fd3325	tostones	토스토네스(튀긴 플랜틴)
+fd3326	farofa	파로파(브라질 볶은 카사바 가루)
+fd3327	papa a la huancaína	파파 아 라 우앙카이나(페루 매콤 치즈 감자)
+fd3328	three-bean salad	세 가지 콩 샐러드
+fd3329	celeriac remoulade	셀러리악 레물라드
+fd3330	panzanella	판차넬라
+fd3331	bubble and squeak	버블 앤드 스퀴크(감자 양배추 부침)
+fd3332	creamed corn	크림 콘
+fd3333	green bean casserole	그린빈 캐서롤
+fd3334	sweet potato casserole	고구마 캐서롤
+fd3335	stuffed mushrooms	속 채운 버섯구이
+fd3336	chiles rellenos	칠레스 레예노스(속 채운 멕시코 고추)
+fd3337	elote	엘로테(멕시코식 옥수수구이)
+fd3338	mozzarella sticks	모차렐라 스틱
+fd3339	raclette	라클렛(녹인 치즈와 감자)
+fd3340	esquites	에스키테스(멕시코 컵 옥수수)
+fd3341	tequeños	테케뇨(베네수엘라 치즈 말이 튀김)
+fd3342	salchipapas	살치파파(소시지 감자튀김)
+fd3343	poutine	푸틴
+fd3344	chilli cheese fries	칠리 치즈 감자튀김
+fd3345	sweet potato fries	고구마튀김
+fd3346	potato tots	테이터 토츠(감자 볼 튀김)
+fd3347	popcorn chicken	팝콘 치킨
+fd3348	veggie burger	베지 버거
+fd3349	Hawaiian pizza	하와이안 피자
+fd3350	quattro formaggi pizza	콰트로 포르마지 피자
+fd3351	mushroom pizza	버섯 피자
+fd3352	deep-dish pizza	시카고 딥디시 피자
+fd3353	chilli dog	칠리 핫도그
+fd3354	salt and vinegar crisps	소금 식초맛 감자칩
+fd3355	cheese and onion crisps	치즈 양파맛 감자칩
+fd3356	sour cream and onion crisps	사워크림 어니언맛 감자칩
+fd3357	pretzel sticks	막대 프레첼
+fd3358	peanut puffs	땅콩맛 퍼프 과자
+fd3359	buttered popcorn	버터 팝콘
+fd3360	honey roasted peanuts	꿀땅콩
+fd3361	granola bar	그래놀라바
+fd3362	crispy rice treats	마시멜로 라이스 크리스피 바
+fd3363	Victoria sponge	빅토리아 스펀지케이크
+fd3364	lemon drizzle cake	레몬 드리즐 케이크
+fd3365	coffee and walnut cake	커피 호두 케이크
+fd3366	Swiss roll	롤케이크
+fd3367	jam doughnut	잼 도넛
+fd3368	mince pies	민스파이
+fd3369	hot cross buns	핫 크로스 번
+fd3370	flapjack	플랩잭(영국식 귀리바)
+fd3371	apple crumble	애플 크럼블
+fd3372	banoffee pie	바노피 파이
+fd3373	jaffa cakes	자파 케이크(오렌지 초콜릿 과자)
+fd3374	ginger biscuits	생강 쿠키
+fd3375	tarte tatin	타르트 타탱
+fd3376	galette des rois	갈레트 데 루아
+fd3377	yule log	뷔슈 드 노엘
+fd3378	opera cake	오페라 케이크
+fd3379	clafoutis	클라푸티
+fd3380	palmiers	팔미에
+fd3381	almond croissant	아몬드 크루아상
+fd3382	Mont Blanc	몽블랑
+fd3383	Sachertorte	자허토르테
+fd3384	Kaiserschmarrn	카이저슈마른(오스트리아 팬케이크)
+fd3385	Vanillekipferl	바닐라 킵펄(초승달 쿠키)
+fd3386	Baumkuchen	바움쿠헨
+fd3387	streusel cake	슈트로이젤 케이크
+fd3388	lebkuchen	레브쿠헨(독일 생강 과자)
+fd3389	cannoli	카놀리
+fd3390	amaretti	아마레티(이탈리아 아몬드 쿠키)
+fd3391	ladyfingers	레이디핑거
+fd3392	roscón de reyes	로스콘 데 레예스(스페인 주현절 빵)
+fd3393	Basque cheesecake	바스크 치즈케이크
+fd3394	cardamom buns	카다몬 번
+fd3395	semla	셈라(스웨덴 크림 빵)
+fd3396	chocolate chip cookies	초콜릿 칩 쿠키
+fd3397	oatmeal raisin cookies	오트밀 건포도 쿠키
+fd3398	s'mores	스모어
+fd3399	graham crackers	그레이엄 크래커
+fd3400	chocolate muffin	초콜릿 머핀
+fd3401	angel food cake	에인절 푸드 케이크
+fd3402	New York cheesecake	뉴욕 치즈케이크
+fd3403	key lime pie	키 라임 파이
+fd3404	blueberry pie	블루베리 파이
+fd3405	butter tarts	버터 타르트(캐나다식)
+fd3406	alfajores	알파호르
+fd3407	lamington	래밍턴
+fd3408	pavlova	파블로바
+fd3409	Anzac biscuits	안작 비스킷
+fd3410	Bakewell tart	베이크웰 타르트
+fd3411	treacle tart	트리클 타르트(당밀 타르트)
+fd3412	fig rolls	무화과 쿠키
+fd3413	pandoro	판도로
+fd3414	peanut butter cookies	땅콩버터 쿠키
+fd3415	snickerdoodles	스니커두들
+fd3416	pineapple upside-down cake	파인애플 업사이드다운 케이크
+fd3417	beignets	베녜
+fd3418	pain aux raisins	팽 오 레쟁
+fd3419	gugelhupf	구겔호프
+fd3420	sticky toffee pudding	스티키 토피 푸딩
+fd3421	trifle	트라이플
+fd3422	Eton mess	이튼 메스
+fd3423	crema catalana	크레마 카탈라나
+fd3424	passion fruit mousse	패션프루트 무스
+fd3425	ice cream sandwich	아이스크림 샌드
+fd3426	mint chocolate chip ice cream	민트초코 아이스크림
+fd3427	rum and raisin ice cream	럼 레이즌 아이스크림
+fd3428	pistachio ice cream	피스타치오 아이스크림
+fd3429	coffee ice cream	커피 아이스크림
+fd3430	île flottante	일 플로탕트
+fd3431	pears in red wine	레드 와인 배 조림
+fd3432	brigadeiro	브리가데이루(브라질 초콜릿 볼)
+fd3433	peanut butter cups	땅콩버터 초콜릿 컵
+fd3434	chocolate peppermint creams	박하 크림 초콜릿
+fd3435	candy cane	캔디 케인
+fd3436	jelly beans	젤리빈
+fd3437	salty liquorice	짭짤한 감초 사탕
+fd3438	chocolate-coated raisins	건포도 초콜릿
+fd3439	espresso macchiato	에스프레소 마키아토
+fd3440	cortado	코르타도
+fd3441	café au lait	카페오레
+fd3442	iced latte	아이스 카페라테
+fd3443	Irish coffee	아이리시 커피
+fd3444	moka pot coffee	모카포트 커피
+fd3445	chicory coffee	치커리 커피
+fd3446	pumpkin spice latte	펌킨 스파이스 라테
+fd3447	Viennese coffee	비엔나커피
+fd3448	ice cream float	아이스크림 플로트
+fd3449	Mexican horchata	오르차타(멕시코 계피 쌀 음료)
+fd3450	limeade	라임에이드
+fd3451	grapefruit soda	자몽 소다
+fd3452	pink lemonade	핑크 레모네이드
+fd3453	cherry cola	체리 콜라
+fd3454	cream soda	크림소다
+fd3455	ginger beer	진저비어
+fd3456	root beer	루트비어
+fd3457	iced peach tea	복숭아 아이스티
+fd3458	English breakfast tea	잉글리시 브렉퍼스트 홍차
+fd3459	spritz	스프리츠
+fd3460	mimosa cocktail	미모사(칵테일)
+fd3461	kir	키르(칵테일)
+fd3462	tinto de verano	틴토 데 베라노(레몬 소다 와인)
+fd3463	Bellini	벨리니
+fd3464	English bitter	잉글리시 비터 맥주
+fd3465	porter	포터 맥주
+fd3466	Kölsch	쾰슈 맥주
+fd3467	michelada	미첼라다(매콤한 맥주 칵테일)
+fd3468	Scotch whisky	스카치위스키
+fd3469	Irish whiskey	아이리시 위스키
+fd3470	dark rum	다크 럼
+fd3471	calvados	칼바도스
+fd3472	akvavit	아콰비트
+fd3473	fruit schnapps	과일 슈냅스
+fd3474	amaro	아마로(이탈리아 쓴 리큐어)
+fd3475	limoncello	리몬첼로
+fd3476	amaretto	아마레토
+fd3477	coffee liqueur	커피 리큐어
+fd3478	triple sec	트리플 섹
+fd3479	pastis	파스티스
+fd3480	dry martini	드라이 마티니
+fd3481	Negroni	네그로니
+fd3482	old fashioned	올드 패션드
+fd3483	Manhattan cocktail	맨해튼(칵테일)
+fd3484	whisky sour	위스키 사워
+fd3485	Moscow mule	모스코 뮬
+fd3486	cosmopolitan	코즈모폴리턴(칵테일)
+fd3487	Long Island iced tea	롱아일랜드 아이스티
+fd3488	Cuba libre	쿠바 리브레
+fd3489	espresso martini	에스프레소 마티니
+fd3490	caipirinha	카이피리냐
+fd3491	pisco sour	피스코 사워
+fd3492	hot toddy	핫 토디
+fd3493	White Russian	화이트 러시안

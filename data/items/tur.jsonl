@@ -1,0 +1,260 @@
+{"id": "tur:tatlı", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0005", "rel": "names"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0544", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "tur:tatlılık", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0969", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0497", "rel": "said_of"}]}
+{"id": "tur:tatlımsı", "items": [{"id": "it0004", "rel": "cause"}, {"id": "it0023", "rel": "names"}, {"id": "it0953", "rel": "said_of"}, {"id": "it1398", "rel": "said_of"}, {"id": "it0974", "rel": "said_of"}]}
+{"id": "tur:şekerli", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0365", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1395", "rel": "said_of"}, {"id": "it0412", "rel": "said_of"}]}
+{"id": "tur:şekersiz", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0614", "rel": "said_of"}]}
+{"id": "tur:bal gibi", "items": [{"id": "it0006", "rel": "names"}, {"id": "it1481", "rel": "names"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0544", "rel": "said_of"}, {"id": "it0497", "rel": "said_of"}]}
+{"id": "tur:şerbet gibi", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0007", "rel": "names"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:şerbetli", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1471", "rel": "names"}, {"id": "it0330", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}]}
+{"id": "tur:iç bayıltıcı", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0024", "rel": "names"}, {"id": "it0018", "rel": "names"}, {"id": "it1571", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "tur:içi bayılmak", "items": [{"id": "it0024", "rel": "names"}, {"id": "it0330", "rel": "said_of"}, {"id": "it1571", "rel": "said_of"}]}
+{"id": "tur:baymak", "items": [{"id": "it0018", "rel": "names"}, {"id": "it0281", "rel": "names"}, {"id": "it1522", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "tur:sade", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "tur:az şekerli", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0023", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:orta şekerli", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "tur:kıtlama", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0386", "rel": "names"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:yandan çarklı", "items": [{"id": "it0386", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:sek", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}, {"id": "it1211", "rel": "said_of"}]}
+{"id": "tur:tatlı ekşi", "items": [{"id": "it0052", "rel": "names"}, {"id": "it0495", "rel": "said_of"}, {"id": "it0496", "rel": "said_of"}, {"id": "it0630", "rel": "said_of"}]}
+{"id": "tur:ballanmak", "items": [{"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0006", "rel": "names"}, {"id": "it0544", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0497", "rel": "said_of"}]}
+{"id": "tur:ekşi", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0419", "rel": "said_of"}, {"id": "it1642", "rel": "said_of"}, {"id": "it0598", "rel": "said_of"}]}
+{"id": "tur:ekşilik", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it1556", "rel": "said_of"}, {"id": "it0421", "rel": "said_of"}]}
+{"id": "tur:ekşimsi", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0053", "rel": "names"}, {"id": "it1637", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1562", "rel": "said_of"}]}
+{"id": "tur:mayhoş", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0052", "rel": "names"}, {"id": "it0050", "rel": "names"}, {"id": "it0495", "rel": "said_of"}, {"id": "it0602", "rel": "said_of"}]}
+{"id": "tur:ekşimek", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0036", "rel": "names"}, {"id": "it1562", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}, {"id": "it1033", "rel": "said_of"}]}
+{"id": "tur:fıkramak", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0036", "rel": "names"}, {"id": "it0986", "rel": "said_of"}, {"id": "it1694", "rel": "said_of"}]}
+{"id": "tur:kekirav", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it1905", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "tur:ekşili", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0041", "rel": "names"}, {"id": "it0421", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "tur:barut gibi", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0047", "rel": "names"}, {"id": "it0078", "rel": "names"}, {"id": "it1642", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it0500", "rel": "said_of"}]}
+{"id": "tur:kamaşmak", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0046", "rel": "names"}, {"id": "it0598", "rel": "said_of"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0500", "rel": "said_of"}]}
+{"id": "tur:asidite", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it1416", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "tur:acı", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0054", "rel": "cause"}, {"id": "it0059", "rel": "cause"}, {"id": "itx052", "rel": "cause"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1305", "rel": "said_of"}, {"id": "it0997", "rel": "said_of"}, {"id": "it1013", "rel": "said_of"}]}
+{"id": "tur:acı#2", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1253", "rel": "said_of"}, {"id": "it1245", "rel": "said_of"}, {"id": "it1243", "rel": "said_of"}]}
+{"id": "tur:acılık", "items": [{"id": "new:oleuropein", "rel": "cause"}, {"id": "itx052", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0074", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1012", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "tur:acımsı", "items": [{"id": "itx052", "rel": "cause"}, {"id": "it0059", "rel": "cause"}, {"id": "it0079", "rel": "names"}, {"id": "it1012", "rel": "said_of"}, {"id": "it0968", "rel": "said_of"}, {"id": "it0439", "rel": "said_of"}]}
+{"id": "tur:apacı", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0078", "rel": "names"}, {"id": "it0168", "rel": "names"}, {"id": "it1244", "rel": "said_of"}, {"id": "it0910", "rel": "said_of"}, {"id": "it1309", "rel": "said_of"}]}
+{"id": "tur:zehir gibi", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0078", "rel": "names"}, {"id": "it0072", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "tur:zift gibi", "items": [{"id": "itx051", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0078", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1415", "rel": "said_of"}]}
+{"id": "tur:acı kahve", "items": [{"id": "it0055", "rel": "cause"}, {"id": "itx051", "rel": "cause"}, {"id": "it0065", "rel": "names"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "tur:mırra", "items": [{"id": "itx051", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0065", "rel": "names"}, {"id": "it0077", "rel": "names"}, {"id": "it1415", "rel": "said_of"}, {"id": "it1239", "rel": "said_of"}]}
+{"id": "tur:acımak", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "names"}, {"id": "it1309", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}, {"id": "it1310", "rel": "said_of"}]}
+{"id": "tur:buruk", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0622", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:burukluk", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0288", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:kekre", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0051", "rel": "names"}, {"id": "it0080", "rel": "names"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0624", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "tur:kekremsi", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0080", "rel": "names"}, {"id": "it0051", "rel": "names"}, {"id": "it0625", "rel": "said_of"}, {"id": "it0910", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "tur:burmak", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0622", "rel": "said_of"}, {"id": "it0562", "rel": "said_of"}, {"id": "it0287", "rel": "said_of"}]}
+{"id": "tur:tuzlu", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0085", "rel": "names"}, {"id": "it0092", "rel": "names"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1025", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "tur:tuzsuz", "items": [{"id": "it1525", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "tur:şap gibi", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0288", "rel": "names"}, {"id": "it0099", "rel": "names"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "tur:salamura", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0091", "rel": "names"}, {"id": "it1536", "rel": "said_of"}, {"id": "it0807", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "tur:umami", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0115", "rel": "names"}, {"id": "it1708", "rel": "said_of"}, {"id": "it1538", "rel": "said_of"}, {"id": "it0986", "rel": "said_of"}]}
+{"id": "tur:metalik", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0135", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it0137", "rel": "names"}, {"id": "it0138", "rel": "names"}, {"id": "it0985", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "tur:tatlı su", "items": [{"id": "it0349", "rel": "names"}, {"id": "it1886", "rel": "said_of"}, {"id": "it1913", "rel": "said_of"}]}
+{"id": "tur:acı su", "items": [{"id": "it0145", "rel": "cause"}, {"id": "itx055", "rel": "cause"}, {"id": "it0146", "rel": "names"}, {"id": "it0102", "rel": "names"}, {"id": "it1953", "rel": "said_of"}]}
+{"id": "tur:kireçli", "items": [{"id": "it0146", "rel": "names"}, {"id": "it1943", "rel": "names"}, {"id": "it0253", "rel": "said_of"}]}
+{"id": "tur:içimli", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1953", "rel": "said_of"}]}
+{"id": "tur:acılı", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1757", "rel": "said_of"}, {"id": "it1296", "rel": "said_of"}]}
+{"id": "tur:acısız", "items": [{"id": "it1757", "rel": "said_of"}, {"id": "it1249", "rel": "said_of"}]}
+{"id": "tur:biberli", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1249", "rel": "said_of"}, {"id": "it1243", "rel": "said_of"}]}
+{"id": "tur:isot", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1246", "rel": "names"}, {"id": "it1244", "rel": "names"}, {"id": "it0171", "rel": "names"}, {"id": "it1757", "rel": "said_of"}, {"id": "it0989", "rel": "said_of"}]}
+{"id": "tur:yakıcı", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1253", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "tur:yakıcılık", "items": [{"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it0831", "rel": "said_of"}]}
+{"id": "tur:yakmak", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1243", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "tur:genzini yakmak", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0177", "rel": "said_of"}, {"id": "it0183", "rel": "said_of"}, {"id": "it1642", "rel": "said_of"}]}
+{"id": "tur:keskin", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0047", "rel": "names"}, {"id": "it1642", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}]}
+{"id": "tur:sert#2", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0160", "rel": "names"}, {"id": "it1211", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1834", "rel": "said_of"}]}
+{"id": "tur:karıncalanmak", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it0192", "rel": "names"}, {"id": "it0191", "rel": "names"}, {"id": "it1262", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}, {"id": "it0197", "rel": "said_of"}]}
+{"id": "tur:uyuşmak", "items": [{"id": "it0196", "rel": "cause"}, {"id": "it0199", "rel": "cause"}, {"id": "it0200", "rel": "names"}, {"id": "it0197", "rel": "said_of"}, {"id": "it0237", "rel": "said_of"}]}
+{"id": "tur:mentollü", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0212", "rel": "said_of"}]}
+{"id": "tur:ferahlatıcı", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it0879", "rel": "said_of"}, {"id": "it1559", "rel": "said_of"}, {"id": "it0421", "rel": "said_of"}]}
+{"id": "tur:serinletici", "items": [{"id": "it0301", "rel": "said_of"}, {"id": "it0243", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1559", "rel": "said_of"}]}
+{"id": "tur:hararet kesmek", "items": [{"id": "it0253", "rel": "said_of"}, {"id": "it1559", "rel": "said_of"}, {"id": "it0546", "rel": "said_of"}]}
+{"id": "tur:hararet vermek", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it1905", "rel": "said_of"}, {"id": "it1726", "rel": "said_of"}]}
+{"id": "tur:içini ısıtmak", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it0158", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it1270", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1238", "rel": "said_of"}]}
+{"id": "tur:gazlı", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0220", "rel": "names"}, {"id": "it0222", "rel": "names"}, {"id": "it1954", "rel": "said_of"}, {"id": "it0416", "rel": "said_of"}]}
+{"id": "tur:asitli", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0031", "rel": "cause"}, {"id": "it0039", "rel": "names"}, {"id": "it0416", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "tur:gazı kaçmış", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "tur:soğuk", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0243", "rel": "names"}, {"id": "it0245", "rel": "said_of"}, {"id": "it1417", "rel": "said_of"}]}
+{"id": "tur:buz gibi", "items": [{"id": "it0232", "rel": "names"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1559", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "tur:buzlu", "items": [{"id": "it0237", "rel": "names"}, {"id": "it0240", "rel": "said_of"}, {"id": "it1211", "rel": "said_of"}, {"id": "it0243", "rel": "said_of"}]}
+{"id": "tur:serin", "items": [{"id": "it0234", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "tur:ılık", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0249", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "tur:sıcak", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "tur:sımsıcak", "items": [{"id": "it0254", "rel": "names"}, {"id": "it1386", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "tur:kaynar", "items": [{"id": "it0248", "rel": "names"}, {"id": "it0253", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "tur:dumanı üstünde", "items": [{"id": "it0250", "rel": "names"}, {"id": "it0254", "rel": "names"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "tur:ısıcak", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "tur:oda sıcaklığında", "items": [{"id": "it1525", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}, {"id": "it1033", "rel": "said_of"}]}
+{"id": "tur:tat", "items": []}
+{"id": "tur:lezzet", "items": []}
+{"id": "tur:çeşni", "items": [{"id": "it0871", "rel": "said_of"}, {"id": "it0420", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "tur:lezzetli", "items": []}
+{"id": "tur:leziz", "items": []}
+{"id": "tur:nefis", "items": []}
+{"id": "tur:parmaklarını yemek", "items": []}
+{"id": "tur:tadı damağında kalmak", "items": [{"id": "it0122", "rel": "names"}]}
+{"id": "tur:tatsız", "items": [{"id": "it0983", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "tur:tatsız tuzsuz", "items": [{"id": "it1029", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "tur:yavan", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1516", "rel": "said_of"}]}
+{"id": "tur:kabak", "items": [{"id": "it0301", "rel": "said_of"}, {"id": "it0570", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "tur:bulaşık suyu gibi", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "tur:ağır", "items": [{"id": "it0281", "rel": "names"}, {"id": "it0280", "rel": "names"}, {"id": "it1760", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it0330", "rel": "said_of"}]}
+{"id": "tur:hafif", "items": [{"id": "it1036", "rel": "said_of"}, {"id": "it1037", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}]}
+{"id": "tur:doyurucu", "items": [{"id": "it1033", "rel": "said_of"}, {"id": "it1333", "rel": "said_of"}, {"id": "it1334", "rel": "said_of"}]}
+{"id": "tur:midesine oturmak", "items": [{"id": "it1433", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}, {"id": "it0281", "rel": "said_of"}]}
+{"id": "tur:iştah açıcı", "items": [{"id": "it1652", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "tur:katık", "items": [{"id": "it1536", "rel": "said_of"}, {"id": "it1025", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "tur:baharatlı", "items": [{"id": "it1229", "rel": "names"}, {"id": "it1231", "rel": "names"}, {"id": "it1722", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}]}
+{"id": "tur:demli", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0066", "rel": "names"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:tavşankanı", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:açık", "items": [{"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:paşa çayı", "items": [{"id": "it0246", "rel": "names"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:yoğun", "items": [{"id": "it1424", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it0496", "rel": "said_of"}]}
+{"id": "tur:gövdeli", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0124", "rel": "names"}, {"id": "it0121", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1415", "rel": "said_of"}]}
+{"id": "tur:dengeli", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1349", "rel": "said_of"}]}
+{"id": "tur:kararında", "items": []}
+{"id": "tur:yumuşak içimli", "items": [{"id": "it0293", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1613", "rel": "said_of"}, {"id": "it1211", "rel": "said_of"}]}
+{"id": "tur:kalıcı", "items": [{"id": "it0122", "rel": "names"}, {"id": "it0127", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}]}
+{"id": "tur:bayat", "items": [{"id": "itx021", "rel": "cause"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1682", "rel": "said_of"}, {"id": "it1352", "rel": "said_of"}]}
+{"id": "tur:ham", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0822", "rel": "names"}, {"id": "it0821", "rel": "names"}, {"id": "it0622", "rel": "said_of"}, {"id": "it0624", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "tur:yıllanmış", "items": [{"id": "it1590", "rel": "names"}, {"id": "it0118", "rel": "names"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1645", "rel": "said_of"}]}
+{"id": "tur:çıtır", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}, {"id": "it0330", "rel": "said_of"}]}
+{"id": "tur:çıtır çıtır", "items": [{"id": "it0328", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it1386", "rel": "said_of"}]}
+{"id": "tur:gevrek", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it0327", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "tur:gevremek", "items": [{"id": "it1364", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}, {"id": "it0330", "rel": "said_of"}]}
+{"id": "tur:kıtır", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1328", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "tur:kıtır kıtır", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}]}
+{"id": "tur:kütür kütür", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it0327", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0598", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "tur:katır kutur", "items": [{"id": "it0969", "rel": "said_of"}, {"id": "it0622", "rel": "said_of"}, {"id": "it0322", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}]}
+{"id": "tur:çıtırdamak", "items": [{"id": "it0330", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}]}
+{"id": "tur:yumuşak", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}, {"id": "it0544", "rel": "said_of"}]}
+{"id": "tur:yumuşacık", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}]}
+{"id": "tur:lokum gibi", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0384", "rel": "names"}, {"id": "it1713", "rel": "said_of"}, {"id": "it1757", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "tur:pamuk gibi", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "tur:pofuduk", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}]}
+{"id": "tur:puf puf", "items": [{"id": "it0376", "rel": "names"}, {"id": "it0374", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "tur:sünger gibi", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}]}
+{"id": "tur:kabarık", "items": [{"id": "it0376", "rel": "names"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}]}
+{"id": "tur:helva gibi", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0371", "rel": "said_of"}, {"id": "it1333", "rel": "said_of"}, {"id": "it1006", "rel": "said_of"}]}
+{"id": "tur:ağızda dağılmak", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1713", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}]}
+{"id": "tur:ağızda erimek", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0381", "rel": "names"}, {"id": "it0385", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "tur:erimek", "items": [{"id": "it0261", "rel": "said_of"}, {"id": "it0393", "rel": "said_of"}, {"id": "it0381", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "tur:ufalanmak", "items": [{"id": "it1536", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "tur:kat kat", "items": [{"id": "it0330", "rel": "said_of"}, {"id": "it0333", "rel": "said_of"}, {"id": "it1379", "rel": "said_of"}]}
+{"id": "tur:tel tel", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "tur:lifli", "items": [{"id": "new:glucomannan", "rel": "cause"}, {"id": "it0359", "rel": "said_of"}, {"id": "it1007", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "tur:kılçıklı", "items": [{"id": "new:lignin", "rel": "cause"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1006", "rel": "said_of"}]}
+{"id": "tur:sinirli", "items": [{"id": "it1753", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}]}
+{"id": "tur:lastik gibi", "items": [{"id": "it0340", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1704", "rel": "said_of"}]}
+{"id": "tur:kayış gibi", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "tur:sert", "items": [{"id": "it1539", "rel": "said_of"}, {"id": "it0322", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}]}
+{"id": "tur:katı", "items": [{"id": "it1738", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1709", "rel": "said_of"}]}
+{"id": "tur:taş gibi", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "tur:diri", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1578", "rel": "said_of"}, {"id": "it0955", "rel": "said_of"}]}
+{"id": "tur:körpe", "items": [{"id": "it0824", "rel": "said_of"}, {"id": "it1006", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "tur:kart", "items": [{"id": "new:lignin", "rel": "cause"}, {"id": "it0999", "rel": "said_of"}, {"id": "it0994", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "tur:pörsük", "items": [{"id": "it0969", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}, {"id": "it0609", "rel": "said_of"}]}
+{"id": "tur:içi geçmek", "items": [{"id": "it1684", "rel": "cause"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0570", "rel": "said_of"}]}
+{"id": "tur:rafadan", "items": [{"id": "it1738", "rel": "names"}, {"id": "it1740", "rel": "said_of"}]}
+{"id": "tur:kayısı kıvamı", "items": [{"id": "it1738", "rel": "names"}, {"id": "it1740", "rel": "names"}, {"id": "it1737", "rel": "said_of"}]}
+{"id": "tur:hamur", "items": [{"id": "it1370", "rel": "names"}, {"id": "it0318", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1428", "rel": "said_of"}]}
+{"id": "tur:hamur gibi", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1578", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}]}
+{"id": "tur:hamurlaşmak", "items": [{"id": "it0330", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "tur:çamur gibi", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "tur:pişkin", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}]}
+{"id": "tur:nar gibi", "items": [{"id": "itx019", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1429", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}]}
+{"id": "tur:nem almak", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it1351", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "tur:tane tane", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}]}
+{"id": "tur:lapa", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it1394", "rel": "names"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1393", "rel": "said_of"}]}
+{"id": "tur:helmeli", "items": [{"id": "itx061", "rel": "cause"}, {"id": "itx064", "rel": "cause"}, {"id": "it0371", "rel": "said_of"}, {"id": "it1333", "rel": "said_of"}, {"id": "it1033", "rel": "said_of"}]}
+{"id": "tur:özleşmek", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it1747", "rel": "said_of"}, {"id": "it1033", "rel": "said_of"}, {"id": "it1334", "rel": "said_of"}]}
+{"id": "tur:kıvam", "items": [{"id": "it1556", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "tur:kulak memesi kıvamı", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1370", "rel": "names"}, {"id": "it1638", "rel": "said_of"}]}
+{"id": "tur:sulu", "items": [{"id": "it0304", "rel": "said_of"}, {"id": "it0303", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}]}
+{"id": "tur:koyu", "items": [{"id": "it0353", "rel": "said_of"}, {"id": "it1470", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "tur:akışkan", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}]}
+{"id": "tur:cıvık", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "tur:vıcık vıcık", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1694", "rel": "said_of"}, {"id": "it0561", "rel": "said_of"}]}
+{"id": "tur:ağdalı", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0396", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}, {"id": "it1470", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}]}
+{"id": "tur:yapışkan", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0346", "rel": "said_of"}, {"id": "it0655", "rel": "said_of"}, {"id": "it0347", "rel": "said_of"}]}
+{"id": "tur:yapış yapış", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0347", "rel": "said_of"}, {"id": "it0385", "rel": "said_of"}, {"id": "it1471", "rel": "said_of"}]}
+{"id": "tur:sakız gibi", "items": [{"id": "it1551", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}, {"id": "it0394", "rel": "said_of"}]}
+{"id": "tur:sünmek", "items": [{"id": "new:glucomannan", "rel": "cause"}, {"id": "it0394", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "tur:esnek", "items": [{"id": "itx060", "rel": "cause"}, {"id": "new:glucomannan", "rel": "cause"}, {"id": "it1565", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "tur:kaygan", "items": [{"id": "new:mucilage", "rel": "cause"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0309", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "tur:sümüksü", "items": [{"id": "new:mucilage", "rel": "cause"}, {"id": "it0306", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "tur:salyalanmak", "items": [{"id": "new:mucilage", "rel": "cause"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0999", "rel": "said_of"}]}
+{"id": "tur:kremamsı", "items": [{"id": "it0273", "rel": "names"}, {"id": "it0276", "rel": "names"}, {"id": "it1058", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}]}
+{"id": "tur:kaymak gibi", "items": [{"id": "it0273", "rel": "names"}, {"id": "it1531", "rel": "names"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1577", "rel": "said_of"}]}
+{"id": "tur:pelte gibi", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0354", "rel": "names"}, {"id": "it1747", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}]}
+{"id": "tur:pürüzsüz", "items": [{"id": "it0377", "rel": "names"}, {"id": "it1575", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "tur:kadifemsi", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0293", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}]}
+{"id": "tur:yağlı", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it0278", "rel": "names"}, {"id": "it1711", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "tur:pütürlü", "items": [{"id": "it1577", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it0410", "rel": "said_of"}]}
+{"id": "tur:kumlu", "items": [{"id": "it0003", "rel": "cause"}, {"id": "it1565", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it0365", "rel": "said_of"}]}
+{"id": "tur:kepekli", "items": [{"id": "it0370", "rel": "names"}, {"id": "it1366", "rel": "said_of"}]}
+{"id": "tur:şekerlenmek", "items": [{"id": "it0001", "rel": "cause"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}]}
+{"id": "tur:posalı", "items": [{"id": "it0362", "rel": "said_of"}, {"id": "it0412", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}]}
+{"id": "tur:köpüklü", "items": [{"id": "it0229", "rel": "names"}, {"id": "it0223", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "tur:tıkız", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}]}
+{"id": "tur:kuru", "items": [{"id": "it0300", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it0641", "rel": "said_of"}]}
+{"id": "tur:nemli", "items": [{"id": "it1376", "rel": "said_of"}, {"id": "it1445", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}]}
+{"id": "tur:boğazına durmak", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it1439", "rel": "said_of"}]}
+{"id": "tur:dışı çıtır içi yumuşak", "items": [{"id": "it1430", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}]}
+{"id": "tur:tebeşirimsi", "items": [{"id": "it0316", "rel": "said_of"}, {"id": "it1942", "rel": "names"}, {"id": "it1543", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "tur:koku", "items": []}
+{"id": "tur:kokmak", "items": [{"id": "it1758", "rel": "said_of"}, {"id": "it0871", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "tur:hoş kokulu", "items": [{"id": "it0850", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0711", "rel": "said_of"}]}
+{"id": "tur:mis gibi", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1969", "rel": "said_of"}, {"id": "it1526", "rel": "said_of"}]}
+{"id": "tur:rayiha", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it0711", "rel": "said_of"}, {"id": "it0742", "rel": "said_of"}]}
+{"id": "tur:ıtırlı", "items": [{"id": "it0775", "rel": "cause"}, {"id": "it0777", "rel": "cause"}, {"id": "it0751", "rel": "names"}, {"id": "it0718", "rel": "names"}, {"id": "it0761", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "tur:burcu burcu", "items": [{"id": "it0776", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it0711", "rel": "said_of"}, {"id": "it0852", "rel": "said_of"}, {"id": "it0742", "rel": "said_of"}]}
+{"id": "tur:buram buram", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "tur:aroma", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "tur:sinmek", "items": [{"id": "it1435", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1900", "rel": "said_of"}]}
+{"id": "tur:pis koku", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx017", "rel": "cause"}, {"id": "it1696", "rel": "names"}, {"id": "it1759", "rel": "said_of"}]}
+{"id": "tur:leş gibi", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1912", "rel": "names"}, {"id": "it0941", "rel": "said_of"}]}
+{"id": "tur:burnunun direğini kırmak", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1696", "rel": "said_of"}, {"id": "it1549", "rel": "said_of"}]}
+{"id": "tur:kokuşmak", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1758", "rel": "said_of"}]}
+{"id": "tur:kokmuş", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1910", "rel": "cause"}, {"id": "it1759", "rel": "names"}, {"id": "it1912", "rel": "names"}, {"id": "it1690", "rel": "said_of"}]}
+{"id": "tur:cılk", "items": [{"id": "it1689", "rel": "cause"}, {"id": "it1690", "rel": "names"}, {"id": "it1737", "rel": "said_of"}]}
+{"id": "tur:sası", "items": [{"id": "it1087", "rel": "names"}, {"id": "it1092", "rel": "names"}, {"id": "it1652", "rel": "said_of"}, {"id": "it0772", "rel": "said_of"}]}
+{"id": "tur:ağırsamak", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1695", "rel": "names"}, {"id": "it1758", "rel": "said_of"}, {"id": "it1562", "rel": "said_of"}]}
+{"id": "tur:ağır koku", "items": [{"id": "it1712", "rel": "names"}, {"id": "it1743", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "tur:baygın", "items": [{"id": "it0782", "rel": "cause"}, {"id": "it0780", "rel": "cause"}, {"id": "it0687", "rel": "said_of"}, {"id": "it0689", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "tur:küf kokmak", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1060", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1088", "rel": "names"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1096", "rel": "said_of"}]}
+{"id": "tur:rutubet kokusu", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1092", "rel": "names"}, {"id": "it1089", "rel": "names"}, {"id": "it1099", "rel": "names"}, {"id": "it1402", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "tur:ransit", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it1699", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}]}
+{"id": "tur:kızışma", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}, {"id": "it1025", "rel": "said_of"}]}
+{"id": "tur:sirkemsi", "items": [{"id": "it1649", "rel": "cause"}, {"id": "it1684", "rel": "cause"}, {"id": "it1642", "rel": "names"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "tur:ekşi mayalı", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1637", "rel": "names"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "tur:kesik", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it1562", "rel": "names"}, {"id": "it1516", "rel": "said_of"}, {"id": "it1522", "rel": "said_of"}]}
+{"id": "tur:is kokmak", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1802", "rel": "names"}, {"id": "it1797", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0989", "rel": "said_of"}]}
+{"id": "tur:isli", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1798", "rel": "names"}, {"id": "it1824", "rel": "said_of"}, {"id": "it0989", "rel": "said_of"}]}
+{"id": "tur:tütsülü", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1820", "rel": "names"}, {"id": "it1822", "rel": "names"}, {"id": "it1824", "rel": "names"}]}
+{"id": "tur:füme", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1819", "rel": "names"}, {"id": "it1823", "rel": "said_of"}, {"id": "it1820", "rel": "said_of"}]}
+{"id": "tur:tütsü", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1843", "rel": "names"}, {"id": "it1844", "rel": "names"}, {"id": "it1822", "rel": "said_of"}, {"id": "it1128", "rel": "said_of"}]}
+{"id": "tur:buhur", "items": [{"id": "it1843", "rel": "names"}, {"id": "it1128", "rel": "names"}, {"id": "it1149", "rel": "names"}, {"id": "it1846", "rel": "said_of"}]}
+{"id": "tur:yanık kokmak", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1389", "rel": "said_of"}, {"id": "it1866", "rel": "said_of"}, {"id": "it1518", "rel": "said_of"}]}
+{"id": "tur:kümsümek", "items": [{"id": "it1807", "rel": "names"}, {"id": "it1695", "rel": "names"}, {"id": "it1753", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "tur:koğursu", "items": [{"id": "it1860", "rel": "names"}, {"id": "it1775", "rel": "names"}, {"id": "it1777", "rel": "said_of"}]}
+{"id": "tur:misk", "items": [{"id": "itx010", "rel": "cause"}, {"id": "it1778", "rel": "names"}, {"id": "it0759", "rel": "said_of"}, {"id": "it0761", "rel": "said_of"}]}
+{"id": "tur:amber", "items": [{"id": "itx012", "rel": "cause"}, {"id": "it1781", "rel": "names"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "tur:gül suyu", "items": [{"id": "it0776", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0777", "rel": "cause"}, {"id": "it0713", "rel": "names"}, {"id": "it0712", "rel": "names"}, {"id": "it0717", "rel": "said_of"}]}
+{"id": "tur:kolonya", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0427", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0428", "rel": "names"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0729", "rel": "said_of"}]}
+{"id": "tur:bergamotlu", "items": [{"id": "itx035", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it0450", "rel": "cause"}, {"id": "it0448", "rel": "names"}, {"id": "it1680", "rel": "names"}]}
+{"id": "tur:anasonlu", "items": [{"id": "itx036", "rel": "cause"}, {"id": "it1208", "rel": "names"}, {"id": "it1211", "rel": "names"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "tur:sakızlı", "items": [{"id": "it1172", "rel": "cause"}, {"id": "new:myrcene", "rel": "cause"}, {"id": "it1126", "rel": "names"}, {"id": "it1565", "rel": "said_of"}, {"id": "it1577", "rel": "said_of"}]}
+{"id": "tur:çemen kokusu", "items": [{"id": "it1514", "rel": "cause"}, {"id": "it1283", "rel": "names"}, {"id": "it0940", "rel": "said_of"}, {"id": "it1726", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}]}
+{"id": "tur:meyvemsi", "items": [{"id": "it0835", "rel": "cause"}, {"id": "it0836", "rel": "cause"}, {"id": "it1349", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "tur:çiçeksi", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it1416", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1483", "rel": "said_of"}]}
+{"id": "tur:toprak kokusu", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1063", "rel": "names"}, {"id": "it1062", "rel": "names"}, {"id": "it1081", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "tur:odunsu", "items": [{"id": "itx039", "rel": "cause"}, {"id": "it1172", "rel": "cause"}, {"id": "it1135", "rel": "names"}, {"id": "it1137", "rel": "names"}, {"id": "it1119", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "tur:otsu", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "itx031", "rel": "cause"}, {"id": "it0787", "rel": "names"}, {"id": "it0831", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}]}
+{"id": "tur:çiğ kokusu", "items": [{"id": "it0318", "rel": "names"}, {"id": "it1758", "rel": "names"}, {"id": "it0986", "rel": "said_of"}, {"id": "it1402", "rel": "said_of"}, {"id": "it1737", "rel": "said_of"}]}
+{"id": "tur:yumurta kokusu", "items": [{"id": "it1689", "rel": "cause"}, {"id": "it1737", "rel": "names"}, {"id": "it1738", "rel": "names"}, {"id": "it1376", "rel": "said_of"}, {"id": "it1569", "rel": "said_of"}]}
+{"id": "tur:koyun kokusu", "items": [{"id": "itx007", "rel": "cause"}, {"id": "itx006", "rel": "cause"}, {"id": "it1712", "rel": "names"}, {"id": "it1711", "rel": "names"}, {"id": "it1544", "rel": "said_of"}]}
+{"id": "tur:iyot kokusu", "items": [{"id": "it1880", "rel": "cause"}, {"id": "it1692", "rel": "cause"}, {"id": "it1878", "rel": "names"}, {"id": "it1874", "rel": "names"}, {"id": "it1933", "rel": "said_of"}, {"id": "it1929", "rel": "said_of"}]}
+{"id": "tur:mantar kokusu", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1090", "rel": "names"}, {"id": "it1161", "rel": "names"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "tur:közlenmiş", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1806", "rel": "names"}, {"id": "it0989", "rel": "said_of"}, {"id": "it0992", "rel": "said_of"}]}
+{"id": "tur:kavrulmuş", "items": [{"id": "it1354", "rel": "cause"}, {"id": "itx018", "rel": "cause"}, {"id": "it1311", "rel": "said_of"}, {"id": "it1412", "rel": "said_of"}, {"id": "it1402", "rel": "said_of"}]}

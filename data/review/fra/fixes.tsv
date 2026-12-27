@@ -1,0 +1,69 @@
+card	fra:sentir des pieds	ex	Enlève tes baskets dehors, tu sens des pieds !	'sentir des pieds' is said of a person; a cheese 'sent les pieds', so the old example contradicted the definition
+card	fra:noiseté	ex	Un beaufort d'été, fruité, à la finale noisetée.	tasting finish is 'la finale' (feminine); 'au final' means 'in the end'
+card	fra:mince	ex	Un bordeaux mince, sans chair ni fruit, vite oublié.	thin coffee is not called 'mince' in French (clair, léger); the word is used of wine
+card	fra:tourné	ex	Ne mets pas ce lait dans ton café, il est tourné.	old example showed the verb 'a tourné', not the adjective of the card
+card	fra:jeune	def	Qui n'a pas encore vieilli ou qui n'est pas assez affiné, au goût simple et frais.	broken syntax: 'n'a pas encore vieilli ou assez affiné'
+card	fra:prendre à la gorge	ex	Quand j'ai ouvert la porte, l'odeur de brûlé m'a pris à la gorge.	dangling gerund: the smell did not open the door
+card	fra:vaporeux	ex	Incorporez délicatement les blancs montés en neige, vous aurez une pâte vaporeuse.	separating the eggs alone does not make a light batter; the whisking was missing
+card	fra:couic-couic	def	Petit bruit aigu que fait sous la dent le fromage en grains très frais.	the word names the squeak, not the cheese
+card	fra:effiloché	note	Comme nom, un effiloché, ou plus souvent une effilochée, est un plat de viande défaite en filaments.	menus mostly use the feminine noun 'une effilochée de porc'
+food	it0365	name	Sucre à gros grains	'grossier' means crude or rude here; nobody says 'sucre grossier'
+food	it0389	name	Perles de fruits (popping boba)	'éclatantes' means brilliant, not bursting; shops sell them as 'perles de fruits'
+food	it0391	name	Ravioli au bouillon (xiaolongbao)	'à la soupe' is a literal translation
+food	it0406	name	Petite mandarine sucrée (shatangju)	'au sucre' means served with sugar
+food	it0429	name	Soda citron-citron vert	'limonade gazeuse' is a pleonasm and loses the lime
+food	it0431	name	Crème au citron (lemon curd)	'crème de citron' reads as a liqueur, like crème de cassis
+food	it0500	name	Raisin blanc	green table grapes are 'raisin blanc'; 'raisin vert' means unripe grapes
+food	it0828	name	Graines germées	'jeunes pousses' are baby salad leaves, not sprouts
+food	it1196	name	Cannelle de Chine (casse)	'casse' alone is not understood today and also names the laxative Cassia fistula
+food	it1222	name	Épices pour tarte à la citrouille	same dish is 'tarte à la citrouille' elsewhere in the file (pumpkin pie)
+food	it1224	name	Épices pour thé chai	'chai' alone is a wine cellar in French
+food	it1434	name	Donut	'beignet donut' is not a French name
+food	fd0209	name	Poulet au beurre (butter chicken)	'au beurre indien' says the butter is Indian
+food	fd0561	name	Boisson pour sportifs	'boisson pour le sport' is a literal translation
+food	fd0685	name	Sucre cristallisé	'sucre en poudre' is caster sugar in French
+food	fd1271	name	Chaussons à la ciboule de Chine	same plant is 'ciboule de Chine' for the ingredient
+food	fd1436	name	Œufs brouillés à la ciboule de Chine	same plant is 'ciboule de Chine' for the ingredient
+food	fd2080	name	Pâte de fleurs de ciboule de Chine	same plant is 'ciboule de Chine' for the ingredient
+food	fd2893	name	Fleurs de ciboule de Chine	same plant is 'ciboule de Chine' for the ingredient
+food	fd1499	name	Mochi fourré à la crème	'mochi glacé' is the ice cream mochi, another food
+food	fd1530	name	Orange Beni Madonna d’Ehime	'orange gelée' reads as frozen orange; the fruit is the Beni Madonna variety
+food	fd2046	name	Sauce soja épaissie taïwanaise	it is a thickened soy sauce, not a soybean paste
+food	fd2058	name	Levure de riz rouge	established French name of the product
+food	fd2771	name	Pinne (jambonneau de mer)	'pétoncle éventail' is a true scallop, another animal; pen shell is a pinna
+food	fd2892	name	Pousses d’ail jaunes	'blanchies' reads as parboiled; these are grown in the dark, as for 'ciboule de Chine jaune'
+food	fd2902	name	Pak-choï de Shanghai	spelling aligned with 'Pak-choï' in the same file
+food	fd2903	name	Jeunes pousses de pak-choï	spelling aligned with 'Pak-choï' in the same file
+food	fd3012	name	Feuilles de laitue asperge	celtuce is 'laitue asperge' in the same file
+food	fd3013	name	Tiges de laitue asperge séchées	celtuce is 'laitue asperge' in the same file
+food	fd3068	name	Chips de shiitaké	spelling aligned with 'shiitaké' in the same file
+food	fd3385	name	Croissants à la vanille (Vanillekipferl)	'croissants de lune' are moon crescents; the biscuit is 'croissant à la vanille'
+food	fd3452	name	Citronnade rose	'limonade' is a fizzy drink in France; lemonade is 'citronnade' in the same file
+food	fd0551	name	Bonbons gélifiés aux fruits	introductions
+food	it0337	name	Bonbon gélifié QQ	introductions
+food	it1461	name	Toffee	introductions
+food	itx047	name	Glycine (acide aminé)	introductions
+food	it0734	name	Glycine (fleur)	introductions
+food	it1532	name	Acide lactique	introductions
+food	it1450	name	Meringue cuite	introductions
+food	fd4095	name	Kuurdak (viande sautée d’Asie centrale)	introductions
+food	fd1062	name	Beignets de morue portugais	introductions
+food	fd3753	name	Rougail	introductions
+food	fd0799	name	Feuilles de patate douce sautées	introductions
+food	it0088	name	Sel de la sauce soja	introductions
+food	fd0727	name	Cœur-de-bœuf (anone)	introductions
+food	fd1622	name	Jaque vert	introductions
+food	fd1623	name	Graines de jaque	introductions
+food	it0978	name	Igname	introductions
+food	it0312	name	Blanchiment gras du chocolat	introductions
+food	fd0792	name	Laitue chinoise à feuilles longues	introductions
+food	fd2737	name	Œufs de colin salés (tarako)	introductions
+food	fd1038	name	Intestins de porc	introductions
+food	fd0917	name	Poisson plat (flet)	introductions
+food	fd0923	name	Kipper (hareng fumé)	introductions
+food	fd0718	name	Levure nutritionnelle	introductions
+food	fd0087	name	Rouleaux de printemps frits	introductions
+food	it1454	name	Samsa ouïghour	introductions
+food	it0391	name	Xiaolongbao (bouchée au bouillon)	introductions
+food	fd2360	name	Fromage fondu à tartiner	introductions
+food	fd4767	name	Néré (graines fermentées)	introductions

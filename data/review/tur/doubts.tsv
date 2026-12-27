@@ -1,0 +1,34 @@
+food	it0996	Kış kavunu (also fd0482, fd1017, fd1316, fd1675, fd1747)	“Kış kavunu” sizde kışa saklanan kavun mu demek, yoksa Çin mutfağındaki sebze için de kullanılır mı?	It means a keeping melon; the vegetable (Benincasa) may be better as mum kabağı
+food	fd0727	Çerimoya	“Custard apple” için çerimoya dışında kullandığınız bir ad var mı?	Anona; çerimoya belongs to fd1634
+food	it0368	Unlu patates	“Unlu patates” deyince dağılan, nişastalı patatesi mi, una bulanmış patatesi mi anlarsınız?	Floured potato; Nişastalı patates would be clearer
+card	tur:göynümek	register everyday	“Göynümek” sözünü günlük konuşmada duyar mısınız, yoksa yöresel mi?	Regional, not everyday
+card	tur:umami	note: genel sözlükte henüz yer almaz	“Umami” TDK'nin güncel sözlüğünde bugün yer alıyor mu?	Unsure; drop that half of the note if it is there
+card	tur:asidite	note: genel sözlükte henüz yer almaz	“Asidite” TDK'nin güncel sözlüğünde var mı?	Possibly there with the sense asitlik; then the note is false
+card	tur:laktonumsu	laktonumsu	Tadımcılar “laktonumsu” mu, “laktonik” mi der?	Laktonik
+card	tur:ağırsamak	ağırsamak (et kokmaya yüz tutmak)	Hafif kokmaya başlayan et için “ağırsamış” der misiniz?	Some regions do; “ağırlaşmış” is more widely understood
+card	tur:sunamak	sunamak (kötü koku yaymak)	Trabzon'da kötü koku yaymak için “sunamak” denir mi?	Unsure, not confirmed
+card	tur:yiymek	yiymek (çürüyüp kokmak)	Çürüyüp kokan meyve için “yiymiş” mi, “yıymış” mı denir?	Old Turkish has yıy- “to smell”; the spelling may vary by region
+card	tur:yiğırmek	yiğırmek (leş gibi kokmak)	Mersin'de “yiğırmek” diye mi söylenir, yoksa “yığırmak” ya da “yiğirmek” diye mi?	The mix of i and ı breaks vowel harmony; probably a transcription problem
+card	tur:kekirav	kekirav	Tadı bozuk, tuzlu ekşimsi yiyecek için “kekirav” dendiğini duydunuz mu?	Dialect word related to kekre; not confirmed
+card	tur:cullumcup	cullumcup	Çok sulu ayrana “cullumcup” denir mi, nerede?	Dialect word; region missing on the card
+card	tur:curruk	curruk (su gibi, sırılsıklam)	“Curruk” sulu yemek için mi, ıslanmış şey için mi söylenir?	Soaked through
+card	tur:curu	curu	Sulu, tatsız çorbaya Çorum'da “curu” denir mi?	Yes, from cıvık, sulu
+card	tur:elpik	elpik	Çorum'da taze, körpe marula “elpik” denir mi?	Unsure
+card	tur:kümsümek	kümsümek	Dibi tutan yemek için “kümsümüş” der misiniz?	Regional, not confirmed
+card	tur:ımzımak	ımzımak	Tadı kaçan yemek için “ımzımış” denir mi?	Regional, not confirmed; region missing on the card
+card	tur:koğursu	koğursu	Yanan yün kokusuna “koğursu” mu, “kovursu” mu dersiniz?	Both may exist by region
+card	tur:çiriş gibi	hem yapışkan hem acı	“Çiriş gibi” deyince aklınıza yalnız yapışkanlık mı gelir, acılık da mı?	Mostly stickiness; the bitter sense is fading
+card	tur:meşin gibi	az pişmiş, sündükçe kopmayan et	“Meşin gibi” et az pişmiş et mi, sert et mi demektir?	Tough meat, whether or not underdone
+card	tur:salyalanmak	salyalanmak (bamya)	Bamya için “salyalanmak” mı, “salya salmak” ya da “sümüklenmek” mi dersiniz?	Salyalanmak is understood
+food	it0490	Bataklık ahududusu (also fd1606)	“Cloudberry” için bildiğiniz bir Türkçe ad var mı?	No settled name; bulut böğürtleni is another possibility
+food	it0408	Klementin	Pazarda “klementin” mi, “klemantin” mi yazar?	Klemantin
+food	it1569	Muhallebi kreması	“Custard” için “muhallebi kreması” der misiniz, yoksa “pastacı kreması” mı?	Pastacı kreması, or İngiliz kreması when it is poured
+food	fd2388	Kaymaklı yoğurt	Kabında mayalanan yoğurda (set yoghurt) “kaymaklı yoğurt” demek doğru mu?	Only if it has a skin; otherwise kabında mayalanmış yoğurt
+food	fd3030	Kenger	“Kenger” sizin için sapı yenen yabani enginar mı, yoksa dikenli dağ otu mu?	Usually the wild thistle Gundelia; cardoon is closer to yabani enginar
+food	fd2959	Et domatesi	İri, etli domatese “et domatesi” mi, “biftek domates” mi dersiniz?	Etli iri domates or beef domates
+food	fd2816	Mazguf	Irak usulü ızgara sazana “mazguf” mu, “mesguf” mu denir?	Mesguf
+food	fd1058	Çoprabalığı	Bu balığın adı bitişik mi yazılır: “çoprabalığı” mı, “çopra balığı” mı?	Çopra balığı, like the other fish names in the file
+food	it0538	Mum elması	“Mum elması” dendiğinde bu tropikal meyveyi anlar mısınız?	A literal name; Java elması may be better known
+food	fd1908	Hala ekmeği	Yahudi örgü ekmeğine “hala” mı, “halla” mı yazarsınız?	Halla, so that it is not read as “aunt”
+food	fd2221	Tavuk kanat kökü	Tavuk kanadının etli üst parçasına kasapta ne denir?	Kanat but or kanat pirzola
+food	it0572	Ağ desenli kavun	Kabuğu ağ desenli kavuna pazarda ne ad verilir?	Ananas kavunu for some types

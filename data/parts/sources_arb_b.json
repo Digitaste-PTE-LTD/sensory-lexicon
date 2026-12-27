@@ -1,0 +1,266 @@
+{
+ "lap": {
+  "cite": "The Living Arabic Project. Online dictionaries of Classical, Levantine, Egyptian, North African, Gulf, Iraqi, Sudanese and Yemeni Arabic. Lughatuna LLC. Consulted 2026-12-24.",
+  "url": "https://www.livingarabic.com/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "thaalibi": {
+  "cite": "الثعالبي (d. 1038). فقه اللغة وسر العربية. Chapters on dryness and softness, smells, spoilage and traces on the hand. Arabic Wikisource.",
+  "url": "https://ar.wikisource.org/wiki/فقه_اللغة_-_الجزء_الثاني",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "ayn": {
+  "cite": "الخليل بن أحمد الفراهيدي (d. 786). كتاب العين. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "muhit_sahib": {
+  "cite": "الصاحب بن عباد (d. c. 995). المحيط في اللغة. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "sihah": {
+  "cite": "الجوهري (d. 1003). تاج اللغة وصحاح العربية. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "muhkam": {
+  "cite": "ابن سيده (d. 1066). المحكم والمحيط الأعظم. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "mughrib": {
+  "cite": "المطرزي (d. 1213). المغرب في ترتيب المعرب. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "asas": {
+  "cite": "الزمخشري (d. 1143). أساس البلاغة. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "mukhtar": {
+  "cite": "الرازي (d. 1266). مختار الصحاح. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "lisan": {
+  "cite": "ابن منظور (d. 1311). لسان العرب. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "misbah": {
+  "cite": "الفيومي (d. 1368). المصباح المنير. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "lane": {
+  "cite": "Lane, Edward William. An Arabic-English Lexicon. London, 1863-1893. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "dozy": {
+  "cite": "Dozy, Reinhart. Supplément aux dictionnaires arabes. Leiden, 1881. Arabic translation, with its citations of Bocthor and of Muḥīṭ al-Muḥīṭ. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "salmone": {
+  "cite": "Salmoné, Habib Anthony. An Advanced Learner's Arabic-English Dictionary. London, 1889. Consulted by root at The Arabic Lexicon (Hawramani).",
+  "url": "https://arabiclexicon.hawramani.com/",
+  "type": "dictionary",
+  "licence": "public domain text"
+ },
+ "fao_olive_ma": {
+  "cite": "منظمة الأغذية والزراعة (FAO). Leaflet on the positive and negative sensory attributes of virgin olive oil, Morocco, French and Arabic. CB3848B, 2021.",
+  "url": "https://openknowledge.fao.org/server/api/core/bitstreams/bfadd0cc-6d63-42f5-afdc-6461d1380867/content",
+  "type": "leaflet",
+  "licence": "CC BY-NC-SA 3.0 IGO"
+ },
+ "bh_cupping_ar": {
+  "cite": "Barista Hustle. بروتوكولات تذوق القهوة. Arabic edition, 2020.",
+  "url": "https://www.baristahustle.com/arabic/images/Barista-Hustle-Cupping-Protocols-21-04-2020.pdf",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "ncdp_dates": {
+  "cite": "وزارة البيئة والمياه والزراعة، المملكة العربية السعودية. المواصفات القياسية الاسترشادية بالمملكة العربية السعودية للتمور. 1439 / 2018.",
+  "url": "https://mewa.gov.sa/ar/Ministry/Agencies/AgencyofAgriculture/Topics/SiteAssets/Pages/15-4-2018-1/profil%20NCDP2.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "basrah_bread": {
+  "cite": "جامعة البصرة. Lecture notes on the external and internal evaluation of bread (Arabic).",
+  "url": "https://faculty.uobasrah.edu.iq/uploads/teaching/1651865772.pdf",
+  "type": "teaching notes",
+  "licence": "cited as reference only"
+ },
+ "sg_bread_ar": {
+  "cite": "SG Systems Global. التقييم الحسي للمنتج النهائي (الخبز).",
+  "url": "https://sgsystemsglobal.com/ar/?p=22891",
+  "type": "web page",
+  "licence": "cited as reference only"
+ },
+ "maspero_basbousa": {
+  "cite": "الهيئة الوطنية للإعلام (ماسبيرو). البسبوسة المصرية المرملة في البيت. December 2026.",
+  "url": "https://www.maspero.eg/women-and-beauty/2026/12/05/1011259/",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "rimsh_ar": {
+  "cite": "تليجراف مصر. مقرمشة وطرية.. طريقة عمل رموش الست. February 2026.",
+  "url": "https://www.egypttelegraph.com/article/221550/مقرمشة-وطرية-طريقة-عمل-رموش-الست-خطوة",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "justfood_rice": {
+  "cite": "Just Food. طريقة عمل رز نثري مثل المطاعم.",
+  "url": "https://www.justfood.tv/amp/وصفات/30714/طريقة-عمل-رز-نثري-مثل-المطاعم",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "mawdoo_rice": {
+  "cite": "موضوع. طريقة عمل رز مفلفل.",
+  "url": "https://mawdoo3.com/طريقة_عمل_رز_مفلفل",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "mawdoo_nathri": {
+  "cite": "موضوع. كيف أجعل الأرز نثري.",
+  "url": "https://mawdoo3.com/كيف_أجعل_الأرز_نثري",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "mawdoo_wish": {
+  "cite": "موضوع. طريقة عمل قهوة بوش.",
+  "url": "https://mawdoo3.com/طريقة_عمل_قهوة_بوش",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "mawdoo_maamoul": {
+  "cite": "موضوع. طريقة عمل بخور معمول دوسري.",
+  "url": "https://mawdoo3.com/طريقة_عمل_بخور_معمول_دوسري",
+  "type": "web page",
+  "licence": "cited as reference only"
+ },
+ "sotor_meat": {
+  "cite": "سطور. طريقة تليين اللحم القاسي. 2021.",
+  "url": "https://sotor.com/طريقة-تليين-اللحم-القاسي",
+  "type": "web page",
+  "licence": "cited as reference only"
+ },
+ "edarabia_bakes": {
+  "cite": "Edarabia. عجائن ومخبوزات.",
+  "url": "https://www.edarabia.com/ar/عجائن-ومخبوزات",
+  "type": "recipe index",
+  "licence": "cited as reference only"
+ },
+ "nespresso_ar": {
+  "cite": "Nespresso Qatar. اسطنبول المخملي المقرمش.",
+  "url": "https://www.nespresso.com/qa/ar/recipes/istanbul-silky-crunch-ar",
+  "type": "recipe",
+  "licence": "cited as reference only"
+ },
+ "sabq_dates": {
+  "cite": "صحيفة سبق. أنواع التمور وأماكن تواجدها وفوائدها.",
+  "url": "https://sabq.org/article/lOtEHxP",
+  "type": "news article",
+  "licence": "cited as reference only"
+ },
+ "watan_dates": {
+  "cite": "صحيفة الوطن. Article on the ministry encyclopaedia of date varieties and the stages of ripening.",
+  "url": "https://www.alwatan.com.sa/article/4601",
+  "type": "news article",
+  "licence": "cited as reference only"
+ },
+ "youm7_zafara": {
+  "cite": "اليوم السابع. 5 مكونات داخل مطبخك تخلصك من رائحة الزفارة. January 2022.",
+  "url": "https://www.youm7.com/story/2022/1/12/5-مكونات-داخل-مطبخك-تخلصك-من-رائحة-الـ-زفارة-في/5614037",
+  "type": "news article",
+  "licence": "cited as reference only"
+ },
+ "sayidaty_fish": {
+  "cite": "سيدتي. Advice on removing the smell of fish.",
+  "url": "https://www.sayidaty.net/node/1485156",
+  "type": "magazine article",
+  "licence": "cited as reference only"
+ },
+ "alwatan_perfume": {
+  "cite": "صحيفة الوطن. روائح الفواحات.. تطيبوا والباب مفتوح.",
+  "url": "https://www.alwatan.com.sa/article/1180127",
+  "type": "news article",
+  "licence": "cited as reference only"
+ },
+ "raya_bakhoor": {
+  "cite": "الراية. البخور: عراقة التراث العربي. March 2025.",
+  "url": "https://www.raya.com/2025/03/01/البَخُور-عراقة-التراث-العربي/",
+  "type": "news article",
+  "licence": "cited as reference only"
+ },
+ "nahdi_bakhoor": {
+  "cite": "Nahdi. Product description, Khadlaj Khawateer oud muattar (Arabic).",
+  "url": "https://www.nahdionline.com/ar-sa/khadlaj-khawateer-oud-muattar-50-gms/pdp/103913216",
+  "type": "product page",
+  "licence": "cited as reference only"
+ },
+ "pp_oud_ar": {
+  "cite": "Première Peau. Arabic glossary of perfumery: agarwood, Indian oud, Cambodian oud, oud.",
+  "url": "https://premierepeau.com/ar/pages/glossary-terms/indian-oud",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "pp_bakhoor_ar": {
+  "cite": "Première Peau. Article on bakhoor (Arabic).",
+  "url": "https://premierepeau.com/ar/blogs/news/bakhoor-the-ancient-scenting-ritual-the-west-forgot-pp",
+  "type": "web page",
+  "licence": "cited as reference only"
+ },
+ "aramco_oud": {
+  "cite": "AramcoWorld. The fragrant world of oud. March/April 2025.",
+  "url": "https://www.aramcoworld.com/articles/2025/ma25/the-fragrant-world-of-oud",
+  "type": "magazine article",
+  "licence": "cited as reference only"
+ },
+ "bitalsudan": {
+  "cite": "Bit al-Sudan. Sudanese traditional perfume, الأرياح السودانية التقليدية. 2010.",
+  "url": "https://bitalsudan2010.blogspot.com/2010/06/product.html",
+  "type": "trade page",
+  "licence": "cited as reference only"
+ },
+ "wp_scorched": {
+  "cite": "Wikipedia contributors. Scorched rice.",
+  "url": "https://en.wikipedia.org/wiki/Scorched_rice",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_shihhi": {
+  "cite": "ويكيبيديا. لهجة شحية (Shihhi Arabic).",
+  "url": "https://ar.wikipedia.org/wiki/لهجة_شحية",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wp_ar_naffadha": {
+  "cite": "ويكيبيديا. مش (mish cheese); read as a search excerpt.",
+  "url": "https://ar.wikipedia.org/wiki/مش",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "usage_arb": {
+  "cite": "Compiler's attestation from current Arabic usage (menus, packaging, recipes, perfume trade, everyday speech), December 2026.",
+  "url": "",
+  "type": "usage",
+  "licence": "not applicable"
+ }
+}

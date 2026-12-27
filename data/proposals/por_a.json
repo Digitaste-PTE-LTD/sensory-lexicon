@@ -1,0 +1,42 @@
+{
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够。说的是调味的度，不是咸味的种类。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. It judges the seasoning, not a kind of saltiness."
+  },
+  "words": [
+   "por:insosso"
+  ],
+  "why": "Same key as the Spanish proposal, which this supports. Insosso, first complaint at any Portuguese or Brazilian table, blames missing salt and is kept apart from insípido; no salty anchor holds an absence."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "饮料既不冰镇也不加热，就是所处环境的温度，点单时是一个独立选项。",
+   "en": "A drink neither chilled nor heated, at the temperature of the place; a choice in its own right when ordering."
+  },
+  "words": [
+   "por:natural"
+  ],
+  "why": "Same key as the Spanish proposal, which this supports. In Portugal the waiter's question is fresca ou natural, and natural is neither a degree of cold nor of heat."
+ },
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没有甜味、没有加糖”为内容的说法。",
+   "en": "The absence of sweetness or of added sugar as a quality in its own right."
+  },
+  "words": [
+   "por:seco",
+   "por:chimarrão"
+  ],
+  "why": "Same key as the English proposal, which this supports. Seco names wine by the sugar it lacks, and chimarrão names mate by the sugar left out."
+ }
+}

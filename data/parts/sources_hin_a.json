@@ -1,0 +1,170 @@
+{
+ "shabdsagar": {
+  "cite": "Śyāmasundara Dāsa (ed.). Hindī śabdasāgara. Nāgarī Pracāriṇī Sabhā, Kāśī, 1965-1975. Digital Dictionaries of South Asia, University of Chicago.",
+  "url": "https://dsal.uchicago.edu/dictionaries/dasa-hindi/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mcgregor": {
+  "cite": "McGregor, R. S. The Oxford Hindi-English Dictionary. Oxford University Press, 1993. Digital Dictionaries of South Asia, University of Chicago.",
+  "url": "https://dsal.uchicago.edu/dictionaries/mcgregor/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "caturvedi": {
+  "cite": "Caturvedi, Mahendra. A Practical Hindi-English Dictionary. National Publishing House, Delhi, 1970. Digital Dictionaries of South Asia, University of Chicago.",
+  "url": "https://dsal.uchicago.edu/dictionaries/caturvedi/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "caraka": {
+  "cite": "Rasa. Charak Samhita Online (New Edition). Charak Samhita Research, Training and Development Centre.",
+  "url": "https://www.carakasamhitaonline.com/index.php/Rasa",
+  "type": "reference work",
+  "licence": "cited as reference only"
+ },
+ "wisdomlib": {
+  "cite": "Anurasa: definitions, including Apte's Practical Sanskrit-English Dictionary. Wisdom Library.",
+  "url": "https://www.wisdomlib.org/definition/anurasa",
+  "type": "reference work",
+  "licence": "cited as reference only"
+ },
+ "patrika_ras": {
+  "cite": "छह रसों से मिलती अच्छी सेहत. पत्रिका, 2023.",
+  "url": "https://www.patrika.com/health-news/good-health-is-obtained-from-six-juices-8153285/",
+  "type": "newspaper",
+  "licence": "copyrighted, cited for usage"
+ },
+ "patrika_tasir": {
+  "cite": "गर्मियों में ठंडी तासीर वाले मसाले. पत्रिका.",
+  "url": "https://www.patrika.com/health-news/spices-to-keep-your-body-cool-in-summers-7498936/",
+  "type": "newspaper",
+  "licence": "copyrighted, cited for usage"
+ },
+ "patrika_hacks": {
+  "cite": "खाने में नमक, मिर्च या खट्टापन ज्यादा हो जाए तो ऐसे करें बैलेंस. पत्रिका, 2026.",
+  "url": "https://www.patrika.com/lifestyle-news/kitchen-hacks-to-fix-too-much-salt-spice-and-sourness-in-food-20801543",
+  "type": "newspaper",
+  "licence": "copyrighted, cited for usage"
+ },
+ "aajtak_mirch": {
+  "cite": "सब्जी में मिर्च तेज हो तो कम कैसे करें. आज तक, 1 June 2026.",
+  "url": "https://www.aajtak.in/lifestyle/kitchen/story/how-to-reduce-extra-chilli-or-spiciness-in-food-sabji-curry-kitchen-hacks-in-tips-and-tricks-sabji-mein-mirch-tej-ho-to-kam-kaise-karen-tvist-dskc-2563923-2026-06-01",
+  "type": "news website",
+  "licence": "copyrighted, cited for usage"
+ },
+ "aajtak_namak": {
+  "cite": "सब्जी या दाल में नमक तेज हो जाए तो कैसे ठीक करें. आज तक, 30 May 2026.",
+  "url": "https://www.aajtak.in/lifestyle/kitchen/story/how-to-reduce-fix-excess-salt-in-food-gravy-sookhi-sabji-masterchef-pankaj-bhadouria-tips-tricks-sabji-dal-mein-namak-kaise-thik-karen-tvist-dskc-2565009-2026-05-30",
+  "type": "news website",
+  "licence": "copyrighted, cited for usage"
+ },
+ "aajtak_ol": {
+  "cite": "सूरन की तरी वाली सब्जी (ओल). आज तक, 2 August 2026.",
+  "url": "https://www.aajtak.in/lifestyle/news/story/how-to-make-suran-ki-tari-wali-sabji-jimikand-oal-ghar-pe-banaye-famous-suran-ki-tari-wali-sabji-tvisp-dskc-2613730-2026-08-02",
+  "type": "news website",
+  "licence": "copyrighted, cited for usage"
+ },
+ "aajtak_banaras": {
+  "cite": "Famous Banarasi Food: बनारस जाएं तो खाना न भूलें ये 10 चीजें. आज तक, 24 July 2026.",
+  "url": "https://www.aajtak.in/travel/story/famous-street-food-in-banaras-varanasi-khana-paan-lassi-jaleba-kachori-sabzi-malaiyo-kasi-tmovx-dskc-2608356-2026-07-24",
+  "type": "news website",
+  "licence": "copyrighted, cited for usage"
+ },
+ "ruralindia": {
+  "cite": "People's Archive of Rural India (PARI), Hindi edition: washing dishes with desert sand.",
+  "url": "https://ruralindiaonline.org/article/washing-dishes-with-desert-sand-hi?locale=hi",
+  "type": "journalism",
+  "licence": "cited for usage"
+ },
+ "outlook_malwa": {
+  "cite": "Mallick, Anurag and Ganapathy, Priya. Malwa cuisine: the great Indian snack hack. Outlook Traveller, 2017.",
+  "url": "https://www.outlookindia.com/traveller/mp/inspire-me/culture/malwa-cuisine-great-indian-snack-hack/",
+  "type": "magazine",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "corpus_hin": {
+  "cite": "Small check set of Hindi food pages read on 2026-12-24: Aaj Tak (Banaras street food; suran curry), Patrika (Rajasthani food, chutneys, monsoon foods, dal bafla, six tastes in the diet), The India Moves (Rajasthani food), Prabhat Khabar (excess salt), Kafal Tree (Uttarakhand spices). Used only to confirm that words are in current use.",
+  "url": "",
+  "type": "usage check set",
+  "licence": "copyrighted pages, no text reproduced"
+ },
+ "compiler_hin": {
+  "cite": "Compiler's own knowledge of current Hindi usage, not yet checked by a native reviewer.",
+  "url": "",
+  "type": "compiler judgement",
+  "licence": "project licence"
+ },
+ "sahapedia": {
+  "cite": "Krishna, Anubhuti. From kebabs to korma and beyond. Sahapedia.",
+  "url": "https://www.sahapedia.org/kebabs-korma-and-beyond",
+  "type": "encyclopedia article",
+  "licence": "cited as reference only"
+ },
+ "wiki_awadhi": {
+  "cite": "Awadhi cuisine. Wikipedia.",
+  "url": "https://en.wikipedia.org/wiki/Awadhi_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_mughlai": {
+  "cite": "Mughlai cuisine. Wikipedia.",
+  "url": "https://en.wikipedia.org/wiki/Mughlai_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_bihari": {
+  "cite": "Bihari cuisine. Wikipedia.",
+  "url": "https://en.wikipedia.org/wiki/Bihari_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_raj": {
+  "cite": "Rajasthani cuisine. Wikipedia.",
+  "url": "https://en.wikipedia.org/wiki/Rajasthani_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_kumaon": {
+  "cite": "Kumaoni cuisine. Wikipedia.",
+  "url": "https://en.wikipedia.org/wiki/Kumaoni_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "patrika_raj": {
+  "cite": "राजस्थान का पारंपरिक और प्रसिद्ध खान-पान. पत्रिका, 2026.",
+  "url": "https://www.patrika.com/jaipur-news/rajasthan-traditional-and-famous-food-culture-20506802",
+  "type": "newspaper",
+  "licence": "copyrighted, cited for usage"
+ },
+ "theindiamoves": {
+  "cite": "राजस्थान का देसी खाना जो पहली बाइट में दिल जीत ले. The India Moves.",
+  "url": "https://www.theindiamoves.com/story/authentic-rajasthani-food-that-will-win-your-heart-with-the-very-first-bite",
+  "type": "website",
+  "licence": "copyrighted, cited for usage"
+ },
+ "mpt_bundel": {
+  "cite": "Bundelkhand cuisines: a rich culinary feast. Madhya Pradesh Tourism.",
+  "url": "https://www.mptourism.com/bundelkhand-cuisines-rich-culinary-feast.html",
+  "type": "tourism board",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mpt_malwa": {
+  "cite": "Malwa cuisines: a tinge of rich flavours. Madhya Pradesh Tourism.",
+  "url": "https://www.mptourism.com/malwa-cuisines-tinge-rich-flavours.html",
+  "type": "tourism board",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "pioneer_bundel": {
+  "cite": "Flavours of the heartland: the rich culinary heritage of Bundelkhand. The Pioneer, 2025.",
+  "url": "https://www.dailypioneer.com/2025/columnists/flavours-of-the-heartland--the-rich-culinary-heritage-of-bundelkhand.html",
+  "type": "newspaper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kafaltree": {
+  "cite": "काफल ट्री: उत्तराखंड के मसाले और छौंक (articles 16026 and 18421).",
+  "url": "https://kafaltree.com/?p=18421",
+  "type": "website",
+  "licence": "cited as reference only"
+ }
+}

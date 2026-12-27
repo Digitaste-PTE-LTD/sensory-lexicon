@@ -1,0 +1,120 @@
+card	por:almiscarado	ex	O melão estava tão maduro que tinha um cheiro almiscarado.	"cheirava almiscarado" is not idiomatic; the adjective needs a noun
+card	por:chimarrão	ex	Lá em casa o dia começa com um mate chimarrão.	card is an adjective but the example used the noun
+card	por:picante	ex	Este molho é picante demais para mim.	card is an adjective but the example used the noun
+card	por:derramado	ex	Quero um Serra amanteigado, de pasta derramada.	a "bem curado" Serra is firm, which contradicts a runny paste
+card	por:olhadura	ex	Um bom queijo suíço tem uma olhadura regular, de buracos redondos e lisos.	olhadura is the collective set of holes, as the definition says; the plural contradicted it
+card	por:gosto de guarda-chuva	note	Diz-se mais vezes, no Brasil, gosto de cabo de guarda-chuva.	the set Brazilian idiom includes "cabo de"; the card did not say so
+card	por:tremer	note	No Pará também se lhe chama tremedeira. A sensação é marca da cozinha amazónica, do tacacá ao pato no tucupi.	the claim that Amazonia is the only place in the Portuguese-speaking world with such a cuisine cannot be supported
+food	it0005	name	Açúcar cande	rock sugar is açúcar cande; açúcar cristal is ordinary coarse sugar
+food	fd1519	name	Pera cozida com açúcar cande	same: rock sugar is açúcar cande
+food	it0088	name	Sal de molho de soja	"salgado de molho de soja" is not a noun phrase for a salt, and reads as a savoury snack in Brazil
+food	it0153	name	Solução alcalina (kansui)	água alcalina is alkaline drinking water, not lye water
+food	it0374	name	Soufflé (suflê)	Portugal/Brazil pair, to agree with fd0478
+food	fd0478	name	Panquecas soufflé (suflê)	spelling agreed with it0374
+food	it0478	name	Xarope de groselha-preta	a cordial is a concentrate; refresco is the diluted drink; agrees with lime cordial fd1549
+food	it0492	name	Baga de tramazeira	rowan is tramazeira; sorva is the service-tree fruit, and in Brazil an Amazonian fruit
+food	it0569	name	Melão honeydew	melão verde reads as unripe melon, as verde does elsewhere in this list
+food	it0899	name	Ervas medicinais chinesas	fitoterapia is the therapy, not the herbs
+food	it0915	name	Água tónica (tônica)	literal rendering nobody uses; the drink is água tónica
+food	it0994	name	Curgete (abobrinha)	spelling agreed with fd0378, fd0787, fd2580
+food	it1051	name	Orelha-de-judas	orelha-de-pau is a woody bracket fungus; wood ear is orelha-de-judas, as in fd0360
+food	it1272	name	Curcuma (açafrão-da-terra)	agreed with fd0021, fd2653, fd3133
+food	it1453	name	Jiaozi na chapa	guioza is the Japanese-Brazilian name; the list uses jiaozi elsewhere
+food	it1531	name	Nata do leite fervido	the skin on boiled milk is called nata, not pele
+food	fd0883	name	Nata de leite seca	same: milk skin is nata
+food	it1546	name	Queijo-creme (cream cheese)	agreed with fd0684 and fd1912; Brazil says cream cheese
+food	it1583	name	Bebida de castanha de caju	caju alone is the cashew apple, so this named another drink
+food	fd1814	name	Manteiga de castanha de caju	caju alone is the cashew apple
+food	fd2641	name	Kaju katli (doce indiano de castanha de caju)	caju alone is the cashew apple
+food	it1655	name	Feijão-verde de metro (feijão-de-corda) em conserva	agreed with fd0780 and fd3002
+food	it1666	name	Soja preta fermentada	douchi is made from black soybeans; feijão-preto is another bean
+food	fd1382	name	Entrecosto (costelinha) ao vapor com soja preta fermentada	fermented black soybeans, not feijão-preto
+food	fd1423	name	Carpa com soja preta fermentada em lata	fermented black soybeans, not feijão-preto
+food	fd0194	name	Barriga de porco com folhas de mostarda em conserva	"mostarda seca" reads as dry mustard powder
+food	fd0287	name	Peixe com folhas de mostarda fermentadas	mostarda alone reads as the condiment
+food	fd1225	name	Macarrão com folhas de mostarda em conserva e porco	mostarda alone reads as the condiment
+food	it1664	name	Miso (missô)	Brazilian form added, as in fd0147 and fd2845
+food	fd1242	name	Ramen (lámen) de miso (missô)	Brazilian form added, as in fd0147
+food	fd1425	name	Cavala cozida em miso (missô)	Brazilian form added, as in fd0147
+food	fd2049	name	Miso (missô) vermelho	Brazilian form added, as in fd0147
+food	fd2050	name	Miso (missô) branco	Brazilian form added, as in fd0147
+food	fd0525	name	Sopa doce de feijão-azuqui	spelling agreed with it1335 and it1336
+food	fd0526	name	Sopa doce de fungo-da-neve	name agreed with it1052
+food	fd0744	name	Pasta seca de damasco	apricot is damasco everywhere else in the list
+food	fd0756	name	Alho-de-urso	the established name of wild garlic (Allium ursinum)
+food	fd0956	name	Whisky de malte único (single malt)	spelling agreed with it1613 and the other whiskies
+food	fd1017	name	Sopa de abóbora-d’água	winter melon is abóbora-d’água everywhere else in the list
+food	it0660	name	Ameixa escura fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1248	name	Páprica fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1820	name	Carne fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1821	name	Barriga de porco curada e fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1822	name	Peixe fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1823	name	Salmão fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1824	name	Queijo fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1829	name	Sal fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1830	name	Pato fumado (defumado) com chá	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1831	name	Amêndoas fumadas (defumadas)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1832	name	Bordo fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	it1833	name	Azeite fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd0902	name	Linguiça fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd0923	name	Arenque fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2312	name	Peito bovino fumado (defumado) do Texas	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2313	name	Frango fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2314	name	Peru fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2315	name	Presunto fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2319	name	Joelho de porco fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2320	name	Entrecosto fumado (costelinha defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2322	name	Ovos fumados (defumados)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2434	name	Tofu fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2560	name	Espadilhas fumadas (defumadas) em óleo	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2726	name	Enguia fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2727	name	Cavala fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2728	name	Truta fumada (defumada)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2729	name	Espadilhas fumadas (defumadas)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd2879	name	Bagel com salmão fumado (defumado)	Portugal says fumado, Brazil defumado; the list gives both forms elsewhere (cf. it1819)
+food	fd0799	name	Folhas de batata-doce salteadas	introductions
+food	fd4683	name	Merlan (badejo europeu)	introductions
+food	fd0264	name	Coxa de frango (sobrecoxa)	introductions
+food	fd2737	name	Ovas de escamudo salgadas (tarako)	introductions
+food	fd2743	name	Polaca seca coreana (hwangtae)	introductions
+food	fd0555	name	Água gaseificada (soda)	introductions
+food	fd0660	name	Molho de pimenta doce	introductions
+food	fd2771	name	Funil (molusco de concha em leque)	introductions
+food	it1450	name	Suspiro	introductions
+food	fd0484	name	Fa gao (bolo chinês ao vapor)	introductions
+food	fd1114	name	Doce frio de arroz (liang gao)	introductions
+food	fd0401	name	Zhagao (bolo frito recheado)	introductions
+food	it1572	name	Bola de creme (massa choux)	introductions
+food	fd1476	name	Bolo de rabanete branco (daikon)	introductions
+food	fd1485	name	Bolo de rabanete branco frito de Singapura	introductions
+food	fd1107	name	Speculaas	introductions
+food	it1577	name	Leite de pele dupla de Shunde	introductions
+food	fd3391	name	Palitos la reine (biscoitos champanhe)	introductions
+food	fd4222	name	Bolo de feijão-azuqui	introductions
+food	it1012	name	Chicória-frisada (endívia crespa)	introductions
+food	it0944	name	Folhas de alho (alho verde)	introductions
+food	it0978	name	Inhame (cará)	introductions
+food	it0979	name	Taro (inhame)	introductions
+food	fd2970	name	Beringela-ervilha (jurubeba)	introductions
+food	fd2959	name	Tomate grande de salada (tomate-caqui)	introductions
+food	it1014	name	Aipo (salsão)	introductions
+food	fd4479	name	Rafanata (omelete da Basilicata com raiz-forte)	introductions
+food	fd0137	name	Papas (mingau) de aveia com leite	introductions
+food	fd3222	name	Empada (torta) de frango	introductions
+food	fd0159	name	Sopa tailandesa de galinha com leite de coco (tom kha gai)	introductions
+food	fd0155	name	Sopa cremosa de amêijoas (clam chowder)	introductions
+food	fd0165	name	Sopa coreana de galinha com ginseng (samgyetang)	introductions
+food	it1077	name	Betão (concreto) molhado	introductions
+food	it1105	name	Poço de mina	introductions
+food	it1097	name	Alcatifa (carpete)	introductions
+food	it1532	name	Ácido lático	introductions
+food	it0337	name	Goma doce QQ	introductions
+food	fd2138	name	Entranha	introductions
+food	fd2220	name	Perna (coxa) de frango	introductions
+food	fd0892	name	Rabanete branco em conserva	introductions
+food	it1658	name	Rabanete branco seco em conserva	introductions
+food	it1555	name	Coalhada seca mongol	introductions
+food	it1723	name	Linguiça chinesa	introductions
+food	fd2212	name	Linguiça mala de Sichuan	introductions
+food	fd2213	name	Linguiça cantonesa de fígado	introductions
+food	it1711	name	Borrego (cordeiro)	introductions

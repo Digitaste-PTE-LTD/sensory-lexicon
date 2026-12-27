@@ -1,0 +1,62 @@
+{
+ "doa_coffee": {
+  "cite": "กรมวิชาการเกษตร (Department of Agriculture, Thailand). การจัดชั้นคุณภาพของเมล็ดกาแฟโดยใช้วิธีทางกายภาพและประสาทสัมผัส (Grading coffee beans by physical and sensory methods). Research report, PDF.",
+  "url": "https://doa.go.th/plan/wp-content/uploads/2023/08/843การจัดชั้นคุณภาพของเมล็ดกาแฟโดยใช้วิธีทางกายภาพและประสาทสัมผัส.pdf",
+  "type": "research report",
+  "licence": "cited as reference only"
+ },
+ "miyamoto2012": {
+  "cite": "宮本マラシー (Miyamoto Marasri). タイ語における味の評価表現 (Evaluative words for taste in Thai). 大阪大学世界言語研究センター論集 7, 55-73, 2012.",
+  "url": "https://hdl.handle.net/11094/8282",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "miyamoto2013": {
+  "cite": "宮本マラシー (Miyamoto Marasri). 味を表すタイ語表現における比喩 (Metaphor in Thai expressions of taste). 言語文化研究 39, 125-148, 2013.",
+  "url": "https://doi.org/10.18910/24698",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "phasukit2000": {
+  "cite": "อัญชลิกา ผาสุขกิจ. การศึกษาคำเรียกรสในภาษาไทยถิ่น (An ethnosemantic study of taste terms in Thai dialects). MA thesis, Department of Linguistics, Chulalongkorn University, 2000.",
+  "url": "https://cuir.car.chula.ac.th/handle/123456789/72160",
+  "type": "thesis",
+  "licence": "cited as reference only"
+ },
+ "rakwongwan2007": {
+  "cite": "กัณฑิมา รักวงษ์วาน. การศึกษาคำเรียกสัมผัสและคำแสดงทัศนคติเกี่ยวกับสัมผัสในภาษาไทยตามแนวอรรถศาสตร์ชาติพันธุ์ (An ethnosemantic study of touch terms in Thai). MA thesis, Department of Linguistics, Chulalongkorn University, 2007.",
+  "url": "https://digital.car.chula.ac.th/chulaetd/24670",
+  "type": "thesis",
+  "licence": "cited as reference only"
+ },
+ "rid": {
+  "cite": "สำนักงานราชบัณฑิตยสภา. พจนานุกรม ฉบับราชบัณฑิตยสถาน พ.ศ. ๒๕๕๔ (Dictionary of the Royal Institute, 2011 edition), online version.",
+  "url": "https://dictionary.orst.go.th/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "siam_texture2007": {
+  "cite": "ธัญญาภรณ์ ศิริเลิศ. การประเมินลักษณะเนื้อสัมผัสในอาหาร (Evaluating texture in food). วารสารเทคโนโลยีการอาหาร มหาวิทยาลัยสยาม 3(1), 6-13, 2549-2550 [2006-2007].",
+  "url": "https://e-library.siam.edu/e-journal/wp-content/uploads/2018/12/Journal-of-food-technology-siam-university-2007-vol3-no1-jun-may-6-13.pdf",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "tas_arabica": {
+  "cite": "กระทรวงเกษตรและสหกรณ์. มาตรฐานสินค้าเกษตร: เมล็ดกาแฟอะราบิกา (Thai Agricultural Standard: arabica coffee beans). ราชกิจจานุเบกษา เล่ม ๑๓๖ ตอนพิเศษ ๖ ง, 8 January 2562 [2019].",
+  "url": "https://ratchakitcha.soc.go.th/documents/17069467.pdf",
+  "type": "national standard",
+  "licence": "official document, cited as reference only"
+ },
+ "tcps": {
+  "cite": "สำนักงานมาตรฐานผลิตภัณฑ์อุตสาหกรรม (Thai Industrial Standards Institute). มาตรฐานผลิตภัณฑ์ชุมชน (Thai Community Product Standards), 2546-2555 [2003-2012]: sensory clauses of 627 standards, nearly all for food and drink, read as a corpus in the open Internet Archive copies (identifiers th.ps.*).",
+  "url": "https://archive.org/details/th.ps.747.2555",
+  "type": "national standard",
+  "licence": "official documents; words cited, no text reproduced"
+ },
+ "wongnai_rev": {
+  "cite": "Wongnai. Wongnai reviews: 46,203 Thai restaurant reviews released as an open corpus (train and test splits), searched for each headword, December 2026.",
+  "url": "https://huggingface.co/datasets/Wongnai/wongnai_reviews",
+  "type": "corpus",
+  "licence": "LGPL-3.0; used for attestation only, no review text reproduced"
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "csld": {
+  "cite": "中华文化总会编. 两岸常用词典. 经萌典（moedict-data-csld）开放数据查核。",
+  "url": "https://www.moedict.tw/",
+  "type": "dictionary",
+  "licence": "CC BY-NC-ND 3.0 TW, consulted as reference only"
+ },
+ "hayakawa2004": {
+  "cite": "Hayakawa, F., Chen, Wang, et al. (2004). Collection and classification of Chinese texture terms (Studies on Chinese texture terms part 1). Nippon Shokuhin Kagaku Kogaku Kaishi. Term list consulted in pinyin, as given in Nishinari et al. (2008), J. Texture Stud. 39(5), 530-568; characters restored by the compiler.",
+  "url": "",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "zhao2015": {
+  "cite": "赵镭, 解楠, 汪厚银, 支瑞聪, 史波林. 基于心理物理学的食品硬度参比样建立研究. 食品科学, 2015, 36(21): 41-45.",
+  "url": "https://www.sciengine.com/doi/pdf/D24E154BABFE47DD857487AED6D5C846",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "corpus_food": {
+  "cite": "词频查核：XiaChuFang Recipe Corpus（下厨房菜谱语料，Hugging Face: xzm1999）前 700 MB 与大众点评评论集 yf_dianping（Hugging Face: dirtycomputer）前 700 MB。仅用来确认该词确有人用，未引用原文。 Frequency check in the first 700 MB of each corpus, used only to confirm that the word is in real use; no text quoted.",
+  "url": "https://huggingface.co/datasets/xzm1999/XiaChuFang_Recipe_Corpus",
+  "type": "corpus",
+  "licence": "see dataset pages, consulted as reference only"
+ },
+ "jyut_yanngan": {
+  "cite": "煙韌. Jyutdictionary.com.",
+  "url": "https://jyutdictionary.com/dictionary/entry/%E7%85%99%E9%9F%8C",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "cns_pa": {
+  "cite": "是“耙耙柑”还是“粑粑柑”？为何这些字容易用错. 中国新闻网, 2026-01-15.",
+  "url": "https://www.chinanews.com.cn/cul/2026/01-15/10552289.shtml",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "scol_pa": {
+  "cite": "热聊丨热搜里的“耙耙柑”，到底该怎么写？ 四川农村日报, 2026-01-16.",
+  "url": "https://cbgc.scol.com.cn/news/7184538",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gmw_boluo": {
+  "cite": "蝌学有方法丨这种吃菠萝不扎嘴的方法，我不允许你不知道（不是泡盐水）. 光明网, 2026-03-17.",
+  "url": "https://m.gmw.cn/toutiao/2026-03/17/content_1304379743.htm",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gmw_huisheng": {
+  "cite": "米饭的一个小改变，就能降血脂、降血糖. 央视财经, 光明网转载, 2026-01-17.",
+  "url": "https://m.gmw.cn/2026-01/17/content_1304307233.htm",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "qq_buzhao": {
+  "cite": "口感粗糙的食物，膳食纤维含量就高？别再被“粗糙感”欺骗了. 科学辟谣, 腾讯新闻, 2026-07-05.",
+  "url": "https://news.qq.com/rain/a/20260705A072X300",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

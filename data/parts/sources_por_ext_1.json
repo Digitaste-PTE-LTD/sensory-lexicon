@@ -1,0 +1,86 @@
+{
+ "nova_dease": {
+  "cite": "Barbosa, S. (2024). Proposta de Dicionário de Especialidade aplicado à Análise Sensorial Enológica. Doctoral thesis, NOVA FCSH, Lisbon.",
+  "url": "https://run.unl.pt/bitstreams/aec4a19a-8206-4fc2-b415-c46fc796254c/download",
+  "type": "academic work",
+  "licence": "copyrighted, cited as reference only; used to select words, no definitions copied"
+ },
+ "abic_2026": {
+  "cite": "ABIC. Cartilha Protocolo Brasileiro de Avaliação de Cafés Torrados, 2026.",
+  "url": "https://www.abic.com.br/wp-content/uploads/2026/08/Cartilha-Protocolo-Brasileiro-de-Avaliacao-de-Cafes-Torrados-2026.pdf",
+  "type": "industry protocol",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "embrapa_cafe405": {
+  "cite": "Nascimento, M. O.; Celestino, S. M. C.; Oliveira, L. L. Manual de análise sensorial descritiva de café. Embrapa Cerrados, Documentos 405, 2023.",
+  "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1156137/1/Doc-405-Sonia.pdf",
+  "type": "technical manual",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "embrapa_azeite138": {
+  "cite": "Freitas de Sá, D. De G. C.; Campos, R. da S.; Faria-Machado, A. F. Aceitação de azeites de oliva da região da Mantiqueira (MG): entendendo consumidor e azeite brasileiros. Embrapa Agroindústria de Alimentos, Documentos 138, Rio de Janeiro, 2019.",
+  "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1118338/1/DOC138conhecendoazeite.pdf",
+  "type": "technical report",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "embrapa_taioba": {
+  "cite": "Embrapa. Taioba (leaflet on Xanthosoma leaves, with note on calcium oxalate and itching).",
+  "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1071385/1/ftaioba.pdf",
+  "type": "technical leaflet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "reg_azeite_pt": {
+  "cite": "Regulamento de Execução (UE) 2019/1604 da Comissão, que altera o Regulamento (CEE) n.º 2568/91: optional sensory terms for virgin olive oil labels, Portuguese text.",
+  "url": "https://fenix.isa.ulisboa.pt/downloadFile/563022967886732/CELEX_32019R1604_PT_TXT.pdf",
+  "type": "regulation",
+  "licence": "EU legal text, reuse permitted with acknowledgement"
+ },
+ "beer_unb": {
+  "cite": "Reitenbach, A. F. et al. Material de referência para: termos associados, concentrações, thresholds, importância e origem dos flavours mais comuns em cerveja. Florianópolis: Science Inovatech Institute, 2025. doi:10.29327/5661535",
+  "url": "https://repositorio.unb.br/bitstream/10482/54399/3/FOLHETO_%20MaterialReferenciaTermos.pdf",
+  "type": "trade glossary",
+  "licence": "copyrighted, free academic reading only, cited as reference only"
+ },
+ "wset3_pt": {
+  "cite": "WSET. Técnica Sistemática de Prova de Vinho e Léxico do Vinho, Nível 3, Portuguese edition, issue 2, 2022.",
+  "url": "https://www.WSETglobal.com/media/11351/wset_l3wines_sat_pt_may2022_issue2.pdf",
+  "type": "trade lexicon",
+  "licence": "copyrighted, reproduction only with permission; cited as reference only, list not reproduced"
+ },
+ "salton_glos": {
+  "cite": "Vinícola Salton. Glossário do vinho.",
+  "url": "https://www.salton.com.br/downloads/glossario-do-vinho.pdf",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ptwikt": {
+  "cite": "Wikcionário, o dicionário livre (Portuguese-language Wiktionary), Portuguese entries, read through the kaikki.org data extract, December 2026.",
+  "url": "https://pt.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA"
+ },
+ "ufrgs_gastro": {
+  "cite": "UFRGS. Dicionário gastronômico (Portuguese-English online dictionary), entries comer rezando, delicioso, textura.",
+  "url": "https://www.ufrgs.br/dicionariogastronomico/comer-rezando-ser-de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dnoticias_perfume": {
+  "cite": "Diário de Notícias da Madeira. Guia de famílias olfativas em perfumes: tipos e aromas, 17 March 2026.",
+  "url": "https://www.dnoticias.pt/2026/3/17/485108-guia-de-familias-olfativas-em-perfumes-tipos-e-aromas/",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "remosa_pa": {
+  "cite": "Portal Amazônia. Portal Amazônia responde: o que é comida 'remosa'?, 29 May 2024 (reports a review by Universidade Federal do Pará and Hemopa).",
+  "url": "https://portalamazonia.com/gastronomia/o-que-e-comida-remosa/",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tudogostoso_ponto": {
+  "cite": "TudoGostoso. Teste da água fria para pontos de bala: como identificar.",
+  "url": "https://tudogostoso.com.br/noticias/teste-da-agua-fria-para-pontos-de-bala-a4238.htm",
+  "type": "cooking guide",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

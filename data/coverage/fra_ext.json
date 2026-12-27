@@ -1,0 +1,355 @@
+{
+ "ax00.s1": {
+  "status": "word",
+  "words": [
+   "fra:édulcoré"
+  ],
+  "note": "label adjective for sweetness from a sweetener; its off-taste still has no word"
+ },
+ "ax01.s0": {
+  "status": "word",
+  "words": [
+   "fra:acétique"
+  ],
+  "note": "only acetic acid has a tasting adjective in use; the other acids stay acidité malique, citrique"
+ },
+ "ax02.s0": {
+  "status": "word",
+  "words": [
+   "fra:amérisant"
+  ],
+  "note": "names what brings bitterness (hops, gentian, quinine), not a separate taste"
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "fra:saumuré"
+  ],
+  "note": "brined foods; other sources by name"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "fra:calcaire"
+  ],
+  "note": "everyday complaint about hard tap water, close to taste; settles the earlier unsure"
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "fra:calcaire"
+  ],
+  "note": "hard water"
+ },
+ "ax19.s0": {
+  "status": "word",
+  "words": [
+   "fra:beurré"
+  ],
+  "note": "butter only; other fats by goût de saindoux, d'huile d'olive"
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "fra:coller au palais"
+  ],
+  "note": "fixed phrase for a paste that stays on the palate; a thin film left by fat or tannin still has only free descriptions"
+ },
+ "ax45.s0": {
+  "status": "word",
+  "words": [
+   "fra:fruits rouges"
+  ],
+  "note": "settled group name used as a descriptor"
+ },
+ "ax45.s1": {
+  "status": "word",
+  "words": [
+   "fra:fruits noirs",
+   "fra:bourgeon de cassis"
+  ],
+  "note": "group name, and the bud as a stock Sauvignon descriptor"
+ },
+ "ax46.s0": {
+  "status": "word",
+  "words": [
+   "fra:exotique"
+  ],
+  "note": "from fruits exotiques; single fruits by name"
+ },
+ "ax47.s1": {
+  "status": "word",
+  "words": [
+   "fra:pomme blette"
+  ],
+  "note": "stock name of the oxidised apple note; fresh apple, pear and quince by name"
+ },
+ "ax47.s2": {
+  "status": "word",
+  "words": [
+   "fra:noyau"
+  ],
+  "note": "kernel, almondy"
+ },
+ "ax48": {
+  "status": "word",
+  "words": [
+   "fra:fruits secs"
+  ],
+  "note": "one term for dried fruit and nuts together"
+ },
+ "ax48.s3": {
+  "status": "word",
+  "words": [
+   "fra:fruits confits",
+   "fra:rôti"
+  ],
+  "note": "candied fruit, and le rôti of botrytised wine"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "fra:fragrance",
+   "fra:poudré"
+  ],
+  "note": "perfumery"
+ },
+ "ax49.s6": {
+  "status": "word",
+  "words": [
+   "fra:terpénique"
+  ],
+  "note": "adjective from the compound family, trade use"
+ },
+ "ax50.s4": {
+  "status": "word",
+  "words": [
+   "fra:buis"
+  ],
+  "note": "stock Sauvignon descriptor"
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "fra:camphré",
+   "fra:réglissé",
+   "fra:médicinal"
+  ],
+  "note": "camphor, liquorice, and a pharmacy smell"
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "fra:poivron vert"
+  ],
+  "note": "stock Cabernet descriptor"
+ },
+ "ax53.s0": {
+  "status": "word",
+  "words": [
+   "fra:truffé"
+  ],
+  "note": "truffle only; other mushrooms by odeur de champignon"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "fra:malté"
+  ],
+  "note": "malt; rice and popcorn by name"
+ },
+ "ax58.s4": {
+  "status": "word",
+  "words": [
+   "fra:biscuité"
+  ],
+  "note": "trade word for the dry biscuit note"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "fra:caramélisé",
+   "fra:miellé",
+   "fra:gourmand"
+  ],
+  "note": "caramélisé covers taste as well as the cooking"
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "fra:caramélisé",
+   "fra:praliné"
+  ],
+  "note": "caramel, and caramel with nuts"
+ },
+ "ax59.s3": {
+  "status": "word",
+  "words": [
+   "fra:bonbon anglais"
+  ],
+  "note": "fruit drops, stock descriptor of nouveau wines and rosés"
+ },
+ "ax59.s4": {
+  "status": "word",
+  "words": [
+   "fra:caramélisé"
+  ],
+  "note": "onions, apples, endives"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "fra:lacté",
+   "fra:beurré"
+  ],
+  "note": "fresh milk without sourness, and butter or diacetyl"
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "fra:alcooleux",
+   "fra:raide",
+   "fra:décaper"
+  ],
+  "note": "alcohol standing out in wine, and rough spirits"
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "fra:houblonné"
+  ],
+  "note": "hops; yeast by odeur de levure"
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "fra:vinaigré",
+   "fra:acétique"
+  ],
+  "note": "vinegar; pickles by name"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "fra:sauvagin"
+  ],
+  "note": "wild waterfowl only; poultry and egg by name"
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "fra:urineux"
+  ],
+  "note": "badly prepared kidneys; blood and liver by name"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "fra:soufré",
+   "fra:pierre à fusil"
+  ],
+  "note": "struck match in sulphited wine; incense and candle by name"
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "fra:pétrolé",
+   "fra:chimique"
+  ],
+  "note": "Riesling petrol note, and anything that tastes of chemicals"
+ },
+ "ax81": {
+  "status": "word",
+  "words": [
+   "fra:manquer de sel"
+  ],
+  "note": "undersalted, as a fixed phrase; oversalted is only trop salé"
+ },
+ "ax83": {
+  "status": "word",
+  "words": [
+   "fra:chloré",
+   "fra:calcaire",
+   "fra:sulfureux",
+   "fra:plat#2"
+  ],
+  "note": "tap water and spa water"
+ },
+ "ax85": {
+  "status": "word",
+  "words": [
+   "fra:prendre à la gorge",
+   "fra:âcre",
+   "fra:irritant",
+   "fra:suffocant",
+   "fra:gratter la gorge"
+  ],
+  "note": "from everyday phrase to standard term"
+ },
+ "ax86": {
+  "status": "word",
+  "words": [
+   "fra:détrempé",
+   "fra:imbibé"
+  ],
+  "note": "ruined by liquid against soaked on purpose"
+ },
+ "ax87": {
+  "status": "word",
+  "words": [
+   "fra:texture",
+   "fra:consistance",
+   "fra:grain"
+  ],
+  "note": "no homely general word for mouthfeel; toucher de bouche is wine talk, not carded"
+ },
+ "ax90": {
+  "status": "word",
+  "words": [
+   "fra:sillage",
+   "fra:bouffée",
+   "fra:tenace",
+   "fra:fermé",
+   "fra:ouvert",
+   "fra:expressif",
+   "fra:muet",
+   "fra:effluve"
+  ],
+  "note": "wine and perfume supply most of them"
+ },
+ "ax93": {
+  "status": "word",
+  "words": [
+   "fra:désaltérant",
+   "fra:ravigotant",
+   "fra:déboucher le nez",
+   "fra:roboratif"
+  ],
+  "note": "thirst, energy, a cleared nose"
+ },
+ "ax94": {
+  "status": "word",
+  "words": [
+   "fra:échauffant",
+   "fra:rafraîchissant"
+  ],
+  "note": "old household dietetics, now fading"
+ },
+ "ax89": {
+  "status": "word",
+  "words": [
+   "fra:odeur de verrat",
+   "fra:sauvagin",
+   "fra:caprin"
+  ],
+  "note": "boar, waterfowl and goat each have a word; no general word for raw animal odour"
+ },
+ "ax91": {
+  "status": "word",
+  "words": [
+   "fra:net",
+   "fra:franc"
+  ],
+  "note": "clean, without fault, against écœurant for cloying; the French sense is purity rather than lightness"
+ }
+}

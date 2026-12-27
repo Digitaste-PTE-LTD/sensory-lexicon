@@ -1,0 +1,45 @@
+{
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够：缺盐、正好、过量。说的是调味的度，不是咸味的种类。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. It judges the seasoning, not a kind of saltiness."
+  },
+  "words": [
+   "ita:sciapo",
+   "ita:sciocco",
+   "ita:dolce di sale",
+   "ita:giusto di sale"
+  ],
+  "why": "Same key as the Spanish proposal. Italian has a separate word for missing salt in Rome and in Tuscany, a fixed phrase for light salting and one for salt exactly right. General blandness loses the cause, and the salty anchors describe only salt that is present."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "既不冰也不热，就是所处环境的温度，点水、上奶酪时是单独的一个选项。",
+   "en": "Neither chilled nor heated, at the temperature of the place; a choice in its own right when ordering water or serving cheese."
+  },
+  "words": [
+   "ita:a temperatura ambiente"
+  ],
+  "why": "Same key as the Spanish proposal. The question fredda o a temperatura ambiente is routine in Italian bars, and the anchors hold only degrees of cold and of hot."
+ },
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜，无糖",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "尝不出甜味，或没有放糖。是与“甜”相对的一档，不等于苦、酸或咸。",
+   "en": "Without perceptible sweetness, or with no sugar added. The step opposite sweet, not the same as bitter, sour or salty."
+  },
+  "words": [
+   "ita:secco#2",
+   "ita:amaro#2"
+  ],
+  "why": "Same key as the English proposal. Italian names the absence of sweetness by two metaphors, dry for wine and bitter for coffee; anchored to sweet or bitter, both would be misread."
+ }
+}

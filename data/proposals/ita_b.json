@@ -1,0 +1,30 @@
+{
+ "raw-animal-odour": {
+  "domain": "aroma",
+  "zh": "生腥残味",
+  "en": "Raw animal odour",
+  "desc": {
+   "zh": "生蛋、生鱼、生肉共有的腥气，尤其是洗过之后仍留在碗碟、杯子和手上的那股味。说的是“未经烹制的动物气”，不分鱼、肉、蛋。",
+   "en": "The smell shared by raw egg, fish and meat, above all the residue that stays on plates, glasses and hands after washing. It names uncooked animal matter as such, whether egg, fish or flesh."
+  },
+  "words": [
+   "ita:freschino",
+   "ita:lezzo"
+  ],
+  "why": "The base splits this smell between fish (ax64.s1), poultry and egg (ax62.s1) and meat (ax62.s0). Italian regional words treat it as one quality. Same key as the Arabic proposal, so the two can be merged."
+ },
+ "texture-general": {
+  "domain": "texture",
+  "zh": "口感统称",
+  "en": "General texture terms",
+  "desc": {
+   "zh": "统称质地和口感的词。它们不说是哪一种口感，只说“这个食物摸起来、嚼起来怎样”这件事本身。",
+   "en": "Cover terms for how a food feels to the hand and in the mouth. They name the dimension itself and not any one texture."
+  },
+  "words": [
+   "ita:consistenza",
+   "ita:struttura"
+  ],
+  "why": "ax70 holds cover terms for taste and smell only, and every texture axis names one particular texture. Same key as the Japanese proposal, so the two can be merged."
+ }
+}

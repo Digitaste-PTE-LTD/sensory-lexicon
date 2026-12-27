@@ -1,0 +1,527 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "jpn:甘い",
+   "jpn:甘み",
+   "jpn:甘ったるい",
+   "jpn:甘辛い",
+   "jpn:甘じょっぱい",
+   "jpn:甘酸っぱい",
+   "jpn:甘口"
+  ],
+  "note": "Core adjective plus a rich set of compounds; also means weak in salt or heat."
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Kinds of sugar are named by source: 黒糖の甘さ, はちみつの甘さ, noun + の甘さ."
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named by source: 人工甘味料の甘さ, ステビアの甘さ. No settled taste word."
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "jpn:甘ったるい",
+   "jpn:甘み",
+   "jpn:甘酸っぱい"
+  ],
+  "note": "Cloying and natural sweetness have words. No word matches Mandarin huigan; 後味が甘い is a free phrase."
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "jpn:酸っぱい",
+   "jpn:酸味",
+   "jpn:酸い",
+   "jpn:甘酸っぱい"
+  ],
+  "note": "酸い survives in the west and in idioms."
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Acid name + の酸味, technical (クエン酸の酸味, 乳酸の酸味)."
+ },
+ "ax01.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Source + の酸味 (酢の酸味, 発酵の酸味)."
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "jpn:酸っぱい"
+  ],
+  "note": "Puckering is part of 酸っぱい. No settled word for teeth on edge as an effect of acid: 歯が浮く exists but is mostly figurative or dental."
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "jpn:甘酸っぱい",
+   "jpn:尖る",
+   "jpn:酸味",
+   "jpn:さっぱり"
+  ],
+  "note": "Sharp acidity is said by metaphor (尖る, 角がある)."
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "jpn:苦い",
+   "jpn:ほろ苦い",
+   "jpn:苦渋味"
+  ],
+  "note": "Core adjective."
+ },
+ "ax02.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Compound names only (カフェインの苦味, ホップの苦味)."
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Source + の苦味 (ゴーヤーの苦味, 焦げの苦味)."
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "jpn:ほろ苦い",
+   "jpn:苦渋味",
+   "jpn:えぐい"
+  ],
+  "note": "Pleasant faint bitterness has its own everyday word."
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "jpn:しょっぱい",
+   "jpn:塩辛い",
+   "jpn:辛い",
+   "jpn:塩気",
+   "jpn:塩味",
+   "jpn:水くさい"
+  ],
+  "note": "East-west split: しょっぱい in the east, 辛い in the west; くどい in Hokuriku."
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [
+   "jpn:塩味"
+  ],
+  "note": "Salt kinds by source: 海塩, 岩塩, 藻塩. 塩味 also means seasoned with salt only."
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "jpn:甘塩"
+  ],
+  "note": "甘塩 names a light cure; otherwise source + の塩気."
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "jpn:甘辛い",
+   "jpn:甘じょっぱい",
+   "jpn:甘塩",
+   "jpn:塩角",
+   "jpn:塩辛い"
+  ],
+  "note": "The unblended edge of salt, 塩角, has a word with no English match."
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "jpn:うま味",
+   "jpn:旨い",
+   "jpn:旨口",
+   "jpn:だしが効いている"
+  ],
+  "note": "The international term comes from here."
+ },
+ "ax04.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Compound names only (グルタミン酸, イノシン酸)."
+ },
+ "ax04.s1": {
+  "status": "word",
+  "words": [
+   "jpn:だしが効いている",
+   "jpn:うま味"
+  ],
+  "note": "Otherwise source + のうま味 (昆布のうま味)."
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "jpn:旨口",
+   "jpn:余韻"
+  ],
+  "note": "旨口 is a sake style term."
+ },
+ "ax05": {
+  "status": "word",
+  "words": [
+   "jpn:こく",
+   "jpn:あじくーたー",
+   "jpn:深み"
+  ],
+  "note": "こく is the everyday word behind the scientific term kokumi."
+ },
+ "ax05.s0": {
+  "status": "word",
+  "words": [
+   "jpn:こく"
+  ],
+  "note": "The word is said of all the exemplars: aged cheese, stock, garlic."
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "jpn:金気"
+  ],
+  "note": "Older domestic word; 金属味 and 鉄の味 are transparent source phrases."
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [
+   "jpn:金気"
+  ],
+  "note": "Blood and tins: 血の味, 缶の味, noun + の味."
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [
+   "jpn:甘み"
+  ],
+  "note": "No taste word. The sweetness of chewed rice is called 甘み; brewers have 糊味 (norimi, pasty) in one trade glossary, not carded."
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Source only: ご飯の甘み, 芋の甘み."
+ },
+ "ax08": {
+  "status": "none",
+  "words": [],
+  "note": "Hard and soft water are named (硬水, 軟水) and felt as 硬い or やわらかい, but no settled taste word was found for calcium."
+ },
+ "ax08.s0": {
+  "status": "none",
+  "words": [],
+  "note": "As above."
+ },
+ "ax09": {
+  "status": "source_only",
+  "words": [
+   "jpn:灰汁"
+  ],
+  "note": "灰汁 began as lye but now names harshness, not alkalinity. Alkaline noodles: かんすい臭, a source-based smell word."
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "かんすい臭 (alkaline noodles), 石鹸のような (soapy). No dedicated word like Mandarin jianwei in general use."
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "jpn:辛い",
+   "jpn:辛味",
+   "jpn:激辛",
+   "jpn:ピリ辛",
+   "jpn:ひりひり"
+  ],
+  "note": "One adjective covers chilli, wasabi, radish, salt (west) and dry alcohol."
+ },
+ "ax10.s0": {
+  "status": "source_only",
+  "words": [
+   "jpn:辛味"
+  ],
+  "note": "Source + の辛さ or の辛味 (唐辛子の辛さ, しょうがの辛味)."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "jpn:甘口",
+   "jpn:中辛",
+   "jpn:辛口",
+   "jpn:激辛",
+   "jpn:ピリ辛"
+  ],
+  "note": "A commercial scale printed on packaging; 大辛 is a further step, not carded."
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "jpn:じわじわ",
+   "jpn:ひりひり",
+   "jpn:ぴりっと",
+   "jpn:かっと",
+   "jpn:いがらっぽい"
+  ],
+  "note": "Time and quality are given by sound-symbolic words, place by adding the body part (舌, 唇, のど)."
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "jpn:つんと",
+   "jpn:鼻に抜ける",
+   "jpn:辛味"
+  ],
+  "note": "つんと keeps nasal sting apart from chilli burn, though both are 辛い."
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "jpn:つんと"
+  ],
+  "note": "Said of wasabi, mustard, vinegar and ammonia alike."
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "jpn:しびれる",
+   "jpn:びりびり",
+   "jpn:ぴりぴり",
+   "jpn:シビ辛"
+  ],
+  "note": "No taste adjective like Mandarin ma; a verb of bodily numbness and mimetics are used."
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "jpn:シビ辛"
+  ],
+  "note": "Recent coinage for mala; otherwise source + のしびれ."
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "jpn:びりびり",
+   "jpn:ぴりぴり",
+   "jpn:ぴりっと"
+  ],
+  "note": "Graded by voicing: ぴり, びり."
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "jpn:しびれる"
+  ],
+  "note": "The same verb covers tingling and loss of feeling."
+ },
+ "ax13.s0": {
+  "status": "word",
+  "words": [
+   "jpn:しびれる"
+  ],
+  "note": "麻痺する is medical and not carded."
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "jpn:すーすー",
+   "jpn:清涼感",
+   "jpn:さわやか"
+  ],
+  "note": "Mimetic for menthol airiness."
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "ミント, ハッカ, メントール + の清涼感."
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "jpn:すーすー",
+   "jpn:清涼感"
+  ],
+  "note": "No separate words for tongue, throat or breath cooling."
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "jpn:ぽかぽか",
+   "jpn:かっと"
+  ],
+  "note": "Gentle glow against sudden flare."
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "jpn:ぽかぽか",
+   "jpn:かっと"
+  ],
+  "note": "Ginger and alcohol respectively."
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "jpn:しゅわしゅわ",
+   "jpn:気が抜ける"
+  ],
+  "note": "炭酸 is the source noun."
+ },
+ "ax16.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "炭酸の刺激, ビールの泡."
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "jpn:しゅわしゅわ",
+   "jpn:気が抜ける",
+   "jpn:ぴりぴり"
+  ],
+  "note": "Also label terms 微炭酸 and 強炭酸, checked but not carded for lack of a source."
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "jpn:冷たい",
+   "jpn:きんきん",
+   "jpn:ひんやり"
+  ],
+  "note": "Ambient cold is a different word, 寒い."
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "jpn:きんきん",
+   "jpn:ひんやり",
+   "jpn:冷たい",
+   "jpn:花冷え",
+   "jpn:冷や"
+  ],
+  "note": "Sake adds a set of named temperatures."
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Dishes are named with 冷やし or 冷製 + dish; the forms of cold have no taste word."
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "jpn:熱い",
+   "jpn:温かい",
+   "jpn:熱々"
+  ],
+  "note": "No separate adjective for scalding."
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "jpn:熱々",
+   "jpn:温かい",
+   "jpn:ぬるい",
+   "jpn:人肌",
+   "jpn:ほかほか",
+   "jpn:常温",
+   "jpn:猫舌"
+  ],
+  "note": "猫舌 names the eater who cannot take heat."
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "jpn:熱燗",
+   "jpn:ぬる燗",
+   "jpn:ほかほか"
+  ],
+  "note": "Warmed sake has its own terms."
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "jpn:濃い",
+   "jpn:薄い",
+   "jpn:濃厚",
+   "jpn:淡い",
+   "jpn:淡白",
+   "jpn:薄味",
+   "jpn:水っぽい",
+   "jpn:こってり",
+   "jpn:あじくーたー"
+  ],
+  "note": "Finely graded at both ends."
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "jpn:こく",
+   "jpn:まろやか",
+   "jpn:まるい",
+   "jpn:まったり",
+   "jpn:ふくよか",
+   "jpn:重い",
+   "jpn:軽い",
+   "jpn:濃醇"
+  ],
+  "note": "Dense, much of it from sake tasting."
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "jpn:調和",
+   "jpn:塩梅",
+   "jpn:深み",
+   "jpn:雑味",
+   "jpn:隠し味",
+   "jpn:引き締まる"
+  ],
+  "note": "Layering is mostly said with 深み or with free words such as 複雑 and 奥行き."
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "jpn:きれ",
+   "jpn:余韻",
+   "jpn:後味",
+   "jpn:じわじわ"
+  ],
+  "note": "Both the prized short finish (きれ) and the prized long one (余韻) are named."
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "jpn:箸が進む",
+   "jpn:味がしみる",
+   "jpn:口直し",
+   "jpn:後を引く",
+   "jpn:もたれる",
+   "jpn:さっぱり"
+  ],
+  "note": "Phrases rather than adjectives."
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "jpn:おいしい",
+   "jpn:旨い",
+   "jpn:まずい",
+   "jpn:風味",
+   "jpn:癖",
+   "jpn:ほっぺたが落ちる"
+  ],
+  "note": "味 and 味わい are the plain cover nouns, not carded."
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "jpn:なれる",
+   "jpn:ひねる",
+   "jpn:気が抜ける"
+  ],
+  "note": "Good and bad ageing are separate verbs; 熟成 is the neutral technical noun."
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "lanc2020": {
+  "cite": "Lynott, D., Connell, L., Brysbaert, M., Brand, J., & Carney, J. (2020). The Lancaster Sensorimotor Norms: multidimensional measures of perceptual and action strength for 40,000 English words. Behavior Research Methods, 52, 1271-1291. Full data table read in a public GitHub copy of the OSF file (julianeugarten/Lancaster-Sensorimotor-Norms).",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7280349",
+  "type": "dataset",
+  "licence": "CC BY 4.0"
+ },
+ "slw2018": {
+  "cite": "Strik Lievers, F., & Winter, B. (2018). Sensory language across lexical categories. Lingua. Word list first built by Strik Lievers (2015), read in the data repository of Winter's Sensory Linguistics (bodowinter/sensory_linguistics).",
+  "url": "https://github.com/bodowinter/sensory_linguistics",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "dravnieks1985": {
+  "cite": "Dravnieks, A. (1985). Atlas of odor character profiles. ASTM Data Series 61. ASTM. The 146 descriptors read in the Pyrfume data archive.",
+  "url": "https://github.com/pyrfume/pyrfume-data/tree/main/dravnieks_1985",
+  "type": "dataset",
+  "licence": "cited as reference only"
+ },
+ "croijmans2020": {
+  "cite": "Croijmans, I., Hendrickx, I., Lefever, E., Majid, A., & van den Bosch, A. (2020). Uncovering the language of wine experts. Natural Language Engineering. Terms read in Figure 7 and Table 7.",
+  "url": "https://eprints.whiterose.ac.uk/171595/1/uncovering_the_language_of_wine_experts.pdf",
+  "type": "journal article",
+  "licence": "CC BY-NC 4.0"
+ },
+ "gawel2000": {
+  "cite": "Gawel, R., Oberholster, A., & Francis, I. L. (2000). A mouth-feel wheel: terminology for communicating the mouth-feel characteristics of red wine. Australian Journal of Grape and Wine Research, 6(3), 203-207. Wheel read as reproduced in Croijmans et al. (2020), Figure 6.",
+  "url": "https://eprints.whiterose.ac.uk/171595/1/uncovering_the_language_of_wine_experts.pdf",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "pea2024": {
+  "cite": "Lara, S. W., & Tsiami, A. (2024). A lexicon of descriptive sensory terms for peas (Pisum sativum L.): a systematic review. Foods, 13(14), 2290.",
+  "url": "https://doi.org/10.3390/foods13142290",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "malt2022": {
+  "cite": "Su, X., Yu, M., Wu, S., Ma, M., Su, H., Guo, F., Bian, Q., & Du, T. (2022). Sensory lexicon and aroma volatiles analysis of brewing malt. npj Science of Food, 6, 20.",
+  "url": "https://doi.org/10.1038/s41538-022-00135-5",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "mush2020": {
+  "cite": "Chun, S., Chambers, E., & Han, I. (2020). Development of a sensory flavor lexicon for mushrooms and subsequent characterization of fresh and dried mushrooms. Foods, 9(8), 980.",
+  "url": "https://doi.org/10.3390/foods9080980",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "tea2018": {
+  "cite": "Kim, J. H., Lee, J. H., Choi, Y. K., & Chun, S. S. (2018). A lexicon for descriptive sensory evaluation of blended tea. Preventive Nutrition and Food Science, 23(4), 364-373.",
+  "url": "https://doi.org/10.3746/pnf.2018.23.4.364",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ }
+}

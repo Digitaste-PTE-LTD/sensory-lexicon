@@ -1,0 +1,517 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "ita:dolce"
+  ],
+  "note": "basic taste word"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "ita:zuccheroso"
+  ],
+  "note": "honey, syrup and caramel through mielato, sciropposo, caramelloso or sa di miele; no card written for these"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "retrogusto di dolcificante, di saccarina, di liquirizia; no taste word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "ita:dolciastro",
+   "ita:stucchevole",
+   "ita:zuccheroso",
+   "ita:abboccato",
+   "ita:amabile"
+  ],
+  "note": "suffix -astro marks unpleasant sweetness; two graded wine terms for faint and gentle sweetness; no word for a clean sweetness or for sweetness returning after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "ita:acido",
+   "ita:acidità",
+   "ita:agro",
+   "ita:aspro",
+   "ita:acidulo",
+   "ita:asprigno",
+   "ita:brusco"
+  ],
+  "note": "finely divided: neutral acido, clean agro, rough aspro"
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "acidità citrica, malica, lattica, acetica, built on the acid"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "ita:all'agro",
+   "ita:agro",
+   "ita:acerbo",
+   "ita:spunto"
+  ],
+  "note": "lemon or vinegar dressing, unripe fruit, wine turning to vinegar; yogurt and pickle sourness only through the source"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "ita:allegare i denti",
+   "ita:legare i denti",
+   "ita:agro"
+  ],
+  "note": "fixed verb phrases for teeth on edge; legare i denti is carded in part B"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "ita:acidulo",
+   "ita:asprigno",
+   "ita:aspro",
+   "ita:agrodolce",
+   "ita:brusco",
+   "ita:fresco#2",
+   "ita:vivace",
+   "ita:pungente"
+  ],
+  "note": "fresco is the tasting term for good acidity"
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "ita:amaro",
+   "ita:amarognolo",
+   "ita:amaricante"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; compound names only (chinino, caffeina); amaricante names the function of an ingredient"
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [
+   "ita:amaricante"
+  ],
+  "note": "amaro di carciofo, di cicoria, di caffè; no word tied to one source. The noun un amaro is the liqueur"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "ita:amarognolo",
+   "ita:ammandorlato",
+   "ita:amaro come il fiele"
+  ],
+  "note": "pleasant faint bitterness and the bitter-almond finish both have a word; no word for bitterness that turns sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "ita:salato"
+  ],
+  "note": ""
+ },
+ "ax03.s0": {
+  "status": "none",
+  "words": [],
+  "note": "kinds of salt are named (sale grosso, fior di sale) but give no taste word"
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [
+   "ita:salamoia"
+  ],
+  "note": "sa di acciuga, di mare, di prosciutto; salamoia is brine used as an exaggeration for oversalting"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "ita:saporito#2",
+   "ita:sapido",
+   "ita:salmastro",
+   "ita:salamoia",
+   "ita:dolce di sale",
+   "ita:salato"
+  ],
+  "note": "scale runs from dolce di sale to salamoia; see the proposal salt-level"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "ita:umami"
+  ],
+  "note": "loanword; everyday speech uses saporito, which is not limited to umami"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "glutammato is only the name of the additive"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di brodo, di dado (stock cube), di funghi"
+ },
+ "ax04.s2": {
+  "status": "unsure",
+  "words": [
+   "ita:sapido"
+  ],
+  "note": "sapido and saporito reach towards savoury fullness but neither names a quality of umami as such"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; corposo is the nearest and belongs to body"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "ita:metallico"
+  ],
+  "note": "listed defect in olive oil tasting"
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di ferro, di sangue, di latta"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "no taste word; farinoso is texture"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di farina, sa di crudo, said of undercooked flour"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "ita:acqua dura"
+  ],
+  "note": "names the water, not an isolated taste"
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "ita:acqua dura"
+  ],
+  "note": "hard water; otherwise sa di calcare"
+ },
+ "ax09": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di sapone, di bicarbonato; saponoso describes consistency, alcalino is chemistry"
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di sapone, di bicarbonato"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "ita:piccante",
+   "ita:pizzicare",
+   "ita:pizzicore",
+   "ita:ascuante",
+   "ita:forte"
+  ],
+  "note": "one general word, piccante, stretched over chilli, oil and aged cheese"
+ },
+ "ax10.s0": {
+  "status": "source_only",
+  "words": [
+   "ita:piccante"
+  ],
+  "note": "no word for one source; piccante di pepe, di zenzero. Regional il forte is a name for chilli itself"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "ita:pizzichino",
+   "ita:piccante#3",
+   "ita:ascuante",
+   "ita:all'arrabbiata",
+   "ita:dolce#2"
+  ],
+  "note": "low end pizzichino, mild opposite dolce; the high end uses molto piccante or a dish style"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "ita:piccante#2",
+   "ita:bruciare",
+   "ita:raschiare la gola"
+  ],
+  "note": "the throat is well served; lips and tongue tip have no word"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "ita:pungente",
+   "ita:pizzicore",
+   "ita:pizzicare"
+  ],
+  "note": "pungente (part B card) for smells and vinegar; no adjective separates mustard heat from chilli heat"
+ },
+ "ax11.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di senape, di cren, di cipolla cruda; De Mauro lists senapato only for medicinal preparations"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "ita:formicolio"
+  ],
+  "note": "borrowed from pins and needles in the limbs; no native taste word"
+ },
+ "ax12.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no tingling spice is traditional in the kitchens of the area"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "ita:formicolio"
+  ],
+  "note": ""
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "ita:addormentare la bocca"
+  ],
+  "note": "a colloquial verb phrase"
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word tied to a stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "ita:mentolato",
+   "ita:rinfrescante"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "ita:mentolato"
+  ],
+  "note": ""
+ },
+ "ax14.s1": {
+  "status": "unsure",
+  "words": [],
+  "note": "freschezza and fresco are said of mint, but in tasting language they mean acidity; no settled quality word established"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "ita:caldo#2",
+   "ita:scaldare"
+  ],
+  "note": "tasting term for alcohol and the everyday verb for broth or spirits"
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "ita:scaldare",
+   "ita:caldo#2"
+  ],
+  "note": "spices that warm have no separate word"
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "ita:frizzante",
+   "ita:gassato",
+   "ita:mosso"
+  ],
+  "note": "with fermo and liscio for the absence of gas"
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "ita:gassato",
+   "ita:bollicine"
+  ],
+  "note": ""
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "ita:mosso",
+   "ita:sgasato",
+   "ita:vivace",
+   "ita:pizzicare",
+   "ita:pizzichino",
+   "ita:pizzicore",
+   "ita:frizzante",
+   "ita:bollicine"
+  ],
+  "note": "perlage, a French loan, names the look of a fine stream of bubbles"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "ita:freddo"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "ita:fresco",
+   "ita:ghiacciato",
+   "ita:diaccio"
+  ],
+  "note": "see also the proposal room-temperature"
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "forms are dish names: granita, sorbetto, gelato, ghiacciolo"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "ita:caldo"
+  ],
+  "note": ""
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "ita:tiepido",
+   "ita:bollente",
+   "ita:scottare",
+   "ita:bruciare"
+  ],
+  "note": ""
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "ita:a scottadito",
+   "ita:riscaldato"
+  ],
+  "note": "also appena sfornato, a free phrase"
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "ita:insipido",
+   "ita:scipito",
+   "ita:sciapo",
+   "ita:sciocco",
+   "ita:non sapere di niente",
+   "ita:intenso",
+   "ita:forte",
+   "ita:delicato",
+   "ita:saporito",
+   "ita:piatto",
+   "ita:ristretto",
+   "ita:lungo",
+   "ita:annacquato",
+   "ita:brodaglia",
+   "ita:sciacquabudella",
+   "ita:leggero"
+  ],
+  "note": "weak end finely divided, with regional words for missing salt"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "ita:corposo",
+   "ita:rotondo",
+   "ita:struttura"
+  ],
+  "note": "struttura is a part B card; robusto and di corpo also exist"
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "ita:equilibrato",
+   "ita:armonico",
+   "ita:complesso",
+   "ita:sposarsi"
+  ],
+  "note": "equilibrato and armonico are separate grades in wine tasting"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "ita:retrogusto",
+   "ita:persistente",
+   "ita:corto",
+   "ita:tornare su"
+  ],
+  "note": "no word for pleasant sweetness returning in the throat"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "ita:stuzzicante",
+   "ita:acquolina in bocca",
+   "ita:una tira l'altra",
+   "ita:pulire la bocca",
+   "ita:rifarsi la bocca",
+   "ita:goloso",
+   "ita:sfizioso",
+   "ita:fare la scarpetta",
+   "ita:pesante",
+   "ita:leggero",
+   "ita:beverino",
+   "ita:insaporire",
+   "ita:stucchevole",
+   "ita:tornare su"
+  ],
+  "note": "rich field: appetite, moreishness, palate cleansing, digestion and mopping the plate"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "ita:sapore",
+   "ita:gusto",
+   "ita:sapere di",
+   "ita:gustoso",
+   "ita:saporito",
+   "ita:buono",
+   "ita:squisito",
+   "ita:cattivo",
+   "ita:schifoso",
+   "ita:genuino",
+   "ita:leccarsi i baffi"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "ita:stagionato",
+   "ita:stantio",
+   "ita:piccante#3"
+  ],
+  "note": "invecchiato for wine and vinegar; stantio is a part B card"
+ }
+}

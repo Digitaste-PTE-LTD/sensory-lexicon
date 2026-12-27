@@ -1,0 +1,1177 @@
+{
+ "taste": {
+  "n": "Rasa",
+  "desc": "Rasa dasar dan kandidat rasa yang ditangkap reseptor di lidah."
+ },
+ "chem": {
+  "n": "Kemestesis",
+  "desc": "Pedas membakar, kebas, dingin, dan semriwing soda yang dihantarkan saraf trigeminal."
+ },
+ "temp": {
+  "n": "Suhu",
+  "desc": "Dingin dan panasnya makanan di dalam mulut."
+ },
+ "texture": {
+  "n": "Tekstur dan sensasi mulut",
+  "desc": "Sensasi mekanis, permukaan, dan perubahan fase saat menggigit, mengunyah, dan menelan."
+ },
+ "aroma": {
+  "n": "Aroma",
+  "desc": "Dua puluh satu keluarga bau yang tercium lewat hidung depan maupun lewat belakang rongga mulut."
+ },
+ "whole": {
+  "n": "Cita rasa utuh",
+  "desc": "Bukan satu rasa, bau, atau tekstur, melainkan kekuatan, struktur, waktu, dan efek cita rasa secara keseluruhan."
+ },
+ "ax00": {
+  "n": "Manis",
+  "desc": "Isyarat gula dan energi, kesukaan pertama yang dipelajari lidah. Bayi baru lahir tersenyum karenanya, dan inilah rasa yang paling sedikit perlu dipelajari.",
+  "group": "Rasa dengan reseptor"
+ },
+ "ax01": {
+  "n": "Asam",
+  "desc": "Tusukan keasaman yang menandakan belum matang, terfermentasi, atau segar. Bisa menyegarkan atau memperingatkan, tergantung kadar dan pasangannya.",
+  "group": "Rasa dengan reseptor"
+ },
+ "ax02": {
+  "n": "Pahit",
+  "desc": "Ditakuti sejak lahir dan baru dipelajari kemudian, nada dasar kopi dan teh. Kebanyakan orang baru menikmatinya setelah dewasa, dan tiap orang mempelajari pahit yang berbeda.",
+  "group": "Rasa dengan reseptor"
+ },
+ "ax03": {
+  "n": "Asin",
+  "desc": "Rasa mineral dan elektrolit yang mendorong semua rasa lain ke depan. Terlalu sedikit terasa hambar, terlalu banyak menutupi segalanya; titik yang pas sangat sempit.",
+  "group": "Rasa dengan reseptor"
+ },
+ "ax04": {
+  "n": "Umami",
+  "desc": "Rasa penuh dari glutamat dan nukleotida, rasa kaldu dan pematangan. Membuat orang ingin satu suap lagi, dorongan terakhir sebelum kenyang.",
+  "group": "Rasa dengan reseptor"
+ },
+ "ax05": {
+  "n": "Kokumi",
+  "desc": "Bukan rasa tersendiri, melainkan sensasi yang membuat rasa lain lebih tebal, lebih panjang, dan lebih bulat. Para pembuat fermentasi Jepang yang pertama menamainya, dan yang digambarkannya ketebalan, bukan rasa.",
+  "group": "Kandidat rasa"
+ },
+ "ax06": {
+  "n": "Logam",
+  "desc": "Kesan kaleng dan darah dari ion besi dan tembaga. Kebanyakan orang tidak suka, tetapi pada sosis darah dan sebagian wine merah ia menjadi gaya.",
+  "group": "Kandidat rasa"
+ },
+ "ax07": {
+  "n": "Berpati",
+  "desc": "Malto-oligosakarida yang dilepaskan amilase air liur, rasa nasi dan bagian dalam roti. Teori rasa Barat lama mengabaikannya, sedangkan meja makan Asia selalu mengenalinya.",
+  "group": "Kandidat rasa"
+ },
+ "ax08": {
+  "n": "Kalsium",
+  "desc": "Kalsium dalam air sadah dan sayuran hijau tua, sedikit pahit dan sedikit sepat. Statusnya sebagai rasa masih diperdebatkan, tetapi lidah jelas membedakan air sadah dari air lunak.",
+  "group": "Kandidat rasa"
+ },
+ "ax09": {
+  "n": "Basa",
+  "desc": "Kesan licin seperti sabun dari pH tinggi, seperti pada mi alkali dan telur pitan. Lebih mirip peringatan sentuhan bahwa pH makanan tidak seharusnya begini.",
+  "group": "Kandidat rasa"
+ },
+ "ax10": {
+  "n": "Pedas",
+  "desc": "Rasa terbakar dari kapsaisin, dihantarkan reseptor nyeri, bukan rasa. Ini rasa sakit, dan manusia belajar mencarinya.",
+  "group": "Kemestesis"
+ },
+ "ax11": {
+  "n": "Menyengat",
+  "desc": "Sengatan yang melesat ke hidung, seperti mustar, wasabi, dan bawang mentah. Dari mulut langsung ke hidung, lalu hilang dalam hitungan detik.",
+  "group": "Kemestesis"
+ },
+ "ax12": {
+  "n": "Getar kebas",
+  "desc": "Getaran lada Sichuan, ilusi sentuhan di sekitar 50 hertz. Bibir terasa seperti dialiri listrik lemah.",
+  "group": "Kemestesis"
+ },
+ "ax13": {
+  "n": "Kebas",
+  "desc": "Sensasi yang menumpul, seperti cengkih dan mentol berdosis tinggi. Dokter gigi dan cengkih sama-sama memakainya untuk menyingkirkan sensasi sejenak.",
+  "group": "Kemestesis"
+ },
+ "ax14": {
+  "n": "Sejuk",
+  "desc": "Mentol mengelabui reseptor dingin; suhunya tetap, rasa dinginnya datang. Salah satu ilusi paling umum di mulut.",
+  "group": "Kemestesis"
+ },
+ "ax15": {
+  "n": "Hangat",
+  "desc": "Kehangatan tanpa rasa terbakar, seperti kayu manis, jahe, dan alkohol berkadar rendah. Nada dasar yang sama pada minuman beralkohol dan rempah musim dingin.",
+  "group": "Kemestesis"
+ },
+ "ax16": {
+  "n": "Karbonasi",
+  "desc": "Karbon dioksida yang menusuk lidah, asam yang lebih terasa sebagai sentuhan. Rangsangan rangkap tiga: sentuhan, asam, dan bunyi.",
+  "group": "Kemestesis"
+ },
+ "ax17": {
+  "n": "Sedingin es",
+  "desc": "Suhu rendah itu sendiri, yang mengetatkan aroma dan memperlambat manis. Ia meredam manis dan pahit, itulah sebabnya minuman es cenderung lebih banyak gulanya.",
+  "group": "Suhu"
+ },
+ "ax18": {
+  "n": "Panas",
+  "desc": "Suhu tinggi itu sendiri, yang mendorong keluar senyawa volatil dan memperkuat aroma. Membuat aroma lebih lantang dan pedas makin pedas.",
+  "group": "Suhu"
+ },
+ "ax19": {
+  "n": "Berlemak",
+  "desc": "Lapisan dan panjangnya rasa lemak, belakangan diusulkan sebagai rasa keenam. Tanpanya, banyak makanan tinggal kerangka.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax20": {
+  "n": "Sepat",
+  "desc": "Kering dan kesat ketika tanin mengikat air liur. Bukan rasa, melainkan naiknya gesekan di mulut secara tiba-tiba.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax21": {
+  "n": "Mengeringkan mulut",
+  "desc": "Kering yang menyerap air liur, seperti tepung dan roti kering. Membuat orang mencari segelas air dan semangkuk sup.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax22": {
+  "n": "Berair",
+  "desc": "Cairan keluar pada gigitan pertama, seperti semangka dan persik madu. Bukti kesegaran yang paling langsung.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax23": {
+  "n": "Licin berlendir",
+  "desc": "Licinnya lendir, seperti okra, natto, dan tiram. Sebagian budaya menghargainya, sebagian lain menjauhinya.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax24": {
+  "n": "Seperti lilin",
+  "desc": "Lapisan lemak yang tidak mau meleleh, seperti mentega kakao yang memutih dan kulit buah berlilin. Sering disangka basi atau murahan.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax25": {
+  "n": "Berkapur",
+  "desc": "Bubuk tak larut yang menempel di mulut, seperti tablet kalsium dan matcha. Cairan jadi terasa belum tercampur, makanan padat terasa belum matang.",
+  "group": "Permukaan dan pelumasan"
+ },
+ "ax26": {
+  "n": "Kekerasan",
+  "desc": "Dari tahu sampai permen keras, seberapa besar tenaga yang diperlukan untuk menggigit. Penilaian pertama gigitan, yang menentukan cara mengunyah selanjutnya.",
+  "group": "Mekanis"
+ },
+ "ax27": {
+  "n": "Renyah",
+  "desc": "Pecah dengan bunyi, seperti keripik dan apel mentah. Separuhnya adalah bunyi; dengan headphone terpasang, keripik tidak lagi renyah.",
+  "group": "Mekanis"
+ },
+ "ax28": {
+  "n": "Rapuh berlapis",
+  "desc": "Lapisan dan remah yang buyar begitu disentuh, seperti puff pastry dan kue kering mentega. Lemak dan tepung dalam lapisan terpisah, runtuh pada gigitan pertama.",
+  "group": "Mekanis"
+ },
+ "ax29": {
+  "n": "Kenyal memantul",
+  "desc": "Melawan ketika ditekan, seperti bakso ikan dan kue beras. Kata kunci selera tekstur Asia Timur; inilah yang dimaksud dengan Q.",
+  "group": "Mekanis"
+ },
+ "ax30": {
+  "n": "Liat",
+  "desc": "Perlu dikunyah lama, seperti dendeng sapi dan mochi. Memperpanjang waktu makan sekaligus pelepasan cita rasanya.",
+  "group": "Mekanis"
+ },
+ "ax31": {
+  "n": "Lengket",
+  "desc": "Menempel di gigi dan langit-langit, seperti selai kacang dan toffee. Makin lama dikunyah makin terasa; tekstur yang paling sulit dilepaskan.",
+  "group": "Mekanis"
+ },
+ "ax32": {
+  "n": "Kental",
+  "desc": "Dari air sampai tahini, seberapa lambat alirannya. Memperlambat datangnya cita rasa ke lidah.",
+  "group": "Mekanis"
+ },
+ "ax33": {
+  "n": "Seperti jeli",
+  "desc": "Air yang memadat, seperti jeli dan konjak. Memberi air sebuah bentuk dan hampir tanpa rasa.",
+  "group": "Mekanis"
+ },
+ "ax34": {
+  "n": "Berserat",
+  "desc": "Serat yang terasa saat dikunyah, seperti seledri dan sandung lamur. Pengingat bahwa benda ini pernah hidup.",
+  "group": "Mekanis"
+ },
+ "ax35": {
+  "n": "Berpasir",
+  "desc": "Butiran seperti pasir, seperti sel batu buah pir dan pasta kacang yang mempur. Sekadarnya menjadi gaya, berlebihan menjadi kasar.",
+  "group": "Mekanis"
+ },
+ "ax36": {
+  "n": "Mempur",
+  "desc": "Lembut dan mudah hancur, seperti kentang bertepung dan kastanye matang. Airnya pergi, patinya tinggal.",
+  "group": "Mekanis"
+ },
+ "ax37": {
+  "n": "Berongga udara",
+  "desc": "Penuh udara, seperti bolu spons dan soufflé. Udara adalah bahan utamanya dan sumber ringannya.",
+  "group": "Mekanis"
+ },
+ "ax38": {
+  "n": "Halus",
+  "desc": "Tidak ada butiran yang terasa, seperti velouté dan cokelat selembut sutra. Masakan Prancis menganggapnya bukti keterampilan.",
+  "group": "Mekanis"
+ },
+ "ax39": {
+  "n": "Lumer",
+  "desc": "Berubah dari padat menjadi cair di mulut, seperti cokelat dan foie gras. Mentega kakao meleleh sedikit di bawah suhu tubuh, dan ini bukan kebetulan.",
+  "group": "Perubahan fase dan dinamika"
+ },
+ "ax40": {
+  "n": "Larut",
+  "desc": "Larut dalam air liur, seperti arum manis dan bubuk instan. Membuat manis datang cepat dan pergi lebih awal.",
+  "group": "Perubahan fase dan dinamika"
+ },
+ "ax41": {
+  "n": "Meletup di mulut",
+  "desc": "Gigit kulitnya dan cairan di dalamnya membanjir. Kejutan yang ditanam dalam struktur makanan.",
+  "group": "Perubahan fase dan dinamika"
+ },
+ "ax42": {
+  "n": "Mulur berserat",
+  "desc": "Ditarik menjadi benang, seperti mozzarella dan ubi berkaramel. Sebuah pertunjukan yang ditonton sebelum dimakan.",
+  "group": "Perubahan fase dan dinamika"
+ },
+ "ax43": {
+  "n": "Tertinggal di mulut",
+  "desc": "Lapisan yang menetap setelah ditelan. Ia yang menentukan apakah suapan berikutnya didambakan atau membosankan.",
+  "group": "Perubahan fase dan dinamika"
+ },
+ "ax44": {
+  "n": "Sitrus",
+  "desc": "Kulit dan sari jeruk manis, lemon, dan jeruk bali; cerah dan cepat hilang. Limonena tulang punggungnya; hampir semua kesan segar bermula di sini."
+ },
+ "ax45": {
+  "n": "Beri",
+  "desc": "Buah kecil dari stroberi sampai blackcurrant, manis dengan tepi asam. Jembatan antara buah dan bunga, sering dengan semburat hijau dan sedikit asam."
+ },
+ "ax46": {
+  "n": "Buah tropis",
+  "desc": "Nanas, mangga, dan kelapa; manisnya ester, lembutnya krim. Senyawa belerang dan lakton membuatnya lebih matang dan lebih berat daripada buah beriklim sedang."
+ },
+ "ax47": {
+  "n": "Buah berbiji keras dan apel",
+  "desc": "Persik, aprikot, apel, dan pir; beledu dari lakton. Dari mentah ke terlalu matang hanya dalam hitungan hari; kelompok aroma yang paling bergantung pada waktu."
+ },
+ "ax48": {
+  "n": "Buah kering",
+  "desc": "Buah yang memekat setelah airnya pergi, seperti kismis, kurma, dan plum asin. Waktu dan oksidasi menulis ulang buah segar menjadi nada madu, teh, dan kayu."
+ },
+ "ax49": {
+  "n": "Bunga",
+  "desc": "Dari melati, mawar, sampai lavender; bahasa bunga kepada penyerbuknya. Bunga yang sama bisa manis pada satu kadar dan memusingkan pada kadar lain."
+ },
+ "ax50": {
+  "n": "Hijau rerumputan",
+  "desc": "Rumput yang baru dipotong dan daun yang diremas; kesegaran tajam aldehida berkarbon enam. Molekul yang dilepaskan tumbuhan saat terluka, dan manusia membacanya sebagai segar."
+ },
+ "ax51": {
+  "n": "Herba",
+  "desc": "Kemangi, mint, dan kamomil; pahit bersih dari herba dapur dan herba obat. Rak yang berdiri di antara dapur dan apotek."
+ },
+ "ax52": {
+  "n": "Sayuran",
+  "desc": "Bawang, kubis-kubisan, tomat, dan umbi; nada dasar makanan matang. Tajam dan berbau belerang saat mentah, manis dan gurih setelah dimasak."
+ },
+ "ax53": {
+  "n": "Jamur dan tanah",
+  "desc": "Jamur, tanah basah, dan apak; geosmin yang mengingatkan pada hujan. Ambang geosmin sangat rendah; beberapa molekul saja cukup untuk memanggil hujan."
+ },
+ "ax54": {
+  "n": "Kayu",
+  "desc": "Damar pinus, tong ek, dan kulit samakan; kering dan tahan lama. Bau damar dan tanin, tempat pematangan dan tong sama-sama meminjam nada."
+ },
+ "ax55": {
+  "n": "Rempah manis",
+  "desc": "Kayu manis, cengkih, vanili, dan adas manis; rempah yang hangat. Mereka sendiri tidak manis, hanya terlalu lama duduk di samping gula."
+ },
+ "ax56": {
+  "n": "Rempah tajam",
+  "desc": "Cabai, lada, jahe, dan jintan; rempah yang bertepi tajam. Mereka membawa sentuhan bersama bau; hidung dan saraf trigeminal bekerja bersama."
+ },
+ "ax57": {
+  "n": "Kacang-kacangan",
+  "desc": "Almon, kacang tanah, dan wijen; nada pirazina dari penyangraian. Hambar saat mentah; penyangraian dan pirazinanya yang memberi watak."
+ },
+ "ax58": {
+  "n": "Panggang dan sangrai",
+  "desc": "Roti, nasi, kopi, dan gorengan; hasil reaksi Maillard. Gula bertemu asam amino di atas panas; salah satu aroma pertama yang dijinakkan manusia."
+ },
+ "ax59": {
+  "n": "Karamel",
+  "desc": "Aroma cokelat gula yang dipanaskan, seperti madu, mapel, dan toffee. Hanya perlu gula dan api; aroma manis yang paling sederhana dan paling universal."
+ },
+ "ax60": {
+  "n": "Susu",
+  "desc": "Susu, krim, dan keju; bau lemak dan asam laktat. Dari segar, difermentasi, sampai dimatangkan; satu bahan mentah yang merentang tiga dunia."
+ },
+ "ax61": {
+  "n": "Fermentasi",
+  "desc": "Wine, cuka, kecap, dan teh; aroma yang ditulis ulang mikroba. Pembusukan yang dijinakkan menjadi cita rasa."
+ },
+ "ax62": {
+  "n": "Daging",
+  "desc": "Daging panggang, kaldu, dan bau hewan; dari selera makan sampai bau badan. Gabungan lemak, darah, dan reaksi Maillard; juga kelompok yang paling mudah berubah menjadi jijik."
+ },
+ "ax63": {
+  "n": "Asap",
+  "desc": "Asap kayu, tembakau, dupa, dan gosong; yang ditinggalkan pembakaran. Bau fenol, pengawet sekaligus kenangan."
+ },
+ "ax64": {
+  "n": "Laut dan mineral",
+  "desc": "Angin laut, ikan, batu api, dan bensin; yang asin dan yang mineral. Bromofenol dan dimetil sulfida mengingatkan pada pantai; mineral dan bensin datang dari batuan dan usia."
+ },
+ "ax65": {
+  "n": "Intensitas",
+  "desc": "Seberapa kuat suatu rasa atau aroma, dari hambar sampai pekat. Banyak bahasa berhenti pada lemah dan kuat; bahasa Tionghoa punya deretan kata yang berjenjang halus di kedua ujungnya."
+ },
+ "ax66": {
+  "n": "Bodi dan kebulatan",
+  "desc": "Bobot dan tepi cita rasa di mulut: penuh, tidak tipis; bulat, tidak kasar. Dekat dengan kokumi tetapi menyangkut kesan keseluruhan, terutama dipakai untuk teh, minuman suling, dan kaldu."
+ },
+ "ax67": {
+  "n": "Keseimbangan dan lapisan",
+  "desc": "Apakah rasa-rasa dalam makanan saling selaras, dan apakah terbuka selapis demi selapis."
+ },
+ "ax68": {
+  "n": "Perjalanan waktu",
+  "desc": "Bagaimana cita rasa berubah dari waktu ke waktu: saat masuk, setelah ditelan, dan yang tinggal di mulut dan tenggorokan. Kata seperti huigan dan houyun menamai rentang ini."
+ },
+ "ax69": {
+  "n": "Efek pada makan",
+  "desc": "Apa yang dilakukan cita rasa terhadap kegiatan makan: membangkitkan selera, menemani nasi, memecah rasa enek, meresap. Yang dinamai adalah hasilnya, bukan sensasinya."
+ },
+ "ax70": {
+  "n": "Istilah umum dan kesukaan",
+  "desc": "Istilah payung untuk rasa dan bau, serta kata yang hanya memilah enak dan tidak enak tanpa menunjuk sumber, seperti xiang dan chou."
+ },
+ "ax71": {
+  "n": "Penuaan",
+  "desc": "Cita rasa yang dibawa penyimpanan dan pematangan; disukai bila berupa aroma tua, tidak disukai bila berupa bau lama."
+ },
+ "ax72": {
+  "n": "Gigitan bersih dan lincah",
+  "desc": "Gigitan yang bersih dan lincah, tidak lengket dan tidak seret. Bukan renyah dan bukan licin, melainkan kesegaran yang bisa dimiliki keduanya; bahasa Inggris tidak punya katanya.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax73": {
+  "n": "Keempukan dan kematangan",
+  "desc": "Garis dari empuk ke alot, ditentukan oleh kadar air, serat, dan sejauh mana makanan dimasak; bukan sekadar keras atau lunak.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax74": {
+  "n": "Kepadatan dan kepaduan",
+  "desc": "Seberapa erat makanan menyatu: padat dan mampat di satu ujung, buyar atau menggumpal di ujung lain.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax75": {
+  "n": "Kelembapan",
+  "desc": "Lembap yang nyaman pada makanan yang tidak kering dan tidak pula mengeluarkan air.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax76": {
+  "n": "Melempem",
+  "desc": "Yang terjadi ketika sesuatu yang tadinya renyah terkena lembap atau terlalu lama dibiarkan, lalu menjadi alot atau lembek.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax77": {
+  "n": "Ampas kunyahan",
+  "desc": "Apakah serat dan remah tertinggal di mulut pada akhir kunyahan. Tidak bersisa adalah pujian, banyak sisa adalah cela.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax78": {
+  "n": "Kemudahan menelan",
+  "desc": "Apakah makanan turun dengan lancar atau seret di tenggorokan.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax79": {
+  "n": "Kontras dalam satu gigitan",
+  "desc": "Bagian luar dan dalam yang teksturnya berlawanan, terasa bersama dalam satu gigitan. Bahasa Tionghoa menamainya dengan frasa empat aksara.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax80": {
+  "n": "Bunyi gigitan",
+  "desc": "Bunyi menggigit dan mengunyah; bahasa Tionghoa memakai tiruan bunyi itu sendiri sebagai kata tekstur.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax81": {
+  "n": "Takaran garam",
+  "desc": "Apakah garamnya kurang, pas, atau berlebih, termasuk nuansa di kedua sisi yang disukai orang. Yang dinilai pembumbuannya, bukan jenis asinnya.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax82": {
+  "n": "Tidak manis",
+  "desc": "Ketiadaan manis sebagai sifat tersendiri: wine dengan sedikit sisa gula, kopi tanpa gula, pai yang gurih.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax83": {
+  "n": "Rasa air",
+  "desc": "Bagaimana rasa air itu sendiri, dari tawar segar dan bersih, sadah, payau, sampai air asin yang menjadi pahit.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax84": {
+  "n": "Suhu ruang",
+  "desc": "Tidak didinginkan dan tidak dipanaskan. Saat memesan air atau wine, ini pilihan tersendiri di samping yang dingin.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax85": {
+  "n": "Getir yang menggaruk tenggorokan",
+  "desc": "Kasarnya rebung, talas, atau sayuran liar yang kurang diolah: pahit dan sepat, dengan tusukan di lidah dan gatal di tenggorokan.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax86": {
+  "n": "Mengembang dalam kuah",
+  "desc": "Yang terjadi pada mi, roti, atau kulit adonan yang dibiarkan dalam cairan: mengembang, mengendur, dan kehilangan gigitannya.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax87": {
+  "n": "Istilah umum tekstur",
+  "desc": "Istilah payung untuk tekstur, sebagian dibagi menurut gigi, lidah, dan mulut. Tidak menyebut tekstur yang mana.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax88": {
+  "n": "Kadar air nasi dan adonan",
+  "desc": "Seberapa banyak air dalam nasi atau adonan: terlalu kering dan pera, pas, atau basah dan lembek.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax89": {
+  "n": "Bau amis bahan hewani mentah",
+  "desc": "Bau yang sama-sama dimiliki ikan, unggas, daging, telur, dan darah mentah, yang diusahakan juru masak untuk dihilangkan. Lapisan dasar membaginya menurut sumber; bahasa-bahasa ini menganggapnya satu.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax90": {
+  "n": "Penyebaran dan bertahannya bau",
+  "desc": "Bagaimana bau datang, menyebar, dan menetap: seutas di angin, hantaman di wajah, seisi ruangan yang penuh.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax91": {
+  "n": "Bersih lawan enek",
+  "desc": "Apakah makanan meninggalkan mulut bersih dan ringan, atau lemak, gula, dan bumbunya terlalu lama bertahan. Bukan intensitas dan bukan pula sekadar banyaknya lemak.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax92": {
+  "n": "Asam, pedas, dan asin sekaligus",
+  "desc": "Asam, pedas, asin, dan bumbu datang bersamaan, sampai orang mengecap-ngecap bibir dan ingin lagi. Satu tipe cita rasa utuh, bukan satu rasa.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax93": {
+  "n": "Rasa lega di badan",
+  "desc": "Dada dan perut yang terasa longgar setelah menelan makanan, biasanya kuah panas. Ini tanggapan tubuh.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax94": {
+  "n": "Sifat panas atau dingin",
+  "desc": "Menurut pemahaman setempat, apakah suatu makanan memanaskan atau mendinginkan badan setelah dimakan, berapa pun suhu atau pedasnya. Kepercayaan tentang makanan, bukan hasil ukur.",
+  "group": "Ditambahkan oleh bahasa"
+ },
+ "ax00.s0": {
+  "n": "Gula",
+  "desc": "Sukrosa, fruktosa, dan glukosa; manis itu sendiri."
+ },
+ "ax00.s1": {
+  "n": "Poliol dan pemanis",
+  "desc": "Molekul yang mengaktifkan reseptor manis meski bukan gula."
+ },
+ "ax00.s2": {
+  "n": "Ragam manis",
+  "desc": "Dari bersih sampai enek, arah yang bisa ditempuh rasa manis."
+ },
+ "ax01.s0": {
+  "n": "Asam organik",
+  "desc": "Sitrat, malat, dan laktat; molekul rasa asam."
+ },
+ "ax01.s1": {
+  "n": "Sumber asam",
+  "desc": "Buah, cuka, dan fermentasi; dari mana asam berasal."
+ },
+ "ax01.s2": {
+  "n": "Mengerutkan mulut",
+  "desc": "Asam tinggi yang mengencangkan selaput lendir; berbeda dari sepat, gesekannya tidak naik."
+ },
+ "ax01.s3": {
+  "n": "Ragam asam",
+  "desc": "Tajam, lembut, bertahan; garis bentuk suatu asam."
+ },
+ "ax02.s0": {
+  "n": "Senyawa pahit",
+  "desc": "Kina, kafein, dan tanin; molekul rasa pahit."
+ },
+ "ax02.s1": {
+  "n": "Sumber pahit",
+  "desc": "Kopi, teh, cokelat hitam, dan pare."
+ },
+ "ax02.s2": {
+  "n": "Ragam pahit",
+  "desc": "Bersih, berubah manis, bertahan; ke mana pahit pergi."
+ },
+ "ax03.s0": {
+  "n": "Garam",
+  "desc": "Natrium klorida, kalium klorida, garam laut, dan fleur de sel."
+ },
+ "ax03.s1": {
+  "n": "Sumber asin",
+  "desc": "Air garam, daging awetan, dan keju."
+ },
+ "ax03.s2": {
+  "n": "Ragam asin",
+  "desc": "Dari sedikit asin sampai keasinan; asin dengan gurih, asin dengan manis."
+ },
+ "ax04.s0": {
+  "n": "Senyawa umami",
+  "desc": "Mononatrium glutamat, inosinat, dan guanilat; molekul umami."
+ },
+ "ax04.s1": {
+  "n": "Sumber umami",
+  "desc": "Kombu, tomat, Parmesan, kecap ikan, dan pematangan."
+ },
+ "ax04.s2": {
+  "n": "Ragam umami",
+  "desc": "Penuh, menerbitkan air liur, panjang di akhir."
+ },
+ "ax05.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Peptida gamma-glutamil dan glutation; keju tua, kerang simping, dan kaldu yang lama dimasak."
+ },
+ "ax06.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Besi sulfat, tembaga sulfat, darah, kaleng, dan rasa sisa pemanis."
+ },
+ "ax07.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Maltodekstrin, nasi, bagian dalam roti, dan kentang."
+ },
+ "ax08.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Kalsium laktat, kalsium klorida, air sadah, kale, dan bayam."
+ },
+ "ax09.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Soda kue, mi alkali, telur pitan, dan kesan sabun."
+ },
+ "ax10.s0": {
+  "n": "Sumber pedas",
+  "desc": "Kapsaisin, piperina, gingerol, alisin, dan alkohol pekat."
+ },
+ "ax10.s1": {
+  "n": "Tingkat pedas",
+  "desc": "Dari sedikit pedas sampai membara."
+ },
+ "ax10.s2": {
+  "n": "Letak pedasnya",
+  "desc": "Di depan, merayap naik, di tenggorokan, di bibir."
+ },
+ "ax11.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Alil isotiosianat, sinamaldehida, akrolein, dan sulfida bawang."
+ },
+ "ax12.s0": {
+  "n": "Sumber getar",
+  "desc": "Lada Sichuan, bunga jotang, dan sanshool."
+ },
+ "ax12.s1": {
+  "n": "Ragam getar",
+  "desc": "Di bibir, di lidah, seperti listrik."
+ },
+ "ax13.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Eugenol, benzokain, dan mentol berdosis tinggi."
+ },
+ "ax14.s0": {
+  "n": "Bahan penyejuk",
+  "desc": "Mentol, eukaliptol, WS-3, WS-23, dan borneol."
+ },
+ "ax14.s1": {
+  "n": "Ragam sejuk",
+  "desc": "Sejuk di lidah, sejuk di tenggorokan, sejuk lalu manis."
+ },
+ "ax15.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Vanilil butil eter, kayu manis ringan, alkohol sedang, dan jahe ringan."
+ },
+ "ax16.s0": {
+  "n": "Sumber gelembung",
+  "desc": "Minuman berkarbonasi, wine bersoda, bir, dan permen letup."
+ },
+ "ax16.s1": {
+  "n": "Ragam gelembung",
+  "desc": "Halus, kasar, menusuk, lembut berbusa."
+ },
+ "ax17.s0": {
+  "n": "Tingkat dingin",
+  "desc": "Sedingin es, didinginkan, adem."
+ },
+ "ax17.s1": {
+  "n": "Bentuk dingin",
+  "desc": "Es batu, es serut, minuman dingin, dan mi dingin."
+ },
+ "ax18.s0": {
+  "n": "Tingkat panas",
+  "desc": "Hangat, panas, melepuhkan."
+ },
+ "ax18.s1": {
+  "n": "Bentuk panas",
+  "desc": "Sup panas, teh panas, susu hangat, hot pot."
+ },
+ "ax19.s0": {
+  "n": "Sumber lemak",
+  "desc": "Mentega, lemak babi, minyak zaitun, samcan, dan alpukat."
+ },
+ "ax19.s1": {
+  "n": "Rasa lemak",
+  "desc": "Rasa asam lemak bebas itu sendiri; oleat, linoleat, dan lemak teroksidasi."
+ },
+ "ax19.s2": {
+  "n": "Selembut krim",
+  "desc": "Lemak, kekentalan, dan emulsi halus bersama-sama."
+ },
+ "ax19.s3": {
+  "n": "Ragam lemak",
+  "desc": "Berminyak, melapisi, bertahan, enek berlemak."
+ },
+ "ax20.s0": {
+  "n": "Sumber sepat",
+  "desc": "Tanin wine merah, katekin teh, kesemek mentah, tawas, dan kulit ari kenari."
+ },
+ "ax20.s1": {
+  "n": "Ragam sepat",
+  "desc": "Berkapur, mengerutkan, tanin selembut sutra."
+ },
+ "ax21.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Tepung, roti kering, bubuk kakao, dan bubuk protein."
+ },
+ "ax22.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Semangka, jeruk, steik yang berair, persik madu, dan tomat."
+ },
+ "ax23.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Okra, natto, parutan ubi, tiram, kelp, dan sarang burung walet."
+ },
+ "ax24.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Mentega kakao yang memutih, kulit apel berlilin, krimer nondairy, dan kesan lipstik."
+ },
+ "ax25.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Tablet kalsium, bubuk protein, pati mentah, dan bubuk matcha."
+ },
+ "ax26.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Tahu lembut dan puding; permen keras dan kacang."
+ },
+ "ax27.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Keripik kentang, biskuit soda, apel mentah, kulit ayam goreng, dan mentimun."
+ },
+ "ax28.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Puff pastry, kue kering Tiongkok, kukis, dan croissant."
+ },
+ "ax29.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Bakso ikan, bakso urat, kue beras, permen gummy, dan udon."
+ },
+ "ax30.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Dendeng sapi, cumi-cumi, mochi, bagel, dan nougat."
+ },
+ "ax31.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Ketan, selai kacang, toffee, dan madu."
+ },
+ "ax32.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Air, susu, sirop, susu kental manis, dan tahini."
+ },
+ "ax33.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Jeli, konjak, cincau, guilinggao, dan agar-agar."
+ },
+ "ax34.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Seledri, sandung lamur, nanas, tebu, dan biji mangga."
+ },
+ "ax35.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Sel batu buah pir, gula kasar, pasta wijen, dan pasta kacang yang berpasir."
+ },
+ "ax36.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Kentang bertepung, kastanye matang, apel mempur, dan kacang rebus."
+ },
+ "ax37.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Bolu spons, mousse, soufflé, dan meringue."
+ },
+ "ax38.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Velouté, keju krim, mayones, dan cokelat selembut sutra."
+ },
+ "ax39.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Cokelat, daging babi berlemak, dan foie gras."
+ },
+ "ax40.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Arum manis, gula kubus, bubuk instan, dan kertas beras yang bisa dimakan."
+ },
+ "ax41.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Popping boba, telur ikan, pangsit berkuah, anggur, dan keju leleh."
+ },
+ "ax42.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Mozzarella, ubi berkaramel, sirop maltosa, dan kue beras."
+ },
+ "ax43.s0": {
+  "n": "Rangsangan contoh",
+  "desc": "Lapisan sirop, lapisan minyak, rasa sisa tanin, dan lapisan sup."
+ },
+ "ax44.s0": {
+  "n": "Jeruk manis",
+  "desc": "Daging buah jeruk manis dan jeruk mandarin; lebih manis daripada asam."
+ },
+ "ax44.s1": {
+  "n": "Lemon",
+  "desc": "Cerahnya asam yang tajam dari kulit dan sari lemon."
+ },
+ "ax44.s2": {
+  "n": "Jeruk nipis",
+  "desc": "Lebih hijau dan lebih pahit daripada lemon."
+ },
+ "ax44.s3": {
+  "n": "Grapefruit dan jeruk bali",
+  "desc": "Grapefruit dan jeruk bali; sitrus besar dengan segaris rasa pahit."
+ },
+ "ax44.s4": {
+  "n": "Kerabat sitrus",
+  "desc": "Limonena dan produk yang dibuat agar beraroma sitrus."
+ },
+ "ax45.s0": {
+  "n": "Beri merah",
+  "desc": "Stroberi, raspberi, dan ceri; manis yang merah."
+ },
+ "ax45.s1": {
+  "n": "Beri hitam",
+  "desc": "Blackberry, blackcurrant, dan bluberi; lebih dalam dan lebih gelap."
+ },
+ "ax45.s2": {
+  "n": "Beri liar dan lainnya",
+  "desc": "Seabuckthorn, goji, dan lingonberry; beri liar yang lebih jarang."
+ },
+ "ax45.s3": {
+  "n": "Anggur",
+  "desc": "Dari anggur hijau sampai Muscat."
+ },
+ "ax45.s4": {
+  "n": "Olahan beri",
+  "desc": "Beri yang menjadi liqueur, selai, dan minuman."
+ },
+ "ax46.s0": {
+  "n": "Buah tropis",
+  "desc": "Nanas, mangga, dan markisa; manis yang dipimpin ester."
+ },
+ "ax46.s1": {
+  "n": "Kelapa",
+  "desc": "Nada lakton yang lembut dari daging dan santan kelapa."
+ },
+ "ax46.s2": {
+  "n": "Pisang",
+  "desc": "Nada pisang isoamil asetat, mentah dan matang."
+ },
+ "ax46.s3": {
+  "n": "Melon",
+  "desc": "Melon dan semangka; manis ringan yang berair."
+ },
+ "ax46.s4": {
+  "n": "Olahan tropis dan senyawanya",
+  "desc": "Buah tropis kering, hidangan penutup, dan molekul yang menirunya."
+ },
+ "ax47.s0": {
+  "n": "Buah berbiji keras",
+  "desc": "Persik, aprikot, plum, dan ceri; buah beledu dengan biji keras."
+ },
+ "ax47.s1": {
+  "n": "Buah keluarga apel",
+  "desc": "Apel, pir, dan quince; buah renyah berbiji kecil."
+ },
+ "ax47.s2": {
+  "n": "Olahan buah berbiji keras",
+  "desc": "Pai, selai, dan aroma kebun buah."
+ },
+ "ax48.s0": {
+  "n": "Kismis dan buah kering",
+  "desc": "Anggur, ara, dan aprikot yang memekat karena dikeringkan."
+ },
+ "ax48.s1": {
+  "n": "Kurma dan angco",
+  "desc": "Manis madu dari angco, kurma, dan kelengkeng kering."
+ },
+ "ax48.s2": {
+  "n": "Buah kering asam",
+  "desc": "Plum asin, plum asap, dan hawthorn; buah kering yang asin asam."
+ },
+ "ax48.s3": {
+  "n": "Buah kering dalam kue dan wine",
+  "desc": "Kue buah, sherry, dan aroma buah yang menua."
+ },
+ "ax49.s0": {
+  "n": "Bunga putih",
+  "desc": "Melati, kacapiring, dan bunga jeruk; bunga putih yang memabukkan."
+ },
+ "ax49.s1": {
+  "n": "Mawar dan bunga merah muda",
+  "desc": "Mawar beserta air, minyak, dan manisannya."
+ },
+ "ax49.s2": {
+  "n": "Bunga ungu dan biru",
+  "desc": "Lavender, violet, dan iris; bunga yang sejuk dan seperti bedak."
+ },
+ "ax49.s3": {
+  "n": "Bunga kuning dan bernada madu",
+  "desc": "Osmanthus, linden, dan mimosa; bunga yang mengandung madu."
+ },
+ "ax49.s4": {
+  "n": "Bunga bernada rempah",
+  "desc": "Anyelir, geranium, dan krisan; bunga dengan tepi rempah."
+ },
+ "ax49.s5": {
+  "n": "Produk beraroma bunga",
+  "desc": "Bunga di dalam parfum, sabun, dan bedak talek."
+ },
+ "ax49.s6": {
+  "n": "Senyawa bunga",
+  "desc": "Linalool, geraniol, dan molekul lain yang membangun nada bunga."
+ },
+ "ax50.s0": {
+  "n": "Hijau segar",
+  "desc": "Rumput yang baru dipotong dan jerami rumput."
+ },
+ "ax50.s1": {
+  "n": "Daun hijau",
+  "desc": "Bau hijau daun dan batang yang diremas."
+ },
+ "ax50.s2": {
+  "n": "Hijau dan mentah",
+  "desc": "Mentimun, tomat hijau, dan buah mentah."
+ },
+ "ax50.s3": {
+  "n": "Senyawa hijau",
+  "desc": "cis-3-heksenol dan heksanal; molekul bau hijau."
+ },
+ "ax50.s4": {
+  "n": "Hijau lainnya",
+  "desc": "Pagar tanaman, lidah buaya, dan sukulen; bau hijau tumbuhan lainnya."
+ },
+ "ax51.s0": {
+  "n": "Herba Mediterania",
+  "desc": "Kemangi, timi, dan rosemary; herba dapur."
+ },
+ "ax51.s1": {
+  "n": "Keluarga mint",
+  "desc": "Mint dan sejuknya mentol."
+ },
+ "ax51.s2": {
+  "n": "Herba Asia",
+  "desc": "Shiso, serai, dan pandan; herba dapur Asia."
+ },
+ "ax51.s3": {
+  "n": "Herba obat dan seduhan",
+  "desc": "Akar manis, ginseng, dan bau toko jamu."
+ },
+ "ax51.s4": {
+  "n": "Olahan herba",
+  "desc": "Pesto, mentega herba, dan liqueur herba."
+ },
+ "ax52.s0": {
+  "n": "Bawang-bawangan",
+  "desc": "Bawang bombai, bawang putih, dan kucai; ketajaman yang berbelerang."
+ },
+ "ax52.s1": {
+  "n": "Kubis-kubisan",
+  "desc": "Kubis, brokoli, dan sawi; belerang khas kubis-kubisan."
+ },
+ "ax52.s2": {
+  "n": "Akar dan umbi",
+  "desc": "Wortel, kentang, dan ubi jalar; manis yang tumbuh di bawah tanah."
+ },
+ "ax52.s3": {
+  "n": "Sayuran buah dan polong",
+  "desc": "Tomat, terung, paprika, dan buncis."
+ },
+ "ax52.s4": {
+  "n": "Sayuran daun",
+  "desc": "Bayam, selada, dan seledri; hijau dedaunan."
+ },
+ "ax52.s5": {
+  "n": "Sayuran lainnya",
+  "desc": "Asparagus, zaitun, tahu, dan kaldu sayuran."
+ },
+ "ax53.s0": {
+  "n": "Jamur",
+  "desc": "Dari jamur segar sampai porcini kering dan truffle."
+ },
+ "ax53.s1": {
+  "n": "Tanah",
+  "desc": "Tanah basah, humus, dan geosmin dari hujan."
+ },
+ "ax53.s2": {
+  "n": "Akar bernada tanah",
+  "desc": "Bit, nilam, dan akar wangi; tanah yang tersimpan dalam akar."
+ },
+ "ax53.s3": {
+  "n": "Apak dan tua",
+  "desc": "Apak, cacat gabus, dan ruang bawah tanah."
+ },
+ "ax53.s4": {
+  "n": "Bau tanah lainnya",
+  "desc": "Gua, hutan hujan, dan kompos."
+ },
+ "ax54.s0": {
+  "n": "Konifer dan damar",
+  "desc": "Jarum pinus, damar, dan cemara; bau pohon konifer."
+ },
+ "ax54.s1": {
+  "n": "Kayu",
+  "desc": "Kayu yang baru digergaji, tong ek, dan kayu aras."
+ },
+ "ax54.s2": {
+  "n": "Nada kayu",
+  "desc": "Guaiac, lumut ek, dan santalol; kayu para peracik parfum."
+ },
+ "ax54.s3": {
+  "n": "Kulit dan bahan lain",
+  "desc": "Kulit samakan, pelana, dan kotak cerutu."
+ },
+ "ax54.s4": {
+  "n": "Bau kayu lainnya",
+  "desc": "Hutan, tumpukan kayu bakar, dan tempat penggergajian."
+ },
+ "ax55.s0": {
+  "n": "Kayu manis dan cengkih",
+  "desc": "Hangatnya sinamaldehida dan eugenol."
+ },
+ "ax55.s1": {
+  "n": "Keluarga adas",
+  "desc": "Bunga lawang, biji adas, dan akar manis; manis dan berempah."
+ },
+ "ax55.s2": {
+  "n": "Vanili",
+  "desc": "Polong vanili, tonka, dan safron."
+ },
+ "ax55.s3": {
+  "n": "Campuran rempah",
+  "desc": "Campuran roti jahe, lima rempah, dan wine panas berempah."
+ },
+ "ax55.s4": {
+  "n": "Olahan rempah manis",
+  "desc": "Apel kayu manis, teh rempah, dan kue kering rempah."
+ },
+ "ax56.s0": {
+  "n": "Cabai",
+  "desc": "Dari cabai segar sampai paprika asap."
+ },
+ "ax56.s1": {
+  "n": "Lada",
+  "desc": "Lada hitam dan putih, serta getaran lada Sichuan."
+ },
+ "ax56.s2": {
+  "n": "Jahe dan rimpang",
+  "desc": "Jahe, lengkuas, dan kunyit."
+ },
+ "ax56.s3": {
+  "n": "Rempah biji",
+  "desc": "Jintan, kelabat, dan bubuk kari."
+ },
+ "ax56.s4": {
+  "n": "Tajam menyengat",
+  "desc": "Amonia, horseradish, dan ketajaman yang menghantam hidung."
+ },
+ "ax57.s0": {
+  "n": "Kacang pohon",
+  "desc": "Almon, kenari, hazelnut, dan pistachio."
+ },
+ "ax57.s1": {
+  "n": "Kacang tanah dan polong",
+  "desc": "Kacang tanah, selai kacang, dan kedelai."
+ },
+ "ax57.s2": {
+  "n": "Biji dan minyak",
+  "desc": "Wijen, biji bunga matahari, dan minyak yang diperas darinya."
+ },
+ "ax57.s3": {
+  "n": "Keadaan kacang",
+  "desc": "Mentah, disangrai, tengik; keadaan-keadaan sebutir kacang."
+ },
+ "ax58.s0": {
+  "n": "Roti dan biji-bijian",
+  "desc": "Kulit roti, roti bakar, dan bakpao."
+ },
+ "ax58.s1": {
+  "n": "Nasi dan serealia",
+  "desc": "Nasi, kerak nasi, berondong jagung, dan oat."
+ },
+ "ax58.s2": {
+  "n": "Kopi dan kakao",
+  "desc": "Kopi sangrai, espreso, dan kakao."
+ },
+ "ax58.s3": {
+  "n": "Goreng dan panggang",
+  "desc": "Kentang goreng, gorengan, dan pizza."
+ },
+ "ax58.s4": {
+  "n": "Kue-kue",
+  "desc": "Kue bulan, scone, kue mentega, dan roti jahe."
+ },
+ "ax59.s0": {
+  "n": "Karamel",
+  "desc": "Karamel dari muda sampai tua, toffee, dan butterscotch."
+ },
+ "ax59.s1": {
+  "n": "Gula dan sirop",
+  "desc": "Gula merah, sirop mapel, dan molase."
+ },
+ "ax59.s2": {
+  "n": "Madu",
+  "desc": "Madu, sarang madu, dan mead."
+ },
+ "ax59.s3": {
+  "n": "Permen",
+  "desc": "Permen keras, marshmallow, dan gummy."
+ },
+ "ax59.s4": {
+  "n": "Makanan berkaramel",
+  "desc": "Bawang karamel, nanas panggang, dan ubi berkaramel."
+ },
+ "ax59.s5": {
+  "n": "Senyawa karamel",
+  "desc": "Maltol dan furaneol; molekul karamel."
+ },
+ "ax60.s0": {
+  "n": "Susu dan krim",
+  "desc": "Susu, susu bubuk, susu kental manis, dan krim."
+ },
+ "ax60.s1": {
+  "n": "Keju",
+  "desc": "Dari keju segar sampai keju biru dan keju keras yang dimatangkan."
+ },
+ "ax60.s2": {
+  "n": "Yoghurt dan susu fermentasi",
+  "desc": "Yoghurt, kefir, dan buttermilk; nada laktat."
+ },
+ "ax60.s3": {
+  "n": "Hidangan dan minuman susu",
+  "desc": "Es krim, teh susu, latte, dan custard."
+ },
+ "ax60.s4": {
+  "n": "Susu nabati",
+  "desc": "Susu kedelai, susu oat, dan susu mete."
+ },
+ "ax61.s0": {
+  "n": "Wine dan fermentasi buah",
+  "desc": "Wine merah dan putih, sampanye, dan endapan ragi."
+ },
+ "ax61.s1": {
+  "n": "Arak beras dan baijiu",
+  "desc": "Arak Shaoxing, sake, dan tipe-tipe aroma baijiu."
+ },
+ "ax61.s2": {
+  "n": "Minuman suling",
+  "desc": "Wiski, rum, brendi, dan gin."
+ },
+ "ax61.s3": {
+  "n": "Bir dan ragi",
+  "desc": "Lager, IPA, stout, dan ragi."
+ },
+ "ax61.s4": {
+  "n": "Cuka dan acar",
+  "desc": "Aneka cuka, kimchi, dan acar."
+ },
+ "ax61.s5": {
+  "n": "Fermentasi kedelai dan kacang",
+  "desc": "Kecap asin, miso, tauco hitam, dan tahu fermentasi."
+ },
+ "ax61.s6": {
+  "n": "Teh",
+  "desc": "Teh hijau, oolong, hitam, dan teh gelap."
+ },
+ "ax61.s7": {
+  "n": "Pelarut dan reduktif",
+  "desc": "Etil asetat, aseton, dan hidrogen sulfida; fermentasi yang melenceng."
+ },
+ "ax61.s8": {
+  "n": "Rusak",
+  "desc": "Basi asam, membusuk, dan asam butirat."
+ },
+ "ax62.s0": {
+  "n": "Daging merah",
+  "desc": "Daging sapi, domba, dan babi, dari mentah sampai panggang."
+ },
+ "ax62.s1": {
+  "n": "Unggas dan telur",
+  "desc": "Ayam, bebek, dan telur."
+ },
+ "ax62.s2": {
+  "n": "Jeroan dan tulang",
+  "desc": "Hati, darah, kaldu tulang, dan saus daging."
+ },
+ "ax62.s3": {
+  "n": "Daging matang",
+  "desc": "Disemur, dimasak merah dengan kecap, direbus lama, dan dibakar."
+ },
+ "ax62.s4": {
+  "n": "Bau hewan",
+  "desc": "Anjing, kucing, kuda, dan kandang; bau hewani."
+ },
+ "ax62.s5": {
+  "n": "Tubuh",
+  "desc": "Keringat, kulit, rambut, dan napas."
+ },
+ "ax63.s0": {
+  "n": "Asap dan api",
+  "desc": "Asap kayu, api unggun, dan abu."
+ },
+ "ax63.s1": {
+  "n": "Makanan asap",
+  "desc": "Daging babi asap, ikan asap, dan lapsang souchong."
+ },
+ "ax63.s2": {
+  "n": "Tembakau",
+  "desc": "Cerutu, pipa, dan rokok."
+ },
+ "ax63.s3": {
+  "n": "Dupa dan lilin",
+  "desc": "Hio, kuil, dan lilin yang baru dipadamkan."
+ },
+ "ax63.s4": {
+  "n": "Asap industri",
+  "desc": "Pengelasan, karet terbakar, dan plastik terbakar."
+ },
+ "ax64.s0": {
+  "n": "Laut",
+  "desc": "Angin laut, air laut, rumput laut, dan air surut."
+ },
+ "ax64.s1": {
+  "n": "Ikan",
+  "desc": "Ikan mentah, bau amis, dan ikan-ikannya sendiri."
+ },
+ "ax64.s2": {
+  "n": "Udang dan kerang",
+  "desc": "Udang, kepiting, tiram, dan terasi."
+ },
+ "ax64.s3": {
+  "n": "Mineral",
+  "desc": "Batu api, batu basah, dan kapur tulis."
+ },
+ "ax64.s4": {
+  "n": "Bensin dan bahan kimia",
+  "desc": "Bensin, minyak tanah, dan nada bensin TDN."
+ }
+}

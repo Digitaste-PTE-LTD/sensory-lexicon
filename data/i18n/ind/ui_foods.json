@@ -1,0 +1,15 @@
+{
+ "vWords": "Makanan",
+ "sub": "Dasarnya adalah makanan. Lihat bagaimana tiap bahasa mengungkapkan cita rasanya, dan di mana katanya tidak ada.",
+ "totFood": "makanan, ditambah {n} sumber bau dan senyawa lain",
+ "kFood": "Makanan",
+ "hFeel": "Rasa, tekstur, dan aromanya",
+ "hWith": "Makanan dengan ciri ini",
+ "vAll": "Keseluruhan",
+ "hMade": "Bahan utama",
+ "hUsed": "Dibuat dengan bahan ini",
+ "hKind": "Sejenis",
+ "hKinds": "Jenis-jenisnya",
+ "mad": "Bahan",
+ "madD": "Setiap hidangan terhubung ke bahan utamanya, dan setiap varietas ke makanan yang menjadi induk jenisnya."
+}

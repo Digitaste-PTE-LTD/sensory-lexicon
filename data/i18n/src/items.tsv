@@ -1,0 +1,2096 @@
+it0000	sucrose	蔗糖	Sugars
+it0001	glucose	葡萄糖	Sugars
+it0002	fructose	果糖	Sugars
+it0003	lactose	乳糖	Sugars
+it0004	maltose	麦芽糖	Sugars
+it0005	rock sugar	冰糖	Sugars
+it0006	honey sweet	蜂蜜甜	Sugars
+it0007	syrupy sweet	糖浆甜	Sugars
+it0008	brown sugar sweet	红糖甜	Sugars
+it0009	erythritol	赤藓糖醇	Polyols & Sweeteners
+it0010	xylitol	木糖醇	Polyols & Sweeteners
+it0011	sucralose	三氯蔗糖	Polyols & Sweeteners
+it0012	aspartame	阿斯巴甜	Polyols & Sweeteners
+it0013	steviol glycosides	甜菊糖苷	Polyols & Sweeteners
+it0014	mogroside	罗汉果苷	Polyols & Sweeteners
+it0015	thaumatin	索马甜	Polyols & Sweeteners
+it0016	glycyrrhizin	甘草甜素	Polyols & Sweeteners
+it0017	clean sweet	清甜	Sweet Qualities
+it0018	cloying	腻甜	Sweet Qualities
+it0019	lingering sweetness	回甘	Sweet Qualities
+it0020	burnt sweet	焦甜	Sweet Qualities
+it0021	milky sweet	奶甜	Sweet Qualities
+it0022	fruity sweet	果甜	Sweet Qualities
+it0023	faintly sweet	微甜	Sweet Qualities
+it0024	sickly sweet	齁甜	Sweet Qualities
+it0025	sweet then bitter	甜后苦	Sweet Qualities
+it0026	citric acid	柠檬酸	Organic Acids
+it0027	malic acid	苹果酸	Organic Acids
+it0028	tartaric acid	酒石酸	Organic Acids
+it0029	lactic acid	乳酸	Organic Acids
+it0030	acetic acid	醋酸	Organic Acids
+it0031	phosphoric acid	磷酸	Organic Acids
+it0032	ascorbic acid	抗坏血酸	Organic Acids
+it0033	succinic acid	琥珀酸	Organic Acids
+it0034	fruit acidity	果酸	Sources of Sour
+it0035	vinegary	醋酸感	Sources of Sour
+it0036	fermented sour	发酵酸	Sources of Sour
+it0037	yogurt sour	酸奶酸	Sources of Sour
+it0038	unripe sour	青涩酸	Sources of Sour
+it0039	soda tang	汽水酸	Sources of Sour
+it0040	pickle sour	泡菜酸	Sources of Sour
+it0041	sour broth	酸汤	Sources of Sour
+it0042	lemon juice	柠檬汁	Puckering
+it0043	vinegar	醋	Puckering
+it0044	sour candy	酸糖	Puckering
+it0045	unripe green plum	未熟青梅	Puckering
+it0046	teeth-on-edge	倒牙	Puckering
+it0047	sharp acidity	尖酸	Sour Qualities
+it0048	soft acidity	柔酸	Sour Qualities
+it0049	lingering sour	回酸	Sour Qualities
+it0050	bracing	酸爽	Sour Qualities
+it0051	sour and astringent	酸涩	Sour Qualities
+it0052	sweet and sour	酸甜	Sour Qualities
+it0053	faintly sour	微酸	Sour Qualities
+it0054	quinine	奎宁	Bitter Compounds
+it0055	caffeine	咖啡因	Bitter Compounds
+it0056	PROP/PTC	PROP/PTC	Bitter Compounds
+it0057	denatonium	苯甲地那铵	Bitter Compounds
+it0058	hop iso-alpha acids	啤酒花异α酸	Bitter Compounds
+it0059	naringin	柚皮苷	Bitter Compounds
+it0060	glucosinolates	硫代葡萄糖苷	Bitter Compounds
+it0061	catechins	儿茶素	Bitter Compounds
+it0062	saponins	皂苷	Bitter Compounds
+it0063	bitter peptides	苦味肽	Bitter Compounds
+it0064	theobromine	可可碱	Bitter Compounds
+it0065	coffee bitter	咖啡苦	Sources of Bitter
+it0066	tea bitter	茶苦	Sources of Bitter
+it0067	dark chocolate bitter	黑巧苦	Sources of Bitter
+it0068	bitter melon	苦瓜	Sources of Bitter
+it0069	arugula	芝麻菜	Sources of Bitter
+it0070	grapefruit bitter	西柚苦	Sources of Bitter
+it0071	burnt bitter	焦苦	Sources of Bitter
+it0072	medicinal bitter	药苦	Sources of Bitter
+it0073	endive bitter	苦菊	Sources of Bitter
+it0074	olive bitter	橄榄苦	Sources of Bitter
+it0075	clean bitter	清苦	Bitter Qualities
+it0076	bitter turning sweet	苦后回甘	Bitter Qualities
+it0077	lingering bitter	残留的苦	Bitter Qualities
+it0078	harsh bitter	刺苦	Bitter Qualities
+it0079	faintly bitter	微苦	Bitter Qualities
+it0080	bitter and astringent	苦涩	Bitter Qualities
+it0081	pleasant bitter	舒服的苦	Bitter Qualities
+it0082	sodium chloride	氯化钠	Salts
+it0083	potassium chloride	氯化钾	Salts
+it0084	ammonium chloride	氯化铵	Salts
+it0085	sea salt	海盐	Salts
+it0086	rock salt	岩盐	Salts
+it0087	fleur de sel	盐之花	Salts
+it0088	soy sauce salt	酱油盐	Salts
+it0089	bamboo salt	竹盐	Salts
+it0090	smoked salt	烟熏盐	Salts
+it0091	brined	腌渍咸	Sources of Salty
+it0092	cheese salt	奶酪咸	Sources of Salty
+it0093	cured salt	火腿咸	Sources of Salty
+it0094	sea-salty	海味咸	Sources of Salty
+it0095	snack salt	零食咸	Sources of Salty
+it0096	oyster sauce salt	蚝油咸	Sources of Salty
+it0097	salted egg	咸蛋	Sources of Salty
+it0098	lightly salted	微咸	Salty Qualities
+it0099	oversalted	齁咸	Salty Qualities
+it0100	salty-savory	咸鲜	Salty Qualities
+it0101	salty-sweet	咸甜	Salty Qualities
+it0102	mineral	矿物感	Salty Qualities
+it0103	salty-aromatic	咸香	Salty Qualities
+it0104	lingering salt	回咸	Salty Qualities
+it0105	monosodium glutamate	谷氨酸钠	Umami Compounds
+it0106	aspartate	天冬氨酸	Umami Compounds
+it0107	inosinate IMP	肌苷酸 IMP	Umami Compounds
+it0108	guanylate GMP	鸟苷酸 GMP	Umami Compounds
+it0109	yeast extract	酵母提取物	Umami Compounds
+it0110	hydrolyzed protein	水解蛋白	Umami Compounds
+it0111	kombu	昆布	Sources of Umami
+it0112	tomato umami	番茄鲜	Sources of Umami
+it0113	Parmesan umami	帕玛森鲜	Sources of Umami
+it0114	fish sauce	鱼露	Sources of Umami
+it0115	broth umami	高汤鲜	Sources of Umami
+it0116	mushroom umami	菌菇鲜	Sources of Umami
+it0117	bonito flakes	鲣节	Sources of Umami
+it0118	aged umami	熟成鲜	Sources of Umami
+it0119	chicken bouillon	鸡精	Sources of Umami
+it0120	seafood umami	海鲜鲜	Sources of Umami
+it0121	full-bodied	饱满	Umami Qualities
+it0122	long finish	回味悠长	Umami Qualities
+it0123	mouthwatering	口水感	Umami Qualities
+it0124	body	厚度	Umami Qualities
+it0125	umami-sweet	鲜甜	Umami Qualities
+it0126	umami-salty	鲜咸	Umami Qualities
+it0127	afterglow	余韵	Umami Qualities
+it0128	gamma-glutamyl peptides	γ-谷氨酰肽	Exemplars
+it0129	glutathione	谷胱甘肽	Exemplars
+it0130	aged cheese	陈年奶酪	Exemplars
+it0131	garlic	大蒜	Exemplars
+it0132	scallop	扇贝	Exemplars
+it0133	slow-simmered stock	慢炖高汤	Exemplars
+it0134	ferrous sulfate	硫酸亚铁	Exemplars
+it0135	copper sulfate	硫酸铜	Exemplars
+it0136	blood	血	Exemplars
+it0137	tin can	罐头	Exemplars
+it0138	sweetener aftertaste	人工甜味剂余味	Exemplars
+it0139	maltodextrin	麦芽糊精	Exemplars
+it0140	cooked rice	米饭	Exemplars
+it0141	bread crumb	面包心	Exemplars
+it0142	potato	土豆	Exemplars
+it0143	steamed bun	馒头	Exemplars
+it0144	calcium lactate	乳酸钙	Exemplars
+it0145	calcium chloride	氯化钙	Exemplars
+it0146	hard water	硬水	Exemplars
+it0147	kale	羽衣甘蓝	Exemplars
+it0148	spinach	菠菜	Exemplars
+it0149	baking soda	小苏打	Exemplars
+it0150	alkaline noodles	碱水面	Exemplars
+it0151	century egg	皮蛋	Exemplars
+it0152	soapy	肥皂感	Exemplars
+it0153	lye water	碱水	Exemplars
+it0154	capsaicin	辣椒素	Sources of Heat
+it0155	dihydrocapsaicin	二氢辣椒素	Sources of Heat
+it0156	piperine	胡椒碱	Sources of Heat
+it0157	gingerol	姜辣素	Sources of Heat
+it0158	shogaol	姜烯酚	Sources of Heat
+it0159	allicin	大蒜素	Sources of Heat
+it0160	strong alcohol	高浓度乙醇	Sources of Heat
+it0161	chili heat	辣椒辣	Sources of Heat
+it0162	peppery heat	胡椒辣	Sources of Heat
+it0163	ginger heat	姜辣	Sources of Heat
+it0164	garlic heat	蒜辣	Sources of Heat
+it0165	mild heat	微辣	Heat Levels
+it0166	medium heat	中辣	Heat Levels
+it0167	hot	重辣	Heat Levels
+it0168	fiery	爆辣	Heat Levels
+it0169	Scoville	史高维尔	Heat Levels
+it0170	front heat	前冲辣	Where It Burns
+it0171	slow-building heat	后劲辣	Where It Burns
+it0172	throat burn	烧喉	Where It Burns
+it0173	lip burn	唇辣	Where It Burns
+it0174	tongue-tip heat	舌尖辣	Where It Burns
+it0175	sweat-inducing	辣出汗	Where It Burns
+it0176	allyl isothiocyanate	异硫氰酸烯丙酯	Exemplars
+it0177	mustard	芥末	Exemplars
+it0178	wasabi	山葵	Exemplars
+it0179	horseradish	辣根	Exemplars
+it0180	cinnamaldehyde	肉桂醛	Exemplars
+it0181	acrolein	丙烯醛	Exemplars
+it0182	onion sulfides	洋葱硫化物	Exemplars
+it0183	raw onion	生洋葱	Exemplars
+it0184	hydroxy-alpha-sanshool	羟基-α-山椒素	Sources of Tingle
+it0185	spilanthol	千日菊素	Sources of Tingle
+it0186	Sichuan pepper tingle	花椒麻	Sources of Tingle
+it0187	green Sichuan pepper tingle	青花椒麻	Sources of Tingle
+it0188	electric daisy	电刺花	Sources of Tingle
+it0189	sansho	山椒	Sources of Tingle
+it0190	numbing-spicy	麻辣	Sources of Tingle
+it0191	lip tingling	唇麻	Tingle Qualities
+it0192	tongue tingling	舌麻	Tingle Qualities
+it0193	electric tingle	电麻	Tingle Qualities
+it0194	light tingle	微麻	Tingle Qualities
+it0195	vibrating	震颤感	Tingle Qualities
+it0196	eugenol	丁香酚	Exemplars
+it0197	clove	丁香	Exemplars
+it0198	benzocaine	苯佐卡因	Exemplars
+it0199	high-dose menthol	高剂量薄荷脑	Exemplars
+it0200	numb gums	牙龈发麻	Exemplars
+it0201	menthol	薄荷醇	Cooling Agents
+it0202	eucalyptol	桉叶素	Cooling Agents
+it0203	WS-3	WS-3	Cooling Agents
+it0204	WS-23	WS-23	Cooling Agents
+it0205	borneol	冰片	Cooling Agents
+it0206	xylitol chill	木糖醇吸热	Cooling Agents
+it0207	minty cool	薄荷凉	Cooling Agents
+it0208	eucalyptus cool	桉树凉	Cooling Agents
+it0209	cool tongue	凉舌	Cooling Qualities
+it0210	cool throat	凉喉	Cooling Qualities
+it0211	cool then sweet	凉后回甜	Cooling Qualities
+it0212	gum cool	口香糖凉	Cooling Qualities
+it0213	cool breath	呼吸凉	Cooling Qualities
+it0214	vanillyl butyl ether	香兰基丁醚	Exemplars
+it0215	mild cinnamon	低剂量肉桂	Exemplars
+it0216	moderate alcohol	中浓度乙醇	Exemplars
+it0217	mild ginger	低剂量姜	Exemplars
+it0218	warming	暖身	Exemplars
+it0219	dissolved CO2	溶解二氧化碳	Sources of Fizz
+it0220	carbonated drink	碳酸饮料	Sources of Fizz
+it0221	sparkling	气泡酒感	Sources of Fizz
+it0222	soda fizz	汽水感	Sources of Fizz
+it0223	beer foam	啤酒泡沫	Sources of Fizz
+it0224	kombucha fizz	康普茶气泡	Sources of Fizz
+it0225	popping candy	跳跳糖	Sources of Fizz
+it0226	fine bubbles	细气泡	Fizz Qualities
+it0227	coarse bubbles	粗气泡	Fizz Qualities
+it0228	prickly	刺口	Fizz Qualities
+it0229	creamy mousse	绵密泡沫	Fizz Qualities
+it0230	lightly sparkling	微气泡	Fizz Qualities
+it0231	flat	跑气	Fizz Qualities
+it0232	ice-cold	冰镇	Degrees of Cold
+it0233	chilled	冷藏	Degrees of Cold
+it0234	cool	凉	Degrees of Cold
+it0235	teeth-chilling	冰牙	Degrees of Cold
+it0236	frozen	冻	Degrees of Cold
+it0237	ice cube	冰块	Forms of Cold
+it0238	ice cream	冰淇淋	Forms of Cold
+it0239	shaved ice	刨冰	Forms of Cold
+it0240	ice water	冰水	Forms of Cold
+it0241	crushed ice	碎冰	Forms of Cold
+it0242	slushy	冰沙感	Forms of Cold
+it0243	chilled drink	冷藏饮料	Forms of Cold
+it0244	cold noodles	凉面	Forms of Cold
+it0245	cold soup	冷汤	Forms of Cold
+it0246	warm	温	Degrees of Hot
+it0247	hot	热	Degrees of Hot
+it0248	scalding	烫	Degrees of Hot
+it0249	gently warm	温润	Degrees of Hot
+it0250	steaming	热气腾腾	Degrees of Hot
+it0251	mouth-burning	烫口	Degrees of Hot
+it0252	hot soup	热汤	Forms of Hot
+it0253	hot tea	热茶	Forms of Hot
+it0254	fresh from the pan	刚出锅	Forms of Hot
+it0255	warm milk	温牛奶	Forms of Hot
+it0256	body-temperature soup	体温汤	Forms of Hot
+it0257	warm wine	温酒	Forms of Hot
+it0258	hot pot	火锅	Forms of Hot
+it0259	just-baked cheese	刚烤的奶酪	Forms of Hot
+it0260	residual heat	余温	Forms of Hot
+it0261	butter	黄油	Sources of Fat
+it0262	lard	猪油	Sources of Fat
+it0263	olive oil	橄榄油	Sources of Fat
+it0264	pork belly	五花肉	Sources of Fat
+it0265	avocado	牛油果	Sources of Fat
+it0266	animal fat	动物脂	Sources of Fat
+it0267	nut oil	坚果油	Sources of Fat
+it0268	oleic acid	油酸	Oleogustus
+it0269	linoleic acid	亚油酸	Oleogustus
+it0270	linolenic acid	亚麻酸	Oleogustus
+it0271	oxidized fat	氧化脂肪	Oleogustus
+it0272	rancid	哈喇味	Oleogustus
+it0273	cream	奶油	Creamy
+it0274	custard	卡仕达	Creamy
+it0275	whole milk	全脂奶	Creamy
+it0276	creamy	奶油感	Creamy
+it0277	velvety	丝滑	Creamy
+it0278	oily	油润	Fat Qualities
+it0279	coating	挂口	Fat Qualities
+it0280	lingering richness	绵长	Fat Qualities
+it0281	greasy	肥腻	Fat Qualities
+it0282	moistening	润	Fat Qualities
+it0283	unctuous	丰腴	Fat Qualities
+it0284	tannin	单宁	Sources of Astringency
+it0285	red wine tannin	红酒单宁	Sources of Astringency
+it0286	tea catechins	浓茶儿茶素	Sources of Astringency
+it0287	unripe persimmon	未熟柿子	Sources of Astringency
+it0288	alum	明矾	Sources of Astringency
+it0289	walnut skin	核桃皮	Sources of Astringency
+it0290	green banana astringency	青香蕉涩	Sources of Astringency
+it0291	chalky tannin	粉涩	Astringent Qualities
+it0292	puckering	收敛	Astringent Qualities
+it0293	silky tannin	丝滑单宁	Astringent Qualities
+it0294	coarse tannin	粗涩	Astringent Qualities
+it0295	faintly astringent	微涩	Astringent Qualities
+it0296	flour	面粉	Exemplars
+it0297	dry bread	干面包	Exemplars
+it0298	cocoa powder	巧克力粉	Exemplars
+it0299	protein powder	高蛋白粉	Exemplars
+it0300	dry mouth	干口	Exemplars
+it0301	watermelon	西瓜	Exemplars
+it0302	orange	橙子	Exemplars
+it0303	juicy steak	多汁牛排	Exemplars
+it0304	honey peach	水蜜桃	Exemplars
+it0305	tomato	番茄	Exemplars
+it0306	okra	秋葵	Exemplars
+it0307	natto	纳豆	Exemplars
+it0308	grated yam	山药泥	Exemplars
+it0309	oyster	生蚝	Exemplars
+it0310	kelp	海带	Exemplars
+it0311	bird’s nest	燕窝	Exemplars
+it0312	cocoa butter bloom	可可脂起霜	Exemplars
+it0313	waxy apple skin	蜡质苹果皮	Exemplars
+it0314	non-dairy creamer	植脂末	Exemplars
+it0315	lipstick feel	口红感	Exemplars
+it0316	calcium tablet	钙片	Exemplars
+it0317	protein powder	蛋白粉	Exemplars
+it0318	raw starch	未化开的淀粉	Exemplars
+it0319	matcha powder	抹茶粉	Exemplars
+it0320	tofu	豆腐	Exemplars
+it0321	pudding	布丁	Exemplars
+it0322	hard candy	硬糖	Exemplars
+it0323	nuts	坚果	Exemplars
+it0324	cartilage	脆骨	Exemplars
+it0325	potato chips	薯片	Exemplars
+it0326	soda cracker	苏打饼	Exemplars
+it0327	raw apple	生苹果	Exemplars
+it0328	fried chicken skin	炸鸡皮	Exemplars
+it0329	cucumber	黄瓜	Exemplars
+it0330	puff pastry	酥皮	Exemplars
+it0331	Chinese shortbread	桃酥	Exemplars
+it0332	cookie	曲奇	Exemplars
+it0333	croissant	牛角包	Exemplars
+it0334	fish ball	鱼丸	Exemplars
+it0335	beef tendon ball	牛筋丸	Exemplars
+it0336	rice cake	年糕	Exemplars
+it0337	gummy candy	QQ 糖	Exemplars
+it0338	udon	乌冬	Exemplars
+it0339	beef jerky	牛肉干	Exemplars
+it0340	squid	鱿鱼	Exemplars
+it0341	mochi	麻薯	Exemplars
+it0342	bagel	贝果	Exemplars
+it0343	nougat	牛轧糖	Exemplars
+it0344	glutinous rice	糯米	Exemplars
+it0345	peanut butter	花生酱	Exemplars
+it0346	toffee	太妃糖	Exemplars
+it0347	honey	蜂蜜	Exemplars
+it0348	ciba	糍粑	Exemplars
+it0349	water	水	Exemplars
+it0350	milk	牛奶	Exemplars
+it0351	syrup	糖浆	Exemplars
+it0352	condensed milk	炼乳	Exemplars
+it0353	tahini	芝麻酱	Exemplars
+it0354	jelly	果冻	Exemplars
+it0355	konjac	魔芋	Exemplars
+it0356	grass jelly	仙草	Exemplars
+it0357	guilinggao	龟苓膏	Exemplars
+it0358	agar	琼脂	Exemplars
+it0359	celery	芹菜	Exemplars
+it0360	brisket	牛腩	Exemplars
+it0361	pineapple	菠萝	Exemplars
+it0362	sugarcane	甘蔗	Exemplars
+it0363	mango pit	芒果核	Exemplars
+it0364	pear stone cells	梨石细胞	Exemplars
+it0365	coarse sugar	粗糖	Exemplars
+it0366	sesame paste	芝麻糊	Exemplars
+it0367	sandy bean paste	豆沙起沙	Exemplars
+it0368	floury potato	粉质土豆	Exemplars
+it0369	cooked chestnut	熟栗子	Exemplars
+it0370	mealy apple	面粉感苹果	Exemplars
+it0371	boiled beans	煮豆	Exemplars
+it0372	sponge cake	海绵蛋糕	Exemplars
+it0373	mousse	慕斯	Exemplars
+it0374	soufflé	舒芙蕾	Exemplars
+it0375	meringue	蛋白霜	Exemplars
+it0376	fluffy	蓬松	Exemplars
+it0377	velouté	丝绒浓汤	Exemplars
+it0378	cream cheese	奶油奶酪	Exemplars
+it0379	mayonnaise	蛋黄酱	Exemplars
+it0380	silky chocolate	丝滑巧克力	Exemplars
+it0381	chocolate	巧克力	Exemplars
+it0382	fatty pork	肥肉	Exemplars
+it0383	foie gras	鹅肝	Exemplars
+it0384	melt-in-the-mouth	入口即化	Exemplars
+it0385	cotton candy	棉花糖	Exemplars
+it0386	sugar cube	方糖	Exemplars
+it0387	instant powder	速溶粉	Exemplars
+it0388	edible rice paper	糯米纸	Exemplars
+it0389	popping boba	爆珠	Exemplars
+it0390	roe	鱼子	Exemplars
+it0391	soup dumpling	小笼包	Exemplars
+it0392	grape	葡萄	Exemplars
+it0393	molten cheese	爆浆芝士	Exemplars
+it0394	mozzarella	马苏里拉	Exemplars
+it0395	candied sweet potato	拔丝地瓜	Exemplars
+it0396	maltose syrup	麦芽糖浆	Exemplars
+it0397	stretched rice cake	年糕拉丝	Exemplars
+it0398	syrup film	糖浆余膜	Exemplars
+it0399	oil film	油膜余味	Exemplars
+it0400	tannin aftertaste	单宁后感	Exemplars
+it0401	soup coating	浓汤挂口	Exemplars
+it0402	sweet orange	甜橙	Sweet Orange
+it0403	blood orange	血橙	Sweet Orange
+it0404	navel orange	脐橙	Sweet Orange
+it0405	mandarin	橘子	Sweet Orange
+it0406	sugar tangerine	砂糖橘	Sweet Orange
+it0407	satsuma	蜜柑	Sweet Orange
+it0408	clementine	小柑橘	Sweet Orange
+it0409	green mandarin	青橘	Sweet Orange
+it0410	orange peel	橙皮	Sweet Orange
+it0411	citrus pith	橙皮白络	Sweet Orange
+it0412	orange juice	橙汁	Sweet Orange
+it0413	orange oil	橙皮精油	Sweet Orange
+it0414	candied orange peel	糖渍橙皮	Sweet Orange
+it0415	orange gummy	橙味软糖	Sweet Orange
+it0416	orange soda	橙汁汽水	Sweet Orange
+it0417	aged tangerine peel	陈皮	Sweet Orange
+it0418	mandarin pith	橘络	Sweet Orange
+it0419	lemon	柠檬	Lemon
+it0420	lemon peel	柠檬皮	Lemon
+it0421	lemon juice	柠檬汁	Lemon
+it0422	citron	香水柠檬	Lemon
+it0423	finger lime	手指柠檬	Lemon
+it0424	Meyer lemon	蜜柠	Lemon
+it0425	lemon sorbet	柠檬雪宝	Lemon
+it0426	lemon drop candy	柠檬糖	Lemon
+it0427	citral	柠檬醛	Lemon
+it0428	lemon dish soap	柠檬味洗洁精	Lemon
+it0429	lemon-lime soda	柠檬汽水	Lemon
+it0430	lemon cake	柠檬蛋糕	Lemon
+it0431	lemon curd	柠檬凝乳	Lemon
+it0432	lemon tea	柠檬茶	Lemon
+it0433	lime	青柠	Lime
+it0434	lime zest	青柠皮	Lime
+it0435	kaffir lime leaf	青柠叶	Lime
+it0436	lime juice	青柠汁	Lime
+it0437	kumquat	金桔	Lime
+it0438	mojito	莫吉托	Lime
+it0439	grapefruit	西柚	Grapefruit & Pomelo
+it0440	pink grapefruit	粉红西柚	Grapefruit & Pomelo
+it0441	grapefruit peel	西柚皮	Grapefruit & Pomelo
+it0442	grapefruit juice	葡萄柚汁	Grapefruit & Pomelo
+it0443	pomelo	柚子	Grapefruit & Pomelo
+it0444	pomelo peel	柚子皮	Grapefruit & Pomelo
+it0445	yuzu	日本柚子	Grapefruit & Pomelo
+it0446	yuzu tea	柚子茶	Grapefruit & Pomelo
+it0447	bitter orange	酸橙	Grapefruit & Pomelo
+it0448	bergamot	佛手柑	Grapefruit & Pomelo
+it0449	hyuganatsu	日向夏	Grapefruit & Pomelo
+it0450	limonene	柑橘烯	Citrus-adjacent
+it0451	sinensal	橙花醛	Citrus-adjacent
+it0452	citrus cleaner	柑橘清洁剂	Citrus-adjacent
+it0453	citrus vinegar	柑橘果醋	Citrus-adjacent
+it0454	citrus seed	柑橘籽	Citrus-adjacent
+it0455	citrus hard candy	柑橘糖	Citrus-adjacent
+it0456	citrus slush	柑橘冰沙	Citrus-adjacent
+it0457	lemongrass candy	柠檬香茅糖	Citrus-adjacent
+it0458	strawberry	草莓	Red Berries
+it0459	wild strawberry	野草莓	Red Berries
+it0460	green strawberry	青草莓	Red Berries
+it0461	overripe strawberry	过熟草莓	Red Berries
+it0462	strawberry jam	草莓酱	Red Berries
+it0463	strawberry candy	草莓糖	Red Berries
+it0464	strawberry milkshake	草莓奶昔	Red Berries
+it0465	raspberry	覆盆子	Red Berries
+it0466	raspberry jam	覆盆子酱	Red Berries
+it0467	raspberry ketone	覆盆子酮	Red Berries
+it0468	redcurrant	红醋栗	Red Berries
+it0469	cranberry	蔓越莓	Red Berries
+it0470	cranberry juice	蔓越莓汁	Red Berries
+it0471	red fruit candy	红色水果糖	Red Berries
+it0472	red berry jelly	红色浆果果冻	Red Berries
+it0473	mixed berry compote	浆果酱	Red Berries
+it0474	blackberry	黑莓	Black Berries
+it0475	blackberry jam	黑莓果酱	Black Berries
+it0476	blackcurrant	黑醋栗	Black Berries
+it0477	blackcurrant bud	黑醋栗芽	Black Berries
+it0478	blackcurrant cordial	黑醋栗饮料	Black Berries
+it0479	cassis liqueur	黑加仑利口酒	Black Berries
+it0480	blueberry	蓝莓	Black Berries
+it0481	blueberry jam	蓝莓酱	Black Berries
+it0482	mulberry	桑葚	Black Berries
+it0483	elderberry	接骨木果	Black Berries
+it0484	boysenberry	波森莓	Black Berries
+it0485	loganberry	罗甘莓	Black Berries
+it0486	haskap	蓝靛果	Wild & Other Berries
+it0487	sea buckthorn	沙棘	Wild & Other Berries
+it0488	goji berry	枸杞	Wild & Other Berries
+it0489	gooseberry	鹅莓	Wild & Other Berries
+it0490	cloudberry	云莓	Wild & Other Berries
+it0491	lingonberry	越橘	Wild & Other Berries
+it0492	rowan berry	花楸果	Wild & Other Berries
+it0493	schisandra	五味子	Wild & Other Berries
+it0494	yangmei	杨梅	Wild & Other Berries
+it0495	pomegranate	石榴	Wild & Other Berries
+it0496	grenadine	石榴糖浆	Wild & Other Berries
+it0497	grape	葡萄	Grape
+it0498	Kyoho grape	巨峰葡萄	Grape
+it0499	Muscat grape	麝香葡萄	Grape
+it0500	green grape	青葡萄	Grape
+it0501	grape skin	葡萄皮	Grape
+it0502	grape juice	葡萄汁	Grape
+it0503	grape candy	葡萄味糖	Grape
+it0504	grape seed	葡萄籽	Grape
+it0505	berry liqueur	浆果利口酒	Berry Processed
+it0506	berry smoothie	浆果冰沙	Berry Processed
+it0507	berry yogurt	浆果酸奶	Berry Processed
+it0508	berry tea	浆果茶	Berry Processed
+it0509	freeze-dried berries	莓果冻干	Berry Processed
+it0510	candied raspberry	糖渍覆盆子	Berry Processed
+it0511	pineapple	菠萝	Tropical Fruit
+it0512	ripe pineapple	熟菠萝	Tropical Fruit
+it0513	canned pineapple	菠萝罐头	Tropical Fruit
+it0514	pineapple juice	菠萝汁	Tropical Fruit
+it0515	mango	芒果	Tropical Fruit
+it0516	green mango	青芒果	Tropical Fruit
+it0517	mango juice	芒果汁	Tropical Fruit
+it0518	mango smoothie	芒果冰沙	Tropical Fruit
+it0519	papaya	木瓜	Tropical Fruit
+it0520	papaya seed	木瓜籽	Tropical Fruit
+it0521	guava	番石榴	Tropical Fruit
+it0522	pink guava	红心番石榴	Tropical Fruit
+it0523	guava paste	番石榴酱	Tropical Fruit
+it0524	passion fruit	百香果	Tropical Fruit
+it0525	passion fruit syrup	百香果糖浆	Tropical Fruit
+it0526	lychee	荔枝	Tropical Fruit
+it0527	lychee soda	荔枝汽水	Tropical Fruit
+it0528	longan	龙眼	Tropical Fruit
+it0529	rambutan	红毛丹	Tropical Fruit
+it0530	mangosteen	山竹	Tropical Fruit
+it0531	durian	榴莲	Tropical Fruit
+it0532	jackfruit	菠萝蜜	Tropical Fruit
+it0533	starfruit	杨桃	Tropical Fruit
+it0534	dragon fruit	火龙果	Tropical Fruit
+it0535	sugar apple	释迦	Tropical Fruit
+it0536	soursop	刺果番荔枝	Tropical Fruit
+it0537	salak	蛇皮果	Tropical Fruit
+it0538	wax apple	莲雾	Tropical Fruit
+it0539	sapodilla	人心果	Tropical Fruit
+it0540	wampee	黄皮	Tropical Fruit
+it0541	canistel	蛋黄果	Tropical Fruit
+it0542	kiwi	猕猴桃	Tropical Fruit
+it0543	golden kiwi	黄金奇异果	Tropical Fruit
+it0544	fresh fig	无花果	Tropical Fruit
+it0545	prickly pear	仙人掌果	Tropical Fruit
+it0546	tamarind	罗望子	Tropical Fruit
+it0547	noni	诺丽果	Tropical Fruit
+it0548	feijoa	费约果	Tropical Fruit
+it0549	breadfruit	面包果	Tropical Fruit
+it0550	avocado	牛油果	Tropical Fruit
+it0551	plantain	芭蕉	Tropical Fruit
+it0552	coconut	椰子	Coconut
+it0553	coconut water	椰子水	Coconut
+it0554	coconut milk	椰奶	Coconut
+it0555	toasted coconut	烤椰子	Coconut
+it0556	desiccated coconut	椰蓉	Coconut
+it0557	coconut oil	椰子油	Coconut
+it0558	piña colada	椰林飘香	Coconut
+it0559	coconut lactone	椰子内酯	Coconut
+it0560	banana	香蕉	Banana
+it0561	overripe banana	熟香蕉	Banana
+it0562	green banana	青香蕉	Banana
+it0563	banana candy	香蕉糖	Banana
+it0564	banana peel	香蕉皮	Banana
+it0565	banana chips	香蕉干	Banana
+it0566	banana bread	香蕉面包	Banana
+it0567	isoamyl acetate	乙酸异戊酯	Banana
+it0568	cantaloupe	哈密瓜	Melon
+it0569	honeydew melon	蜜瓜	Melon
+it0570	watermelon	西瓜	Melon
+it0571	watermelon rind	西瓜皮	Melon
+it0572	muskmelon	网纹瓜	Melon
+it0573	oriental melon	香瓜	Melon
+it0574	melon vine	瓜藤	Melon
+it0575	tropical fruit punch	热带果汁	Tropical Processed & Compounds
+it0576	tropical fruit candy	热带水果糖	Tropical Processed & Compounds
+it0577	dried pineapple	菠萝干	Tropical Processed & Compounds
+it0578	dried mango	芒果干	Tropical Processed & Compounds
+it0579	mango pudding	芒果布丁	Tropical Processed & Compounds
+it0580	coconut sago	椰汁西米	Tropical Processed & Compounds
+it0581	allyl hexanoate	己酸烯丙酯	Tropical Processed & Compounds
+it0582	thiomenthone	硫代薄荷酮	Tropical Processed & Compounds
+it0583	passion fruit thiol	百香果硫醇	Tropical Processed & Compounds
+it0584	peach	桃子	Stone Fruit
+it0585	white peach	白桃	Stone Fruit
+it0586	yellow peach	黄桃	Stone Fruit
+it0587	honey peach	水蜜桃	Stone Fruit
+it0588	peach skin	桃皮	Stone Fruit
+it0589	canned peach	桃子罐头	Stone Fruit
+it0590	peach soda	蜜桃汽水	Stone Fruit
+it0591	peach yogurt	桃子酸奶	Stone Fruit
+it0592	nectarine	油桃	Stone Fruit
+it0593	apricot	杏	Stone Fruit
+it0594	apricot jam	杏子酱	Stone Fruit
+it0595	plum	李子	Stone Fruit
+it0596	black plum	黑李	Stone Fruit
+it0597	red plum	红李	Stone Fruit
+it0598	green plum	青梅	Stone Fruit
+it0599	ume	梅子	Stone Fruit
+it0600	cherry	樱桃	Stone Fruit
+it0601	black cherry	黑樱桃	Stone Fruit
+it0602	sour cherry	酸樱桃	Stone Fruit
+it0603	kirsch	樱桃酒	Stone Fruit
+it0604	cherry candy	樱桃糖	Stone Fruit
+it0605	cherry pit	樱桃核	Stone Fruit
+it0606	loquat	枇杷	Stone Fruit
+it0607	gamma-decalactone	γ-癸内酯	Stone Fruit
+it0608	gamma-undecalactone	γ-十一内酯	Stone Fruit
+it0609	apple	苹果	Pome Fruit
+it0610	green apple	青苹果	Pome Fruit
+it0611	red apple	红苹果	Pome Fruit
+it0612	ripe apple	熟苹果	Pome Fruit
+it0613	apple skin	苹果皮	Pome Fruit
+it0614	apple juice	苹果汁	Pome Fruit
+it0615	apple sauce	苹果泥	Pome Fruit
+it0616	baked apple	烤苹果	Pome Fruit
+it0617	apple core	苹果核	Pome Fruit
+it0618	pear	梨	Pome Fruit
+it0619	Bartlett pear	洋梨	Pome Fruit
+it0620	snow pear	雪梨	Pome Fruit
+it0621	pear juice	梨汁	Pome Fruit
+it0622	quince	榅桲	Pome Fruit
+it0623	hawthorn	山楂	Pome Fruit
+it0624	persimmon	柿子	Pome Fruit
+it0625	crabapple	海棠果	Pome Fruit
+it0626	hexyl acetate	乙酸己酯	Pome Fruit
+it0627	apple candy	苹果味糖	Pome Fruit
+it0628	peach cobbler	桃子派	Stone Fruit Processed
+it0629	apricot almond jam	杏仁杏酱	Stone Fruit Processed
+it0630	plum sauce	李子酱	Stone Fruit Processed
+it0631	cherry pie	樱桃派	Stone Fruit Processed
+it0632	plum candy	梅子糖	Stone Fruit Processed
+it0633	orchard	果园	Stone Fruit Processed
+it0634	fallen fruit	落果	Stone Fruit Processed
+it0635	ripe pulp	熟透的果肉	Stone Fruit Processed
+it0636	fruit pit	果核	Stone Fruit Processed
+it0637	raisin	葡萄干	Raisins & Dried Fruit
+it0638	golden raisin	金葡萄干	Raisins & Dried Fruit
+it0639	dried currant	黑加仑干	Raisins & Dried Fruit
+it0640	prune	西梅干	Raisins & Dried Fruit
+it0641	dried fig	无花果干	Raisins & Dried Fruit
+it0642	dried apricot	杏干	Raisins & Dried Fruit
+it0643	dried cranberry	蔓越莓干	Raisins & Dried Fruit
+it0644	dried apple	苹果干	Raisins & Dried Fruit
+it0645	dried persimmon	柿饼	Raisins & Dried Fruit
+it0646	dried mulberry	桑葚干	Raisins & Dried Fruit
+it0647	dried blueberry	蓝莓干	Raisins & Dried Fruit
+it0648	dried cherry	樱桃干	Raisins & Dried Fruit
+it0649	glacé cherry	糖渍樱桃	Raisins & Dried Fruit
+it0650	mixed dried fruit	果干混合	Raisins & Dried Fruit
+it0651	candied fruit	果脯	Raisins & Dried Fruit
+it0652	red date	红枣	Dates & Jujube
+it0653	black date	黑枣	Dates & Jujube
+it0654	candied date	蜜枣	Dates & Jujube
+it0655	medjool date	椰枣	Dates & Jujube
+it0656	date syrup	椰枣糖浆	Dates & Jujube
+it0657	date paste	枣泥	Dates & Jujube
+it0658	dried longan	桂圆干	Dates & Jujube
+it0659	salted dried plum	话梅	Dried Sour Fruit
+it0660	smoked dark plum	乌梅	Dried Sour Fruit
+it0661	sour plum drink	乌梅汤	Dried Sour Fruit
+it0662	sour plum powder	酸梅粉	Dried Sour Fruit
+it0663	hawthorn flakes	山楂片	Dried Sour Fruit
+it0664	hawthorn cake	山楂糕	Dried Sour Fruit
+it0665	hawthorn roll	果丹皮	Dried Sour Fruit
+it0666	dried rosehip	干玫瑰果	Dried Sour Fruit
+it0667	monk fruit	罗汉果	Dried Sour Fruit
+it0668	dried fruit tea	果茶	Dried Sour Fruit
+it0669	Christmas pudding	圣诞布丁	Dried Fruit In Baking & Wine
+it0670	fruitcake	果子蛋糕	Dried Fruit In Baking & Wine
+it0671	raisin bread	葡萄干面包	Dried Fruit In Baking & Wine
+it0672	jam	果酱	Dried Fruit In Baking & Wine
+it0673	aged fruit	陈年果香	Dried Fruit In Baking & Wine
+it0674	pomace	果渣	Dried Fruit In Baking & Wine
+it0675	sherried dried fruit	雪莉果干香	Dried Fruit In Baking & Wine
+it0676	late-harvest grape	晚收葡萄	Dried Fruit In Baking & Wine
+it0677	botrytis	贵腐	Dried Fruit In Baking & Wine
+it0678	raisin wine	葡萄干甜酒	Dried Fruit In Baking & Wine
+it0679	toasted dried fruit	烤果干	Dried Fruit In Baking & Wine
+it0680	trail mix	果干坚果混合	Dried Fruit In Baking & Wine
+it0681	dried apple rings	苹果圈干	Dried Fruit In Baking & Wine
+it0682	candied ginger	糖渍姜	Dried Fruit In Baking & Wine
+it0683	candied peel	果脯皮	Dried Fruit In Baking & Wine
+it0684	dried ume	梅干	Dried Fruit In Baking & Wine
+it0685	aged fruit chutney	陈年水果酱	Dried Fruit In Baking & Wine
+it0686	jam tart	果酱蛋糕	Dried Fruit In Baking & Wine
+it0687	jasmine	茉莉	White Florals
+it0688	gardenia	栀子花	White Florals
+it0689	tuberose	晚香玉	White Florals
+it0690	orange blossom	橙花	White Florals
+it0691	neroli	橙花油	White Florals
+it0692	white champaca	白兰花	White Florals
+it0693	magnolia	玉兰花	White Florals
+it0694	lily	百合	White Florals
+it0695	lily of the valley	铃兰	White Florals
+it0696	frangipani	鸡蛋花	White Florals
+it0697	ylang-ylang	依兰	White Florals
+it0698	night-blooming jasmine	夜来香	White Florals
+it0699	michelia	含笑花	White Florals
+it0700	narcissus	水仙	White Florals
+it0701	honeysuckle	金银花	White Florals
+it0702	black locust blossom	洋槐花	White Florals
+it0703	jasmine tea	茉莉花茶	White Florals
+it0704	freesia	小苍兰	White Florals
+it0705	camellia	山茶花	White Florals
+it0706	tulip	郁金香	White Florals
+it0707	orchid	兰花	White Florals
+it0708	sweet pea	香豌豆	White Florals
+it0709	mignonette	木犀草	White Florals
+it0710	heliotrope	天芥菜	White Florals
+it0711	rose	玫瑰	Rose & Pink Florals
+it0712	Damask rose	大马士革玫瑰	Rose & Pink Florals
+it0713	rose water	玫瑰水	Rose & Pink Florals
+it0714	rose otto	玫瑰精油	Rose & Pink Florals
+it0715	dried rose petals	干玫瑰	Rose & Pink Florals
+it0716	rose candy	玫瑰糖	Rose & Pink Florals
+it0717	rose jam	玫瑰酱	Rose & Pink Florals
+it0718	rose geranium	玫瑰天竺葵	Rose & Pink Florals
+it0719	wild rose	蔷薇	Rose & Pink Florals
+it0720	peony	牡丹	Rose & Pink Florals
+it0721	Chinese peony	芍药	Rose & Pink Florals
+it0722	cherry blossom	樱花	Rose & Pink Florals
+it0723	peach blossom	桃花	Rose & Pink Florals
+it0724	apricot blossom	杏花	Rose & Pink Florals
+it0725	apple blossom	苹果花	Rose & Pink Florals
+it0726	pear blossom	梨花	Rose & Pink Florals
+it0727	lotus	荷花	Rose & Pink Florals
+it0728	water lily	睡莲	Rose & Pink Florals
+it0729	lavender	薰衣草	Purple & Blue Florals
+it0730	violet	紫罗兰	Purple & Blue Florals
+it0731	violet candy	紫罗兰糖	Purple & Blue Florals
+it0732	iris	鸢尾	Purple & Blue Florals
+it0733	orris root	鸢尾根	Purple & Blue Florals
+it0734	wisteria	紫藤	Purple & Blue Florals
+it0735	lilac	丁香花	Purple & Blue Florals
+it0736	hyacinth	风信子	Purple & Blue Florals
+it0737	bluebell	蓝铃花	Purple & Blue Florals
+it0738	pansy	三色堇	Purple & Blue Florals
+it0739	osmanthus	桂花	Yellow & Honeyed Florals
+it0740	osmanthus syrup	桂花蜜	Yellow & Honeyed Florals
+it0741	mimosa	金合欢	Yellow & Honeyed Florals
+it0742	linden blossom	菩提花	Yellow & Honeyed Florals
+it0743	calendula	金盏花	Yellow & Honeyed Florals
+it0744	sunflower	向日葵	Yellow & Honeyed Florals
+it0745	rapeseed blossom	油菜花	Yellow & Honeyed Florals
+it0746	wintersweet	蜡梅	Yellow & Honeyed Florals
+it0747	beeswax	蜂蜡	Yellow & Honeyed Florals
+it0748	nectar	花蜜	Yellow & Honeyed Florals
+it0749	pollen	花粉	Yellow & Honeyed Florals
+it0750	carnation	康乃馨	Spicy Florals
+it0751	geranium	天竺葵	Spicy Florals
+it0752	chrysanthemum	菊花	Spicy Florals
+it0753	wild chrysanthemum	野菊花	Spicy Florals
+it0754	chrysanthemum tea	菊花茶	Spicy Florals
+it0755	elderflower	接骨木花	Spicy Florals
+it0756	hawthorn blossom	山楂花	Spicy Florals
+it0757	hibiscus	木槿	Spicy Florals
+it0758	roselle	洛神花	Spicy Florals
+it0759	perfume	香水	Floral Products
+it0760	floral toilet water	花露水	Floral Products
+it0761	floral soap	香皂	Floral Products
+it0762	shampoo	洗发水	Floral Products
+it0763	baby powder	婴儿爽身粉	Floral Products
+it0764	hand cream	护手霜	Floral Products
+it0765	lipstick	口红	Floral Products
+it0766	face cream	面霜	Floral Products
+it0767	powdery floral	粉感花香	Floral Products
+it0768	potpourri	干花	Floral Products
+it0769	fresh cut flowers	新鲜切花	Floral Products
+it0770	flower shop	花店	Floral Products
+it0771	wilted flowers	枯萎的花	Floral Products
+it0772	stale vase water	花瓶水	Floral Products
+it0773	flower garden	花园	Floral Products
+it0774	linalool	芳樟醇	Floral Compounds
+it0775	geraniol	香叶醇	Floral Compounds
+it0776	phenylethyl alcohol	苯乙醇	Floral Compounds
+it0777	citronellol	香茅醇	Floral Compounds
+it0778	ionone	紫罗兰酮	Floral Compounds
+it0779	cis-jasmone	顺式茉莉酮	Floral Compounds
+it0780	benzyl acetate	乙酸苄酯	Floral Compounds
+it0781	rose oxide	玫瑰醚	Floral Compounds
+it0782	indole	吲哚	Floral Compounds
+it0783	jasmine lactone	茉莉内酯	Floral Compounds
+it0784	lilial	铃兰醛	Floral Compounds
+it0785	hydroxycitronellal	羟基香茅醛	Floral Compounds
+it0786	fresh cut grass	新割草	Fresh Green
+it0787	grass	青草	Fresh Green
+it0788	wet grass	湿草	Fresh Green
+it0789	grass after rain	雨后青草	Fresh Green
+it0790	pasture	牧草	Fresh Green
+it0791	lawn	草坪	Fresh Green
+it0792	hay	干草	Fresh Green
+it0793	straw	稻草	Fresh Green
+it0794	wheat straw	麦秆	Fresh Green
+it0795	green wheat	青麦	Fresh Green
+it0796	clover	三叶草	Fresh Green
+it0797	dew	露水	Fresh Green
+it0798	spring air	春天的空气	Fresh Green
+it0799	green leaf	绿叶	Green Leaves
+it0800	young leaves	嫩叶	Green Leaves
+it0801	crushed leaves	揉碎的叶子	Green Leaves
+it0802	green stem	茎秆	Green Leaves
+it0803	chlorophyll	叶绿素	Green Leaves
+it0804	tomato leaf	番茄叶	Green Leaves
+it0805	tomato vine	番茄藤	Green Leaves
+it0806	fig leaf	无花果叶	Green Leaves
+it0807	vine leaf	葡萄叶	Green Leaves
+it0808	mulberry leaf	桑叶	Green Leaves
+it0809	bamboo leaf	竹叶	Green Leaves
+it0810	lotus leaf	荷叶	Green Leaves
+it0811	banana leaf	芭蕉叶	Green Leaves
+it0812	bamboo wrapper leaf	粽叶	Green Leaves
+it0813	fern	蕨类	Green Leaves
+it0814	nettle	荨麻	Green Leaves
+it0815	dandelion greens	蒲公英叶	Green Leaves
+it0816	houseplant	绿植	Green Leaves
+it0817	green walnut husk	核桃青皮	Green Leaves
+it0818	corn silk	玉米须	Green Leaves
+it0819	corn husk	玉米叶	Green Leaves
+it0820	sugarcane	甘蔗	Green Leaves
+it0821	green unripe	青涩	Green & Unripe
+it0822	unripe fruit	未熟水果	Green & Unripe
+it0823	green tomato	青番茄	Green & Unripe
+it0824	cucumber	黄瓜	Green & Unripe
+it0825	cucumber peel	黄瓜皮	Green & Unripe
+it0826	green pea pod	青豆荚	Green & Unripe
+it0827	pea shoots	豌豆苗	Green & Unripe
+it0828	sprouts	嫩芽	Green & Unripe
+it0829	wheatgrass juice	青草汁	Green & Unripe
+it0830	matcha	抹茶	Green & Unripe
+it0831	grassy olive oil	青草味橄榄油	Green & Unripe
+it0832	beany green	豆腥	Green & Unripe
+it0833	cis-3-hexenol	叶醇	Green Compounds
+it0834	hexanal	青叶醛	Green Compounds
+it0835	trans-2-hexenal	反式-2-己烯醛	Green Compounds
+it0836	cis-3-hexenyl acetate	乙酸叶醇酯	Green Compounds
+it0837	violet leaf aldehyde	紫罗兰叶醛	Green Compounds
+it0838	green aldehyde	青香醛	Green Compounds
+it0839	hedge	树篱	Other Green
+it0840	trimmed shrub	修剪的灌木	Other Green
+it0841	olive leaf	青橄榄叶	Other Green
+it0842	aloe vera	芦荟	Other Green
+it0843	cactus	仙人掌	Other Green
+it0844	succulent	多肉植物	Other Green
+it0845	green grapevine	青葡萄藤	Other Green
+it0846	fresh tea leaf	新鲜茶青	Other Green
+it0847	mung bean soup	绿豆汤	Other Green
+it0848	pea soup	豌豆汤	Other Green
+it0849	green pepper seed	青椒籽	Other Green
+it0850	basil	罗勒	Mediterranean Herbs
+it0851	Thai basil	泰国罗勒	Mediterranean Herbs
+it0852	thyme	百里香	Mediterranean Herbs
+it0853	lemon thyme	柠檬百里香	Mediterranean Herbs
+it0854	rosemary	迷迭香	Mediterranean Herbs
+it0855	oregano	牛至	Mediterranean Herbs
+it0856	marjoram	马郁兰	Mediterranean Herbs
+it0857	sage	鼠尾草	Mediterranean Herbs
+it0858	bay leaf	月桂叶	Mediterranean Herbs
+it0859	tarragon	龙蒿	Mediterranean Herbs
+it0860	dill	莳萝	Mediterranean Herbs
+it0861	parsley	欧芹	Mediterranean Herbs
+it0862	chervil	细叶芹	Mediterranean Herbs
+it0863	cilantro	香菜	Mediterranean Herbs
+it0864	fennel fronds	茴香叶	Mediterranean Herbs
+it0865	fennel	茴香	Mediterranean Herbs
+it0866	hyssop	牛膝草	Mediterranean Herbs
+it0867	savory	香薄荷	Mediterranean Herbs
+it0868	rue	芸香	Mediterranean Herbs
+it0869	borage	琉璃苣	Mediterranean Herbs
+it0870	herbes de Provence	普罗旺斯香草	Mediterranean Herbs
+it0871	dried herbs	干香草	Mediterranean Herbs
+it0872	herb garden	香草花园	Mediterranean Herbs
+it0873	mint	薄荷	Mints
+it0874	spearmint	留兰香	Mints
+it0875	peppermint	胡椒薄荷	Mints
+it0876	menthol	薄荷醇	Mints
+it0877	wintergreen	冬青	Mints
+it0878	mint candy	薄荷糖	Mints
+it0879	mint tea	薄荷茶	Mints
+it0880	toothpaste	牙膏	Mints
+it0881	catnip	猫薄荷	Mints
+it0882	lemon balm	柠檬香蜂草	Mints
+it0883	shiso	紫苏	Asian Herbs
+it0884	lemongrass	香茅	Asian Herbs
+it0885	culantro	刺芫荽	Asian Herbs
+it0886	laksa leaf	越南薄荷	Asian Herbs
+it0887	curry leaf	咖喱叶	Asian Herbs
+it0888	pandan	斑兰叶	Asian Herbs
+it0889	mugwort	艾草	Asian Herbs
+it0890	houttuynia	鱼腥草	Asian Herbs
+it0891	Korean mint	藿香	Asian Herbs
+it0892	tiger balm	清凉油	Asian Herbs
+it0893	medicated oil	风油精	Asian Herbs
+it0894	chamomile	洋甘菊	Medicinal Herbs & Tisanes
+it0895	licorice root	甘草	Medicinal Herbs & Tisanes
+it0896	ginseng	人参	Medicinal Herbs & Tisanes
+it0897	dang gui	当归	Medicinal Herbs & Tisanes
+it0898	astragalus	黄芪	Medicinal Herbs & Tisanes
+it0899	Chinese herbal medicine	中药	Medicinal Herbs & Tisanes
+it0900	herbal pharmacy	中药铺	Medicinal Herbs & Tisanes
+it0901	wormwood	苦艾	Medicinal Herbs & Tisanes
+it0902	verbena	马鞭草	Medicinal Herbs & Tisanes
+it0903	lemon verbena	柠檬马鞭草	Medicinal Herbs & Tisanes
+it0904	yarrow	蓍草	Medicinal Herbs & Tisanes
+it0905	thymol	百里酚	Medicinal Herbs & Tisanes
+it0906	eucalyptus	桉树	Medicinal Herbs & Tisanes
+it0907	eucalyptus oil	桉叶油	Medicinal Herbs & Tisanes
+it0908	tea tree oil	茶树油	Medicinal Herbs & Tisanes
+it0909	camphor	樟脑	Medicinal Herbs & Tisanes
+it0910	herbal tea	草药茶	Medicinal Herbs & Tisanes
+it0911	cooling herbal tea	凉茶	Medicinal Herbs & Tisanes
+it0912	bitter herbs	苦味药草	Medicinal Herbs & Tisanes
+it0913	gentian	龙胆	Medicinal Herbs & Tisanes
+it0914	cinchona	金鸡纳	Medicinal Herbs & Tisanes
+it0915	tonic water	奎宁水	Medicinal Herbs & Tisanes
+it0916	bitters	苦精	Medicinal Herbs & Tisanes
+it0917	juniper berry	杜松子	Medicinal Herbs & Tisanes
+it0918	dandelion root	蒲公英根	Medicinal Herbs & Tisanes
+it0919	goji leaf	枸杞叶	Medicinal Herbs & Tisanes
+it0920	ginkgo leaf	银杏叶	Medicinal Herbs & Tisanes
+it0921	schizonepeta	荆芥	Medicinal Herbs & Tisanes
+it0922	herb butter	香草黄油	Herbal Products
+it0923	pesto	青酱	Herbal Products
+it0924	herb bread	香草面包	Herbal Products
+it0925	rosemary potatoes	迷迭香烤土豆	Herbal Products
+it0926	herb salt	香草盐	Herbal Products
+it0927	herbal liqueur	草本利口酒	Herbal Products
+it0928	Chartreuse	查特酒	Herbal Products
+it0929	herbal mouthwash	草本漱口水	Herbal Products
+it0930	herbal shampoo	草本洗发水	Herbal Products
+it0931	mint chocolate	薄荷巧克力	Herbal Products
+it0932	herbal syrup	草本糖浆	Herbal Products
+it0933	loquat syrup	川贝枇杷膏	Herbal Products
+it0934	thyme honey	百里香蜂蜜	Herbal Products
+it0935	thyme tea	百里香茶	Herbal Products
+it0936	herbal essential oil	草本精油	Herbal Products
+it0937	onion	洋葱	Alliums
+it0938	raw onion	生洋葱	Alliums
+it0939	sautéed onion	炒洋葱	Alliums
+it0940	garlic	大蒜	Alliums
+it0941	raw garlic	生蒜	Alliums
+it0942	roasted garlic	烤蒜	Alliums
+it0943	garlic oil	蒜油	Alliums
+it0944	garlic sprouts	蒜苗	Alliums
+it0945	Chinese chives	韭菜	Alliums
+it0946	chives	细香葱	Alliums
+it0947	scallion	大葱	Alliums
+it0948	shallot	红葱头	Alliums
+it0949	yellow chives	韭黄	Alliums
+it0950	sulfurous	硫化物	Alliums
+it0951	diallyl disulfide	二烯丙基二硫	Alliums
+it0952	onion soup	洋葱汤	Alliums
+it0953	cabbage	卷心菜	Brassicas
+it0954	boiled cabbage	煮卷心菜	Brassicas
+it0955	broccoli	西兰花	Brassicas
+it0956	cauliflower	花椰菜	Brassicas
+it0957	Brussels sprouts	抱子甘蓝	Brassicas
+it0958	kale	羽衣甘蓝	Brassicas
+it0959	napa cabbage	白菜	Brassicas
+it0960	bok choy	小白菜	Brassicas
+it0961	mustard greens	芥菜	Brassicas
+it0962	Chinese broccoli	芥蓝	Brassicas
+it0963	yu choy	油菜	Brassicas
+it0964	daikon	萝卜	Brassicas
+it0965	radish	樱桃萝卜	Brassicas
+it0966	turnip	芜菁	Brassicas
+it0967	watercress	西洋菜	Brassicas
+it0968	arugula	芝麻菜	Brassicas
+it0969	carrot	胡萝卜	Roots & Tubers
+it0970	potato	土豆	Roots & Tubers
+it0971	raw potato	生土豆	Roots & Tubers
+it0972	boiled potato	煮土豆	Roots & Tubers
+it0973	mashed potato	薯泥	Roots & Tubers
+it0974	sweet potato	红薯	Roots & Tubers
+it0975	roasted sweet potato	烤红薯	Roots & Tubers
+it0976	celeriac	芹菜根	Roots & Tubers
+it0977	parsnip	欧防风	Roots & Tubers
+it0978	yam	山药	Roots & Tubers
+it0979	taro	芋头	Roots & Tubers
+it0980	lotus root	莲藕	Roots & Tubers
+it0981	bamboo shoot	竹笋	Roots & Tubers
+it0982	rhubarb	大黄	Roots & Tubers
+it0983	tomato	番茄	Fruiting Vegetables & Legumes
+it0984	ripe tomato	熟番茄	Fruiting Vegetables & Legumes
+it0985	tomato sauce	番茄酱	Fruiting Vegetables & Legumes
+it0986	tomato paste	番茄糊	Fruiting Vegetables & Legumes
+it0987	sun-dried tomato	番茄干	Fruiting Vegetables & Legumes
+it0988	eggplant	茄子	Fruiting Vegetables & Legumes
+it0989	roasted eggplant	烤茄子	Fruiting Vegetables & Legumes
+it0990	green bell pepper	青椒	Fruiting Vegetables & Legumes
+it0991	red bell pepper	红甜椒	Fruiting Vegetables & Legumes
+it0992	roasted bell pepper	烤甜椒	Fruiting Vegetables & Legumes
+it0993	methoxypyrazine	甲氧基吡嗪	Fruiting Vegetables & Legumes
+it0994	zucchini	西葫芦	Fruiting Vegetables & Legumes
+it0995	pumpkin	南瓜	Fruiting Vegetables & Legumes
+it0996	winter melon	冬瓜	Fruiting Vegetables & Legumes
+it0997	bitter melon	苦瓜	Fruiting Vegetables & Legumes
+it0998	luffa	丝瓜	Fruiting Vegetables & Legumes
+it0999	okra	秋葵	Fruiting Vegetables & Legumes
+it1000	corn	玉米	Fruiting Vegetables & Legumes
+it1001	sweet corn	甜玉米	Fruiting Vegetables & Legumes
+it1002	boiled corn	煮玉米	Fruiting Vegetables & Legumes
+it1003	canned corn	罐头玉米	Fruiting Vegetables & Legumes
+it1004	green peas	豌豆	Fruiting Vegetables & Legumes
+it1005	canned peas	罐头豌豆	Fruiting Vegetables & Legumes
+it1006	fava bean	蚕豆	Fruiting Vegetables & Legumes
+it1007	green beans	四季豆	Fruiting Vegetables & Legumes
+it1008	edamame	毛豆	Fruiting Vegetables & Legumes
+it1009	bean sprouts	豆芽	Fruiting Vegetables & Legumes
+it1010	spinach	菠菜	Leafy Greens
+it1011	lettuce	生菜	Leafy Greens
+it1012	endive	苦菊	Leafy Greens
+it1013	chicory	菊苣	Leafy Greens
+it1014	celery	芹菜	Leafy Greens
+it1015	celtuce	莴笋	Leafy Greens
+it1016	water spinach	空心菜	Leafy Greens
+it1017	chrysanthemum greens	茼蒿	Leafy Greens
+it1018	toon shoots	香椿	Leafy Greens
+it1019	shepherd's purse	荠菜	Leafy Greens
+it1020	purslane	马齿苋	Leafy Greens
+it1021	amaranth greens	苋菜	Leafy Greens
+it1022	asparagus	芦笋	Other Vegetables
+it1023	artichoke	朝鲜蓟	Other Vegetables
+it1024	green olive	橄榄	Other Vegetables
+it1025	black olive	黑橄榄	Other Vegetables
+it1026	caper	酸豆	Other Vegetables
+it1027	tofu	豆腐	Other Vegetables
+it1028	vegetable broth	蔬菜汤	Other Vegetables
+it1029	boiled vegetables	煮蔬菜	Other Vegetables
+it1030	vegetable juice	蔬菜汁	Other Vegetables
+it1031	canned vegetables	罐头蔬菜	Other Vegetables
+it1032	roasted vegetables	烤蔬菜	Other Vegetables
+it1033	vegetable stew	蔬菜炖菜	Other Vegetables
+it1034	rotting vegetables	烂菜叶	Other Vegetables
+it1035	wet market	菜市场	Other Vegetables
+it1036	cold dressed vegetables	凉拌菜	Other Vegetables
+it1037	garden salad	蔬菜沙拉	Other Vegetables
+it1038	stir-fried greens	炒青菜	Other Vegetables
+it1039	mushroom	蘑菇	Mushrooms
+it1040	raw mushroom	生蘑菇	Mushrooms
+it1041	sautéed mushroom	炒蘑菇	Mushrooms
+it1042	shiitake	香菇	Mushrooms
+it1043	dried shiitake	干香菇	Mushrooms
+it1044	porcini	牛肝菌	Mushrooms
+it1045	dried porcini	干牛肝菌	Mushrooms
+it1046	matsutake	松茸	Mushrooms
+it1047	chanterelle	鸡油菌	Mushrooms
+it1048	morel	羊肚菌	Mushrooms
+it1049	oyster mushroom	平菇	Mushrooms
+it1050	enoki	金针菇	Mushrooms
+it1051	wood ear	木耳	Mushrooms
+it1052	snow fungus	银耳	Mushrooms
+it1053	bamboo fungus	竹荪	Mushrooms
+it1054	truffle	松露	Mushrooms
+it1055	black truffle	黑松露	Mushrooms
+it1056	white truffle	白松露	Mushrooms
+it1057	truffle oil	松露油	Mushrooms
+it1058	mushroom soup	蘑菇汤	Mushrooms
+it1059	mycelium	菌丝	Mushrooms
+it1060	1-octen-3-ol	1-辛烯-3-醇	Mushrooms
+it1061	soil	泥土	Earth & Soil
+it1062	wet earth	湿土	Earth & Soil
+it1063	petrichor	雨后泥土	Earth & Soil
+it1064	geosmin	土臭素	Earth & Soil
+it1065	humus	腐殖质	Earth & Soil
+it1066	fallen leaves	落叶	Earth & Soil
+it1067	leaf litter	腐叶	Earth & Soil
+it1068	forest floor	森林地面	Earth & Soil
+it1069	moss	苔藓	Earth & Soil
+it1070	lichen	地衣	Earth & Soil
+it1071	peat	泥炭	Earth & Soil
+it1072	bog	沼泽	Earth & Soil
+it1073	mud	泥浆	Earth & Soil
+it1074	pond water	池塘	Earth & Soil
+it1075	clay	黏土	Earth & Soil
+it1076	terracotta	陶土	Earth & Soil
+it1077	wet concrete	湿水泥	Earth & Soil
+it1078	dust	灰尘	Earth & Soil
+it1079	earthworm	蚯蚓	Earth & Soil
+it1080	potting soil	盆栽土	Earth & Soil
+it1081	beetroot	甜菜根	Earthy Roots
+it1082	burdock root	牛蒡	Earthy Roots
+it1083	potato skin	土豆皮	Earthy Roots
+it1084	patchouli	广藿香	Earthy Roots
+it1085	vetiver	岩兰草	Earthy Roots
+it1086	pu-erh	普洱	Earthy Roots
+it1087	musty	霉味	Musty & Aged
+it1088	mold	发霉	Musty & Aged
+it1089	mildew	霉菌	Musty & Aged
+it1090	corked	软木塞味	Musty & Aged
+it1091	TCA	三氯苯甲醚	Musty & Aged
+it1092	damp basement	潮湿的地下室	Musty & Aged
+it1093	cellar	地窖	Musty & Aged
+it1094	wine cellar	酒窖	Musty & Aged
+it1095	old house	老房子	Musty & Aged
+it1096	attic	阁楼	Musty & Aged
+it1097	carpet	地毯	Musty & Aged
+it1098	damp laundry	潮湿衣物	Musty & Aged
+it1099	musty grain	霉变谷物	Musty & Aged
+it1100	damp cardboard	潮湿纸板	Musty & Aged
+it1101	old books	旧书	Musty & Aged
+it1102	old paper	旧纸	Musty & Aged
+it1103	library	图书馆	Musty & Aged
+it1104	cave	洞穴	Other Earthy
+it1105	mine shaft	矿井	Other Earthy
+it1106	rainforest	雨林	Other Earthy
+it1107	compost	堆肥	Other Earthy
+it1108	mushroom farm	蘑菇棚	Other Earthy
+it1109	pine	松木	Conifer & Resin
+it1110	pine needle	松针	Conifer & Resin
+it1111	rosin	松香	Conifer & Resin
+it1112	pine resin	松脂	Conifer & Resin
+it1113	turpentine	松节油	Conifer & Resin
+it1114	pine cone	松果	Conifer & Resin
+it1115	pine pollen	松花	Conifer & Resin
+it1116	fir	冷杉	Conifer & Resin
+it1117	spruce	云杉	Conifer & Resin
+it1118	spruce tips	云杉芽	Conifer & Resin
+it1119	cedar	雪松	Conifer & Resin
+it1120	pencil shavings	铅笔屑	Conifer & Resin
+it1121	cypress	柏木	Conifer & Resin
+it1122	cypress foliage	柏叶	Conifer & Resin
+it1123	juniper wood	刺柏	Conifer & Resin
+it1124	Chinese fir	杉木	Conifer & Resin
+it1125	Christmas tree	圣诞树	Conifer & Resin
+it1126	resin	树脂	Conifer & Resin
+it1127	amber	琥珀	Conifer & Resin
+it1128	frankincense	乳香	Conifer & Resin
+it1129	myrrh	没药	Conifer & Resin
+it1130	benzoin	安息香	Conifer & Resin
+it1131	Peru balsam	秘鲁香脂	Conifer & Resin
+it1132	tolu balsam	吐鲁香脂	Conifer & Resin
+it1133	labdanum	劳丹脂	Conifer & Resin
+it1134	elemi	榄香脂	Conifer & Resin
+it1135	wood	木头	Lumber & Wood
+it1136	fresh-sawn wood	新锯木	Lumber & Wood
+it1137	sawdust	木屑	Lumber & Wood
+it1138	carpentry shop	木工房	Lumber & Wood
+it1139	oak	橡木	Lumber & Wood
+it1140	new oak barrel	新橡木桶	Lumber & Wood
+it1141	toasted oak	烤橡木	Lumber & Wood
+it1142	French oak	法国橡木	Lumber & Wood
+it1143	American oak	美国橡木	Lumber & Wood
+it1144	walnut wood	胡桃木	Lumber & Wood
+it1145	cherry wood	樱桃木	Lumber & Wood
+it1146	birch	桦木	Lumber & Wood
+it1147	birch bark	桦树皮	Lumber & Wood
+it1148	sandalwood	檀香	Lumber & Wood
+it1149	agarwood	沉香	Lumber & Wood
+it1150	camphor wood	樟木	Lumber & Wood
+it1151	nanmu	楠木	Lumber & Wood
+it1152	teak	柚木	Lumber & Wood
+it1153	rosewood	红木	Lumber & Wood
+it1154	ebony	乌木	Lumber & Wood
+it1155	mahogany	桃花心木	Lumber & Wood
+it1156	maple wood	枫木	Lumber & Wood
+it1157	willow	柳树	Lumber & Wood
+it1158	bamboo	竹子	Lumber & Wood
+it1159	bamboo mat	竹席	Lumber & Wood
+it1160	rattan	藤条	Lumber & Wood
+it1161	cork	软木	Lumber & Wood
+it1162	bark	树皮	Lumber & Wood
+it1163	old wood	老木头	Lumber & Wood
+it1164	rotting wood	朽木	Lumber & Wood
+it1165	wet wood	湿木	Lumber & Wood
+it1166	driftwood	漂流木	Lumber & Wood
+it1167	dry twigs	干树枝	Lumber & Wood
+it1168	guaiac wood	愈创木	Woody Notes
+it1169	oakmoss	橡苔	Woody Notes
+it1170	cedrol	雪松醇	Woody Notes
+it1171	santalol	檀香醇	Woody Notes
+it1172	alpha-pinene	α-蒎烯	Woody Notes
+it1173	leather	皮革	Leather & Materials
+it1174	new leather	新皮革	Leather & Materials
+it1175	leather sofa	皮革沙发	Leather & Materials
+it1176	saddle	马鞍	Leather & Materials
+it1177	cigar box	雪茄盒	Leather & Materials
+it1178	wood floor	木地板	Leather & Materials
+it1179	wood wax	木蜡	Leather & Materials
+it1180	furniture polish	家具抛光剂	Leather & Materials
+it1181	cedar closet	雪松衣柜	Leather & Materials
+it1182	antique furniture	古董家具	Leather & Materials
+it1183	paper	纸张	Leather & Materials
+it1184	cardboard	纸箱	Leather & Materials
+it1185	new book	新书	Leather & Materials
+it1186	wood pulp	木浆	Leather & Materials
+it1187	forest	森林	Other Woody
+it1188	pine forest	松林	Other Woody
+it1189	woodpile	木柴堆	Other Woody
+it1190	sawmill	锯木厂	Other Woody
+it1191	cherry wood smoke	樱桃木烟	Other Woody
+it1192	woody tea	木质茶	Other Woody
+it1193	woody brandy	木质白兰地	Other Woody
+it1194	woody rose	木质玫瑰	Other Woody
+it1195	cinnamon	肉桂	Cinnamon & Clove
+it1196	cassia	桂皮	Cinnamon & Clove
+it1197	Ceylon cinnamon	锡兰肉桂	Cinnamon & Clove
+it1198	cinnamon sugar	肉桂糖	Cinnamon & Clove
+it1199	cinnamaldehyde	肉桂醛	Cinnamon & Clove
+it1200	clove	丁香	Cinnamon & Clove
+it1201	eugenol	丁香酚	Cinnamon & Clove
+it1202	nutmeg	肉豆蔻	Cinnamon & Clove
+it1203	mace	肉豆蔻皮	Cinnamon & Clove
+it1204	allspice	多香果	Cinnamon & Clove
+it1205	cardamom	小豆蔻	Cinnamon & Clove
+it1206	black cardamom	黑豆蔻	Cinnamon & Clove
+it1207	star anise	八角	Anise Family
+it1208	aniseed	茴芹籽	Anise Family
+it1209	fennel seed	茴香籽	Anise Family
+it1210	licorice candy	甘草糖	Anise Family
+it1211	anise liqueur	茴香酒	Anise Family
+it1212	caraway	葛缕子	Anise Family
+it1213	dill seed	莳萝籽	Anise Family
+it1214	coriander seed	芫荽籽	Anise Family
+it1215	vanilla	香草	Vanilla
+it1216	vanilla bean	香草荚	Vanilla
+it1217	vanillin	香兰素	Vanilla
+it1218	tonka bean	零陵香豆	Vanilla
+it1219	coumarin	香豆素	Vanilla
+it1220	saffron	番红花	Vanilla
+it1221	gingerbread spice	姜饼香料	Spice Blends
+it1222	pumpkin spice	南瓜派香料	Spice Blends
+it1223	five-spice	五香粉	Spice Blends
+it1224	chai spice	印度奶茶香料	Spice Blends
+it1225	mulled wine spice	热红酒香料	Spice Blends
+it1226	Christmas spices	圣诞香料	Spice Blends
+it1227	garam masala	印度香料	Spice Blends
+it1228	ras el hanout	摩洛哥香料	Spice Blends
+it1229	baharat	中东七香	Spice Blends
+it1230	spice market	香料市场	Spice Blends
+it1231	spice cabinet	香料柜	Spice Blends
+it1232	cinnamon apple	肉桂苹果	Sweet Spice Products
+it1233	spiced honey	香料蜂蜜	Sweet Spice Products
+it1234	spiced tea	香料茶	Sweet Spice Products
+it1235	spiced rum	香料朗姆	Sweet Spice Products
+it1236	spice cookies	香料饼干	Sweet Spice Products
+it1237	clove-studded orange	丁香橙	Sweet Spice Products
+it1238	cinnamon tea	肉桂茶	Sweet Spice Products
+it1239	cardamom coffee	豆蔻咖啡	Sweet Spice Products
+it1240	vanilla milkshake	香草奶昔	Sweet Spice Products
+it1241	vanilla latte	香草拿铁	Sweet Spice Products
+it1242	cinnamon toast	肉桂吐司	Sweet Spice Products
+it1243	chili pepper	辣椒	Chili
+it1244	dried chili	干辣椒	Chili
+it1245	chili powder	辣椒粉	Chili
+it1246	red pepper flakes	红辣椒碎	Chili
+it1247	chipotle	烟熏辣椒	Chili
+it1248	smoked paprika	烟熏红椒粉	Chili
+it1249	paprika	甜椒粉	Chili
+it1250	cayenne	卡宴辣椒	Chili
+it1251	habanero	哈瓦那辣椒	Chili
+it1252	bird's eye chili	小米辣	Chili
+it1253	green chili	青辣椒	Chili
+it1254	chili oil	辣椒油	Chili
+it1255	hot sauce	辣椒酱	Chili
+it1256	capsaicin	辣椒素	Chili
+it1257	black pepper	黑胡椒	Pepper
+it1258	white pepper	白胡椒	Pepper
+it1259	green peppercorn	绿胡椒	Pepper
+it1260	pink peppercorn	粉红胡椒	Pepper
+it1261	long pepper	长胡椒	Pepper
+it1262	Sichuan pepper	花椒	Pepper
+it1263	green Sichuan pepper	青花椒	Pepper
+it1264	sansho	山椒	Pepper
+it1265	cubeb	荜澄茄	Pepper
+it1266	caryophyllene	胡椒烯	Pepper
+it1267	ginger	生姜	Ginger & Rhizomes
+it1268	dried ginger	干姜	Ginger & Rhizomes
+it1269	ginger candy	姜糖	Ginger & Rhizomes
+it1270	ginger tea	生姜茶	Ginger & Rhizomes
+it1271	galangal	高良姜	Ginger & Rhizomes
+it1272	turmeric	姜黄	Ginger & Rhizomes
+it1273	sand ginger	山柰	Ginger & Rhizomes
+it1274	horseradish	辣根	Ginger & Rhizomes
+it1275	mustard	芥末	Ginger & Rhizomes
+it1276	yellow mustard	黄芥末	Ginger & Rhizomes
+it1277	Dijon mustard	第戎芥末	Ginger & Rhizomes
+it1278	mustard seed	芥末籽	Ginger & Rhizomes
+it1279	wasabi	山葵	Ginger & Rhizomes
+it1280	mustard oil	芥子油	Ginger & Rhizomes
+it1281	cumin	孜然	Seed Spices
+it1282	nigella	黑种草	Seed Spices
+it1283	fenugreek	葫芦巴	Seed Spices
+it1284	celery seed	芹菜籽	Seed Spices
+it1285	asafoetida	阿魏	Seed Spices
+it1286	curry powder	咖喱粉	Seed Spices
+it1287	curry	咖喱	Seed Spices
+it1288	red curry paste	红咖喱	Seed Spices
+it1289	green curry paste	绿咖喱	Seed Spices
+it1290	mala	麻辣	Seed Spices
+it1291	hotpot base	火锅底料	Seed Spices
+it1292	thirteen-spice	十三香	Seed Spices
+it1293	ammonia	氨	Sharp & Pungent
+it1294	horseradish sauce	辣根酱	Sharp & Pungent
+it1295	salt and pepper	椒盐	Sharp & Pungent
+it1296	harissa	辣椒粉酱	Sharp & Pungent
+it1297	gochugaru	辣白菜粉	Sharp & Pungent
+it1298	spicy peanuts	辣味花生	Sharp & Pungent
+it1299	chili candy	辣椒糖	Sharp & Pungent
+it1300	chili chocolate	辣巧克力	Sharp & Pungent
+it1301	chili threads	辣椒丝	Sharp & Pungent
+it1302	pickled chili chicken feet	泡椒凤爪	Sharp & Pungent
+it1303	almond	杏仁	Tree Nuts
+it1304	toasted almond	烤杏仁	Tree Nuts
+it1305	bitter almond	苦杏仁	Tree Nuts
+it1306	benzaldehyde	苯甲醛	Tree Nuts
+it1307	marzipan	杏仁糖	Tree Nuts
+it1308	almond milk	杏仁奶	Tree Nuts
+it1309	walnut	核桃	Tree Nuts
+it1310	hazelnut	榛子	Tree Nuts
+it1311	roasted hazelnut	烤榛子	Tree Nuts
+it1312	hazelnut spread	榛子酱	Tree Nuts
+it1313	cashew	腰果	Tree Nuts
+it1314	pistachio	开心果	Tree Nuts
+it1315	pine nut	松子	Tree Nuts
+it1316	macadamia	夏威夷果	Tree Nuts
+it1317	pecan	碧根果	Tree Nuts
+it1318	Brazil nut	巴西坚果	Tree Nuts
+it1319	chestnut	栗子	Tree Nuts
+it1320	roasted chestnut	烤栗子	Tree Nuts
+it1321	sugar-roasted chestnut	糖炒栗子	Tree Nuts
+it1322	chestnut purée	栗子蓉	Tree Nuts
+it1323	ginkgo nut	白果	Tree Nuts
+it1324	peanut	花生	Peanuts & Legumes
+it1325	roasted peanut	烤花生	Peanuts & Legumes
+it1326	peanut butter	花生酱	Peanuts & Legumes
+it1327	peanut shell	花生壳	Peanuts & Legumes
+it1328	peanut brittle	花生糖	Peanuts & Legumes
+it1329	peanut oil	花生油	Peanuts & Legumes
+it1330	soybean	黄豆	Peanuts & Legumes
+it1331	roasted soybean	烤黄豆	Peanuts & Legumes
+it1332	kinako	黄豆粉	Peanuts & Legumes
+it1333	chickpea	鹰嘴豆	Peanuts & Legumes
+it1334	lentil	扁豆	Peanuts & Legumes
+it1335	red bean	红豆	Peanuts & Legumes
+it1336	red bean paste	红豆沙	Peanuts & Legumes
+it1337	mung bean	绿豆	Peanuts & Legumes
+it1338	sesame	芝麻	Seeds & Oils
+it1339	toasted sesame	烤芝麻	Seeds & Oils
+it1340	black sesame	黑芝麻	Seeds & Oils
+it1341	sesame oil	芝麻油	Seeds & Oils
+it1342	tahini	芝麻酱	Seeds & Oils
+it1343	sunflower seeds	瓜子	Seeds & Oils
+it1344	pumpkin seeds	南瓜子	Seeds & Oils
+it1345	poppy seed	罂粟籽	Seeds & Oils
+it1346	flaxseed	亚麻籽	Seeds & Oils
+it1347	walnut oil	核桃油	Seeds & Oils
+it1348	rapeseed oil	菜籽油	Seeds & Oils
+it1349	olive oil	橄榄油	Seeds & Oils
+it1350	sunflower oil	葵花籽油	Seeds & Oils
+it1351	raw nuts	生坚果	Nut States
+it1352	rancid nuts	哈气的坚果	Nut States
+it1353	nut skin	坚果皮	Nut States
+it1354	pyrazine	吡嗪	Nut States
+it1355	nut cake	坚果蛋糕	Nut States
+it1356	nut chocolate	坚果巧克力	Nut States
+it1357	almond biscotti	杏仁饼干	Nut States
+it1358	peanut soup	花生汤	Nut States
+it1359	walnut pastry	核桃酥	Nut States
+it1360	black sesame paste	芝麻糊	Nut States
+it1361	nutty granola	坚果燕麦	Nut States
+it1362	bread	面包	Bread & Grains
+it1363	bread crust	面包皮	Bread & Grains
+it1364	toast	烤面包	Bread & Grains
+it1365	baguette	法棍	Bread & Grains
+it1366	whole wheat bread	全麦面包	Bread & Grains
+it1367	rye bread	黑麦面包	Bread & Grains
+it1368	steamed bun	馒头	Bread & Grains
+it1369	bakery	面包店	Bread & Grains
+it1370	dough	面团	Bread & Grains
+it1371	biscuit	饼干	Bread & Grains
+it1372	cookie	曲奇	Bread & Grains
+it1373	cracker	苏打饼	Bread & Grains
+it1374	waffle	华夫饼	Bread & Grains
+it1375	pancake	煎饼	Bread & Grains
+it1376	cake	蛋糕	Bread & Grains
+it1377	sponge cake	海绵蛋糕	Bread & Grains
+it1378	egg tart	蛋挞	Bread & Grains
+it1379	croissant	牛角包	Bread & Grains
+it1380	pie crust	派皮	Bread & Grains
+it1381	apple pie	苹果派	Bread & Grains
+it1382	cinnamon roll	肉桂卷	Bread & Grains
+it1383	blueberry muffin	蓝莓松饼	Bread & Grains
+it1384	tortilla	玉米饼	Bread & Grains
+it1385	flatbread	烙饼	Bread & Grains
+it1386	sesame flatbread	烧饼	Bread & Grains
+it1387	youtiao	油条	Bread & Grains
+it1388	cooked rice	米饭	Rice & Cereals
+it1389	scorched rice	锅巴	Rice & Cereals
+it1390	jasmine rice	茉莉香米	Rice & Cereals
+it1391	glutinous rice	糯米	Rice & Cereals
+it1392	popcorn	爆米花	Rice & Cereals
+it1393	oatmeal	麦片	Rice & Cereals
+it1394	porridge	燕麦粥	Rice & Cereals
+it1395	cereal	谷物	Rice & Cereals
+it1396	cornflakes	玉米片	Rice & Cereals
+it1397	rice bran	米糠	Rice & Cereals
+it1398	malt	麦芽	Rice & Cereals
+it1399	toasted malt	烘烤麦芽	Rice & Cereals
+it1400	2-acetyl-1-pyrroline	2-乙酰基吡咯啉	Rice & Cereals
+it1401	wheat	小麦	Rice & Cereals
+it1402	flour	面粉	Rice & Cereals
+it1403	buckwheat	荞麦	Rice & Cereals
+it1404	soba	荞麦面	Rice & Cereals
+it1405	roasted buckwheat tea	烤荞麦茶	Rice & Cereals
+it1406	genmaicha	玄米茶	Rice & Cereals
+it1407	roasted barley tea	大麦茶	Rice & Cereals
+it1408	toasted oats	烤燕麦	Rice & Cereals
+it1409	roasted corn	烤玉米	Rice & Cereals
+it1410	hojicha	焙茶	Rice & Cereals
+it1411	coffee	咖啡	Coffee & Cocoa
+it1412	roasted coffee beans	烘焙咖啡豆	Coffee & Cocoa
+it1413	freshly ground coffee	现磨咖啡	Coffee & Cocoa
+it1414	espresso	浓缩咖啡	Coffee & Cocoa
+it1415	dark roast coffee	深烘咖啡	Coffee & Cocoa
+it1416	light roast coffee	浅烘咖啡	Coffee & Cocoa
+it1417	cold brew	冷萃咖啡	Coffee & Cocoa
+it1418	instant coffee	速溶咖啡	Coffee & Cocoa
+it1419	coffee grounds	咖啡渣	Coffee & Cocoa
+it1420	café	咖啡馆	Coffee & Cocoa
+it1421	cocoa	可可	Coffee & Cocoa
+it1422	cocoa bean	可可豆	Coffee & Cocoa
+it1423	chocolate	巧克力	Coffee & Cocoa
+it1424	dark chocolate	黑巧克力	Coffee & Cocoa
+it1425	milk chocolate	牛奶巧克力	Coffee & Cocoa
+it1426	hot chocolate	热巧克力	Coffee & Cocoa
+it1427	cacao nibs	烤可可碎	Coffee & Cocoa
+it1428	pizza	披萨	Fried & Roasted
+it1429	baked potato	烤土豆	Fried & Roasted
+it1430	french fries	薯条	Fried & Roasted
+it1431	potato chips	薯片	Fried & Roasted
+it1432	fried food	炸物	Fried & Roasted
+it1433	fried dough	油炸面团	Fried & Roasted
+it1434	doughnut	甜甜圈	Fried & Roasted
+it1435	frying oil	炸油	Fried & Roasted
+it1436	hot oil	热油	Fried & Roasted
+it1437	hot oven	烤箱	Fried & Roasted
+it1438	mooncake	月饼	Pastry
+it1439	Chinese shortbread	桃酥	Pastry
+it1440	egg roll wafer	蛋卷	Pastry
+it1441	wafer	威化	Pastry
+it1442	scone	司康	Pastry
+it1443	butter cookie	黄油饼干	Pastry
+it1444	gingerbread	姜饼	Pastry
+it1445	brownie	布朗尼	Pastry
+it1446	pretzel	椒盐卷饼	Pastry
+it1447	bagel	百吉饼	Pastry
+it1448	English muffin	英式松饼	Pastry
+it1449	crumpet	烤饼	Pastry
+it1450	meringue	蛋白酥	Pastry
+it1451	macaron	马卡龙	Pastry
+it1452	sesame ball	芝麻球	Pastry
+it1453	fried dumpling	煎饺	Pastry
+it1454	baked bun	烤包子	Pastry
+it1455	scallion pancake	葱油饼	Pastry
+it1456	caramel	焦糖	Caramel
+it1457	light caramel	淡焦糖	Caramel
+it1458	dark caramel	深焦糖	Caramel
+it1459	caramelized sugar	焦糖化糖	Caramel
+it1460	caramel sauce	焦糖酱	Caramel
+it1461	toffee	太妃糖	Caramel
+it1462	butterscotch	奶油硬糖	Caramel
+it1463	nougat	牛轧糖	Caramel
+it1464	crème brûlée	烤布蕾	Caramel
+it1465	burnt sugar	烤糖	Caramel
+it1466	brown sugar	红糖	Sugar & Syrup
+it1467	muscovado	黑糖	Sugar & Syrup
+it1468	maple syrup	枫糖浆	Sugar & Syrup
+it1469	maple sugar	枫糖	Sugar & Syrup
+it1470	molasses	糖蜜	Sugar & Syrup
+it1471	syrup	糖浆	Sugar & Syrup
+it1472	golden syrup	黄金糖浆	Sugar & Syrup
+it1473	maltose	麦芽糖	Sugar & Syrup
+it1474	cane sugar	蔗糖	Sugar & Syrup
+it1475	sugarcane juice	甘蔗汁	Sugar & Syrup
+it1476	palm sugar	椰糖	Sugar & Syrup
+it1477	sugar refinery	糖厂	Sugar & Syrup
+it1478	brown sugar boba	黑糖珍珠	Sugar & Syrup
+it1479	icing	糖霜	Sugar & Syrup
+it1480	glaze	蜜汁	Sugar & Syrup
+it1481	honey	蜂蜜	Honey
+it1482	buckwheat honey	荞麦蜜	Honey
+it1483	acacia honey	洋槐蜜	Honey
+it1484	honeycomb	蜂巢	Honey
+it1485	mead	蜂蜜酒	Honey
+it1486	honey cake	蜂蜜蛋糕	Honey
+it1487	longan honey	龙眼蜜	Honey
+it1488	manuka honey	麦卢卡蜂蜜	Honey
+it1489	candy	糖果	Candy
+it1490	hard candy	硬糖	Candy
+it1491	cotton candy	棉花糖	Candy
+it1492	marshmallow	棉花软糖	Candy
+it1493	toasted marshmallow	烤棉花糖	Candy
+it1494	gummy candy	软糖	Candy
+it1495	milk candy	牛奶糖	Candy
+it1496	candied hawthorn	糖葫芦	Candy
+it1497	candied nuts	糖渍坚果	Candy
+it1498	toffee apple	太妃苹果	Candy
+it1499	pulled sugar	拉糖	Candy
+it1500	dragon beard candy	龙须糖	Candy
+it1501	caramel popcorn	焦糖爆米花	Caramelized Foods
+it1502	caramelized onion	焦糖洋葱	Caramelized Foods
+it1503	caramelized banana	焦糖香蕉	Caramelized Foods
+it1504	grilled pineapple	烤菠萝	Caramelized Foods
+it1505	caramel apple	焦糖苹果	Caramelized Foods
+it1506	candied sweet potato	拔丝地瓜	Caramelized Foods
+it1507	roasted carrot	烤胡萝卜	Caramelized Foods
+it1508	roasted pumpkin	烤南瓜	Caramelized Foods
+it1509	caramel milk tea	焦糖奶茶	Caramelized Foods
+it1510	caramel macchiato	焦糖玛奇朵	Caramelized Foods
+it1511	maltol	麦芽酚	Caramel Compounds
+it1512	ethyl maltol	乙基麦芽酚	Caramel Compounds
+it1513	furaneol	呋喃酮	Caramel Compounds
+it1514	sotolon	葫芦巴内酯	Caramel Compounds
+it1515	strawberry furanone	草莓呋喃酮	Caramel Compounds
+it1516	milk	牛奶	Milk & Cream
+it1517	warm milk	热牛奶	Milk & Cream
+it1518	scalded milk	煮沸牛奶	Milk & Cream
+it1519	milk powder	奶粉	Milk & Cream
+it1520	condensed milk	炼乳	Milk & Cream
+it1521	evaporated milk	淡奶	Milk & Cream
+it1522	cream	奶油	Milk & Cream
+it1523	whipped cream	鲜奶油	Milk & Cream
+it1524	sour cream	酸奶油	Milk & Cream
+it1525	butter	黄油	Milk & Cream
+it1526	melted butter	融化黄油	Milk & Cream
+it1527	brown butter	焦化黄油	Milk & Cream
+it1528	ghee	酥油	Milk & Cream
+it1529	diacetyl	双乙酰	Milk & Cream
+it1530	milk fat	乳脂	Milk & Cream
+it1531	milk skin	奶皮	Milk & Cream
+it1532	lactic	乳酸	Milk & Cream
+it1533	goat milk	羊奶	Milk & Cream
+it1534	breast milk	母乳	Milk & Cream
+it1535	infant formula	婴儿配方奶	Milk & Cream
+it1536	cheese	奶酪	Cheese
+it1537	fresh cheese	新鲜奶酪	Cheese
+it1538	cheddar	切达	Cheese
+it1539	Parmesan	帕玛森	Cheese
+it1540	Brie	布里	Cheese
+it1541	Camembert	卡门贝尔	Cheese
+it1542	blue cheese	蓝纹奶酪	Cheese
+it1543	goat cheese	羊奶酪	Cheese
+it1544	sheep cheese	绵羊奶酪	Cheese
+it1545	mozzarella	马苏里拉	Cheese
+it1546	cream cheese	奶油奶酪	Cheese
+it1547	Swiss cheese	瑞士奶酪	Cheese
+it1548	washed-rind cheese	洗浸奶酪	Cheese
+it1549	stinky cheese	臭奶酪	Cheese
+it1550	cheese rind	奶酪皮	Cheese
+it1551	melted cheese	融化奶酪	Cheese
+it1552	baked cheese	焗奶酪	Cheese
+it1553	cheesecake	芝士蛋糕	Cheese
+it1554	fondue	奶酪火锅	Cheese
+it1555	dried milk curd	奶豆腐	Cheese
+it1556	yogurt	酸奶	Yogurt & Cultured
+it1557	fruit yogurt	果味酸奶	Yogurt & Cultured
+it1558	kefir	开菲尔	Yogurt & Cultured
+it1559	buttermilk	酪乳	Yogurt & Cultured
+it1560	whey	乳清	Yogurt & Cultured
+it1561	kumis	马奶酒	Yogurt & Cultured
+it1562	sour milk	酸败牛奶	Yogurt & Cultured
+it1563	spoiled milk	变质牛奶	Yogurt & Cultured
+it1564	milkshake	奶昔	Dairy Desserts & Drinks
+it1565	ice cream	冰淇淋	Dairy Desserts & Drinks
+it1566	vanilla ice cream	香草冰淇淋	Dairy Desserts & Drinks
+it1567	milk tea	奶茶	Dairy Desserts & Drinks
+it1568	latte	拿铁	Dairy Desserts & Drinks
+it1569	custard	卡仕达	Dairy Desserts & Drinks
+it1570	custard pudding	蛋奶布丁	Dairy Desserts & Drinks
+it1571	cream cake	奶油蛋糕	Dairy Desserts & Drinks
+it1572	cream puff	奶油泡芙	Dairy Desserts & Drinks
+it1573	vanilla cream	香草奶油	Dairy Desserts & Drinks
+it1574	cream soup	奶油汤	Dairy Desserts & Drinks
+it1575	béchamel	白酱	Dairy Desserts & Drinks
+it1576	butter tea	酥油茶	Dairy Desserts & Drinks
+it1577	milk pudding	双皮奶	Dairy Desserts & Drinks
+it1578	creamy pasta	奶油意面	Dairy Desserts & Drinks
+it1579	baby bottle	奶瓶	Dairy Desserts & Drinks
+it1580	soy milk	豆浆	Plant Milks
+it1581	oat milk	燕麦奶	Plant Milks
+it1582	rice milk	米浆	Plant Milks
+it1583	cashew milk	腰果奶	Plant Milks
+it1584	wine	葡萄酒	Wine & Fruit Ferments
+it1585	red wine	红葡萄酒	Wine & Fruit Ferments
+it1586	white wine	白葡萄酒	Wine & Fruit Ferments
+it1587	sparkling wine	气泡酒	Wine & Fruit Ferments
+it1588	champagne	香槟	Wine & Fruit Ferments
+it1589	lees	酒泥	Wine & Fruit Ferments
+it1590	aged wine	陈年葡萄酒	Wine & Fruit Ferments
+it1591	sherry	雪莉	Wine & Fruit Ferments
+it1592	port	波特酒	Wine & Fruit Ferments
+it1593	Madeira	马德拉	Wine & Fruit Ferments
+it1594	vermouth	味美思	Wine & Fruit Ferments
+it1595	cider	苹果酒	Wine & Fruit Ferments
+it1596	perry	梨酒	Wine & Fruit Ferments
+it1597	umeshu	梅酒	Wine & Fruit Ferments
+it1598	fruit wine	果酒	Wine & Fruit Ferments
+it1599	Brettanomyces	酒香酵母	Wine & Fruit Ferments
+it1600	volatile acidity	挥发酸	Wine & Fruit Ferments
+it1601	ethanol	酒精	Wine & Fruit Ferments
+it1602	rice wine	米酒	Rice Wine & Baijiu
+it1603	Shaoxing wine	黄酒	Rice Wine & Baijiu
+it1604	sake	清酒	Rice Wine & Baijiu
+it1605	sweet fermented rice	醪糟	Rice Wine & Baijiu
+it1606	makgeolli	马格利	Rice Wine & Baijiu
+it1607	baijiu	白酒	Rice Wine & Baijiu
+it1608	sauce-aroma baijiu	酱香型白酒	Rice Wine & Baijiu
+it1609	strong-aroma baijiu	浓香型白酒	Rice Wine & Baijiu
+it1610	light-aroma baijiu	清香型白酒	Rice Wine & Baijiu
+it1611	sorghum spirit	高粱酒	Rice Wine & Baijiu
+it1612	shochu	烧酒	Rice Wine & Baijiu
+it1613	whisky	威士忌	Spirits
+it1614	bourbon	波本	Spirits
+it1615	rum	朗姆酒	Spirits
+it1616	brandy	白兰地	Spirits
+it1617	cognac	干邑	Spirits
+it1618	gin	金酒	Spirits
+it1619	vodka	伏特加	Spirits
+it1620	tequila	龙舌兰	Spirits
+it1621	liqueur	利口酒	Spirits
+it1622	rubbing alcohol	消毒酒精	Spirits
+it1623	distillery	酒厂	Spirits
+it1624	bar	酒吧	Spirits
+it1625	beer	啤酒	Beer & Yeast
+it1626	lager	拉格	Beer & Yeast
+it1627	ale	艾尔	Beer & Yeast
+it1628	IPA	IPA	Beer & Yeast
+it1629	stout	世涛	Beer & Yeast
+it1630	wheat beer	小麦啤酒	Beer & Yeast
+it1631	sour beer	酸啤	Beer & Yeast
+it1632	hops	啤酒花	Beer & Yeast
+it1633	yeast	酵母	Beer & Yeast
+it1634	baker's yeast	面包酵母	Beer & Yeast
+it1635	brewer's yeast	啤酒酵母	Beer & Yeast
+it1636	yeast extract	酵母浸膏	Beer & Yeast
+it1637	sourdough	酸面团	Beer & Yeast
+it1638	rising dough	发面	Beer & Yeast
+it1639	spent grain	酒糟	Beer & Yeast
+it1640	kvass	格瓦斯	Beer & Yeast
+it1641	brewery	酿酒厂	Beer & Yeast
+it1642	vinegar	醋	Vinegar & Pickles
+it1643	white vinegar	白醋	Vinegar & Pickles
+it1644	rice vinegar	米醋	Vinegar & Pickles
+it1645	aged black vinegar	陈醋	Vinegar & Pickles
+it1646	balsamic vinegar	香醋	Vinegar & Pickles
+it1647	apple cider vinegar	苹果醋	Vinegar & Pickles
+it1648	red wine vinegar	红酒醋	Vinegar & Pickles
+it1649	acetic acid	醋酸	Vinegar & Pickles
+it1650	sauerkraut	酸菜	Vinegar & Pickles
+it1651	kimchi	泡菜	Vinegar & Pickles
+it1652	pickles	酸黄瓜	Vinegar & Pickles
+it1653	pickled chili	泡椒	Vinegar & Pickles
+it1654	fermented bamboo shoot	酸笋	Vinegar & Pickles
+it1655	pickled long beans	酸豆角	Vinegar & Pickles
+it1656	preserved mustard greens	梅干菜	Vinegar & Pickles
+it1657	zha cai	榨菜	Vinegar & Pickles
+it1658	dried radish pickle	萝卜干	Vinegar & Pickles
+it1659	sour broth	酸汤	Vinegar & Pickles
+it1660	kombucha	康普茶	Vinegar & Pickles
+it1661	soy sauce	酱油	Soy & Bean Ferments
+it1662	light soy sauce	生抽	Soy & Bean Ferments
+it1663	dark soy sauce	老抽	Soy & Bean Ferments
+it1664	miso	味噌	Soy & Bean Ferments
+it1665	doubanjiang	豆瓣酱	Soy & Bean Ferments
+it1666	fermented black beans	豆豉	Soy & Bean Ferments
+it1667	fermented tofu	腐乳	Soy & Bean Ferments
+it1668	stinky tofu	臭豆腐	Soy & Bean Ferments
+it1669	natto	纳豆	Soy & Bean Ferments
+it1670	tempeh	天贝	Soy & Bean Ferments
+it1671	sweet bean paste	甜面酱	Soy & Bean Ferments
+it1672	yellow soybean paste	黄酱	Soy & Bean Ferments
+it1673	green tea	绿茶	Tea
+it1674	black tea	红茶	Tea
+it1675	oolong	乌龙茶	Tea
+it1676	Tieguanyin	铁观音	Tea
+it1677	rock oolong	岩茶	Tea
+it1678	white tea	白茶	Tea
+it1679	dark tea	黑茶	Tea
+it1680	Earl Grey	伯爵茶	Tea
+it1681	yerba mate	马黛茶	Tea
+it1682	aged tea	陈年老茶	Tea
+it1683	tea egg	茶叶蛋	Tea
+it1684	ethyl acetate	乙酸乙酯	Solvent & Reductive
+it1685	nail polish	指甲油	Solvent & Reductive
+it1686	solvent	溶剂	Solvent & Reductive
+it1687	acetone	丙酮	Solvent & Reductive
+it1688	acetaldehyde	乙醛	Solvent & Reductive
+it1689	hydrogen sulfide	硫化氢	Solvent & Reductive
+it1690	rotten egg	臭鸡蛋	Solvent & Reductive
+it1691	reductive	还原味	Solvent & Reductive
+it1692	dimethyl sulfide	二甲基硫醚	Solvent & Reductive
+it1693	sour-spoiled	馊味	Spoiled
+it1694	spoiled rice	馊饭	Spoiled
+it1695	spoiled food	变质食物	Spoiled
+it1696	garbage	垃圾桶	Spoiled
+it1697	food waste	厨余	Spoiled
+it1698	rotting fruit	腐败水果	Spoiled
+it1699	butyric acid	丁酸	Spoiled
+it1700	vomit	呕吐物	Spoiled
+it1701	fermented batter	发酵面糊	Spoiled
+it1702	mash	醪液	Spoiled
+it1703	beef	牛肉	Red Meat
+it1704	raw beef	生牛肉	Red Meat
+it1705	roast beef	烤牛肉	Red Meat
+it1706	steak	牛排	Red Meat
+it1707	seared steak	煎牛排	Red Meat
+it1708	beef broth	牛肉汤	Red Meat
+it1709	beef tallow	牛油	Red Meat
+it1710	beef jerky	牛肉干	Red Meat
+it1711	lamb	羊肉	Red Meat
+it1712	gamey mutton	羊膻	Red Meat
+it1713	grilled lamb	烤羊肉	Red Meat
+it1714	pork	猪肉	Red Meat
+it1715	roast pork	烤猪肉	Red Meat
+it1716	lard	猪油	Red Meat
+it1717	pork belly	五花肉	Red Meat
+it1718	bacon	培根	Red Meat
+it1719	ham	火腿	Red Meat
+it1720	Jinhua ham	金华火腿	Red Meat
+it1721	jamón ibérico	伊比利亚火腿	Red Meat
+it1722	sausage	香肠	Red Meat
+it1723	Chinese sausage	腊肠	Red Meat
+it1724	salami	萨拉米	Red Meat
+it1725	pork floss	肉松	Red Meat
+it1726	dried meat slices	肉脯	Red Meat
+it1727	venison	鹿肉	Red Meat
+it1728	game	野味	Red Meat
+it1729	chicken	鸡肉	Poultry & Eggs
+it1730	roast chicken	烤鸡	Poultry & Eggs
+it1731	chicken soup	鸡汤	Poultry & Eggs
+it1732	chicken skin	鸡皮	Poultry & Eggs
+it1733	fried chicken	炸鸡	Poultry & Eggs
+it1734	duck	鸭肉	Poultry & Eggs
+it1735	roast duck	烤鸭	Poultry & Eggs
+it1736	foie gras	鹅肝	Poultry & Eggs
+it1737	egg	蛋	Poultry & Eggs
+it1738	boiled egg	煮鸡蛋	Poultry & Eggs
+it1739	fried egg	煎蛋	Poultry & Eggs
+it1740	egg yolk	蛋黄	Poultry & Eggs
+it1741	salted egg	咸蛋	Poultry & Eggs
+it1742	century egg	皮蛋	Poultry & Eggs
+it1743	offal	内脏	Offal & Bone
+it1744	liver	肝	Offal & Bone
+it1745	blood	血	Offal & Bone
+it1746	bone	骨头	Offal & Bone
+it1747	bone broth	骨汤	Offal & Bone
+it1748	stock	高汤	Offal & Bone
+it1749	gravy	肉汁	Offal & Bone
+it1750	braising liquid	卤水	Cooked Meat
+it1751	braised pork	卤肉	Cooked Meat
+it1752	red-braised pork	红烧肉	Cooked Meat
+it1753	stewed meat	炖肉	Cooked Meat
+it1754	minced meat	肉馅	Cooked Meat
+it1755	hamburger	汉堡	Cooked Meat
+it1756	barbecue	烧烤	Cooked Meat
+it1757	kebab	烤串	Cooked Meat
+it1758	raw meat	生肉	Cooked Meat
+it1759	rotting meat	腐肉	Cooked Meat
+it1760	animal fat	动物脂肪	Cooked Meat
+it1761	butcher shop	肉店	Cooked Meat
+it1762	chicken bouillon	鸡精	Cooked Meat
+it1763	2-methyl-3-furanthiol	2-甲基-3-呋喃硫醇	Cooked Meat
+it1764	dog	狗	Animalic
+it1765	wet dog	湿狗	Animalic
+it1766	cat	猫	Animalic
+it1767	cat urine	猫尿	Animalic
+it1768	horse	马	Animalic
+it1769	stable	马厩	Animalic
+it1770	barn	牛棚	Animalic
+it1771	farm	农场	Animalic
+it1772	chicken coop	鸡舍	Animalic
+it1773	zoo	动物园	Animalic
+it1774	pet shop	宠物店	Animalic
+it1775	wool	羊毛	Animalic
+it1776	lanolin	羊毛脂	Animalic
+it1777	fur	皮毛	Animalic
+it1778	musk	麝香	Animalic
+it1779	civet	灵猫	Animalic
+it1780	castoreum	海狸香	Animalic
+it1781	ambergris	龙涎香	Animalic
+it1782	manure	粪肥	Animalic
+it1783	skatole	3-甲基吲哚	Animalic
+it1784	isovaleric acid	异戊酸	Animalic
+it1785	sweat	汗	Body
+it1786	body odor	体味	Body
+it1787	skin	皮肤	Body
+it1788	hair	头发	Body
+it1789	breath	口气	Body
+it1790	foot odor	脚臭	Body
+it1791	urine	尿	Body
+it1792	feces	粪便	Body
+it1793	baby smell	婴儿	Body
+it1794	diaper	尿布	Body
+it1795	worn clothes	旧衣服	Body
+it1796	slept-in bed	睡过的床	Body
+it1797	smoke	烟	Smoke & Fire
+it1798	wood smoke	木烟	Smoke & Fire
+it1799	campfire	篝火	Smoke & Fire
+it1800	fireplace	壁炉	Smoke & Fire
+it1801	burning wood	烧柴	Smoke & Fire
+it1802	chimney	烟囱	Smoke & Fire
+it1803	ash	灰烬	Smoke & Fire
+it1804	cigarette ash	烟灰	Smoke & Fire
+it1805	charcoal	木炭	Smoke & Fire
+it1806	charcoal fire	炭火	Smoke & Fire
+it1807	burnt	焦糊	Smoke & Fire
+it1808	charred wood	焦木	Smoke & Fire
+it1809	tar	焦油	Smoke & Fire
+it1810	asphalt	沥青	Smoke & Fire
+it1811	coke	焦炭	Smoke & Fire
+it1812	coal	煤	Smoke & Fire
+it1813	coal smoke	煤烟	Smoke & Fire
+it1814	wildfire	山火	Smoke & Fire
+it1815	burning grass	烧草	Smoke & Fire
+it1816	burning leaves	烧叶子	Smoke & Fire
+it1817	burning straw	烧稻草	Smoke & Fire
+it1818	guaiacol	愈创木酚	Smoke & Fire
+it1819	liquid smoke	烟熏液	Smoked Foods
+it1820	smoked meat	烟熏肉	Smoked Foods
+it1821	smoked cured pork	腊肉	Smoked Foods
+it1822	smoked fish	熏鱼	Smoked Foods
+it1823	smoked salmon	烟熏三文鱼	Smoked Foods
+it1824	smoked cheese	熏奶酪	Smoked Foods
+it1825	lapsang souchong	烟熏茶	Smoked Foods
+it1826	peaty whisky	泥煤威士忌	Smoked Foods
+it1827	peat smoke	泥煤烟	Smoked Foods
+it1828	mezcal	梅斯卡尔	Smoked Foods
+it1829	smoked salt	烟熏盐	Smoked Foods
+it1830	tea-smoked duck	烟熏鸭	Smoked Foods
+it1831	smoked almonds	烟熏杏仁	Smoked Foods
+it1832	smoked maple	烟熏枫糖	Smoked Foods
+it1833	smoked olive oil	烟熏橄榄油	Smoked Foods
+it1834	tobacco	烟草	Tobacco
+it1835	cigar	雪茄	Tobacco
+it1836	pipe tobacco	烟斗	Tobacco
+it1837	cigarette	香烟	Tobacco
+it1838	cigarette butt	烟蒂	Tobacco
+it1839	secondhand smoke	二手烟	Tobacco
+it1840	ashtray	烟灰缸	Tobacco
+it1841	vape	电子烟	Tobacco
+it1842	cannabis	大麻	Tobacco
+it1843	incense	烧香	Incense & Candle
+it1844	joss stick	线香	Incense & Candle
+it1845	Tibetan incense	藏香	Incense & Candle
+it1846	temple	寺庙	Incense & Candle
+it1847	candle	蜡烛	Incense & Candle
+it1848	snuffed candle	吹灭的蜡烛	Incense & Candle
+it1849	match	火柴	Incense & Candle
+it1850	gunpowder	火药	Incense & Candle
+it1851	fireworks	烟花	Incense & Candle
+it1852	firecrackers	鞭炮	Incense & Candle
+it1853	sulfur	硫磺	Incense & Candle
+it1854	welding	焊接	Industrial Smoke
+it1855	burnt rubber	烧焦的橡胶	Industrial Smoke
+it1856	tire rubber	轮胎	Industrial Smoke
+it1857	rubber	橡胶	Industrial Smoke
+it1858	burning plastic	烧塑料	Industrial Smoke
+it1859	burnt wiring	电线烧焦	Industrial Smoke
+it1860	burnt hair	烧焦的头发	Industrial Smoke
+it1861	diesel exhaust	柴油尾气	Industrial Smoke
+it1862	car exhaust	汽车尾气	Industrial Smoke
+it1863	steam locomotive	蒸汽机车	Industrial Smoke
+it1864	burning trash	烧垃圾	Industrial Smoke
+it1865	oven cleaner	烤箱清洁剂	Industrial Smoke
+it1866	burnt coffee	烧焦的咖啡	Industrial Smoke
+it1867	burnt toast	烧焦的烤面包	Industrial Smoke
+it1868	ocean	海洋	Sea
+it1869	sea breeze	海风	Sea
+it1870	seawater	海水	Sea
+it1871	sea salt	海盐	Sea
+it1872	beach	海滩	Sea
+it1873	low tide	退潮	Sea
+it1874	seaweed	海藻	Sea
+it1875	nori	紫菜	Sea
+it1876	kelp	海带	Sea
+it1877	wakame	裙带菜	Sea
+it1878	iodine	碘	Sea
+it1879	iodine tincture	碘酒	Sea
+it1880	bromophenol	溴酚	Sea
+it1881	humid air	潮湿空气	Sea
+it1882	fog	雾	Sea
+it1883	rain	雨水	Sea
+it1884	snow	雪	Sea
+it1885	ice	冰	Sea
+it1886	lake water	湖水	Sea
+it1887	river mud	河泥	Sea
+it1888	swimming pool	游泳池	Sea
+it1889	chlorine	氯	Sea
+it1890	bleach	漂白水	Sea
+it1891	fish	鱼	Fish
+it1892	raw fish	生鱼	Fish
+it1893	fishy	鱼腥	Fish
+it1894	salmon	三文鱼	Fish
+it1895	tuna	金枪鱼	Fish
+it1896	sardine	沙丁鱼	Fish
+it1897	anchovy	鳀鱼	Fish
+it1898	mackerel	鲭鱼	Fish
+it1899	eel	鳗鱼	Fish
+it1900	grilled fish	烤鱼	Fish
+it1901	poached fish	煮鱼	Fish
+it1902	fish soup	鱼汤	Fish
+it1903	fish sauce	鱼露	Fish
+it1904	dried fish	鱼干	Fish
+it1905	salted fish	咸鱼	Fish
+it1906	fish roe	鱼子	Fish
+it1907	caviar	鱼子酱	Fish
+it1908	mentaiko	明太子	Fish
+it1909	fish oil	鱼油	Fish
+it1910	trimethylamine	三甲胺	Fish
+it1911	fermented fish	腌鱼	Fish
+it1912	rotten fish	臭鱼	Fish
+it1913	freshwater fish	淡水鱼	Fish
+it1914	pond fish	池塘鱼腥	Fish
+it1915	sushi	寿司	Fish
+it1916	fish ball	鱼丸	Fish
+it1917	shrimp	虾	Shellfish
+it1918	grilled shrimp	烤虾	Shellfish
+it1919	dried shrimp	虾米	Shellfish
+it1920	shrimp paste	虾酱	Shellfish
+it1921	crab	蟹	Shellfish
+it1922	crab roe	蟹黄	Shellfish
+it1923	lobster	龙虾	Shellfish
+it1924	shellfish	贝类	Shellfish
+it1925	oyster	生蚝	Shellfish
+it1926	oyster sauce	蚝油	Shellfish
+it1927	clam	蛤蜊	Shellfish
+it1928	scallop	扇贝	Shellfish
+it1929	mussel	青口	Shellfish
+it1930	squid	鱿鱼	Shellfish
+it1931	grilled squid	烤鱿鱼	Shellfish
+it1932	octopus	章鱼	Shellfish
+it1933	sea urchin	海胆	Shellfish
+it1934	sea cucumber	海参	Shellfish
+it1935	seafood market	海鲜市场	Shellfish
+it1936	fishing harbor	渔港	Shellfish
+it1937	seafood bisque	海鲜汤	Shellfish
+it1938	flint	燧石	Mineral
+it1939	struck flint	打火石	Mineral
+it1940	wet stone	湿石头	Mineral
+it1941	pebbles	鹅卵石	Mineral
+it1942	chalk	粉笔	Mineral
+it1943	lime mineral	石灰	Mineral
+it1944	slate	石板	Mineral
+it1945	granite	花岗岩	Mineral
+it1946	salt	盐	Mineral
+it1947	iron	铁	Mineral
+it1948	copper	铜	Mineral
+it1949	coins	硬币	Mineral
+it1950	rust	铁锈	Mineral
+it1951	hot spring	温泉	Mineral
+it1952	sulfur spring	硫磺泉	Mineral
+it1953	mineral water	矿泉水	Mineral
+it1954	sparkling water	气泡水	Mineral
+it1955	ozone	臭氧	Mineral
+it1956	thunderstorm air	雷雨	Mineral
+it1957	petrol	汽油	Petrol & Chemical
+it1958	kerosene	煤油	Petrol & Chemical
+it1959	diesel	柴油	Petrol & Chemical
+it1960	crude oil	石油	Petrol & Chemical
+it1961	motor oil	机油	Petrol & Chemical
+it1962	gas station	加油站	Petrol & Chemical
+it1963	TDN petrol note	TDN	Petrol & Chemical
+it1964	plastic	塑料	Petrol & Chemical
+it1965	paint	油漆	Petrol & Chemical
+it1966	glue	胶水	Petrol & Chemical
+it1967	marker pen	马克笔	Petrol & Chemical
+it1968	detergent	清洁剂	Petrol & Chemical
+it1969	laundry detergent	洗衣液	Petrol & Chemical
+it1970	soap	肥皂	Petrol & Chemical
+it1971	disinfectant	消毒水	Petrol & Chemical
+it1972	hospital	医院	Petrol & Chemical
+it1973	new car	新车	Petrol & Chemical
+it1974	warm electronics	电子设备发热	Petrol & Chemical
+it1975	air conditioning	空调	Petrol & Chemical
+it1976	subway	地铁	Petrol & Chemical
+it1977	crayon	蜡笔	Petrol & Chemical
+it1978	wax	蜡	Petrol & Chemical
+it1979	paraffin	石蜡	Petrol & Chemical
+it1980	petroleum jelly	凡士林	Petrol & Chemical
+it1981	battery	电池	Petrol & Chemical
+it1982	formaldehyde	甲醛	Petrol & Chemical
+it1983	new furniture	新家具	Petrol & Chemical
+it1984	printer toner	打印机	Petrol & Chemical
+it1985	ink	油墨	Petrol & Chemical
+it1986	newspaper	报纸	Petrol & Chemical
+it1987	mothballs	樟脑丸	Petrol & Chemical
+itx071	Oleuropein	橄榄苦苷	Bitter Compounds
+itx072	alpha-Terpinyl acetate	乙酸松油酯	Cinnamon & Clove
+itx073	Carvone	香芹酮	Mints
+itx074	Carvacrol	香芹酚	Mediterranean Herbs
+itx075	2-(2-Phenylethyl)chromones	2-(2-苯乙基)色酮类	Lumber & Wood
+itx076	Safranal	藏红花醛	Vanilla
+itx077	Oleocanthal	橄榄油刺激醛	Where It Burns
+itx078	Myrcene	月桂烯	Beer & Yeast
+itx079	Cucurbitacins	葫芦素	Bitter Compounds
+itx001	Ethyl hexanoate	己酸乙酯	Rice Wine & Baijiu
+itx002	Ethyl lactate	乳酸乙酯	Rice Wine & Baijiu
+itx003	Methionol (3-methylthio-1-propanol)	3-甲硫基丙醇	Rice Wine & Baijiu
+itx004	beta-Damascenone	β-大马士酮	Stone Fruit Processed
+itx005	2-Methylisoborneol (MIB)	2-甲基异莰醇	Earth & Soil
+itx006	4-Ethyloctanoic acid	4-乙基辛酸	Animalic
+itx007	4-Methyloctanoic acid	4-甲基辛酸	Animalic
+itx008	Androstenone	雄烯酮	Animalic
+itx009	p-Cresol	对甲酚	Animalic
+itx010	Muscone	麝香酮	Animalic
+itx011	Civetone	灵猫酮	Animalic
+itx012	Ambroxide	降龙涎香醚	Animalic
+itx013	12-Methyltridecanal	12-甲基十三醛	Red Meat
+itx014	trans-4,5-Epoxy-(E)-2-decenal	反式-4,5-环氧-(E)-2-癸烯醛	Offal & Bone
+itx015	Methanethiol	甲硫醇	Solvent & Reductive
+itx016	Dimethyl trisulfide	二甲基三硫	Solvent & Reductive
+itx017	Cadaverine	尸胺	Spoiled
+itx018	2-Furfurylthiol	2-糠硫醇	Coffee & Cocoa
+itx019	(E,E)-2,4-Decadienal	2,4-癸二烯醛	Fried & Roasted
+itx020	3-Methylbutanal	3-甲基丁醛	Rice & Cereals
+itx021	(E)-2-Nonenal	反式-2-壬烯醛	Musty & Aged
+itx022	1,2,3-Trimethoxybenzene	1,2,3-三甲氧基苯	Musty & Aged
+itx023	Lenthionine	香菇精	Mushrooms
+itx024	Nerolidol	橙花叔醇	Floral Compounds
+itx025	(Z)-Methyl epijasmonate	表茉莉酮酸甲酯	Floral Compounds
+itx026	Heliotropin (piperonal)	洋茉莉醛	Floral Products
+itx027	Irone	鸢尾酮	Purple & Blue Florals
+itx028	Phenylacetaldehyde	苯乙醛	Honey
+itx029	Methyl anthranilate	邻氨基苯甲酸甲酯	Grape
+itx030	delta-Decalactone	δ-癸内酯	Milk & Cream
+itx031	(Z)-3-Hexenal	顺-3-己烯醛	Green Compounds
+itx032	Ligustilide	藁本内酯	Medicinal Herbs & Tisanes
+itx033	Camphor (compound)	樟脑（化合物）	Medicinal Herbs & Tisanes
+itx034	Cuminaldehyde	枯茗醛	Seed Spices
+itx035	Linalyl acetate	乙酸芳樟酯	Pepper
+itx036	trans-Anethole	反式茴香脑	Anise Family
+itx037	Filbertone	榛子酮	Tree Nuts
+itx038	Dipropyl disulfide	二丙基二硫	Alliums
+itx039	Oak lactone (whisky lactone)	橡木内酯	Lumber & Wood
+itx040	Longifolene	长叶烯	Conifer & Resin
+itx041	Evernyl (methyl atratate)	橡苔酯	Woody Notes
+itx042	4-Ethylguaiacol	4-乙基愈创木酚	Smoke & Fire
+itx043	HEMF (homofuraneol)	酱油酮	Soy & Bean Ferments
+itx044	Sulfur dioxide	二氧化硫	Incense & Candle
+itx045	Benzyl mercaptan (phenylmethanethiol)	苄硫醇	Mineral
+itx046	L-Theanine	茶氨酸	Umami Compounds
+itx047	Glycine	甘氨酸	Polyols & Sweeteners
+itx048	L-Alanine	丙氨酸	Polyols & Sweeteners
+itx049	Saccharin	糖精	Polyols & Sweeteners
+itx050	Acesulfame K	安赛蜜	Polyols & Sweeteners
+itx051	Phenylindanes	苯基茚满类	Bitter Compounds
+itx052	Sesquiterpene lactones (lactucin, lactucopicrin)	倍半萜内酯（莴苣苦素等）	Bitter Compounds
+itx053	Cucurbitane triterpenoids (momordicine IV, charantoside B)	葫芦烷型三萜（苦瓜素类）	Bitter Compounds
+itx054	Berberine	小檗碱（黄连素）	Bitter Compounds
+itx055	Magnesium sulfate	硫酸镁	Bitter Compounds
+itx056	Theabrownin	茶褐素	Exemplars
+itx057	1-Octen-3-one	1-辛烯-3-酮	Exemplars
+itx058	Sodium carbonate	碳酸钠（食用碱）	Exemplars
+itx059	Flavonol glycosides	黄酮醇糖苷	Sources of Astringency
+itx060	Gluten	面筋蛋白	Exemplars
+itx061	Amylopectin	支链淀粉	Exemplars
+itx062	Gelatin (from collagen)	明胶（胶原蛋白）	Exemplars
+itx063	3-Methyl-2-hexenoic acid	3-甲基-2-己烯酸	Body
+itx064	Amylose	直链淀粉	Exemplars
+itx065	Myosin	肌球蛋白	Exemplars
+itx066	Calcium oxalate raphides	草酸钙针晶	Exemplars
+itx067	Bromelain	菠萝蛋白酶	Exemplars
+itx068	4-Ethylphenol	4-乙基苯酚	Animalic
+itx069	2-Acetyltetrahydropyridine	2-乙酰基四氢吡啶	Animalic
+itx070	Hexanoic acid	己酸	Spoiled
+itx080	Rotundone	莎草薁酮	Pepper
+itx081	3-Methyl-2-butene-1-thiol (MBT)	3-甲基-2-丁烯-1-硫醇	Solvent & Reductive
+itx082	Methional	甲硫基丙醛	Rice & Cereals
+itx083	Oxalic acid	草酸	Sources of Astringency
+itx084	Isoamyl alcohol (3-methyl-1-butanol)	异戊醇	Spirits
+itx085	2-Ethoxy-3,5-hexadiene	2-乙氧基-3,5-己二烯	Spicy Florals
+itx086	Tyrosine crystals	酪氨酸结晶	Exemplars
+itx087	Bornyl acetate	乙酸龙脑酯	Conifer & Resin
+itx088	Lignin	木质素	Exemplars
+itx089	Mucilage (plant polysaccharides)	黏液多糖	Exemplars
+itx090	4-Mercapto-4-methylpentan-2-one (4MMP)	4-巯基-4-甲基-2-戊酮（4MMP）	Black Berries
+itx091	4-Vinylguaiacol	4-乙烯基愈创木酚	Cinnamon & Clove
+itx092	Calone	西瓜酮（海洋酮）	Sea
+itx093	Pectin	果胶	Exemplars
+itx094	2,4-Dithiapentane (bis(methylthio)methane)	2,4-二硫杂戊烷	Mushrooms
+itx095	Isobutylquinoline	异丁基喹啉	Leather & Materials
+itx096	2-Phenylethyl methyl ether	苯乙基甲醚	Floral Compounds
+itx097	beta-Vetivone	β-岩兰草酮	Earthy Roots
+itx098	1,2,4-Trithiolane	1,2,4-三硫杂环戊烷	Fruiting Vegetables & Legumes
+itx099	2-Isobutylthiazole	2-异丁基噻唑	Green Leaves
+itx100	(E,Z)-2,6-Nonadienal	(E,Z)-2,6-壬二烯醛	Green & Unripe
+itx101	2-Heptanone	2-庚酮	Cheese
+itx102	Homogentisic acid	尿黑酸	Bitter Compounds
+itx103	Poly-gamma-glutamic acid	聚谷氨酸	Exemplars
+itx104	2,5-Dimethylpyrazine	2,5-二甲基吡嗪	Soy & Bean Ferments
+itx106	Naphthalene	萘	Petrol & Chemical
+itx107	Arecoline	槟榔碱	Exemplars
+itx108	Dioscorine	薯蓣碱	Bitter Compounds
+itx109	Glucomannan	葡甘露聚糖	Exemplars

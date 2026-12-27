@@ -1,0 +1,498 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "arb:حلو",
+   "arb:حلاوة"
+  ],
+  "note": "Plain quality adjective and noun, shared by all varieties."
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "arb:مسكر",
+   "arb:معسل",
+   "arb:زي العسل"
+  ],
+  "note": "Sugar and honey sweetness are named through the source; single sugars such as fructose have only chemical names."
+ },
+ "ax00.s1": {
+  "status": "word",
+  "words": [
+   "arb:محلى"
+  ],
+  "note": "Only the process word sweetened; individual sweeteners keep their trade names."
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "arb:على الريحة",
+   "arb:مضبوط",
+   "arb:زيادة",
+   "arb:يجزع النفس",
+   "arb:حامي"
+  ],
+  "note": "Degrees of sweetness are lexicalised as coffee orders; cloying is said through its effect on the eater. No word for lingering sweetness was found."
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "arb:حامض",
+   "arb:حموضة"
+  ],
+  "note": "Plain quality adjective and noun."
+ },
+ "ax01.s0": {
+  "status": "word",
+  "words": [
+   "arb:حمضي"
+  ],
+  "note": "General acidic; each acid is named by a regular chemical pattern, ḥamḍ plus the source."
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "arb:خلي",
+   "arb:مخلل",
+   "arb:قارص"
+  ],
+  "note": "Vinegar and pickle have words. Yoghurt sourness is simply ḥāmiḍ; lemon sourness is said by naming the lemon."
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "arb:يضرس",
+   "arb:قارص"
+  ],
+  "note": "A dedicated verb for setting the teeth on edge."
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "arb:مز",
+   "arb:مزز",
+   "arb:لفان",
+   "arb:حاذق",
+   "arb:حامض حلو",
+   "arb:حاد"
+  ],
+  "note": "Rich: mild sweet-sour has three words by region, sharp sour has two."
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "arb:مر",
+   "arb:مرارة",
+   "arb:مرورة"
+  ],
+  "note": "Plain quality word and two nouns."
+ },
+ "ax02.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Compounds are named chemically (murr al-kāfiyīn, bitterness of caffeine); no taste words."
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "arb:قهوة مرة",
+   "arb:علقم"
+  ],
+  "note": "Bitter coffee is a settled term; colocynth is the proverbial source."
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "arb:علقم",
+   "arb:مرورة"
+  ],
+  "note": "Extreme and residual bitterness. Slight bitterness is murr plus an adverb, and bitter turning sweet has no word."
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "arb:مالح",
+   "arb:ملوحة",
+   "arb:حادق"
+  ],
+  "note": "Plain quality word; Egyptian ḥādiʾ is a broad savoury category."
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern milḥ (salt) plus type: sea salt, rock salt. No taste words for single salts."
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "arb:مملح",
+   "arb:حوادق",
+   "arb:موالح",
+   "arb:مخلل"
+  ],
+  "note": "Salted foods and snacks are lexicalised as food classes."
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "arb:شب",
+   "arb:ناقص ملح",
+   "arb:حلو ومالح"
+  ],
+  "note": "Too salty (Tunisian) and undersalted. No fixed word for salty-savoury."
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "arb:أومامي"
+  ],
+  "note": "Loanword only. No inherited word isolates umami."
+ },
+ "ax04.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Chemical names only, such as monosodium glutamate."
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern ṭaʿm (taste of) plus broth, meat or mushroom."
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "Richness is said with general words (dasim, ladhīdh), none of them specific to umami."
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "Science journalism transliterates kokumi, but it is not in use; body is covered under ax66."
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression."
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "arb:معدني"
+  ],
+  "note": "Source adjective, common in medical and product language; also means mineral."
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern taste of iron, of blood, of the tin."
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern taste of flour or of starch, mostly for undercooked sauces. Classical tafih (tasteless) is the nearest quality word."
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Same pattern, by food."
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "arb:مج"
+  ],
+  "note": "Iraqi word for hard, mineral-heavy water; no word for calcium in greens."
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "arb:مج",
+   "arb:هماج"
+  ],
+  "note": "Hard and brackish water only."
+ },
+ "ax09": {
+  "status": "source_only",
+  "words": [],
+  "note": "qalawī (alkaline) is a chemical and marketing term; soapiness is said as taste of soap."
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern taste of soap or of bicarbonate."
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "arb:حار",
+   "arb:حرورية",
+   "arb:حراق",
+   "arb:حامي",
+   "arb:حريف"
+  ],
+  "note": "Rich in everyday words, differing by region; ḥārr also means hot in temperature."
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "arb:مفلفل#2",
+   "arb:بالشطة",
+   "arb:لاذع"
+  ],
+  "note": "Pepper and chilli give source words; ginger heat is only lādhiʿ."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "arb:بارد#2",
+   "arb:محرحر",
+   "arb:نار",
+   "arb:سبايسي"
+  ],
+  "note": "Mild is cold, very hot is a doubled root or fire; the middle is said with adverbs."
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "arb:يشعط",
+   "arb:يحرق",
+   "arb:يلسع"
+  ],
+  "note": "Verbs for burning tongue and throat. No words for front or slow-building heat."
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "arb:لاذع",
+   "arb:حريف"
+  ],
+  "note": "Both cover chilli too; no word is reserved for the mustard sting in the nose."
+ },
+ "ax11.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Said as climbs to the nose, or by naming mustard or onion."
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "arb:ينمل"
+  ],
+  "note": "Verb borrowed from pins and needles; the cuisine has no spice prized for tingling."
+ },
+ "ax12.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Sichuan pepper is known as Chinese pepper; the tingle has no name of its own."
+ },
+ "ax12.s1": {
+  "status": "none",
+  "words": [],
+  "note": "No graded words for kinds of tingle."
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "arb:يخدر",
+   "arb:ينمل"
+  ],
+  "note": "Verb shared with anaesthesia."
+ },
+ "ax13.s0": {
+  "status": "word",
+  "words": [
+   "arb:يخدر"
+  ],
+  "note": "Clove on a sore tooth is the usual context."
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "arb:منعش"
+  ],
+  "note": "Refreshing stands in; there is no dedicated word for menthol coolness."
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern taste of mint or of menthol."
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "arb:منعش"
+  ],
+  "note": "General refreshment only; cool throat or tongue is described in a phrase."
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "arb:يدفي"
+  ],
+  "note": "Verb: it warms you."
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "arb:يدفي"
+  ],
+  "note": "Said of ginger, cinnamon and winter drinks."
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "arb:غازي",
+   "arb:فوار"
+  ],
+  "note": "Category word plus a word for visible effervescence."
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "arb:غازي"
+  ],
+  "note": "By drink type."
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "arb:فوار"
+  ],
+  "note": "No words for fine or coarse bubbles; flat is said as the gas has gone."
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "arb:بارد",
+   "arb:مثلج",
+   "arb:ساقع",
+   "arb:مسقع"
+  ],
+  "note": "Several regional words for pleasantly cold drinks."
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "arb:بارد",
+   "arb:مثلج",
+   "arb:ساقع",
+   "arb:مسقع",
+   "arb:زلال",
+   "arb:فاتر"
+  ],
+  "note": "Graded from lukewarm to ice-cold. Teeth-chilling has no fixed word."
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "arb:مثلج"
+  ],
+  "note": "Iced drinks; other forms are food names."
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "arb:حار#2",
+   "arb:ساخن",
+   "arb:سخن",
+   "arb:سخون"
+  ],
+  "note": "Three near synonyms by register and region."
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "arb:فاتر",
+   "arb:دافئ",
+   "arb:سخن",
+   "arb:ساخن",
+   "arb:حامي",
+   "arb:مولع"
+  ],
+  "note": "A clear scale from tepid to blazing."
+ },
+ "ax18.s1": {
+  "status": "unsure",
+  "words": [],
+  "note": "Food-specific states such as fresh from the oven are free phrases; not checked for fixed expressions in every dialect."
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "arb:ماسخ",
+   "arb:ماصخ",
+   "arb:دلع",
+   "arb:مسوس",
+   "arb:باسل",
+   "arb:تفه",
+   "arb:بلا طعم",
+   "arb:باهت",
+   "arb:ثقيل",
+   "arb:خفيف",
+   "arb:قوي",
+   "arb:مركز"
+  ],
+  "note": "Very rich at the weak end: nearly every dialect group has its own word for bland, usually centred on missing salt."
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "arb:مسبك",
+   "arb:ثقيل",
+   "arb:دسم"
+  ],
+  "note": "Body is said through fat, heaviness or reduction. No settled everyday word for rounded."
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "arb:متوازن",
+   "arb:مضبوط"
+  ],
+  "note": "A tasting term and the everyday just right. Layering is only a loan translation (ṭabaqāt, layers)."
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "arb:المذاق اللاحق"
+  ],
+  "note": "Translated tasting term; no everyday word, and none for returning sweetness."
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "arb:يفتح النفس",
+   "arb:يسد النفس",
+   "arb:يجزع النفس",
+   "arb:يلوع الجبد",
+   "arb:متشرب",
+   "arb:شهي",
+   "arb:منعش"
+  ],
+  "note": "Strong field, built on the self or the liver as the seat of appetite."
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "arb:طعم",
+   "arb:مذاق",
+   "arb:نكهة",
+   "arb:بنة",
+   "arb:لذيذ",
+   "arb:طيب",
+   "arb:زاكي",
+   "arb:بنين",
+   "arb:طعم#2",
+   "arb:مقرف"
+  ],
+  "note": "Full set of cover terms and regional praise words."
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "arb:معتق",
+   "arb:بايت",
+   "arb:طازج"
+  ],
+  "note": "Good age, bad age and freshness."
+ }
+}

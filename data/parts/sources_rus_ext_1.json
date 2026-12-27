@@ -1,0 +1,110 @@
+{
+ "mas": {
+  "cite": "Словарь русского языка: в 4 т. (Малый академический словарь). Под ред. А. П. Евгеньевой. 4-е изд. Москва: Русский язык, 1999. Consulted through kartaslov.ru, December 2026.",
+  "url": "https://kartaslov.ru/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ushakov": {
+  "cite": "Толковый словарь русского языка. Под ред. Д. Н. Ушакова. Москва, 1935-1940. Consulted through kartaslov.ru, December 2026.",
+  "url": "https://kartaslov.ru/",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "gost32260": {
+  "cite": "ГОСТ 32260-2013. Сыры полутвердые. Технические условия. Москва: Стандартинформ, 2014.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/20/gost_32260-2013_mezhgosudarstvennyy_standart_syry.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost32593": {
+  "cite": "ГОСТ 32593-2013. Чай и чайная продукция. Термины и определения. Москва: Стандартинформ, 2015.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/19/gost_32593-2013_mezhgosudarstvennyy_standart_chay_i_chaynaya.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost51785": {
+  "cite": "ГОСТ Р 51785-2001. Изделия хлебобулочные. Термины и определения. Москва: ИПК Издательство стандартов, 2001.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/24/gost_r_51785-2001_gosudarstvennyy_standart_rossiyskoy.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "maslo_dnaop": {
+  "cite": "ГОСТ 25509-82. Маслодельная промышленность. Термины и определения.",
+  "url": "https://dnaop.com/html/75567_2.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "maslo_booksite": {
+  "cite": "Котова О. Повышение качества сливочного масла. Глава VII: Пороки масла; with Дедюлин Н. Д. Экспертиза и главнейшие пороки парижского масла. Online texts, booksite.ru.",
+  "url": "https://booksite.ru/fulltext/old/aco/tova/8.htm",
+  "type": "technical manual",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gost5492": {
+  "cite": "ГОСТ ISO 5492-2014. Органолептический анализ. Словарь (Russian adoption of ISO 5492:2008). Москва: Стандартинформ, 2015.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/18/gost_ISO_5492-2014_mezhgosudarstvennyy_standart.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost52813": {
+  "cite": "ГОСТ Р 52813-2007. Продукция винодельческая. Методы органолептического анализа. Приложение А: описательные характеристики вина и коньяка.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/24/gost_r_52813-2007_natsionalnyy_standart_rossiyskoy.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "usage_rus": {
+  "cite": "Compiler's judgement from general current Russian usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "wikt_ru": {
+  "cite": "Викисловарь (Russian Wiktionary). Entries read through the site's API and, in part, as mirrored at kartaslov.ru, December 2026.",
+  "url": "https://ru.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "gost11036": {
+  "cite": "ГОСТ ISO 11036-2017. Органолептический анализ. Методология. Характеристики структуры (Russian adoption of ISO 11036).",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/15/gost_ISO_11036-2017_mezhgosudarstvennyy_standart.html",
+  "type": "standard",
+  "licence": "interstate standard, cited as reference only"
+ },
+ "lech2007": {
+  "cite": "Лечицкая, Вишняускене. Лексическое значение слова в аспекте номинации. Kalbų studijos / Studies about Languages 11, 2007.",
+  "url": "https://kalbos.ktu.lt/index.php/KStud/article/view/43295/17642",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "bukreeva2024": {
+  "cite": "Bukreeva, Velis. Quantitative analysis of olfactory vocabulary based on the example of Russian, English and German languages. Philosophical Problems of IT and Cyberspace 25(1), 2024, 28-41.",
+  "url": "https://journals.rcsi.science/2305-3763/article/view/284561",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "basalaeva2011": {
+  "cite": "Басалаева. О некоторых особенностях становления одоративной метафорической микросистемы русского языка. Сибирский филологический журнал, 2011, 4.",
+  "url": "https://fehu.philology.nsc.ru/journals/spj/pdf/2011_4/2011_4_Basalaeva.pdf",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "snob_wine": {
+  "cite": "Сноб, партнёрский материал сервиса Invisible: как по цвету, аромату и вкусу понять, хорошее ли вино.",
+  "url": "https://snob.ru/entry/169434/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "letu_perfume": {
+  "cite": "Лэтуаль, блог. Какие бывают ароматы? Разбираемся в классификации и нотах.",
+  "url": "https://www.letu.ru/blog/kakie-byvayut-aromaty-razbiraemsya-v-klassifikatsii-i-notakh",
+  "type": "trade writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "malle_gloss": {
+  "cite": "Frédéric Malle. Глоссарий: парфюмерные термины (Russian edition).",
+  "url": "https://m.ru.fredericmalle.com/glossary/perfumery-terms",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

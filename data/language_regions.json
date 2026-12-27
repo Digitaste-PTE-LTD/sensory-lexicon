@@ -1,0 +1,153 @@
+{
+ "cmn": [
+  "cr:cn-jingjinji",
+  "cr:cn-dongbei",
+  "cr:cn-lu-yu",
+  "cr:cn-jin-shaan",
+  "cr:cn-xibei",
+  "cr:cn-neimenggu",
+  "cr:cn-xinjiang",
+  "cr:cn-xizang",
+  "cr:cn-jiangzhe",
+  "cr:cn-anhui",
+  "cr:cn-min",
+  "cr:cn-middle-yangtze",
+  "cr:cn-chuanyu",
+  "cr:cn-yungui",
+  "cr:cn-yue",
+  "cr:tw-taiwan"
+ ],
+ "eng": [
+  "cr:gb-great-britain",
+  "cr:ie-ireland",
+  "cr:au-australia",
+  "cr:nz-new-zealand",
+  "cr:ca-anglophone",
+  "cr:us-south",
+  "cr:us-california",
+  "cr:us-florida",
+  "cr:us-hawaii",
+  "cr:us-louisiana",
+  "cr:us-mid-atlantic",
+  "cr:us-new-england",
+  "cr:us-texas-oklahoma",
+  "cr:us-midwest",
+  "cr:us-northwest",
+  "cr:us-southwest"
+ ],
+ "jpn": [
+  "cr:jp-chubu",
+  "cr:jp-chugoku-shikoku",
+  "cr:jp-hokkaido",
+  "cr:jp-kansai",
+  "cr:jp-kanto",
+  "cr:jp-kyushu",
+  "cr:jp-okinawa",
+  "cr:jp-tohoku"
+ ],
+ "kor": [
+  "cr:kr-south-korea"
+ ],
+ "spa": [
+  "cr:mx-bajio",
+  "cr:mx-centro",
+  "cr:mx-golfo",
+  "cr:mx-norte",
+  "cr:mx-sur",
+  "cr:mx-occidente",
+  "cr:mx-yucatan",
+  "cr:es-andalusia",
+  "cr:es-north-atlantic",
+  "cr:es-basque-ebro",
+  "cr:es-canarias",
+  "cr:es-catalonia-balearic",
+  "cr:es-levante",
+  "cr:es-meseta",
+  "cr:caribbean-hispanic",
+  "cr:central-america-north",
+  "cr:central-america-south",
+  "cr:cl-chile",
+  "cr:co-colombia",
+  "cr:ec-ecuador",
+  "cr:pe-coast",
+  "cr:andes-central",
+  "cr:rio-de-la-plata",
+  "cr:ve-venezuela",
+  "cr:py-paraguay"
+ ],
+ "fra": [
+  "cr:fr-alpes-auvergne",
+  "cr:fr-east",
+  "cr:fr-mediterranean",
+  "cr:fr-northwest",
+  "cr:fr-southwest",
+  "cr:ca-quebec"
+ ],
+ "ita": [
+  "cr:it-central",
+  "cr:it-emilia-romagna",
+  "cr:it-northeast",
+  "cr:it-northwest",
+  "cr:it-sardinia",
+  "cr:it-sicily",
+  "cr:it-south"
+ ],
+ "hin": [
+  "cr:in-uttar-pradesh",
+  "cr:in-bihar-jharkhand",
+  "cr:in-central",
+  "cr:in-rajasthan",
+  "cr:in-punjab-delhi"
+ ],
+ "arb": [
+  "cr:arabian-peninsula",
+  "cr:levant",
+  "cr:eg-egypt",
+  "cr:iq-iraq",
+  "cr:ye-yemen",
+  "cr:sudans",
+  "cr:ma-morocco",
+  "cr:dz-algeria",
+  "cr:tn-ly"
+ ],
+ "ind": [
+  "cr:id-aceh-north-sumatra",
+  "cr:id-bali-nusa-tenggara",
+  "cr:id-java",
+  "cr:id-kalimantan",
+  "cr:id-maluku-papua",
+  "cr:id-minang-riau",
+  "cr:id-south-sumatra",
+  "cr:id-sulawesi",
+  "cr:id-sunda-betawi"
+ ],
+ "tha": [
+  "cr:th-central",
+  "cr:th-isan",
+  "cr:th-north",
+  "cr:th-south"
+ ],
+ "por": [
+  "cr:br-bahia",
+  "cr:br-centro-oeste",
+  "cr:br-minas",
+  "cr:br-nordeste",
+  "cr:br-sudeste",
+  "cr:br-sul",
+  "cr:pt-portugal"
+ ],
+ "rus": [
+  "cr:ru-russia"
+ ],
+ "deu": [
+  "cr:de-germany",
+  "cr:at-austria"
+ ],
+ "tur": [
+  "cr:tr-black-sea",
+  "cr:tr-central",
+  "cr:tr-east",
+  "cr:tr-southeast",
+  "cr:tr-west"
+ ]
+}

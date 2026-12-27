@@ -1,0 +1,4621 @@
+it0005	rock sugar	氷砂糖
+it0044	sour candy	すっぱい飴
+it0072	bitter medicine	苦い薬
+it0086	rock salt	岩塩
+it0087	fleur de sel	フルール・ド・セル
+it0088	soy sauce salt	醤油の塩気
+it0089	bamboo salt	竹塩
+it0109	yeast extract	酵母エキス
+it0110	hydrolyzed protein	加水分解タンパク
+it0111	kombu	昆布
+it0117	bonito flakes	かつお節
+it0118	dry-aged beef	熟成牛肉
+it0130	aged cheese	熟成チーズ
+it0137	tin can	缶詰
+it0141	bread crumb	パンの中身
+it0146	hard water	硬水
+it0149	baking soda	重曹
+it0150	alkaline noodles	かん水麺
+it0153	lye water	かん水
+it0160	strong alcohol	高濃度のアルコール
+it0216	moderate alcohol	中程度のアルコール
+it0220	soft drinks	炭酸飲料
+it0223	beer foam	ビールの泡
+it0225	popping candy	はじけるキャンディ
+it0237	ice cube	氷
+it0239	shaved ice	かき氷
+it0240	ice water	氷水
+it0241	crushed ice	クラッシュアイス
+it0243	chilled drink	冷えた飲み物
+it0244	cold noodles	冷たい麺
+it0245	cold soup	冷製スープ
+it0252	hot soup	熱いスープ
+it0253	hot tea	熱い茶
+it0255	warm milk	温めた牛乳
+it0257	warm wine	燗酒
+it0258	hot pot	火鍋
+it0271	oxidized fat	酸化した脂肪
+it0275	whole milk	全乳
+it0285	red wine tannin	赤ワインのタンニン
+it0287	unripe persimmon	渋柿
+it0289	walnut skin	くるみの薄皮
+it0297	dry bread	乾いたパン
+it0298	cocoa powder	ココアパウダー
+it0299	protein powder	プロテインパウダー
+it0302	orange	オレンジ
+it0303	juicy steak	肉汁たっぷりのステーキ
+it0308	grated yam	とろろ
+it0311	bird’s nest	ツバメの巣
+it0312	cocoa butter bloom	カカオバターのブルーム
+it0314	non-dairy creamer	植物性クリームパウダー
+it0316	calcium tablet	カルシウム錠剤
+it0317	protein powder	プロテインパウダー
+it0318	raw starch	生のでんぷん
+it0319	matcha powder	抹茶
+it0321	pudding	プリン
+it0323	nuts	ナッツ
+it0324	cartilage	軟骨
+it0327	raw apple	生のりんご
+it0328	fried chicken skin	揚げた鶏皮
+it0330	puff pastry	パイ生地
+it0335	beef tendon ball	牛すじ団子
+it0336	rice cake	年糕（中国の餅）
+it0337	gummy candy	グミ
+it0338	udon	うどん
+it0341	mochi	もち
+it0342	bagel	ベーグル
+it0348	ciba	糍粑（中国の餅）
+it0349	water	水
+it0354	jelly	ゼリー
+it0355	konjac	こんにゃく
+it0356	grass jelly	仙草ゼリー
+it0357	guilinggao	亀ゼリー
+it0358	agar	寒天
+it0360	brisket	牛ばら肉
+it0365	coarse sugar	粗糖
+it0368	floury potato	粉質のじゃがいも
+it0369	cooked chestnut	火を通した栗
+it0371	boiled beans	煮豆
+it0373	mousse	ムース
+it0374	soufflé	スフレ
+it0375	meringue	メレンゲ
+it0377	velouté	ヴルーテ
+it0379	mayonnaise	マヨネーズ
+it0380	silky chocolate	絹のようなチョコレート
+it0382	fatty pork	豚の脂身
+it0386	sugar cube	角砂糖
+it0387	instant powder	インスタント粉末
+it0388	edible rice paper	オブラート
+it0389	popping boba	ポッピングボバ
+it0391	soup dumpling	小籠包
+it0393	molten cheese	とろけるチーズ
+it0396	maltose syrup	水飴
+it0402	sweet orange	スイートオレンジ
+it0403	blood orange	ブラッドオレンジ
+it0404	navel orange	ネーブルオレンジ
+it0405	mandarin	マンダリン
+it0406	sugar tangerine	砂糖橘（中国の小みかん）
+it0407	satsuma	温州みかん
+it0408	clementine	クレメンタイン
+it0409	green mandarin	青みかん
+it0410	orange peel	オレンジの皮
+it0411	citrus pith	柑橘の白いわた
+it0412	orange juice	オレンジジュース
+it0414	candied orange peel	オレンジピールの砂糖漬け
+it0415	orange gummy	オレンジグミ
+it0416	orange soda	オレンジソーダ
+it0417	aged tangerine peel	陳皮
+it0418	mandarin pith	みかんの白い筋
+it0419	lemon	レモン
+it0420	lemon peel	レモンの皮
+it0421	lemon juice	レモン汁
+it0422	citron	シトロン
+it0423	finger lime	フィンガーライム
+it0424	Meyer lemon	マイヤーレモン
+it0425	lemon sorbet	レモンシャーベット
+it0426	lemon drop candy	レモンドロップ
+it0429	lemon-lime soda	レモンライムソーダ
+it0430	lemon cake	レモンケーキ
+it0431	lemon curd	レモンカード
+it0432	lemon tea	レモンティー
+it0433	lime	ライム
+it0434	lime zest	ライムの皮
+it0435	kaffir lime leaf	こぶみかんの葉
+it0436	lime juice	ライム果汁
+it0437	kumquat	金柑
+it0438	mojito	モヒート
+it0439	grapefruit	グレープフルーツ
+it0440	pink grapefruit	ピンクグレープフルーツ
+it0441	grapefruit peel	グレープフルーツの皮
+it0442	grapefruit juice	グレープフルーツジュース
+it0443	pomelo	文旦
+it0444	pomelo peel	文旦の皮
+it0445	yuzu	ゆず
+it0446	yuzu tea	ゆず茶
+it0447	bitter orange	ダイダイ
+it0448	bergamot	ベルガモット
+it0449	hyuganatsu	日向夏
+it0453	citrus vinegar	柑橘酢
+it0455	citrus hard candy	柑橘の飴
+it0456	citrus slush	柑橘のフローズンドリンク
+it0457	lemongrass candy	レモングラスの飴
+it0458	strawberry	いちご
+it0459	wild strawberry	野いちご
+it0460	green strawberry	青いいちご
+it0461	overripe strawberry	熟れすぎたいちご
+it0462	strawberry jam	いちごジャム
+it0463	strawberry candy	いちごの飴
+it0464	strawberry milkshake	いちごミルクシェイク
+it0465	raspberry	ラズベリー
+it0466	raspberry jam	ラズベリージャム
+it0468	redcurrant	赤すぐり
+it0469	cranberry	クランベリー
+it0470	cranberry juice	クランベリージュース
+it0471	red fruit candy	赤い果実の飴
+it0472	red berry jelly	赤いベリーのゼリー
+it0473	mixed berry compote	ミックスベリーのコンポート
+it0474	blackberry	ブラックベリー
+it0475	blackberry jam	ブラックベリージャム
+it0476	blackcurrant	カシス
+it0477	blackcurrant bud	カシスの芽
+it0478	blackcurrant cordial	カシス飲料
+it0479	cassis liqueur	カシスリキュール
+it0480	blueberry	ブルーベリー
+it0481	blueberry jam	ブルーベリージャム
+it0482	mulberry	桑の実
+it0483	elderberry	エルダーベリー
+it0484	boysenberry	ボイセンベリー
+it0485	loganberry	ローガンベリー
+it0486	haskap	ハスカップ
+it0487	sea buckthorn	シーバックソーン
+it0488	goji berry	クコの実
+it0489	gooseberry	グーズベリー
+it0490	cloudberry	クラウドベリー
+it0491	lingonberry	こけもも
+it0492	rowan berry	ななかまどの実
+it0493	schisandra	五味子
+it0494	yangmei	ヤマモモ
+it0495	pomegranate	ざくろ
+it0496	grenadine	グレナデンシロップ
+it0497	grape	ぶどう
+it0498	Kyoho grape	巨峰
+it0499	Muscat grape	マスカット
+it0500	green grape	青ぶどう
+it0501	grape skin	ぶどうの皮
+it0502	grape juice	ぶどうジュース
+it0503	grape candy	ぶどうの飴
+it0504	grape seed	ぶどうの種
+it0505	berry liqueur	ベリーリキュール
+it0506	berry smoothie	ベリースムージー
+it0507	berry yogurt	ベリーヨーグルト
+it0508	berry tea	ベリーティー
+it0509	freeze-dried berries	フリーズドライベリー
+it0510	candied raspberry	ラズベリーの砂糖漬け
+it0511	pineapple	パイナップル
+it0512	ripe pineapple	熟したパイナップル
+it0513	canned pineapple	パイナップルの缶詰
+it0514	pineapple juice	パイナップルジュース
+it0515	mango	マンゴー
+it0516	green mango	青いマンゴー
+it0517	mango juice	マンゴージュース
+it0518	mango smoothie	マンゴースムージー
+it0519	papaya	パパイヤ
+it0520	papaya seed	パパイヤの種
+it0521	guava	グアバ
+it0522	pink guava	ピンクグアバ
+it0523	guava paste	グアバペースト
+it0524	passion fruit	パッションフルーツ
+it0525	passion fruit syrup	パッションフルーツシロップ
+it0526	lychee	ライチ
+it0527	lychee soda	ライチソーダ
+it0528	longan	竜眼
+it0529	rambutan	ランブータン
+it0530	mangosteen	マンゴスチン
+it0531	durian	ドリアン
+it0532	jackfruit	ジャックフルーツ
+it0533	starfruit	スターフルーツ
+it0534	dragon fruit	ドラゴンフルーツ
+it0535	sugar apple	釈迦頭
+it0536	soursop	サワーソップ
+it0537	salak	サラク
+it0538	wax apple	ワックスアップル
+it0539	sapodilla	サポジラ
+it0540	wampee	ワンピ（黄皮）
+it0541	canistel	カニステル
+it0542	kiwi	キウイ
+it0543	golden kiwi	ゴールドキウイ
+it0544	fresh fig	生のいちじく
+it0545	prickly pear	ウチワサボテンの実
+it0546	tamarind	タマリンド
+it0547	noni	ノニ
+it0548	feijoa	フェイジョア
+it0549	breadfruit	パンノキの実
+it0550	avocado	アボカド
+it0551	plantain	プランテン
+it0552	coconut	ココナッツ
+it0553	coconut water	ココナッツウォーター
+it0554	coconut milk	ココナッツミルク
+it0555	toasted coconut	ローストココナッツ
+it0556	desiccated coconut	ココナッツファイン
+it0557	coconut oil	ココナッツオイル
+it0558	piña colada	ピニャコラーダ
+it0560	banana	バナナ
+it0561	overripe banana	熟れすぎたバナナ
+it0562	green banana	青いバナナ
+it0563	banana candy	バナナの飴
+it0565	banana chips	バナナチップス
+it0566	banana bread	バナナブレッド
+it0568	cantaloupe	カンタロープメロン
+it0569	honeydew melon	ハネデューメロン
+it0570	watermelon	すいか
+it0572	muskmelon	マスクメロン
+it0573	oriental melon	マクワウリ
+it0575	tropical fruit punch	トロピカルフルーツパンチ
+it0576	tropical fruit candy	トロピカルフルーツの飴
+it0577	dried pineapple	ドライパイナップル
+it0578	dried mango	ドライマンゴー
+it0579	mango pudding	マンゴープリン
+it0580	coconut sago	タピオカココナッツミルク
+it0584	peach	桃
+it0585	white peach	白桃
+it0586	yellow peach	黄桃
+it0587	honey peach	水蜜桃
+it0588	peach skin	桃の皮
+it0589	canned peach	桃の缶詰
+it0590	peach soda	桃のソーダ
+it0591	peach yogurt	桃のヨーグルト
+it0592	nectarine	ネクタリン
+it0593	apricot	あんず
+it0594	apricot jam	あんずジャム
+it0595	plum	プラム
+it0596	black plum	黒プラム
+it0597	red plum	すもも
+it0598	green plum	青梅
+it0599	ume	梅
+it0600	cherry	さくらんぼ
+it0601	black cherry	ブラックチェリー
+it0602	sour cherry	サワーチェリー
+it0603	kirsch	キルシュ
+it0604	cherry candy	さくらんぼの飴
+it0605	cherry pit	さくらんぼの種
+it0606	loquat	びわ
+it0609	apple	りんご
+it0610	green apple	青りんご
+it0611	red apple	赤いりんご
+it0612	ripe apple	熟したりんご
+it0613	apple skin	りんごの皮
+it0614	apple juice	りんごジュース
+it0615	apple sauce	アップルソース
+it0616	baked apple	焼きりんご
+it0617	apple core	りんごの芯
+it0618	pear	梨
+it0619	Bartlett pear	洋梨
+it0620	snow pear	雪梨（中国の梨）
+it0621	pear juice	梨ジュース
+it0622	quince	マルメロ
+it0623	hawthorn	さんざし
+it0624	persimmon	柿
+it0625	crabapple	ヒメリンゴ
+it0627	apple candy	りんごの飴
+it0628	peach cobbler	ピーチコブラー
+it0629	apricot almond jam	あんずとアーモンドのジャム
+it0630	plum sauce	プラムソース
+it0631	cherry pie	チェリーパイ
+it0632	plum candy	梅の飴
+it0635	ripe pulp	熟れきった果肉
+it0637	raisin	レーズン
+it0638	golden raisin	ゴールデンレーズン
+it0639	dried currant	ドライカラント
+it0640	prune	プルーン
+it0641	dried fig	干しいちじく
+it0642	dried apricot	干しあんず
+it0643	dried cranberry	ドライクランベリー
+it0644	dried apple	ドライアップル
+it0645	dried persimmon	干し柿
+it0646	dried mulberry	干し桑の実
+it0647	dried blueberry	ドライブルーベリー
+it0648	dried cherry	ドライチェリー
+it0649	glacé cherry	さくらんぼの砂糖漬け
+it0650	mixed dried fruit	ミックスドライフルーツ
+it0651	candied fruit	果物の砂糖漬け
+it0652	red date	赤なつめ
+it0653	black date	黒なつめ
+it0654	candied date	なつめの蜜漬け
+it0655	medjool date	マジョールデーツ
+it0656	date syrup	デーツシロップ
+it0657	date paste	なつめあん
+it0658	dried longan	干し竜眼
+it0659	salted dried plum	話梅（中国の干し梅）
+it0660	smoked dark plum	烏梅
+it0661	sour plum drink	酸梅湯
+it0662	sour plum powder	梅パウダー
+it0663	hawthorn flakes	さんざしの薄片菓子
+it0664	hawthorn cake	さんざし羊羹
+it0665	hawthorn roll	さんざしロール
+it0666	dried rosehip	乾燥ローズヒップ
+it0667	monk fruit	羅漢果
+it0668	dried fruit tea	ドライフルーツティー
+it0669	Christmas pudding	クリスマスプディング
+it0670	fruitcake	フルーツケーキ
+it0671	raisin bread	レーズンパン
+it0672	jam	ジャム
+it0674	pomace	果実の搾りかす
+it0676	late-harvest grape	遅摘みぶどう
+it0677	botrytis	貴腐
+it0678	raisin wine	干しぶどうの甘口ワイン
+it0679	toasted dried fruit	焼いたドライフルーツ
+it0680	trail mix	トレイルミックス
+it0681	dried apple rings	輪切りドライアップル
+it0682	candied ginger	生姜の砂糖漬け
+it0683	candied peel	柑橘ピールの砂糖漬け
+it0684	dried ume	干し梅
+it0685	aged fruit chutney	熟成フルーツチャツネ
+it0686	jam tart	ジャムタルト
+it0703	jasmine tea	ジャスミン茶
+it0713	rose water	ローズウォーター
+it0716	rose candy	バラの飴
+it0717	rose jam	バラのジャム
+it0731	violet candy	すみれの飴
+it0739	osmanthus	金木犀
+it0740	osmanthus syrup	金木犀シロップ
+it0741	mimosa	ミモザ
+it0742	linden blossom	菩提樹の花
+it0743	calendula	カレンデュラ
+it0744	sunflower	ひまわり
+it0745	rapeseed blossom	菜の花
+it0746	wintersweet	蝋梅
+it0747	beeswax	蜜蝋
+it0748	nectar	花の蜜
+it0749	pollen	花粉
+it0752	chrysanthemum	菊
+it0754	chrysanthemum tea	菊花茶
+it0755	elderflower	エルダーフラワー
+it0758	roselle	ローゼル
+it0799	green leaf	緑の葉
+it0800	young leaves	若葉
+it0804	tomato leaf	トマトの葉
+it0806	fig leaf	いちじくの葉
+it0807	vine leaf	ぶどうの葉
+it0810	lotus leaf	蓮の葉
+it0811	banana leaf	バナナの葉
+it0812	bamboo wrapper leaf	ちまきの葉
+it0813	fern	シダ
+it0814	nettle	イラクサ
+it0815	dandelion greens	たんぽぽの葉
+it0817	green walnut husk	くるみの青い外皮
+it0818	corn silk	とうもろこしのひげ
+it0819	corn husk	とうもろこしの皮
+it0820	sugarcane	さとうきび
+it0822	unripe fruit	未熟な果実
+it0823	green tomato	青いトマト
+it0824	cucumber	きゅうり
+it0825	cucumber peel	きゅうりの皮
+it0826	green pea pod	青いさや豆
+it0827	pea shoots	豆苗
+it0828	sprouts	若芽
+it0829	wheatgrass juice	青汁
+it0830	matcha	抹茶
+it0831	grassy olive oil	青草香のオリーブオイル
+it0832	raw soybeans	生の大豆
+it0842	aloe vera	アロエ
+it0847	mung bean soup	緑豆のスープ
+it0848	pea soup	えんどう豆のスープ
+it0850	basil	バジル
+it0851	Thai basil	タイバジル
+it0852	thyme	タイム
+it0853	lemon thyme	レモンタイム
+it0854	rosemary	ローズマリー
+it0855	oregano	オレガノ
+it0856	marjoram	マジョラム
+it0857	sage	セージ
+it0858	bay leaf	ローリエ
+it0859	tarragon	タラゴン
+it0860	dill	ディル
+it0861	parsley	パセリ
+it0862	chervil	チャービル
+it0863	cilantro	パクチー
+it0864	fennel fronds	フェンネルの葉
+it0865	fennel	フェンネル
+it0866	hyssop	ヒソップ
+it0867	savory	セイボリー
+it0868	rue	ヘンルーダ
+it0869	borage	ボリジ
+it0870	herbes de Provence	エルブ・ド・プロヴァンス
+it0871	dried herbs	乾燥ハーブ
+it0873	mint	ミント
+it0874	spearmint	スペアミント
+it0875	peppermint	ペパーミント
+it0877	wintergreen	ウィンターグリーン
+it0878	mint candy	ミントキャンディ
+it0879	mint tea	ミントティー
+it0882	lemon balm	レモンバーム
+it0883	shiso	しそ
+it0884	lemongrass	レモングラス
+it0885	culantro	ノコギリコリアンダー
+it0886	laksa leaf	ベトナムコリアンダー
+it0887	curry leaf	カレーリーフ
+it0888	pandan	パンダンリーフ
+it0889	mugwort	よもぎ
+it0890	houttuynia	どくだみ
+it0891	Korean mint	カワミドリ
+it0894	chamomile	カモミール
+it0895	licorice root	甘草
+it0896	ginseng	高麗人参
+it0897	dang gui	当帰
+it0898	astragalus	黄耆
+it0899	Chinese herbal medicine	漢方薬
+it0901	wormwood	ニガヨモギ
+it0902	verbena	バーベナ
+it0903	lemon verbena	レモンバーベナ
+it0904	yarrow	ノコギリソウ
+it0906	eucalyptus	ユーカリ
+it0910	herbal tea	ハーブティー
+it0911	cooling herbal tea	涼茶
+it0912	bitter herbs	苦い薬草
+it0913	gentian	リンドウの根
+it0914	cinchona	キナの樹皮
+it0915	tonic water	トニックウォーター
+it0916	bitters	ビターズ
+it0917	juniper berry	ジュニパーベリー
+it0918	dandelion root	たんぽぽの根
+it0919	goji leaf	クコの葉
+it0920	ginkgo leaf	いちょうの葉
+it0921	schizonepeta	荊芥
+it0922	herb butter	ハーブバター
+it0923	pesto	ペスト
+it0924	herb bread	ハーブパン
+it0925	rosemary potatoes	ローズマリーポテト
+it0926	herb salt	ハーブソルト
+it0927	herbal liqueur	ハーブリキュール
+it0928	Chartreuse	シャルトリューズ
+it0931	mint chocolate	ミントチョコレート
+it0932	herbal syrup	ハーブシロップ
+it0933	loquat syrup	びわシロップ
+it0934	thyme honey	タイムのはちみつ
+it0935	thyme tea	タイムティー
+it0937	onion	玉ねぎ
+it0938	raw onion	生の玉ねぎ
+it0939	sautéed onion	炒め玉ねぎ
+it0940	garlic	にんにく
+it0941	raw garlic	生のにんにく
+it0942	roasted garlic	焼きにんにく
+it0943	garlic oil	にんにく油
+it0944	garlic sprouts	にんにくの芽
+it0945	Chinese chives	にら
+it0946	chives	チャイブ
+it0947	scallion	長ねぎ
+it0948	shallot	エシャロット
+it0949	yellow chives	黄にら
+it0952	onion soup	オニオンスープ
+it0953	cabbage	キャベツ
+it0954	boiled cabbage	茹でキャベツ
+it0955	broccoli	ブロッコリー
+it0956	cauliflower	カリフラワー
+it0957	Brussels sprouts	芽キャベツ
+it0958	kale	ケール
+it0959	napa cabbage	白菜
+it0960	bok choy	チンゲン菜
+it0961	mustard greens	からし菜
+it0962	Chinese broccoli	カイラン
+it0963	yu choy	菜心
+it0964	daikon	大根
+it0965	radish	ラディッシュ
+it0966	turnip	かぶ
+it0967	watercress	クレソン
+it0968	arugula	ルッコラ
+it0969	carrot	にんじん
+it0970	potato	じゃがいも
+it0971	raw potato	生のじゃがいも
+it0972	boiled potato	茹でたじゃがいも
+it0973	mashed potato	マッシュポテト
+it0974	sweet potato	さつまいも
+it0975	roasted sweet potato	焼き芋
+it0976	celeriac	セロリアック
+it0977	parsnip	パースニップ
+it0978	yam	山芋
+it0979	taro	里芋
+it0980	lotus root	れんこん
+it0981	bamboo shoot	たけのこ
+it0982	rhubarb	ルバーブ
+it0983	tomato	トマト
+it0984	ripe tomato	熟したトマト
+it0985	tomato sauce	トマトソース
+it0986	tomato paste	トマトペースト
+it0987	sun-dried tomato	ドライトマト
+it0988	eggplant	なす
+it0989	roasted eggplant	焼きなす
+it0990	green bell pepper	ピーマン
+it0991	red bell pepper	赤パプリカ
+it0992	roasted bell pepper	焼きパプリカ
+it0994	zucchini	ズッキーニ
+it0995	pumpkin	かぼちゃ
+it0996	winter melon	冬瓜
+it0997	bitter melon	ゴーヤ
+it0998	luffa	へちま
+it0999	okra	オクラ
+it1000	corn	とうもろこし
+it1001	sweet corn	スイートコーン
+it1002	boiled corn	茹でとうもろこし
+it1003	canned corn	コーン缶
+it1004	green peas	グリーンピース
+it1005	canned peas	グリーンピースの缶詰
+it1006	fava bean	そら豆
+it1007	green beans	さやいんげん
+it1008	edamame	枝豆
+it1009	bean sprouts	もやし
+it1010	spinach	ほうれん草
+it1011	lettuce	レタス
+it1012	endive	エンダイブ
+it1013	chicory	チコリー
+it1014	celery	セロリ
+it1015	celtuce	茎レタス
+it1016	water spinach	空心菜
+it1017	chrysanthemum greens	春菊
+it1018	toon shoots	チャンチンの若芽
+it1019	shepherd's purse	なずな
+it1020	purslane	スベリヒユ
+it1021	amaranth greens	ヒユ菜
+it1022	asparagus	アスパラガス
+it1023	artichoke	アーティチョーク
+it1024	green olive	グリーンオリーブ
+it1025	black olive	ブラックオリーブ
+it1026	caper	ケイパー
+it1027	tofu	豆腐
+it1028	vegetable broth	野菜だし
+it1029	boiled vegetables	茹で野菜
+it1030	vegetable juice	野菜ジュース
+it1031	canned vegetables	野菜の缶詰
+it1032	roasted vegetables	焼き野菜
+it1033	vegetable stew	野菜の煮込み
+it1036	cold dressed vegetables	野菜の和え物
+it1037	garden salad	野菜サラダ
+it1038	stir-fried greens	青菜炒め
+it1039	mushroom	きのこ
+it1040	raw mushroom	生のきのこ
+it1041	sautéed mushroom	炒めたきのこ
+it1042	shiitake	しいたけ
+it1043	dried shiitake	干ししいたけ
+it1044	porcini	ポルチーニ
+it1045	dried porcini	乾燥ポルチーニ
+it1046	matsutake	松茸
+it1047	chanterelle	アンズタケ
+it1048	morel	モリーユ
+it1049	oyster mushroom	ひらたけ
+it1050	enoki	えのきたけ
+it1051	wood ear	きくらげ
+it1052	snow fungus	白きくらげ
+it1053	bamboo fungus	キヌガサタケ
+it1054	truffle	トリュフ
+it1055	black truffle	黒トリュフ
+it1056	white truffle	白トリュフ
+it1057	truffle oil	トリュフオイル
+it1058	mushroom soup	きのこのスープ
+it1059	mycelium	菌糸
+it1081	beetroot	ビーツ
+it1082	burdock root	ごぼう
+it1083	potato skin	じゃがいもの皮
+it1086	pu-erh	プーアル茶
+it1195	cinnamon	シナモン
+it1196	cassia	カシア
+it1197	Ceylon cinnamon	セイロンシナモン
+it1198	cinnamon sugar	シナモンシュガー
+it1200	clove	クローブ
+it1202	nutmeg	ナツメグ
+it1203	mace	メース
+it1204	allspice	オールスパイス
+it1205	cardamom	カルダモン
+it1206	black cardamom	ブラックカルダモン
+it1207	star anise	八角
+it1208	aniseed	アニスシード
+it1209	fennel seed	フェンネルシード
+it1210	licorice candy	リコリス菓子
+it1211	anise liqueur	アニス酒
+it1212	caraway	キャラウェイ
+it1213	dill seed	ディルシード
+it1214	coriander seed	コリアンダーシード
+it1215	vanilla	バニラ
+it1216	vanilla bean	バニラビーンズ
+it1218	tonka bean	トンカ豆
+it1220	saffron	サフラン
+it1221	gingerbread spice	ジンジャーブレッド用スパイス
+it1222	pumpkin spice	パンプキンスパイス
+it1223	five-spice	五香粉
+it1224	chai spice	チャイスパイス
+it1225	mulled wine spice	ホットワイン用スパイス
+it1226	Christmas spices	クリスマスのスパイス
+it1227	garam masala	ガラムマサラ
+it1228	ras el hanout	ラス・エル・ハヌート
+it1229	baharat	バハラット
+it1232	cinnamon apple	シナモンアップル
+it1233	spiced honey	スパイス入りはちみつ
+it1234	spiced tea	スパイスティー
+it1235	spiced rum	スパイスドラム
+it1236	spice cookies	スパイスクッキー
+it1237	clove-studded orange	クローブを刺したオレンジ
+it1238	cinnamon tea	シナモンティー
+it1239	cardamom coffee	カルダモンコーヒー
+it1240	vanilla milkshake	バニラシェイク
+it1241	vanilla latte	バニララテ
+it1242	cinnamon toast	シナモントースト
+it1243	chili pepper	唐辛子
+it1244	dried chili	乾燥唐辛子
+it1245	chili powder	粉唐辛子
+it1246	red pepper flakes	粗挽き唐辛子
+it1247	chipotle	チポトレ
+it1248	smoked paprika	スモークパプリカ
+it1249	paprika	パプリカパウダー
+it1250	cayenne	カイエンペッパー
+it1251	habanero	ハバネロ
+it1252	bird's eye chili	プリッキーヌ
+it1253	green chili	青唐辛子
+it1254	chili oil	ラー油
+it1255	hot sauce	ホットソース
+it1257	black pepper	黒胡椒
+it1258	white pepper	白胡椒
+it1259	green peppercorn	グリーンペッパー
+it1260	pink peppercorn	ピンクペッパー
+it1261	long pepper	ヒハツ
+it1262	Sichuan pepper	花椒
+it1263	green Sichuan pepper	青花椒
+it1264	sansho	山椒
+it1265	cubeb	クベバ
+it1267	ginger	生姜
+it1268	dried ginger	乾燥生姜
+it1269	ginger candy	生姜の飴
+it1270	ginger tea	生姜茶
+it1271	galangal	ガランガル
+it1272	turmeric	ターメリック
+it1273	sand ginger	バンウコン
+it1274	horseradish	ホースラディッシュ
+it1275	mustard	からし
+it1276	yellow mustard	イエローマスタード
+it1277	Dijon mustard	ディジョンマスタード
+it1278	mustard seed	マスタードシード
+it1279	wasabi	わさび
+it1280	mustard oil	マスタードオイル
+it1281	cumin	クミン
+it1282	nigella	ニゲラ
+it1283	fenugreek	フェヌグリーク
+it1284	celery seed	セロリシード
+it1285	asafoetida	アサフェティダ
+it1286	curry powder	カレー粉
+it1287	curry	カレー
+it1288	red curry paste	レッドカレーペースト
+it1289	green curry paste	グリーンカレーペースト
+it1290	mala	麻辣
+it1291	hotpot base	火鍋の素
+it1292	thirteen-spice	十三香
+it1294	horseradish sauce	ホースラディッシュソース
+it1295	salt and pepper	塩胡椒
+it1296	harissa	ハリッサ
+it1297	gochugaru	韓国唐辛子粉
+it1298	spicy peanuts	辛いピーナッツ
+it1299	chili candy	唐辛子の飴
+it1300	chili chocolate	唐辛子チョコレート
+it1301	chili threads	糸唐辛子
+it1302	pickled chili chicken feet	鶏足の唐辛子漬け
+it1303	almond	アーモンド
+it1304	toasted almond	ローストアーモンド
+it1305	bitter almond	ビターアーモンド
+it1307	marzipan	マジパン
+it1308	almond milk	アーモンドミルク
+it1309	walnut	くるみ
+it1310	hazelnut	ヘーゼルナッツ
+it1311	roasted hazelnut	ローストヘーゼルナッツ
+it1312	hazelnut spread	ヘーゼルナッツスプレッド
+it1313	cashew	カシューナッツ
+it1314	pistachio	ピスタチオ
+it1315	pine nut	松の実
+it1316	macadamia	マカダミアナッツ
+it1317	pecan	ピーカンナッツ
+it1318	Brazil nut	ブラジルナッツ
+it1319	chestnut	栗
+it1320	roasted chestnut	焼き栗
+it1321	sugar-roasted chestnut	甘栗
+it1322	chestnut purée	栗のピュレ
+it1323	ginkgo nut	銀杏
+it1324	peanut	ピーナッツ
+it1325	roasted peanut	煎りピーナッツ
+it1326	peanut butter	ピーナッツバター
+it1328	peanut brittle	ピーナッツブリットル
+it1329	peanut oil	ピーナッツオイル
+it1330	soybean	大豆
+it1331	roasted soybean	煎り大豆
+it1332	kinako	きなこ
+it1333	chickpea	ひよこ豆
+it1334	lentil	レンズ豆
+it1335	red bean	小豆
+it1336	red bean paste	あんこ
+it1337	mung bean	緑豆
+it1338	sesame	ごま
+it1339	toasted sesame	煎りごま
+it1340	black sesame	黒ごま
+it1341	sesame oil	ごま油
+it1342	tahini	練りごま
+it1343	sunflower seeds	ひまわりの種
+it1344	pumpkin seeds	かぼちゃの種
+it1345	poppy seed	けしの実
+it1346	flaxseed	亜麻仁
+it1347	walnut oil	くるみ油
+it1348	rapeseed oil	菜種油
+it1349	olive oil	オリーブオイル
+it1350	sunflower oil	ひまわり油
+it1351	raw nuts	生のナッツ
+it1352	rancid nuts	酸化したナッツ
+it1353	nut skin	ナッツの薄皮
+it1355	nut cake	ナッツケーキ
+it1356	nut chocolate	ナッツチョコレート
+it1357	almond biscotti	アーモンドビスコッティ
+it1358	peanut soup	ピーナッツ汁粉
+it1359	walnut pastry	くるみの焼き菓子
+it1360	black sesame paste	黒ごま汁粉
+it1361	nutty granola	ナッツ入りグラノーラ
+it1362	bread	パン
+it1363	bread crust	パンの皮
+it1364	toast	トースト
+it1365	baguette	バゲット
+it1366	whole wheat bread	全粒粉パン
+it1367	rye bread	ライ麦パン
+it1368	steamed bun	マントウ
+it1370	dough	パン生地
+it1371	biscuit	ビスケット
+it1372	cookie	クッキー
+it1373	cracker	クラッカー
+it1374	waffle	ワッフル
+it1375	pancake	パンケーキ
+it1376	cake	ケーキ
+it1377	sponge cake	スポンジケーキ
+it1378	egg tart	エッグタルト
+it1379	croissant	クロワッサン
+it1380	pie crust	パイ皮
+it1381	apple pie	アップルパイ
+it1382	cinnamon roll	シナモンロール
+it1383	blueberry muffin	ブルーベリーマフィン
+it1384	tortilla	トルティーヤ
+it1385	flatbread	平焼きパン
+it1386	sesame flatbread	焼餅（シャオビン）
+it1387	youtiao	油条（中華揚げパン）
+it1388	cooked rice	ご飯
+it1389	scorched rice	おこげ
+it1390	jasmine rice	ジャスミンライス
+it1391	glutinous rice	もち米
+it1392	popcorn	ポップコーン
+it1393	oatmeal	オートミール
+it1394	porridge	オーツ麦のおかゆ
+it1395	cereal	シリアル
+it1396	cornflakes	コーンフレーク
+it1397	rice bran	米ぬか
+it1398	malt	麦芽
+it1399	toasted malt	焙煎麦芽
+it1401	wheat	小麦
+it1402	flour	小麦粉
+it1403	buckwheat	そばの実
+it1404	soba	そば
+it1405	roasted buckwheat tea	そば茶
+it1406	genmaicha	玄米茶
+it1407	roasted barley tea	麦茶
+it1408	toasted oats	煎りオーツ麦
+it1409	roasted corn	焼きとうもろこし
+it1410	hojicha	ほうじ茶
+it1411	coffee	コーヒー
+it1412	roasted coffee beans	焙煎コーヒー豆
+it1413	freshly ground coffee	挽きたてのコーヒー
+it1414	espresso	エスプレッソ
+it1415	dark roast coffee	深煎りコーヒー
+it1416	light roast coffee	浅煎りコーヒー
+it1417	cold brew	水出しコーヒー
+it1418	instant coffee	インスタントコーヒー
+it1419	coffee grounds	コーヒーかす
+it1421	cocoa	ココア
+it1422	cocoa bean	カカオ豆
+it1423	chocolate	チョコレート
+it1424	dark chocolate	ダークチョコレート
+it1425	milk chocolate	ミルクチョコレート
+it1426	hot chocolate	ホットチョコレート
+it1427	cacao nibs	カカオニブ
+it1428	pizza	ピザ
+it1429	baked potato	ベイクドポテト
+it1430	french fries	フライドポテト
+it1431	potato chips	ポテトチップス
+it1432	fried food	揚げ物
+it1433	fried dough	揚げた生地
+it1434	doughnut	ドーナツ
+it1435	frying oil	揚げ油
+it1438	mooncake	月餅
+it1439	Chinese shortbread	中華クッキー
+it1440	egg roll wafer	エッグロール
+it1441	wafer	ウエハース
+it1442	scone	スコーン
+it1443	butter cookie	バタークッキー
+it1444	gingerbread	ジンジャーブレッド
+it1445	brownie	ブラウニー
+it1446	pretzel	プレッツェル
+it1447	bagel	ベーグル
+it1448	English muffin	イングリッシュマフィン
+it1449	crumpet	クランペット
+it1450	meringue	メレンゲ
+it1451	macaron	マカロン
+it1452	sesame ball	ごま団子
+it1453	fried dumpling	焼き餃子
+it1454	baked bun	焼き包子
+it1455	scallion pancake	葱油餅
+it1456	caramel	カラメル
+it1457	light caramel	淡いカラメル
+it1458	dark caramel	濃いカラメル
+it1459	caramelized sugar	カラメル化した砂糖
+it1460	caramel sauce	キャラメルソース
+it1461	toffee	タフィー
+it1462	butterscotch	バタースコッチ
+it1463	nougat	ヌガー
+it1464	crème brûlée	クレームブリュレ
+it1465	burnt sugar	焦がし砂糖
+it1466	brown sugar	ブラウンシュガー
+it1467	muscovado	黒糖
+it1468	maple syrup	メープルシロップ
+it1469	maple sugar	メープルシュガー
+it1470	molasses	糖蜜
+it1471	syrup	シロップ
+it1472	golden syrup	ゴールデンシロップ
+it1473	maltose	麦芽糖
+it1474	cane sugar	きび砂糖
+it1475	sugarcane juice	さとうきびジュース
+it1476	palm sugar	ヤシ糖
+it1478	brown sugar boba	黒糖タピオカ
+it1479	icing	アイシング
+it1480	glaze	照りだれ
+it1481	honey	はちみつ
+it1482	buckwheat honey	そばはちみつ
+it1483	acacia honey	アカシアはちみつ
+it1484	honeycomb	蜂の巣
+it1485	mead	蜂蜜酒
+it1486	honey cake	はちみつケーキ
+it1487	longan honey	竜眼はちみつ
+it1488	manuka honey	マヌカハニー
+it1489	candy	キャンディ
+it1490	hard candy	硬い飴
+it1491	cotton candy	綿菓子
+it1492	marshmallow	マシュマロ
+it1493	toasted marshmallow	焼きマシュマロ
+it1494	gummy candy	グミ
+it1495	milk candy	ミルクキャンディ
+it1496	candied hawthorn	さんざし飴
+it1497	candied nuts	ナッツの砂糖がけ
+it1498	toffee apple	りんご飴
+it1499	pulled sugar	引き飴
+it1500	dragon beard candy	龍のひげ飴
+it1501	caramel popcorn	キャラメルポップコーン
+it1502	caramelized onion	飴色玉ねぎ
+it1503	caramelized banana	キャラメルバナナ
+it1504	grilled pineapple	焼きパイナップル
+it1505	caramel apple	キャラメルアップル
+it1506	candied sweet potato	中華風の大学芋
+it1507	roasted carrot	焼きにんじん
+it1508	roasted pumpkin	焼きかぼちゃ
+it1509	caramel milk tea	キャラメルミルクティー
+it1510	caramel macchiato	キャラメルマキアート
+it1516	milk	牛乳
+it1517	warm milk	温めた牛乳
+it1518	scalded milk	煮立てた牛乳
+it1519	milk powder	粉乳
+it1520	condensed milk	練乳
+it1521	evaporated milk	無糖練乳
+it1522	cream	クリーム
+it1523	whipped cream	ホイップクリーム
+it1524	sour cream	サワークリーム
+it1525	butter	バター
+it1526	melted butter	溶かしバター
+it1527	brown butter	焦がしバター
+it1528	ghee	ギー
+it1530	milk fat	乳脂肪
+it1531	milk skin	牛乳の膜
+it1533	goat milk	山羊乳
+it1534	breast milk	母乳
+it1535	infant formula	粉ミルク
+it1536	cheese	チーズ
+it1537	fresh cheese	フレッシュチーズ
+it1538	cheddar	チェダー
+it1539	Parmesan	パルメザン
+it1540	Brie	ブリー
+it1541	Camembert	カマンベール
+it1542	blue cheese	ブルーチーズ
+it1543	goat cheese	山羊乳チーズ
+it1544	sheep cheese	羊乳チーズ
+it1545	mozzarella	モッツァレラ
+it1546	cream cheese	クリームチーズ
+it1547	Swiss cheese	スイスチーズ
+it1548	washed-rind cheese	ウォッシュチーズ
+it1549	stinky cheese	臭いチーズ
+it1550	cheese rind	チーズの皮
+it1551	melted cheese	溶けたチーズ
+it1552	baked cheese	焼いたチーズ
+it1553	cheesecake	チーズケーキ
+it1554	fondue	チーズフォンデュ
+it1555	dried milk curd	モンゴルの乾燥チーズ
+it1556	yogurt	ヨーグルト
+it1557	fruit yogurt	フルーツヨーグルト
+it1558	kefir	ケフィア
+it1559	buttermilk	バターミルク
+it1560	whey	ホエイ
+it1561	kumis	馬乳酒
+it1562	sour milk	酸っぱくなった牛乳
+it1563	spoiled milk	腐った牛乳
+it1564	milkshake	ミルクシェイク
+it1565	ice cream	アイスクリーム
+it1566	vanilla ice cream	バニラアイス
+it1567	milk tea	ミルクティー
+it1568	latte	ラテ
+it1569	custard	カスタード
+it1570	custard pudding	カスタードプリン
+it1571	cream cake	クリームケーキ
+it1572	cream puff	シュークリーム
+it1573	vanilla cream	バニラクリーム
+it1574	cream soup	クリームスープ
+it1575	béchamel	ベシャメルソース
+it1576	butter tea	バター茶
+it1577	milk pudding	広東風牛乳プリン
+it1578	creamy pasta	クリームパスタ
+it1580	soy milk	豆乳
+it1581	oat milk	オーツミルク
+it1582	rice milk	ライスミルク
+it1583	cashew milk	カシューミルク
+it1584	wine	ワイン
+it1585	red wine	赤ワイン
+it1586	white wine	白ワイン
+it1587	sparkling wine	スパークリングワイン
+it1588	champagne	シャンパン
+it1589	lees	澱
+it1590	aged wine	熟成ワイン
+it1591	sherry	シェリー
+it1592	port	ポートワイン
+it1593	Madeira	マデイラ
+it1594	vermouth	ベルモット
+it1595	cider	シードル
+it1596	perry	ペリー（梨酒）
+it1597	umeshu	梅酒
+it1598	fruit wine	果実酒
+it1599	Brettanomyces	ブレタノマイセス
+it1600	volatile acidity	揮発酸
+it1602	rice wine	米の酒
+it1603	Shaoxing wine	紹興酒
+it1604	sake	日本酒
+it1605	sweet fermented rice	酒醸（中国の甘酒）
+it1606	makgeolli	マッコリ
+it1607	baijiu	白酒（バイジウ）
+it1608	sauce-aroma baijiu	醤香型白酒
+it1609	strong-aroma baijiu	濃香型白酒
+it1610	light-aroma baijiu	清香型白酒
+it1611	sorghum spirit	高粱酒
+it1612	shochu	焼酎
+it1613	whisky	ウイスキー
+it1614	bourbon	バーボン
+it1615	rum	ラム
+it1616	brandy	ブランデー
+it1617	cognac	コニャック
+it1618	gin	ジン
+it1619	vodka	ウォッカ
+it1620	tequila	テキーラ
+it1621	liqueur	リキュール
+it1625	beer	ビール
+it1626	lager	ラガー
+it1627	ale	エール
+it1628	IPA	IPA
+it1629	stout	スタウト
+it1630	wheat beer	小麦ビール
+it1631	sour beer	サワービール
+it1632	hops	ホップ
+it1633	yeast	酵母
+it1634	baker's yeast	パン酵母
+it1635	brewer's yeast	ビール酵母
+it1636	yeast extract	酵母エキス
+it1637	sourdough	サワードウ
+it1638	rising dough	発酵中の生地
+it1639	spent grain	ビール粕
+it1640	kvass	クワス
+it1642	vinegar	酢
+it1643	white vinegar	ホワイトビネガー
+it1644	rice vinegar	米酢
+it1645	aged black vinegar	中国の熟成黒酢
+it1646	balsamic vinegar	バルサミコ酢
+it1647	apple cider vinegar	りんご酢
+it1648	red wine vinegar	赤ワインビネガー
+it1650	sauerkraut	ザワークラウト
+it1651	kimchi	キムチ
+it1652	pickles	ピクルス
+it1653	pickled chili	唐辛子の漬物
+it1654	fermented bamboo shoot	発酵たけのこ
+it1655	pickled long beans	ささげの漬物
+it1656	preserved mustard greens	梅干菜（からし菜の干し漬け）
+it1657	zha cai	ザーサイ
+it1658	dried radish pickle	切り干し大根の漬物
+it1659	sour broth	酸味のあるスープ
+it1660	kombucha	コンブチャ
+it1661	soy sauce	醤油
+it1662	light soy sauce	生抽（中国の淡色醤油）
+it1663	dark soy sauce	老抽（中国のたまり風醤油）
+it1664	miso	味噌
+it1665	doubanjiang	豆板醤
+it1666	fermented black beans	豆豉
+it1667	fermented tofu	腐乳
+it1668	stinky tofu	臭豆腐
+it1669	natto	納豆
+it1670	tempeh	テンペ
+it1671	sweet bean paste	甜麺醤
+it1672	yellow soybean paste	黄醤（中国の大豆味噌）
+it1673	green tea	緑茶
+it1674	black tea	紅茶
+it1675	oolong	烏龍茶
+it1676	Tieguanyin	鉄観音
+it1677	rock oolong	武夷岩茶
+it1678	white tea	白茶
+it1679	dark tea	黒茶
+it1680	Earl Grey	アールグレイ
+it1681	yerba mate	マテ茶
+it1682	aged tea	年代物の茶
+it1683	tea egg	茶葉蛋（茶葉煮卵）
+it1701	fermented batter	発酵した生地液
+it1702	mash	もろみ
+it1703	beef	牛肉
+it1704	raw beef	生の牛肉
+it1705	roast beef	ローストビーフ
+it1706	steak	ステーキ
+it1707	seared steak	焼き目をつけたステーキ
+it1708	beef broth	牛のスープ
+it1709	beef tallow	牛脂
+it1710	beef jerky	ビーフジャーキー
+it1711	lamb	羊肉
+it1713	grilled lamb	羊の焼き肉
+it1714	pork	豚肉
+it1715	roast pork	焼き豚
+it1716	lard	ラード
+it1717	pork belly	豚ばら肉
+it1718	bacon	ベーコン
+it1719	ham	ハム
+it1720	Jinhua ham	金華ハム
+it1721	jamón ibérico	イベリコハム
+it1722	sausage	ソーセージ
+it1723	Chinese sausage	中国の腸詰
+it1724	salami	サラミ
+it1725	pork floss	肉でんぶ
+it1726	dried meat slices	肉脯（甘辛い干し肉）
+it1727	venison	鹿肉
+it1728	game	ジビエ
+it1729	chicken	鶏肉
+it1730	roast chicken	ローストチキン
+it1731	chicken soup	鶏のスープ
+it1732	chicken skin	鶏皮
+it1733	fried chicken	フライドチキン
+it1734	duck	鴨肉
+it1735	roast duck	ローストダック
+it1736	foie gras	フォアグラ
+it1737	egg	卵
+it1738	boiled egg	ゆで卵
+it1739	fried egg	目玉焼き
+it1740	egg yolk	卵黄
+it1741	salted egg	塩漬け卵
+it1742	century egg	ピータン
+it1743	offal	内臓
+it1744	liver	レバー
+it1745	blood	血
+it1746	bone	骨
+it1747	bone broth	骨のスープ
+it1748	stock	だし
+it1749	gravy	グレイビー
+it1750	braising liquid	滷水（中華の煮込みだれ）
+it1751	braised pork	豚の醤油煮
+it1752	red-braised pork	紅焼肉（豚の角煮）
+it1753	stewed meat	煮込み肉
+it1754	minced meat	ひき肉
+it1755	hamburger	ハンバーガー
+it1756	barbecue	バーベキュー
+it1757	kebab	ケバブ
+it1758	raw meat	生肉
+it1760	animal fat	動物の脂
+it1762	chicken bouillon	鶏がらスープの素
+it1819	liquid smoke	くん液
+it1820	smoked meat	燻製肉
+it1821	smoked cured pork	中国の燻製豚肉
+it1822	smoked fish	燻製魚
+it1823	smoked salmon	スモークサーモン
+it1824	smoked cheese	スモークチーズ
+it1825	lapsang souchong	ラプサンスーチョン
+it1826	peaty whisky	ピーティーなウイスキー
+it1827	peat smoke	ピートの煙
+it1828	mezcal	メスカル
+it1829	smoked salt	燻製塩
+it1830	tea-smoked duck	茶葉で燻した鴨
+it1831	smoked almonds	スモークアーモンド
+it1832	smoked maple	スモークメープル
+it1833	smoked olive oil	燻製オリーブオイル
+it1871	sea salt	海塩
+it1874	seaweed	海藻
+it1875	nori	海苔
+it1876	kelp	昆布
+it1877	wakame	わかめ
+it1885	ice	氷
+it1891	fish	魚
+it1892	raw fish	生魚
+it1894	salmon	サーモン
+it1895	tuna	まぐろ
+it1896	sardine	いわし
+it1897	anchovy	アンチョビ
+it1898	mackerel	さば
+it1899	eel	うなぎ
+it1900	grilled fish	焼き魚
+it1901	poached fish	煮魚
+it1902	fish soup	魚のスープ
+it1903	fish sauce	魚醤
+it1904	dried fish	干し魚
+it1905	salted fish	塩魚
+it1906	fish roe	魚卵
+it1907	caviar	キャビア
+it1908	mentaiko	明太子
+it1909	fish oil	魚油
+it1911	fermented fish	発酵させた魚
+it1912	rotten fish	腐った魚
+it1913	freshwater fish	淡水魚
+it1915	sushi	寿司
+it1916	fish ball	魚のつみれ
+it1917	shrimp	えび
+it1918	grilled shrimp	焼きえび
+it1919	dried shrimp	干しえび
+it1920	shrimp paste	えびの塩辛ペースト
+it1921	crab	かに
+it1922	crab roe	かにみそ
+it1923	lobster	ロブスター
+it1924	shellfish	貝
+it1925	oyster	牡蠣
+it1926	oyster sauce	オイスターソース
+it1927	clam	あさり
+it1928	scallop	ほたて
+it1929	mussel	ムール貝
+it1930	squid	いか
+it1931	grilled squid	焼きいか
+it1932	octopus	たこ
+it1933	sea urchin	うに
+it1934	sea cucumber	なまこ
+it1937	seafood bisque	魚介のビスク
+it1946	salt	塩
+it1953	mineral water	ミネラルウォーター
+it1954	sparkling water	炭酸水
+fd0001	brown rice	玄米ご飯
+fd0002	fried rice	チャーハン
+fd0003	egg fried rice	卵チャーハン
+fd0004	sushi rice	酢飯
+fd0005	rice ball	おにぎり
+fd0006	rice bowl with topping	丼物
+fd0007	curry rice	カレーライス
+fd0008	bibimbap	ビビンバ
+fd0009	claypot rice	広東風の土鍋ご飯
+fd0010	Hainanese chicken rice	海南チキンライス
+fd0011	coconut rice (nasi lemak)	ナシレマ
+fd0012	biryani	ビリヤニ
+fd0013	pilaf	ピラフ
+fd0014	paella	パエリア
+fd0015	risotto	リゾット
+fd0016	sticky rice	おこわ
+fd0017	eight-treasure rice	八宝飯
+fd0018	zongzi	ちまき
+fd0019	black rice	黒米ご飯
+fd0020	mixed-grain rice	雑穀ご飯
+fd0021	turmeric rice	ターメリックライス
+fd0022	saffron rice	サフランライス
+fd0023	rice and beans	豆ご飯
+fd0024	tomato rice (jollof)	ジョロフライス
+fd0025	rice with tea (ochazuke)	お茶漬け
+fd0026	day-old rice	前日のご飯
+fd0027	sliced rice cake	薄切りの餅
+fd0028	stuffed vine leaves	ドルマ（ぶどうの葉包み）
+fd0029	rice in a leaf parcel	葉で包んだご飯
+fd0030	wheat noodles	小麦の麺
+fd0031	ramen	ラーメン
+fd0032	hand-pulled beef noodles	蘭州牛肉麺
+fd0033	beef noodle soup	牛肉麺
+fd0034	knife-cut noodles	刀削麺
+fd0035	noodles with soybean paste	ジャージャー麺
+fd0036	dandan noodles	担々麺
+fd0037	hot dry noodles	熱乾麺（武漢のごま和え麺）
+fd0038	Korean cold noodles	韓国冷麺
+fd0039	fried noodles	焼きそば
+fd0040	instant noodles	インスタントラーメン
+fd0041	rice noodles	米の麺
+fd0042	rice vermicelli	ビーフン
+fd0043	flat rice noodles	平打ちの米麺
+fd0044	pho	フォー
+fd0045	pad thai	パッタイ
+fd0046	laksa	ラクサ
+fd0047	glass noodles	春雨
+fd0048	somen noodles	そうめん
+fd0049	cold soba	ざるそば
+fd0050	hot and sour noodles	酸辣粉（辛くて酸っぱい春雨）
+fd0051	river snail noodles	螺螄粉（たにしだしの米麺）
+fd0052	spaghetti	スパゲッティ
+fd0053	macaroni	マカロニ
+fd0054	lasagne	ラザニア
+fd0055	pasta with tomato sauce	トマトソースのパスタ
+fd0056	spaghetti bolognese	ボロネーゼ
+fd0057	carbonara	カルボナーラ
+fd0058	pasta with pesto	ジェノベーゼ
+fd0059	garlic and oil pasta	ペペロンチーノ
+fd0060	macaroni cheese	マカロニチーズ
+fd0061	tortellini	トルテッリーニ
+fd0062	ravioli	ラビオリ
+fd0063	gnocchi	ニョッキ
+fd0064	couscous	クスクス
+fd0065	egg noodles	卵麺
+fd0066	spätzle	シュペッツレ
+fd0067	dumplings	餃子
+fd0069	steamed dumplings	蒸し餃子
+fd0070	wonton	ワンタン
+fd0071	pan-fried pork buns	焼き小籠包
+fd0072	steamed stuffed buns	中華まん
+fd0073	barbecue pork buns	チャーシューまん
+fd0074	red bean buns	あんまん
+fd0075	steamed twisted rolls	花巻（中華風の蒸しパン）
+fd0076	shumai	シュウマイ
+fd0077	prawn dumplings	えび蒸し餃子
+fd0078	rice noodle rolls	腸粉（米粉の蒸しクレープ）
+fd0079	pelmeni	ペリメニ
+fd0080	pierogi	ピエロギ
+fd0081	khinkali	ヒンカリ
+fd0082	manti	マンティ（トルコの小さな餃子）
+fd0083	momo	モモ（ネパールの蒸し餃子）
+fd0084	samosa	サモサ
+fd0085	empanada	エンパナーダ
+fd0086	tamales	タマレス
+fd0087	spring rolls	春巻き
+fd0088	fresh summer rolls	生春巻き
+fd0089	piroshki	ピロシキ
+fd0090	white bread	食パン
+fd0092	sourdough bread	サワードウブレッド
+fd0093	brioche	ブリオッシュ
+fd0094	ciabatta	チャバタ
+fd0095	focaccia	フォカッチャ
+fd0096	pita	ピタパン
+fd0097	naan	ナン
+fd0098	chapati	チャパティ
+fd0099	roti canai	ロティチャナイ
+fd0100	dosa	ドーサ
+fd0101	tacos	タコス
+fd0102	burrito	ブリトー
+fd0103	quesadilla	ケサディーヤ
+fd0104	jianbing	ジェンビン（中国風クレープ）
+fd0105	flaky scallion pancake	葱抓餅（台湾風ねぎパイ）
+fd0106	roujiamo	ロージャーモー（中国風バーガー）
+fd0107	sandwich	サンドイッチ
+fd0108	ham sandwich	ハムサンド
+fd0109	grilled cheese sandwich	ホットチーズサンド
+fd0110	baguette sandwich	バゲットサンド
+fd0111	banh mi	バインミー
+fd0112	club sandwich	クラブハウスサンド
+fd0113	avocado toast	アボカドトースト
+fd0114	garlic bread	ガーリックトースト
+fd0115	cornbread	コーンブレッド
+fd0116	rusks	ラスク
+fd0117	breadcrumbs	パン粉
+fd0118	croutons	クルトン
+fd0119	leavened flatbread	発酵生地の平焼きパン
+fd0120	savoury egg crepe	卵入りの塩味クレープ
+fd0121	crepes	クレープ
+fd0122	French toast	フレンチトースト
+fd0123	tea sandwiches	ティーサンドイッチ
+fd0124	calzone	カルツォーネ
+fd0125	pide	ピデ（トルコ風ピザ）
+fd0126	simit	シミット（トルコのごまパン）
+fd0127	plain rice porridge	白がゆ
+fd0128	century egg and pork congee	ピータンと豚肉のおかゆ
+fd0129	millet porridge	あわがゆ
+fd0130	eight-treasure porridge	八宝がゆ
+fd0131	mung bean porridge	緑豆がゆ
+fd0132	maize porridge	とうもろこしがゆ
+fd0133	polenta	ポレンタ
+fd0134	semolina porridge	セモリナのおかゆ
+fd0135	buckwheat kasha	カーシャ（そばの実のおかゆ）
+fd0136	ground rice gruel	すりつぶした米のおかゆ
+fd0137	oatmeal with milk	牛乳で煮たオートミール
+fd0138	overnight oats	オーバーナイトオーツ
+fd0139	muesli	ミューズリー
+fd0140	granola	グラノーラ
+fd0141	breakfast cereal	朝食シリアル
+fd0142	tsampa	ツァンパ（チベットの麦こがし）
+fd0143	clear broth	澄んだスープ
+fd0144	tomato and egg soup	トマトと卵のスープ
+fd0145	seaweed egg soup	海苔と卵のスープ
+fd0146	hot and sour soup	酸辣湯
+fd0147	miso soup	味噌汁
+fd0148	sweetcorn soup	コーンスープ
+fd0149	pumpkin soup	かぼちゃのスープ
+fd0150	cream of mushroom soup	マッシュルームのクリームスープ
+fd0151	tomato soup	トマトスープ
+fd0152	potato soup	じゃがいものスープ
+fd0153	gazpacho	ガスパチョ
+fd0154	borscht	ボルシチ
+fd0155	clam chowder	クラムチャウダー
+fd0156	bisque	ビスク
+fd0157	bouillabaisse	ブイヤベース
+fd0158	tom yum	トムヤムスープ
+fd0159	coconut chicken soup	トムカーガイ（鶏のココナッツスープ）
+fd0160	minestrone	ミネストローネ
+fd0161	lentil soup	レンズ豆のスープ
+fd0162	bean soup	豆のスープ
+fd0163	pork rib soup	スペアリブのスープ
+fd0164	oxtail soup	テールスープ
+fd0165	ginseng chicken soup	サムゲタン
+fd0166	tripe soup	牛もつのスープ
+fd0167	mutton soup	羊肉のスープ
+fd0168	fish head soup	魚の頭のスープ
+fd0169	harira	ハリラ（モロッコの豆スープ）
+fd0170	yoghurt soup	ヨーグルトスープ
+fd0171	soup with dough pieces	すいとん
+fd0172	French onion soup with cheese	オニオングラタンスープ
+fd0173	beef stew	ビーフシチュー
+fd0174	beef bourguignon	牛肉の赤ワイン煮
+fd0175	goulash	グヤーシュ
+fd0176	braised beef brisket	牛ばら肉の醤油煮込み
+fd0177	beef and potato stew	牛肉とじゃがいもの煮込み
+fd0178	chicken and mushroom stew	鶏ときのこの煮込み
+fd0179	coq au vin	鶏の赤ワイン煮
+fd0180	tagine	タジン
+fd0181	tofu in clay pot	豆腐の土鍋煮
+fd0182	doenjang jjigae	テンジャンチゲ
+fd0183	kimchi stew	キムチチゲ
+fd0184	army stew	プデチゲ
+fd0185	soft tofu stew	スンドゥブチゲ
+fd0186	sukiyaki	すき焼き
+fd0187	oden	おでん
+fd0188	cassoulet	カスレ
+fd0189	feijoada	フェイジョアーダ
+fd0190	chilli con carne	チリコンカン
+fd0191	Irish stew	アイリッシュシチュー
+fd0192	ratatouille	ラタトゥイユ
+fd0193	mixed vegetable stew	野菜のごった煮
+fd0194	pork belly with preserved greens	豚ばら肉と干し漬け菜の蒸し煮
+fd0195	steamed pork with rice flour	豚肉の米粉蒸し
+fd0196	braised pork meatballs	獅子頭（大きな肉団子の煮込み）
+fd0197	stewed beans	煮豆
+fd0198	chickpea stew	ひよこ豆の煮込み
+fd0199	cassava leaf stew	キャッサバの葉の煮込み
+fd0200	groundnut stew	ピーナッツシチュー
+fd0201	casserole	キャセロール
+fd0202	clear-broth hotpot	清湯火鍋
+fd0203	mala hotpot	麻辣火鍋
+fd0204	malatang	麻辣湯
+fd0205	lamb hotpot	羊肉のしゃぶしゃぶ
+fd0206	shabu-shabu	しゃぶしゃぶ
+fd0207	maocai	冒菜（四川の辛い煮込み）
+fd0208	Japanese curry	日本のカレー
+fd0209	butter chicken	バターチキンカレー
+fd0210	chicken tikka masala	チキンティッカマサラ
+fd0211	green curry with chicken	鶏肉のグリーンカレー
+fd0212	red curry with beef	牛肉のレッドカレー
+fd0213	massaman curry	マッサマンカレー
+fd0214	rendang	ルンダン
+fd0215	dal	ダール（豆のカレー）
+fd0216	palak paneer	ほうれん草とパニールのカレー
+fd0217	chana masala	ひよこ豆のカレー
+fd0218	fish curry	フィッシュカレー
+fd0219	aloo gobi	じゃがいもとカリフラワーのカレー
+fd0220	sweet and sour ribs	スペアリブの甘酢あん
+fd0221	sweet and sour pork	酢豚
+fd0222	twice-cooked pork	回鍋肉
+fd0223	shredded pork in garlic sauce	魚香肉絲（豚肉の細切り辛味炒め）
+fd0224	kung pao chicken	宮保鶏丁（鶏肉とナッツの辛味炒め）
+fd0225	chicken with dried chillies	鶏肉の唐辛子炒め
+fd0226	three-cup chicken	三杯鶏（鶏の台湾バジル煮）
+fd0227	poached chicken	ゆで鶏
+fd0228	salt-baked chicken	鶏の塩釜焼き
+fd0229	chicken in chilli oil	よだれ鶏
+fd0230	char siu	チャーシュー
+fd0231	Peking duck	北京ダック
+fd0232	Dongpo pork	トンポーロウ
+fd0233	pork with green peppers	チンジャオロース
+fd0234	cumin lamb	ラム肉のクミン炒め
+fd0235	beef in chilli broth	四川風牛肉の唐辛子煮
+fd0236	sizzling beef	牛肉の鉄板焼き
+fd0237	tonkatsu	とんかつ
+fd0238	schnitzel	シュニッツェル
+fd0239	meatballs	ミートボール
+fd0240	meat loaf	ミートローフ
+fd0241	hamburg steak	ハンバーグ
+fd0242	teriyaki chicken	鶏の照り焼き
+fd0243	fried chicken pieces	揚げ鶏
+fd0244	karaage	鶏のから揚げ
+fd0245	Korean barbecue	韓国焼肉
+fd0246	grilled ribs	スペアリブのグリル
+fd0247	lamb chops	ラムチョップ
+fd0248	pork chop	ポークチョップ
+fd0249	roast leg of lamb	ラムもも肉のロースト
+fd0250	roast suckling pig	子豚の丸焼き
+fd0251	roast pork knuckle	豚すね肉のロースト
+fd0252	doner kebab	ドネルケバブ
+fd0253	shawarma	シャワルマ
+fd0254	chicken skewers	焼き鳥
+fd0255	satay	サテ
+fd0256	tandoori chicken	タンドリーチキン
+fd0257	lemon chicken	レモンチキン
+fd0258	pig's trotters	豚足
+fd0259	chicken feet	鶏の足（もみじ）
+fd0260	beef tongue	牛タン
+fd0261	tripe	センマイ（牛の胃）
+fd0262	pig's ears	豚の耳
+fd0263	chicken breast	鶏むね肉
+fd0264	chicken thigh	鶏もも肉
+fd0265	chicken wings	手羽先
+fd0266	turkey	七面鳥
+fd0267	goose	ガチョウ肉
+fd0268	rabbit	うさぎ肉
+fd0269	veal	仔牛肉
+fd0270	marbled beef	霜降り牛肉
+fd0271	beef shank	牛すね肉
+fd0272	beef tendon	牛すじ
+fd0273	duck breast	鴨むね肉
+fd0274	beef carpaccio	牛肉のカルパッチョ
+fd0275	steak tartare	タルタルステーキ
+fd0276	blood sausage	血のソーセージ
+fd0277	liver pâté	レバーパテ
+fd0278	luncheon meat	ランチョンミート
+fd0279	prosciutto	プロシュート
+fd0280	mortadella	モルタデッラ
+fd0281	chorizo	チョリソー
+fd0282	frankfurter	フランクフルトソーセージ
+fd0283	Sunday roast	サンデーロースト
+fd0284	camel meat	らくだ肉
+fd0285	steamed fish	蒸し魚
+fd0286	braised fish in soy sauce	魚の醤油煮込み
+fd0287	fish with pickled mustard greens	酸菜魚（魚と漬け菜の煮込み）
+fd0288	fish in chilli oil	四川風魚の唐辛子煮
+fd0289	grilled eel	うなぎの蒲焼き
+fd0290	sashimi	刺身
+fd0291	tempura	天ぷら
+fd0292	fish and chips	フィッシュアンドチップス
+fd0293	ceviche	セビチェ
+fd0294	pan-fried salmon	サーモンのソテー
+fd0295	cod	たら
+fd0296	salt cod	塩だら
+fd0297	sea bream	鯛
+fd0298	sea bass	すずき
+fd0299	sole	舌びらめ
+fd0300	carp	鯉
+fd0301	catfish	なまず
+fd0302	trout	ます
+fd0303	herring	にしん
+fd0304	tinned tuna	ツナ缶
+fd0305	fried prawns	えびフライ
+fd0306	garlic prawns	えびのにんにく炒め
+fd0307	crayfish	ザリガニ
+fd0308	shelled prawns	むきえび
+fd0309	crab meat	かにの身
+fd0310	fried squid rings	いかリング
+fd0311	cuttlefish	甲いか
+fd0312	jellyfish	くらげ
+fd0313	abalone	あわび
+fd0314	river snails	たにし
+fd0315	fish cake	かまぼこ
+fd0316	crab sticks	かにかま
+fd0317	fish tofu	魚のすり身豆腐
+fd0318	salmon roe	いくら
+fd0319	mussels in cream	ムール貝のクリーム煮
+fd0320	clams with garlic	あさりのにんにく炒め
+fd0321	fish fillet	魚の切り身
+fd0322	fish fingers	フィッシュスティック
+fd0323	fish maw	魚の浮き袋
+fd0324	prawn crackers	えびせん
+fd0325	fish floss	魚のでんぶ
+fd0326	fish skin	魚の皮
+fd0327	soft-boiled egg	半熟卵
+fd0329	scrambled eggs	炒り卵
+fd0330	omelette	オムレツ
+fd0331	steamed egg custard	茶碗蒸し
+fd0332	poached egg	ポーチドエッグ
+fd0333	tomatoes and scrambled eggs	トマトと卵の炒め物
+fd0334	shakshuka	シャクシュカ
+fd0335	rolled omelette	卵焼き
+fd0336	eggs Benedict	エッグベネディクト
+fd0337	soy-braised egg	煮卵
+fd0338	egg white	卵白
+fd0339	quail eggs	うずらの卵
+fd0340	tortilla española	スペイン風オムレツ
+fd0341	mapo tofu	麻婆豆腐
+fd0342	home-style fried tofu	揚げ豆腐の炒め煮
+fd0343	silken tofu	絹ごし豆腐
+fd0344	firm tofu	木綿豆腐
+fd0345	fried tofu	厚揚げ
+fd0346	frozen tofu	凍り豆腐
+fd0347	pressed tofu	豆腐干（押し豆腐）
+fd0348	dried tofu skin	干し湯葉
+fd0349	tofu pudding	おぼろ豆腐
+fd0350	vegetarian chicken	素鶏（大豆の精進鶏）
+fd0351	braised wheat gluten	麩の煮物
+fd0352	plant-based meat	大豆ミート
+fd0353	greens with garlic	青菜のにんにく炒め
+fd0354	dry-fried green beans	いんげんの四川風炒め
+fd0355	fried potato, aubergine and pepper	じゃがいもとなすとピーマンの炒め物
+fd0356	aubergine in garlic sauce	麻婆なす
+fd0357	shredded potato with vinegar	細切りじゃがいもの酢炒め
+fd0358	hand-torn cabbage	手ちぎりキャベツの炒め物
+fd0359	smashed cucumber salad	たたききゅうり
+fd0360	wood ear salad	きくらげの和え物
+fd0361	seaweed salad	海藻サラダ
+fd0362	Caesar salad	シーザーサラダ
+fd0363	Greek salad	グリークサラダ
+fd0364	potato salad	ポテトサラダ
+fd0365	salade niçoise	ニース風サラダ
+fd0366	tabbouleh	タブーリ（パセリと粗挽き麦のサラダ）
+fd0367	coleslaw	コールスロー
+fd0368	caprese salad	カプレーゼ
+fd0369	green papaya salad	青パパイヤのサラダ
+fd0370	fruit salad	フルーツサラダ
+fd0371	roast potatoes	ローストポテト
+fd0372	hash browns	ハッシュドポテト
+fd0373	croquettes	コロッケ
+fd0374	gratin	グラタン
+fd0375	baba ghanoush	ババガヌーシュ（焼きなすのペースト）
+fd0376	stuffed peppers	ピーマンの肉詰め
+fd0377	vegetable fritters	野菜のかき揚げ
+fd0378	stuffed courgettes	ズッキーニの肉詰め
+fd0379	blanched greens	青菜のおひたし
+fd0380	braised bamboo shoots	たけのこの醤油煮
+fd0381	stir-fried bean sprouts	もやし炒め
+fd0382	boiled broccoli	茹でブロッコリー
+fd0383	grilled asparagus	焼きアスパラガス
+fd0384	blanched choy sum	茹でたサイシン
+fd0385	banchan side dishes	パンチャン（韓国の小皿料理）
+fd0386	spinach with sesame	ほうれん草のごま和え
+fd0387	stewed cabbage	キャベツの煮込み
+fd0388	braised sauerkraut	ザワークラウトの煮込み
+fd0389	takoyaki	たこ焼き
+fd0390	okonomiyaki	お好み焼き
+fd0391	taiyaki	たい焼き
+fd0392	tteokbokki	トッポッキ
+fd0393	gimbap	キンパ
+fd0394	egg waffle	香港風エッグワッフル
+fd0395	fried stinky tofu	揚げ臭豆腐
+fd0396	cold skin noodles	涼皮（中国の冷たい平麺）
+fd0397	mutton soup with bread	ちぎりパン入りの羊スープ
+fd0398	meat skewers	肉の串焼き
+fd0399	corn on the cob	軸付きとうもろこし
+fd0400	sugar painting	中国の飴絵
+fd0401	fried rice cake	揚げ餅
+fd0402	rolling donkey rice cake	あん入りのきなこ餅
+fd0403	falafel	ファラフェル
+fd0404	hummus	フムス
+fd0405	fried cheese	揚げチーズ
+fd0406	churros	チュロス
+fd0407	arancini	アランチーニ
+fd0408	cheese bread (pão de queijo)	ポン・デ・ケイジョ
+fd0409	fried banana	揚げバナナ
+fd0410	cassava chips	キャッサバチップス
+fd0411	pani puri	パニプリ
+fd0412	onion bhaji	オニオンバジ（玉ねぎの揚げ物）
+fd0413	spicy snails	たにしの辛味炒め
+fd0414	nachos	ナチョス
+fd0415	currywurst	カリーヴルスト
+fd0416	Scotch egg	スコッチエッグ
+fd0417	roast chestnuts on the street	屋台の焼き栗
+fd0418	beef burger	ビーフバーガー
+fd0419	cheeseburger	チーズバーガー
+fd0420	hot dog	ホットドッグ
+fd0421	chicken nuggets	チキンナゲット
+fd0422	onion rings	オニオンリング
+fd0423	fries with cheese	チーズがけフライドポテト
+fd0424	pepperoni pizza	ペパロニピザ
+fd0425	margherita pizza	マルゲリータピザ
+fd0426	fried chicken burger	チキンバーガー
+fd0427	corn dog	アメリカンドッグ
+fd0428	frozen pizza	冷凍ピザ
+fd0429	bento lunch box	弁当
+fd0430	airline meal	機内食
+fd0431	canteen food	食堂のご飯
+fd0432	salted crisps	うすしお味のポテトチップス
+fd0433	barbecue crisps	バーベキュー味のポテトチップス
+fd0434	corn chips	コーンチップス
+fd0435	prawn sticks	スティック形のえびスナック
+fd0436	puffed snacks	パフスナック
+fd0437	rice crackers	せんべい
+fd0438	puffed rice squares	おこし
+fd0439	seaweed snack	味付け海苔
+fd0440	spicy gluten strips	辣条（中国の辛い麩菓子）
+fd0441	salted crackers	塩味のクラッカー
+fd0442	cheese crackers	チーズクラッカー
+fd0443	mixed nuts	ミックスナッツ
+fd0444	salted cashews	塩味のカシューナッツ
+fd0445	energy bar	エナジーバー
+fd0446	protein bar	プロテインバー
+fd0447	crispy rice snack	おこげスナック
+fd0448	salted popcorn	塩味のポップコーン
+fd0449	sweet popcorn	甘いポップコーン
+fd0450	pork crackling	豚皮の揚げスナック
+fd0451	shredded dried squid	さきいか
+fd0452	vegetable crisps	野菜チップス
+fd0453	sandwich biscuits	クリームサンドビスケット
+fd0454	chocolate biscuits	チョコレートビスケット
+fd0455	digestive biscuits	ダイジェスティブビスケット
+fd0456	oat biscuits	オートミールクッキー
+fd0457	chocolate wafer bar	チョコウエハース
+fd0458	salted plum sweets	干し梅の飴
+fd0459	chocolate cake	チョコレートケーキ
+fd0460	chiffon cake	シフォンケーキ
+fd0461	pound cake	パウンドケーキ
+fd0462	carrot cake	キャロットケーキ
+fd0463	red velvet cake	レッドベルベットケーキ
+fd0464	tiramisu	ティラミス
+fd0465	Black Forest cake	フォレ・ノワール
+fd0466	strawberry shortcake	いちごのショートケーキ
+fd0467	cupcakes	カップケーキ
+fd0468	mille-feuille	ミルフィーユ
+fd0469	éclairs	エクレア
+fd0470	fruit tart	フルーツタルト
+fd0471	lemon tart	レモンタルト
+fd0472	pain au chocolat	パン・オ・ショコラ
+fd0473	Danish pastry	デニッシュ
+fd0474	apple strudel	アップルシュトルーデル
+fd0475	madeleines	マドレーヌ
+fd0476	financiers	フィナンシェ
+fd0477	waffles with cream	クリーム添えワッフル
+fd0478	soufflé pancakes	スフレパンケーキ
+fd0479	dorayaki	どら焼き
+fd0480	mung bean cake	緑豆の落雁
+fd0481	pineapple cake	パイナップルケーキ
+fd0482	sweetheart cake	老婆餅（冬瓜あんのパイ）
+fd0483	egg yolk pastry	塩漬け卵黄入りのあんパイ
+fd0484	steamed sponge cake	蒸しパン
+fd0485	sweet rice cake	甘い餅菓子
+fd0486	baklava	バクラヴァ
+fd0487	kunafa	クナーファ
+fd0488	halva	ハルヴァ
+fd0489	rum baba	ババ・オ・ラム
+fd0490	panettone	パネトーネ
+fd0491	stollen	シュトーレン
+fd0492	banana cake	バナナケーキ
+fd0493	cheese tart	チーズタルト
+fd0494	cream bun	クリームパン
+fd0495	pineapple bun	香港式パイナップルパン
+fd0496	red bean bread	あんパン
+fd0497	lemon meringue pie	レモンメレンゲパイ
+fd0498	pumpkin pie	パンプキンパイ
+fd0499	pecan pie	ピーカンパイ
+fd0500	rice pudding	ライスプディング
+fd0501	crème caramel	カラメルプリン
+fd0502	panna cotta	パンナコッタ
+fd0503	chocolate mousse	チョコレートムース
+fd0504	chocolate pudding	チョコレートプリン
+fd0505	bread pudding	パンプディング
+fd0506	eggnog	エッグノッグ
+fd0507	sorbet	シャーベット
+fd0508	gelato	ジェラート
+fd0509	chocolate ice cream	チョコレートアイス
+fd0510	strawberry ice cream	いちごアイス
+fd0511	matcha ice cream	抹茶アイス
+fd0512	ice lolly	アイスキャンディー
+fd0513	ice cream bar	アイスバー
+fd0514	slush	フローズンドリンク
+fd0515	shaved ice with red beans	氷あずき
+fd0516	milk shaved ice	ミルクかき氷
+fd0517	sundae	サンデー
+fd0518	frozen yoghurt	フローズンヨーグルト
+fd0519	almond jelly	杏仁豆腐
+fd0520	coconut jelly	ココナッツミルクゼリー
+fd0521	mango pomelo sago	楊枝甘露（マンゴーと文旦のデザート）
+fd0522	mango sticky rice	カオニャオマムアン（マンゴーともち米）
+fd0523	glutinous rice balls in syrup	シロップに浮かべた白玉
+fd0524	taro balls	タロイモ団子
+fd0525	red bean soup	お汁粉
+fd0526	snow fungus soup	白きくらげの甘いスープ
+fd0527	sweet tofu pudding	豆花
+fd0528	starch jelly	でんぷんゼリー
+fd0529	yokan	羊羹
+fd0530	gulab jamun	グラブジャムン
+fd0531	rasgulla	ラスグッラ
+fd0532	fruit in syrup	フルーツのシロップ漬け
+fd0533	white chocolate	ホワイトチョコレート
+fd0534	chocolate truffles	トリュフチョコレート
+fd0535	filled chocolates	ボンボンショコラ
+fd0536	chocolate spread	チョコレートスプレッド
+fd0537	chewing gum	ガム
+fd0538	bubble gum	風船ガム
+fd0539	fruit drops	フルーツドロップ
+fd0540	gummy bears	くまの形のグミ
+fd0542	milk sweets	ミルクのソフトキャンディ
+fd0543	salted caramel	塩キャラメル
+fd0544	sesame brittle	ごま板飴
+fd0545	Turkish delight	ターキッシュデライト
+fd0546	fudge	ファッジ
+fd0547	sugared almonds	ドラジェ
+fd0548	throat lozenges	のど飴
+fd0549	sour gummies	すっぱいグミ
+fd0550	lollipop	棒付きキャンディ
+fd0551	jelly sweets	ゼリー菓子
+fd0552	drinking water	飲み水
+fd0553	tap water	水道水
+fd0554	bottled water	ペットボトルの水
+fd0555	soda water	ソーダ水
+fd0556	fizzy drink	炭酸ジュース
+fd0557	cola	コーラ
+fd0558	diet cola	ダイエットコーラ
+fd0559	ginger ale	ジンジャーエール
+fd0560	energy drink	エナジードリンク
+fd0561	sports drink	スポーツドリンク
+fd0562	lemonade	レモネード
+fd0563	fruit juice	果汁ジュース
+fd0564	tomato juice	トマトジュース
+fd0565	carrot juice	にんじんジュース
+fd0566	green juice	グリーンジュース
+fd0567	smoothie	スムージー
+fd0568	almond drink	杏仁ドリンク
+fd0569	sweetcorn drink	コーンドリンク
+fd0570	coconut milk drink	ココナッツミルクドリンク
+fd0571	yoghurt drink	飲むヨーグルト
+fd0572	fermented milk drink	乳酸菌飲料
+fd0573	lassi	ラッシー
+fd0574	ayran	アイラン（塩味のヨーグルト飲料）
+fd0575	malted milk drink	麦芽飲料
+fd0576	chocolate milk	チョコレートミルク
+fd0577	strawberry milk	いちごミルク
+fd0578	protein shake	プロテインドリンク
+fd0579	iced herbal drink	冷たいハーブティー
+fd0580	tamarind drink	タマリンドジュース
+fd0581	hibiscus tea	ハイビスカスティー
+fd0583	sweet fermented rice soup	酒醸の甘いスープ
+fd0584	strong tea	濃いお茶
+fd0585	weak tea	薄いお茶
+fd0586	iced tea	アイスティー
+fd0587	sencha	煎茶
+fd0588	gyokuro	玉露
+fd0589	Longjing tea	龍井茶
+fd0590	Biluochun tea	碧螺春
+fd0592	Darjeeling tea	ダージリンティー
+fd0593	Assam tea	アッサムティー
+fd0594	Ceylon tea	セイロンティー
+fd0595	green tea with milk	緑茶のミルクティー
+fd0596	bubble tea	タピオカミルクティー
+fd0597	Thai iced tea	タイ風ミルクティー
+fd0598	masala chai	マサラチャイ
+fd0599	English tea with milk	イギリス風ミルクティー
+fd0600	iced lemon tea	アイスレモンティー
+fd0601	fruit tea	フルーツティー
+fd0602	matcha latte	抹茶ラテ
+fd0603	Moroccan mint tea	モロッコ風ミントティー
+fd0604	honey citron tea	はちみつゆず茶
+fd0605	rooibos	ルイボスティー
+fd0607	black coffee	ブラックコーヒー
+fd0608	filter coffee	ドリップコーヒー
+fd0609	americano	アメリカーノ
+fd0610	cappuccino	カプチーノ
+fd0611	mocha	カフェモカ
+fd0612	flat white	フラットホワイト
+fd0613	iced coffee	アイスコーヒー
+fd0614	Turkish coffee	トルココーヒー
+fd0615	Vietnamese iced coffee	ベトナムアイスコーヒー
+fd0616	affogato	アフォガート
+fd0617	three-in-one coffee	ミルクと砂糖入りのスティックコーヒー
+fd0618	decaf coffee	カフェインレスコーヒー
+fd0619	rosé wine	ロゼワイン
+fd0620	dry white wine	辛口の白ワイン
+fd0621	sweet wine	甘口ワイン
+fd0622	prosecco	プロセッコ
+fd0623	fortified wine	酒精強化ワイン
+fd0624	mulled wine	ホットワイン
+fd0625	sangria	サングリア
+fd0626	cocktail	カクテル
+fd0627	gin and tonic	ジントニック
+fd0628	margarita	マルガリータ（カクテル）
+fd0629	Bloody Mary	ブラッディ・メアリー
+fd0630	bitter aperitif	苦い食前酒
+fd0631	pilsner	ピルスナー
+fd0632	dark beer	黒ビール
+fd0633	draught beer	生ビール
+fd0634	alcohol-free beer	ノンアルコールビール
+fd0635	fruit beer	フルーツビール
+fd0636	hard seltzer	ハードセルツァー
+fd0637	highland barley spirit	青稞酒（チベットの大麦の酒）
+fd0638	raki and ouzo	ラクとウーゾ
+fd0639	cachaça	カシャッサ
+fd0640	pisco	ピスコ
+fd0641	grappa	グラッパ
+fd0642	absinthe	アブサン
+fd0643	Irish cream liqueur	アイリッシュクリームリキュール
+fd0644	sparkling cider	発泡シードル
+fd0645	ketchup	ケチャップ
+fd0646	tomato and basil sauce	トマトバジルソース
+fd0647	meat sauce	ミートソース
+fd0649	hollandaise	オランデーズソース
+fd0650	aioli	アイオリソース
+fd0651	tartare sauce	タルタルソース
+fd0652	Thousand Island dressing	サウザンアイランドドレッシング
+fd0653	Caesar dressing	シーザードレッシング
+fd0654	vinaigrette	フレンチドレッシング
+fd0655	barbecue sauce	バーベキューソース
+fd0656	teriyaki sauce	照り焼きのたれ
+fd0657	Worcestershire sauce	ウスターソース
+fd0658	hot pepper vinegar sauce	唐辛子ビネガーソース
+fd0659	sriracha	シラチャーソース
+fd0660	sweet chilli sauce	スイートチリソース
+fd0661	gochujang	コチュジャン
+fd0662	doenjang	テンジャン（韓国味噌）
+fd0663	chilli crisp	食べるラー油
+fd0664	sambal	サンバル
+fd0665	guacamole	ワカモレ
+fd0666	salsa	サルサソース
+fd0667	chutney	チャツネ
+fd0668	mint sauce	ミントソース
+fd0669	tzatziki	ザジキ
+fd0670	sesame dressing	ごまドレッシング
+fd0671	peanut sauce	ピーナッツソース
+fd0672	hoisin sauce	海鮮醤
+fd0673	shacha sauce	沙茶醤
+fd0674	XO sauce	XO醤
+fd0675	ponzu	ポン酢
+fd0676	mentaiko mayonnaise	明太マヨネーズ
+fd0677	cheese sauce	チーズソース
+fd0678	cranberry sauce	クランベリーソース
+fd0679	dulce de leche	ドゥルセ・デ・レチェ
+fd0680	bread and jam	ジャムを塗ったパン
+fd0681	hazelnut chocolate spread	ヘーゼルナッツチョコスプレッド
+fd0682	yeast extract spread	酵母エキスのスプレッド
+fd0683	tapenade	タプナード
+fd0684	cream cheese dip	クリームチーズディップ
+fd0685	granulated sugar	グラニュー糖
+fd0686	icing sugar	粉砂糖
+fd0687	table salt	食塩
+fd0688	coarse sea salt	粗塩
+fd0689	monosodium glutamate	うま味調味料
+fd0690	stock cube	固形スープの素
+fd0691	curry roux block	カレールウ
+fd0692	scallion oil	ねぎ油
+fd0693	ginger juice	生姜の搾り汁
+fd0694	cooking wine	料理酒
+fd0695	mirin	みりん
+fd0696	lemon zest	すりおろしたレモンの皮
+fd0697	vanilla extract	バニラエッセンス
+fd0698	baking powder	ベーキングパウダー
+fd0699	starch	でんぷん
+fd0700	dried yeast	ドライイースト
+fd0701	gelatine	ゼラチン
+fd0702	artificial sweetener	人工甘味料
+fd0703	shichimi	七味唐辛子
+fd0704	spiced salt	五香粉入りの塩
+fd0705	za'atar	ザアタル
+fd0706	sumac	スマック
+fd0707	cooking oil	サラダ油
+fd0708	palm oil	パーム油
+fd0709	margarine	マーガリン
+fd0710	vegetable shortening	ショートニング
+fd0711	chicken fat	鶏油
+fd0712	duck fat	鴨の脂
+fd0713	pickled ginger	ガリ
+fd0714	pickled onions	玉ねぎのピクルス
+fd0715	salted pickled vegetables	野菜の塩漬け
+fd0716	pickled daikon (takuan)	たくあん
+fd0717	taramasalata	タラマサラタ（魚卵のディップ）
+fd0718	nutritional yeast	ニュートリショナルイースト
+fd0719	cassava flour	キャッサバ粉
+fd0720	tapioca pearls	タピオカ
+fd0721	dried strawberries	ドライいちご
+fd0722	roxburgh rose fruit	イザヨイバラの実
+fd0723	physalis	食用ほおずき
+fd0724	jabuticaba	ジャボチカバ
+fd0725	açaí	アサイー
+fd0726	maqui berry	マキベリー
+fd0727	custard apple	カスタードアップル
+fd0728	atemoya	アテモヤ
+fd0729	camu camu	カムカム
+fd0730	cashew apple	カシューアップル
+fd0731	açaí berries	アサイーの実
+fd0732	langsat	ランサット
+fd0733	rambai fruit	ランバイ
+fd0734	rose apple	ローズアップル
+fd0735	chilled melon	冷やしたメロン
+fd0736	seedless watermelon	種なしすいか
+fd0737	dekopon	デコポン
+fd0738	blood orange juice	ブラッドオレンジジュース
+fd0739	orah mandarin	オラマンダリン
+fd0740	yuzu kosho	柚子胡椒
+fd0741	sudachi	すだち
+fd0742	bitter pomelo	苦い文旦
+fd0743	flat peach	蟠桃
+fd0744	apricot fruit leather	シート状の干しあんず
+fd0745	Gala apple	ガラりんご
+fd0746	Fuji apple	ふじりんご
+fd0747	crisp persimmon	かたい柿
+fd0748	soft persimmon	やわらかい柿
+fd0749	Korla pear	香梨（中国の小ぶりの梨）
+fd0750	medlar	西洋かりん
+fd0751	rose petal pastry	バラあんのパイ
+fd0752	bee pollen	ビーポーレン
+fd0753	mangetout	さやえんどう
+fd0754	snow peas	絹さや
+fd0755	fresh basil leaves	生のバジルの葉
+fd0756	wild garlic	ラムソン（野生のにんにく）
+fd0757	raw red onion	生の赤玉ねぎ
+fd0758	pearl onions	ペコロス
+fd0759	chopped spring onion	刻みねぎ
+fd0760	red cabbage	紫キャベツ
+fd0761	baby napa cabbage	ミニ白菜
+fd0763	kohlrabi	コールラビ
+fd0764	potherb mustard	雪菜
+fd0765	broccolini	スティックブロッコリー
+fd0766	romanesco	ロマネスコ
+fd0767	broccoli stem	ブロッコリーの茎
+fd0768	purple sweet potato	紫いも
+fd0769	new potatoes	新じゃが
+fd0770	cassava	キャッサバ
+fd0771	water chestnut	黒くわい
+fd0772	arrowhead tuber	くわい
+fd0773	Jerusalem artichoke	菊芋
+fd0774	jicama	ヒカマ
+fd0775	lily bulb	ゆり根
+fd0776	konjac noodles	しらたき
+fd0777	cherry tomatoes	ミニトマト
+fd0778	mung bean sprouts	緑豆もやし
+fd0779	soybean sprouts	大豆もやし
+fd0780	yard-long beans	十六ささげ
+fd0781	fuzzy melon	節瓜（小型の冬瓜）
+fd0782	chayote	はやとうり
+fd0783	kabocha squash	栗かぼちゃ
+fd0784	butternut squash	バターナッツかぼちゃ
+fd0785	baby cucumbers	ミニきゅうり
+fd0786	baby corn	ヤングコーン
+fd0787	courgette flowers	ズッキーニの花
+fd0788	kidney beans	赤いんげん豆
+fd0789	black beans	黒豆
+fd0790	white beans	白いんげん豆
+fd0791	roasted broad beans	炒りそら豆
+fd0792	romaine-type lettuce	ロメインレタス
+fd0793	sweet potato leaves	さつまいもの葉
+fd0794	Malabar spinach	つるむらさき
+fd0795	sesame leaves (perilla)	えごまの葉
+fd0796	kale crisps	ケールチップス
+fd0797	Swiss chard	スイスチャード
+fd0798	celery leaves	セロリの葉
+fd0799	stir-fried greens with chilli	青菜の唐辛子炒め
+fd0800	iceberg lettuce	玉レタス
+fd0801	mixed salad leaves	ミックスリーフ
+fd0802	wild greens	山菜
+fd0803	tofu skin	湯葉
+fd0804	taro stems	ずいき
+fd0805	water bamboo	まこもたけ
+fd0806	tinned asparagus	アスパラガスの缶詰
+fd0807	frozen vegetables	冷凍野菜
+fd0808	pickled beans with pork	ささげの漬物と豚肉の炒め物
+fd0809	marinated olives	オリーブのマリネ
+fd0810	palm hearts	パルミット（ヤシの芽）
+fd0811	nopales	食用サボテン
+fd0812	daylily buds	金針菜
+fd0813	king oyster mushroom	エリンギ
+fd0814	shimeji mushrooms	しめじ
+fd0815	button mushrooms	マッシュルーム
+fd0816	maitake	まいたけ
+fd0817	lion's mane mushroom	やまぶしたけ
+fd0818	tea tree mushroom	やなぎまつたけ
+fd0819	termite mushroom	シロアリタケ
+fd0820	nameko	なめこ
+fd0821	straw mushroom	ふくろたけ
+fd0822	pickled mushrooms	きのこのピクルス
+fd0823	walnut halves	むきくるみ
+fd0824	roasted cashews	ローストカシューナッツ
+fd0825	candied pecans	ピーカンナッツの砂糖がけ
+fd0826	flaked almonds	スライスアーモンド
+fd0827	toasted coconut flakes	ローストココナッツチップス
+fd0828	torreya nuts	かやの実
+fd0829	lotus seeds	蓮の実
+fd0830	pistachio paste	ピスタチオペースト
+fd0831	boiled peanuts	茹で落花生
+fd0832	roasted chickpeas	ローストひよこ豆
+fd0833	red lentils	赤レンズ豆
+fd0834	split pea cake	えんどう豆の羊羹
+fd0835	chia seeds	チアシード
+fd0836	quinoa	キヌア
+fd0837	sesame salt	ごま塩
+fd0838	grapeseed oil	グレープシードオイル
+fd0839	black sesame filling	黒ごまあん
+fd0840	semolina	セモリナ粉
+fd0841	millet	あわ
+fd0842	pearl barley	丸麦
+fd0843	bulgur	ブルグル
+fd0844	black rice grains	黒米
+fd0845	Job's tears	はと麦
+fd0846	puffed rice	ポン菓子
+fd0848	cornmeal	コーンミール
+fd0849	basmati rice	バスマティライス
+fd0850	new-crop rice	新米
+fd0851	date molasses	デーツの糖蜜
+fd0852	pomegranate molasses	ざくろの糖蜜
+fd0853	agave syrup	アガベシロップ
+fd0854	brown sugar syrup	黒蜜
+fd0855	wildflower honey	百花蜜
+fd0856	crystallised honey	結晶したはちみつ
+fd0857	eucalyptus honey	ユーカリのはちみつ
+fd0858	honey water	はちみつ水
+fd0859	skimmed milk	無脂肪牛乳
+fd0860	UHT milk	ロングライフ牛乳
+fd0861	camel milk	らくだのミルク
+fd0862	milk foam	フォームミルク
+fd0863	clotted cream	クロテッドクリーム
+fd0864	cheese foam topping	チーズフォーム
+fd0865	feta	フェタチーズ
+fd0866	gouda	ゴーダチーズ
+fd0867	emmental	エメンタールチーズ
+fd0868	gruyère	グリュイエールチーズ
+fd0869	ricotta	リコッタチーズ
+fd0870	burrata	ブッラータ
+fd0871	mascarpone	マスカルポーネ
+fd0872	halloumi	ハルーミチーズ
+fd0873	cottage cheese	カッテージチーズ
+fd0874	processed cheese slices	スライスチーズ
+fd0875	paneer	パニール（インドのチーズ）
+fd0876	Roquefort	ロックフォール
+fd0877	Gorgonzola	ゴルゴンゾーラ
+fd0878	manchego	マンチェゴ
+fd0879	pecorino	ペコリーノ
+fd0880	string cheese	さけるチーズ
+fd0881	grated cheese powder	粉チーズ
+fd0882	cheese sticks	スティックチーズ
+fd0883	milk skin snack	モンゴルの乳皮
+fd0884	Greek yoghurt	ギリシャヨーグルト
+fd0885	plain yoghurt	プレーンヨーグルト
+fd0886	strawberry yoghurt	いちごヨーグルト
+fd0887	skyr	スキル（アイスランドのヨーグルト）
+fd0888	labneh	ラブネ（水切りヨーグルト）
+fd0889	dried curd (kurt)	クルト（乾燥ヨーグルト）
+fd0890	pickled snow vegetable	雪菜の漬物
+fd0891	gherkins	コルニッション
+fd0892	pickled radish	大根の漬物
+fd0893	radish kimchi	カクテキ
+fd0894	preserved lemon	塩レモン
+fd0895	pickled herring	にしんの酢漬け
+fd0896	umeboshi	梅干し
+fd0897	sweet pickled garlic	にんにくの甘酢漬け
+fd0898	cabbage kimchi	白菜キムチ
+fd0899	sliced fatty beef	薄切りの牛ばら肉
+fd0900	rack of lamb	ラムラック
+fd0901	pork loin	豚ロース
+fd0902	smoked sausage	スモークソーセージ
+fd0903	biltong	ビルトン（南アフリカの干し肉）
+fd0904	pork blood curd	豚の血の豆腐
+fd0905	bone marrow	骨髄
+fd0906	lamb offal	羊のもつ
+fd0907	pig's liver	豚レバー
+fd0908	chicken liver	鶏レバー
+fd0909	kidneys	マメ（腎臓）
+fd0910	chicken hearts	鶏ハツ
+fd0911	chicken gizzards	砂肝
+fd0912	sea grapes	海ぶどう
+fd0913	sea lettuce	あおさ
+fd0914	hijiki	ひじき
+fd0915	roasted seaweed sheets	焼き海苔
+fd0916	Pacific saury	さんま
+fd0917	flounder	ひらめ
+fd0918	ribbonfish	たちうお
+fd0919	yellow croaker	きぐち（いしもちの仲間）
+fd0920	tinned anchovies	アンチョビの缶詰
+fd0921	tinned sardines	オイルサーディン
+fd0922	dried fish slices	薄切りの干し魚
+fd0923	kippers	にしんの燻製
+fd0924	tilapia	ティラピア
+fd0925	shrimp in the shell	殻付きえび
+fd0926	mantis shrimp	しゃこ
+fd0927	carpet shell clams	殻付きあさり
+fd0928	razor clams	まて貝
+fd0929	dried squid	するめ
+fd0930	dried scallops	干し貝柱
+fd0931	king crab	たらばがに
+fd0932	hairy crab	上海がに
+fd0933	escargots	エスカルゴ
+fd0934	Sauvignon Blanc	ソーヴィニヨン・ブラン
+fd0935	Chardonnay	シャルドネ
+fd0936	Riesling	リースリング
+fd0937	Cabernet Sauvignon	カベルネ・ソーヴィニヨン
+fd0938	Merlot	メルロー
+fd0939	Pinot Noir	ピノ・ノワール
+fd0940	Syrah	シラー
+fd0941	Gewürztraminer	ゲヴュルツトラミネール
+fd0942	Chablis	シャブリ
+fd0943	Rioja	リオハ
+fd0944	Barolo	バローロ
+fd0945	Sauternes	ソーテルヌ
+fd0946	cava	カヴァ
+fd0947	crémant	クレマン
+fd0948	Beaujolais	ボジョレー
+fd0949	fruit liqueur	フルーツリキュール
+fd0950	craft beer	クラフトビール
+fd0951	light lager	ライトラガー
+fd0952	pale ale	ペールエール
+fd0953	rice spirit	米焼酎
+fd0954	home-made spirit	自家製の蒸留酒
+fd0955	advocaat	アドヴォカート（卵のリキュール）
+fd0956	single malt whisky	シングルモルトウイスキー
+fd0957	daiquiri	ダイキリ
+fd0958	shandy	パナシェ（ビールのレモネード割り）
+fd0959	spring water	湧き水
+fd0960	well water	井戸水
+fd0961	boiled water	白湯
+fd0962	sparkling mineral water	発泡ミネラルウォーター
+fd0963	fruit soda	フルーツソーダ
+fd0964	pomegranate juice	ざくろジュース
+fd0965	peach juice	桃ジュース
+fd0966	watermelon juice	すいかジュース
+fd0967	aloe drink	アロエドリンク
+fd0968	grass jelly drink	仙草ゼリードリンク
+fd0969	banana milk	バナナミルク
+fd0970	palm toddy	ヤシ酒
+fd0971	speciality coffee	スペシャルティコーヒー
+fd0972	natural-process coffee	ナチュラル製法のコーヒー
+fd0973	washed coffee	水洗式のコーヒー
+fd0974	over-extracted coffee	抽出しすぎたコーヒー
+fd0975	latte macchiato	ラテマキアート
+fd0976	French press coffee	フレンチプレスのコーヒー
+fd0977	capsule coffee	カプセルコーヒー
+fd0978	robusta coffee	ロブスタコーヒー
+fd0979	arabica coffee	アラビカコーヒー
+fd0980	leftover rice	残りご飯
+fd0981	rice cooked with mixed ingredients	炊き込みご飯
+fd0982	bamboo rice	竹筒ご飯
+fd0983	lamb with rice	羊肉のせご飯
+fd0984	couscous salad	クスクスのサラダ
+fd0985	rice salad	ライスサラダ
+fd0986	wide starch noodles	幅広の春雨
+fd0987	noodle soup	汁麺
+fd0988	plain noodles in broth	具のない汁麺
+fd0989	chicken noodle soup	チキンヌードルスープ
+fd0990	fusilli	フジッリ
+fd0991	penne	ペンネ
+fd0992	pasta salad	パスタサラダ
+fd0993	udon-style thick noodles	うどん
+fd0995	fried wontons	揚げワンタン
+fd0996	rice flour dumplings	白玉団子
+fd0997	bread dumplings	パンのクネーデル
+fd0998	deep-fried dumplings	揚げ餃子
+fd0999	varenyky	ヴァレーニキ
+fd1000	bread rolls	ロールパン
+fd1001	breadsticks	グリッシーニ
+fd1002	country bread	パン・ド・カンパーニュ
+fd1003	milk bread	ミルクパン
+fd1004	puri	プーリー（インドの揚げパン）
+fd1005	roti	ロティ
+fd1006	lavash	ラヴァシュ
+fd1007	khachapuri	ハチャプリ（ジョージアのチーズパン）
+fd1008	meat pie	ミートパイ
+fd1009	börek	ボレク（トルコのパイ）
+fd1010	quiche	キッシュ
+fd1011	savoury pancake	塩味のパンケーキ
+fd1012	potato pancakes	じゃがいものパンケーキ
+fd1013	vegetable soup	野菜スープ
+fd1014	cabbage soup	キャベツのスープ
+fd1015	beef consommé	ビーフコンソメ
+fd1016	tinned soup	缶詰のスープ
+fd1017	winter melon soup	冬瓜のスープ
+fd1019	cream of chicken soup	チキンクリームスープ
+fd1020	bean sprout soup	もやしのスープ
+fd1021	okra stew	オクラの煮込み
+fd1022	lentil stew	レンズ豆の煮込み
+fd1023	cream stew	クリームシチュー
+fd1024	braised ox cheek	牛ほほ肉の煮込み
+fd1025	braised lamb shank	ラムすね肉の煮込み
+fd1026	chicken in mole	鶏のモレソース煮
+fd1027	braised chicken with potatoes	鶏肉とじゃがいもの煮込み
+fd1028	coconut curry	ココナッツカレー
+fd1029	goat curry	ヤギ肉のカレー
+fd1030	korma	コルマカレー
+fd1031	fillet steak	ヒレステーキ
+fd1032	ribeye steak	リブロースステーキ
+fd1033	pepper steak	ペッパーステーキ
+fd1034	pulled pork	プルドポーク
+fd1035	duck confit	鴨のコンフィ
+fd1036	roast goose	ガチョウのロースト
+fd1037	turkey breast	七面鳥のむね肉
+fd1038	pork intestines	豚の大腸
+fd1039	chicken cartilage	鶏なんこつ
+fd1040	wild boar	いのしし肉
+fd1041	pheasant	きじ肉
+fd1042	hare	野うさぎの肉
+fd1043	wild duck	野生の鴨肉
+fd1044	aspic	肉の煮こごり
+fd1045	chicken Kiev	キーウ風チキンカツレツ
+fd1046	grilled sausage	焼きソーセージ
+fd1047	'nduja	ンドゥイヤ（辛いサラミペースト）
+fd1048	marinated meat	たれに漬けた肉
+fd1049	lean pork	豚の赤身肉
+fd1050	beef tenderloin	牛ヒレ肉
+fd1051	pork neck	豚肩ロース
+fd1052	chicken tenders	チキンテンダー
+fd1053	pork balls	台湾風の豚肉団子
+fd1054	fatty tuna	まぐろのトロ
+fd1055	flying fish roe	とびこ
+fd1056	poached cod	茹でたたら
+fd1057	skate	えい
+fd1058	loach	どじょう
+fd1059	river fish	川魚
+fd1060	salted anchovies	かたくちいわしの塩漬け
+fd1061	tuna in oil	ツナのオイル漬け
+fd1062	salt cod fritters	干しだらのコロッケ
+fd1063	seafood platter	海鮮の盛り合わせ
+fd1064	drunken shrimp	えびの紹興酒漬け
+fd1065	pan-fried fish	魚のソテー
+fd1066	salted egg yolk	塩漬け卵の黄身
+fd1067	raw egg	生卵
+fd1068	soft scrambled eggs	とろとろのスクランブルエッグ
+fd1069	runny egg yolk	とろりとした半熟の黄身
+fd1070	soya pulp	おから
+fd1071	cheese omelette	チーズオムレツ
+fd1072	tomato salad	トマトサラダ
+fd1073	Olivier salad	オリヴィエサラダ
+fd1074	aligot	アリゴ（チーズ入りマッシュポテト）
+fd1075	fried aubergine	揚げなす
+fd1076	fried cassava	揚げキャッサバ
+fd1077	cauliflower cheese	カリフラワーのチーズ焼き
+fd1078	steamed sweet potato	ふかし芋
+fd1079	steamed pumpkin	蒸しかぼちゃ
+fd1080	steamed potato	蒸しじゃがいも
+fd1081	pickled vegetable plate	漬物の盛り合わせ
+fd1082	potato wedges	皮付きのくし切りポテト
+fd1083	Padrón peppers	パドロン（スペインの青唐辛子）
+fd1084	raita	ライタ（インドのヨーグルトサラダ）
+fd1085	grilled skewered seafood	海鮮の串焼き
+fd1086	fried starch sausage	揚げでんぷんソーセージ
+fd1087	spicy fried chicken	辛口フライドチキン
+fd1088	bhel puri	ベルプリ（インドのポン菓子和え）
+fd1089	cheese puffs	チーズ味のコーンパフ
+fd1090	salted biscuits	塩味のビスケット
+fd1091	betel nut	びんろう
+fd1092	roasted sunflower seeds	炒ったひまわりの種
+fd1093	sugar-free gum	シュガーレスガム
+fd1094	chocolate with puffed cereal	シリアルパフ入りチョコレート
+fd1095	Portuguese custard tart	ポルトガル風エッグタルト
+fd1096	canelés	カヌレ
+fd1098	molten chocolate cake	フォンダンショコラ
+fd1099	tres leches cake	トレス・レチェ・ケーキ
+fd1100	Japanese cheesecake	スフレチーズケーキ
+fd1101	yoghurt cake	ヨーグルトケーキ
+fd1102	shortbread	ショートブレッド
+fd1103	soft cookies	ソフトクッキー
+fd1104	pandan layer cake	パンダンのレイヤーケーキ
+fd1105	cassava cake	キャッサバケーキ
+fd1106	petits fours	プティフール
+fd1107	speculaas	スペキュロス
+fd1108	buttercream	バタークリーム
+fd1109	fondant icing	シュガーペースト
+fd1110	chocolate ganache	ガナッシュ
+fd1111	filo pastry	フィロ生地
+fd1112	shortcrust pastry	タルト生地
+fd1113	milk biscuits	ミルクビスケット
+fd1114	chilled rice cake	冷たい餅菓子
+fd1115	fruit jelly	フルーツゼリー
+fd1116	fruit compote	フルーツコンポート
+fd1117	granita	グラニータ
+fd1118	chia pudding	チアシードプリン
+fd1119	banana split	バナナスプリット
+fd1120	coconut ice cream	ココナッツアイス
+fd1121	tapioca pudding	タピオカプリン
+fd1122	quince jelly	マルメロのゼリー
+fd1123	agar jelly	寒天
+fd1124	liqueur chocolates	ウイスキーボンボン
+fd1125	rum balls	ラムボール
+fd1126	cinder toffee	カルメ焼き
+fd1127	tamarind sweets	タマリンドの飴
+fd1128	strawberry sweets	いちご味の飴
+fd1129	filled boiled sweets	中身入りの飴
+fd1130	compound chocolate	準チョコレート
+fd1131	sherbet powder	ラムネ味の粉菓子
+fd1132	chocolate-coated almonds	アーモンドチョコレート
+fd1133	chilli sauce	チリソース
+fd1134	salad dressing	ドレッシング
+fd1135	sweet and sour sauce	甘酢あん
+fd1136	cream sauce	クリームソース
+fd1137	butter sauce	バターソース
+fd1138	ajvar	アイバル（赤パプリカのペースト）
+fd1139	chocolate sauce	チョコレートソース
+fd1140	raspberry coulis	ラズベリーソース
+fd1141	marinade	漬けだれ
+fd1142	almond butter	アーモンドバター
+fd1143	curry ketchup	カレーケチャップ
+fd1144	habanero sauce	ハバネロソース
+fd1145	dipping sauce	つけだれ
+fd1146	mole sauce	モレソース
+fd1147	squid ink sauce	いか墨ソース
+fd1148	garlic powder	ガーリックパウダー
+fd1149	onion powder	オニオンパウダー
+fd1150	pickle brine	ピクルスの漬け汁
+fd1151	fried shallots	揚げエシャロット
+fd1152	fried garlic	フライドガーリック
+fd1153	avocado oil	アボカドオイル
+fd1154	hazelnut oil	ヘーゼルナッツオイル
+fd1155	lamb tail fat	羊の尾の脂
+fd1156	verjuice	ヴェルジュ（未熟ぶどうの果汁）
+fd1157	pickled chilli brine	唐辛子の漬け汁
+fd1158	Himalayan salt	ヒマラヤ岩塩
+fd1159	fine salt	細かい塩
+fd1161	leeks	リーキ
+fd1162	garden cress	ガーデンクレス
+fd1163	bracken shoots	わらび
+fd1164	sorrel	ソレル
+fd1165	baby artichokes	ベビーアーティチョーク
+fd1166	stink beans	ペタイ豆（臭豆）
+fd1167	acorn jelly	トトリムク（どんぐりの寄せ物）
+fd1168	astringent persimmon	渋柿
+fd1169	tart fruit	酸っぱい果物
+fd1170	linden tea	リンデンティー
+fd1171	chamomile tea	カモミールティー
+fd1172	cough syrup	咳止めシロップ
+fd1173	hard cheese	ハードチーズ
+fd1174	soft cheese	ソフトチーズ
+fd1175	alpine cheese	アルプスの山のチーズ
+fd1176	taleggio	タレッジョ
+fd1177	Grana Padano	グラナ・パダーノ
+fd1178	Havarti	ハバティチーズ
+fd1179	quark	クワルク
+fd1180	Munster	マンステール
+fd1181	kaymak	カイマク（トルコの濃厚クリーム）
+fd1187	uncooked rice	生米
+fd1182	spelt	スペルト小麦
+fd1183	amaranth grain	アマランサス
+fd1184	oat bran	オーツ麦のふすま
+fd1185	royal jelly	ローヤルゼリー
+fd1186	seafood salad	シーフードサラダ
+fd1188	Sichuan pickles	四川泡菜
+fd1189	Yangzhou fried rice	揚州チャーハン
+fd1190	rice with cured meats	腸詰めと干し肉の炊き込みご飯
+fd1191	Taiwanese braised pork rice	ルーローハン
+fd1192	pork knuckle rice	豚足ご飯
+fd1193	roast duck rice	広東風ローストダックご飯
+fd1194	char siu rice	チャーシューご飯
+fd1195	Shanghai sticky rice roll	上海風もち米おにぎり
+fd1196	sticky rice with chicken in lotus leaf	鶏肉ともち米の蓮の葉包み
+fd1197	Hong Kong baked pork chop rice	香港風焼きポークチョップライス
+fd1198	gyudon	牛丼
+fd1199	oyakodon	親子丼
+fd1200	katsudon	カツ丼
+fd1201	unagi rice	うな重
+fd1202	kaisendon	海鮮丼
+fd1203	omurice	オムライス
+fd1204	katsu curry	カツカレー
+fd1205	tamago kake gohan	卵かけご飯
+fd1206	inari sushi	いなり寿司
+fd1207	nigiri sushi	握り寿司
+fd1208	temaki	手巻き寿司
+fd1209	dolsot bibimbap	石焼ビビンバ
+fd1210	kimchi fried rice	キムチチャーハン
+fd1211	gukbap	クッパ
+fd1212	com tam	コムタム（ベトナムの砕き米ご飯）
+fd1213	khao pad	カオパット（タイ風チャーハン）
+fd1214	pineapple fried rice	パイナップルチャーハン
+fd1215	nasi goreng	ナシゴレン
+fd1216	economy rice	エコノミーライス（おかずのせご飯）
+fd1217	sinangag	シナンガグ（フィリピンのガーリックライス）
+fd1218	scallion oil noodles	葱油拌麺（ねぎ油の和え麺）
+fd1219	Chongqing spicy noodles	重慶小麺
+fd1220	biangbiang noodles	ビャンビャン麺
+fd1221	Shaanxi saozi noodles	陝西の肉あん麺
+fd1222	Henan stewed noodles	河南の煮込み麺
+fd1223	noodles with thick gravy	打滷麺（あんかけ麺）
+fd1224	tomato and egg noodles	トマトと卵の麺
+fd1225	noodles with snow vegetable and pork	雪菜と豚肉の麺
+fd1226	wonton noodles	ワンタン麺
+fd1227	beef brisket noodles	牛ばら肉の麺
+fd1228	beef chow fun	牛肉入り平打ち米麺炒め
+fd1229	Singapore-style fried vermicelli	シンガポール風焼きビーフン
+fd1230	crossing-the-bridge noodles	過橋米線
+fd1231	Guilin rice noodles	桂林米粉
+fd1232	Hunan rice noodle soup	湖南米粉
+fd1233	oyster vermicelli	牡蠣入り麺線
+fd1234	laghman	ラグマン
+fd1235	braised noodles with green beans	いんげんの蒸し煮麺
+fd1236	Hong Kong cart noodles	車仔麺（香港の具を選ぶ麺）
+fd1237	instant noodles with luncheon meat and egg	ランチョンミートと卵のせインスタント麺
+fd1238	potato starch noodles	じゃがいもでんぷん麺
+fd1239	yakisoba	ソース焼きそば
+fd1240	shoyu ramen	醤油ラーメン
+fd1241	tonkotsu ramen	豚骨ラーメン
+fd1242	miso ramen	味噌ラーメン
+fd1243	tsukemen	つけ麺
+fd1244	curry udon	カレーうどん
+fd1245	kitsune udon	きつねうどん
+fd1246	hiyashi chuka	冷やし中華
+fd1247	mentaiko spaghetti	明太子スパゲッティ
+fd1248	spaghetti Napolitan	ナポリタン
+fd1249	japchae	チャプチェ
+fd1250	kalguksu	カルグクス（韓国の手打ち麺）
+fd1251	jajangmyeon	チャジャンミョン
+fd1252	jjamppong	チャンポン（韓国の辛い海鮮麺）
+fd1253	bun cha	ブンチャー
+fd1254	bun bo Hue	ブンボーフエ
+fd1255	bun rieu	ブンリュウ（かにとトマトの米麺）
+fd1256	pad see ew	パッシーユ
+fd1257	pad kee mao	パッキーマオ
+fd1258	boat noodles	クイッティアオルア（タイのボートヌードル）
+fd1259	khao soi	カオソーイ
+fd1260	mie goreng	ミーゴレン
+fd1261	mie ayam	ミーアヤム（インドネシアの鶏そば）
+fd1262	char kway teow	チャークイティオ
+fd1263	prawn noodle soup	えび麺（プロウンミー）
+fd1264	Singapore Hokkien mee	シンガポール風ホッケンミー
+fd1265	mee rebus	ミールブス
+fd1266	assam laksa	アッサムラクサ
+fd1267	pan mee	パンミー（マレーシアの手打ち麺）
+fd1268	bak chor mee	バクチョーミー（シンガポールのひき肉麺）
+fd1269	pancit canton	パンシットカントン（フィリピンの焼きそば）
+fd1270	wontons in chilli oil	ワンタンのラー油だれ
+fd1271	Chinese chive pockets	にらまんじゅう
+fd1272	custard buns	カスタードまん
+fd1273	salted egg yolk lava buns	塩卵あんまん
+fd1274	vegetable buns	野菜まん
+fd1275	gua bao	割包（台湾風角煮バーガー）
+fd1276	fried glutinous rice dumplings	揚げもち米餃子
+fd1277	steamed corn buns	窩窩頭（とうもろこし粉の蒸しパン）
+fd1278	Taiwanese ba-wan	バーワン（台湾の肉入りもちもち団子）
+fd1279	mandu	マンドゥ
+fd1280	banh cuon	バインクオン
+fd1281	cha gio	チャーゾー（ベトナム風揚げ春巻き）
+fd1282	popiah	ポピア
+fd1283	curry puff	カレーパフ
+fd1284	lumpia	ルンピア（フィリピンの揚げ春巻き）
+fd1285	guokui	グオクイ（中国の堅焼きパン）
+fd1286	egg-filled pancake	鶏蛋灌餅（卵入り平焼きパン）
+fd1287	spicy sauce flatbread	醤香餅（甘辛味噌の平焼きパン）
+fd1288	pan-fried beef pie	牛肉入り平焼きパイ
+fd1289	Taiwanese pepper bun	胡椒餅
+fd1290	pineapple bun with butter	バターパイナップルパン
+fd1291	Hong Kong French toast	香港風フレンチトースト
+fd1292	Macau pork chop bun	マカオ風ポークチョップバーガー
+fd1293	yakisoba bread	焼きそばパン
+fd1294	Japanese curry bread	カレーパン
+fd1295	egg sandwich	卵サンド
+fd1296	katsu sandwich	カツサンド
+fd1297	kaya toast	カヤトースト
+fd1298	murtabak	ムルタバ
+fd1299	pandesal	パンデサル（フィリピンの朝食パン）
+fd1300	sliced fish congee	魚の切り身のおかゆ
+fd1301	Chaoshan clay pot congee	潮汕風の土鍋がゆ
+fd1302	shredded chicken congee	鶏肉のおかゆ
+fd1303	sweet potato congee	さつまいもがゆ
+fd1304	pumpkin porridge	かぼちゃがゆ
+fd1305	rice in hot broth	泡飯（中国の湯かけご飯）
+fd1306	hobakjuk	ホバクチュク（韓国のかぼちゃがゆ）
+fd1307	abalone porridge	あわびがゆ
+fd1308	bubur ayam	ブブルアヤム（インドネシアの鶏がゆ）
+fd1309	arroz caldo	アロスカルド（フィリピンの鶏生姜がゆ）
+fd1310	Henan peppery soup	胡辣湯（河南の胡椒スープ）
+fd1311	dough drop soup	中国風すいとんスープ
+fd1312	egg drop soup	かき玉スープ
+fd1313	crucian carp and tofu soup	ふなと豆腐のスープ
+fd1314	sweetcorn and pork rib soup	とうもろこしとスペアリブのスープ
+fd1315	lotus root and pork rib soup	れんこんとスペアリブのスープ
+fd1316	winter melon and meatball soup	冬瓜と肉団子のスープ
+fd1317	salted pork and bamboo shoot soup	塩漬け豚とたけのこのスープ
+fd1318	silkie chicken soup	烏骨鶏のスープ
+fd1319	chicken and sweetcorn soup	鶏肉入りコーンスープ
+fd1320	fish ball soup	魚団子のスープ
+fd1321	duck blood and glass noodle soup	鴨の血と春雨のスープ
+fd1322	lamb offal soup	羊のもつスープ
+fd1323	tonjiru	豚汁
+fd1324	tteokguk	トックク（韓国の雑煮）
+fd1325	miyeokguk	わかめスープ
+fd1326	seolleongtang	ソルロンタン
+fd1327	yukgaejang	ユッケジャン
+fd1328	canh chua	カインチュア（ベトナムの酸っぱい魚スープ）
+fd1329	soto ayam	ソトアヤム
+fd1330	rawon	ラウォン（インドネシアの黒い牛肉スープ）
+fd1331	bakso	バクソ（インドネシアの肉団子スープ）
+fd1332	sayur asem	サユールアッサム（タマリンドの野菜スープ）
+fd1333	bak kut teh	バクテー
+fd1334	sinigang	シニガン
+fd1335	tinola	ティノーラ（フィリピンの鶏生姜スープ）
+fd1336	Xinjiang big plate chicken	大盤鶏（新疆の鶏とじゃがいもの煮込み）
+fd1337	braised chicken with shiitake	ホワンメンジー（鶏としいたけの煮込み）
+fd1338	beef brisket with tomato	牛ばら肉のトマト煮込み
+fd1339	braised lamb	羊肉の醤油煮込み
+fd1340	duck braised in beer	鴨のビール煮
+fd1341	pork stewed with glass noodles	豚肉と春雨の煮込み
+fd1342	chicken braised with chestnuts	鶏と栗の煮込み
+fd1343	braised pig's trotters in soy sauce	豚足の醤油煮込み
+fd1344	duck blood and tripe in chilli broth	毛血旺（鴨の血ともつの麻辣煮）
+fd1345	aubergine and salted fish in clay pot	なすと塩漬け魚の土鍋煮
+fd1346	Buddha jumps over the wall	仏跳牆（乾物の蒸しスープ）
+fd1347	nikujaga	肉じゃが
+fd1348	gamjatang	カムジャタン
+fd1349	galbi-jjim	カルビチム
+fd1350	jjimdak	チムタク
+fd1351	bo kho	ボーコー（ベトナムのビーフシチュー）
+fd1352	thit kho	ティットコー（ベトナムの豚の角煮）
+fd1353	gudeg	グドゥッ（ジャックフルーツの煮込み）
+fd1354	sayur lodeh	サユールロデ（ココナッツミルクの野菜煮）
+fd1355	adobo	アドボ
+fd1356	kare-kare	カレカレ（フィリピンのテールのピーナッツ煮）
+fd1357	mala dry pot	麻辣香鍋
+fd1358	Chaoshan beef hotpot	潮汕牛肉火鍋
+fd1359	tomato hotpot	トマト火鍋
+fd1360	coconut water chicken hotpot	ココナッツチキン火鍋
+fd1361	chuanchuan hotpot skewers	串串香（四川の串火鍋）
+fd1362	Guizhou sour soup fish	貴州の酸湯魚（酸っぱい魚鍋）
+fd1363	mookata	ムーガタ（タイの焼肉鍋）
+fd1364	curry beef brisket	牛ばら肉のカレー
+fd1365	panang curry	パネーンカレー
+fd1366	Thai yellow curry	タイのイエローカレー
+fd1367	chicken curry with potatoes	チキンカレー
+fd1368	fish head curry	フィッシュヘッドカレー
+fd1369	shredded pork in sweet bean sauce	京醤肉絲（豚肉の甜麺醤炒め）
+fd1370	guobaorou	鍋包肉（中国東北の酢豚）
+fd1371	moo shu pork	ムースーロー
+fd1372	Hunan stir-fried pork with chillies	湖南風豚肉と青唐辛子の炒め物
+fd1373	crispy fried pork strips	豚肉の細切り揚げ
+fd1374	sliced pork with garlic sauce	ゆで豚のにんにくだれ
+fd1375	sliced beef and tripe in chilli oil	夫妻肺片（牛もつのラー油和え）
+fd1376	soy-braised beef shank	牛すね肉の醤油煮
+fd1377	lamb stir-fried with scallions	羊肉のねぎ炒め
+fd1378	glass noodles with minced pork	麻婆春雨
+fd1379	pork with celery	豚肉とセロリの炒め物
+fd1380	beef in oyster sauce	牛肉のオイスターソース炒め
+fd1381	beef strips with black pepper	牛肉の黒胡椒炒め
+fd1382	steamed ribs with black beans	スペアリブの豆豉蒸し
+fd1383	cola chicken wings	手羽先のコーラ煮
+fd1384	soy sauce chicken	鶏の醤油煮
+fd1385	Taiwanese popcorn chicken	塩酥鶏（台湾風から揚げ）
+fd1386	Taiwanese fried chicken cutlet	ダージーパイ（台湾の大判フライドチキン）
+fd1387	dim sum chicken feet	鶏の足の豆豉蒸し
+fd1388	Nanjing salted duck	塩水鴨（南京の塩ゆで鴨）
+fd1389	crispy roast pork belly	皮付き豚ばら肉のカリカリ焼き
+fd1390	stir-fried pork liver	豚レバー炒め
+fd1391	soy-braised pork ribs	スペアリブの醤油煮込み
+fd1392	Chinese salt-cured pork	中国の塩漬け豚肉
+fd1393	spicy braised duck neck	鴨の首の辛味煮
+fd1394	shogayaki	豚の生姜焼き
+fd1395	bulgogi	プルコギ
+fd1396	samgyeopsal	サムギョプサル
+fd1397	jeyuk bokkeum	チェユクポックム（豚肉のコチュジャン炒め）
+fd1398	dakgalbi	タッカルビ
+fd1399	bossam	ポッサム
+fd1400	yangnyeom chicken	ヤンニョムチキン
+fd1401	soondae	スンデ（韓国の腸詰め）
+fd1402	cha lua	チャールア（ベトナムのハム）
+fd1403	pad kra pao	ガパオ炒め
+fd1404	larb	ラープ
+fd1405	gai yang	ガイヤーン
+fd1406	moo ping	ムーピン（タイの豚串焼き）
+fd1407	ayam goreng	アヤムゴレン
+fd1408	ayam geprek	アヤムゲプレック（つぶしたフライドチキンのサンバル和え）
+fd1409	sisig	シシグ
+fd1410	longganisa	ロンガニーサ（フィリピンの甘いソーセージ）
+fd1411	fish head with chopped chillies	魚の頭の刻み唐辛子蒸し
+fd1412	squirrel-shaped sweet and sour fish	桂魚の甘酢あんかけ（松鼠桂魚）
+fd1413	Chongqing grilled fish in chilli sauce	重慶風焼き魚
+fd1414	braised ribbonfish	たちうおの醤油煮
+fd1415	braised prawns in soy and sugar	えびの甘辛炒め煮
+fd1416	plain boiled prawns	ゆでえび
+fd1417	salt and pepper prawns	えびの塩胡椒揚げ
+fd1418	mala crayfish	麻辣ザリガニ
+fd1419	steamed scallops with garlic and glass noodles	ほたてと春雨のにんにく蒸し
+fd1420	crab with ginger and scallion	かにの生姜ねぎ炒め
+fd1421	clams stir-fried with chilli	あさりの唐辛子炒め
+fd1422	oyster omelette	牡蠣オムレツ
+fd1423	tinned dace with black beans	魚の豆豉煮の缶詰
+fd1424	minced prawn balls for hotpot	鍋用えびすり身
+fd1425	mackerel simmered in miso	さばの味噌煮
+fd1426	Japanese fried oysters	カキフライ
+fd1427	ojingeo bokkeum	オジンオポックム（いかの辛味炒め）
+fd1428	ganjang gejang	カンジャンケジャン
+fd1429	ca kho to	カーコート（ベトナムの魚の土鍋煮）
+fd1430	tod mun pla	トートマンプラー（タイのさつま揚げ）
+fd1431	crab in yellow curry sauce	プーパッポンカリー
+fd1432	otak-otak	オタオタ（スパイス魚のすり身焼き）
+fd1433	chilli crab	チリクラブ
+fd1434	cereal prawns	シリアルプロウン（えびのオートミール揚げ）
+fd1435	sambal stingray	えいのサンバル焼き
+fd1436	eggs with Chinese chives	卵とにらの炒め物
+fd1437	bitter melon with eggs	ゴーヤと卵の炒め物
+fd1438	shrimp with scrambled eggs	えびと卵の炒め物
+fd1439	steamed egg with minced pork	豚ひき肉入り蒸し卵
+fd1440	cold tofu with scallions	ねぎのせ冷奴
+fd1441	cold tofu with century egg	ピータン豆腐
+fd1442	Hakka stuffed tofu	客家風豆腐の肉詰め
+fd1443	pressed tofu with green peppers	豆腐干とピーマンの炒め物
+fd1444	chawanmushi	茶碗蒸し
+fd1445	agedashi tofu	揚げ出し豆腐
+fd1446	khai jiao	カイジアオ（タイの卵焼き）
+fd1447	tempe goreng	揚げテンペ
+fd1448	blistered green peppers	青唐辛子の焼き炒め
+fd1449	braised aubergine in soy sauce	なすの醤油煮
+fd1450	grilled aubergine with garlic	焼きなすのにんにくのせ
+fd1451	napa cabbage with vinegar	白菜の黒酢炒め
+fd1452	dry pot cauliflower	カリフラワーの干鍋（汁なし鍋）
+fd1453	lettuce in oyster sauce	レタスのオイスターソースがけ
+fd1454	baby cabbage in broth	ミニ白菜の上湯煮
+fd1455	sweetcorn with pine nuts	とうもろこしと松の実の炒め物
+fd1456	Buddha's delight	羅漢斎（精進野菜の煮込み）
+fd1457	lotus root salad	れんこんの和え物
+fd1458	lotus root stuffed with sticky rice	もち米詰めれんこんの甘煮
+fd1459	peanuts in black vinegar	ピーナッツの黒酢漬け
+fd1460	houttuynia root salad	どくだみの根の和え物
+fd1461	fried lotus root sandwiches	れんこんのはさみ揚げ
+fd1462	kinpira gobo	きんぴらごぼう
+fd1463	gado-gado	ガドガド
+fd1464	rojak	ロジャック
+fd1465	water spinach with shrimp paste	空心菜のえび味噌炒め
+fd1466	yum woon sen	ヤムウンセン
+fd1467	pinakbet	ピナクベット（フィリピンの野菜のえび味噌煮）
+fd1468	lamb skewers	羊肉の串焼き
+fd1469	Dongbei grilled cold noodles	焼き冷麺（中国東北の屋台料理）
+fd1470	spicy crinkle-cut fried potatoes	狼牙土豆（ギザギザの辛いフライドポテト）
+fd1471	grilled gluten skewers	焼き麩の串
+fd1472	deep-fried skewers	中国風串揚げ
+fd1473	grilled oysters with garlic	牡蠣のにんにく焼き
+fd1474	curry fish balls	カレー味の魚団子
+fd1475	beef offal with daikon	牛もつと大根の煮込み
+fd1476	turnip cake	大根餅
+fd1477	Taiwanese sausage in sticky rice sausage	大腸包小腸（台湾のもち米ソーセージサンド）
+fd1478	Wuhan doupi	武漢豆皮（もち米入り卵焼き）
+fd1479	Beijing offal stew with bread	鹵煮火焼（北京のもつ煮込みパン）
+fd1480	kimchi pancake	キムチチヂミ
+fd1481	haemul pajeon	海鮮チヂミ
+fd1482	hotteok	ホットク
+fd1483	gyeran-ppang	ケランパン
+fd1484	banh xeo	バインセオ
+fd1485	Singapore fried carrot cake	シンガポール風大根餅の炒め物
+fd1486	pempek	ペンペック（パレンバンの魚の練り物）
+fd1487	turon	トゥロン（フィリピンの揚げバナナ春巻き）
+fd1488	balut	バロット（孵化しかけのあひるの卵）
+fd1489	fried dough twists	麻花（中国のねじり揚げ菓子）
+fd1490	crunchy coated peanuts	衣つきピーナッツ
+fd1491	spicy konjac strips	辛いこんにゃくスナック
+fd1492	kaki no tane	柿の種
+fd1493	salted egg fish skin	塩卵味の揚げ魚皮
+fd1494	qingtuan	青団（よもぎ団子）
+fd1495	sachima	サチマ（中国のおこし風菓子）
+fd1496	Cantonese steamed brown sugar cake	マーラーカオ
+fd1497	osmanthus cake	金木犀の蒸し菓子
+fd1498	fried ciba with brown sugar	揚げ餅の黒糖がけ
+fd1499	snow skin mochi with cream	クリーム大福
+fd1500	pork mooncake	肉月餅
+fd1501	snow skin mooncake	氷皮月餅（焼かない月餅）
+fd1502	taro pastry	タロイモのパイ菓子
+fd1503	daifuku	大福
+fd1504	mitarashi dango	みたらし団子
+fd1505	warabi mochi	わらび餅
+fd1506	melon pan	メロンパン
+fd1507	imagawayaki	今川焼き
+fd1508	injeolmi	インジョルミ（韓国のきなこ餅）
+fd1509	yakgwa	薬菓（ヤックァ）
+fd1510	khanom krok	カノムクロック（タイのココナッツ焼き菓子）
+fd1511	martabak manis	マルタバマニス（インドネシアの甘い厚焼きパンケーキ）
+fd1512	klepon	クレポン（ヤシ糖入り団子）
+fd1513	kuih lapis	クエラピス（ニョニャの層状餅菓子）
+fd1514	bibingka	ビビンカ（フィリピンの米粉ケーキ）
+fd1515	ginger milk curd	生姜ミルクプリン
+fd1516	rice balls in sweet fermented rice	白玉の酒醸スープ
+fd1517	Sichuan ice jelly	氷粉（四川の冷たいゼリー）
+fd1518	sweet taro paste	タロイモの甘いペースト
+fd1519	pear stewed with rock sugar	梨の氷砂糖煮
+fd1520	zenzai	ぜんざい
+fd1521	che	チェー
+fd1522	bananas in coconut milk	バナナのココナッツミルク煮
+fd1523	cendol	チェンドル
+fd1524	bubur cha cha	ブブルチャチャ
+fd1525	halo-halo	ハロハロ
+fd1526	ube halaya	ウベハラヤ（紫山芋のジャム）
+fd1527	Valencia orange	バレンシアオレンジ
+fd1528	Bingtang orange	氷糖橙（中国の甘いオレンジ）
+fd1529	Cara Cara orange	カラカラオレンジ
+fd1530	Ehime jelly orange	紅まどんな
+fd1531	ponkan	ポンカン
+fd1532	Harumi mandarin	はるみ
+fd1533	Murcott mandarin	マーコット
+fd1534	Gonggan mandarin	貢柑
+fd1535	Nanfeng tangerine	南豊みかん
+fd1536	canned mandarin segments	みかんの缶詰
+fd1537	mandarin juice	みかんジュース
+fd1538	orange squash	希釈用オレンジドリンク
+fd1539	marmalade	マーマレード
+fd1540	liquorice tangerine peel	甘草風味の陳皮
+fd1541	sweet lime (mosambi)	スイートライム
+fd1542	Buddha's hand	仏手柑
+fd1543	dried lemon slices	ドライレモン
+fd1544	honey-soaked lemon slices	レモンのはちみつ漬け
+fd1545	lemon and rock sugar syrup	レモンと氷砂糖の煮詰めシロップ
+fd1546	calamansi	カラマンシー
+fd1547	shikuwasa	シークワーサー
+fd1548	dried black lime (loomi)	乾燥ライム
+fd1549	lime cordial	ライムコーディアル
+fd1550	nimbu pani	ニンブーパニ（インドのライム水）
+fd1551	salted kumquat	金柑の塩漬け
+fd1552	candied kumquat	金柑の砂糖漬け
+fd1553	lime pickle	ライムのアチャール
+fd1554	Shatian pomelo	沙田柚（中国の文旦）
+fd1555	red-fleshed pomelo	赤肉の文旦
+fd1556	wendan pomelo	台湾文旦
+fd1557	Changshan huyou	常山胡柚
+fd1558	kabosu	かぼす
+fd1559	candied pomelo peel	文旦の皮の砂糖漬け
+fd1560	pineberry	白いちご
+fd1561	Amaou strawberry	あまおう
+fd1562	Benihoppe strawberry	紅ほっぺ
+fd1563	golden raspberry	ゴールデンラズベリー
+fd1564	whitecurrant	白すぐり
+fd1565	strawberry juice	いちごジュース
+fd1566	strawberry syrup	いちごシロップ
+fd1567	raspberry syrup	ラズベリーシロップ
+fd1568	redcurrant jelly	赤すぐりのゼリージャム
+fd1569	strawberry tanghulu	いちご飴
+fd1570	chocolate-dipped strawberries	チョコがけいちご
+fd1571	bilberry	ビルベリー
+fd1572	aronia berry	アロニア
+fd1573	black raspberry	ブラックラズベリー
+fd1574	white mulberry	白い桑の実
+fd1575	black goji berry	黒クコの実
+fd1576	blackcurrant jam	カシスジャム
+fd1577	blueberry juice	ブルーベリージュース
+fd1578	mulberry juice	桑の実ジュース
+fd1579	elderberry syrup	エルダーベリーシロップ
+fd1580	amla	アムラ
+fd1581	cornelian cherry	西洋サンシュユの実
+fd1582	guelder rose berry	カンボクの実
+fd1583	acerola	アセロラ
+fd1584	pitanga	ピタンガ
+fd1585	phalsa berry	ファルサ
+fd1586	oleaster fruit	スナナツメ
+fd1587	raisin tree fruit	ケンポナシ
+fd1588	akebia	あけび
+fd1589	sea buckthorn juice	シーバックソーンジュース
+fd1590	roxburgh rose juice	イザヨイバラのジュース
+fd1591	yangmei juice	ヤマモモジュース
+fd1592	omija tea	五味子茶
+fd1593	amla murabba	アムラの砂糖漬け
+fd1594	Shine Muscat grape	シャインマスカット
+fd1595	Summer Black grape	サマーブラック（黒ぶどう）
+fd1596	Red Globe grape	レッドグローブ
+fd1597	Thompson Seedless grape	トンプソンシードレス
+fd1598	black finger grape	ブラックサファイア（細長い黒ぶどう）
+fd1599	Concord grape	コンコードぶどう
+fd1600	mare's teat grape	馬乳ぶどう
+fd1601	grape jelly	グレープジェリー（ジャム）
+fd1602	grape molasses	ぶどうの糖蜜
+fd1603	frozen mixed berries	冷凍ミックスベリー
+fd1604	mors	モルス（ロシアのベリードリンク）
+fd1605	lingonberry jam	こけももジャム
+fd1606	cloudberry jam	クラウドベリージャム
+fd1607	rosehip jam	ローズヒップジャム
+fd1608	rote Grütze	ローテグリュッツェ（赤いベリーの冷菓）
+fd1609	kissel	キセリ（とろみのある果実デザート）
+fd1610	varenye	ヴァレニエ（ロシアの果実入りジャム）
+fd1611	açaí bowl	アサイーボウル
+fd1612	Alphonso mango	アルフォンソマンゴー
+fd1613	Nam Dok Mai mango	ナムドクマイマンゴー
+fd1614	Tainong mango	台農マンゴー
+fd1615	Irwin mango	アーウィンマンゴー
+fd1616	Ataulfo mango	アタウルフォマンゴー
+fd1617	golden pineapple	ゴールデンパイン
+fd1618	snack pineapple	スナックパイン
+fd1619	Musang King durian	猫山王ドリアン
+fd1620	Monthong durian	モントンドリアン
+fd1621	cempedak	チェンペダック
+fd1622	young jackfruit	若いジャックフルーツ
+fd1623	jackfruit seeds	ジャックフルーツの種
+fd1624	santol	サントル
+fd1625	star apple	スターアップル
+fd1626	ambarella	アンバレラ
+fd1627	red dragon fruit	赤いドラゴンフルーツ
+fd1628	yellow dragon fruit	イエロードラゴンフルーツ
+fd1629	tamarillo	タマリロ
+fd1630	sweet granadilla	スイートグラナディラ
+fd1631	lulo (naranjilla)	ルロ
+fd1632	pepino melon	ペピーノ
+fd1633	mamey sapote	マメイサポテ
+fd1634	cherimoya	チェリモヤ
+fd1635	cupuaçu	クプアス
+fd1636	cajá	カジャ
+fd1637	bael fruit	ベルノキの実
+fd1638	peach palm fruit (pupunha)	ププーニャ（ヤシの実）
+fd1639	green papaya	青パパイヤ
+fd1640	passion fruit juice	パッションフルーツジュース
+fd1641	guava juice	グアバジュース
+fd1642	lychee juice	ライチジュース
+fd1643	soursop juice	サワーソップジュース
+fd1644	papaya milk	パパイヤミルク
+fd1645	avocado shake	アボカドシェイク
+fd1646	canned lychees	ライチの缶詰
+fd1647	canned longans	竜眼の缶詰
+fd1648	mango purée (aamras)	アームラス（インドのマンゴーピュレ）
+fd1649	aam panna	アームパンナ（青マンゴーの飲み物）
+fd1650	mango lassi	マンゴーラッシー
+fd1651	young coconut	ヤングココナッツ
+fd1652	fresh coconut flesh	生のココナッツの果肉
+fd1653	coconut milk powder	ココナッツミルクパウダー
+fd1654	nata de coco	ナタデココ
+fd1655	coconut candy	ココナッツキャンディ
+fd1656	kaya jam	カヤジャム
+fd1657	toddy palm fruit	オウギヤシの実
+fd1658	attap seeds	ニッパヤシの実
+fd1659	cocada	コカーダ（ブラジルのココナッツ菓子）
+fd1660	lady finger banana	モンキーバナナ
+fd1661	red banana	赤バナナ
+fd1662	apple banana	アップルバナナ
+fd1663	pisang awak banana	ピサンアワバナナ
+fd1664	plantain chips	プランテンチップス
+fd1665	banana blossom	バナナの花
+fd1666	yellow watermelon	黄色いすいか
+fd1667	Bailan melon	白蘭瓜（蘭州の白いメロン）
+fd1668	horn-shaped crisp melon	羊角蜜（角形の甘い瓜）
+fd1669	Yubari melon	夕張メロン
+fd1670	Charentais melon	シャランテメロン
+fd1671	Piel de Sapo melon	ピエル・デ・サポ（スペインのメロン）
+fd1672	kiwano	キワノ
+fd1673	melon soda	メロンソーダ
+fd1674	pickled watermelon	すいかの漬物
+fd1675	winter melon tea	冬瓜茶
+fd1676	durian paste sweet	ドリアン羊羹
+fd1677	jackfruit chips	ジャックフルーツチップス
+fd1678	dried papaya	ドライパパイヤ
+fd1679	pineapple jam	パイナップルジャム
+fd1680	mango chutney	マンゴーチャツネ
+fd1681	mango pickle	マンゴーのアチャール
+fd1682	mango leather	マンゴーのフルーツレザー
+fd1683	amchur	アムチュール（青マンゴーの粉）
+fd1684	tamarind paste	タマリンドペースト
+fd1685	agua fresca	アグアフレスカ（メキシコの果実水）
+fd1686	mango with chilli and salt	唐辛子塩をかけたマンゴー
+fd1687	rujak	ルジャック（インドネシアの果物のたれ和え）
+fd1688	guaraná soda	ガラナソーダ
+fd1689	eagle-beak peach	鷹嘴桃（中国のとがった桃）
+fd1690	mirabelle plum	ミラベル
+fd1691	greengage	グリーンゲージ
+fd1692	damson	ダムソンプラム
+fd1693	Italian prune plum	生プルーン
+fd1694	Sanhua plum	三華李（中国の赤いすもも）
+fd1695	crisp green plum	歯ごたえのある青すもも
+fd1696	cherry plum	チェリープラム
+fd1697	can erik (sour green plums)	ジャンエリッキ（トルコの青すもも）
+fd1698	Bing cherry	アメリカンチェリー
+fd1699	Rainier cherry	レーニアチェリー
+fd1700	Indian jujube (ber)	インドなつめ
+fd1701	peach gum	桃の樹脂（桃膠）
+fd1702	Red Delicious apple	レッドデリシャス
+fd1703	Golden Delicious apple	ゴールデンデリシャス
+fd1704	Cripps Pink apple	ピンクレディー
+fd1705	Honeycrisp apple	ハニークリスプ
+fd1706	Ralls Janet apple	国光りんご
+fd1707	Bramley apple	ブラムリーりんご
+fd1708	Cox's Orange Pippin apple	コックスりんご
+fd1709	Antonovka apple	アントノフカりんご
+fd1710	Ya pear	鴨梨（ヤーリー）
+fd1711	Huangguan pear	皇冠梨
+fd1712	Nanguo pear	南果梨
+fd1713	nashi pear	和梨
+fd1714	Conference pear	コンファレンス（洋梨）
+fd1715	Bosc pear	ボスク（洋梨）
+fd1716	frozen black pear	凍らせた黒い梨
+fd1717	frozen persimmon	凍らせた柿
+fd1718	tejocote	テホコテ（メキシコのさんざし）
+fd1719	apple spritzer (Apfelschorle)	アプフェルショーレ（りんごジュースの炭酸割り）
+fd1720	hot spiced apple cider	ホットアップルサイダー
+fd1721	apple butter	アップルバター
+fd1722	soaked apples	りんごの塩水漬け
+fd1723	canned pears	洋梨の缶詰
+fd1725	autumn pear syrup	秋梨膏（梨のシロップ）
+fd1726	quince paste (membrillo)	マルメロの羊羹（メンブリージョ）
+fd1727	canned hawthorn	さんざしの缶詰
+fd1728	hawthorn juice	さんざしジュース
+fd1729	sugar-coated hawthorn balls	さんざしの砂糖がけ
+fd1730	peach jam	桃ジャム
+fd1731	cherry jam	さくらんぼジャム
+fd1732	plum butter (powidl)	ポヴィドル（プラムの煮詰めペースト）
+fd1733	sour cherry juice	サワーチェリージュース
+fd1734	apricot nectar	あんずジュース
+fd1735	prune juice	プルーンジュース
+fd1736	green plum syrup (maesil)	梅シロップ
+fd1737	crunchy pickled green plum	カリカリ梅
+fd1738	maraschino cherries	マラスキーノチェリー
+fd1739	canned apricots	あんずの缶詰
+fd1740	kompot	コンポート（ロシアの煮出し果実水）
+fd1741	green raisin	グリーンレーズン
+fd1742	dried lychee	干しライチ
+fd1743	dried peach	干し桃
+fd1744	dried kiwi	ドライキウイ
+fd1745	dried Hami melon	干しハミ瓜
+fd1746	candied cherry tomatoes	ミニトマトの砂糖漬け
+fd1747	candied winter melon	冬瓜の砂糖漬け
+fd1748	grape leather (pestil)	ペスティル（ぶどうのシート菓子）
+fd1749	churchkhela	チュルチヘラ（くるみのぶどう果汁がけ）
+fd1750	fresh jujube	生なつめ
+fd1751	winter jujube	冬なつめ
+fd1752	Deglet Nour dates	デグレットヌールデーツ
+fd1753	Ajwa dates	アジュワデーツ
+fd1754	fresh Barhi dates	生のバルヒデーツ
+fd1755	crispy dried jujube	カリカリなつめ
+fd1756	ejiao jujubes	阿膠なつめ
+fd1757	walnut-stuffed jujube	くるみ入りなつめ
+fd1758	jujube tea	なつめ茶
+fd1759	date and walnut candy	なつめとくるみのソフトキャンディ
+fd1760	dried yangmei	干しヤマモモ
+fd1761	jiayingzi preserved plum	嘉応子（甘い干しすもも）
+fd1762	tangerine peel plums	陳皮梅
+fd1763	sugar-frosted preserved plum	砂糖をまぶした干し梅
+fd1764	Chinese white olive	カンラン（中国オリーブ）
+fd1765	chamoy	チャモイ（メキシコの甘酸っぱい梅ソース）
+fd1766	fig jam	いちじくジャム
+fd1767	mincemeat	ミンスミート（ドライフルーツのフィリング）
+fd1768	pâtes de fruits	パート・ド・フリュイ
+fd1769	pastila	パスチラ（ロシアのりんご菓子）
+fd1770	qamar al-din drink	アマルディン（あんずシートの飲み物）
+fd1771	Dunhuang dried apricot drink	敦煌の干しあんずドリンク
+fd1772	dried fruit kompot (uzvar)	ウズヴァール（ドライフルーツの煮出し飲料）
+fd1774	orange blossom water	オレンジフラワーウォーター
+fd1779	rosebud tea	ローズティー
+fd1782	cherry blossom tea	桜茶
+fd1786	butterfly pea tea	バタフライピーティー
+fd1787	osmanthus tea	金木犀茶
+fd1792	five-flower tea	五花茶（五種の花の薬草茶）
+fd1793	Chinese hickory nut	中国ヒッコリーナッツ
+fd1794	black walnut	黒くるみ
+fd1795	fresh walnut	生くるみ
+fd1796	green almonds	青アーモンド
+fd1797	sweet apricot kernels	甜杏仁
+fd1798	candlenut	キャンドルナッツ
+fd1799	olive kernels	カンランの仁
+fd1800	acorn	どんぐり
+fd1801	fox nuts	オニバスの実
+fd1802	roasted makhana	マカナ（オニバスの実のスナック）
+fd1803	water caltrop	ひしの実
+fd1804	carob	キャロブ
+fd1805	carob molasses	キャロブシロップ
+fd1806	tiger nuts	タイガーナッツ
+fd1807	salted pistachios	塩味のピスタチオ
+fd1808	salted almonds	塩味のアーモンド
+fd1809	honey butter almonds	ハニーバターアーモンド
+fd1810	sugar-roasted almonds	アーモンドの砂糖がけ
+fd1811	candied walnuts	くるみの飴がけ
+fd1812	marrons glacés	マロングラッセ
+fd1813	milk-flavoured macadamias	ミルク風味のマカダミアナッツ
+fd1814	cashew butter	カシューナッツバター
+fd1815	praline paste	プラリネペースト
+fd1816	orgeat	オルジェー（アーモンドシロップ）
+fd1817	turrón	トゥロン（スペインのヌガー）
+fd1818	gianduja	ジャンドゥーヤ
+fd1819	fried peanuts	揚げピーナッツ
+fd1820	five-spice peanuts	五香粉風味のピーナッツ
+fd1821	garlic peanuts	にんにく風味のピーナッツ
+fd1822	crunchy peanut butter	粒入りピーナッツバター
+fd1823	peanut crisp candy	ピーナッツのサクサク飴
+fd1824	paçoca	パソッカ（ブラジルのピーナッツ菓子）
+fd1825	mazapán de cacahuate	マサパン（メキシコのピーナッツ菓子）
+fd1826	lupin beans	ルピナス豆
+fd1827	roasted watermelon seeds	炒ったすいかの種
+fd1828	five-spice sunflower seeds	五香粉風味のひまわりの種
+fd1829	hemp seeds	麻の実
+fd1830	perilla seeds	えごまの実
+fd1831	basil seeds	バジルシード
+fd1832	honey locust seeds	サイカチの種
+fd1833	pumpkin seed oil	かぼちゃの種油
+fd1834	sunflower halva	ひまわりの種のハルヴァ
+fd1835	kozinaki	コジナキ（ひまわりの種の飴菓子）
+fd1836	black sesame balls	黒ごまボール
+fd1837	nut bar	ナッツバー
+fd1838	dukkah	デュカ（エジプトのナッツスパイス）
+fd1839	walnut milk	くるみミルク
+fd1840	peanut milk	ピーナッツミルク
+fd1841	horchata de chufa	オルチャータ（タイガーナッツの飲み物）
+fd1842	short-grain japonica rice	ジャポニカ米
+fd1843	long-grain indica rice	インディカ米
+fd1844	Arborio rice	アルボリオ米
+fd1845	red rice	赤米
+fd1846	black glutinous rice	黒もち米
+fd1847	sprouted brown rice	発芽玄米
+fd1848	wild rice	ワイルドライス
+fd1849	flattened rice (poha)	ポハ（平たくつぶした米）
+fd1850	sorghum grain	ソルガム
+fd1851	glutinous millet	もちきび
+fd1852	finger millet	シコクビエ
+fd1853	pearl millet	パールミレット
+fd1854	highland barley	チベットの裸麦
+fd1855	steel-cut oats	スティールカットオーツ
+fd1856	wheat berries	小麦の粒
+fd1857	freekeh	フリーケ
+fd1858	wheat germ	小麦胚芽
+fd1859	wheat bran	小麦ふすま
+fd1860	cracked corn	挽き割りとうもろこし
+fd1861	hominy	ホミニー
+fd1862	bread flour	強力粉
+fd1863	cake flour	薄力粉
+fd1864	whole wheat flour	全粒粉
+fd1865	self-raising flour	ベーキングパウダー入り小麦粉
+fd1866	rye flour	ライ麦粉
+fd1867	buckwheat flour	そば粉
+fd1868	oat flour	オーツ粉
+fd1869	naked oat flour	はだかえん麦の粉
+fd1870	rice flour	米粉
+fd1871	glutinous rice flour	もち米粉
+fd1872	masa harina	マサ粉
+fd1873	cornstarch	コーンスターチ
+fd1874	potato starch	片栗粉
+fd1875	sweet potato starch	さつまいもでんぷん
+fd1876	tapioca starch	タピオカ粉
+fd1877	wheat starch	浮き粉
+fd1878	mung bean starch	緑豆でんぷん
+fd1879	kudzu starch	葛粉
+fd1880	lotus root starch	れんこん粉
+fd1881	water chestnut starch	黒くわい粉
+fd1882	sago pearls	サゴパール
+fd1883	toasted rice powder	炒り米の粉
+fd1884	pancake mix	ホットケーキミックス
+fd1885	tempura flour	天ぷら粉
+fd1886	toasted flour gruel	油茶麺（炒り小麦粉のおかゆ）
+fd1887	misugaru	ミスカル（韓国の炒り穀物粉）
+fd1888	instant cereal drink	インスタントシリアルドリンク
+fd1889	bran flakes	ブランフレーク
+fd1890	wheat biscuit cereal	小麦ビスケットシリアル
+fd1891	shredded wheat	シュレッデッドウィート
+fd1892	frosted corn flakes	砂糖がけコーンフレーク
+fd1893	crisped rice cereal	ライスパフシリアル
+fd1894	honey oat rings	ハニーオーツリング
+fd1895	chocolate cereal	チョコレートシリアル
+fd1896	cinnamon squares cereal	シナモン味のシリアル
+fd1897	multigrain bread	マルチグレインブレッド
+fd1898	pumpernickel	プンパーニッケル
+fd1899	Borodinsky bread	ボロジンスキー（ロシアの黒パン）
+fd1900	Irish soda bread	アイリッシュソーダブレッド
+fd1901	hamburger bun	ハンバーガーバンズ
+fd1902	hot dog bun	ホットドッグ用のパン
+fd1903	kaiser roll	カイザーロール
+fd1904	rye crispbread	ライ麦クリスプブレッド
+fd1905	pão francês	パン・フランセス（ブラジルの小型フランスパン）
+fd1906	bolillo	ボリージョ（メキシコの小型パン）
+fd1907	concha	コンチャ（メキシコの貝殻形の菓子パン）
+fd1908	challah	ハッラー（ユダヤの編みパン）
+fd1909	matzo	マッツァー（ユダヤの無発酵パン）
+fd1910	taralli	タラッリ
+fd1911	salt butter roll	塩パン
+fd1912	cream cheese garlic bread	韓国風クリームチーズガーリックパン
+fd1913	coconut bun	ココナッツパン
+fd1914	panko	日本式パン粉
+fd1915	fried dough strands	サンズ（中国の細い揚げ菓子）
+fd1916	fried dough cake	油餅（中国の平たい揚げパン）
+fd1917	griddled cornmeal cake	とうもろこし粉の鍋焼きパン
+fd1918	baiji flatbread bun	ロージャーモー用の丸い平焼きパン
+fd1919	layered flatbread	千層餅（層状の平焼きパン）
+fd1920	thin spring pancakes	春餅（薄焼きの皮）
+fd1921	sticky rice roll with youtiao	揚げパン入りもち米ロール
+fd1922	paratha	パラタ
+fd1923	aloo paratha	アルパラタ（じゃがいも入りパラタ）
+fd1924	makki roti	マッキロティ（とうもろこし粉のロティ）
+fd1925	idli	イドリ
+fd1926	uttapam	ウッタパム
+fd1927	appam	アッパム
+fd1928	dhokla	ドークラ
+fd1929	papadum	パパド
+fd1930	flour tortilla	小麦粉のトルティーヤ
+fd1931	tostada	トスターダ
+fd1932	taco shell	タコシェル
+fd1933	arepa	アレパ
+fd1934	pupusa	ププサ
+fd1935	gordita	ゴルディータ
+fd1936	sopaipilla	ソパイピージャ
+fd1937	piadina	ピアディーナ
+fd1938	tarte flambée	タルトフランベ
+fd1939	galette bretonne	そば粉のガレット
+fd1940	blini	ブリヌイ
+fd1941	oladyi	オラディ（ロシアの厚焼きパンケーキ）
+fd1942	lahmacun	ラフマジュン
+fd1943	gözleme	ギョズレメ
+fd1944	bazlama	バズラマ（トルコの丸い平焼きパン）
+fd1945	poğaça	ポアチャ（トルコの塩味パン）
+fd1946	aish baladi	アエーシ・バラディ（エジプトの平焼きパン）
+fd1947	manakish	マナキーシュ
+fd1948	saj bread	サージブレッド（中東の薄焼きパン）
+fd1949	khobz	ホブズ（モロッコの丸パン）
+fd1950	msemen	ムスンメン（モロッコの四角いパンケーキ）
+fd1951	pajeon	パジョン（ねぎのチヂミ）
+fd1952	bindaetteok	ピンデトック（緑豆のチヂミ）
+fd1953	martabak	マルタバ（インドネシアの卵入り揚げパイ）
+fd1954	brown sugar steamed triangles	黒糖入り三角まんじゅう
+fd1955	dumpling wrappers	餃子の皮
+fd1956	wonton wrappers	ワンタンの皮
+fd1957	spring roll wrappers	春巻きの皮
+fd1958	rice paper wrappers	ライスペーパー
+fd1959	Maultaschen	マウルタッシェン
+fd1960	potato dumplings (Knödel)	じゃがいものクネーデル
+fd1961	Schupfnudeln	シュプフヌーデルン
+fd1962	taro cake	タロイモ餅
+fd1963	kirimochi	切り餅
+fd1964	ketupat	クトゥパット（ヤシの葉包みのご飯）
+fd1965	lontong	ロントン（バナナの葉包みのご飯）
+fd1966	rice with vermicelli	バーミセリ入りライス
+fd1967	koshari	コシャリ
+fd1968	khichdi	キチュリ（インドの豆がゆ）
+fd1969	dried wheat noodles	乾麺
+fd1970	hand-rolled noodles	手打ち麺
+fd1971	yi mein	伊府麺
+fd1972	thin salted wheat vermicelli	麺線
+fd1974	cat's ear noodles	猫耳麺
+fd1975	buckwheat pressed noodles	中国の押し出しそば
+fd1976	steamed oat noodle rolls	はだかえん麦の巻き蒸し麺
+fd1977	sweet potato noodles	さつまいも春雨
+fd1978	mung bean sheet jelly	粉皮（緑豆の板春雨）
+fd1979	rice pin noodles	米苔目（太短い米麺）
+fd1980	jjolmyeon	チョルミョン
+fd1981	sujebi	スジェビ
+fd1982	wholemeal pasta	全粒粉パスタ
+fd1983	angel hair pasta	カッペリーニ
+fd1984	linguine	リングイネ
+fd1985	tagliatelle	タリアテッレ
+fd1986	fettuccine	フェットチーネ
+fd1987	bucatini	ブカティーニ
+fd1988	farfalle	ファルファッレ
+fd1989	conchiglie	コンキリエ
+fd1990	orecchiette	オレキエッテ
+fd1991	orzo	オルゾ
+fd1992	rigatoni	リガトーニ
+fd1993	cannelloni	カネロニ
+fd1994	fideos	フィデオ（短い細麺）
+fd1995	alphabet pasta	アルファベットパスタ
+fd1996	pearl couscous	パールクスクス
+fd1997	grits	グリッツ
+fd1998	pearl barley porridge	大麦のおかゆ
+fd1999	upma	ウプマ（インドのセモリナの塩味がゆ）
+fd2000	atole	アトーレ（メキシコのとうもろこし飲料）
+fd2001	demerara sugar	デメララシュガー
+fd2002	panela	パネラ（中南米の黒糖）
+fd2003	jaggery	ジャガリー（インドの黒糖）
+fd2004	vanilla sugar	バニラシュガー
+fd2005	corn syrup	コーンシロップ
+fd2006	high-fructose corn syrup	果糖ぶどう糖液糖
+fd2007	rice syrup	ライスシロップ
+fd2008	sugar beet syrup	てんさいシロップ
+fd2009	erythritol	エリスリトール
+fd2010	xylitol	キシリトール
+fd2011	stevia sweetener	ステビア甘味料
+fd2012	sugar sprinkles	カラースプレー（製菓用トッピング）
+fd2013	cookie dough	クッキー生地
+fd2014	pizza dough	ピザ生地
+fd2015	custard powder	カスタードパウダー
+fd2016	cream of tartar	クリームタータ
+fd2017	almond extract	アーモンドエッセンス
+fd2018	fresh yeast	生イースト
+fd2019	gram flour	ひよこ豆粉
+fd2020	urad beans	ウラド豆
+fd2021	soybean oil	大豆油
+fd2022	almond flour	アーモンドプードル
+fd2023	corn oil	コーン油
+fd2024	rice bran oil	米油
+fd2025	safflower oil	べに花油
+fd2026	camellia oil	茶の実油
+fd2027	linseed oil	亜麻仁油
+fd2028	perilla oil	えごま油
+fd2029	tahini sauce	タヒニソース
+fd2030	furikake	ふりかけ
+fd2031	coconut cream	ココナッツクリーム
+fd2032	coconut chutney	ココナッツチャツネ
+fd2033	Chinkiang vinegar	鎮江香酢
+fd2034	Japanese black vinegar	黒酢
+fd2035	sushi vinegar	すし酢
+fd2036	white wine vinegar	白ワインビネガー
+fd2037	sherry vinegar	シェリービネガー
+fd2038	malt vinegar	モルトビネガー
+fd2039	chopped salted chillies	刻み唐辛子の塩漬け
+fd2040	pickled jalapeños	ハラペーニョの酢漬け
+fd2041	sweet pickle relish	スイートピクルスレリッシュ
+fd2042	piccalilli	ピカリリ（英国のマスタード漬け）
+fd2043	tamari	たまり醤油
+fd2044	seasoned soy sauce for steamed fish	蒸し魚用の醤油
+fd2045	kecap manis	ケチャップマニス（インドネシアの甘い醤油）
+fd2046	thick soy paste	醤油膏（台湾のとろみ醤油）
+fd2047	Korean soup soy sauce	クッカンジャン（韓国の汁物用醤油）
+fd2048	mentsuyu	めんつゆ
+fd2049	red miso	赤味噌
+fd2050	white miso	白味噌
+fd2051	ssamjang	サムジャン
+fd2052	cheonggukjang	チョングッチャン（韓国の納豆味噌）
+fd2053	chu hou paste	柱侯醤
+fd2054	red fermented bean curd	紅腐乳
+fd2055	Thai fermented soybean paste	タオチオ（タイの大豆味噌）
+fd2056	rice koji	米麹
+fd2057	shio koji	塩麹
+fd2058	red yeast rice	紅麹米
+fd2059	sake lees	酒粕
+fd2060	okonomiyaki sauce	お好みソース
+fd2061	tonkatsu sauce	とんかつソース
+fd2062	yakiniku sauce	焼肉のたれ
+fd2063	seitan	セイタン
+fd2064	Japanese soy dressing	和風ドレッシング
+fd2065	passata	パッサータ
+fd2066	canned chopped tomatoes	カットトマトの缶詰
+fd2067	pizza sauce	ピザソース
+fd2068	pico de gallo	ピコ・デ・ガヨ
+fd2069	salsa verde	サルサ・ベルデ
+fd2070	sofrito	ソフリット
+fd2071	Turkish pepper paste	トルコの赤唐辛子ペースト
+fd2072	cocktail sauce	カクテルソース
+fd2073	brown sauce	ブラウンソース
+fd2074	chimichurri	チミチュリ
+fd2075	green chutney	ミントとパクチーのチャツネ
+fd2076	ginger scallion sauce	ねぎ生姜だれ
+fd2077	Italian seasoning	イタリアンハーブミックス
+fd2078	Frankfurt green sauce	フランクフルトのグリーンソース
+fd2079	rémoulade	レムラードソース
+fd2080	chive flower paste	にらの花のペースト
+fd2081	dried fenugreek leaves	カスリメティ（乾燥フェヌグリークの葉）
+fd2082	Italian dressing	イタリアンドレッシング
+fd2083	ranch dressing	ランチドレッシング
+fd2084	blue cheese dressing	ブルーチーズドレッシング
+fd2085	alfredo sauce	アルフレードソース
+fd2086	béarnaise sauce	ベアルネーズソース
+fd2087	demi-glace	デミグラスソース
+fd2088	gravy granules	顆粒グレイビー
+fd2089	onion gravy	オニオングレイビー
+fd2090	dashi	だし
+fd2091	dried anchovy broth	煮干しだし
+fd2092	fish stock	魚のブイヨン
+fd2093	abalone sauce	あわびソース
+fd2094	kala namak	カラナマック（インドの黒い岩塩）
+fd2095	vegetarian oyster sauce	精進オイスターソース
+fd2096	mushroom seasoning powder	きのこの調味料
+fd2097	ajwain	アジョワン
+fd2098	tsaoko	草果
+fd2099	braising spice bag	煮込み用スパイスパック
+fd2100	Aleppo pepper flakes	アレッポペッパー
+fd2101	ancho chilli	アンチョチリ
+fd2102	guajillo chilli	ワヒーヨチリ
+fd2103	Buffalo sauce	バッファローソース
+fd2104	piri-piri sauce	ピリピリソース
+fd2105	garlic chilli sauce	ガーリックチリソース
+fd2106	nam prik pao	ナムプリックパオ（タイのチリペースト）
+fd2107	enchilada sauce	エンチラーダソース
+fd2108	adjika	アジカ（ジョージアの唐辛子ペースト）
+fd2109	Sichuan pepper oil	花椒油
+fd2110	mountain pepper (litsea)	木姜子（レモン香の実）
+fd2111	black pepper sauce	黒胡椒ソース
+fd2112	lemon pepper	レモンペッパー
+fd2113	wholegrain mustard	粒マスタード
+fd2114	honey mustard	ハニーマスタード
+fd2115	Bavarian sweet mustard	バイエルンの甘いマスタード
+fd2116	karashi mustard	からし
+fd2117	mustard powder	マスタードパウダー
+fd2118	yellow curry paste	イエローカレーペースト
+fd2119	panang curry paste	パネーンカレーペースト
+fd2120	chaat masala	チャートマサラ
+fd2121	sambar powder	サンバルパウダー
+fd2122	tandoori masala	タンドリーマサラ
+fd2123	panch phoron	パンチフォロン（ベンガルの五種スパイス）
+fd2124	taco seasoning	タコスシーズニング
+fd2125	Cajun seasoning	ケイジャンスパイス
+fd2126	barbecue skewer spice	串焼き用スパイス
+fd2127	annatto	アナトー
+fd2128	garlic salt	ガーリックソルト
+fd2129	toum	トゥーム（レバノンのにんにくソース）
+fd2130	tamarind chutney	タマリンドチャツネ
+fd2131	tkemali sauce	トケマリ（ジョージアのすももソース）
+fd2132	Japanese mayonnaise	日本のマヨネーズ
+fd2133	sirloin steak	サーロインステーキ
+fd2134	T-bone steak	Tボーンステーキ
+fd2135	tomahawk steak	トマホークステーキ
+fd2136	rump steak	ランプステーキ
+fd2137	flank steak	フランクステーキ
+fd2138	skirt steak	スカートステーキ
+fd2139	picanha	ピッカーニャ（牛イチボ）
+fd2140	beef chuck	牛肩ロース
+fd2141	beef short ribs	牛ショートリブ
+fd2142	oxtail	牛テール
+fd2143	beef cheek	牛ほほ肉
+fd2144	minced beef	牛ひき肉
+fd2145	wagyu	和牛
+fd2146	buffalo meat	水牛の肉
+fd2147	yak meat	ヤクの肉
+fd2148	horse meat	馬肉
+fd2149	donkey meat	ろば肉
+fd2150	kangaroo meat	カンガルー肉
+fd2151	mutton	マトン
+fd2152	goat meat	やぎ肉
+fd2153	lamb shoulder	ラム肩肉
+fd2154	lamb spine	羊の背骨肉
+fd2155	thin-sliced lamb rolls	薄切りロールラム肉
+fd2156	pork spare ribs	豚スペアリブ
+fd2157	pork shoulder	豚肩肉
+fd2158	pork hock	豚すね肉
+fd2159	fresh pork leg	豚もも肉
+fd2160	pork tenderloin	豚ヒレ肉
+fd2161	pork jowl	豚トロ
+fd2162	minced pork	豚ひき肉
+fd2163	black pig pork	黒豚
+fd2164	pork back fat	豚の背脂
+fd2165	cooked ham	加熱ハム
+fd2166	jamón serrano	ハモン・セラーノ
+fd2167	presunto	プレズント（ポルトガルの生ハム）
+fd2168	Xuanwei ham	宣威ハム
+fd2169	gammon	ガモン（英国の塩漬け豚もも肉）
+fd2170	honey-glazed ham	ハニーグレーズドハム
+fd2171	turkey ham	ターキーハム
+fd2172	back bacon	バックベーコン
+fd2173	turkey bacon	ターキーベーコン
+fd2174	lardons	ラルドン（角切りベーコン）
+fd2175	pancetta	パンチェッタ
+fd2176	guanciale	グアンチャーレ
+fd2177	salo	サーロ（豚の脂身の塩漬け）
+fd2178	coppa	コッパ
+fd2179	bresaola	ブレザオラ
+fd2180	pastirma	パストゥルマ（トルコのスパイス干し肉）
+fd2181	carne seca	カルネセッカ（ブラジルの塩干し牛肉）
+fd2182	dendeng	デンデン（インドネシアの甘い干し肉）
+fd2183	beef floss	牛肉のでんぶ
+fd2184	bratwurst	ブラートヴルスト
+fd2185	Weisswurst	ヴァイスヴルスト
+fd2186	Mettwurst	メットヴルスト
+fd2187	bologna sausage	ボロニアソーセージ
+fd2188	salsiccia	サルシッチャ
+fd2189	pepperoni	ペパロニ
+fd2190	saucisson sec	ソシソン・セック（フランスのドライソーセージ）
+fd2191	merguez	メルゲーズ
+fd2192	andouillette	アンドゥイエット
+fd2193	boudin blanc	ブーダン・ブラン
+fd2194	salchichón	サルチチョン
+fd2195	Mexican chorizo	メキシコのチョリソー
+fd2196	chorizo criollo	チョリソ・クリオージョ（アルゼンチンのソーセージ）
+fd2197	linguiça	リングイッサ
+fd2198	doktorskaya sausage	ドクトルスカヤ（ロシアのソーセージ）
+fd2199	servelat	セルヴェラート（ロシアのドライソーセージ）
+fd2200	kabanos	カバノス
+fd2201	kielbasa	キェウバサ（ポーランドのソーセージ）
+fd2202	sucuk	スジュク（トルコのにんにくソーセージ）
+fd2203	makanek	マカネク（レバノンの小さなソーセージ）
+fd2204	British banger	英国のソーセージ（バンガー）
+fd2205	breakfast sausage	朝食用ソーセージ
+fd2206	andouille	アンドゥイユ
+fd2207	Harbin red sausage	ハルビンの赤いソーセージ
+fd2208	Chinese ham sausage	中国の常温ハムソーセージ
+fd2209	starch sausage	でんぷんソーセージ
+fd2210	cocktail sausages	カクテルソーセージ
+fd2211	Taiwanese sausage	台湾ソーセージ
+fd2212	Sichuan mala sausage	四川の麻辣ソーセージ
+fd2213	Cantonese liver sausage	広東のレバーソーセージ
+fd2214	sai ua	サイウア（北タイのハーブソーセージ）
+fd2215	naem	ネーム（タイの発酵ソーセージ）
+fd2216	sai krok Isan	サイクローク・イサーン（イサーンの酸っぱいソーセージ）
+fd2217	mu yo	ムーヨー（タイの豚肉ソーセージ）
+fd2218	chicken sausage	チキンソーセージ
+fd2219	kazy horse sausage	カズ（馬肉のソーセージ）
+fd2220	chicken drumstick	鶏ドラムスティック
+fd2221	chicken drumettes	手羽元
+fd2222	minced chicken	鶏ひき肉
+fd2223	free-range chicken	地鶏
+fd2224	yellow-feathered chicken	三黄鶏（黄色い羽の鶏）
+fd2225	silkie chicken	烏骨鶏
+fd2226	stewing hen	親鶏
+fd2227	poussin	ひな鶏
+fd2228	guinea fowl	ほろほろ鳥
+fd2229	squab	仔鳩
+fd2230	quail	うずら
+fd2231	duck leg	鴨もも肉
+fd2232	turkey leg	七面鳥のもも肉
+fd2233	duck egg	あひるの卵
+fd2234	goose egg	ガチョウの卵
+fd2235	pigeon egg	鳩の卵
+fd2236	free-range egg	平飼い卵
+fd2237	Korean roasted eggs	韓国の焼き卵
+fd2238	pickled eggs	卵の酢漬け
+fd2239	carton liquid egg	パック入り液卵
+fd2240	Nanjing pressed duck	南京の押し鴨
+fd2241	soy-cured duck	醤油漬けの鴨
+fd2242	air-cured duck	干し鴨
+fd2243	ready-to-eat chicken breast	サラダチキン
+fd2244	canned chicken	鶏肉の缶詰
+fd2245	pig's heart	豚ハツ
+fd2246	pork stomach	豚ガツ
+fd2247	pig's brain	豚の脳
+fd2248	pork tongue	豚タン
+fd2249	pork skin	豚の皮
+fd2250	pig's tail	豚の尾
+fd2251	pig's head meat	豚の頭肉
+fd2252	pork leg bone	豚のげんこつ
+fd2253	pork tendons	豚のアキレス腱
+fd2254	caul fat	豚の網脂
+fd2255	beef liver	牛レバー
+fd2256	calf's liver	仔牛のレバー
+fd2257	beef heart	牛ハツ
+fd2258	honeycomb tripe	ハチノス
+fd2259	beef aorta	牛の大動脈（コリコリ）
+fd2260	beef small intestine	牛の小腸
+fd2261	cow foot	牛の足
+fd2262	sweetbreads	リードヴォー
+fd2263	lamb's liver	羊のレバー
+fd2264	lamb kidneys	羊の腎臓
+fd2265	lamb tripe	羊の胃
+fd2266	lamb brains	羊の脳
+fd2267	lamb trotters	羊の足
+fd2268	lamb blood curd	羊の血の豆腐
+fd2269	duck blood curd	鴨の血の豆腐
+fd2270	duck gizzards	鴨の砂肝
+fd2271	duck intestines	鴨の腸
+fd2272	duck tongues	鴨の舌
+fd2273	duck feet	鴨の足
+fd2274	duck head	鴨の頭
+fd2275	duck liver	鴨レバー
+fd2276	chicken neck	鶏せせり
+fd2277	chicken intestines	鶏の腸
+fd2278	chicken tail	ぼんじり
+fd2279	chicken giblets	鶏もつ
+fd2280	goose fat	ガチョウの脂
+fd2281	beef suet	牛脂
+fd2282	lard scraps	豚の油かす
+fd2283	corned beef	塩漬け牛肉
+fd2284	tinned corned beef	コンビーフ
+fd2285	tushonka	トゥションカ（ロシアの煮込み肉の缶詰）
+fd2286	tinned braised pork	豚の角煮の缶詰
+fd2287	rillettes	リエット
+fd2288	pâté de campagne	パテ・ド・カンパーニュ
+fd2289	head cheese	豚の頭肉の煮こごり
+fd2290	liverwurst	レバーソーセージ
+fd2291	Leberkäse	レバーケーゼ
+fd2292	haggis	ハギス
+fd2293	pork pie	ポークパイ
+fd2294	kavurma	カヴルマ（トルコの羊肉の脂煮）
+fd2295	khlea	クリー（モロッコの干し肉の脂漬け）
+fd2296	kokoreç	ココレッチ（トルコの羊腸焼き）
+fd2297	lamb intestines	羊の腸
+fd2298	buzhenina	ブジェニーナ（ロシアのローストポーク）
+fd2299	kholodets	ホロデーツ（ロシアの肉の煮こごり）
+fd2301	pig's blood rice cake	豚の血のもち米餅
+fd2302	Zhenjiang jellied pork	鎮江の豚肉の煮こごり
+fd2303	beef balls	牛肉団子
+fd2304	chicken meatballs	鶏つくね
+fd2305	burger patty	ハンバーガーパティ
+fd2306	chashu	ラーメン用チャーシュー
+fd2307	cold cuts	コールドカットの盛り合わせ
+fd2308	basashi	馬刺し
+fd2309	cow skin crackers	牛皮の揚げせんべい
+fd2310	cow skin	牛の皮
+fd2311	pastrami	パストラミ
+fd2312	Texas smoked brisket	テキサス風スモークブリスケット
+fd2313	smoked chicken	スモークチキン
+fd2314	smoked turkey	スモークターキー
+fd2315	smoked ham	スモークハム
+fd2316	Black Forest ham	シュヴァルツヴァルトハム
+fd2317	speck	シュペック
+fd2318	Kassler	カスラー
+fd2319	smoked ham hock	豚すね肉の燻製
+fd2320	smoked ribs	スモークリブ
+fd2321	cured pork ribs	スペアリブの塩漬け干し
+fd2322	smoked eggs	燻製卵
+fd2323	semi-skimmed milk	低脂肪牛乳
+fd2324	raw milk	生乳
+fd2325	lactose-free milk	乳糖ゼロ牛乳
+fd2326	buffalo milk	水牛の乳
+fd2327	sheep's milk	羊の乳
+fd2328	yak milk	ヤクの乳
+fd2329	baked milk	トプリョーノエ・モロコ（ロシアの焼き牛乳）
+fd2330	skimmed milk powder	脱脂粉乳
+fd2331	pressed milk tablets	ミルクタブレット
+fd2332	double cream	ダブルクリーム
+fd2333	single cream	シングルクリーム
+fd2334	crème fraîche	クレームフレッシュ
+fd2335	crema mexicana	クレマ・メヒカーナ（メキシコのサワークリーム）
+fd2336	smetana	スメタナ
+fd2337	aerosol whipped cream	スプレー式ホイップクリーム
+fd2338	salted butter	有塩バター
+fd2339	cultured butter	発酵バター
+fd2340	garlic butter	ガーリックバター
+fd2341	malai	マライ（インドの濃厚クリーム）
+fd2342	khoya	コア（インドの煮詰めた乳）
+fd2343	buffalo mozzarella	水牛のモッツァレラ
+fd2344	provolone	プロヴォローネ
+fd2345	fontina	フォンティーナ
+fd2346	Asiago	アジアーゴ
+fd2347	Comté	コンテ
+fd2348	Reblochon	ルブロション
+fd2349	raclette cheese	ラクレットチーズ
+fd2350	Mimolette	ミモレット
+fd2351	fromage blanc	フロマージュブラン
+fd2352	petit-suisse	プチスイス
+fd2353	garlic and herb cheese	ガーリックハーブチーズ
+fd2354	Stilton	スティルトン
+fd2355	Red Leicester	レッドレスター
+fd2356	Wensleydale	ウェンズリーデール
+fd2357	Monterey Jack	モントレージャック
+fd2358	pepper jack	ペッパージャック
+fd2359	cheese curds	チーズカード
+fd2360	cheese spread	チーズスプレッド
+fd2361	Limburger	リンブルガー
+fd2362	Butterkäse	ブッターケーゼ
+fd2363	Edam	エダムチーズ
+fd2364	Maasdam	マースダム
+fd2365	brunost	ブルノスト（ノルウェーの茶色いチーズ）
+fd2366	queso fresco	ケソ・フレスコ
+fd2367	cotija	コティハチーズ
+fd2368	Oaxaca cheese	オアハカチーズ
+fd2369	panela cheese	パネラチーズ
+fd2370	Minas cheese	ミナスチーズ
+fd2371	queijo coalho	ケイジョ・コアーリョ（ブラジルの焼きチーズ）
+fd2372	requeijão	ヘケイジョン（ブラジルのクリームチーズ）
+fd2373	beyaz peynir	ベヤズペイニル（トルコの白チーズ）
+fd2374	kaşar	カシャルチーズ
+fd2375	tulum cheese	トゥルムチーズ
+fd2376	lor	ロル（トルコのホエイチーズ）
+fd2377	Akkawi	アッカウィチーズ
+fd2378	Nabulsi	ナブルシチーズ
+fd2379	Domiati	ドミアティチーズ
+fd2380	Rumi cheese	ルーミーチーズ
+fd2381	tvorog	トヴォーログ（ロシアのカッテージチーズ）
+fd2382	Adyghe cheese	アディゲチーズ
+fd2383	sulguni	スルグニ（ジョージアのチーズ）
+fd2384	bryndza	ブリンザ
+fd2385	rushan	乳扇（雲南の扇形チーズ）
+fd2386	rubing	乳餅（雲南のフレッシュチーズ）
+fd2387	chhena	チェナ（インドのフレッシュチーズ）
+fd2388	set yoghurt	固形ヨーグルト
+fd2389	vanilla yoghurt	バニラヨーグルト
+fd2390	honey yoghurt	はちみつヨーグルト
+fd2391	yoghurt with granola	グラノーラ入りヨーグルト
+fd2392	mishti doi	ミシュティドイ（ベンガルの甘いヨーグルト）
+fd2393	ryazhenka	リャージェンカ（焼き牛乳の発酵乳）
+fd2394	laban	ラバン（アラブの発酵乳）
+fd2395	chaas	チャース（インドのスパイスバターミルク）
+fd2396	Beijing milk curd	北京の宮廷ミルクプリン
+fd2397	fried milk custard	揚げミルク
+fd2398	glazed curd bar	チョコがけカードバー
+fd2399	shrikhand	シュリカンド（サフラン風味の甘いヨーグルト）
+fd2400	rabri	ラブリ（インドの煮詰めたミルクデザート）
+fd2401	peda	ペダ（インドのミルク菓子）
+fd2402	pea milk	えんどう豆ミルク
+fd2403	hazelnut milk	ヘーゼルナッツミルク
+fd2404	black soya milk	黒豆豆乳
+fd2405	plant-based whipping cream	植物性ホイップクリーム
+fd2406	vegan cheese	ヴィーガンチーズ
+fd2407	soya yoghurt	豆乳ヨーグルト
+fd2408	coconut yoghurt	ココナッツヨーグルト
+fd2409	onsen egg	温泉卵
+fd2410	tiger-skin eggs	揚げ煮卵
+fd2411	egg dumplings	卵餃子
+fd2412	egg tofu	卵豆腐
+fd2413	gyeran-jjim	ケランチム（韓国の蒸し卵）
+fd2414	ramen egg	味付け卵
+fd2415	devilled eggs	デビルドエッグ
+fd2416	egg salad	卵サラダ
+fd2417	frittata	フリッタータ
+fd2418	menemen	メネメン（トルコのトマト入り卵炒め）
+fd2419	huevos rancheros	ウエボス・ランチェロス
+fd2420	egg bhurji	エッグブルジ（インドのスパイス炒り卵）
+fd2421	son-in-law eggs	カイルーククーイ（揚げゆで卵のタマリンドソース）
+fd2422	telur balado	ゆで卵のサンバル煮（トゥルールバラド）
+fd2423	egg foo young	芙蓉蛋（中華風オムレツ）
+fd2424	plant-based burger patty	大豆ミートのハンバーガーパティ
+fd2425	vegetarian sausage	ベジタリアンソーセージ
+fd2426	vegetarian ham	精進ハム
+fd2427	mock duck	精進ダック
+fd2428	plant-based nuggets	植物性ナゲット
+fd2429	vegetarian floss	精進肉でんぶ
+fd2430	textured soya protein	粒状大豆たんぱく
+fd2431	fried gluten puffs	揚げ麩
+fd2432	pulled jackfruit	ジャックフルーツのプルドミート
+fd2433	aburaage	油揚げ
+fd2434	smoked tofu	燻製豆腐
+fd2435	oncom	オンチョム（おからの発酵食品）
+fd2436	lemon rice	レモンライス
+fd2437	curd rice	カードライス（ヨーグルトご飯）
+fd2438	poha	ポハ（つぶし米の炒め物）
+fd2439	mujaddara	ムジャッダラ（レンズ豆ご飯）
+fd2440	maqluba	マクルーバ（中東の逆さご飯）
+fd2441	kabsa	カブサ
+fd2442	mandi	マンディ（イエメンの肉のせご飯）
+fd2443	mansaf	マンサフ（ヨルダンの羊肉ヨーグルトご飯）
+fd2444	tahdig	タフディーグ（ペルシャのおこげ）
+fd2445	sabzi polo	サブジポロ（ペルシャのハーブライス）
+fd2446	chickpea pilaf	ひよこ豆のピラフ
+fd2447	thieboudienne	チェブジェン（セネガルの魚の炊き込みご飯）
+fd2448	beshbarmak	ベシュバルマク（中央アジアの肉のせ麺）
+fd2449	macarona bechamel	マカロナ・ベシャメル（エジプトのマカロニグラタン）
+fd2450	navy-style macaroni	海軍風マカロニ
+fd2451	chebureki	チェブレキ（薄い揚げ肉パイ）
+fd2452	belyashi	ベリャーシ（タタール風の揚げ肉パン）
+fd2453	cherry varenyky	さくらんぼのヴァレーニキ
+fd2454	kibbeh	キッベ
+fd2455	spinach fatayer	ほうれん草のファタイエル
+fd2456	pastilla	パスティーヤ（モロッコの鳩肉パイ）
+fd2457	kachori	カチョリ（豆あんの揚げパン）
+fd2458	bhatura	バトゥーラ
+fd2459	garlic naan	ガーリックナン
+fd2460	masala dosa	マサラドーサ
+fd2461	besan chilla	ベサンチーラ（ひよこ豆粉のパンケーキ）
+fd2462	kati roll	カティロール
+fd2463	sfiha	スフィーハ（アラブのミートパイ）
+fd2464	dürüm	デュルム（ケバブのラップサンド）
+fd2465	balık ekmek	サバサンド
+fd2466	Ossetian pie	オセチアパイ
+fd2467	cheese blintzes	チーズブリンツ
+fd2468	banitsa	バニツァ
+fd2469	lángos	ラーンゴシュ
+fd2470	zapiekanka	ザピエカンカ
+fd2471	bublik	ブーブリク（ロシアの輪形パン）
+fd2472	injera	インジェラ
+fd2473	Ugandan rolex	ロレックス（ウガンダの卵チャパティ巻き）
+fd2474	bunny chow	バニーチャウ
+fd2475	haleem	ハリーム（肉と麦のペースト煮）
+fd2476	pumpkin millet porridge	かぼちゃとあわのおかゆ
+fd2477	ugali	ウガリ
+fd2478	fufu	フフ
+fd2479	pounded yam	パウンデッドヤム（ヤム芋の餅）
+fd2480	garri	ガリ（キャッサバの粗い粉）
+fd2481	attiéké	アチェケ（キャッサバのクスクス）
+fd2482	rasam	ラッサム
+fd2483	thukpa	トゥクパ
+fd2484	molokhia	モロヘイヤのスープ
+fd2485	tarhana soup	タルハナスープ
+fd2486	ezogelin soup	エゾゲリンスープ
+fd2487	ash reshteh	アーシュ・レシテ（ペルシャのハーブ麺スープ）
+fd2488	khash	ハシュ（牛足のスープ）
+fd2489	kharcho	ハルチョー（ジョージアの牛肉と米のスープ）
+fd2490	shurpa	シュルパ（中央アジアの羊肉スープ）
+fd2491	solyanka	ソリャンカ
+fd2492	ukha	ウハー（ロシアの魚スープ）
+fd2493	rassolnik	ラッソーリニク（きゅうりの漬物と大麦のスープ）
+fd2494	okroshka	オクローシカ（クワスの冷製スープ）
+fd2495	cold beetroot soup	ビーツの冷製スープ
+fd2496	sorrel soup	ソレルのスープ
+fd2497	sauerkraut soup	ザワークラウトのスープ
+fd2498	żurek	ジュレック（ポーランドの発酵ライ麦スープ）
+fd2499	meatball soup	肉団子のスープ
+fd2500	tarator	タラトール（ブルガリアの冷製ヨーグルトスープ）
+fd2501	milk noodle soup	ミルクヌードルスープ
+fd2502	egusi soup	エグシスープ
+fd2503	pepper soup	西アフリカのペッパースープ
+fd2504	palm nut soup	パームナッツスープ
+fd2505	ful medames	フール（エジプトのそら豆煮込み）
+fd2506	fatteh	ファッテ（ひよこ豆とヨーグルトのパン料理）
+fd2507	couscous with lamb and vegetables	羊肉と野菜のクスクス
+fd2508	kefta tagine	肉団子のタジン
+fd2509	ghormeh sabzi	ゴルメサブジ（ペルシャのハーブ煮込み）
+fd2510	fesenjan	フェセンジャーン（ざくろとくるみの鶏煮込み）
+fd2511	abgoosht	アーブグーシュト（ペルシャの羊と豆の煮込み）
+fd2512	kuru fasulye	クルファスリエ（トルコの白いんげん豆煮）
+fd2513	chakhokhbili	チャホフビリ（ジョージアの鶏のトマト煮）
+fd2514	lobio	ロビオ（ジョージアの豆煮込み）
+fd2515	beef stroganoff	ビーフストロガノフ
+fd2516	pot-roasted beef with potatoes	牛肉とじゃがいもの壺焼き
+fd2517	bigos	ビゴス
+fd2518	chicken paprikash	パプリカチキン
+fd2519	stuffed cabbage rolls	ロールキャベツ
+fd2520	doro wat	ドロワット（エチオピアの鶏煮込み）
+fd2521	shiro wat	シロワット（エチオピアのひよこ豆ペースト）
+fd2522	misir wat	ミシルワット（エチオピアの辛いレンズ豆煮）
+fd2523	chicken yassa	チキンヤッサ
+fd2524	efo riro	エフォリロ（ナイジェリアの青菜煮込み）
+fd2525	red red	レッドレッド（ガーナの豆煮込み）
+fd2526	chakalaka	チャカラカ
+fd2527	rogan josh	ローガンジョシュ
+fd2528	vindaloo	ヴィンダルー
+fd2529	dal makhani	ダルマッカニー
+fd2530	rajma	ラジマ（赤いんげん豆のカレー）
+fd2531	sambar	サンバル（南インドの豆と野菜のスープ）
+fd2532	kadhi	カディ（ヨーグルトとひよこ豆粉のカレー）
+fd2533	keema	キーマカレー
+fd2534	nihari	ニハリ
+fd2535	egg curry	エッグカレー
+fd2536	prawn curry	えびカレー
+fd2537	matar paneer	マタルパニール（グリーンピースとパニールのカレー）
+fd2538	paneer butter masala	パニールバターマサラ
+fd2539	chicken karahi	チキンカラヒ
+fd2540	seekh kebab	シークケバブ
+fd2541	chicken tikka	チキンティッカ
+fd2542	chilli chicken	チリチキン（インド風中華）
+fd2543	shish tawook	シシタウーク
+fd2544	joojeh kabab	ジュジェカバブ（ペルシャのサフランチキン串）
+fd2545	kabab koobideh	クビデ（ペルシャのひき肉串焼き）
+fd2546	Adana kebab	アダナケバブ
+fd2547	İskender kebab	イスケンデルケバブ
+fd2548	köfte	キョフテ
+fd2549	karnıyarık	カルヌヤルク（ひき肉詰めの焼きなす）
+fd2550	moussaka	ムサカ
+fd2551	musakhan	ムサッハン（スマック風味の鶏のせパン）
+fd2552	kotlety	カトレータ（ロシアのメンチカツ）
+fd2553	ćevapi	チェヴァピ
+fd2554	suya	スヤ（西アフリカの牛串焼き）
+fd2555	piri-piri chicken	ピリピリチキン
+fd2556	nyama choma	ニャマチョマ（ケニアの焼き肉）
+fd2557	boerewors	ブルボス（南アフリカのソーセージ）
+fd2558	midye dolma	ミディエドルマ（ムール貝のピラフ詰め）
+fd2559	vobla	ヴォブラ（ロシアの干し魚）
+fd2560	smoked sprats in oil	スプラットのオイル漬け
+fd2561	dressed herring salad	毛皮のコートを着たにしん（ビーツの重ねサラダ）
+fd2562	stuffed eggs	ロシア風詰め物卵
+fd2563	baingan bharta	ベイガンバルタ（焼きなすのカレー）
+fd2564	bhindi masala	ビンディマサラ（オクラのスパイス炒め）
+fd2565	jeera aloo	ジーラアルー（じゃがいものクミン炒め）
+fd2566	gobi manchurian	ゴビマンチュリアン
+fd2567	fattoush	ファットゥーシュ
+fd2568	batata harra	バタータハッラ（レバノンの辛いポテト）
+fd2569	green beans in olive oil	いんげんのオリーブオイル煮
+fd2570	imam bayıldı	イマムバユルドゥ（なすのオリーブオイル煮）
+fd2571	shepherd's salad	羊飼いのサラダ（トルコのトマトときゅうりのサラダ）
+fd2572	çiğ köfte	チーキョフテ（トルコの辛いブルグル団子）
+fd2573	zaalouk	ザアルーク（モロッコのなすとトマトのペースト）
+fd2574	vinegret	ヴィネグレット（ロシアのビーツサラダ）
+fd2575	mimosa salad	ミモザサラダ
+fd2576	crab stick salad	かにかまサラダ
+fd2577	Korean-style carrot salad	高麗人風にんじんサラダ
+fd2578	Shopska salad	ショプスカサラダ
+fd2579	eggplant caviar	なすのキャビア
+fd2580	squash caviar	ズッキーニのキャビア
+fd2581	sukuma wiki	スクマウィキ（ケニアの青菜炒め）
+fd2582	pakora	パコラ
+fd2583	aloo tikki	アルティッキ（インドのポテトパティ）
+fd2584	vada pav	ワダパウ
+fd2585	pav bhaji	パウバジ
+fd2586	chole bhature	チョーレバトゥーレ（ひよこ豆カレーと揚げパン）
+fd2587	medu vada	メドゥワダ（豆粉の塩味ドーナツ）
+fd2588	dahi vada	ダヒワダ（豆団子のヨーグルトがけ）
+fd2589	papdi chaat	パプリチャート
+fd2590	paneer tikka	パニールティッカ
+fd2591	kottu roti	コットゥロティ
+fd2592	hawawshi	ハワウシ（エジプトの肉入り焼きパン）
+fd2593	kumpir	クンピル（トルコのベイクドポテト）
+fd2594	baursak	バウルサク（中央アジアの揚げパン）
+fd2595	syrniki	スィルニキ（ロシアのチーズパンケーキ）
+fd2596	akara	アカラ（黒目豆の揚げ団子）
+fd2597	moin moin	モインモイン（ナイジェリアの蒸し豆ケーキ）
+fd2598	fried sweet plantain	揚げプランテン
+fd2599	puff-puff	パフパフ（西アフリカの丸い揚げパン）
+fd2600	mandazi	マンダジ
+fd2601	sev	セヴ（ひよこ豆粉の細い揚げスナック）
+fd2602	murukku	ムルック（インドの渦巻き揚げスナック）
+fd2603	chivda	チヴダ（インドのスナックミックス）
+fd2604	paan	パーン（キンマの葉の包み）
+fd2605	sushki	スーシュカ（ロシアの小さな輪形ビスケット）
+fd2606	rye croutons	黒パンのガーリックラスク
+fd2607	chin chin	チンチン（西アフリカの揚げ菓子）
+fd2608	maamoul	マアムール（デーツ入りクッキー）
+fd2609	ghraybeh	グライベ（中東のバタークッキー）
+fd2610	basbousa	バスブーサ（セモリナのシロップケーキ）
+fd2611	qatayef	カターイフ（中東の詰め物パンケーキ）
+fd2612	chebakia	シェバキア（モロッコのはちみつごま揚げ菓子）
+fd2613	jalebi	ジャレビ
+fd2614	lokma	ロクマ（トルコのシロップがけ揚げ菓子）
+fd2615	chak-chak	チャクチャク（タタールのはちみつ揚げ菓子）
+fd2616	angel wings	エンジェルウィング（粉砂糖がけの薄い揚げ菓子）
+fd2617	bird's milk cake	鳥のミルクケーキ（ロシアのスフレケーキ）
+fd2618	kartoshka cake	カルトーシカ（ロシアのじゃがいも形ケーキ）
+fd2619	pryanik	プリャーニク
+fd2620	vatrushka	ヴァトルーシカ（カッテージチーズの丸パン）
+fd2621	tvorog zapekanka	ザペカンカ（ロシアの焼きチーズケーキ）
+fd2622	sharlotka	シャルロートカ（ロシアのりんごケーキ）
+fd2623	oreshki	オレーシキ（くるみ形の練乳クッキー）
+fd2624	kulich	クリーチ（ロシアの復活祭のパン）
+fd2625	pączki	ポンチキ（ポーランドのジャムドーナツ）
+fd2626	poppy seed roll	けしの実ロールケーキ
+fd2627	babka	バブカ
+fd2628	chimney cake	煙突ケーキ（クルトシュカラーチ）
+fd2629	milk tart	南アフリカのミルクタルト
+fd2630	kulfi	クルフィ（インドのアイス）
+fd2631	ras malai	ラスマライ
+fd2632	gajar ka halwa	ガジャルハルワ（にんじんの甘煮）
+fd2633	sooji halwa	スージーハルワ（セモリナの甘い練り菓子）
+fd2634	muhallebi	ムハレビ（中東のミルクプリン）
+fd2635	sütlaç	ストラッチ（トルコのライスプディング）
+fd2636	ashure	アシュレ（ノアのプディング）
+fd2637	dondurma	トルコアイス
+fd2638	umm ali	オムアリ（エジプトのパンプディング）
+fd2639	paskha	パスハ（復活祭のチーズ菓子）
+fd2640	barfi	バルフィ（インドのミルク菓子）
+fd2641	kaju katli	カジュカトリ（カシューナッツの菓子）
+fd2642	besan laddu	ベサンラドゥ（ひよこ豆粉の団子菓子）
+fd2643	soan papdi	ソーンパプディ（インドの糸状の菓子）
+fd2644	pişmaniye	ピシュマニエ（トルコの糸状の飴菓子）
+fd2646	zefir	ゼフィール（ロシアのマシュマロ）
+fd2647	krówki	クルフキ（ポーランドのミルクファッジ）
+fd2648	sirene	シレネ（ブルガリアの白チーズ）
+fd2649	kashkaval	カシュカヴァル
+fd2650	chechil	チェチル（燻製ひもチーズ）
+fd2652	falooda	ファルーダ
+fd2653	turmeric milk	ターメリックミルク
+fd2654	sahlab	サーレップ（蘭の根の粉入りホットミルク）
+fd2655	noon chai	ヌーンチャイ（カシミールのピンクのお茶）
+fd2656	Turkish tea	トルコの紅茶
+fd2657	Arabic coffee	アラビアコーヒー
+fd2658	South Indian filter coffee	南インドのフィルターコーヒー
+fd2661	lemon mint juice	ミントレモネード
+fd2662	West African ginger drink	西アフリカの生姜ドリンク
+fd2663	sbiten	ズビテニ（ロシアのはちみつスパイス飲料）
+fd2664	fireweed tea	ヤナギランのお茶
+fd2665	birch sap	白樺の樹液
+fd2666	tarragon soda	タラゴンソーダ
+fd2667	boza	ボザ（雑穀の発酵飲料）
+fd2668	slivovitz	スリヴォヴィッツ（プラムの蒸留酒）
+fd2669	şalgam	シャルガム（紫にんじんとかぶの発酵ジュース）
+fd2670	pink pickled turnips	ピンクのかぶの漬物
+fd2671	pickled tomatoes	トマトの漬物
+fd2673	muhammara	ムハンマラ（赤パプリカとくるみのディップ）
+fd2674	zhug	ズフグ（イエメンの青唐辛子ソース）
+fd2675	baobab fruit	バオバブの実
+fd2676	berbere	ベルベレ（エチオピアの唐辛子スパイス）
+fd2677	chana dal	チャナダール（挽き割りひよこ豆）
+fd2678	pigeon peas	キマメ
+fd2679	egusi seeds	エグシ（瓜の種）
+fd2681	teff	テフ
+fd2682	vermicelli noodles	バーミセリ（極細の小麦麺）
+fd2683	drumstick pods	モリンガのさや
+fd2684	bottle gourd	ユウガオの実
+fd2685	jute leaves	モロヘイヤ
+fd2686	grass carp	草魚
+fd2687	crucian carp	ふな
+fd2688	bighead carp	こくれん
+fd2689	mandarin fish	けつぎょ
+fd2690	Wuchang bream	武昌魚
+fd2691	snakehead fish	雷魚
+fd2692	ricefield eel	田うなぎ
+fd2693	pomfret	まながつお
+fd2694	grouper	はた
+fd2695	turbot	ターボット
+fd2696	halibut	おひょう
+fd2697	plaice	プレイス（ヨーロッパのかれい）
+fd2698	tongue sole	赤舌びらめ
+fd2699	Spanish mackerel	さわら
+fd2700	horse mackerel	あじ
+fd2701	yellowtail	ぶり
+fd2702	skipjack tuna	かつお
+fd2703	red snapper	レッドスナッパー
+fd2704	grey mullet	ぼら
+fd2705	swordfish	めかじき
+fd2706	monkfish	あんこう
+fd2707	haddock	ハドック
+fd2708	Alaska pollock	すけとうだら
+fd2709	hake	メルルーサ
+fd2710	black cod	銀だら
+fd2711	capelin (shishamo)	ししゃも
+fd2712	milkfish	サバヒー
+fd2713	pangasius	パンガシウス
+fd2714	barramundi	バラマンディ
+fd2715	rohu	ロフー（インドの鯉）
+fd2716	hilsa	ヒルサ
+fd2717	sturgeon	ちょうざめ
+fd2718	zander	ザンダー
+fd2719	freshwater perch	ヨーロピアンパーチ
+fd2720	smelt	きゅうりうお
+fd2721	icefish	しらうお
+fd2722	gilt-head bream	ヨーロッパへだい
+fd2723	bluefish	ブルーフィッシュ
+fd2724	Atlantic bonito	大西洋はがつお
+fd2725	stingray	あかえい
+fd2726	smoked eel	うなぎの燻製
+fd2727	smoked mackerel	さばの燻製
+fd2728	smoked trout	ますの燻製
+fd2729	smoked sprats	スプラットの燻製
+fd2730	gravlax	グラブラックス
+fd2731	sardines in tomato sauce	いわしのトマト煮缶
+fd2732	tinned mackerel	さば缶
+fd2733	tinned salmon	鮭缶
+fd2735	tinned cod liver	たらの肝の缶詰
+fd2737	salted cod roe (tarako)	たらこ
+fd2738	bottarga	からすみ
+fd2739	matjes herring	マーチェス（オランダの若にしん）
+fd2740	salted herring	塩漬けにしん
+fd2742	stockfish	ストックフィッシュ（干しだら）
+fd2743	dried pollock (hwangtae)	ファンテ（韓国の干しすけとうだら）
+fd2744	dried anchovies	煮干し
+fd2745	conger eel	あなご
+fd2746	mud carp	鯪魚（中国の小型の鯉）
+fd2747	sprat	スプラット
+fd2748	anchovies in vinegar (boquerones)	ボケロネス（いわしの酢漬け）
+fd2749	pla ra	プララー（タイの発酵魚）
+fd2750	anchovy paste	アンチョビペースト
+fd2751	chikuwa	ちくわ
+fd2752	kamaboko	かまぼこ
+fd2753	fish sausage	魚肉ソーセージ
+fd2754	Fuzhou stuffed fish balls	福州の肉入り魚団子
+fd2755	crispy fried fish skin	揚げ魚皮
+fd2756	fish crackers (kerupuk ikan)	クルプック・イカン（魚せんべい）
+fd2757	tiger prawn	ブラックタイガー
+fd2758	sweet shrimp (amaebi)	甘えび
+fd2759	northern prawn	ノーザンシュリンプ
+fd2760	small river shrimp	川えび
+fd2761	giant river prawn	おにてながえび
+fd2762	brown shrimp	ブラウンシュリンプ
+fd2763	langoustine	ラングスティーヌ
+fd2764	swimming crab	わたりがに
+fd2765	mud crab	のこぎりがに
+fd2766	brown crab	ブラウンクラブ
+fd2767	snow crab	ずわいがに
+fd2768	soft-shell crab	ソフトシェルクラブ
+fd2769	blood cockles	はいがい（赤貝の仲間）
+fd2770	freshwater clams	しじみ
+fd2771	pen shell scallop	たいらぎ
+fd2772	surf clam	ほっき貝
+fd2773	whelk	つぶ貝
+fd2774	babylon snail	ばい貝
+fd2775	baby octopus	いいだこ
+fd2776	baby squid	小いか
+fd2777	tiny dried shrimp	干しあみえび
+fd2778	dried cuttlefish	干し甲いか
+fd2779	salted fermented shrimp (saeujeot)	アミの塩辛
+fd2780	prawn balls	えび団子
+fd2781	cuttlefish balls	いか団子
+fd2783	sweet and sour fish	魚の甘酢あんかけ
+fd2784	West Lake fish in vinegar sauce	西湖酢魚
+fd2785	fish fillets in tomato broth	魚のトマトスープ煮
+fd2787	steamed hairy crab	蒸し上海がに
+fd2788	drunken crab	酔っぱらいがに
+fd2789	stir-fried squid	いかの強火炒め
+fd2790	steamed egg with clams	あさりの茶碗蒸し
+fd2791	yusheng raw fish salad	魚生（シンガポールの正月の刺身サラダ）
+fd2792	salt-grilled fish (shioyaki)	魚の塩焼き
+fd2793	teriyaki yellowtail	ぶりの照り焼き
+fd2794	fish simmered in sweet soy (nitsuke)	煮魚
+fd2795	breaded fried horse mackerel (aji fry)	アジフライ
+fd2797	spicy stir-fried octopus (nakji bokkeum)	ナクチポックム（手長だこの辛味炒め）
+fd2798	spicy braised ribbonfish (galchi jorim)	カルチジョリム（たちうおの辛味煮）
+fd2799	grilled mackerel	焼きさば
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	ミョルチポックム（煮干し炒め）
+fd2801	stir-fried fish cake (eomuk bokkeum)	オムクポックム（韓国風練り物炒め）
+fd2803	pulpo a la gallega	たこのガリシア風
+fd2804	fried small fish (pescaíto frito)	小魚のフリット
+fd2805	fish escabeche	魚のエスカベッシュ
+fd2806	aguachile	アグアチレ（メキシコの辛いえびマリネ）
+fd2807	Mexican shrimp cocktail	メキシコ風えびのカクテル
+fd2808	grilled sardines	いわしのグリル
+fd2809	moules marinières	ムール貝の白ワイン蒸し
+fd2810	moules-frites	ムールフリット
+fd2811	sole meunière	舌びらめのムニエル
+fd2812	brandade	ブランダード
+fd2813	fritto misto di mare	魚介のフリット
+fd2814	masala fish fry	インド風スパイスフライドフィッシュ
+fd2815	fish tikka	フィッシュティッカ
+fd2816	masgouf	マスグーフ（イラクの鯉の炙り焼き）
+fd2817	ikan bakar	イカンバカール（インドネシアの焼き魚）
+fd2818	pepes ikan	ペペスイカン（魚のバナナの葉包み焼き）
+fd2819	pecel lele	ペチェルレレ（揚げなまずのサンバル添え）
+fd2820	sambal prawns	えびのサンバル炒め
+fd2821	Thai steamed fish with lime	タイ風魚のライム蒸し
+fd2823	yum talay	ヤムタレー（タイの海鮮サラダ）
+fd2824	bacalhau à Brás	バカリャウ・ア・ブラス（干しだらとポテトの卵とじ）
+fd2825	bacalhau com natas	バカリャウ・コン・ナタス（干しだらのグラタン）
+fd2827	fish in aspic (zalivnaya ryba)	魚の煮こごり
+fd2828	fish cutlets (kotlety)	魚のメンチカツ
+fd2829	herring in cream sauce	にしんのクリームソース漬け
+fd2831	fried mussels (midye tava)	ムール貝のフライ
+fd2832	fried anchovies (hamsi tava)	かたくちいわしのから揚げ
+fd2833	grilled octopus	たこのグリル
+fd2834	salt-baked fish	魚の塩釜焼き
+fd2835	shrimp casserole (karides güveç)	えびの土鍋焼き（カリデス・ギュヴェチ）
+fd2836	fish pie	フィッシュパイ
+fd2837	potato fishcakes	魚とじゃがいものコロッケ
+fd2838	prawn cocktail	えびのカクテル
+fd2839	crab cakes	クラブケーキ
+fd2840	tuna salad	ツナサラダ
+fd2841	seafood boil	シーフードボイル
+fd2842	spicy fish stew (maeuntang)	メウンタン（韓国の辛い魚鍋）
+fd2843	dried pollock soup (bugeoguk)	プゴク（干しだらのスープ）
+fd2844	fish cake soup (eomuk tang)	オムクタン（韓国のおでん汁）
+fd2845	miso soup with clams	あさりの味噌汁
+fd2846	moqueca	ムケッカ
+fd2847	caldeirada	カルデイラーダ（ポルトガルの魚介煮込み）
+fd2848	fish tagine with chermoula	魚のタジン
+fd2849	seafood hotpot	海鮮鍋
+fd2850	Bengali mustard fish curry	ベンガル風マスタードフィッシュカレー
+fd2851	asam pedas fish	アサムペダス（酸っぱ辛い魚カレー）
+fd2852	maki rolls	巻き寿司
+fd2853	chirashi sushi	ちらし寿司
+fd2854	California roll	カリフォルニアロール
+fd2855	tempura rice bowl (tendon)	天丼
+fd2856	tuna mayonnaise rice ball	ツナマヨおにぎり
+fd2857	raw fish bibimbap (hoedeopbap)	フェドッパプ（韓国の刺身ビビンバ）
+fd2858	poke bowl	ポケ丼
+fd2859	prawn fried rice	えびチャーハン
+fd2860	fried rice with salted fish and chicken	塩漬け魚と鶏肉のチャーハン
+fd2861	black rice with squid ink (arroz negro)	いか墨のパエリア
+fd2862	seafood risotto	シーフードリゾット
+fd2863	arroz de marisco	アロス・デ・マリスコ（ポルトガルの海鮮リゾット）
+fd2864	sayadieh	サヤディーヤ（アラブの魚ご飯）
+fd2865	prawn biryani	えびのビリヤニ
+fd2866	jambalaya	ジャンバラヤ
+fd2867	prawn wonton noodles	えびワンタン麺
+fd2868	fish ball noodles	魚団子の麺
+fd2869	clam glass noodles	あさりと春雨のスープ
+fd2871	clam knife-cut noodles (bajirak kalguksu)	パジラクカルグクス（あさりの手打ち麺）
+fd2872	spaghetti with clams (vongole)	ボンゴレ
+fd2873	seafood spaghetti	シーフードスパゲッティ
+fd2874	tuna pasta bake	ツナのパスタグラタン
+fd2875	fideuà	フィデウア（パスタのパエリア）
+fd2876	Spanish mackerel dumplings	さわら餃子
+fd2877	crab roe soup dumplings	かにみそ小籠包
+fd2878	tuna sandwich	ツナサンド
+fd2879	bagel with smoked salmon	スモークサーモンのベーグルサンド
+fd2880	lobster roll	ロブスターロール
+fd2881	herring sandwich (Fischbrötchen)	にしんのサンドイッチ
+fd2882	fish tacos	フィッシュタコス
+fd2883	tuna empanada	ツナのエンパナーダ
+fd2884	rasstegai	ラステガイ（ロシアの魚入りピロシキ）
+fd2885	blini with caviar	キャビアのせブリヌイ
+fd2886	prawn toast	えびトースト
+fd2888	griddled squid skewers	いかの鉄板串焼き
+fd2889	acarajé	アカラジェ
+fd2890	fish burger	フィッシュバーガー
+fd2891	garlic scapes	にんにくの芽
+fd2892	blanched garlic shoots	黄にんにくの芽
+fd2893	Chinese chive flowers	花にら
+fd2894	rakkyo bulbs	らっきょう
+fd2895	wild Chinese garlic	のびる
+fd2896	Mongolian chives	沙葱（モンゴルの野生ねぎ）
+fd2897	single-clove garlic	一片種にんにく
+fd2898	black garlic	黒にんにく
+fd2899	sweet onion	スイートオニオン
+fd2900	ramps	ランプ（北米の行者にんにく）
+fd2901	calçots	カルソッツ
+fd2902	Shanghai bok choy	チンゲン菜
+fd2903	baby pak choi greens	チンゲン菜の若菜
+fd2904	tatsoi	タアサイ
+fd2905	purple choy sum	紅菜苔
+fd2906	broccoli rabe	チーマ・ディ・ラーパ
+fd2907	baby mustard buds	子持ち高菜
+fd2908	fresh mustard stem	生ザーサイ
+fd2909	root mustard	根からし菜
+fd2910	heading mustard	結球からし菜
+fd2911	pointed cabbage	とんがりキャベツ
+fd2912	savoy cabbage	ちりめんキャベツ
+fd2913	spring greens	スプリンググリーン（春キャベツの若葉）
+fd2914	collard greens	コラードグリーン
+fd2915	cavolo nero	カーボロネロ
+fd2916	purple sprouting broccoli	紫スプラウティングブロッコリー
+fd2917	loose-curd cauliflower	カリフローレ
+fd2918	mizuna	水菜
+fd2919	komatsuna	小松菜
+fd2920	radish greens	大根の葉
+fd2921	green radish	青大根
+fd2922	watermelon radish	紅芯大根
+fd2923	chonggak radish	アルタリ大根（韓国の小大根）
+fd2924	swede	ルタバガ
+fd2925	radish sprouts	かいわれ大根
+fd2926	broccoli sprouts	ブロッコリースプラウト
+fd2927	wild rocket	セルバチコ
+fd2928	frozen broccoli	冷凍ブロッコリー
+fd2929	eddoes	小芋
+fd2930	betel-nut taro	檳榔芋（大きなタロイモ）
+fd2931	ube	ウベ（紫山芋）
+fd2932	honey sweet potato	蜜芋
+fd2933	white-fleshed sweet potato	白いさつまいも
+fd2934	waxy potato	粘質のじゃがいも
+fd2935	purple potato	紫じゃがいも
+fd2936	chuño	チューニョ（アンデスの凍結乾燥じゃがいも）
+fd2937	instant mashed potato	インスタントマッシュポテト
+fd2938	frozen chips	冷凍フライドポテト
+fd2939	baby carrots	ベビーキャロット
+fd2940	purple carrot	紫にんじん
+fd2941	arrowroot	クズウコン
+fd2942	kudzu root	葛の根
+fd2943	yacon	ヤーコン
+fd2944	arracacha	アラカチャ
+fd2945	oca	オカ（アンデスの芋）
+fd2946	salsify	サルシファイ
+fd2947	parsley root	根パセリ
+fd2948	lotus rootlets	れんこんの若い地下茎
+fd2949	Chinese artichoke	ちょろぎ
+fd2950	bellflower root	トラジ（桔梗の根）
+fd2951	yam bulbils	むかご
+fd2952	dried Chinese yam slices	乾燥山芋のスライス
+fd2953	dried shredded daikon	切り干し大根
+fd2954	winter bamboo shoots	冬たけのこ
+fd2955	spring bamboo shoots	春たけのこ
+fd2956	dried bamboo shoots	干したけのこ
+fd2957	tinned bamboo shoots	たけのこの缶詰
+fd2958	menma	メンマ
+fd2959	beefsteak tomato	ビーフステーキトマト
+fd2960	plum tomato	プラムトマト
+fd2961	heirloom tomato	エアルームトマト
+fd2962	tinned tomatoes	トマト缶
+fd2963	tomatillo	トマティーヨ
+fd2964	yellow bell pepper	黄パプリカ
+fd2965	roasted peppers in a jar	焼きパプリカの瓶詰め
+fd2966	piquillo peppers	ピキージョピーマン
+fd2967	long Chinese aubergine	長なす
+fd2968	round aubergine	丸なす
+fd2969	Thai eggplant	タイなす
+fd2970	pea eggplant	スズメナス
+fd2971	jiló	ジロ（ブラジルの苦いなす）
+fd2972	dried aubergine shells	干しなす
+fd2973	ridge gourd	とかどへちま
+fd2974	snake gourd	へびうり
+fd2975	ivy gourd	ヤサイカラスウリ
+fd2976	pointed gourd	パルワル（インドの小さな瓜）
+fd2977	tinda	ティンダ（インドの丸い瓜）
+fd2978	white bitter melon	白ゴーヤ
+fd2979	kanpyo	かんぴょう
+fd2980	pattypan squash	パティパンかぼちゃ
+fd2981	spaghetti squash	そうめんかぼちゃ
+fd2982	red kuri squash	赤皮栗かぼちゃ
+fd2983	tinned pumpkin purée	かぼちゃピューレの缶詰
+fd2984	English cucumber	ヨーロッパきゅうり
+fd2985	northern Chinese field cucumber	中国華北の露地きゅうり
+fd2986	old cucumber	完熟きゅうり
+fd2987	snake melon	しろうり
+fd2988	maxixe	マシシェ（西インドきゅうり）
+fd2989	waxy corn	もちとうもろこし
+fd2990	vacuum-packed corn cob	真空パックのとうもろこし
+fd2991	frozen sweetcorn	冷凍コーン
+fd2992	tinned hominy	ホミニーの缶詰
+fd2993	choclo	チョクロ（ペルーの大粒とうもろこし）
+fd2994	frozen peas	冷凍グリーンピース
+fd2995	sugar snap peas	スナップえんどう
+fd2996	haricots verts	極細いんげん
+fd2997	wax beans	黄色いいんげん
+fd2998	romano beans	モロッコいんげん
+fd2999	northeast Chinese fat beans	中国東北の肉厚いんげん
+fd3000	runner beans	べにばないんげん
+fd3001	tinned green beans	いんげんの缶詰
+fd3002	dried long beans	干しささげ
+fd3003	hyacinth beans	ふじ豆
+fd3004	winged beans	四角豆
+fd3005	romaine lettuce	ロメインレタス
+fd3006	butterhead lettuce	サラダ菜
+fd3007	little gem lettuce	ミニロメインレタス
+fd3008	lamb's lettuce	マーシュ
+fd3009	radicchio	トレビス
+fd3010	Belgian endive	アンディーブ
+fd3011	escarole	エスカロール
+fd3012	celtuce leaves	茎レタスの葉
+fd3013	dried celtuce stems	山くらげ
+fd3014	ice plant	アイスプラント
+fd3015	baby spinach	ベビーほうれん草
+fd3016	frozen spinach	冷凍ほうれん草
+fd3017	beet greens	ビーツの葉
+fd3018	red amaranth	赤いヒユ菜
+fd3019	Okinawan spinach	金時草
+fd3020	katuk	アマメシバ
+fd3021	cassava leaves	キャッサバの葉
+fd3022	papaya leaves	パパイヤの葉
+fd3023	taro leaves	里芋の葉
+fd3024	pumpkin vine tips	かぼちゃのつる先
+fd3025	moringa leaves	モリンガの葉
+fd3026	fresh fenugreek leaves	生のフェヌグリークの葉
+fd3027	gongura	ゴングラ（ローゼルの葉）
+fd3028	water snowflake stems	水蓮菜
+fd3029	water shield	じゅんさい
+fd3030	cardoon	カルドン
+fd3031	Chinese celery	中国セロリ
+fd3032	water dropwort	せり
+fd3033	seleng wormwood stems	タカヨモギの茎
+fd3034	Nanking chrysanthemum leaves	菊花脳（南京の菊の若葉）
+fd3035	bur clover greens	ウマゴヤシの若葉
+fd3036	jambu	ジャンブー（しびれる香草）
+fd3037	white asparagus	ホワイトアスパラガス
+fd3038	samphire	シーアスパラガス
+fd3039	agretti	アグレッティ
+fd3040	cattail shoots	ガマの若芽
+fd3041	fennel bulb	フェンネルの株
+fd3042	artichoke hearts in oil	アーティチョークのオイル漬け
+fd3043	caperberries	ケイパーベリー
+fd3044	black bean sprouts	黒豆もやし
+fd3045	alfalfa sprouts	アルファルファ
+fd3046	peanut sprouts	ピーナッツもやし
+fd3047	microgreens	マイクログリーン
+fd3048	Kalamata olives	カラマタオリーブ
+fd3049	stuffed olives	詰め物入りオリーブ
+fd3050	dried vegetable flakes	乾燥野菜
+fd3051	portobello mushroom	ポートベローマッシュルーム
+fd3052	chestnut mushroom	ブラウンマッシュルーム
+fd3053	phoenix oyster mushroom	うすひらたけ
+fd3054	golden oyster mushroom	たもぎたけ
+fd3055	white beech mushroom	白ぶなしめじ
+fd3056	seafood mushroom	海鮮茸（柄の長いしめじ）
+fd3057	almond mushroom	姫まつたけ
+fd3058	honey mushroom	ならたけ
+fd3059	saffron milk cap	アカハツタケ
+fd3060	bluing bolete	見手青（青く変色するイグチ）
+fd3061	ganba fungus	干巴菌（雲南の香りきのこ）
+fd3062	desert truffle	砂漠トリュフ
+fd3063	cordyceps flowers	虫草花（さなぎたけ）
+fd3064	golden ear fungus	金耳（黄金色のきくらげ）
+fd3065	nostoc	イシクラゲ
+fd3066	fat choy	髪菜
+fd3067	tinned mushrooms	マッシュルームの缶詰
+fd3068	crispy shiitake chips	しいたけチップス
+fd3069	lima beans	ライマ豆
+fd3070	cannellini beans	カネリーニ豆
+fd3071	navy beans	ネイビービーンズ
+fd3072	pinto beans	うずら豆
+fd3073	carioca beans	カリオカ豆
+fd3074	borlotti beans	ボルロッティ豆
+fd3075	gigantes beans	ギガンテス豆
+fd3076	black-eyed peas	黒目豆
+fd3077	green lentils	緑レンズ豆
+fd3078	Puy lentils	ル・ピュイのレンズ豆
+fd3079	dried peas	乾燥えんどう豆
+fd3080	split peas	挽き割りえんどう豆
+fd3081	dried fava beans	乾燥そら豆
+fd3082	mushy peas	マッシーピー
+fd3083	refried beans	リフライドビーンズ
+fd3084	baked beans in tomato sauce	ベイクドビーンズ
+fd3085	tinned chickpeas	ひよこ豆の缶詰
+fd3086	tinned kidney beans	赤いんげん豆の缶詰
+fd3087	tinned mixed beans	ミックスビーンズの缶詰
+fd3088	dried mixed beans	乾燥ミックスビーンズ
+fd3090	Indian aster greens	よめな
+fd3091	lamb's quarters	シロザ
+fd3092	sow thistle	ノゲシ
+fd3093	cudweed	ははこぐさ
+fd3094	elm seeds	ニレの若い実
+fd3096	mallow leaves	冬葵の葉
+fd3097	aralia shoots	たらの芽
+fd3098	fuki stalks	ふき
+fd3099	ostrich fern fiddleheads	こごみ
+fd3100	vegetable fern	クワレシダ
+fd3101	cha-om	チャオム（タイの香りの強い若葉）
+fd3102	gotu kola	ツボクサ
+fd3103	flat-leaf parsley	イタリアンパセリ
+fd3104	curly parsley	カーリーパセリ
+fd3105	dried oregano	ドライオレガノ
+fd3106	dried mint	ドライミント
+fd3107	huacatay	ワカタイ（ペルーの香草）
+fd3108	holy basil	ホーリーバジル
+fd3109	lemon basil	レモンバジル
+fd3110	rice paddy herb	リモノフィラ（ベトナムの香草）
+fd3111	mitsuba	三つ葉
+fd3112	red shiso	赤じそ
+fd3113	wild betel leaf	ロットの葉（ハイゴショウ）
+fd3114	betel leaf	キンマの葉
+fd3115	coriander root	パクチーの根
+fd3116	salam leaves	サラムリーフ
+fd3117	epazote	エパソーテ
+fd3118	hoja santa	オハサンタ
+fd3119	long green pepper	長い青唐辛子
+fd3120	twisted green chilli	螺絲椒（ねじれた青唐辛子）
+fd3121	Hangzhou pepper	杭州の青唐辛子
+fd3122	thin long chilli	細長い唐辛子
+fd3123	shishito peppers	ししとう
+fd3124	erjingtiao chilli	二荊条（四川の唐辛子）
+fd3125	jalapeño	ハラペーニョ
+fd3126	poblano	ポブラノ
+fd3127	Scotch bonnet	スコッチボネット
+fd3128	ají amarillo	アヒ・アマリージョ
+fd3129	pepperoncini	ペペロンチーニ（青唐辛子の酢漬け）
+fd3130	young ginger	新生姜
+fd3131	myoga	みょうが
+fd3132	fingerroot	クラチャイ
+fd3133	fresh turmeric	生ターメリック
+fd3134	suan cai	酸菜（白菜の発酵漬け）
+fd3135	pickled mustard greens	からし菜の古漬け
+fd3136	preserved root mustard	根からし菜の漬物
+fd3137	Tianjin preserved cabbage	冬菜（天津の白菜漬け）
+fd3138	Yibin yacai	芽菜（宜賓の刻み漬け菜）
+fd3139	preserved olive vegetable	橄欖菜（オリーブとからし菜の漬物）
+fd3140	soy-pickled cucumber	きゅうりの醤油漬け
+fd3141	assorted soy pickles	醤油漬けの盛り合わせ
+fd3142	Sichuan pickled ginger	四川風生姜の漬物
+fd3143	pickled rakkyo	らっきょうの甘酢漬け
+fd3144	beni shoga	紅生姜
+fd3145	fukujinzuke	福神漬け
+fd3146	nukazuke	ぬか漬け
+fd3147	asazuke	浅漬け
+fd3148	narazuke	奈良漬け
+fd3149	cucumber kimchi	オイキムチ
+fd3150	green onion kimchi	ねぎキムチ
+fd3151	white kimchi	白キムチ
+fd3152	dongchimi	トンチミ（大根の水キムチ）
+fd3153	pickled perilla leaves	えごまの葉キムチ
+fd3154	giardiniera	ジャルディニエラ
+fd3155	bread and butter pickles	甘酢きゅうりピクルス
+fd3156	lightly salted cucumbers	きゅうりの浅い塩漬け
+fd3157	pickled beetroot	ビーツの酢漬け
+fd3158	pickled red cabbage	紫キャベツの酢漬け
+fd3159	pickled turnips	かぶの漬物
+fd3160	pickled aubergine	なすの漬物
+fd3161	makdous	マクドゥース（詰め物をしたなすのオイル漬け）
+fd3162	brined vine leaves	ぶどうの葉の塩漬け
+fd3163	curtido	クルティード（中米のキャベツ漬け）
+fd3164	acar	アチャル（インドネシアの甘酢漬け）
+fd3165	kelp knots	結び昆布
+fd3166	wakame stems	茎わかめ
+fd3167	mekabu	めかぶ
+fd3168	mozuku	もずく
+fd3169	aonori	青のり
+fd3170	dried green laver	苔条（中国の干し青海苔）
+fd3171	arame	あらめ
+fd3172	tengusa	天草
+fd3173	eucheuma	キリンサイ
+fd3174	dulse	ダルス
+fd3175	shio kombu	塩昆布
+fd3176	nori tsukudani	海苔の佃煮
+fd3177	laverbread	レイバーブレッド（ウェールズの海苔ペースト）
+fd3178	risotto alla milanese	ミラノ風リゾット
+fd3179	mushroom risotto	きのこのリゾット
+fd3180	Mexican red rice	メキシカンライス
+fd3181	arroz con pollo	アロス・コン・ポジョ（鶏の炊き込みご飯）
+fd3182	gallo pinto	ガジョピント（コスタリカの豆ご飯）
+fd3183	cacio e pepe	カチョエペペ
+fd3184	penne all'arrabbiata	ペンネアラビアータ
+fd3185	amatriciana	アマトリチャーナ
+fd3186	fettuccine Alfredo	フェットチーネ・アルフレード
+fd3187	spaghetti and meatballs	ミートボールスパゲッティ
+fd3188	pasta alla Norma	ノルマ風パスタ（なすとトマト）
+fd3189	Käsespätzle	ケーゼシュペッツレ
+fd3190	tinned spaghetti	スパゲッティの缶詰
+fd3191	spaghetti alla puttanesca	プッタネスカ
+fd3192	spinach and ricotta ravioli	ほうれん草とリコッタのラビオリ
+fd3193	coxinha	コシーニャ
+fd3194	pastel	パステル（ブラジルの揚げパイ）
+fd3195	BLT sandwich	BLTサンド
+fd3196	egg mayonnaise sandwich	卵マヨネーズサンド
+fd3197	chicken sandwich	チキンサンド
+fd3198	turkey sandwich	ターキーサンド
+fd3199	peanut butter and jelly sandwich	ピーナッツバターとジャムのサンドイッチ
+fd3200	Reuben sandwich	ルーベンサンド
+fd3201	Philly cheesesteak	フィリーチーズステーキ
+fd3202	submarine sandwich	サブマリンサンド
+fd3203	panini	パニーニ
+fd3204	Cuban sandwich	キューバサンド
+fd3205	croque-monsieur	クロックムッシュ
+fd3206	bacon sandwich	ベーコンサンド
+fd3207	breakfast muffin sandwich	朝食マフィンサンド
+fd3208	chicken wrap	チキンラップ
+fd3209	cheese on toast	チーズトースト
+fd3210	beans on toast	ベイクドビーンズのせトースト
+fd3211	bruschetta	ブルスケッタ
+fd3212	pan con tomate	パン・コン・トマテ
+fd3213	smørrebrød	スモーブロー
+fd3214	bifana	ビファーナ（ポルトガルの豚肉サンド）
+fd3215	choripán	チョリパン
+fd3216	torta	トルタ（メキシコのサンドイッチ）
+fd3217	fajitas	ファヒータ
+fd3218	enchiladas	エンチラーダ
+fd3219	Brazilian tapioca crepe	ブラジルのタピオカクレープ
+fd3220	Cornish pasty	コーニッシュパスティ
+fd3221	steak and kidney pie	ステーキ・アンド・キドニーパイ
+fd3222	chicken pot pie	チキンポットパイ
+fd3223	sausage roll	ソーセージロール
+fd3224	Yorkshire pudding	ヨークシャープディング
+fd3225	buttermilk biscuits	アメリカ式のビスケット
+fd3226	tuna melt	ツナメルト
+fd3227	pastrami on rye	パストラミサンド
+fd3228	French dip sandwich	フレンチディップサンド
+fd3229	sloppy joe	スロッピージョー
+fd3230	po' boy	ポーボーイ
+fd3231	croque-madame	クロックマダム
+fd3232	chip butty	フライドポテトサンド
+fd3233	Welsh rarebit	ウェルシュラビット（チーズソースのトースト）
+fd3234	taquitos	タキートス
+fd3235	breakfast burrito	朝食ブリトー
+fd3236	cachapa	カチャパ（ベネズエラのとうもろこしパンケーキ）
+fd3237	vol-au-vent	ヴォローヴァン
+fd3238	oatcakes	オートケーキ
+fd3239	leek and potato soup	リーキとじゃがいものスープ
+fd3240	creamy salmon soup	サーモンのクリームスープ
+fd3241	broccoli cheese soup	ブロッコリーチーズスープ
+fd3242	carrot soup	にんじんのスープ
+fd3243	caldo verde	カルド・ヴェルデ
+fd3244	salmorejo	サルモレホ
+fd3245	tortilla soup	トルティーヤスープ
+fd3246	pozole	ポソレ
+fd3247	black bean soup	黒豆のスープ
+fd3248	Scotch broth	スコッチブロス
+fd3249	cream of asparagus soup	アスパラガスのクリームスープ
+fd3250	cauliflower soup	カリフラワーのスープ
+fd3251	pasta e fagioli	パスタ・エ・ファジョーリ
+fd3252	tortellini in brodo	トルテッリーニのブロード
+fd3253	ajiaco	アヒアコ（コロンビアの鶏とじゃがいものスープ）
+fd3254	beef and ale stew	牛肉のエール煮込み
+fd3255	pot roast	ポットロースト
+fd3256	gumbo	ガンボ
+fd3257	blanquette de veau	仔牛のブランケット
+fd3258	pot-au-feu	ポトフ
+fd3259	osso buco	オッソブーコ
+fd3260	chicken cacciatore	鶏のカチャトーラ
+fd3261	sauerbraten	ザウアーブラーテン
+fd3262	beef rouladen	牛肉のルーラーデン
+fd3263	fårikål	フォーリコール（ノルウェーの羊肉とキャベツの煮込み）
+fd3264	cocido madrileño	コシード・マドリレーニョ
+fd3265	fabada	ファバダ
+fd3266	birria	ビリア
+fd3267	ají de gallina	アヒ・デ・ガジーナ（ペルーの鶏のクリーム煮）
+fd3268	Lancashire hotpot	ランカシャー・ホットポット
+fd3269	sausage casserole	ソーセージのキャセロール
+fd3270	chicken and dumplings	チキン・アンド・ダンプリングス
+fd3271	choucroute garnie	シュークルート
+fd3272	Tafelspitz	ターフェルシュピッツ
+fd3273	locro	ロクロ（アルゼンチンのとうもろこし煮込み）
+fd3274	full English breakfast	フル・イングリッシュ・ブレックファスト
+fd3275	shepherd's pie	シェパーズパイ
+fd3276	cottage pie	コテージパイ
+fd3277	bangers and mash	ソーセージとマッシュポテト
+fd3278	toad in the hole	トード・イン・ザ・ホール
+fd3279	beef Wellington	ビーフ・ウェリントン
+fd3280	bacon and cabbage	ベーコンとキャベツの煮込み
+fd3281	steak frites	ステックフリット
+fd3282	cotoletta alla milanese	ミラノ風カツレツ
+fd3283	chicken parmigiana	チキンパルミジャーナ
+fd3284	Frikadellen	フリカデレ（ドイツのハンバーグ）
+fd3285	Zürcher Geschnetzeltes	チューリヒ風仔牛のクリーム煮
+fd3286	Swedish meatballs	スウェーデン風ミートボール
+fd3287	flæskesteg	フレスケスタイ（デンマークの皮付きローストポーク）
+fd3288	buffalo wings	バッファローウィング
+fd3289	stuffing	スタッフィング
+fd3290	carnitas	カルニータス
+fd3291	al pastor	アル・パストール
+fd3292	carne asada	カルネ・アサーダ
+fd3293	asado	アサード
+fd3294	lomo saltado	ロモ・サルタード
+fd3295	pollo a la brasa	ポジョ・ア・ラ・ブラサ（ペルーのローストチキン）
+fd3296	corned beef hash	コンビーフハッシュ
+fd3297	coronation chicken	コロネーションチキン
+fd3298	saltimbocca	サルティンボッカ
+fd3299	Jägerschnitzel	イェーガーシュニッツェル
+fd3300	chicken-fried steak	チキンフライドステーキ
+fd3301	biscuits and gravy	ビスケットのグレイビーソースがけ
+fd3302	chicken and waffles	チキン・アンド・ワッフル
+fd3303	pigs in blankets	ソーセージのベーコン巻き
+fd3304	ropa vieja	ロパ・ビエハ
+fd3305	cordon bleu	コルドン・ブルー
+fd3306	rollmops	ロールモップス
+fd3307	bacon and eggs	ベーコンエッグ
+fd3308	ham and cheese omelette	ハムチーズオムレツ
+fd3309	chilaquiles	チラキレス
+fd3310	Cobb salad	コブサラダ
+fd3311	Waldorf salad	ウォルドーフサラダ
+fd3312	chicken salad	チキンサラダ
+fd3313	grated carrot salad	キャロットラペ
+fd3314	German cucumber salad	ドイツ風きゅうりサラダ
+fd3315	colcannon	コルカノン
+fd3316	braised red cabbage	紫キャベツの煮込み
+fd3317	creamed spinach	クリームドスピナッチ
+fd3318	crispy fried onions	フライドオニオン
+fd3319	gratin dauphinois	グラタン・ドフィノワ
+fd3320	rösti	レシュティ
+fd3321	Bratkartoffeln	ジャーマンポテト
+fd3322	patatas bravas	パタタス・ブラバス
+fd3323	aubergine parmigiana	なすのパルミジャーナ
+fd3324	caponata	カポナータ
+fd3325	tostones	トストーネス（揚げ青プランテン）
+fd3326	farofa	ファロファ
+fd3327	papa a la huancaína	パパ・ア・ラ・ワンカイーナ
+fd3328	three-bean salad	三種の豆のサラダ
+fd3329	celeriac remoulade	セロリアックのレムラード
+fd3330	panzanella	パンツァネッラ
+fd3331	bubble and squeak	バブル・アンド・スクイーク
+fd3332	creamed corn	クリームドコーン
+fd3333	green bean casserole	いんげんのキャセロール
+fd3334	sweet potato casserole	さつまいものキャセロール
+fd3335	stuffed mushrooms	マッシュルームの詰め物焼き
+fd3336	chiles rellenos	チレス・レジェノス
+fd3337	elote	エローテ（メキシコの焼きとうもろこし）
+fd3338	mozzarella sticks	モッツァレラスティック
+fd3339	raclette	ラクレット
+fd3340	esquites	エスキテス（メキシコのカップコーン）
+fd3341	tequeños	テケーニョス（ベネズエラの揚げチーズスティック）
+fd3342	salchipapas	サルチパパ
+fd3343	poutine	プーティン
+fd3344	chilli cheese fries	チリチーズフライ
+fd3345	sweet potato fries	さつまいものフライ
+fd3346	potato tots	テイタートッツ
+fd3347	popcorn chicken	ポップコーンチキン
+fd3348	veggie burger	ベジバーガー
+fd3349	Hawaiian pizza	ハワイアンピザ
+fd3350	quattro formaggi pizza	クアトロフォルマッジ
+fd3351	mushroom pizza	きのこのピザ
+fd3352	deep-dish pizza	シカゴピザ
+fd3353	chilli dog	チリドッグ
+fd3354	salt and vinegar crisps	ソルトビネガー味のポテトチップス
+fd3355	cheese and onion crisps	チーズオニオン味のポテトチップス
+fd3356	sour cream and onion crisps	サワークリームオニオン味のポテトチップス
+fd3357	pretzel sticks	スティックプレッツェル
+fd3358	peanut puffs	ピーナッツパフ
+fd3359	buttered popcorn	バターポップコーン
+fd3360	honey roasted peanuts	ハニーローストピーナッツ
+fd3361	granola bar	グラノーラバー
+fd3362	crispy rice treats	マシュマロライスクリスピー
+fd3363	Victoria sponge	ヴィクトリアスポンジケーキ
+fd3364	lemon drizzle cake	レモンドリズルケーキ
+fd3365	coffee and walnut cake	コーヒーとくるみのケーキ
+fd3366	Swiss roll	ロールケーキ
+fd3367	jam doughnut	ジャムドーナツ
+fd3368	mince pies	ミンスパイ
+fd3369	hot cross buns	ホットクロスバンズ
+fd3370	flapjack	フラップジャック（英国のオーツバー）
+fd3371	apple crumble	アップルクランブル
+fd3372	banoffee pie	バノフィーパイ
+fd3373	jaffa cakes	ジャファケーキ
+fd3374	ginger biscuits	ジンジャービスケット
+fd3375	tarte tatin	タルトタタン
+fd3376	galette des rois	ガレット・デ・ロワ
+fd3377	yule log	ブッシュ・ド・ノエル
+fd3378	opera cake	オペラ
+fd3379	clafoutis	クラフティ
+fd3380	palmiers	パルミエ
+fd3381	almond croissant	アーモンドクロワッサン
+fd3382	Mont Blanc	モンブラン
+fd3383	Sachertorte	ザッハトルテ
+fd3384	Kaiserschmarrn	カイザーシュマーレン
+fd3385	Vanillekipferl	バニラキプフェル
+fd3386	Baumkuchen	バウムクーヘン
+fd3387	streusel cake	シュトロイゼルクーヘン
+fd3388	lebkuchen	レープクーヘン
+fd3389	cannoli	カンノーリ
+fd3390	amaretti	アマレッティ
+fd3391	ladyfingers	フィンガービスケット
+fd3392	roscón de reyes	ロスコン・デ・レジェス
+fd3393	Basque cheesecake	バスクチーズケーキ
+fd3394	cardamom buns	カルダモンロール
+fd3395	semla	セムラ
+fd3396	chocolate chip cookies	チョコチップクッキー
+fd3397	oatmeal raisin cookies	オートミールレーズンクッキー
+fd3398	s'mores	スモア
+fd3399	graham crackers	グラハムクラッカー
+fd3400	chocolate muffin	チョコレートマフィン
+fd3401	angel food cake	エンジェルフードケーキ
+fd3402	New York cheesecake	ニューヨークチーズケーキ
+fd3403	key lime pie	キーライムパイ
+fd3404	blueberry pie	ブルーベリーパイ
+fd3405	butter tarts	バタータルト
+fd3406	alfajores	アルファホーレス
+fd3407	lamington	ラミントン
+fd3408	pavlova	パブロバ
+fd3409	Anzac biscuits	アンザックビスケット
+fd3410	Bakewell tart	ベイクウェルタルト
+fd3411	treacle tart	トリークルタルト
+fd3412	fig rolls	いちじくのクッキー（フィグロール）
+fd3413	pandoro	パンドーロ
+fd3414	peanut butter cookies	ピーナッツバタークッキー
+fd3415	snickerdoodles	スニッカードゥードル
+fd3416	pineapple upside-down cake	パイナップルのアップサイドダウンケーキ
+fd3417	beignets	ベニエ
+fd3418	pain aux raisins	パン・オ・レザン
+fd3419	gugelhupf	クグロフ
+fd3420	sticky toffee pudding	スティッキートフィープディング
+fd3421	trifle	トライフル
+fd3422	Eton mess	イートンメス
+fd3423	crema catalana	クレマ・カタラーナ
+fd3424	passion fruit mousse	パッションフルーツムース
+fd3425	ice cream sandwich	アイスクリームサンド
+fd3426	mint chocolate chip ice cream	チョコミントアイス
+fd3427	rum and raisin ice cream	ラムレーズンアイス
+fd3428	pistachio ice cream	ピスタチオアイス
+fd3429	coffee ice cream	コーヒーアイス
+fd3430	île flottante	イル・フロッタント
+fd3431	pears in red wine	洋梨の赤ワイン煮
+fd3432	brigadeiro	ブリガデイロ
+fd3433	peanut butter cups	ピーナッツバターカップ
+fd3434	chocolate peppermint creams	ペパーミントクリームチョコ
+fd3435	candy cane	キャンディケーン
+fd3436	jelly beans	ジェリービーンズ
+fd3437	salty liquorice	塩味のリコリス
+fd3438	chocolate-coated raisins	レーズンチョコレート
+fd3439	espresso macchiato	エスプレッソマキアート
+fd3440	cortado	コルタード
+fd3441	café au lait	カフェオレ
+fd3442	iced latte	アイスラテ
+fd3443	Irish coffee	アイリッシュコーヒー
+fd3444	moka pot coffee	モカポットのコーヒー
+fd3445	chicory coffee	チコリコーヒー
+fd3446	pumpkin spice latte	パンプキンスパイスラテ
+fd3447	Viennese coffee	ウインナーコーヒー
+fd3448	ice cream float	クリームソーダ
+fd3449	Mexican horchata	メキシコのオルチャータ（シナモン風味の米の飲み物）
+fd3450	limeade	ライムエード
+fd3451	grapefruit soda	グレープフルーツソーダ
+fd3452	pink lemonade	ピンクレモネード
+fd3453	cherry cola	チェリーコーラ
+fd3454	cream soda	バニラ風味のソーダ
+fd3455	ginger beer	ジンジャービア
+fd3456	root beer	ルートビア
+fd3457	iced peach tea	ピーチアイスティー
+fd3458	English breakfast tea	イングリッシュブレックファストティー
+fd3459	spritz	スプリッツ
+fd3460	mimosa cocktail	ミモザ（カクテル）
+fd3461	kir	キール
+fd3462	tinto de verano	ティント・デ・ベラーノ（赤ワインのレモンソーダ割り）
+fd3463	Bellini	ベリーニ
+fd3464	English bitter	ビター（英国の苦みのあるエール）
+fd3465	porter	ポーター
+fd3466	Kölsch	ケルシュ
+fd3467	michelada	ミチェラーダ
+fd3468	Scotch whisky	スコッチウイスキー
+fd3469	Irish whiskey	アイリッシュウイスキー
+fd3470	dark rum	ダークラム
+fd3471	calvados	カルヴァドス
+fd3472	akvavit	アクアビット
+fd3473	fruit schnapps	フルーツシュナップス
+fd3474	amaro	アマーロ
+fd3475	limoncello	リモンチェッロ
+fd3476	amaretto	アマレット
+fd3477	coffee liqueur	コーヒーリキュール
+fd3478	triple sec	トリプルセック
+fd3479	pastis	パスティス
+fd3480	dry martini	ドライマティーニ
+fd3481	Negroni	ネグローニ
+fd3482	old fashioned	オールドファッションド
+fd3483	Manhattan cocktail	マンハッタン
+fd3484	whisky sour	ウイスキーサワー
+fd3485	Moscow mule	モスコミュール
+fd3486	cosmopolitan	コスモポリタン
+fd3487	Long Island iced tea	ロングアイランドアイスティー
+fd3488	Cuba libre	キューバリブレ
+fd3489	espresso martini	エスプレッソマティーニ
+fd3490	caipirinha	カイピリーニャ
+fd3491	pisco sour	ピスコサワー
+fd3492	hot toddy	ホットトディ
+fd3493	White Russian	ホワイトルシアン

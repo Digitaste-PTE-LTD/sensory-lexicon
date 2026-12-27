@@ -1,0 +1,176 @@
+{
+ "mas": {
+  "cite": "Словарь русского языка: в 4 т. (МАС). Под ред. А. П. Евгеньевой. 4-е изд. Москва: Русский язык, Полиграфресурсы, 1999. Entries read in the electronic copy at KartaSlov.ru.",
+  "url": "https://kartaslov.ru/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ushakov": {
+  "cite": "Толковый словарь русского языка. Под ред. Д. Н. Ушакова. Москва, 1935-1940. Entries read in the electronic copy at KartaSlov.ru.",
+  "url": "https://kartaslov.ru/",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "wikt_ru": {
+  "cite": "Викисловарь (Russian Wiktionary). Entries read as mirrored at KartaSlov.ru.",
+  "url": "https://ru.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "gost5492": {
+  "cite": "ГОСТ ISO 5492-2014. Органолептический анализ. Словарь (Russian-language adoption of ISO 5492:2008). Москва: Стандартинформ, 2015.",
+  "url": "https://meganorm.ru/Data2/1/4293767/4293767886.htm",
+  "type": "standard",
+  "licence": "interstate standard, cited as reference only"
+ },
+ "gost52813": {
+  "cite": "ГОСТ Р 52813-2007. Продукция винодельческая. Методы органолептического анализа. Приложение А: описательные характеристики вина и коньяка.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost-r_gosudarstvennyj-standart/24/gost_r_52813-2007_natsionalnyy_standart_rossiyskoy.html",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "gost33817": {
+  "cite": "ГОСТ 33817-2016. Спирт этиловый из пищевого сырья, напитки спиртные. Методы органолептического анализа.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/16/gost_33817-2016_mezhgosudarstvennyy_standart_spirt_etilovyy.html",
+  "type": "standard",
+  "licence": "interstate standard, cited as reference only"
+ },
+ "gost32573": {
+  "cite": "ГОСТ 32573-2013. Чай черный. Технические условия.",
+  "url": "https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/19/gost_32573-2013_mezhgosudarstvennyy_standart_chay_chernyy.html",
+  "type": "standard",
+  "licence": "interstate standard, cited as reference only"
+ },
+ "usage_rus": {
+  "cite": "Compiler's judgement from general current Russian usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "compiler_rus": {
+  "cite": "Compiler's synthesis (cuisines of Russia and the former Soviet Union): sensory description written from general knowledge; the opened reference pages cover dishes, ingredients and methods.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ },
+ "vv_shchi": {
+  "cite": "ВкусВилл, журнал «Щи». Трендовый суп: какие рецепты стоит вспомнить.",
+  "url": "https://vkusvill.ru/media/journal/gde-shchi-tam-i-nas-ishchi-kakie-supy-eli-nashi-predki.html",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vv_pomor": {
+  "cite": "ВкусВилл, журнал «Щи». Поморские каникулы: как редактор в Архангельск поехала и поморской жонкой стала.",
+  "url": "https://vkusvill.ru/media/journal/pomorskie-kanikuly-kak-redaktor-v-arkhangelsk-poekhala-i-pomorskoy-zhonkoy-stala.html",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tonkosti_pomor": {
+  "cite": "Тонкости туризма. Завтрак съешь сам и другие гастросоветы путешествующим по Поморью, 2025.",
+  "url": "https://tonkosti.ru/Журнал/Завтрак_съешь_сам_и_другие_гастросоветы_путешествующим_по_Поморью",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vv_tatar": {
+  "cite": "ВкусВилл, журнал «Щи». Не только чак-чак. Чем может удивить татарская кухня.",
+  "url": "https://vkusvill.ru/media/journal/ne-tolko-chak-chak-chem-mozhet-udivit-tatarskaya-kukhnya.html",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vv_don": {
+  "cite": "ВкусВилл, журнал «Щи». Уха из петуха, мёд из арбуза и кофе с селёдкой. Кухня донских казаков тогда и сейчас.",
+  "url": "https://vkusvill.ru/media/journal/ukha-iz-petukha-myed-iz-arbuza-i-kofe-s-selyedkoy-kukhnya-donskikh-kazakov-togda-i-seychas.html",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vv_monastery": {
+  "cite": "ВкусВилл, журнал «Щи». От поста до грядки: рассказываем о среднерусской монастырской кухне.",
+  "url": "https://vkusvill.ru/media/journal/ot-posta-do-gryadki-rasskazyvaem-o-srednerusskoy-monastyrskoy-kukhne.html",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vv_yakutia": {
+  "cite": "ВкусВилл, журнал «Щи». Пища с душой: что и как едят в Якутии.",
+  "url": "https://vkusvill.ru/media/journal/pishcha-s-dushoy-chto-i-kak-edyat-v-yakutii.html",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "trip_siberia": {
+  "cite": "Tripster. Не только пельмени: чем интересна сибирская кухня.",
+  "url": "https://experience.tripster.ru/articles/sibirskaya-kuhnya/",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "trip_karelia": {
+  "cite": "Tripster. Кухня Карелии.",
+  "url": "https://experience.tripster.ru/articles/kuhnya-karelii/",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "trip_dagestan": {
+  "cite": "Tripster. Дагестанская кухня: что попробовать.",
+  "url": "https://experience.tripster.ru/articles/kuhnya-dagestana/",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aif_dag": {
+  "cite": "Аргументы и Факты. Чуду, курзе и натух. Знакомимся с дагестанской кухней.",
+  "url": "https://aif.ru/food/world/chudu_kurze_i_natuh_znakomimsya_s_dagestanskoy_kuhney",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aif_buryat": {
+  "cite": "Аргументы и Факты. Хлеб кочевника. В чём особенность бурятской кухни.",
+  "url": "https://aif.ru/food/world/hleb_kochevnika_v_chyom_osobennost_buryatskoy_kuhni",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aif_canteen": {
+  "cite": "Аргументы и Факты. Манка и шанежки. Культовые рецепты советской столовой.",
+  "url": "https://aif.ru/food/world/manka_i_shanezhki_kultovye_recepty_sovetskoy_stolovoy",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "snob_pies": {
+  "cite": "Сноб. Такие осетинские пироги.",
+  "url": "https://snob.ru/food/takie-osetinskie-pirogi/",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ao_morkovcha": {
+  "cite": "Atlas Obscura. Morkovcha.",
+  "url": "https://www.atlasobscura.com/foods/morkovcha-soviet-korean-carrot-salad",
+  "type": "food writing",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "enwiki_stroganina": {
+  "cite": "Wikipedia. Stroganina.",
+  "url": "https://en.wikipedia.org/wiki/Stroganina",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "enwiki_udmurt": {
+  "cite": "Wikipedia. Udmurt cuisine.",
+  "url": "https://en.wikipedia.org/wiki/Udmurt_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "enwiki_ossetia": {
+  "cite": "Wikipedia. Ossetian cuisine.",
+  "url": "https://en.wikipedia.org/wiki/Ossetian_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "enwiki_soviet": {
+  "cite": "Wikipedia. Soviet cuisine.",
+  "url": "https://en.wikipedia.org/wiki/Soviet_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "enwiki_koryo": {
+  "cite": "Wikipedia. Koryo-saram cuisine.",
+  "url": "https://en.wikipedia.org/wiki/Koryo-saram_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "qn163": {
+  "cite": "东方青牛君. 茶英语系列：滋味的基本词汇 滋味的各种英文表达. 网易号, 2022-04-11. 转载 GB/T 14487-2017 的茶汤滋味术语 31 条（不含香气部分）。",
+  "url": "https://www.163.com/dy/article/H4MBOB680552WHFY.html",
+  "type": "web article reproducing a standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ctss58": {
+  "cite": "T/CTSS 58-2022 茶叶感官风味轮. 中国茶叶学会, 2022-12-23. 查对了表 6、表 7 中所列词语；风味轮插图未能读取。",
+  "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsODM2NDc(eq)",
+  "type": "group standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hgx_draft": {
+  "cite": "花果香红茶感官风味轮（团体标准征求意见稿）. 海峡两岸茶业交流协会, 2025.",
+  "url": "https://www.ttbz.org.cn/upload/file/20251211/6390104692670220683095858.docx",
+  "type": "group standard, draft",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ynbai_draft": {
+  "cite": "云南大叶种白茶感官风味轮术语及评价方法（团体标准征求意见稿）. 普洱茶协会, 2026.",
+  "url": "https://www.ttbz.org.cn/upload/file/20260407/6391117661490422627853411.pdf",
+  "type": "group standard, draft",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ftma0002": {
+  "cite": "T/FTMA 0002-2023 陈年茶感官审评技术规范. 福建省茶叶流通协会, 2023-01-04.",
+  "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsNzU1NTM(eq)",
+  "type": "group standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "xuanen_heicha": {
+  "cite": "T/XWJTXH 002-2021 宣恩黑茶. 宣恩伍家台贡茶产业协会, 2021-06-25.",
+  "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsNDc2OTg(eq)",
+  "type": "group standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mnjx023": {
+  "cite": "T/MNJX 023-2025 茉莉美人茶加工技术规范. 福建省农村专业技术协会, 2025-12-12.",
+  "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU0MjA0",
+  "type": "group standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lei_qimen": {
+  "cite": "雷攀登, 黄建琴, 丁勇, 等. 不同区域祁门红茶品质特点分析. 食品科学, 2015, 36(10): 144.",
+  "url": "https://www.sciengine.com/doi/pdf/8ABBFA2273A549FC837E4E5433E5F94A",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "liu_qimen": {
+  "cite": "刘亚芹, 王辉, 朱林, 等. 茶树品种对祁门红茶挥发性代谢谱及关键呈香物质的影响. 食品科学, 2025, 46(8): 211. DOI:10.7506/spkx1002-6630-20241008-017.",
+  "url": "https://www.sciopen.com/local/article_pdf/10.7506/spkx1002-6630-20241008-017.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wang_hongcha": {
+  "cite": "王秋霜, 秦丹丹, 方开星, 等. 基于非靶向代谢组学分析国内不同产地红茶香气代谢物. 食品科学, 2025, 46(13): 232. DOI:10.7506/spkx1002-6630-20241217-140.",
+  "url": "https://www.sciopen.com/local/article_pdf/10.7506/spkx1002-6630-20241217-140.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sun_taishan": {
+  "cite": "孙海伟, 张虹, 任志红, 等. 泰山红茶品质评价与特征分析. 中国农学通报, 2025, 41(34): 137-146.",
+  "url": "https://www.casb.org.cn/CN/Y2025/V41/I34/137",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "shu_tea": {
+  "cite": "舒心, 高彦祥. 茶叶挥发性成分提取及其香气特征分析研究进展. 食品工业科技, 2022, 43(15): 469-480.",
+  "url": "https://www.sciengine.com/doi/pdf/9B5D708DCBFA43F28B96A8027E784E88",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "huang_sichuan": {
+  "cite": "黄藩, 张厅, 刘晓, 等. 四川黑茶的特征香气成分分析. 食品工业科技, 2023, 44(12): 328-336.",
+  "url": "https://www.sciengine.com/doi/pdf/CBDB9466369742B7BFE223E649EEEEA0",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yuan_heicha": {
+  "cite": "袁思思, 柏珍, 黄亚辉, 等. 3 种黑茶的香气分析. 食品科学, 2014, 35(2): 252.",
+  "url": "https://www.sciengine.com/doi/pdf/003AE279240D417E88F08908EA8BB559",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mu_liubao": {
+  "cite": "穆兵, 朱荫, 马士成, 等. 六堡茶香气成分的全二维气相色谱-飞行时间质谱分析. 食品科学, 2017, 38(22): 169.",
+  "url": "https://www.sciengine.com/doi/pdf/EDFE61E1552E4CC9AB2051B3F0EC63FE",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "xie_shucha": {
+  "cite": "谢吉林, 张偎, 陈孝权, 等. 普洱熟茶贮藏过程中香气变化分析. 食品科学, 2015, 36(10): 154.",
+  "url": "https://www.sciengine.com/doi/pdf/DD135650D4194BE6AF8F502E352ECED3",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jm_puercang": {
+  "cite": "说茶网. 普洱茶仓储全解析. 界面新闻, 2018-09-15.",
+  "url": "https://www.jiemian.com/article/2473352.html",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jm_tgy": {
+  "cite": "雅菲. 铁观音的清香、浓香、陈香到底怎么区分？ 界面新闻.",
+  "url": "https://www.jiemian.com/article/1206047.html",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wy_tgy": {
+  "cite": "安溪铁观音，中国名茶，弘扬全球. 网易订阅.",
+  "url": "https://www.163.com/dy/article/CLFBDM9V0514G361.html",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "niu_jiangxiang": {
+  "cite": "牛俊桀, 史波林, 汪厚银, 等. 酱香型白酒感官品质描述形成、发展与趋势. 食品科学, 2024, 45(5): 324-334. DOI:10.7506/spkx1002-6630-20230703-019.",
+  "url": "https://files.sciengine.com/pdfs/1002-6630/60C0D337067B434E860653659D43BD06.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yang_pinglun": {
+  "cite": "杨玉波, 牛俊桀, 汪厚银, 等. 基于网络评论的酱香型白酒消费体验描述词研究. 中国酿造, 2026, 45(1): 328-333.",
+  "url": "https://manu61.magtech.com.cn/zgnz/article/2026/0254-5071/2026-1-328.html",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wu_jiaoni": {
+  "cite": "吴文睿, 董琪, 刘露, 等. 基于 GC-MS 和嗅闻仪联用浓香型白酒中窖泥臭味成分分析. 中国酿造, 2021, 40(3). DOI:10.11882/j.issn.0254-5071.2021.03.030. 仅读摘要。",
+  "url": "https://manu61.magtech.com.cn/zgnz/CN/10.11882/j.issn.0254-5071.2021.03.030",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ni_kangwei": {
+  "cite": "倪兴婷, 孙细珍, 刘怀臣, 等. 浓香型白酒异嗅味-糠味物质解析. 中国酿造, 2024, 43(7). DOI:10.11882/j.issn.0254-5071.2024.07.007. 仅读摘要。",
+  "url": "https://manu61.magtech.com.cn/zgnz/CN/10.11882/j.issn.0254-5071.2024.07.007",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "li_huwei": {
+  "cite": "Li Mengtao, et al. Analysis of burnt flavor substances in Nongxiangxing base Baijiu（浓香型基酒糊味物质分析）. 食品科学, 2024, 45(13): 173-180. 仅读摘要。",
+  "url": "https://www.spkx.net.cn/CN/Y2024/V45/I13/173",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wang_dianxing": {
+  "cite": "王典芳, 唐维媛, 朱强, 等. 基于电子鼻和气相色谱-质谱对多轮次酱香型白酒酱香、醇甜典型体的差异性分析. 食品工业科技, 2025, 46(18): 332-344.",
+  "url": "https://www.sciengine.com/doi/pdf/3083201F5990458D8CD45AC8C4BA809D",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bj_carbonyl": {
+  "cite": "源坤鉴酒. 白酒香味的物质基础：酯类物质与羰基类化合物. 搜狐, 2020-05-13.",
+  "url": "https://www.sohu.com/a/394993029_777543",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sxfia013": {
+  "cite": "T/SXFIA 013-2025 山西（老）陈醋感官品评术语（征求意见稿）. 山西省食品工业协会, 2025.",
+  "url": "https://www.ttbz.org.cn/upload/file/20251120/6389923526657489519844029.doc",
+  "type": "group standard, draft",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "zhu_vinegar": {
+  "cite": "Zhu, et al. The complexity of Chinese cereal vinegar flavor: a compositional and sensory perspective. Foods, 2024, 13(5): 756.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10930868",
+  "type": "journal article",
+  "licence": "open access, cited as reference only"
+ },
+ "li_shailu": {
+  "cite": "李雄波, 符怡, 等. 四川晒露酱油感官风味轮构建及应用. 食品与发酵科技, 2024, 60(6): 92-99. 仅读摘要，含 21 个关键描述词。",
+  "url": "https://search.napstic.cn/literature/periodical/010scspyfx202406013",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wang_huangjiu": {
+  "cite": "中国黄酒风味感官特征及其风味轮的构建. 食品科学, 2013, 34(5): 90-95. DOI:10.7506/spkx1002-6630-201305019. 仅读摘要，含 12 个主要描述语。",
+  "url": "https://www.spkx.net.cn/CN/Y2013/V34/I5/90",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "shi_wof": {
+  "cite": "石泽雨, 孙志刚, 曹传爱, 等. 关键工艺点对四喜丸子软罐头高温蒸煮异味形成的影响. 食品工业科技, 2023, 44(12): 62-72.",
+  "url": "https://www.sciengine.com/doi/pdf/61AA90ACB2834ECDA711D43034E61ABF",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cui_pork": {
+  "cite": "崔艺燕, 马现永. 猪肉风味研究进展. 肉类研究, 2017, 31(6): 55.",
+  "url": "https://www.sciengine.com/doi/pdf/B9B798C6EDF34DE187B3E2C9FEAFA827",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "uht_milk": {
+  "cite": "谭伟, 贺保平, 樊启程, 等. 超高温瞬时杀菌对纯牛奶风味影响的研究进展. 中国乳品工业, 2024, 52(6): 39-44, 48. 仅读摘要。",
+  "url": "https://search.napstic.cn/literature/periodical/010zgrpgy202406007",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lv_milk": {
+  "cite": "陳怡璇, 葉亦馨, 蕭振文, 等. 從乳成分和感官品評角度探討臺灣消費者對國產鮮乳與日本牛乳的偏好. 畜產研究, 2025, 58(2): 77-88.",
+  "url": "https://kmweb.moa.gov.tw/subject/subject.php?id=62111",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bwdp0007": {
+  "cite": "T/BWDP 0007-2025 感官品评 红葡萄酒. 北京酒庄葡萄酒发展促进会, 2025-12-30.",
+  "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU3NDE3",
+  "type": "group standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bwdp0008": {
+  "cite": "T/BWDP 0008-2025 感官品评 白葡萄酒. 北京酒庄葡萄酒发展促进会, 2025-12-30.",
+  "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU3NDIw",
+  "type": "group standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mi_wine": {
+  "cite": "糜川清, 郭安鹊, 王华. 感官分析及仪器分析在葡萄酒香气研究中的应用. 食品科学, 2012, 33(23): 351.",
+  "url": "https://www.sciengine.com/doi/pdf/327239B896B247F7A5D09E087D582C8D",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "zhao_segan": {
+  "cite": "赵擎豪, 王升楠, 杜国荣, 等. 葡萄酒涩感物质及其评价研究进展. 食品工业科技, 2022, 43(8): 426-432.",
+  "url": "https://www.sciengine.com/doi/pdf/FAA6E62D50BA4209A64E1FB362B4E028",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "luo_mawei": {
+  "cite": "罗煊, 李德美, 于静, 等. 顶空固相微萃取-气相色谱-质谱法分析葡萄酒中马味物质. 食品与发酵工业, 2009, 35(7). DOI:10.13995/j.cnki.11-1802/ts.2009.07.028. 仅读摘要。",
+  "url": "https://data.zhenzhi.com/details/1/518603073",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "chen_huifafen": {
+  "cite": "陈宁宁, 许程. 葡萄酒中挥发性酚及其预防措施的研究进展. 中外葡萄与葡萄酒, 2024(3): 94-101. 仅读摘要页。",
+  "url": "https://search.napstic.cn/literature/periodical/010zwptyptj202403014",
+  "type": "journal article (abstract)",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "foodnext_wine": {
+  "cite": "葡萄酒的「酒體」是什麼？要達到平衡感必須精準掌握「軟硬元素」！ 食力 foodNEXT.",
+  "url": "https://www.foodnext.net/science/knowledge/paper/5616972768",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "newslens_wine": {
+  "cite": "葡萄酒品飲詞彙介紹. The News Lens 關鍵評論網（文章編號 98294，标题为编者概括）.",
+  "url": "https://www.thenewslens.com/article/98294",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "foodnext_coffee": {
+  "cite": "喝咖啡只會說酸、苦、香？20 個品飲詞彙教你說出一杯咖啡的風味. 食力 foodNEXT.",
+  "url": "https://www.foodnext.net/science/knowledge/paper/6231199709",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "smzdm_coffee": {
+  "cite": "咖啡酸味好坏辨析（什么值得买社区文章 a5r7v088，标题为编者概括）.",
+  "url": "https://post.smzdm.com/p/a5r7v088/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sspai_cupping": {
+  "cite": "dimlau. 咖啡入门书·第六章：咖啡品鉴入门. 少数派, 2022-03-18.",
+  "url": "https://sspai.com/post/72128",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "zhou_coffee": {
+  "cite": "周永秀, 卢开华, 刘秦明, 等. 咖啡风味成分研究进展. 食品科学, 2025, 46(10): 387.",
+  "url": "https://www.sciopen.com/local/article_pdf/10.7506/spkx1002-6630-20240620-145.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

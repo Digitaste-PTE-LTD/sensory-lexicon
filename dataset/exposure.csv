@@ -1,0 +1,3616 @@
+lang,flavour_id,class,level,percentile,value,unit,measure,kind,regions
+cmn,ax00,exposed-dedicated,1,0.15,30.58,g per person per day,"Sugar and sweeteners, supply per person",proxy,16
+cmn,ax01,unknown-named,,0.32,3.55,g per person per day,"Lemons and limes, supply per person",proxy,16
+cmn,ax02,unknown-named,,,,,,,
+cmn,ax03,exposed-dedicated,3,0.93,6954,mg sodium per day,"Sodium, intake per person",direct,15
+cmn,ax04,unknown-named,,,,,,,
+cmn,ax05,unknown-named,,,,,,,
+cmn,ax06,unknown-named,,,,,,,
+cmn,ax07,exposed-none,3,0.75,746,g per person per day,"Cereals and starchy roots, supply per person",proxy,16
+cmn,ax08,unknown-none,,,,,,,
+cmn,ax09,unknown-named,,,,,,,
+cmn,ax10,exposed-dedicated,2,0.42,0.3543,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,16
+cmn,ax11,unknown-named,,,,,,,
+cmn,ax12,unknown-named,,,,,,,
+cmn,ax13,unknown-named,,,,,,,
+cmn,ax14,unknown-named,,,,,,,
+cmn,ax15,unknown-named,,0.59,2.28,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,15
+cmn,ax16,unknown-named,,,,,,,
+cmn,ax17,unknown-named,,,,,,,
+cmn,ax18,unknown-named,,,,,,,
+cmn,ax19,unknown-named,,,,,,,
+cmn,ax20,unknown-named,,,,,,,
+cmn,ax21,unknown-named,,,,,,,
+cmn,ax22,unknown-named,,,,,,,
+cmn,ax23,unknown-named,,,,,,,
+cmn,ax24,unknown-none,,,,,,,
+cmn,ax25,unknown-named,,,,,,,
+cmn,ax26,unknown-named,,,,,,,
+cmn,ax27,unknown-named,,,,,,,
+cmn,ax28,unknown-named,,,,,,,
+cmn,ax29,unknown-named,,,,,,,
+cmn,ax30,unknown-named,,,,,,,
+cmn,ax31,unknown-named,,,,,,,
+cmn,ax32,unknown-named,,,,,,,
+cmn,ax33,unknown-named,,,,,,,
+cmn,ax34,unknown-named,,,,,,,
+cmn,ax35,unknown-named,,,,,,,
+cmn,ax36,unknown-named,,,,,,,
+cmn,ax37,unknown-named,,,,,,,
+cmn,ax38,unknown-named,,,,,,,
+cmn,ax39,unknown-named,,,,,,,
+cmn,ax40,unknown-named,,,,,,,
+cmn,ax41,unknown-named,,,,,,,
+cmn,ax42,unknown-named,,,,,,,
+cmn,ax43,unknown-named,,,,,,,
+cmn,ax44,unknown-named,,,,,,,
+cmn,ax45,unknown-named,,,,,,,
+cmn,ax46,unknown-named,,,,,,,
+cmn,ax47,unknown-named,,,,,,,
+cmn,ax48,unknown-named,,,,,,,
+cmn,ax49,unknown-named,,,,,,,
+cmn,ax50,unknown-named,,,,,,,
+cmn,ax51,unknown-named,,,,,,,
+cmn,ax52,unknown-named,,,,,,,
+cmn,ax53,unknown-named,,,,,,,
+cmn,ax54,unknown-named,,,,,,,
+cmn,ax55,unknown-named,,,,,,,
+cmn,ax56,unknown-named,,,,,,,
+cmn,ax57,unknown-named,,,,,,,
+cmn,ax58,unknown-named,,,,,,,
+cmn,ax59,unknown-named,,,,,,,
+cmn,ax60,unknown-named,,,,,,,
+cmn,ax61,unknown-named,,,,,,,
+cmn,ax62,unknown-named,,,,,,,
+cmn,ax63,unknown-named,,,,,,,
+cmn,ax64,unknown-named,,,,,,,
+cmn,ax00.s0,unknown-none,,,,,,,
+cmn,ax00.s1,unknown-none,,,,,,,
+cmn,ax00.s2,unknown-named,,,,,,,
+cmn,ax01.s0,unknown-none,,,,,,,
+cmn,ax01.s1,unknown-named,,,,,,,
+cmn,ax01.s2,unknown-named,,,,,,,
+cmn,ax01.s3,unknown-named,,,,,,,
+cmn,ax02.s0,unknown-none,,,,,,,
+cmn,ax02.s1,unknown-named,,,,,,,
+cmn,ax02.s2,unknown-named,,,,,,,
+cmn,ax03.s0,unknown-none,,,,,,,
+cmn,ax03.s1,unknown-none,,,,,,,
+cmn,ax03.s2,unknown-named,,,,,,,
+cmn,ax04.s0,unknown-none,,,,,,,
+cmn,ax04.s1,unknown-none,,,,,,,
+cmn,ax04.s2,unknown-named,,,,,,,
+cmn,ax05.s0,unknown-named,,,,,,,
+cmn,ax06.s0,unknown-named,,,,,,,
+cmn,ax07.s0,unknown-none,,,,,,,
+cmn,ax08.s0,unknown-none,,,,,,,
+cmn,ax09.s0,unknown-named,,,,,,,
+cmn,ax10.s0,unknown-named,,,,,,,
+cmn,ax10.s1,unknown-named,,,,,,,
+cmn,ax10.s2,unknown-named,,,,,,,
+cmn,ax11.s0,unknown-named,,,,,,,
+cmn,ax12.s0,unknown-named,,,,,,,
+cmn,ax12.s1,unknown-named,,,,,,,
+cmn,ax13.s0,unknown-named,,,,,,,
+cmn,ax14.s0,unknown-named,,,,,,,
+cmn,ax14.s1,unknown-named,,,,,,,
+cmn,ax15.s0,unknown-named,,,,,,,
+cmn,ax16.s0,unknown-named,,,,,,,
+cmn,ax16.s1,unknown-named,,,,,,,
+cmn,ax17.s0,unknown-named,,,,,,,
+cmn,ax17.s1,unknown-none,,,,,,,
+cmn,ax18.s0,unknown-named,,,,,,,
+cmn,ax18.s1,unknown-named,,,,,,,
+cmn,ax19.s0,unknown-named,,,,,,,
+cmn,ax19.s1,unknown-named,,,,,,,
+cmn,ax19.s2,unknown-named,,,,,,,
+cmn,ax19.s3,unknown-named,,,,,,,
+cmn,ax20.s0,unknown-named,,,,,,,
+cmn,ax20.s1,unknown-named,,,,,,,
+cmn,ax21.s0,unknown-named,,,,,,,
+cmn,ax22.s0,unknown-named,,,,,,,
+cmn,ax23.s0,unknown-named,,,,,,,
+cmn,ax24.s0,unknown-none,,,,,,,
+cmn,ax25.s0,unknown-named,,,,,,,
+cmn,ax26.s0,unknown-named,,,,,,,
+cmn,ax27.s0,unknown-named,,,,,,,
+cmn,ax28.s0,unknown-named,,,,,,,
+cmn,ax29.s0,unknown-named,,,,,,,
+cmn,ax30.s0,unknown-named,,,,,,,
+cmn,ax31.s0,unknown-named,,,,,,,
+cmn,ax32.s0,unknown-named,,,,,,,
+cmn,ax33.s0,unknown-named,,,,,,,
+cmn,ax34.s0,unknown-named,,,,,,,
+cmn,ax35.s0,unknown-named,,,,,,,
+cmn,ax36.s0,unknown-named,,,,,,,
+cmn,ax37.s0,unknown-named,,,,,,,
+cmn,ax38.s0,unknown-named,,,,,,,
+cmn,ax39.s0,unknown-named,,,,,,,
+cmn,ax40.s0,unknown-named,,,,,,,
+cmn,ax41.s0,unknown-named,,,,,,,
+cmn,ax42.s0,unknown-named,,,,,,,
+cmn,ax43.s0,unknown-named,,,,,,,
+cmn,ax44.s0,exposed-source,2,0.66,48.18,g per person per day,supply of these foods per person,proxy,16
+cmn,ax44.s1,exposed-none,1,0.37,3.75,g per person per day,supply of these foods per person,proxy,16
+cmn,ax44.s2,exposed-none,1,0.37,3.75,g per person per day,supply of these foods per person,proxy,16
+cmn,ax44.s3,exposed-none,3,0.89,7.74,g per person per day,supply of these foods per person,proxy,16
+cmn,ax44.s4,unknown-named,,,,,,,
+cmn,ax45.s0,exposed-source,2,0.63,5.15,g per person per day,supply of these foods per person,proxy,16
+cmn,ax45.s1,unknown-named,,,,,,proxy,
+cmn,ax45.s2,low-none,0,0.63,0.0106,g per person per day,supply of these foods per person,proxy,16
+cmn,ax45.s3,exposed-source,3,0.8,18.98,g per person per day,supply of these foods per person,proxy,16
+cmn,ax45.s4,unknown-none,,,,,,,
+cmn,ax46.s0,exposed-none,1,0.4,12.73,g per person per day,supply of these foods per person,proxy,16
+cmn,ax46.s1,exposed-source,2,0.64,1.28,g per person per day,supply of these foods per person,proxy,16
+cmn,ax46.s2,exposed-none,1,0.36,20.36,g per person per day,supply of these foods per person,proxy,16
+cmn,ax46.s3,exposed-source,3,0.91,115,g per person per day,supply of these foods per person,proxy,16
+cmn,ax46.s4,unknown-none,,,,,,,
+cmn,ax47.s0,exposed-none,3,0.83,37.46,g per person per day,supply of these foods per person,proxy,16
+cmn,ax47.s1,exposed-none,3,0.89,81.69,g per person per day,supply of these foods per person,proxy,16
+cmn,ax47.s2,unknown-named,,,,,,,
+cmn,ax48.s0,exposed-none,2,0.57,0.8493,g per person per day,supply of these foods per person,proxy,16
+cmn,ax48.s1,exposed-source,2,0.41,0.2849,g per person per day,supply of these foods per person,proxy,16
+cmn,ax48.s2,unknown-named,,,,,,,
+cmn,ax48.s3,unknown-none,,,,,,,
+cmn,ax49.s0,unknown-named,,,,,,,
+cmn,ax49.s1,unknown-none,,,,,,,
+cmn,ax49.s2,unknown-none,,,,,,,
+cmn,ax49.s3,unknown-named,,,,,,,
+cmn,ax49.s4,unknown-none,,,,,,,
+cmn,ax49.s5,unknown-named,,,,,,,
+cmn,ax49.s6,unknown-none,,,,,,,
+cmn,ax50.s0,unknown-named,,,,,,,
+cmn,ax50.s1,unknown-named,,,,,,,
+cmn,ax50.s2,exposed-dedicated,3,0.93,114,g per person per day,supply of these foods per person,proxy,16
+cmn,ax50.s3,unknown-named,,,,,,,
+cmn,ax50.s4,unknown-named,,,,,,,
+cmn,ax51.s0,unknown-none,,,,,,,
+cmn,ax51.s1,unknown-named,,,,,,,
+cmn,ax51.s2,unknown-none,,,,,,,
+cmn,ax51.s3,unknown-named,,,,,,proxy,
+cmn,ax51.s4,unknown-none,,,,,,,
+cmn,ax52.s0,exposed-source,3,0.9,74.57,g per person per day,supply of these foods per person,proxy,16
+cmn,ax52.s1,exposed-none,3,0.91,72.71,g per person per day,supply of these foods per person,proxy,16
+cmn,ax52.s2,exposed-none,3,0.86,30.94,g per person per day,supply of these foods per person,proxy,16
+cmn,ax52.s3,exposed-source,3,0.75,161,g per person per day,supply of these foods per person,proxy,16
+cmn,ax52.s4,exposed-none,3,0.93,46.28,g per person per day,supply of these foods per person,proxy,16
+cmn,ax52.s5,exposed-none,3,0.91,13.24,g per person per day,supply of these foods per person,proxy,16
+cmn,ax53.s0,exposed-none,3,0.93,26.68,g per person per day,supply of these foods per person,proxy,16
+cmn,ax53.s1,unknown-named,,,,,,,
+cmn,ax53.s2,unknown-named,,,,,,,
+cmn,ax53.s3,unknown-named,,,,,,,
+cmn,ax53.s4,unknown-none,,,,,,,
+cmn,ax54.s0,unknown-named,,,,,,,
+cmn,ax54.s1,unknown-named,,,,,,,
+cmn,ax54.s2,unknown-named,,,,,,,
+cmn,ax54.s3,unknown-named,,,,,,,
+cmn,ax54.s4,unknown-named,,,,,,,
+cmn,ax55.s0,exposed-source,1,0.36,0.0609,g per person per day,supply of these foods per person,proxy,16
+cmn,ax55.s1,exposed-none,2,0.49,0.1461,g per person per day,supply of these foods per person,proxy,16
+cmn,ax55.s2,unknown-named,,,,,,proxy,
+cmn,ax55.s3,unknown-named,,,,,,,
+cmn,ax55.s4,unknown-none,,,,,,,
+cmn,ax56.s0,exposed-dedicated,2,0.53,0.3627,g per person per day,supply of these foods per person,proxy,16
+cmn,ax56.s1,exposed-source,1,0.26,0.0985,g per person per day,supply of these foods per person,proxy,16
+cmn,ax56.s2,unknown-named,,0.37,0.2404,g per person per day,supply of these foods per person,proxy,16
+cmn,ax56.s3,exposed-none,2,0.49,0.1461,g per person per day,supply of these foods per person,proxy,16
+cmn,ax56.s4,unknown-named,,,,,,,
+cmn,ax57.s0,exposed-source,2,0.58,1.59,g per person per day,supply of these foods per person,proxy,16
+cmn,ax57.s1,exposed-source,3,0.95,29.94,g per person per day,supply of these foods per person,proxy,16
+cmn,ax57.s2,exposed-source,3,0.76,1.57,g per person per day,supply of these foods per person,proxy,16
+cmn,ax57.s3,unknown-named,,,,,,,
+cmn,ax58.s0,exposed-dedicated,2,0.44,142,g per person per day,supply of these foods per person,proxy,16
+cmn,ax58.s1,exposed-source,3,0.8,230,g per person per day,supply of these foods per person,proxy,16
+cmn,ax58.s2,exposed-source,1,0.22,0.6616,g per person per day,supply of these foods per person,proxy,16
+cmn,ax58.s3,unknown-named,,,,,,,
+cmn,ax58.s4,exposed-none,1,0.36,0.4051,g per person per day,supply of these foods per person,proxy,16
+cmn,ax59.s0,exposed-dedicated,2,0.42,0.3949,g per person per day,supply of these foods per person,proxy,16
+cmn,ax59.s1,unknown-named,,,,,,,
+cmn,ax59.s2,exposed-dedicated,2,0.55,0.6411,g per person per day,supply of these foods per person,proxy,16
+cmn,ax59.s3,exposed-none,2,0.42,0.3949,g per person per day,supply of these foods per person,proxy,16
+cmn,ax59.s4,unknown-none,,,,,,,
+cmn,ax59.s5,unknown-none,,,,,,,
+cmn,ax60.s0,exposed-source,1,0.29,63.95,g per person per day,supply of these foods per person,proxy,16
+cmn,ax60.s1,exposed-none,1,0.37,0.8033,g per person per day,supply of these foods per person,proxy,16
+cmn,ax60.s2,exposed-none,2,0.48,0.0803,g per person per day,supply of these foods per person,proxy,16
+cmn,ax60.s3,unknown-none,,,,,,,
+cmn,ax60.s4,unknown-named,,,,,,,
+cmn,ax61.s0,exposed-source,2,0.5,4.9,g per person per day,supply of these foods per person,proxy,16
+cmn,ax61.s1,unknown-named,,,,,,proxy,
+cmn,ax61.s2,unknown-named,,,,,,,
+cmn,ax61.s3,exposed-source,2,0.49,73.69,g per person per day,supply of these foods per person,proxy,16
+cmn,ax61.s4,unknown-named,,,,,,,
+cmn,ax61.s5,exposed-source,3,0.87,5.34,g per person per day,supply of these foods per person,proxy,16
+cmn,ax61.s6,unknown-named,,0.46,0.2622,g per person per day,supply of these foods per person,proxy,16
+cmn,ax61.s7,unknown-named,,,,,,,
+cmn,ax61.s8,unknown-named,,,,,,,
+cmn,ax62.s0,exposed-source,2,0.4,20.52,g per person per day,supply of these foods per person,proxy,16
+cmn,ax62.s1,exposed-source,2,0.6,84.91,g per person per day,supply of these foods per person,proxy,16
+cmn,ax62.s2,exposed-source,2,0.73,10.26,g per person per day,supply of these foods per person,proxy,16
+cmn,ax62.s3,unknown-named,,,,,,,
+cmn,ax62.s4,unknown-named,,,,,,,
+cmn,ax62.s5,unknown-named,,,,,,,
+cmn,ax63.s0,unknown-named,,,,,,,
+cmn,ax63.s1,exposed-source,2,0.62,0.5425,g per person per day,supply of these foods per person,proxy,16
+cmn,ax63.s2,unknown-named,,,,,,,
+cmn,ax63.s3,unknown-named,,,,,,,
+cmn,ax63.s4,unknown-named,,,,,,,
+cmn,ax64.s0,unknown-named,,,,,,,
+cmn,ax64.s1,exposed-dedicated,3,0.77,109,g per person per day,supply of these foods per person,proxy,16
+cmn,ax64.s2,exposed-source,3,0.8,14.52,g per person per day,supply of these foods per person,proxy,16
+cmn,ax64.s3,unknown-named,,,,,,,
+cmn,ax64.s4,unknown-named,,,,,,,
+eng,ax00,exposed-dedicated,3,0.9,172,g per person per day,"Sugar and sweeteners, supply per person",proxy,16
+eng,ax01,unknown-named,,0.73,9.81,g per person per day,"Lemons and limes, supply per person",proxy,16
+eng,ax02,unknown-named,,,,,,,
+eng,ax03,exposed-dedicated,1,0.38,3358,mg sodium per day,"Sodium, intake per person",direct,16
+eng,ax04,exposed-dedicated,2,0.73,0.193,g per day,"Stock cubes, intake per person",proxy,2
+eng,ax05,unknown-named,,,,,,,
+eng,ax06,unknown-named,,,,,,,
+eng,ax07,exposed-source,1,0.24,501,g per person per day,"Cereals and starchy roots, supply per person",proxy,16
+eng,ax08,unknown-none,,,,,,,
+eng,ax09,unknown-named,,,,,,,
+eng,ax10,exposed-dedicated,2,0.67,1.02,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,16
+eng,ax11,exposed-dedicated,2,0.53,0.182,g per day,"Mustard, mild, intake per person",proxy,1
+eng,ax12,unknown-named,,,,,,,
+eng,ax13,unknown-named,,,,,,,
+eng,ax14,exposed-dedicated,1,0.07,0.008,g per day,"Chewing gum with added sugar, intake per person",proxy,2
+eng,ax15,unknown-named,,0.87,3.42,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,16
+eng,ax16,exposed-dedicated,1,0.33,29.11,g per day,"Cola with caffeine, intake per person",proxy,2
+eng,ax17,exposed-dedicated,2,0.44,4.98,g per day,"Ice cream, milk-based, intake per person",proxy,2
+eng,ax18,unknown-named,,,,,,,
+eng,ax19,unknown-named,,,,,,,
+eng,ax20,unknown-named,,,,,,,
+eng,ax21,unknown-named,,,,,,,
+eng,ax22,unknown-named,,,,,,,
+eng,ax23,unknown-named,,,,,,,
+eng,ax24,unknown-named,,,,,,,
+eng,ax25,unknown-named,,,,,,,
+eng,ax26,unknown-named,,,,,,,
+eng,ax27,unknown-named,,,,,,,
+eng,ax28,unknown-named,,,,,,,
+eng,ax29,unknown-named,,,,,,,
+eng,ax30,unknown-named,,,,,,,
+eng,ax31,unknown-named,,,,,,,
+eng,ax32,unknown-named,,,,,,,
+eng,ax33,unknown-named,,,,,,,
+eng,ax34,unknown-named,,,,,,,
+eng,ax35,unknown-named,,,,,,,
+eng,ax36,unknown-named,,,,,,,
+eng,ax37,unknown-named,,,,,,,
+eng,ax38,unknown-named,,,,,,,
+eng,ax39,unknown-named,,,,,,,
+eng,ax40,unknown-none,,,,,,,
+eng,ax41,unknown-named,,,,,,,
+eng,ax42,unknown-named,,,,,,,
+eng,ax43,unknown-named,,,,,,,
+eng,ax44,unknown-named,,,,,,,
+eng,ax45,unknown-named,,,,,,,
+eng,ax46,unknown-named,,,,,,,
+eng,ax47,unknown-named,,,,,,,
+eng,ax48,unknown-named,,,,,,,
+eng,ax49,unknown-named,,,,,,,
+eng,ax50,unknown-named,,,,,,,
+eng,ax51,unknown-named,,,,,,,
+eng,ax52,unknown-named,,,,,,,
+eng,ax53,unknown-named,,,,,,,
+eng,ax54,unknown-named,,,,,,,
+eng,ax55,unknown-named,,,,,,,
+eng,ax56,unknown-named,,,,,,,
+eng,ax57,unknown-named,,,,,,,
+eng,ax58,unknown-named,,,,,,,
+eng,ax59,unknown-named,,,,,,,
+eng,ax60,unknown-named,,,,,,,
+eng,ax61,unknown-named,,,,,,,
+eng,ax62,unknown-named,,,,,,,
+eng,ax63,unknown-named,,,,,,,
+eng,ax64,unknown-named,,,,,,,
+eng,ax00.s0,unknown-named,,,,,,,
+eng,ax00.s1,unknown-none,,,,,,,
+eng,ax00.s2,unknown-named,,,,,,,
+eng,ax01.s0,unknown-named,,,,,,,
+eng,ax01.s1,unknown-named,,,,,,,
+eng,ax01.s2,unknown-named,,,,,,,
+eng,ax01.s3,unknown-named,,,,,,,
+eng,ax02.s0,unknown-none,,,,,,,
+eng,ax02.s1,unknown-none,,,,,,,
+eng,ax02.s2,unknown-named,,,,,,,
+eng,ax03.s0,unknown-none,,,,,,,
+eng,ax03.s1,unknown-named,,,,,,,
+eng,ax03.s2,unknown-named,,,,,,,
+eng,ax04.s0,unknown-none,,,,,,,
+eng,ax04.s1,unknown-named,,,,,,,
+eng,ax04.s2,unknown-named,,,,,,,
+eng,ax05.s0,unknown-none,,,,,,,
+eng,ax06.s0,unknown-named,,,,,,,
+eng,ax07.s0,unknown-none,,,,,,,
+eng,ax08.s0,unknown-none,,,,,,,
+eng,ax09.s0,unknown-named,,,,,,,
+eng,ax10.s0,unknown-named,,,,,,,
+eng,ax10.s1,unknown-named,,,,,,,
+eng,ax10.s2,unknown-named,,,,,,,
+eng,ax11.s0,unknown-none,,,,,,,
+eng,ax12.s0,unknown-named,,,,,,,
+eng,ax12.s1,unknown-named,,,,,,,
+eng,ax13.s0,unknown-none,,,,,,,
+eng,ax14.s0,unknown-named,,,,,,,
+eng,ax14.s1,unknown-none,,,,,,,
+eng,ax15.s0,unknown-named,,,,,,,
+eng,ax16.s0,unknown-named,,,,,,,
+eng,ax16.s1,unknown-named,,,,,,,
+eng,ax17.s0,unknown-named,,,,,,,
+eng,ax17.s1,unknown-named,,,,,,,
+eng,ax18.s0,unknown-named,,,,,,,
+eng,ax18.s1,unknown-none,,,,,,,
+eng,ax19.s0,unknown-named,,,,,,,
+eng,ax19.s1,unknown-named,,,,,,,
+eng,ax19.s2,unknown-named,,,,,,,
+eng,ax19.s3,unknown-named,,,,,,,
+eng,ax20.s0,unknown-none,,,,,,,
+eng,ax20.s1,unknown-named,,,,,,,
+eng,ax21.s0,unknown-none,,,,,,,
+eng,ax22.s0,unknown-none,,,,,,,
+eng,ax23.s0,unknown-none,,,,,,,
+eng,ax24.s0,unknown-none,,,,,,,
+eng,ax25.s0,unknown-none,,,,,,,
+eng,ax26.s0,unknown-none,,,,,,,
+eng,ax27.s0,unknown-none,,,,,,,
+eng,ax28.s0,unknown-none,,,,,,,
+eng,ax29.s0,unknown-none,,,,,,,
+eng,ax30.s0,unknown-none,,,,,,,
+eng,ax31.s0,unknown-none,,,,,,,
+eng,ax32.s0,unknown-none,,,,,,,
+eng,ax33.s0,unknown-none,,,,,,,
+eng,ax34.s0,unknown-none,,,,,,,
+eng,ax35.s0,unknown-none,,,,,,,
+eng,ax36.s0,unknown-none,,,,,,,
+eng,ax37.s0,unknown-none,,,,,,,
+eng,ax38.s0,unknown-none,,,,,,,
+eng,ax39.s0,unknown-none,,,,,,,
+eng,ax40.s0,unknown-none,,,,,,,
+eng,ax41.s0,unknown-none,,,,,,,
+eng,ax42.s0,unknown-none,,,,,,,
+eng,ax43.s0,unknown-none,,,,,,,
+eng,ax44.s0,exposed-source,2,0.55,34.75,g per person per day,supply of these foods per person,proxy,16
+eng,ax44.s1,exposed-source,3,0.78,10.37,g per person per day,supply of these foods per person,proxy,16
+eng,ax44.s2,exposed-none,3,0.78,10.37,g per person per day,supply of these foods per person,proxy,16
+eng,ax44.s3,exposed-none,2,0.63,2.17,g per person per day,supply of these foods per person,proxy,16
+eng,ax44.s4,unknown-none,,,,,,,
+eng,ax45.s0,exposed-source,3,0.93,13.03,g per person per day,supply of these foods per person,proxy,16
+eng,ax45.s1,exposed-dedicated,3,0.92,0.284,g per person per day,supply of these foods per person,proxy,16
+eng,ax45.s2,exposed-none,3,0.93,3.37,g per person per day,supply of these foods per person,proxy,16
+eng,ax45.s3,exposed-dedicated,2,0.63,11.5,g per person per day,supply of these foods per person,proxy,16
+eng,ax45.s4,unknown-named,,,,,,,
+eng,ax46.s0,exposed-none,2,0.56,23.91,g per person per day,supply of these foods per person,proxy,16
+eng,ax46.s1,exposed-source,2,0.54,0.8214,g per person per day,supply of these foods per person,proxy,16
+eng,ax46.s2,exposed-source,2,0.61,32.41,g per person per day,supply of these foods per person,proxy,16
+eng,ax46.s3,exposed-source,2,0.58,21.48,g per person per day,supply of these foods per person,proxy,16
+eng,ax46.s4,unknown-none,,,,,,,
+eng,ax47.s0,exposed-source,2,0.56,7.9,g per person per day,supply of these foods per person,proxy,16
+eng,ax47.s1,exposed-source,2,0.7,42.62,g per person per day,supply of these foods per person,proxy,16
+eng,ax47.s2,unknown-none,,,,,,,
+eng,ax48.s0,exposed-source,3,0.9,2.83,g per person per day,supply of these foods per person,proxy,16
+eng,ax48.s1,exposed-none,2,0.65,0.5196,g per person per day,supply of these foods per person,proxy,16
+eng,ax48.s2,unknown-none,,,,,,,
+eng,ax48.s3,unknown-named,,,,,,,
+eng,ax49.s0,unknown-named,,,,,,,
+eng,ax49.s1,unknown-none,,,,,,,
+eng,ax49.s2,unknown-none,,,,,,,
+eng,ax49.s3,unknown-none,,,,,,,
+eng,ax49.s4,unknown-none,,,,,,,
+eng,ax49.s5,unknown-named,,,,,,,
+eng,ax49.s6,unknown-named,,,,,,,
+eng,ax50.s0,unknown-named,,,,,,,
+eng,ax50.s1,unknown-named,,,,,,,
+eng,ax50.s2,exposed-dedicated,2,0.65,9.76,g per person per day,supply of these foods per person,proxy,16
+eng,ax50.s3,unknown-none,,,,,,,
+eng,ax50.s4,unknown-none,,,,,,,
+eng,ax51.s0,unknown-none,,,,,,,
+eng,ax51.s1,unknown-named,,,,,,,
+eng,ax51.s2,unknown-none,,,,,,,
+eng,ax51.s3,unknown-named,,,,,,proxy,
+eng,ax51.s4,unknown-none,,,,,,,
+eng,ax52.s0,exposed-source,2,0.47,29.2,g per person per day,supply of these foods per person,proxy,16
+eng,ax52.s1,exposed-source,2,0.59,21.23,g per person per day,supply of these foods per person,proxy,16
+eng,ax52.s2,exposed-none,2,0.75,18.02,g per person per day,supply of these foods per person,proxy,16
+eng,ax52.s3,exposed-source,2,0.59,121,g per person per day,supply of these foods per person,proxy,16
+eng,ax52.s4,exposed-none,2,0.67,2.25,g per person per day,supply of these foods per person,proxy,16
+eng,ax52.s5,exposed-none,2,0.62,3.22,g per person per day,supply of these foods per person,proxy,16
+eng,ax53.s0,exposed-source,2,0.75,5.16,g per person per day,supply of these foods per person,proxy,16
+eng,ax53.s1,unknown-named,,,,,,,
+eng,ax53.s2,unknown-named,,,,,,,
+eng,ax53.s3,unknown-named,,,,,,,
+eng,ax53.s4,unknown-none,,,,,,,
+eng,ax54.s0,unknown-named,,,,,,,
+eng,ax54.s1,unknown-named,,,,,,,
+eng,ax54.s2,unknown-none,,,,,,,
+eng,ax54.s3,unknown-named,,,,,,,
+eng,ax54.s4,unknown-named,,,,,,,
+eng,ax55.s0,exposed-source,3,0.84,0.2304,g per person per day,supply of these foods per person,proxy,16
+eng,ax55.s1,exposed-source,2,0.72,0.2615,g per person per day,supply of these foods per person,proxy,16
+eng,ax55.s2,unknown-named,,,,,,proxy,
+eng,ax55.s3,unknown-none,,,,,,,
+eng,ax55.s4,unknown-named,,,,,,,
+eng,ax56.s0,exposed-none,2,0.67,0.8692,g per person per day,supply of these foods per person,proxy,16
+eng,ax56.s1,exposed-none,3,0.88,0.5305,g per person per day,supply of these foods per person,proxy,16
+eng,ax56.s2,unknown-named,,0.73,1.15,g per person per day,supply of these foods per person,proxy,16
+eng,ax56.s3,exposed-source,2,0.72,0.2615,g per person per day,supply of these foods per person,proxy,16
+eng,ax56.s4,unknown-named,,,,,,,
+eng,ax57.s0,exposed-source,3,0.79,4.52,g per person per day,supply of these foods per person,proxy,16
+eng,ax57.s1,exposed-source,2,0.67,8.28,g per person per day,supply of these foods per person,proxy,16
+eng,ax57.s2,exposed-none,2,0.68,1.34,g per person per day,supply of these foods per person,proxy,16
+eng,ax57.s3,unknown-named,,,,,,,
+eng,ax58.s0,exposed-source,2,0.68,168,g per person per day,supply of these foods per person,proxy,16
+eng,ax58.s1,exposed-source,1,0.36,21.39,g per person per day,supply of these foods per person,proxy,16
+eng,ax58.s2,exposed-source,3,0.87,15.57,g per person per day,supply of these foods per person,proxy,16
+eng,ax58.s3,unknown-named,,,,,,,
+eng,ax58.s4,exposed-source,3,0.89,9.94,g per person per day,supply of these foods per person,proxy,16
+eng,ax59.s0,exposed-source,3,0.9,4.12,g per person per day,supply of these foods per person,proxy,16
+eng,ax59.s1,unknown-named,,,,,,,
+eng,ax59.s2,exposed-source,3,0.91,2.11,g per person per day,supply of these foods per person,proxy,16
+eng,ax59.s3,exposed-source,3,0.9,4.12,g per person per day,supply of these foods per person,proxy,16
+eng,ax59.s4,unknown-named,,,,,,,
+eng,ax59.s5,unknown-none,,,,,,,
+eng,ax60.s0,exposed-source,3,0.81,255,g per person per day,supply of these foods per person,proxy,16
+eng,ax60.s1,exposed-source,3,0.79,43.8,g per person per day,supply of these foods per person,proxy,16
+eng,ax60.s2,exposed-dedicated,2,0.73,1.92,g per person per day,supply of these foods per person,proxy,16
+eng,ax60.s3,unknown-named,,,,,,,
+eng,ax60.s4,unknown-none,,,,,,,
+eng,ax61.s0,exposed-source,3,0.79,29.32,g per person per day,supply of these foods per person,proxy,16
+eng,ax61.s1,unknown-none,,,,,,proxy,
+eng,ax61.s2,unknown-named,,,,,,,
+eng,ax61.s3,exposed-dedicated,3,0.91,209,g per person per day,supply of these foods per person,proxy,16
+eng,ax61.s4,unknown-named,,,,,,,
+eng,ax61.s5,exposed-none,2,0.74,0.7017,g per person per day,supply of these foods per person,proxy,16
+eng,ax61.s6,unknown-none,,0.76,0.9046,g per person per day,supply of these foods per person,proxy,16
+eng,ax61.s7,unknown-named,,,,,,,
+eng,ax61.s8,unknown-named,,,,,,,
+eng,ax62.s0,exposed-source,3,0.89,81.04,g per person per day,supply of these foods per person,proxy,16
+eng,ax62.s1,exposed-source,3,0.93,156,g per person per day,supply of these foods per person,proxy,16
+eng,ax62.s2,exposed-source,2,0.42,5.46,g per person per day,supply of these foods per person,proxy,16
+eng,ax62.s3,unknown-named,,,,,,,
+eng,ax62.s4,unknown-named,,,,,,,
+eng,ax62.s5,unknown-named,,,,,,,
+eng,ax63.s0,unknown-named,,,,,,,
+eng,ax63.s1,exposed-dedicated,3,0.93,11.03,g per person per day,supply of these foods per person,proxy,16
+eng,ax63.s2,unknown-named,,,,,,,
+eng,ax63.s3,unknown-named,,,,,,,
+eng,ax63.s4,unknown-named,,,,,,,
+eng,ax64.s0,unknown-named,,,,,,,
+eng,ax64.s1,exposed-source,2,0.52,61.28,g per person per day,supply of these foods per person,proxy,16
+eng,ax64.s2,exposed-none,3,0.87,15.22,g per person per day,supply of these foods per person,proxy,16
+eng,ax64.s3,unknown-named,,,,,,,
+eng,ax64.s4,unknown-named,,,,,,,
+jpn,ax00,exposed-dedicated,2,0.5,96.88,g per person per day,"Sugar and sweeteners, supply per person",proxy,8
+jpn,ax01,unknown-named,,0.18,1.0,g per person per day,"Lemons and limes, supply per person",proxy,8
+jpn,ax02,unknown-named,,,,,,,
+jpn,ax03,exposed-dedicated,2,0.73,4027,mg sodium per day,"Sodium, intake per person",direct,8
+jpn,ax04,unknown-named,,,,,,,
+jpn,ax05,unknown-named,,,,,,,
+jpn,ax06,unknown-named,,,,,,,
+jpn,ax07,exposed-source,1,0.31,535,g per person per day,"Cereals and starchy roots, supply per person",proxy,8
+jpn,ax08,unknown-none,,,,,,,
+jpn,ax09,unknown-named,,,,,,,
+jpn,ax10,exposed-dedicated,1,0.37,0.329,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,8
+jpn,ax11,unknown-named,,,,,,,
+jpn,ax12,unknown-named,,,,,,,
+jpn,ax13,unknown-named,,,,,,,
+jpn,ax14,unknown-named,,,,,,,
+jpn,ax15,unknown-named,,0.41,1.2,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,8
+jpn,ax16,unknown-named,,,,,,,
+jpn,ax17,unknown-named,,,,,,,
+jpn,ax18,unknown-named,,,,,,,
+jpn,ax19,unknown-named,,,,,,,
+jpn,ax20,unknown-named,,,,,,,
+jpn,ax21,unknown-named,,,,,,,
+jpn,ax22,unknown-named,,,,,,,
+jpn,ax23,unknown-named,,,,,,,
+jpn,ax24,unknown-none,,,,,,,
+jpn,ax25,unknown-named,,,,,,,
+jpn,ax26,unknown-named,,,,,,,
+jpn,ax27,unknown-named,,,,,,,
+jpn,ax28,unknown-named,,,,,,,
+jpn,ax29,unknown-named,,,,,,,
+jpn,ax30,unknown-named,,,,,,,
+jpn,ax31,unknown-named,,,,,,,
+jpn,ax32,unknown-named,,,,,,,
+jpn,ax33,unknown-named,,,,,,,
+jpn,ax34,unknown-named,,,,,,,
+jpn,ax35,unknown-named,,,,,,,
+jpn,ax36,unknown-named,,,,,,,
+jpn,ax37,unknown-named,,,,,,,
+jpn,ax38,unknown-named,,,,,,,
+jpn,ax39,unknown-named,,,,,,,
+jpn,ax40,unknown-named,,,,,,,
+jpn,ax41,unknown-named,,,,,,,
+jpn,ax42,unknown-named,,,,,,,
+jpn,ax43,unknown-named,,,,,,,
+jpn,ax44,unknown-named,,,,,,,
+jpn,ax45,unknown-named,,,,,,,
+jpn,ax46,unknown-named,,,,,,,
+jpn,ax47,unknown-named,,,,,,,
+jpn,ax48,unknown-none,,,,,,,
+jpn,ax49,unknown-named,,,,,,,
+jpn,ax50,unknown-named,,,,,,,
+jpn,ax51,unknown-none,,,,,,,
+jpn,ax52,unknown-named,,,,,,,
+jpn,ax53,unknown-named,,,,,,,
+jpn,ax54,unknown-named,,,,,,,
+jpn,ax55,unknown-named,,,,,,,
+jpn,ax56,unknown-named,,,,,,,
+jpn,ax57,unknown-named,,,,,,,
+jpn,ax58,unknown-named,,,,,,,
+jpn,ax59,unknown-named,,,,,,,
+jpn,ax60,unknown-named,,,,,,,
+jpn,ax61,unknown-named,,,,,,,
+jpn,ax62,unknown-named,,,,,,,
+jpn,ax63,unknown-named,,,,,,,
+jpn,ax64,unknown-named,,,,,,,
+jpn,ax00.s0,unknown-none,,,,,,,
+jpn,ax00.s1,unknown-none,,,,,,,
+jpn,ax00.s2,unknown-named,,,,,,,
+jpn,ax01.s0,unknown-none,,,,,,,
+jpn,ax01.s1,unknown-none,,,,,,,
+jpn,ax01.s2,unknown-named,,,,,,,
+jpn,ax01.s3,unknown-named,,,,,,,
+jpn,ax02.s0,unknown-none,,,,,,,
+jpn,ax02.s1,unknown-none,,,,,,,
+jpn,ax02.s2,unknown-named,,,,,,,
+jpn,ax03.s0,unknown-none,,,,,,,
+jpn,ax03.s1,unknown-named,,,,,,,
+jpn,ax03.s2,unknown-named,,,,,,,
+jpn,ax04.s0,unknown-none,,,,,,,
+jpn,ax04.s1,unknown-named,,,,,,,
+jpn,ax04.s2,unknown-named,,,,,,,
+jpn,ax05.s0,unknown-named,,,,,,,
+jpn,ax06.s0,unknown-none,,,,,,,
+jpn,ax07.s0,unknown-none,,,,,,,
+jpn,ax08.s0,unknown-none,,,,,,,
+jpn,ax09.s0,unknown-named,,,,,,,
+jpn,ax10.s0,unknown-none,,,,,,,
+jpn,ax10.s1,unknown-named,,,,,,,
+jpn,ax10.s2,unknown-named,,,,,,,
+jpn,ax11.s0,unknown-named,,,,,,,
+jpn,ax12.s0,unknown-named,,,,,,,
+jpn,ax12.s1,unknown-named,,,,,,,
+jpn,ax13.s0,unknown-named,,,,,,,
+jpn,ax14.s0,unknown-none,,,,,,,
+jpn,ax14.s1,unknown-named,,,,,,,
+jpn,ax15.s0,unknown-named,,,,,,,
+jpn,ax16.s0,unknown-none,,,,,,,
+jpn,ax16.s1,unknown-named,,,,,,,
+jpn,ax17.s0,unknown-named,,,,,,,
+jpn,ax17.s1,unknown-named,,,,,,,
+jpn,ax18.s0,unknown-named,,,,,,,
+jpn,ax18.s1,unknown-named,,,,,,,
+jpn,ax19.s0,unknown-none,,,,,,,
+jpn,ax19.s1,unknown-named,,,,,,,
+jpn,ax19.s2,unknown-named,,,,,,,
+jpn,ax19.s3,unknown-named,,,,,,,
+jpn,ax20.s0,unknown-none,,,,,,,
+jpn,ax20.s1,unknown-named,,,,,,,
+jpn,ax21.s0,unknown-named,,,,,,,
+jpn,ax22.s0,unknown-named,,,,,,,
+jpn,ax23.s0,unknown-named,,,,,,,
+jpn,ax24.s0,unknown-none,,,,,,,
+jpn,ax25.s0,unknown-named,,,,,,,
+jpn,ax26.s0,unknown-named,,,,,,,
+jpn,ax27.s0,unknown-named,,,,,,,
+jpn,ax28.s0,unknown-named,,,,,,,
+jpn,ax29.s0,unknown-named,,,,,,,
+jpn,ax30.s0,unknown-named,,,,,,,
+jpn,ax31.s0,unknown-named,,,,,,,
+jpn,ax32.s0,unknown-named,,,,,,,
+jpn,ax33.s0,unknown-named,,,,,,,
+jpn,ax34.s0,unknown-named,,,,,,,
+jpn,ax35.s0,unknown-named,,,,,,,
+jpn,ax36.s0,unknown-named,,,,,,,
+jpn,ax37.s0,unknown-named,,,,,,,
+jpn,ax38.s0,unknown-named,,,,,,,
+jpn,ax39.s0,unknown-named,,,,,,,
+jpn,ax40.s0,unknown-named,,,,,,,
+jpn,ax41.s0,unknown-named,,,,,,,
+jpn,ax42.s0,unknown-named,,,,,,,
+jpn,ax43.s0,unknown-named,,,,,,,
+jpn,ax44.s0,exposed-none,1,0.32,17.93,g per person per day,supply of these foods per person,proxy,8
+jpn,ax44.s1,exposed-none,1,0.21,1.12,g per person per day,supply of these foods per person,proxy,8
+jpn,ax44.s2,exposed-none,1,0.21,1.12,g per person per day,supply of these foods per person,proxy,8
+jpn,ax44.s3,exposed-none,2,0.55,1.63,g per person per day,supply of these foods per person,proxy,8
+jpn,ax44.s4,unknown-none,,,,,,,
+jpn,ax45.s0,exposed-none,2,0.5,2.94,g per person per day,supply of these foods per person,proxy,8
+jpn,ax45.s1,unknown-none,,,,,,proxy,
+jpn,ax45.s2,unknown-none,,,,,,proxy,
+jpn,ax45.s3,exposed-none,1,0.29,2.73,g per person per day,supply of these foods per person,proxy,8
+jpn,ax45.s4,unknown-none,,,,,,,
+jpn,ax46.s0,exposed-none,1,0.16,5.65,g per person per day,supply of these foods per person,proxy,8
+jpn,ax46.s1,exposed-none,1,0.1,0.107,g per person per day,supply of these foods per person,proxy,8
+jpn,ax46.s2,exposed-none,1,0.21,18.38,g per person per day,supply of these foods per person,proxy,8
+jpn,ax46.s3,exposed-none,1,0.33,8.97,g per person per day,supply of these foods per person,proxy,8
+jpn,ax46.s4,unknown-none,,,,,,,
+jpn,ax47.s0,exposed-none,2,0.45,4.79,g per person per day,supply of these foods per person,proxy,8
+jpn,ax47.s1,exposed-none,2,0.46,18.54,g per person per day,supply of these foods per person,proxy,8
+jpn,ax47.s2,unknown-none,,,,,,,
+jpn,ax48.s0,exposed-none,2,0.52,0.815,g per person per day,supply of these foods per person,proxy,8
+jpn,ax48.s1,low-none,0,0.2,0.035,g per person per day,supply of these foods per person,proxy,8
+jpn,ax48.s2,unknown-none,,,,,,,
+jpn,ax48.s3,unknown-none,,,,,,,
+jpn,ax49.s0,unknown-none,,,,,,,
+jpn,ax49.s1,unknown-none,,,,,,,
+jpn,ax49.s2,unknown-none,,,,,,,
+jpn,ax49.s3,unknown-none,,,,,,,
+jpn,ax49.s4,unknown-none,,,,,,,
+jpn,ax49.s5,unknown-none,,,,,,,
+jpn,ax49.s6,unknown-none,,,,,,,
+jpn,ax50.s0,unknown-named,,,,,,,
+jpn,ax50.s1,unknown-named,,,,,,,
+jpn,ax50.s2,exposed-dedicated,2,0.66,10.91,g per person per day,supply of these foods per person,proxy,8
+jpn,ax50.s3,unknown-none,,,,,,,
+jpn,ax50.s4,unknown-none,,,,,,,
+jpn,ax51.s0,unknown-none,,,,,,,
+jpn,ax51.s1,unknown-none,,,,,,,
+jpn,ax51.s2,unknown-none,,,,,,,
+jpn,ax51.s3,unknown-named,,,,,,proxy,
+jpn,ax51.s4,unknown-none,,,,,,,
+jpn,ax52.s0,exposed-none,2,0.64,42.34,g per person per day,supply of these foods per person,proxy,8
+jpn,ax52.s1,exposed-source,3,0.82,33.32,g per person per day,supply of these foods per person,proxy,8
+jpn,ax52.s2,exposed-none,2,0.61,13.63,g per person per day,supply of these foods per person,proxy,8
+jpn,ax52.s3,exposed-none,1,0.05,32.05,g per person per day,supply of these foods per person,proxy,8
+jpn,ax52.s4,exposed-none,3,0.83,4.48,g per person per day,supply of these foods per person,proxy,8
+jpn,ax52.s5,exposed-none,2,0.43,0.831,g per person per day,supply of these foods per person,proxy,8
+jpn,ax53.s0,exposed-none,3,0.77,5.72,g per person per day,supply of these foods per person,proxy,8
+jpn,ax53.s1,unknown-named,,,,,,,
+jpn,ax53.s2,unknown-none,,,,,,,
+jpn,ax53.s3,unknown-named,,,,,,,
+jpn,ax53.s4,unknown-none,,,,,,,
+jpn,ax54.s0,unknown-named,,,,,,,
+jpn,ax54.s1,unknown-named,,,,,,,
+jpn,ax54.s2,unknown-none,,,,,,,
+jpn,ax54.s3,unknown-named,,,,,,,
+jpn,ax54.s4,unknown-none,,,,,,,
+jpn,ax55.s0,exposed-none,2,0.43,0.076,g per person per day,supply of these foods per person,proxy,8
+jpn,ax55.s1,exposed-none,2,0.5,0.16,g per person per day,supply of these foods per person,proxy,8
+jpn,ax55.s2,unknown-none,,,,,,proxy,
+jpn,ax55.s3,unknown-none,,,,,,,
+jpn,ax55.s4,unknown-none,,,,,,,
+jpn,ax56.s0,exposed-none,1,0.4,0.296,g per person per day,supply of these foods per person,proxy,8
+jpn,ax56.s1,exposed-none,2,0.58,0.201,g per person per day,supply of these foods per person,proxy,8
+jpn,ax56.s2,unknown-none,,0.8,2.56,g per person per day,supply of these foods per person,proxy,8
+jpn,ax56.s3,exposed-none,2,0.5,0.16,g per person per day,supply of these foods per person,proxy,8
+jpn,ax56.s4,unknown-named,,,,,,,
+jpn,ax57.s0,exposed-none,2,0.52,1.2,g per person per day,supply of these foods per person,proxy,8
+jpn,ax57.s1,exposed-none,3,0.91,29.69,g per person per day,supply of these foods per person,proxy,8
+jpn,ax57.s2,exposed-none,2,0.63,1.15,g per person per day,supply of these foods per person,proxy,8
+jpn,ax57.s3,unknown-named,,,,,,,
+jpn,ax58.s0,exposed-dedicated,1,0.35,108,g per person per day,supply of these foods per person,proxy,8
+jpn,ax58.s1,exposed-dedicated,2,0.67,168,g per person per day,supply of these foods per person,proxy,8
+jpn,ax58.s2,exposed-source,3,0.77,14.03,g per person per day,supply of these foods per person,proxy,8
+jpn,ax58.s3,unknown-named,,,,,,,
+jpn,ax58.s4,exposed-none,2,0.57,1.59,g per person per day,supply of these foods per person,proxy,8
+jpn,ax59.s0,exposed-source,2,0.49,0.605,g per person per day,supply of these foods per person,proxy,8
+jpn,ax59.s1,unknown-named,,,,,,,
+jpn,ax59.s2,exposed-none,2,0.64,1.03,g per person per day,supply of these foods per person,proxy,8
+jpn,ax59.s3,exposed-none,2,0.49,0.605,g per person per day,supply of these foods per person,proxy,8
+jpn,ax59.s4,unknown-none,,,,,,,
+jpn,ax59.s5,unknown-none,,,,,,,
+jpn,ax60.s0,exposed-source,2,0.5,117,g per person per day,supply of these foods per person,proxy,8
+jpn,ax60.s1,exposed-none,2,0.58,8.86,g per person per day,supply of these foods per person,proxy,8
+jpn,ax60.s2,unknown-none,,,,,,proxy,
+jpn,ax60.s3,unknown-none,,,,,,,
+jpn,ax60.s4,unknown-none,,,,,,,
+jpn,ax61.s0,exposed-source,2,0.61,7.02,g per person per day,supply of these foods per person,proxy,8
+jpn,ax61.s1,unknown-named,,,,,,proxy,
+jpn,ax61.s2,unknown-named,,,,,,,
+jpn,ax61.s3,exposed-source,1,0.34,54.22,g per person per day,supply of these foods per person,proxy,8
+jpn,ax61.s4,unknown-named,,,,,,,
+jpn,ax61.s5,exposed-none,3,0.96,15.29,g per person per day,supply of these foods per person,proxy,8
+jpn,ax61.s6,unknown-named,,,,,,proxy,
+jpn,ax61.s7,unknown-named,,,,,,,
+jpn,ax61.s8,unknown-named,,,,,,,
+jpn,ax62.s0,exposed-source,1,0.37,20.49,g per person per day,supply of these foods per person,proxy,8
+jpn,ax62.s1,exposed-none,3,0.76,120,g per person per day,supply of these foods per person,proxy,8
+jpn,ax62.s2,exposed-source,2,0.46,6.38,g per person per day,supply of these foods per person,proxy,8
+jpn,ax62.s3,unknown-none,,,,,,,
+jpn,ax62.s4,unknown-named,,,,,,,
+jpn,ax62.s5,unknown-named,,,,,,,
+jpn,ax63.s0,unknown-named,,,,,,,
+jpn,ax63.s1,exposed-dedicated,2,0.4,0.173,g per person per day,supply of these foods per person,proxy,8
+jpn,ax63.s2,unknown-named,,,,,,,
+jpn,ax63.s3,unknown-named,,,,,,,
+jpn,ax63.s4,unknown-named,,,,,,,
+jpn,ax64.s0,unknown-named,,,,,,,
+jpn,ax64.s1,exposed-dedicated,3,0.93,121,g per person per day,supply of these foods per person,proxy,8
+jpn,ax64.s2,exposed-none,3,0.89,17.04,g per person per day,supply of these foods per person,proxy,8
+jpn,ax64.s3,unknown-named,,,,,,,
+jpn,ax64.s4,unknown-named,,,,,,,
+kor,ax00,exposed-dedicated,3,0.82,138,g per person per day,"Sugar and sweeteners, supply per person",proxy,1
+kor,ax01,unknown-named,,0.22,1.05,g per person per day,"Lemons and limes, supply per person",proxy,1
+kor,ax02,unknown-named,,,,,,,
+kor,ax03,exposed-dedicated,3,0.89,4854,mg sodium per day,"Sodium, intake per person",direct,1
+kor,ax04,unknown-named,,,,,,,
+kor,ax05,unknown-named,,,,,,,
+kor,ax06,unknown-named,,,,,,,
+kor,ax07,exposed-source,1,0.11,479,g per person per day,"Cereals and starchy roots, supply per person",proxy,1
+kor,ax08,unknown-none,,,,,,,
+kor,ax09,unknown-none,,,,,,,
+kor,ax10,exposed-dedicated,1,0.27,0.164,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,1
+kor,ax11,unknown-named,,,,,,,
+kor,ax12,unknown-named,,,,,,,
+kor,ax13,unknown-named,,,,,,,
+kor,ax14,unknown-named,,,,,,,
+kor,ax15,unknown-named,,0.18,0.31,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,1
+kor,ax16,unknown-named,,,,,,,
+kor,ax17,unknown-named,,,,,,,
+kor,ax18,unknown-named,,,,,,,
+kor,ax19,unknown-named,,,,,,,
+kor,ax20,unknown-named,,,,,,,
+kor,ax21,unknown-named,,,,,,,
+kor,ax22,unknown-named,,,,,,,
+kor,ax23,unknown-named,,,,,,,
+kor,ax24,unknown-none,,,,,,,
+kor,ax25,unknown-none,,,,,,,
+kor,ax26,unknown-named,,,,,,,
+kor,ax27,unknown-named,,,,,,,
+kor,ax28,unknown-named,,,,,,,
+kor,ax29,unknown-named,,,,,,,
+kor,ax30,unknown-named,,,,,,,
+kor,ax31,unknown-named,,,,,,,
+kor,ax32,unknown-named,,,,,,,
+kor,ax33,unknown-named,,,,,,,
+kor,ax34,unknown-named,,,,,,,
+kor,ax35,unknown-named,,,,,,,
+kor,ax36,unknown-named,,,,,,,
+kor,ax37,unknown-named,,,,,,,
+kor,ax38,unknown-named,,,,,,,
+kor,ax39,unknown-named,,,,,,,
+kor,ax40,unknown-named,,,,,,,
+kor,ax41,unknown-named,,,,,,,
+kor,ax42,unknown-named,,,,,,,
+kor,ax43,unknown-named,,,,,,,
+kor,ax44,unknown-named,,,,,,,
+kor,ax45,unknown-none,,,,,,,
+kor,ax46,unknown-none,,,,,,,
+kor,ax47,unknown-none,,,,,,,
+kor,ax48,unknown-none,,,,,,,
+kor,ax49,unknown-named,,,,,,,
+kor,ax50,unknown-named,,,,,,,
+kor,ax51,unknown-named,,,,,,,
+kor,ax52,unknown-none,,,,,,,
+kor,ax53,unknown-named,,,,,,,
+kor,ax54,unknown-named,,,,,,,
+kor,ax55,unknown-none,,,,,,,
+kor,ax56,unknown-named,,,,,,,
+kor,ax57,unknown-named,,,,,,,
+kor,ax58,unknown-named,,,,,,,
+kor,ax59,unknown-named,,,,,,,
+kor,ax60,unknown-named,,,,,,,
+kor,ax61,unknown-named,,,,,,,
+kor,ax62,unknown-named,,,,,,,
+kor,ax63,unknown-named,,,,,,,
+kor,ax64,unknown-named,,,,,,,
+kor,ax00.s0,unknown-named,,,,,,,
+kor,ax00.s1,unknown-none,,,,,,,
+kor,ax00.s2,unknown-named,,,,,,,
+kor,ax01.s0,unknown-none,,,,,,,
+kor,ax01.s1,unknown-named,,,,,,,
+kor,ax01.s2,unknown-named,,,,,,,
+kor,ax01.s3,unknown-named,,,,,,,
+kor,ax02.s0,unknown-none,,,,,,,
+kor,ax02.s1,unknown-none,,,,,,,
+kor,ax02.s2,unknown-named,,,,,,,
+kor,ax03.s0,unknown-named,,,,,,,
+kor,ax03.s1,unknown-none,,,,,,,
+kor,ax03.s2,unknown-named,,,,,,,
+kor,ax04.s0,unknown-none,,,,,,,
+kor,ax04.s1,unknown-named,,,,,,,
+kor,ax04.s2,unknown-named,,,,,,,
+kor,ax05.s0,unknown-named,,,,,,,
+kor,ax06.s0,unknown-none,,,,,,,
+kor,ax07.s0,unknown-named,,,,,,,
+kor,ax08.s0,unknown-none,,,,,,,
+kor,ax09.s0,unknown-none,,,,,,,
+kor,ax10.s0,unknown-none,,,,,,,
+kor,ax10.s1,unknown-named,,,,,,,
+kor,ax10.s2,unknown-named,,,,,,,
+kor,ax11.s0,unknown-named,,,,,,,
+kor,ax12.s0,unknown-named,,,,,,,
+kor,ax12.s1,unknown-none,,,,,,,
+kor,ax13.s0,unknown-none,,,,,,,
+kor,ax14.s0,unknown-none,,,,,,,
+kor,ax14.s1,unknown-named,,,,,,,
+kor,ax15.s0,unknown-named,,,,,,,
+kor,ax16.s0,unknown-named,,,,,,,
+kor,ax16.s1,unknown-named,,,,,,,
+kor,ax17.s0,unknown-named,,,,,,,
+kor,ax17.s1,unknown-named,,,,,,,
+kor,ax18.s0,unknown-named,,,,,,,
+kor,ax18.s1,unknown-named,,,,,,,
+kor,ax19.s0,unknown-none,,,,,,,
+kor,ax19.s1,unknown-named,,,,,,,
+kor,ax19.s2,unknown-named,,,,,,,
+kor,ax19.s3,unknown-named,,,,,,,
+kor,ax20.s0,unknown-named,,,,,,,
+kor,ax20.s1,unknown-named,,,,,,,
+kor,ax21.s0,unknown-named,,,,,,,
+kor,ax22.s0,unknown-named,,,,,,,
+kor,ax23.s0,unknown-named,,,,,,,
+kor,ax24.s0,unknown-none,,,,,,,
+kor,ax25.s0,unknown-none,,,,,,,
+kor,ax26.s0,unknown-named,,,,,,,
+kor,ax27.s0,unknown-named,,,,,,,
+kor,ax28.s0,unknown-named,,,,,,,
+kor,ax29.s0,unknown-named,,,,,,,
+kor,ax30.s0,unknown-named,,,,,,,
+kor,ax31.s0,unknown-named,,,,,,,
+kor,ax32.s0,unknown-named,,,,,,,
+kor,ax33.s0,unknown-named,,,,,,,
+kor,ax34.s0,unknown-named,,,,,,,
+kor,ax35.s0,unknown-named,,,,,,,
+kor,ax36.s0,unknown-named,,,,,,,
+kor,ax37.s0,unknown-named,,,,,,,
+kor,ax38.s0,unknown-named,,,,,,,
+kor,ax39.s0,unknown-named,,,,,,,
+kor,ax40.s0,unknown-named,,,,,,,
+kor,ax41.s0,unknown-named,,,,,,,
+kor,ax42.s0,unknown-named,,,,,,,
+kor,ax43.s0,unknown-named,,,,,,,
+kor,ax44.s0,exposed-none,2,0.61,36.98,g per person per day,supply of these foods per person,proxy,1
+kor,ax44.s1,exposed-none,1,0.2,1.09,g per person per day,supply of these foods per person,proxy,1
+kor,ax44.s2,exposed-none,1,0.2,1.09,g per person per day,supply of these foods per person,proxy,1
+kor,ax44.s3,exposed-none,2,0.48,1.24,g per person per day,supply of these foods per person,proxy,1
+kor,ax44.s4,unknown-none,,,,,,,
+kor,ax45.s0,exposed-none,3,0.82,8.97,g per person per day,supply of these foods per person,proxy,1
+kor,ax45.s1,unknown-none,,,,,,proxy,
+kor,ax45.s2,unknown-none,,,,,,proxy,
+kor,ax45.s3,exposed-none,2,0.67,12.63,g per person per day,supply of these foods per person,proxy,1
+kor,ax45.s4,unknown-none,,,,,,,
+kor,ax46.s0,exposed-none,1,0.2,6.24,g per person per day,supply of these foods per person,proxy,1
+kor,ax46.s1,exposed-none,1,0.27,0.314,g per person per day,supply of these foods per person,proxy,1
+kor,ax46.s2,exposed-none,1,0.25,18.82,g per person per day,supply of these foods per person,proxy,1
+kor,ax46.s3,exposed-none,3,0.78,33.0,g per person per day,supply of these foods per person,proxy,1
+kor,ax46.s4,unknown-none,,,,,,,
+kor,ax47.s0,exposed-none,2,0.65,10.96,g per person per day,supply of these foods per person,proxy,1
+kor,ax47.s1,exposed-none,2,0.4,13.67,g per person per day,supply of these foods per person,proxy,1
+kor,ax47.s2,unknown-none,,,,,,,
+kor,ax48.s0,exposed-none,2,0.51,0.724,g per person per day,supply of these foods per person,proxy,1
+kor,ax48.s1,low-none,0,0.14,0.022,g per person per day,supply of these foods per person,proxy,1
+kor,ax48.s2,unknown-none,,,,,,,
+kor,ax48.s3,unknown-none,,,,,,,
+kor,ax49.s0,unknown-none,,,,,,,
+kor,ax49.s1,unknown-none,,,,,,,
+kor,ax49.s2,unknown-none,,,,,,,
+kor,ax49.s3,unknown-none,,,,,,,
+kor,ax49.s4,unknown-none,,,,,,,
+kor,ax49.s5,unknown-named,,,,,,,
+kor,ax49.s6,unknown-none,,,,,,,
+kor,ax50.s0,unknown-named,,,,,,,
+kor,ax50.s1,unknown-named,,,,,,,
+kor,ax50.s2,exposed-dedicated,3,0.78,14.7,g per person per day,supply of these foods per person,proxy,1
+kor,ax50.s3,unknown-none,,,,,,,
+kor,ax50.s4,unknown-none,,,,,,,
+kor,ax51.s0,unknown-none,,,,,,,
+kor,ax51.s1,unknown-none,,,,,,,
+kor,ax51.s2,unknown-none,,,,,,,
+kor,ax51.s3,unknown-named,,,,,,proxy,
+kor,ax51.s4,unknown-none,,,,,,,
+kor,ax52.s0,exposed-none,3,0.99,110,g per person per day,supply of these foods per person,proxy,1
+kor,ax52.s1,exposed-none,3,1.0,110,g per person per day,supply of these foods per person,proxy,1
+kor,ax52.s2,exposed-none,2,0.48,8.38,g per person per day,supply of these foods per person,proxy,1
+kor,ax52.s3,exposed-none,1,0.11,36.19,g per person per day,supply of these foods per person,proxy,1
+kor,ax52.s4,exposed-none,3,0.78,3.07,g per person per day,supply of these foods per person,proxy,1
+kor,ax52.s5,exposed-none,1,0.38,0.342,g per person per day,supply of these foods per person,proxy,1
+kor,ax53.s0,exposed-none,2,0.59,1.5,g per person per day,supply of these foods per person,proxy,1
+kor,ax53.s1,unknown-named,,,,,,,
+kor,ax53.s2,unknown-named,,,,,,,
+kor,ax53.s3,unknown-named,,,,,,,
+kor,ax53.s4,unknown-none,,,,,,,
+kor,ax54.s0,unknown-named,,,,,,,
+kor,ax54.s1,unknown-named,,,,,,,
+kor,ax54.s2,unknown-none,,,,,,,
+kor,ax54.s3,unknown-none,,,,,,,
+kor,ax54.s4,unknown-none,,,,,,,
+kor,ax55.s0,exposed-none,2,0.64,0.151,g per person per day,supply of these foods per person,proxy,1
+kor,ax55.s1,exposed-none,1,0.22,0.059,g per person per day,supply of these foods per person,proxy,1
+kor,ax55.s2,unknown-none,,,,,,proxy,
+kor,ax55.s3,unknown-none,,,,,,,
+kor,ax55.s4,unknown-none,,,,,,,
+kor,ax56.s0,exposed-dedicated,1,0.22,0.11,g per person per day,supply of these foods per person,proxy,1
+kor,ax56.s1,exposed-none,3,0.75,0.334,g per person per day,supply of these foods per person,proxy,1
+kor,ax56.s2,unknown-none,,0.74,1.54,g per person per day,supply of these foods per person,proxy,1
+kor,ax56.s3,exposed-none,1,0.22,0.059,g per person per day,supply of these foods per person,proxy,1
+kor,ax56.s4,unknown-named,,,,,,,
+kor,ax57.s0,exposed-none,2,0.49,0.826,g per person per day,supply of these foods per person,proxy,1
+kor,ax57.s1,exposed-dedicated,3,0.82,21.96,g per person per day,supply of these foods per person,proxy,1
+kor,ax57.s2,exposed-dedicated,3,0.94,3.26,g per person per day,supply of these foods per person,proxy,1
+kor,ax57.s3,unknown-named,,,,,,,
+kor,ax58.s0,exposed-none,1,0.39,108,g per person per day,supply of these foods per person,proxy,1
+kor,ax58.s1,exposed-source,2,0.71,179,g per person per day,supply of these foods per person,proxy,1
+kor,ax58.s2,exposed-none,2,0.54,6.12,g per person per day,supply of these foods per person,proxy,1
+kor,ax58.s3,unknown-named,,,,,,,
+kor,ax58.s4,exposed-none,2,0.45,1.08,g per person per day,supply of these foods per person,proxy,1
+kor,ax59.s0,exposed-none,2,0.57,0.897,g per person per day,supply of these foods per person,proxy,1
+kor,ax59.s1,unknown-none,,,,,,,
+kor,ax59.s2,exposed-none,2,0.73,1.46,g per person per day,supply of these foods per person,proxy,1
+kor,ax59.s3,exposed-none,2,0.57,0.897,g per person per day,supply of these foods per person,proxy,1
+kor,ax59.s4,unknown-none,,,,,,,
+kor,ax59.s5,unknown-none,,,,,,,
+kor,ax60.s0,exposed-dedicated,1,0.16,20.34,g per person per day,supply of these foods per person,proxy,1
+kor,ax60.s1,exposed-dedicated,2,0.56,7.0,g per person per day,supply of these foods per person,proxy,1
+kor,ax60.s2,exposed-none,2,0.49,0.105,g per person per day,supply of these foods per person,proxy,1
+kor,ax60.s3,unknown-none,,,,,,,
+kor,ax60.s4,unknown-named,,,,,,,
+kor,ax61.s0,exposed-source,2,0.42,2.62,g per person per day,supply of these foods per person,proxy,1
+kor,ax61.s1,unknown-named,,,,,,proxy,
+kor,ax61.s2,unknown-named,,,,,,,
+kor,ax61.s3,exposed-dedicated,2,0.6,105,g per person per day,supply of these foods per person,proxy,1
+kor,ax61.s4,unknown-named,,,,,,,
+kor,ax61.s5,exposed-dedicated,3,0.95,9.85,g per person per day,supply of these foods per person,proxy,1
+kor,ax61.s6,unknown-named,,0.37,0.126,g per person per day,supply of these foods per person,proxy,1
+kor,ax61.s7,unknown-named,,,,,,,
+kor,ax61.s8,unknown-named,,,,,,,
+kor,ax62.s0,exposed-source,2,0.66,38.59,g per person per day,supply of these foods per person,proxy,1
+kor,ax62.s1,exposed-dedicated,2,0.6,87.65,g per person per day,supply of these foods per person,proxy,1
+kor,ax62.s2,exposed-source,3,0.87,13.16,g per person per day,supply of these foods per person,proxy,1
+kor,ax62.s3,unknown-named,,,,,,,
+kor,ax62.s4,unknown-named,,,,,,,
+kor,ax62.s5,unknown-named,,,,,,,
+kor,ax63.s0,unknown-named,,,,,,,
+kor,ax63.s1,exposed-source,2,0.71,0.88,g per person per day,supply of these foods per person,proxy,1
+kor,ax63.s2,unknown-named,,,,,,,
+kor,ax63.s3,unknown-named,,,,,,,
+kor,ax63.s4,unknown-named,,,,,,,
+kor,ax64.s0,unknown-named,,,,,,,
+kor,ax64.s1,exposed-dedicated,3,0.99,151,g per person per day,supply of these foods per person,proxy,1
+kor,ax64.s2,exposed-dedicated,2,0.64,8.82,g per person per day,supply of these foods per person,proxy,1
+kor,ax64.s3,unknown-named,,,,,,,
+kor,ax64.s4,unknown-named,,,,,,,
+spa,ax00,exposed-dedicated,2,0.7,112,g per person per day,"Sugar and sweeteners, supply per person",proxy,25
+spa,ax01,unknown-named,,0.89,18.86,g per person per day,"Lemons and limes, supply per person",proxy,25
+spa,ax02,unknown-named,,,,,,,
+spa,ax03,exposed-source,2,0.51,3519,mg sodium per day,"Sodium, intake per person",direct,25
+spa,ax04,exposed-dedicated,3,0.79,0.984,g per day,"Stock cubes, intake per person",proxy,7
+spa,ax05,unknown-named,,,,,,,
+spa,ax06,unknown-named,,,,,,,
+spa,ax07,unknown-none,1,0.35,538,g per person per day,"Cereals and starchy roots, supply per person",proxy,25
+spa,ax08,unknown-named,,,,,,,
+spa,ax09,unknown-named,,,,,,,
+spa,ax10,exposed-dedicated,2,0.49,0.3866,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,24
+spa,ax11,exposed-dedicated,1,0.29,0.047,g per day,"Mustard, mild, intake per person",proxy,7
+spa,ax12,unknown-named,,,,,,,
+spa,ax13,unknown-named,,,,,,,
+spa,ax14,exposed-dedicated,1,0.33,0.017,g per day,"Chewing gum with added sugar, intake per person",proxy,7
+spa,ax15,unknown-named,,0.48,1.45,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,25
+spa,ax16,exposed-dedicated,2,0.67,50.11,g per day,"Cola with caffeine, intake per person",proxy,7
+spa,ax17,exposed-dedicated,2,0.53,7.98,g per day,"Ice cream, milk-based, intake per person",proxy,7
+spa,ax18,unknown-named,,,,,,,
+spa,ax19,unknown-named,,,,,,,
+spa,ax20,unknown-named,,,,,,,
+spa,ax21,unknown-named,,,,,,,
+spa,ax22,unknown-named,,,,,,,
+spa,ax23,unknown-named,,,,,,,
+spa,ax24,unknown-named,,,,,,,
+spa,ax25,unknown-named,,,,,,,
+spa,ax26,unknown-named,,,,,,,
+spa,ax27,unknown-named,,,,,,,
+spa,ax28,unknown-named,,,,,,,
+spa,ax29,unknown-named,,,,,,,
+spa,ax30,unknown-named,,,,,,,
+spa,ax31,unknown-named,,,,,,,
+spa,ax32,unknown-named,,,,,,,
+spa,ax33,unknown-named,,,,,,,
+spa,ax34,unknown-named,,,,,,,
+spa,ax35,unknown-named,,,,,,,
+spa,ax36,unknown-named,,,,,,,
+spa,ax37,unknown-named,,,,,,,
+spa,ax38,unknown-named,,,,,,,
+spa,ax39,unknown-named,,,,,,,
+spa,ax40,unknown-named,,,,,,,
+spa,ax41,unknown-named,,,,,,,
+spa,ax42,unknown-named,,,,,,,
+spa,ax43,unknown-named,,,,,,,
+spa,ax44,unknown-named,,,,,,,
+spa,ax45,unknown-named,,,,,,,
+spa,ax46,unknown-named,,,,,,,
+spa,ax47,unknown-named,,,,,,,
+spa,ax48,unknown-named,,,,,,,
+spa,ax49,unknown-named,,,,,,,
+spa,ax50,unknown-named,,,,,,,
+spa,ax51,unknown-named,,,,,,,
+spa,ax52,unknown-named,,,,,,,
+spa,ax53,unknown-named,,,,,,,
+spa,ax54,unknown-named,,,,,,,
+spa,ax55,unknown-named,,,,,,,
+spa,ax56,unknown-named,,,,,,,
+spa,ax57,unknown-named,,,,,,,
+spa,ax58,unknown-named,,,,,,,
+spa,ax59,unknown-named,,,,,,,
+spa,ax60,unknown-named,,,,,,,
+spa,ax61,unknown-named,,,,,,,
+spa,ax62,unknown-named,,,,,,,
+spa,ax63,unknown-named,,,,,,,
+spa,ax64,unknown-named,,,,,,,
+spa,ax00.s0,unknown-named,,,,,,,
+spa,ax00.s1,unknown-none,,,,,,,
+spa,ax00.s2,unknown-named,,,,,,,
+spa,ax01.s0,unknown-named,,,,,,,
+spa,ax01.s1,unknown-named,,,,,,,
+spa,ax01.s2,unknown-named,,,,,,,
+spa,ax01.s3,unknown-named,,,,,,,
+spa,ax02.s0,unknown-none,,,,,,,
+spa,ax02.s1,unknown-named,,,,,,,
+spa,ax02.s2,unknown-named,,,,,,,
+spa,ax03.s0,unknown-none,,,,,,,
+spa,ax03.s1,unknown-named,,,,,,,
+spa,ax03.s2,unknown-named,,,,,,,
+spa,ax04.s0,unknown-named,,,,,,,
+spa,ax04.s1,unknown-none,,,,,,,
+spa,ax04.s2,unknown-none,,,,,,,
+spa,ax05.s0,unknown-none,,,,,,,
+spa,ax06.s0,unknown-named,,,,,,,
+spa,ax07.s0,unknown-none,,,,,,,
+spa,ax08.s0,unknown-none,,,,,,,
+spa,ax09.s0,unknown-none,,,,,,,
+spa,ax10.s0,unknown-named,,,,,,,
+spa,ax10.s1,unknown-named,,,,,,,
+spa,ax10.s2,unknown-named,,,,,,,
+spa,ax11.s0,unknown-none,,,,,,,
+spa,ax12.s0,unknown-none,,,,,,,
+spa,ax12.s1,unknown-named,,,,,,,
+spa,ax13.s0,unknown-none,,,,,,,
+spa,ax14.s0,unknown-named,,,,,,,
+spa,ax14.s1,unknown-named,,,,,,,
+spa,ax15.s0,unknown-none,,,,,,,
+spa,ax16.s0,unknown-named,,,,,,,
+spa,ax16.s1,unknown-named,,,,,,,
+spa,ax17.s0,unknown-named,,,,,,,
+spa,ax17.s1,unknown-named,,,,,,,
+spa,ax18.s0,unknown-named,,,,,,,
+spa,ax18.s1,unknown-named,,,,,,,
+spa,ax19.s0,unknown-none,,,,,,,
+spa,ax19.s1,unknown-named,,,,,,,
+spa,ax19.s2,unknown-named,,,,,,,
+spa,ax19.s3,unknown-named,,,,,,,
+spa,ax20.s0,unknown-none,,,,,,,
+spa,ax20.s1,unknown-named,,,,,,,
+spa,ax21.s0,unknown-named,,,,,,,
+spa,ax22.s0,unknown-named,,,,,,,
+spa,ax23.s0,unknown-named,,,,,,,
+spa,ax24.s0,unknown-named,,,,,,,
+spa,ax25.s0,unknown-named,,,,,,,
+spa,ax26.s0,unknown-named,,,,,,,
+spa,ax27.s0,unknown-named,,,,,,,
+spa,ax28.s0,unknown-named,,,,,,,
+spa,ax29.s0,unknown-named,,,,,,,
+spa,ax30.s0,unknown-named,,,,,,,
+spa,ax31.s0,unknown-named,,,,,,,
+spa,ax32.s0,unknown-named,,,,,,,
+spa,ax33.s0,unknown-named,,,,,,,
+spa,ax34.s0,unknown-named,,,,,,,
+spa,ax35.s0,unknown-named,,,,,,,
+spa,ax36.s0,unknown-named,,,,,,,
+spa,ax37.s0,unknown-named,,,,,,,
+spa,ax38.s0,unknown-named,,,,,,,
+spa,ax39.s0,unknown-named,,,,,,,
+spa,ax40.s0,unknown-named,,,,,,,
+spa,ax41.s0,unknown-named,,,,,,,
+spa,ax42.s0,unknown-named,,,,,,,
+spa,ax43.s0,unknown-named,,,,,,,
+spa,ax44.s0,exposed-none,3,0.83,64.32,g per person per day,supply of these foods per person,proxy,25
+spa,ax44.s1,exposed-source,3,0.92,16.88,g per person per day,supply of these foods per person,proxy,25
+spa,ax44.s2,exposed-none,3,0.92,16.88,g per person per day,supply of these foods per person,proxy,25
+spa,ax44.s3,exposed-none,3,0.75,2.82,g per person per day,supply of these foods per person,proxy,25
+spa,ax44.s4,unknown-none,,,,,,,
+spa,ax45.s0,exposed-source,2,0.65,5.42,g per person per day,supply of these foods per person,proxy,25
+spa,ax45.s1,unknown-none,,,,,,proxy,
+spa,ax45.s2,exposed-source,3,0.77,0.5454,g per person per day,supply of these foods per person,proxy,25
+spa,ax45.s3,exposed-source,2,0.53,7.98,g per person per day,supply of these foods per person,proxy,25
+spa,ax45.s4,unknown-named,,,,,,,
+spa,ax46.s0,exposed-none,3,0.93,61.7,g per person per day,supply of these foods per person,proxy,25
+spa,ax46.s1,exposed-none,2,0.7,2.13,g per person per day,supply of these foods per person,proxy,25
+spa,ax46.s2,exposed-none,2,0.7,39.33,g per person per day,supply of these foods per person,proxy,25
+spa,ax46.s3,exposed-none,2,0.67,23.99,g per person per day,supply of these foods per person,proxy,25
+spa,ax46.s4,unknown-none,,,,,,,
+spa,ax47.s0,exposed-none,2,0.62,9.09,g per person per day,supply of these foods per person,proxy,25
+spa,ax47.s1,exposed-none,2,0.46,18.52,g per person per day,supply of these foods per person,proxy,25
+spa,ax47.s2,unknown-none,,,,,,,
+spa,ax48.s0,exposed-source,2,0.52,0.7526,g per person per day,supply of these foods per person,proxy,25
+spa,ax48.s1,exposed-none,1,0.38,0.2195,g per person per day,supply of these foods per person,proxy,25
+spa,ax48.s2,unknown-none,,,,,,,
+spa,ax48.s3,unknown-named,,,,,,,
+spa,ax49.s0,unknown-none,,,,,,,
+spa,ax49.s1,unknown-none,,,,,,,
+spa,ax49.s2,unknown-none,,,,,,,
+spa,ax49.s3,unknown-none,,,,,,,
+spa,ax49.s4,unknown-named,,,,,,,
+spa,ax49.s5,unknown-named,,,,,,,
+spa,ax49.s6,unknown-none,,,,,,,
+spa,ax50.s0,unknown-named,,,,,,,
+spa,ax50.s1,unknown-none,,,,,,,
+spa,ax50.s2,exposed-dedicated,1,0.32,2.11,g per person per day,supply of these foods per person,proxy,25
+spa,ax50.s3,unknown-none,,,,,,,
+spa,ax50.s4,unknown-none,,,,,,,
+spa,ax51.s0,unknown-none,,,,,,,
+spa,ax51.s1,unknown-none,,,,,,,
+spa,ax51.s2,unknown-none,,,,,,,
+spa,ax51.s3,unknown-named,,,,,,proxy,
+spa,ax51.s4,unknown-none,,,,,,,
+spa,ax52.s0,exposed-source,2,0.61,36.76,g per person per day,supply of these foods per person,proxy,25
+spa,ax52.s1,exposed-none,1,0.28,11.14,g per person per day,supply of these foods per person,proxy,25
+spa,ax52.s2,exposed-none,2,0.5,10.2,g per person per day,supply of these foods per person,proxy,25
+spa,ax52.s3,exposed-none,3,0.9,209,g per person per day,supply of these foods per person,proxy,25
+spa,ax52.s4,exposed-none,2,0.53,0.8409,g per person per day,supply of these foods per person,proxy,25
+spa,ax52.s5,exposed-none,2,0.7,4.12,g per person per day,supply of these foods per person,proxy,25
+spa,ax53.s0,exposed-none,2,0.6,1.77,g per person per day,supply of these foods per person,proxy,25
+spa,ax53.s1,unknown-named,,,,,,,
+spa,ax53.s2,unknown-named,,,,,,,
+spa,ax53.s3,unknown-named,,,,,,,
+spa,ax53.s4,unknown-named,,,,,,,
+spa,ax54.s0,unknown-named,,,,,,,
+spa,ax54.s1,unknown-named,,,,,,,
+spa,ax54.s2,unknown-none,,,,,,,
+spa,ax54.s3,unknown-none,,,,,,,
+spa,ax54.s4,unknown-none,,,,,,,
+spa,ax55.s0,exposed-source,2,0.6,0.1219,g per person per day,supply of these foods per person,proxy,25
+spa,ax55.s1,exposed-source,3,0.81,0.624,g per person per day,supply of these foods per person,proxy,25
+spa,ax55.s2,unknown-named,,,,,,proxy,
+spa,ax55.s3,unknown-none,,,,,,,
+spa,ax55.s4,unknown-none,,,,,,,
+spa,ax56.s0,exposed-none,2,0.54,0.4007,g per person per day,supply of these foods per person,proxy,25
+spa,ax56.s1,exposed-none,1,0.27,0.1055,g per person per day,supply of these foods per person,proxy,25
+spa,ax56.s2,unknown-none,,0.45,0.3934,g per person per day,supply of these foods per person,proxy,25
+spa,ax56.s3,exposed-none,3,0.81,0.624,g per person per day,supply of these foods per person,proxy,25
+spa,ax56.s4,unknown-named,,,,,,,
+spa,ax57.s0,exposed-source,2,0.67,2.17,g per person per day,supply of these foods per person,proxy,25
+spa,ax57.s1,exposed-none,2,0.43,3.14,g per person per day,supply of these foods per person,proxy,25
+spa,ax57.s2,exposed-dedicated,2,0.61,1.04,g per person per day,supply of these foods per person,proxy,25
+spa,ax57.s3,unknown-named,,,,,,,
+spa,ax58.s0,exposed-none,2,0.4,114,g per person per day,supply of these foods per person,proxy,25
+spa,ax58.s1,exposed-source,2,0.49,47.11,g per person per day,supply of these foods per person,proxy,25
+spa,ax58.s2,exposed-source,2,0.56,6.77,g per person per day,supply of these foods per person,proxy,25
+spa,ax58.s3,unknown-none,,,,,,,
+spa,ax58.s4,exposed-none,2,0.61,1.77,g per person per day,supply of these foods per person,proxy,25
+spa,ax59.s0,exposed-source,2,0.61,1.27,g per person per day,supply of these foods per person,proxy,25
+spa,ax59.s1,unknown-none,,,,,,,
+spa,ax59.s2,exposed-source,2,0.58,0.8011,g per person per day,supply of these foods per person,proxy,25
+spa,ax59.s3,exposed-none,2,0.61,1.27,g per person per day,supply of these foods per person,proxy,25
+spa,ax59.s4,unknown-none,,,,,,,
+spa,ax59.s5,unknown-none,,,,,,,
+spa,ax60.s0,exposed-source,2,0.59,153,g per person per day,supply of these foods per person,proxy,25
+spa,ax60.s1,exposed-source,2,0.68,17.28,g per person per day,supply of these foods per person,proxy,25
+spa,ax60.s2,exposed-source,3,0.79,11.64,g per person per day,supply of these foods per person,proxy,25
+spa,ax60.s3,unknown-none,,,,,,,
+spa,ax60.s4,unknown-none,,,,,,,
+spa,ax61.s0,exposed-dedicated,2,0.71,22.45,g per person per day,supply of these foods per person,proxy,25
+spa,ax61.s1,unknown-none,,,,,,proxy,
+spa,ax61.s2,unknown-named,,,,,,,
+spa,ax61.s3,exposed-none,2,0.73,160,g per person per day,supply of these foods per person,proxy,25
+spa,ax61.s4,unknown-named,,,,,,,
+spa,ax61.s5,exposed-none,2,0.47,0.1852,g per person per day,supply of these foods per person,proxy,25
+spa,ax61.s6,unknown-none,,0.43,0.1912,g per person per day,supply of these foods per person,proxy,25
+spa,ax61.s7,unknown-named,,,,,,,
+spa,ax61.s8,unknown-named,,,,,,,
+spa,ax62.s0,exposed-source,2,0.65,36.92,g per person per day,supply of these foods per person,proxy,25
+spa,ax62.s1,exposed-source,3,0.8,123,g per person per day,supply of these foods per person,proxy,25
+spa,ax62.s2,exposed-source,3,0.8,10.6,g per person per day,supply of these foods per person,proxy,25
+spa,ax62.s3,unknown-named,,,,,,,
+spa,ax62.s4,unknown-named,,,,,,,
+spa,ax62.s5,unknown-named,,,,,,,
+spa,ax63.s0,unknown-named,,,,,,,
+spa,ax63.s1,exposed-source,2,0.61,0.5234,g per person per day,supply of these foods per person,proxy,25
+spa,ax63.s2,unknown-none,,,,,,,
+spa,ax63.s3,unknown-named,,,,,,,
+spa,ax63.s4,unknown-named,,,,,,,
+spa,ax64.s0,unknown-named,,,,,,,
+spa,ax64.s1,exposed-source,2,0.5,57.01,g per person per day,supply of these foods per person,proxy,25
+spa,ax64.s2,exposed-source,2,0.56,5.59,g per person per day,supply of these foods per person,proxy,25
+spa,ax64.s3,unknown-named,,,,,,,
+spa,ax64.s4,unknown-named,,,,,,,
+fra,ax00,exposed-dedicated,2,0.66,109,g per person per day,"Sugar and sweeteners, supply per person",proxy,6
+fra,ax01,unknown-named,,0.63,7.14,g per person per day,"Lemons and limes, supply per person",proxy,6
+fra,ax02,unknown-named,,,,,,,
+fra,ax03,exposed-dedicated,1,0.29,3076,mg sodium per day,"Sodium, intake per person",direct,6
+fra,ax04,exposed-source,2,0.48,0.102,g per day,"Stock cubes, intake per person",proxy,5
+fra,ax05,unknown-none,,,,,,,
+fra,ax06,unknown-named,,,,,,,
+fra,ax07,exposed-none,1,0.21,491,g per person per day,"Cereals and starchy roots, supply per person",proxy,6
+fra,ax08,unknown-named,,,,,,,
+fra,ax09,unknown-named,,,,,,,
+fra,ax10,exposed-dedicated,1,0.36,0.2922,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,6
+fra,ax11,exposed-source,2,0.59,0.445,g per day,"Mustard, mild, intake per person",proxy,5
+fra,ax12,unknown-named,,,,,,,
+fra,ax13,unknown-named,,,,,,,
+fra,ax14,exposed-source,2,0.67,0.026,g per day,"Chewing gum with added sugar, intake per person",proxy,5
+fra,ax15,unknown-named,,0.59,2.27,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,6
+fra,ax16,exposed-dedicated,1,0.36,33.61,g per day,"Cola with caffeine, intake per person",proxy,5
+fra,ax17,exposed-dedicated,1,0.06,3.58,g per day,"Ice cream, milk-based, intake per person",proxy,5
+fra,ax18,unknown-named,,,,,,,
+fra,ax19,unknown-named,,,,,,,
+fra,ax20,unknown-named,,,,,,,
+fra,ax21,unknown-named,,,,,,,
+fra,ax22,unknown-named,,,,,,,
+fra,ax23,unknown-named,,,,,,,
+fra,ax24,unknown-named,,,,,,,
+fra,ax25,unknown-named,,,,,,,
+fra,ax26,unknown-named,,,,,,,
+fra,ax27,unknown-named,,,,,,,
+fra,ax28,unknown-named,,,,,,,
+fra,ax29,unknown-named,,,,,,,
+fra,ax30,unknown-named,,,,,,,
+fra,ax31,unknown-named,,,,,,,
+fra,ax32,unknown-named,,,,,,,
+fra,ax33,unknown-named,,,,,,,
+fra,ax34,unknown-named,,,,,,,
+fra,ax35,unknown-named,,,,,,,
+fra,ax36,unknown-named,,,,,,,
+fra,ax37,unknown-named,,,,,,,
+fra,ax38,unknown-named,,,,,,,
+fra,ax39,unknown-named,,,,,,,
+fra,ax40,unknown-named,,,,,,,
+fra,ax41,unknown-named,,,,,,,
+fra,ax42,unknown-named,,,,,,,
+fra,ax43,unknown-named,,,,,,,
+fra,ax44,unknown-named,,,,,,,
+fra,ax45,unknown-named,,,,,,,
+fra,ax46,unknown-named,,,,,,,
+fra,ax47,unknown-named,,,,,,,
+fra,ax48,unknown-named,,,,,,,
+fra,ax49,unknown-named,,,,,,,
+fra,ax50,unknown-named,,,,,,,
+fra,ax51,unknown-named,,,,,,,
+fra,ax52,unknown-named,,,,,,,
+fra,ax53,unknown-named,,,,,,,
+fra,ax54,unknown-named,,,,,,,
+fra,ax55,unknown-named,,,,,,,
+fra,ax56,unknown-named,,,,,,,
+fra,ax57,unknown-named,,,,,,,
+fra,ax58,unknown-named,,,,,,,
+fra,ax59,unknown-named,,,,,,,
+fra,ax60,unknown-named,,,,,,,
+fra,ax61,unknown-named,,,,,,,
+fra,ax62,unknown-named,,,,,,,
+fra,ax63,unknown-named,,,,,,,
+fra,ax64,unknown-named,,,,,,,
+fra,ax00.s0,unknown-named,,,,,,,
+fra,ax00.s1,unknown-named,,,,,,,
+fra,ax00.s2,unknown-named,,,,,,,
+fra,ax01.s0,unknown-named,,,,,,,
+fra,ax01.s1,unknown-named,,,,,,,
+fra,ax01.s2,unknown-named,,,,,,,
+fra,ax01.s3,unknown-named,,,,,,,
+fra,ax02.s0,unknown-named,,,,,,,
+fra,ax02.s1,unknown-none,,,,,,,
+fra,ax02.s2,unknown-named,,,,,,,
+fra,ax03.s0,unknown-none,,,,,,,
+fra,ax03.s1,unknown-named,,,,,,,
+fra,ax03.s2,unknown-named,,,,,,,
+fra,ax04.s0,unknown-none,,,,,,,
+fra,ax04.s1,unknown-none,,,,,,,
+fra,ax04.s2,unknown-none,,,,,,,
+fra,ax05.s0,unknown-none,,,,,,,
+fra,ax06.s0,unknown-named,,,,,,,
+fra,ax07.s0,unknown-none,,,,,,,
+fra,ax08.s0,unknown-named,,,,,,,
+fra,ax09.s0,unknown-named,,,,,,,
+fra,ax10.s0,unknown-named,,,,,,,
+fra,ax10.s1,unknown-named,,,,,,,
+fra,ax10.s2,unknown-named,,,,,,,
+fra,ax11.s0,unknown-none,,,,,,,
+fra,ax12.s0,unknown-none,,,,,,,
+fra,ax12.s1,unknown-named,,,,,,,
+fra,ax13.s0,unknown-none,,,,,,,
+fra,ax14.s0,unknown-named,,,,,,,
+fra,ax14.s1,unknown-none,,,,,,,
+fra,ax15.s0,unknown-named,,,,,,,
+fra,ax16.s0,unknown-named,,,,,,,
+fra,ax16.s1,unknown-named,,,,,,,
+fra,ax17.s0,unknown-named,,,,,,,
+fra,ax17.s1,unknown-named,,,,,,,
+fra,ax18.s0,unknown-named,,,,,,,
+fra,ax18.s1,unknown-named,,,,,,,
+fra,ax19.s0,unknown-named,,,,,,,
+fra,ax19.s1,unknown-named,,,,,,,
+fra,ax19.s2,unknown-named,,,,,,,
+fra,ax19.s3,unknown-named,,,,,,,
+fra,ax20.s0,unknown-named,,,,,,,
+fra,ax20.s1,unknown-named,,,,,,,
+fra,ax21.s0,unknown-named,,,,,,,
+fra,ax22.s0,unknown-named,,,,,,,
+fra,ax23.s0,unknown-named,,,,,,,
+fra,ax24.s0,unknown-named,,,,,,,
+fra,ax25.s0,unknown-named,,,,,,,
+fra,ax26.s0,unknown-named,,,,,,,
+fra,ax27.s0,unknown-named,,,,,,,
+fra,ax28.s0,unknown-named,,,,,,,
+fra,ax29.s0,unknown-named,,,,,,,
+fra,ax30.s0,unknown-named,,,,,,,
+fra,ax31.s0,unknown-named,,,,,,,
+fra,ax32.s0,unknown-named,,,,,,,
+fra,ax33.s0,unknown-named,,,,,,,
+fra,ax34.s0,unknown-named,,,,,,,
+fra,ax35.s0,unknown-named,,,,,,,
+fra,ax36.s0,unknown-named,,,,,,,
+fra,ax37.s0,unknown-named,,,,,,,
+fra,ax38.s0,unknown-named,,,,,,,
+fra,ax39.s0,unknown-named,,,,,,,
+fra,ax40.s0,unknown-named,,,,,,,
+fra,ax41.s0,unknown-named,,,,,,,
+fra,ax42.s0,unknown-named,,,,,,,
+fra,ax43.s0,unknown-none,,,,,,,
+fra,ax44.s0,exposed-none,2,0.74,52.58,g per person per day,supply of these foods per person,proxy,6
+fra,ax44.s1,exposed-source,2,0.65,6.64,g per person per day,supply of these foods per person,proxy,6
+fra,ax44.s2,exposed-none,2,0.65,6.64,g per person per day,supply of these foods per person,proxy,6
+fra,ax44.s3,exposed-none,3,0.78,2.85,g per person per day,supply of these foods per person,proxy,6
+fra,ax44.s4,unknown-none,,,,,,,
+fra,ax45.s0,exposed-source,3,0.8,7.58,g per person per day,supply of these foods per person,proxy,6
+fra,ax45.s1,exposed-source,3,0.89,0.2333,g per person per day,supply of these foods per person,proxy,6
+fra,ax45.s2,exposed-none,3,0.93,2.79,g per person per day,supply of these foods per person,proxy,6
+fra,ax45.s3,exposed-source,2,0.61,9.75,g per person per day,supply of these foods per person,proxy,6
+fra,ax45.s4,unknown-named,,,,,,,
+fra,ax46.s0,exposed-dedicated,2,0.44,14.3,g per person per day,supply of these foods per person,proxy,6
+fra,ax46.s1,exposed-none,2,0.46,0.6035,g per person per day,supply of these foods per person,proxy,6
+fra,ax46.s2,exposed-source,2,0.41,24.36,g per person per day,supply of these foods per person,proxy,6
+fra,ax46.s3,exposed-none,2,0.58,21.61,g per person per day,supply of these foods per person,proxy,6
+fra,ax46.s4,unknown-none,,,,,,,
+fra,ax47.s0,exposed-none,3,0.75,21.8,g per person per day,supply of these foods per person,proxy,6
+fra,ax47.s1,exposed-source,2,0.66,30.59,g per person per day,supply of these foods per person,proxy,6
+fra,ax47.s2,unknown-named,,,,,,,
+fra,ax48.s0,exposed-none,3,0.87,2.3,g per person per day,supply of these foods per person,proxy,6
+fra,ax48.s1,exposed-none,3,0.85,0.905,g per person per day,supply of these foods per person,proxy,6
+fra,ax48.s2,unknown-none,,,,,,,
+fra,ax48.s3,unknown-named,,,,,,,
+fra,ax49.s0,unknown-none,,,,,,,
+fra,ax49.s1,unknown-none,,,,,,,
+fra,ax49.s2,unknown-none,,,,,,,
+fra,ax49.s3,unknown-named,,,,,,,
+fra,ax49.s4,unknown-none,,,,,,,
+fra,ax49.s5,unknown-named,,,,,,,
+fra,ax49.s6,unknown-named,,,,,,,
+fra,ax50.s0,unknown-named,,,,,,,
+fra,ax50.s1,unknown-named,,,,,,,
+fra,ax50.s2,exposed-source,2,0.59,6.36,g per person per day,supply of these foods per person,proxy,6
+fra,ax50.s3,unknown-none,,,,,,,
+fra,ax50.s4,unknown-named,,,,,,,
+fra,ax51.s0,unknown-named,,,,,,,
+fra,ax51.s1,unknown-none,,,,,,,
+fra,ax51.s2,unknown-none,,,,,,,
+fra,ax51.s3,unknown-named,,,,,,proxy,
+fra,ax51.s4,unknown-none,,,,,,,
+fra,ax52.s0,exposed-source,2,0.53,30.38,g per person per day,supply of these foods per person,proxy,6
+fra,ax52.s1,exposed-none,2,0.47,17.39,g per person per day,supply of these foods per person,proxy,6
+fra,ax52.s2,exposed-none,3,0.81,23.39,g per person per day,supply of these foods per person,proxy,6
+fra,ax52.s3,exposed-source,2,0.43,86.0,g per person per day,supply of these foods per person,proxy,6
+fra,ax52.s4,exposed-none,3,0.8,3.81,g per person per day,supply of these foods per person,proxy,6
+fra,ax52.s5,exposed-none,2,0.73,4.9,g per person per day,supply of these foods per person,proxy,6
+fra,ax53.s0,exposed-source,3,0.87,5.98,g per person per day,supply of these foods per person,proxy,6
+fra,ax53.s1,unknown-named,,,,,,,
+fra,ax53.s2,unknown-named,,,,,,,
+fra,ax53.s3,unknown-named,,,,,,,
+fra,ax53.s4,unknown-none,,,,,,,
+fra,ax54.s0,unknown-named,,,,,,,
+fra,ax54.s1,unknown-named,,,,,,,
+fra,ax54.s2,unknown-named,,,,,,,
+fra,ax54.s3,unknown-named,,,,,,,
+fra,ax54.s4,unknown-none,,,,,,,
+fra,ax55.s0,exposed-none,2,0.52,0.0895,g per person per day,supply of these foods per person,proxy,6
+fra,ax55.s1,exposed-source,2,0.57,0.19,g per person per day,supply of these foods per person,proxy,6
+fra,ax55.s2,unknown-named,,,,,,proxy,
+fra,ax55.s3,unknown-none,,,,,,,
+fra,ax55.s4,unknown-none,,,,,,,
+fra,ax56.s0,exposed-none,1,0.35,0.2498,g per person per day,supply of these foods per person,proxy,6
+fra,ax56.s1,exposed-source,2,0.72,0.2732,g per person per day,supply of these foods per person,proxy,6
+fra,ax56.s2,unknown-none,,0.65,0.9618,g per person per day,supply of these foods per person,proxy,6
+fra,ax56.s3,exposed-none,2,0.57,0.19,g per person per day,supply of these foods per person,proxy,6
+fra,ax56.s4,unknown-named,,,,,,,
+fra,ax57.s0,exposed-source,3,0.77,3.46,g per person per day,supply of these foods per person,proxy,6
+fra,ax57.s1,exposed-none,2,0.59,4.71,g per person per day,supply of these foods per person,proxy,6
+fra,ax57.s2,exposed-dedicated,1,0.34,0.3155,g per person per day,supply of these foods per person,proxy,6
+fra,ax57.s3,unknown-named,,,,,,,
+fra,ax58.s0,exposed-source,2,0.75,190,g per person per day,supply of these foods per person,proxy,6
+fra,ax58.s1,exposed-source,1,0.27,20.54,g per person per day,supply of these foods per person,proxy,6
+fra,ax58.s2,exposed-dedicated,3,0.92,20.12,g per person per day,supply of these foods per person,proxy,6
+fra,ax58.s3,unknown-named,,,,,,,
+fra,ax58.s4,exposed-source,2,0.68,3.32,g per person per day,supply of these foods per person,proxy,6
+fra,ax59.s0,exposed-source,3,0.78,2.97,g per person per day,supply of these foods per person,proxy,6
+fra,ax59.s1,unknown-none,,,,,,,
+fra,ax59.s2,exposed-source,3,0.9,1.94,g per person per day,supply of these foods per person,proxy,6
+fra,ax59.s3,exposed-source,3,0.78,2.97,g per person per day,supply of these foods per person,proxy,6
+fra,ax59.s4,unknown-named,,,,,,,
+fra,ax59.s5,unknown-none,,,,,,,
+fra,ax60.s0,exposed-source,1,0.37,76.02,g per person per day,supply of these foods per person,proxy,6
+fra,ax60.s1,exposed-source,3,0.96,78.25,g per person per day,supply of these foods per person,proxy,6
+fra,ax60.s2,exposed-source,3,0.84,23.45,g per person per day,supply of these foods per person,proxy,6
+fra,ax60.s3,unknown-none,,,,,,,
+fra,ax60.s4,unknown-none,,,,,,,
+fra,ax61.s0,exposed-dedicated,3,0.93,96.22,g per person per day,supply of these foods per person,proxy,6
+fra,ax61.s1,unknown-none,,,,,,proxy,
+fra,ax61.s2,unknown-named,,,,,,,
+fra,ax61.s3,exposed-source,2,0.64,116,g per person per day,supply of these foods per person,proxy,6
+fra,ax61.s4,unknown-named,,,,,,,
+fra,ax61.s5,exposed-none,2,0.74,0.76,g per person per day,supply of these foods per person,proxy,6
+fra,ax61.s6,unknown-none,,0.65,0.6383,g per person per day,supply of these foods per person,proxy,6
+fra,ax61.s7,unknown-named,,,,,,,
+fra,ax61.s8,unknown-named,,,,,,,
+fra,ax62.s0,exposed-source,3,0.83,58.13,g per person per day,supply of these foods per person,proxy,6
+fra,ax62.s1,exposed-source,2,0.69,98.06,g per person per day,supply of these foods per person,proxy,6
+fra,ax62.s2,exposed-source,3,0.88,13.22,g per person per day,supply of these foods per person,proxy,6
+fra,ax62.s3,unknown-named,,,,,,,
+fra,ax62.s4,unknown-named,,,,,,,
+fra,ax62.s5,unknown-named,,,,,,,
+fra,ax63.s0,unknown-named,,,,,,,
+fra,ax63.s1,exposed-source,3,0.83,2.34,g per person per day,supply of these foods per person,proxy,6
+fra,ax63.s2,unknown-named,,,,,,,
+fra,ax63.s3,unknown-named,,,,,,,
+fra,ax63.s4,unknown-named,,,,,,,
+fra,ax64.s0,unknown-named,,,,,,,
+fra,ax64.s1,exposed-dedicated,2,0.72,86.54,g per person per day,supply of these foods per person,proxy,6
+fra,ax64.s2,exposed-source,3,0.78,10.26,g per person per day,supply of these foods per person,proxy,6
+fra,ax64.s3,unknown-named,,,,,,,
+fra,ax64.s4,unknown-named,,,,,,,
+ita,ax00,exposed-dedicated,2,0.64,105,g per person per day,"Sugar and sweeteners, supply per person",proxy,7
+ita,ax01,unknown-named,,0.92,21.87,g per person per day,"Lemons and limes, supply per person",proxy,7
+ita,ax02,unknown-named,,,,,,,
+ita,ax03,exposed-dedicated,2,0.61,3810,mg sodium per day,"Sodium, intake per person",direct,7
+ita,ax04,exposed-source,1,0.21,0.041,g per day,"Stock cubes, intake per person",proxy,7
+ita,ax05,unknown-none,,,,,,,
+ita,ax06,unknown-named,,,,,,,
+ita,ax07,exposed-none,2,0.41,548,g per person per day,"Cereals and starchy roots, supply per person",proxy,7
+ita,ax08,unknown-named,,,,,,,
+ita,ax09,unknown-named,,,,,,,
+ita,ax10,exposed-dedicated,1,0.22,0.1236,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,7
+ita,ax11,exposed-source,1,0.06,0.025,g per day,"Mustard, mild, intake per person",proxy,7
+ita,ax12,unknown-named,,,,,,,
+ita,ax13,unknown-named,,,,,,,
+ita,ax14,exposed-source,1,0.07,0.013,g per day,"Chewing gum with added sugar, intake per person",proxy,7
+ita,ax15,unknown-named,,0.26,0.4619,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,7
+ita,ax16,exposed-dedicated,1,0.09,18.3,g per day,"Cola with caffeine, intake per person",proxy,7
+ita,ax17,exposed-dedicated,3,0.79,8.96,g per day,"Ice cream, milk-based, intake per person",proxy,7
+ita,ax18,unknown-named,,,,,,,
+ita,ax19,unknown-named,,,,,,,
+ita,ax20,unknown-named,,,,,,,
+ita,ax21,unknown-named,,,,,,,
+ita,ax22,unknown-named,,,,,,,
+ita,ax23,unknown-named,,,,,,,
+ita,ax24,unknown-named,,,,,,,
+ita,ax25,unknown-named,,,,,,,
+ita,ax26,unknown-named,,,,,,,
+ita,ax27,unknown-named,,,,,,,
+ita,ax28,unknown-named,,,,,,,
+ita,ax29,unknown-named,,,,,,,
+ita,ax30,unknown-named,,,,,,,
+ita,ax31,unknown-named,,,,,,,
+ita,ax32,unknown-named,,,,,,,
+ita,ax33,unknown-named,,,,,,,
+ita,ax34,unknown-named,,,,,,,
+ita,ax35,unknown-named,,,,,,,
+ita,ax36,unknown-named,,,,,,,
+ita,ax37,unknown-named,,,,,,,
+ita,ax38,unknown-named,,,,,,,
+ita,ax39,unknown-named,,,,,,,
+ita,ax40,unknown-named,,,,,,,
+ita,ax41,unknown-none,,,,,,,
+ita,ax42,unknown-named,,,,,,,
+ita,ax43,unknown-named,,,,,,,
+ita,ax44,unknown-named,,,,,,,
+ita,ax45,unknown-named,,,,,,,
+ita,ax46,unknown-named,,,,,,,
+ita,ax47,unknown-named,,,,,,,
+ita,ax48,unknown-named,,,,,,,
+ita,ax49,unknown-named,,,,,,,
+ita,ax50,unknown-named,,,,,,,
+ita,ax51,unknown-named,,,,,,,
+ita,ax52,unknown-named,,,,,,,
+ita,ax53,unknown-named,,,,,,,
+ita,ax54,unknown-named,,,,,,,
+ita,ax55,unknown-named,,,,,,,
+ita,ax56,unknown-named,,,,,,,
+ita,ax57,unknown-named,,,,,,,
+ita,ax58,unknown-named,,,,,,,
+ita,ax59,unknown-named,,,,,,,
+ita,ax60,unknown-named,,,,,,,
+ita,ax61,unknown-named,,,,,,,
+ita,ax62,unknown-named,,,,,,,
+ita,ax63,unknown-named,,,,,,,
+ita,ax64,unknown-named,,,,,,,
+ita,ax00.s0,unknown-named,,,,,,,
+ita,ax00.s1,unknown-named,,,,,,,
+ita,ax00.s2,unknown-named,,,,,,,
+ita,ax01.s0,unknown-none,,,,,,,
+ita,ax01.s1,unknown-named,,,,,,,
+ita,ax01.s2,unknown-named,,,,,,,
+ita,ax01.s3,unknown-named,,,,,,,
+ita,ax02.s0,unknown-none,,,,,,,
+ita,ax02.s1,unknown-none,,,,,,,
+ita,ax02.s2,unknown-named,,,,,,,
+ita,ax03.s0,unknown-none,,,,,,,
+ita,ax03.s1,unknown-none,,,,,,,
+ita,ax03.s2,unknown-named,,,,,,,
+ita,ax04.s0,unknown-none,,,,,,,
+ita,ax04.s1,unknown-none,,,,,,,
+ita,ax04.s2,unknown-none,,,,,,,
+ita,ax05.s0,unknown-none,,,,,,,
+ita,ax06.s0,unknown-named,,,,,,,
+ita,ax07.s0,unknown-none,,,,,,,
+ita,ax08.s0,unknown-named,,,,,,,
+ita,ax09.s0,unknown-named,,,,,,,
+ita,ax10.s0,unknown-named,,,,,,,
+ita,ax10.s1,unknown-named,,,,,,,
+ita,ax10.s2,unknown-named,,,,,,,
+ita,ax11.s0,unknown-none,,,,,,,
+ita,ax12.s0,unknown-none,,,,,,,
+ita,ax12.s1,unknown-named,,,,,,,
+ita,ax13.s0,unknown-none,,,,,,,
+ita,ax14.s0,unknown-named,,,,,,,
+ita,ax14.s1,unknown-none,,,,,,,
+ita,ax15.s0,unknown-named,,,,,,,
+ita,ax16.s0,unknown-named,,,,,,,
+ita,ax16.s1,unknown-named,,,,,,,
+ita,ax17.s0,unknown-named,,,,,,,
+ita,ax17.s1,unknown-none,,,,,,,
+ita,ax18.s0,unknown-named,,,,,,,
+ita,ax18.s1,unknown-named,,,,,,,
+ita,ax19.s0,unknown-none,,,,,,,
+ita,ax19.s1,unknown-named,,,,,,,
+ita,ax19.s2,unknown-named,,,,,,,
+ita,ax19.s3,unknown-named,,,,,,,
+ita,ax20.s0,unknown-named,,,,,,,
+ita,ax20.s1,unknown-named,,,,,,,
+ita,ax21.s0,unknown-named,,,,,,,
+ita,ax22.s0,unknown-named,,,,,,,
+ita,ax23.s0,unknown-named,,,,,,,
+ita,ax24.s0,unknown-named,,,,,,,
+ita,ax25.s0,unknown-named,,,,,,,
+ita,ax26.s0,unknown-named,,,,,,,
+ita,ax27.s0,unknown-named,,,,,,,
+ita,ax28.s0,unknown-named,,,,,,,
+ita,ax29.s0,unknown-named,,,,,,,
+ita,ax30.s0,unknown-named,,,,,,,
+ita,ax31.s0,unknown-named,,,,,,,
+ita,ax32.s0,unknown-named,,,,,,,
+ita,ax33.s0,unknown-named,,,,,,,
+ita,ax34.s0,unknown-named,,,,,,,
+ita,ax35.s0,unknown-named,,,,,,,
+ita,ax36.s0,unknown-named,,,,,,,
+ita,ax37.s0,unknown-named,,,,,,,
+ita,ax38.s0,unknown-named,,,,,,,
+ita,ax39.s0,unknown-named,,,,,,,
+ita,ax40.s0,unknown-named,,,,,,,
+ita,ax41.s0,unknown-none,,,,,,,
+ita,ax42.s0,unknown-named,,,,,,,
+ita,ax43.s0,unknown-named,,,,,,,
+ita,ax44.s0,exposed-none,3,0.96,97.36,g per person per day,supply of these foods per person,proxy,7
+ita,ax44.s1,exposed-none,3,0.93,20.9,g per person per day,supply of these foods per person,proxy,7
+ita,ax44.s2,exposed-none,3,0.93,20.9,g per person per day,supply of these foods per person,proxy,7
+ita,ax44.s3,exposed-none,2,0.52,1.57,g per person per day,supply of these foods per person,proxy,7
+ita,ax44.s4,unknown-none,,,,,,,
+ita,ax45.s0,exposed-source,2,0.74,6.51,g per person per day,supply of these foods per person,proxy,7
+ita,ax45.s1,exposed-none,3,0.84,0.1149,g per person per day,supply of these foods per person,proxy,7
+ita,ax45.s2,exposed-none,2,0.71,0.3399,g per person per day,supply of these foods per person,proxy,7
+ita,ax45.s3,exposed-source,3,0.89,24.85,g per person per day,supply of these foods per person,proxy,7
+ita,ax45.s4,unknown-none,,,,,,,
+ita,ax46.s0,exposed-source,1,0.24,6.48,g per person per day,supply of these foods per person,proxy,7
+ita,ax46.s1,exposed-none,1,0.27,0.3051,g per person per day,supply of these foods per person,proxy,7
+ita,ax46.s2,exposed-none,2,0.53,30.78,g per person per day,supply of these foods per person,proxy,7
+ita,ax46.s3,exposed-none,2,0.61,22.22,g per person per day,supply of these foods per person,proxy,7
+ita,ax46.s4,unknown-none,,,,,,,
+ita,ax47.s0,exposed-none,3,0.93,50.57,g per person per day,supply of these foods per person,proxy,7
+ita,ax47.s1,exposed-source,3,0.84,60.11,g per person per day,supply of these foods per person,proxy,7
+ita,ax47.s2,unknown-named,,,,,,,
+ita,ax48.s0,exposed-source,2,0.65,1.39,g per person per day,supply of these foods per person,proxy,7
+ita,ax48.s1,exposed-none,2,0.59,0.467,g per person per day,supply of these foods per person,proxy,7
+ita,ax48.s2,unknown-none,,,,,,,
+ita,ax48.s3,unknown-named,,,,,,,
+ita,ax49.s0,unknown-named,,,,,,,
+ita,ax49.s1,unknown-none,,,,,,,
+ita,ax49.s2,unknown-none,,,,,,,
+ita,ax49.s3,unknown-none,,,,,,,
+ita,ax49.s4,unknown-none,,,,,,,
+ita,ax49.s5,unknown-named,,,,,,,
+ita,ax49.s6,unknown-named,,,,,,,
+ita,ax50.s0,unknown-named,,,,,,,
+ita,ax50.s1,unknown-named,,,,,,,
+ita,ax50.s2,exposed-dedicated,2,0.42,2.64,g per person per day,supply of these foods per person,proxy,7
+ita,ax50.s3,unknown-none,,,,,,,
+ita,ax50.s4,unknown-none,,,,,,,
+ita,ax51.s0,unknown-named,,,,,,,
+ita,ax51.s1,unknown-none,,,,,,,
+ita,ax51.s2,unknown-none,,,,,,,
+ita,ax51.s3,unknown-named,,,,,,proxy,
+ita,ax51.s4,unknown-none,,,,,,,
+ita,ax52.s0,exposed-source,1,0.27,22.17,g per person per day,supply of these foods per person,proxy,7
+ita,ax52.s1,exposed-source,2,0.64,21.35,g per person per day,supply of these foods per person,proxy,7
+ita,ax52.s2,exposed-none,2,0.59,12.68,g per person per day,supply of these foods per person,proxy,7
+ita,ax52.s3,exposed-none,2,0.52,104,g per person per day,supply of these foods per person,proxy,7
+ita,ax52.s4,exposed-none,3,0.75,3.01,g per person per day,supply of these foods per person,proxy,7
+ita,ax52.s5,exposed-source,3,0.85,10.0,g per person per day,supply of these foods per person,proxy,7
+ita,ax53.s0,exposed-source,2,0.67,3.22,g per person per day,supply of these foods per person,proxy,7
+ita,ax53.s1,unknown-named,,,,,,,
+ita,ax53.s2,unknown-named,,,,,,,
+ita,ax53.s3,unknown-named,,,,,,,
+ita,ax53.s4,unknown-none,,,,,,,
+ita,ax54.s0,unknown-named,,,,,,,
+ita,ax54.s1,unknown-named,,,,,,,
+ita,ax54.s2,unknown-none,,,,,,,
+ita,ax54.s3,unknown-named,,,,,,,
+ita,ax54.s4,unknown-none,,,,,,,
+ita,ax55.s0,exposed-none,1,0.2,0.035,g per person per day,supply of these foods per person,proxy,7
+ita,ax55.s1,unknown-named,,,,,,proxy,
+ita,ax55.s2,unknown-named,,,,,,proxy,
+ita,ax55.s3,unknown-none,,,,,,,
+ita,ax55.s4,unknown-none,,,,,,,
+ita,ax56.s0,exposed-none,1,0.22,0.0901,g per person per day,supply of these foods per person,proxy,7
+ita,ax56.s1,exposed-source,2,0.4,0.1393,g per person per day,supply of these foods per person,proxy,7
+ita,ax56.s2,unknown-none,,0.43,0.3233,g per person per day,supply of these foods per person,proxy,7
+ita,ax56.s3,unknown-none,,,,,,proxy,
+ita,ax56.s4,unknown-named,,,,,,,
+ita,ax57.s0,exposed-source,3,0.93,6.74,g per person per day,supply of these foods per person,proxy,7
+ita,ax57.s1,exposed-none,1,0.15,1.04,g per person per day,supply of these foods per person,proxy,7
+ita,ax57.s2,exposed-source,1,0.2,0.1504,g per person per day,supply of these foods per person,proxy,7
+ita,ax57.s3,unknown-named,,,,,,,
+ita,ax58.s0,exposed-source,3,0.89,279,g per person per day,supply of these foods per person,proxy,7
+ita,ax58.s1,exposed-source,1,0.2,17.11,g per person per day,supply of these foods per person,proxy,7
+ita,ax58.s2,exposed-source,2,0.75,13.28,g per person per day,supply of these foods per person,proxy,7
+ita,ax58.s3,unknown-named,,,,,,,
+ita,ax58.s4,exposed-none,1,0.16,0.205,g per person per day,supply of these foods per person,proxy,7
+ita,ax59.s0,exposed-source,2,0.45,0.4581,g per person per day,supply of these foods per person,proxy,7
+ita,ax59.s1,unknown-named,,,,,,,
+ita,ax59.s2,exposed-source,2,0.6,0.97,g per person per day,supply of these foods per person,proxy,7
+ita,ax59.s3,exposed-none,2,0.45,0.4581,g per person per day,supply of these foods per person,proxy,7
+ita,ax59.s4,unknown-named,,,,,,,
+ita,ax59.s5,unknown-none,,,,,,,
+ita,ax60.s0,exposed-source,2,0.47,86.98,g per person per day,supply of these foods per person,proxy,7
+ita,ax60.s1,exposed-dedicated,3,0.89,61.11,g per person per day,supply of these foods per person,proxy,7
+ita,ax60.s2,exposed-source,3,0.8,15.32,g per person per day,supply of these foods per person,proxy,7
+ita,ax60.s3,unknown-none,,,,,,,
+ita,ax60.s4,unknown-none,,,,,,,
+ita,ax61.s0,exposed-source,3,0.93,98.13,g per person per day,supply of these foods per person,proxy,7
+ita,ax61.s1,unknown-none,,,,,,proxy,
+ita,ax61.s2,unknown-named,,,,,,,
+ita,ax61.s3,exposed-source,2,0.54,85.73,g per person per day,supply of these foods per person,proxy,7
+ita,ax61.s4,unknown-named,,,,,,,
+ita,ax61.s5,exposed-none,2,0.51,0.2243,g per person per day,supply of these foods per person,proxy,7
+ita,ax61.s6,unknown-none,,0.4,0.1607,g per person per day,supply of these foods per person,proxy,7
+ita,ax61.s7,unknown-named,,,,,,,
+ita,ax61.s8,unknown-named,,,,,,,
+ita,ax62.s0,exposed-source,2,0.73,45.52,g per person per day,supply of these foods per person,proxy,7
+ita,ax62.s1,exposed-dedicated,2,0.45,73.59,g per person per day,supply of these foods per person,proxy,7
+ita,ax62.s2,exposed-source,2,0.51,6.55,g per person per day,supply of these foods per person,proxy,7
+ita,ax62.s3,unknown-none,,,,,,,
+ita,ax62.s4,unknown-named,,,,,,,
+ita,ax62.s5,unknown-named,,,,,,,
+ita,ax63.s0,unknown-named,,,,,,,
+ita,ax63.s1,exposed-source,2,0.66,0.6133,g per person per day,supply of these foods per person,proxy,7
+ita,ax63.s2,unknown-none,,,,,,,
+ita,ax63.s3,unknown-none,,,,,,,
+ita,ax63.s4,unknown-named,,,,,,,
+ita,ax64.s0,unknown-named,,,,,,,
+ita,ax64.s1,exposed-dedicated,2,0.69,80.1,g per person per day,supply of these foods per person,proxy,7
+ita,ax64.s2,exposed-none,2,0.57,6.17,g per person per day,supply of these foods per person,proxy,7
+ita,ax64.s3,unknown-named,,,,,,,
+ita,ax64.s4,unknown-named,,,,,,,
+hin,ax00,exposed-dedicated,1,0.25,65.07,g per person per day,"Sugar and sweeteners, supply per person",proxy,5
+hin,ax01,unknown-named,,0.43,4.52,g per person per day,"Lemons and limes, supply per person",proxy,5
+hin,ax02,unknown-named,,,,,,,
+hin,ax03,exposed-dedicated,2,0.64,3873,mg sodium per day,"Sodium, intake per person",direct,5
+hin,ax04,unknown-named,,,,,,,
+hin,ax05,unknown-none,,,,,,,
+hin,ax06,unknown-named,,,,,,,
+hin,ax07,exposed-none,2,0.51,593,g per person per day,"Cereals and starchy roots, supply per person",proxy,5
+hin,ax08,unknown-named,,,,,,,
+hin,ax09,unknown-named,,,,,,,
+hin,ax10,exposed-dedicated,3,0.82,2.55,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,5
+hin,ax11,unknown-named,,,,,,,
+hin,ax12,unknown-named,,,,,,,
+hin,ax13,unknown-named,,,,,,,
+hin,ax14,unknown-named,,,,,,,
+hin,ax15,unknown-named,,0.79,2.87,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,5
+hin,ax16,unknown-named,,,,,,,
+hin,ax17,unknown-named,,,,,,,
+hin,ax18,unknown-named,,,,,,,
+hin,ax19,unknown-named,,,,,,,
+hin,ax20,unknown-named,,,,,,,
+hin,ax21,unknown-named,,,,,,,
+hin,ax22,unknown-named,,,,,,,
+hin,ax23,unknown-named,,,,,,,
+hin,ax24,unknown-named,,,,,,,
+hin,ax25,unknown-named,,,,,,,
+hin,ax26,unknown-named,,,,,,,
+hin,ax27,unknown-named,,,,,,,
+hin,ax28,unknown-named,,,,,,,
+hin,ax29,unknown-named,,,,,,,
+hin,ax30,unknown-named,,,,,,,
+hin,ax31,unknown-named,,,,,,,
+hin,ax32,unknown-named,,,,,,,
+hin,ax33,unknown-named,,,,,,,
+hin,ax34,unknown-named,,,,,,,
+hin,ax35,unknown-named,,,,,,,
+hin,ax36,unknown-named,,,,,,,
+hin,ax37,unknown-named,,,,,,,
+hin,ax38,unknown-named,,,,,,,
+hin,ax39,unknown-named,,,,,,,
+hin,ax40,unknown-named,,,,,,,
+hin,ax41,unknown-none,,,,,,,
+hin,ax42,unknown-named,,,,,,,
+hin,ax43,unknown-named,,,,,,,
+hin,ax44,unknown-none,,,,,,,
+hin,ax45,unknown-none,,,,,,,
+hin,ax46,unknown-named,,,,,,,
+hin,ax47,unknown-none,,,,,,,
+hin,ax48,unknown-named,,,,,,,
+hin,ax49,unknown-named,,,,,,,
+hin,ax50,unknown-none,,,,,,,
+hin,ax51,unknown-named,,,,,,,
+hin,ax52,unknown-named,,,,,,,
+hin,ax53,unknown-named,,,,,,,
+hin,ax54,unknown-named,,,,,,,
+hin,ax55,unknown-named,,,,,,,
+hin,ax56,unknown-named,,,,,,,
+hin,ax57,unknown-none,,,,,,,
+hin,ax58,unknown-named,,,,,,,
+hin,ax59,unknown-named,,,,,,,
+hin,ax60,unknown-named,,,,,,,
+hin,ax61,unknown-named,,,,,,,
+hin,ax62,unknown-named,,,,,,,
+hin,ax63,unknown-named,,,,,,,
+hin,ax64,unknown-named,,,,,,,
+hin,ax00.s0,unknown-named,,,,,,,
+hin,ax00.s1,unknown-none,,,,,,,
+hin,ax00.s2,unknown-named,,,,,,,
+hin,ax01.s0,unknown-named,,,,,,,
+hin,ax01.s1,unknown-named,,,,,,,
+hin,ax01.s2,unknown-named,,,,,,,
+hin,ax01.s3,unknown-named,,,,,,,
+hin,ax02.s0,unknown-none,,,,,,,
+hin,ax02.s1,unknown-none,,,,,,,
+hin,ax02.s2,unknown-named,,,,,,,
+hin,ax03.s0,unknown-none,,,,,,,
+hin,ax03.s1,unknown-named,,,,,,,
+hin,ax03.s2,unknown-named,,,,,,,
+hin,ax04.s0,unknown-none,,,,,,,
+hin,ax04.s1,unknown-none,,,,,,,
+hin,ax04.s2,unknown-named,,,,,,,
+hin,ax05.s0,unknown-none,,,,,,,
+hin,ax06.s0,unknown-named,,,,,,,
+hin,ax07.s0,unknown-none,,,,,,,
+hin,ax08.s0,unknown-named,,,,,,,
+hin,ax09.s0,unknown-named,,,,,,,
+hin,ax10.s0,unknown-named,,,,,,,
+hin,ax10.s1,unknown-named,,,,,,,
+hin,ax10.s2,unknown-named,,,,,,,
+hin,ax11.s0,unknown-named,,,,,,,
+hin,ax12.s0,unknown-none,,,,,,,
+hin,ax12.s1,unknown-named,,,,,,,
+hin,ax13.s0,unknown-named,,,,,,,
+hin,ax14.s0,unknown-none,,,,,,,
+hin,ax14.s1,unknown-named,,,,,,,
+hin,ax15.s0,unknown-named,,,,,,,
+hin,ax16.s0,unknown-named,,,,,,,
+hin,ax16.s1,unknown-named,,,,,,,
+hin,ax17.s0,unknown-named,,,,,,,
+hin,ax17.s1,unknown-none,,,,,,,
+hin,ax18.s0,unknown-named,,,,,,,
+hin,ax18.s1,unknown-named,,,,,,,
+hin,ax19.s0,unknown-none,,,,,,,
+hin,ax19.s1,unknown-named,,,,,,,
+hin,ax19.s2,unknown-named,,,,,,,
+hin,ax19.s3,unknown-named,,,,,,,
+hin,ax20.s0,unknown-named,,,,,,,
+hin,ax20.s1,unknown-named,,,,,,,
+hin,ax21.s0,unknown-named,,,,,,,
+hin,ax22.s0,unknown-named,,,,,,,
+hin,ax23.s0,unknown-named,,,,,,,
+hin,ax24.s0,unknown-none,,,,,,,
+hin,ax25.s0,unknown-none,,,,,,,
+hin,ax26.s0,unknown-named,,,,,,,
+hin,ax27.s0,unknown-named,,,,,,,
+hin,ax28.s0,unknown-named,,,,,,,
+hin,ax29.s0,unknown-none,,,,,,,
+hin,ax30.s0,unknown-named,,,,,,,
+hin,ax31.s0,unknown-named,,,,,,,
+hin,ax32.s0,unknown-named,,,,,,,
+hin,ax33.s0,unknown-none,,,,,,,
+hin,ax34.s0,unknown-named,,,,,,,
+hin,ax35.s0,unknown-named,,,,,,,
+hin,ax36.s0,unknown-none,,,,,,,
+hin,ax37.s0,unknown-named,,,,,,,
+hin,ax38.s0,unknown-named,,,,,,,
+hin,ax39.s0,unknown-named,,,,,,,
+hin,ax40.s0,unknown-named,,,,,,,
+hin,ax41.s0,unknown-none,,,,,,,
+hin,ax42.s0,unknown-named,,,,,,,
+hin,ax43.s0,unknown-none,,,,,,,
+hin,ax44.s0,exposed-none,1,0.22,17.1,g per person per day,supply of these foods per person,proxy,5
+hin,ax44.s1,exposed-none,2,0.48,4.78,g per person per day,supply of these foods per person,proxy,5
+hin,ax44.s2,exposed-none,2,0.48,4.78,g per person per day,supply of these foods per person,proxy,5
+hin,ax44.s3,exposed-none,1,0.24,0.149,g per person per day,supply of these foods per person,proxy,5
+hin,ax44.s4,unknown-none,,,,,,,
+hin,ax45.s0,low-none,0,0.23,0.017,g per person per day,supply of these foods per person,proxy,5
+hin,ax45.s1,unknown-none,,,,,,proxy,
+hin,ax45.s2,unknown-none,,,,,,proxy,
+hin,ax45.s3,exposed-none,1,0.4,4.95,g per person per day,supply of these foods per person,proxy,5
+hin,ax45.s4,unknown-none,,,,,,,
+hin,ax46.s0,exposed-source,3,0.8,50.23,g per person per day,supply of these foods per person,proxy,5
+hin,ax46.s1,exposed-none,3,0.79,12.34,g per person per day,supply of these foods per person,proxy,5
+hin,ax46.s2,exposed-none,3,0.78,56.5,g per person per day,supply of these foods per person,proxy,5
+hin,ax46.s3,exposed-none,1,0.23,7.0,g per person per day,supply of these foods per person,proxy,5
+hin,ax46.s4,unknown-none,,,,,,,
+hin,ax47.s0,exposed-none,1,0.24,0.414,g per person per day,supply of these foods per person,proxy,5
+hin,ax47.s1,exposed-none,1,0.27,5.44,g per person per day,supply of these foods per person,proxy,5
+hin,ax47.s2,unknown-none,,,,,,,
+hin,ax48.s0,exposed-source,1,0.25,0.45,g per person per day,supply of these foods per person,proxy,5
+hin,ax48.s1,exposed-none,2,0.73,0.742,g per person per day,supply of these foods per person,proxy,5
+hin,ax48.s2,unknown-none,,,,,,,
+hin,ax48.s3,unknown-none,,,,,,,
+hin,ax49.s0,unknown-named,,,,,,,
+hin,ax49.s1,unknown-named,,,,,,,
+hin,ax49.s2,unknown-none,,,,,,,
+hin,ax49.s3,unknown-none,,,,,,,
+hin,ax49.s4,unknown-none,,,,,,,
+hin,ax49.s5,unknown-named,,,,,,,
+hin,ax49.s6,unknown-none,,,,,,,
+hin,ax50.s0,unknown-none,,,,,,,
+hin,ax50.s1,unknown-none,,,,,,,
+hin,ax50.s2,exposed-none,1,0.32,2.46,g per person per day,supply of these foods per person,proxy,5
+hin,ax50.s3,unknown-none,,,,,,,
+hin,ax50.s4,unknown-none,,,,,,,
+hin,ax51.s0,unknown-none,,,,,,,
+hin,ax51.s1,unknown-named,,,,,,,
+hin,ax51.s2,unknown-none,,,,,,,
+hin,ax51.s3,unknown-none,,,,,,proxy,
+hin,ax51.s4,unknown-none,,,,,,,
+hin,ax52.s0,exposed-source,2,0.68,44.81,g per person per day,supply of these foods per person,proxy,5
+hin,ax52.s1,exposed-none,2,0.75,32.53,g per person per day,supply of these foods per person,proxy,5
+hin,ax52.s2,exposed-none,1,0.2,2.98,g per person per day,supply of these foods per person,proxy,5
+hin,ax52.s3,exposed-none,1,0.25,69.85,g per person per day,supply of these foods per person,proxy,5
+hin,ax52.s4,unknown-none,,,,,,proxy,
+hin,ax52.s5,unknown-none,,0.14,0.009,g per person per day,supply of these foods per person,proxy,5
+hin,ax53.s0,exposed-none,1,0.28,0.171,g per person per day,supply of these foods per person,proxy,5
+hin,ax53.s1,unknown-named,,,,,,,
+hin,ax53.s2,unknown-named,,,,,,,
+hin,ax53.s3,unknown-named,,,,,,,
+hin,ax53.s4,unknown-none,,,,,,,
+hin,ax54.s0,unknown-named,,,,,,,
+hin,ax54.s1,unknown-named,,,,,,,
+hin,ax54.s2,unknown-named,,,,,,,
+hin,ax54.s3,unknown-none,,,,,,,
+hin,ax54.s4,unknown-none,,,,,,,
+hin,ax55.s0,exposed-none,2,0.69,0.17,g per person per day,supply of these foods per person,proxy,5
+hin,ax55.s1,exposed-none,3,0.89,2.3,g per person per day,supply of these foods per person,proxy,5
+hin,ax55.s2,unknown-named,,,,,,proxy,
+hin,ax55.s3,unknown-named,,,,,,,
+hin,ax55.s4,unknown-none,,,,,,,
+hin,ax56.s0,exposed-dedicated,3,0.83,2.59,g per person per day,supply of these foods per person,proxy,5
+hin,ax56.s1,exposed-none,2,0.5,0.175,g per person per day,supply of these foods per person,proxy,5
+hin,ax56.s2,unknown-none,,0.85,2.94,g per person per day,supply of these foods per person,proxy,5
+hin,ax56.s3,exposed-dedicated,3,0.89,2.3,g per person per day,supply of these foods per person,proxy,5
+hin,ax56.s4,unknown-named,,,,,,,
+hin,ax57.s0,exposed-none,2,0.4,0.711,g per person per day,supply of these foods per person,proxy,5
+hin,ax57.s1,exposed-dedicated,1,0.24,2.16,g per person per day,supply of these foods per person,proxy,5
+hin,ax57.s2,exposed-none,2,0.41,0.454,g per person per day,supply of these foods per person,proxy,5
+hin,ax57.s3,unknown-none,,,,,,,
+hin,ax58.s0,exposed-dedicated,2,0.54,159,g per person per day,supply of these foods per person,proxy,5
+hin,ax58.s1,exposed-dedicated,2,0.71,183,g per person per day,supply of these foods per person,proxy,5
+hin,ax58.s2,low-none,0,0.0,0.099,g per person per day,supply of these foods per person,proxy,5
+hin,ax58.s3,unknown-named,,,,,,,
+hin,ax58.s4,exposed-none,2,0.46,1.22,g per person per day,supply of these foods per person,proxy,5
+hin,ax59.s0,exposed-none,1,0.16,0.164,g per person per day,supply of these foods per person,proxy,5
+hin,ax59.s1,unknown-named,,,,,,,
+hin,ax59.s2,low-none,0,0.07,0.019,g per person per day,supply of these foods per person,proxy,5
+hin,ax59.s3,exposed-dedicated,1,0.16,0.164,g per person per day,supply of these foods per person,proxy,5
+hin,ax59.s4,unknown-none,,,,,,,
+hin,ax59.s5,unknown-none,,,,,,,
+hin,ax60.s0,exposed-source,2,0.71,205,g per person per day,supply of these foods per person,proxy,5
+hin,ax60.s1,unknown-named,,,,,,proxy,
+hin,ax60.s2,unknown-none,,,,,,proxy,
+hin,ax60.s3,unknown-none,,,,,,,
+hin,ax60.s4,unknown-none,,,,,,,
+hin,ax61.s0,exposed-none,1,0.11,0.089,g per person per day,supply of these foods per person,proxy,5
+hin,ax61.s1,unknown-none,,,,,,proxy,
+hin,ax61.s2,unknown-none,,,,,,,
+hin,ax61.s3,low-named,0,0.1,4.29,g per person per day,supply of these foods per person,proxy,5
+hin,ax61.s4,unknown-named,,,,,,,
+hin,ax61.s5,unknown-none,,,,,,proxy,
+hin,ax61.s6,unknown-none,,0.9,6.9,g per person per day,supply of these foods per person,proxy,5
+hin,ax61.s7,unknown-none,,,,,,,
+hin,ax61.s8,unknown-named,,,,,,,
+hin,ax62.s0,low-named,0,0.0,1.48,g per person per day,supply of these foods per person,proxy,5
+hin,ax62.s1,exposed-none,1,0.11,17.62,g per person per day,supply of these foods per person,proxy,5
+hin,ax62.s2,low-none,0,0.0,0.518,g per person per day,supply of these foods per person,proxy,5
+hin,ax62.s3,unknown-named,,,,,,,
+hin,ax62.s4,unknown-named,,,,,,,
+hin,ax62.s5,unknown-named,,,,,,,
+hin,ax63.s0,unknown-named,,,,,,,
+hin,ax63.s1,unknown-named,,,,,,proxy,
+hin,ax63.s2,unknown-none,,,,,,,
+hin,ax63.s3,unknown-named,,,,,,,
+hin,ax63.s4,unknown-named,,,,,,,
+hin,ax64.s0,unknown-none,,,,,,,
+hin,ax64.s1,exposed-dedicated,1,0.18,21.49,g per person per day,supply of these foods per person,proxy,5
+hin,ax64.s2,exposed-none,1,0.29,1.21,g per person per day,supply of these foods per person,proxy,5
+hin,ax64.s3,unknown-none,,,,,,,
+hin,ax64.s4,unknown-none,,,,,,,
+arb,ax00,exposed-dedicated,2,0.43,85.16,g per person per day,"Sugar and sweeteners, supply per person",proxy,9
+arb,ax01,unknown-named,,0.59,6.77,g per person per day,"Lemons and limes, supply per person",proxy,9
+arb,ax02,unknown-named,,,,,,,
+arb,ax03,exposed-dedicated,1,0.09,2534,mg sodium per day,"Sodium, intake per person",direct,9
+arb,ax04,unknown-named,,,,,,,
+arb,ax05,unknown-none,,,,,,,
+arb,ax06,unknown-named,,,,,,,
+arb,ax07,exposed-source,2,0.59,612,g per person per day,"Cereals and starchy roots, supply per person",proxy,9
+arb,ax08,unknown-named,,,,,,,
+arb,ax09,unknown-named,,,,,,,
+arb,ax10,exposed-dedicated,3,0.78,1.31,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,9
+arb,ax11,unknown-named,,,,,,,
+arb,ax12,unknown-named,,,,,,,
+arb,ax13,unknown-named,,,,,,,
+arb,ax14,unknown-named,,,,,,,
+arb,ax15,unknown-named,,0.12,0.1479,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,9
+arb,ax16,unknown-named,,,,,,,
+arb,ax17,unknown-named,,,,,,,
+arb,ax18,unknown-named,,,,,,,
+arb,ax19,unknown-named,,,,,,,
+arb,ax20,unknown-named,,,,,,,
+arb,ax21,unknown-named,,,,,,,
+arb,ax22,unknown-named,,,,,,,
+arb,ax23,unknown-named,,,,,,,
+arb,ax24,unknown-named,,,,,,,
+arb,ax25,unknown-named,,,,,,,
+arb,ax26,unknown-named,,,,,,,
+arb,ax27,unknown-named,,,,,,,
+arb,ax28,unknown-named,,,,,,,
+arb,ax29,unknown-named,,,,,,,
+arb,ax30,unknown-named,,,,,,,
+arb,ax31,unknown-named,,,,,,,
+arb,ax32,unknown-named,,,,,,,
+arb,ax33,unknown-named,,,,,,,
+arb,ax34,unknown-named,,,,,,,
+arb,ax35,unknown-named,,,,,,,
+arb,ax36,unknown-none,,,,,,,
+arb,ax37,unknown-named,,,,,,,
+arb,ax38,unknown-named,,,,,,,
+arb,ax39,unknown-named,,,,,,,
+arb,ax40,unknown-named,,,,,,,
+arb,ax41,unknown-none,,,,,,,
+arb,ax42,unknown-named,,,,,,,
+arb,ax43,unknown-none,,,,,,,
+arb,ax44,unknown-named,,,,,,,
+arb,ax45,unknown-none,,,,,,,
+arb,ax46,unknown-none,,,,,,,
+arb,ax47,unknown-none,,,,,,,
+arb,ax48,unknown-named,,,,,,,
+arb,ax49,unknown-named,,,,,,,
+arb,ax50,unknown-named,,,,,,,
+arb,ax51,unknown-named,,,,,,,
+arb,ax52,unknown-none,,,,,,,
+arb,ax53,unknown-named,,,,,,,
+arb,ax54,unknown-named,,,,,,,
+arb,ax55,unknown-named,,,,,,,
+arb,ax56,unknown-named,,,,,,,
+arb,ax57,unknown-named,,,,,,,
+arb,ax58,unknown-named,,,,,,,
+arb,ax59,unknown-named,,,,,,,
+arb,ax60,unknown-named,,,,,,,
+arb,ax61,unknown-named,,,,,,,
+arb,ax62,unknown-named,,,,,,,
+arb,ax63,unknown-named,,,,,,,
+arb,ax64,unknown-named,,,,,,,
+arb,ax00.s0,unknown-named,,,,,,,
+arb,ax00.s1,unknown-named,,,,,,,
+arb,ax00.s2,unknown-named,,,,,,,
+arb,ax01.s0,unknown-named,,,,,,,
+arb,ax01.s1,unknown-named,,,,,,,
+arb,ax01.s2,unknown-named,,,,,,,
+arb,ax01.s3,unknown-named,,,,,,,
+arb,ax02.s0,unknown-none,,,,,,,
+arb,ax02.s1,unknown-named,,,,,,,
+arb,ax02.s2,unknown-named,,,,,,,
+arb,ax03.s0,unknown-none,,,,,,,
+arb,ax03.s1,unknown-named,,,,,,,
+arb,ax03.s2,unknown-named,,,,,,,
+arb,ax04.s0,unknown-none,,,,,,,
+arb,ax04.s1,unknown-none,,,,,,,
+arb,ax04.s2,unknown-none,,,,,,,
+arb,ax05.s0,unknown-none,,,,,,,
+arb,ax06.s0,unknown-none,,,,,,,
+arb,ax07.s0,unknown-none,,,,,,,
+arb,ax08.s0,unknown-named,,,,,,,
+arb,ax09.s0,unknown-none,,,,,,,
+arb,ax10.s0,unknown-named,,,,,,,
+arb,ax10.s1,unknown-named,,,,,,,
+arb,ax10.s2,unknown-named,,,,,,,
+arb,ax11.s0,unknown-none,,,,,,,
+arb,ax12.s0,unknown-none,,,,,,,
+arb,ax12.s1,unknown-none,,,,,,,
+arb,ax13.s0,unknown-named,,,,,,,
+arb,ax14.s0,unknown-none,,,,,,,
+arb,ax14.s1,unknown-named,,,,,,,
+arb,ax15.s0,unknown-named,,,,,,,
+arb,ax16.s0,unknown-named,,,,,,,
+arb,ax16.s1,unknown-named,,,,,,,
+arb,ax17.s0,unknown-named,,,,,,,
+arb,ax17.s1,unknown-named,,,,,,,
+arb,ax18.s0,unknown-named,,,,,,,
+arb,ax18.s1,unknown-named,,,,,,,
+arb,ax19.s0,unknown-named,,,,,,,
+arb,ax19.s1,unknown-named,,,,,,,
+arb,ax19.s2,unknown-named,,,,,,,
+arb,ax19.s3,unknown-named,,,,,,,
+arb,ax20.s0,unknown-named,,,,,,,
+arb,ax20.s1,unknown-named,,,,,,,
+arb,ax21.s0,unknown-named,,,,,,,
+arb,ax22.s0,unknown-named,,,,,,,
+arb,ax23.s0,unknown-none,,,,,,,
+arb,ax24.s0,unknown-none,,,,,,,
+arb,ax25.s0,unknown-none,,,,,,,
+arb,ax26.s0,unknown-named,,,,,,,
+arb,ax27.s0,unknown-named,,,,,,,
+arb,ax28.s0,unknown-named,,,,,,,
+arb,ax29.s0,unknown-named,,,,,,,
+arb,ax30.s0,unknown-named,,,,,,,
+arb,ax31.s0,unknown-named,,,,,,,
+arb,ax32.s0,unknown-named,,,,,,,
+arb,ax33.s0,unknown-none,,,,,,,
+arb,ax34.s0,unknown-none,,,,,,,
+arb,ax35.s0,unknown-named,,,,,,,
+arb,ax36.s0,unknown-none,,,,,,,
+arb,ax37.s0,unknown-named,,,,,,,
+arb,ax38.s0,unknown-named,,,,,,,
+arb,ax39.s0,unknown-named,,,,,,,
+arb,ax40.s0,unknown-named,,,,,,,
+arb,ax41.s0,unknown-none,,,,,,,
+arb,ax42.s0,unknown-named,,,,,,,
+arb,ax43.s0,unknown-none,,,,,,,
+arb,ax44.s0,exposed-none,2,0.65,45.32,g per person per day,supply of these foods per person,proxy,9
+arb,ax44.s1,exposed-none,2,0.69,8.1,g per person per day,supply of these foods per person,proxy,9
+arb,ax44.s2,exposed-source,2,0.69,8.1,g per person per day,supply of these foods per person,proxy,9
+arb,ax44.s3,exposed-none,2,0.74,2.76,g per person per day,supply of these foods per person,proxy,9
+arb,ax44.s4,unknown-none,,,,,,,
+arb,ax45.s0,exposed-none,2,0.49,2.6,g per person per day,supply of these foods per person,proxy,9
+arb,ax45.s1,low-none,0,0.77,0.01,g per person per day,supply of these foods per person,proxy,9
+arb,ax45.s2,low-none,0,0.63,0.0103,g per person per day,supply of these foods per person,proxy,9
+arb,ax45.s3,exposed-none,3,0.76,18.35,g per person per day,supply of these foods per person,proxy,9
+arb,ax45.s4,unknown-none,,,,,,,
+arb,ax46.s0,exposed-none,1,0.37,10.11,g per person per day,supply of these foods per person,proxy,9
+arb,ax46.s1,exposed-none,1,0.34,0.444,g per person per day,supply of these foods per person,proxy,9
+arb,ax46.s2,exposed-none,1,0.17,16.61,g per person per day,supply of these foods per person,proxy,9
+arb,ax46.s3,exposed-none,3,0.84,55.49,g per person per day,supply of these foods per person,proxy,9
+arb,ax46.s4,unknown-none,,,,,,,
+arb,ax47.s0,exposed-none,2,0.68,15.85,g per person per day,supply of these foods per person,proxy,9
+arb,ax47.s1,exposed-none,2,0.57,25.19,g per person per day,supply of these foods per person,proxy,9
+arb,ax47.s2,unknown-none,,,,,,,
+arb,ax48.s0,exposed-none,2,0.69,1.51,g per person per day,supply of these foods per person,proxy,9
+arb,ax48.s1,exposed-dedicated,3,0.98,27.38,g per person per day,supply of these foods per person,proxy,9
+arb,ax48.s2,unknown-none,,,,,,,
+arb,ax48.s3,unknown-none,,,,,,,
+arb,ax49.s0,unknown-named,,,,,,,
+arb,ax49.s1,unknown-named,,,,,,,
+arb,ax49.s2,unknown-none,,,,,,,
+arb,ax49.s3,unknown-none,,,,,,,
+arb,ax49.s4,unknown-none,,,,,,,
+arb,ax49.s5,unknown-named,,,,,,,
+arb,ax49.s6,unknown-none,,,,,,,
+arb,ax50.s0,unknown-none,,,,,,,
+arb,ax50.s1,unknown-none,,,,,,,
+arb,ax50.s2,exposed-dedicated,2,0.71,11.71,g per person per day,supply of these foods per person,proxy,9
+arb,ax50.s3,unknown-none,,,,,,,
+arb,ax50.s4,unknown-none,,,,,,,
+arb,ax51.s0,unknown-named,,,,,,,
+arb,ax51.s1,unknown-named,,,,,,,
+arb,ax51.s2,unknown-none,,,,,,,
+arb,ax51.s3,unknown-named,,,,,,proxy,
+arb,ax51.s4,unknown-none,,,,,,,
+arb,ax52.s0,exposed-none,3,0.79,52.35,g per person per day,supply of these foods per person,proxy,9
+arb,ax52.s1,exposed-none,1,0.27,9.64,g per person per day,supply of these foods per person,proxy,9
+arb,ax52.s2,exposed-none,2,0.58,12.17,g per person per day,supply of these foods per person,proxy,9
+arb,ax52.s3,exposed-none,2,0.75,156,g per person per day,supply of these foods per person,proxy,9
+arb,ax52.s4,exposed-none,2,0.42,0.2946,g per person per day,supply of these foods per person,proxy,9
+arb,ax52.s5,exposed-none,3,0.8,7.63,g per person per day,supply of these foods per person,proxy,9
+arb,ax53.s0,exposed-none,1,0.4,0.3846,g per person per day,supply of these foods per person,proxy,9
+arb,ax53.s1,unknown-named,,,,,,,
+arb,ax53.s2,unknown-none,,,,,,,
+arb,ax53.s3,unknown-named,,,,,,,
+arb,ax53.s4,unknown-none,,,,,,,
+arb,ax54.s0,unknown-named,,,,,,,
+arb,ax54.s1,unknown-named,,,,,,,
+arb,ax54.s2,unknown-none,,,,,,,
+arb,ax54.s3,unknown-named,,,,,,,
+arb,ax54.s4,unknown-none,,,,,,,
+arb,ax55.s0,exposed-source,3,0.92,0.3,g per person per day,supply of these foods per person,proxy,9
+arb,ax55.s1,exposed-none,3,0.82,1.12,g per person per day,supply of these foods per person,proxy,9
+arb,ax55.s2,unknown-named,,,,,,proxy,
+arb,ax55.s3,unknown-named,,,,,,,
+arb,ax55.s4,unknown-named,,,,,,,
+arb,ax56.s0,exposed-none,3,0.79,1.37,g per person per day,supply of these foods per person,proxy,9
+arb,ax56.s1,exposed-source,3,0.86,0.4381,g per person per day,supply of these foods per person,proxy,9
+arb,ax56.s2,unknown-none,,0.56,0.6231,g per person per day,supply of these foods per person,proxy,9
+arb,ax56.s3,exposed-none,3,0.82,1.12,g per person per day,supply of these foods per person,proxy,9
+arb,ax56.s4,unknown-named,,,,,,,
+arb,ax57.s0,exposed-source,3,0.77,3.44,g per person per day,supply of these foods per person,proxy,9
+arb,ax57.s1,exposed-none,1,0.31,2.23,g per person per day,supply of these foods per person,proxy,9
+arb,ax57.s2,exposed-none,3,0.82,1.75,g per person per day,supply of these foods per person,proxy,9
+arb,ax57.s3,unknown-named,,,,,,,
+arb,ax58.s0,exposed-dedicated,3,0.92,287,g per person per day,supply of these foods per person,proxy,9
+arb,ax58.s1,exposed-dedicated,2,0.49,47.6,g per person per day,supply of these foods per person,proxy,9
+arb,ax58.s2,exposed-dedicated,2,0.54,6.27,g per person per day,supply of these foods per person,proxy,9
+arb,ax58.s3,unknown-named,,,,,,,
+arb,ax58.s4,exposed-none,3,0.76,4.67,g per person per day,supply of these foods per person,proxy,9
+arb,ax59.s0,exposed-none,2,0.7,2.25,g per person per day,supply of these foods per person,proxy,9
+arb,ax59.s1,unknown-none,,,,,,,
+arb,ax59.s2,exposed-none,2,0.41,0.4862,g per person per day,supply of these foods per person,proxy,9
+arb,ax59.s3,exposed-source,2,0.7,2.25,g per person per day,supply of these foods per person,proxy,9
+arb,ax59.s4,unknown-none,,,,,,,
+arb,ax59.s5,unknown-none,,,,,,,
+arb,ax60.s0,exposed-dedicated,2,0.43,82.29,g per person per day,supply of these foods per person,proxy,9
+arb,ax60.s1,exposed-source,2,0.58,7.91,g per person per day,supply of these foods per person,proxy,9
+arb,ax60.s2,exposed-dedicated,3,0.76,5.71,g per person per day,supply of these foods per person,proxy,9
+arb,ax60.s3,unknown-none,,,,,,,
+arb,ax60.s4,unknown-none,,,,,,,
+arb,ax61.s0,exposed-source,1,0.38,0.981,g per person per day,supply of these foods per person,proxy,9
+arb,ax61.s1,unknown-none,,,,,,proxy,
+arb,ax61.s2,unknown-none,,,,,,,
+arb,ax61.s3,exposed-dedicated,1,0.19,9.57,g per person per day,supply of these foods per person,proxy,9
+arb,ax61.s4,unknown-named,,,,,,,
+arb,ax61.s5,exposed-none,1,0.4,0.0803,g per person per day,supply of these foods per person,proxy,9
+arb,ax61.s6,unknown-none,,0.8,1.65,g per person per day,supply of these foods per person,proxy,9
+arb,ax61.s7,unknown-none,,,,,,,
+arb,ax61.s8,unknown-named,,,,,,,
+arb,ax62.s0,exposed-dedicated,2,0.49,22.65,g per person per day,supply of these foods per person,proxy,9
+arb,ax62.s1,exposed-dedicated,1,0.32,58.36,g per person per day,supply of these foods per person,proxy,9
+arb,ax62.s2,exposed-dedicated,2,0.42,5.27,g per person per day,supply of these foods per person,proxy,9
+arb,ax62.s3,unknown-named,,,,,,,
+arb,ax62.s4,unknown-named,,,,,,,
+arb,ax62.s5,unknown-named,,,,,,,
+arb,ax63.s0,unknown-named,,,,,,,
+arb,ax63.s1,low-named,0,0.24,0.008,g per person per day,supply of these foods per person,proxy,9
+arb,ax63.s2,unknown-none,,,,,,,
+arb,ax63.s3,unknown-named,,,,,,,
+arb,ax63.s4,unknown-none,,,,,,,
+arb,ax64.s0,unknown-named,,,,,,,
+arb,ax64.s1,exposed-dedicated,1,0.32,26.63,g per person per day,supply of these foods per person,proxy,9
+arb,ax64.s2,exposed-dedicated,1,0.25,0.7871,g per person per day,supply of these foods per person,proxy,9
+arb,ax64.s3,unknown-named,,,,,,,
+arb,ax64.s4,unknown-none,,,,,,,
+ind,ax00,exposed-dedicated,1,0.38,76.56,g per person per day,"Sugar and sweeteners, supply per person",proxy,9
+ind,ax01,unknown-named,,0.05,0.07,g per person per day,"Lemons and limes, supply per person",proxy,9
+ind,ax02,unknown-named,,,,,,,
+ind,ax03,exposed-dedicated,3,0.81,4143,mg sodium per day,"Sodium, intake per person",direct,9
+ind,ax04,unknown-named,,,,,,,
+ind,ax05,unknown-none,,,,,,,
+ind,ax06,unknown-none,,,,,,,
+ind,ax07,exposed-none,3,0.91,813,g per person per day,"Cereals and starchy roots, supply per person",proxy,9
+ind,ax08,unknown-named,,,,,,,
+ind,ax09,unknown-none,,,,,,,
+ind,ax10,exposed-dedicated,2,0.5,0.4137,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,9
+ind,ax11,unknown-named,,,,,,,
+ind,ax12,unknown-named,,,,,,,
+ind,ax13,unknown-named,,,,,,,
+ind,ax14,unknown-named,,,,,,,
+ind,ax15,unknown-named,,0.02,0.019,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,9
+ind,ax16,unknown-named,,,,,,,
+ind,ax17,unknown-named,,,,,,,
+ind,ax18,unknown-named,,,,,,,
+ind,ax19,unknown-named,,,,,,,
+ind,ax20,unknown-named,,,,,,,
+ind,ax21,unknown-named,,,,,,,
+ind,ax22,unknown-named,,,,,,,
+ind,ax23,unknown-named,,,,,,,
+ind,ax24,unknown-none,,,,,,,
+ind,ax25,unknown-named,,,,,,,
+ind,ax26,unknown-named,,,,,,,
+ind,ax27,unknown-named,,,,,,,
+ind,ax28,unknown-named,,,,,,,
+ind,ax29,unknown-named,,,,,,,
+ind,ax30,unknown-named,,,,,,,
+ind,ax31,unknown-named,,,,,,,
+ind,ax32,unknown-named,,,,,,,
+ind,ax33,unknown-none,,,,,,,
+ind,ax34,unknown-named,,,,,,,
+ind,ax35,unknown-named,,,,,,,
+ind,ax36,unknown-named,,,,,,,
+ind,ax37,unknown-named,,,,,,,
+ind,ax38,unknown-named,,,,,,,
+ind,ax39,unknown-named,,,,,,,
+ind,ax40,unknown-named,,,,,,,
+ind,ax41,unknown-named,,,,,,,
+ind,ax42,unknown-named,,,,,,,
+ind,ax43,unknown-named,,,,,,,
+ind,ax44,unknown-named,,,,,,,
+ind,ax45,unknown-none,,,,,,,
+ind,ax46,unknown-none,,,,,,,
+ind,ax47,unknown-none,,,,,,,
+ind,ax48,unknown-none,,,,,,,
+ind,ax49,unknown-named,,,,,,,
+ind,ax50,unknown-named,,,,,,,
+ind,ax51,unknown-named,,,,,,,
+ind,ax52,unknown-named,,,,,,,
+ind,ax53,unknown-named,,,,,,,
+ind,ax54,unknown-none,,,,,,,
+ind,ax55,unknown-named,,,,,,,
+ind,ax56,unknown-named,,,,,,,
+ind,ax57,unknown-named,,,,,,,
+ind,ax58,unknown-none,,,,,,,
+ind,ax59,unknown-none,,,,,,,
+ind,ax60,unknown-named,,,,,,,
+ind,ax61,unknown-named,,,,,,,
+ind,ax62,unknown-named,,,,,,,
+ind,ax63,unknown-named,,,,,,,
+ind,ax64,unknown-named,,,,,,,
+ind,ax00.s0,unknown-none,,,,,,,
+ind,ax00.s1,unknown-none,,,,,,,
+ind,ax00.s2,unknown-named,,,,,,,
+ind,ax01.s0,unknown-none,,,,,,,
+ind,ax01.s1,unknown-named,,,,,,,
+ind,ax01.s2,unknown-named,,,,,,,
+ind,ax01.s3,unknown-named,,,,,,,
+ind,ax02.s0,unknown-none,,,,,,,
+ind,ax02.s1,unknown-none,,,,,,,
+ind,ax02.s2,unknown-named,,,,,,,
+ind,ax03.s0,unknown-none,,,,,,,
+ind,ax03.s1,unknown-none,,,,,,,
+ind,ax03.s2,unknown-named,,,,,,,
+ind,ax04.s0,unknown-named,,,,,,,
+ind,ax04.s1,unknown-none,,,,,,,
+ind,ax04.s2,unknown-named,,,,,,,
+ind,ax05.s0,unknown-none,,,,,,,
+ind,ax06.s0,unknown-none,,,,,,,
+ind,ax07.s0,unknown-none,,,,,,,
+ind,ax08.s0,unknown-none,,,,,,,
+ind,ax09.s0,unknown-none,,,,,,,
+ind,ax10.s0,unknown-named,,,,,,,
+ind,ax10.s1,unknown-named,,,,,,,
+ind,ax10.s2,unknown-named,,,,,,,
+ind,ax11.s0,unknown-named,,,,,,,
+ind,ax12.s0,unknown-named,,,,,,,
+ind,ax12.s1,unknown-named,,,,,,,
+ind,ax13.s0,unknown-none,,,,,,,
+ind,ax14.s0,unknown-none,,,,,,,
+ind,ax14.s1,unknown-named,,,,,,,
+ind,ax15.s0,unknown-none,,,,,,,
+ind,ax16.s0,unknown-named,,,,,,,
+ind,ax16.s1,unknown-named,,,,,,,
+ind,ax17.s0,unknown-named,,,,,,,
+ind,ax17.s1,unknown-named,,,,,,,
+ind,ax18.s0,unknown-named,,,,,,,
+ind,ax18.s1,unknown-named,,,,,,,
+ind,ax19.s0,unknown-none,,,,,,,
+ind,ax19.s1,unknown-named,,,,,,,
+ind,ax19.s2,unknown-named,,,,,,,
+ind,ax19.s3,unknown-named,,,,,,,
+ind,ax20.s0,unknown-named,,,,,,,
+ind,ax20.s1,unknown-named,,,,,,,
+ind,ax21.s0,unknown-named,,,,,,,
+ind,ax22.s0,unknown-named,,,,,,,
+ind,ax23.s0,unknown-named,,,,,,,
+ind,ax24.s0,unknown-none,,,,,,,
+ind,ax25.s0,unknown-none,,,,,,,
+ind,ax26.s0,unknown-named,,,,,,,
+ind,ax27.s0,unknown-named,,,,,,,
+ind,ax28.s0,unknown-named,,,,,,,
+ind,ax29.s0,unknown-named,,,,,,,
+ind,ax30.s0,unknown-named,,,,,,,
+ind,ax31.s0,unknown-named,,,,,,,
+ind,ax32.s0,unknown-named,,,,,,,
+ind,ax33.s0,unknown-none,,,,,,,
+ind,ax34.s0,unknown-named,,,,,,,
+ind,ax35.s0,unknown-named,,,,,,,
+ind,ax36.s0,unknown-named,,,,,,,
+ind,ax37.s0,unknown-named,,,,,,,
+ind,ax38.s0,unknown-named,,,,,,,
+ind,ax39.s0,unknown-named,,,,,,,
+ind,ax40.s0,unknown-named,,,,,,,
+ind,ax41.s0,unknown-named,,,,,,,
+ind,ax42.s0,unknown-named,,,,,,,
+ind,ax43.s0,unknown-none,,,,,,,
+ind,ax44.s0,exposed-none,2,0.42,23.24,g per person per day,supply of these foods per person,proxy,9
+ind,ax44.s1,unknown-none,,0.07,0.114,g per person per day,supply of these foods per person,proxy,9
+ind,ax44.s2,unknown-none,,0.07,0.114,g per person per day,supply of these foods per person,proxy,9
+ind,ax44.s3,unknown-none,,,,,,proxy,
+ind,ax44.s4,unknown-named,,,,,,,
+ind,ax45.s0,unknown-none,,,,,,proxy,
+ind,ax45.s1,unknown-none,,,,,,proxy,
+ind,ax45.s2,unknown-none,,,,,,proxy,
+ind,ax45.s3,exposed-none,1,0.19,0.9556,g per person per day,supply of these foods per person,proxy,9
+ind,ax45.s4,unknown-none,,,,,,,
+ind,ax46.s0,exposed-none,2,0.75,47.25,g per person per day,supply of these foods per person,proxy,9
+ind,ax46.s1,exposed-source,3,0.94,36.64,g per person per day,supply of these foods per person,proxy,9
+ind,ax46.s2,exposed-none,3,0.88,73.42,g per person per day,supply of these foods per person,proxy,9
+ind,ax46.s3,exposed-none,1,0.16,5.78,g per person per day,supply of these foods per person,proxy,9
+ind,ax46.s4,unknown-none,,,,,,,
+ind,ax47.s0,low-none,0,0.09,0.015,g per person per day,supply of these foods per person,proxy,9
+ind,ax47.s1,exposed-none,1,0.19,3.11,g per person per day,supply of these foods per person,proxy,9
+ind,ax47.s2,unknown-none,,,,,,,
+ind,ax48.s0,exposed-none,1,0.14,0.2059,g per person per day,supply of these foods per person,proxy,9
+ind,ax48.s1,exposed-none,2,0.52,0.3948,g per person per day,supply of these foods per person,proxy,9
+ind,ax48.s2,unknown-none,,,,,,,
+ind,ax48.s3,unknown-none,,,,,,,
+ind,ax49.s0,unknown-named,,,,,,,
+ind,ax49.s1,unknown-none,,,,,,,
+ind,ax49.s2,unknown-none,,,,,,,
+ind,ax49.s3,unknown-none,,,,,,,
+ind,ax49.s4,unknown-none,,,,,,,
+ind,ax49.s5,unknown-named,,,,,,,
+ind,ax49.s6,unknown-none,,,,,,,
+ind,ax50.s0,unknown-none,,,,,,,
+ind,ax50.s1,unknown-none,,,,,,,
+ind,ax50.s2,exposed-dedicated,2,0.5,4.2,g per person per day,supply of these foods per person,proxy,9
+ind,ax50.s3,unknown-none,,,,,,,
+ind,ax50.s4,unknown-named,,,,,,,
+ind,ax51.s0,unknown-none,,,,,,,
+ind,ax51.s1,unknown-none,,,,,,,
+ind,ax51.s2,unknown-named,,,,,,,
+ind,ax51.s3,unknown-none,,,,,,proxy,
+ind,ax51.s4,unknown-none,,,,,,,
+ind,ax52.s0,exposed-dedicated,2,0.42,28.05,g per person per day,supply of these foods per person,proxy,9
+ind,ax52.s1,exposed-none,1,0.39,14.95,g per person per day,supply of these foods per person,proxy,9
+ind,ax52.s2,exposed-none,2,0.4,6.03,g per person per day,supply of these foods per person,proxy,9
+ind,ax52.s3,exposed-dedicated,1,0.23,66.61,g per person per day,supply of these foods per person,proxy,9
+ind,ax52.s4,exposed-none,2,0.58,1.59,g per person per day,supply of these foods per person,proxy,9
+ind,ax52.s5,unknown-none,,,,,,proxy,
+ind,ax53.s0,exposed-none,2,0.41,0.4648,g per person per day,supply of these foods per person,proxy,9
+ind,ax53.s1,unknown-named,,,,,,,
+ind,ax53.s2,unknown-named,,,,,,,
+ind,ax53.s3,unknown-named,,,,,,,
+ind,ax53.s4,unknown-none,,,,,,,
+ind,ax54.s0,unknown-none,,,,,,,
+ind,ax54.s1,unknown-none,,,,,,,
+ind,ax54.s2,unknown-none,,,,,,,
+ind,ax54.s3,unknown-none,,,,,,,
+ind,ax54.s4,unknown-none,,,,,,,
+ind,ax55.s0,exposed-none,3,0.95,0.4809,g per person per day,supply of these foods per person,proxy,9
+ind,ax55.s1,exposed-none,2,0.68,0.2609,g per person per day,supply of these foods per person,proxy,9
+ind,ax55.s2,unknown-named,,,,,,proxy,
+ind,ax55.s3,unknown-named,,,,,,,
+ind,ax55.s4,unknown-none,,,,,,,
+ind,ax56.s0,exposed-dedicated,1,0.36,0.2659,g per person per day,supply of these foods per person,proxy,9
+ind,ax56.s1,exposed-none,3,0.75,0.3339,g per person per day,supply of these foods per person,proxy,9
+ind,ax56.s2,unknown-named,,0.76,2.09,g per person per day,supply of these foods per person,proxy,9
+ind,ax56.s3,exposed-none,2,0.68,0.2609,g per person per day,supply of these foods per person,proxy,9
+ind,ax56.s4,unknown-named,,,,,,,
+ind,ax57.s0,unknown-none,,0.14,0.024,g per person per day,supply of these foods per person,proxy,9
+ind,ax57.s1,exposed-none,3,0.96,35.06,g per person per day,supply of these foods per person,proxy,9
+ind,ax57.s2,low-none,0,0.1,0.102,g per person per day,supply of these foods per person,proxy,9
+ind,ax57.s3,unknown-named,,,,,,,
+ind,ax58.s0,exposed-none,1,0.2,66.68,g per person per day,supply of these foods per person,proxy,9
+ind,ax58.s1,exposed-dedicated,3,0.92,328,g per person per day,supply of these foods per person,proxy,9
+ind,ax58.s2,exposed-none,1,0.4,2.5,g per person per day,supply of these foods per person,proxy,9
+ind,ax58.s3,unknown-none,,,,,,,
+ind,ax58.s4,exposed-none,1,0.36,0.4044,g per person per day,supply of these foods per person,proxy,9
+ind,ax59.s0,exposed-none,2,0.41,0.3821,g per person per day,supply of these foods per person,proxy,9
+ind,ax59.s1,unknown-none,,,,,,,
+ind,ax59.s2,low-none,0,0.2,0.0356,g per person per day,supply of these foods per person,proxy,9
+ind,ax59.s3,exposed-none,2,0.41,0.3821,g per person per day,supply of these foods per person,proxy,9
+ind,ax59.s4,unknown-none,,,,,,,
+ind,ax59.s5,unknown-none,,,,,,,
+ind,ax60.s0,exposed-source,1,0.12,13.24,g per person per day,supply of these foods per person,proxy,9
+ind,ax60.s1,exposed-none,1,0.21,0.2799,g per person per day,supply of these foods per person,proxy,9
+ind,ax60.s2,low-none,0,0.37,0.0442,g per person per day,supply of these foods per person,proxy,9
+ind,ax60.s3,unknown-none,,,,,,,
+ind,ax60.s4,unknown-named,,,,,,,
+ind,ax61.s0,low-none,0,0.07,0.0163,g per person per day,supply of these foods per person,proxy,9
+ind,ax61.s1,unknown-none,,,,,,proxy,
+ind,ax61.s2,unknown-none,,,,,,,
+ind,ax61.s3,low-none,0,0.07,2.37,g per person per day,supply of these foods per person,proxy,9
+ind,ax61.s4,unknown-none,,,,,,,
+ind,ax61.s5,exposed-dedicated,3,0.78,0.926,g per person per day,supply of these foods per person,proxy,9
+ind,ax61.s6,unknown-named,,0.67,0.6878,g per person per day,supply of these foods per person,proxy,9
+ind,ax61.s7,unknown-named,,,,,,,
+ind,ax61.s8,unknown-named,,,,,,,
+ind,ax62.s0,exposed-dedicated,1,0.17,7.27,g per person per day,supply of these foods per person,proxy,9
+ind,ax62.s1,exposed-dedicated,1,0.33,64.16,g per person per day,supply of these foods per person,proxy,9
+ind,ax62.s2,exposed-dedicated,1,0.23,1.7,g per person per day,supply of these foods per person,proxy,9
+ind,ax62.s3,unknown-none,,,,,,,
+ind,ax62.s4,unknown-named,,,,,,,
+ind,ax62.s5,unknown-named,,,,,,,
+ind,ax63.s0,unknown-named,,,,,,,
+ind,ax63.s1,unknown-named,,,,,,proxy,
+ind,ax63.s2,unknown-named,,,,,,,
+ind,ax63.s3,unknown-named,,,,,,,
+ind,ax63.s4,unknown-named,,,,,,,
+ind,ax64.s0,unknown-named,,,,,,,
+ind,ax64.s1,exposed-dedicated,3,0.88,112,g per person per day,supply of these foods per person,proxy,9
+ind,ax64.s2,exposed-dedicated,2,0.7,9.78,g per person per day,supply of these foods per person,proxy,9
+ind,ax64.s3,unknown-none,,,,,,,
+ind,ax64.s4,unknown-none,,,,,,,
+tha,ax00,exposed-dedicated,3,0.84,143,g per person per day,"Sugar and sweeteners, supply per person",proxy,4
+tha,ax01,unknown-named,,0.4,3.91,g per person per day,"Lemons and limes, supply per person",proxy,4
+tha,ax02,unknown-named,,,,,,,
+tha,ax03,exposed-dedicated,3,0.85,4250,mg sodium per day,"Sodium, intake per person",direct,4
+tha,ax04,unknown-named,,,,,,,
+tha,ax05,unknown-none,,,,,,,
+tha,ax06,unknown-none,,,,,,,
+tha,ax07,exposed-none,2,0.48,585,g per person per day,"Cereals and starchy roots, supply per person",proxy,4
+tha,ax08,unknown-none,,,,,,,
+tha,ax09,unknown-none,,,,,,,
+tha,ax10,exposed-dedicated,3,0.98,15.18,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,4
+tha,ax11,unknown-named,,,,,,,
+tha,ax12,unknown-named,,,,,,,
+tha,ax13,unknown-named,,,,,,,
+tha,ax14,unknown-named,,,,,,,
+tha,ax15,unknown-named,,0.96,4.5,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,4
+tha,ax16,unknown-named,,,,,,,
+tha,ax17,unknown-named,,,,,,,
+tha,ax18,unknown-named,,,,,,,
+tha,ax19,unknown-named,,,,,,,
+tha,ax20,unknown-named,,,,,,,
+tha,ax21,unknown-named,,,,,,,
+tha,ax22,unknown-named,,,,,,,
+tha,ax23,unknown-named,,,,,,,
+tha,ax24,unknown-named,,,,,,,
+tha,ax25,unknown-named,,,,,,,
+tha,ax26,unknown-named,,,,,,,
+tha,ax27,unknown-named,,,,,,,
+tha,ax28,unknown-named,,,,,,,
+tha,ax29,unknown-named,,,,,,,
+tha,ax30,unknown-named,,,,,,,
+tha,ax31,unknown-named,,,,,,,
+tha,ax32,unknown-named,,,,,,,
+tha,ax33,unknown-named,,,,,,,
+tha,ax34,unknown-named,,,,,,,
+tha,ax35,unknown-named,,,,,,,
+tha,ax36,unknown-named,,,,,,,
+tha,ax37,unknown-named,,,,,,,
+tha,ax38,unknown-named,,,,,,,
+tha,ax39,unknown-named,,,,,,,
+tha,ax40,unknown-named,,,,,,,
+tha,ax41,unknown-named,,,,,,,
+tha,ax42,unknown-named,,,,,,,
+tha,ax43,unknown-named,,,,,,,
+tha,ax44,unknown-none,,,,,,,
+tha,ax45,unknown-none,,,,,,,
+tha,ax46,unknown-none,,,,,,,
+tha,ax47,unknown-none,,,,,,,
+tha,ax48,unknown-none,,,,,,,
+tha,ax49,unknown-named,,,,,,,
+tha,ax50,unknown-named,,,,,,,
+tha,ax51,unknown-named,,,,,,,
+tha,ax52,unknown-named,,,,,,,
+tha,ax53,unknown-named,,,,,,,
+tha,ax54,unknown-none,,,,,,,
+tha,ax55,unknown-none,,,,,,,
+tha,ax56,unknown-named,,,,,,,
+tha,ax57,unknown-named,,,,,,,
+tha,ax58,unknown-named,,,,,,,
+tha,ax59,unknown-named,,,,,,,
+tha,ax60,unknown-named,,,,,,,
+tha,ax61,unknown-named,,,,,,,
+tha,ax62,unknown-named,,,,,,,
+tha,ax63,unknown-named,,,,,,,
+tha,ax64,unknown-named,,,,,,,
+tha,ax00.s0,unknown-none,,,,,,,
+tha,ax00.s1,unknown-none,,,,,,,
+tha,ax00.s2,unknown-named,,,,,,,
+tha,ax01.s0,unknown-none,,,,,,,
+tha,ax01.s1,unknown-none,,,,,,,
+tha,ax01.s2,unknown-named,,,,,,,
+tha,ax01.s3,unknown-named,,,,,,,
+tha,ax02.s0,unknown-none,,,,,,,
+tha,ax02.s1,unknown-none,,,,,,,
+tha,ax02.s2,unknown-named,,,,,,,
+tha,ax03.s0,unknown-none,,,,,,,
+tha,ax03.s1,unknown-none,,,,,,,
+tha,ax03.s2,unknown-named,,,,,,,
+tha,ax04.s0,unknown-named,,,,,,,
+tha,ax04.s1,unknown-named,,,,,,,
+tha,ax04.s2,unknown-named,,,,,,,
+tha,ax05.s0,unknown-none,,,,,,,
+tha,ax06.s0,unknown-none,,,,,,,
+tha,ax07.s0,unknown-none,,,,,,,
+tha,ax08.s0,unknown-none,,,,,,,
+tha,ax09.s0,unknown-none,,,,,,,
+tha,ax10.s0,unknown-named,,,,,,,
+tha,ax10.s1,unknown-named,,,,,,,
+tha,ax10.s2,unknown-named,,,,,,,
+tha,ax11.s0,unknown-named,,,,,,,
+tha,ax12.s0,unknown-named,,,,,,,
+tha,ax12.s1,unknown-named,,,,,,,
+tha,ax13.s0,unknown-named,,,,,,,
+tha,ax14.s0,unknown-none,,,,,,,
+tha,ax14.s1,unknown-named,,,,,,,
+tha,ax15.s0,unknown-named,,,,,,,
+tha,ax16.s0,unknown-named,,,,,,,
+tha,ax16.s1,unknown-named,,,,,,,
+tha,ax17.s0,unknown-named,,,,,,,
+tha,ax17.s1,unknown-named,,,,,,,
+tha,ax18.s0,unknown-named,,,,,,,
+tha,ax18.s1,unknown-named,,,,,,,
+tha,ax19.s0,unknown-named,,,,,,,
+tha,ax19.s1,unknown-named,,,,,,,
+tha,ax19.s2,unknown-named,,,,,,,
+tha,ax19.s3,unknown-named,,,,,,,
+tha,ax20.s0,unknown-none,,,,,,,
+tha,ax20.s1,unknown-named,,,,,,,
+tha,ax21.s0,unknown-named,,,,,,,
+tha,ax22.s0,unknown-named,,,,,,,
+tha,ax23.s0,unknown-named,,,,,,,
+tha,ax24.s0,unknown-named,,,,,,,
+tha,ax25.s0,unknown-named,,,,,,,
+tha,ax26.s0,unknown-named,,,,,,,
+tha,ax27.s0,unknown-named,,,,,,,
+tha,ax28.s0,unknown-named,,,,,,,
+tha,ax29.s0,unknown-named,,,,,,,
+tha,ax30.s0,unknown-named,,,,,,,
+tha,ax31.s0,unknown-named,,,,,,,
+tha,ax32.s0,unknown-named,,,,,,,
+tha,ax33.s0,unknown-named,,,,,,,
+tha,ax34.s0,unknown-named,,,,,,,
+tha,ax35.s0,unknown-named,,,,,,,
+tha,ax36.s0,unknown-named,,,,,,,
+tha,ax37.s0,unknown-named,,,,,,,
+tha,ax38.s0,unknown-named,,,,,,,
+tha,ax39.s0,unknown-named,,,,,,,
+tha,ax40.s0,unknown-named,,,,,,,
+tha,ax41.s0,unknown-named,,,,,,,
+tha,ax42.s0,unknown-named,,,,,,,
+tha,ax43.s0,unknown-none,,,,,,,
+tha,ax44.s0,exposed-none,1,0.3,17.28,g per person per day,supply of these foods per person,proxy,4
+tha,ax44.s1,exposed-none,1,0.35,3.72,g per person per day,supply of these foods per person,proxy,4
+tha,ax44.s2,exposed-none,1,0.35,3.72,g per person per day,supply of these foods per person,proxy,4
+tha,ax44.s3,exposed-none,3,0.87,7.58,g per person per day,supply of these foods per person,proxy,4
+tha,ax44.s4,unknown-none,,,,,,,
+tha,ax45.s0,exposed-none,1,0.34,0.07,g per person per day,supply of these foods per person,proxy,4
+tha,ax45.s1,unknown-none,,,,,,proxy,
+tha,ax45.s2,unknown-none,,,,,,proxy,
+tha,ax45.s3,exposed-none,2,0.51,7.92,g per person per day,supply of these foods per person,proxy,4
+tha,ax45.s4,unknown-none,,,,,,,
+tha,ax46.s0,exposed-none,2,0.65,31.2,g per person per day,supply of these foods per person,proxy,4
+tha,ax46.s1,exposed-none,3,0.86,17.74,g per person per day,supply of these foods per person,proxy,4
+tha,ax46.s2,exposed-none,2,0.42,24.89,g per person per day,supply of these foods per person,proxy,4
+tha,ax46.s3,exposed-none,1,0.2,6.02,g per person per day,supply of these foods per person,proxy,4
+tha,ax46.s4,unknown-none,,,,,,,
+tha,ax47.s0,exposed-none,1,0.18,0.176,g per person per day,supply of these foods per person,proxy,4
+tha,ax47.s1,exposed-none,1,0.23,3.51,g per person per day,supply of these foods per person,proxy,4
+tha,ax47.s2,unknown-none,,,,,,,
+tha,ax48.s0,exposed-none,3,0.93,4.07,g per person per day,supply of these foods per person,proxy,4
+tha,ax48.s1,low-none,0,0.23,0.039,g per person per day,supply of these foods per person,proxy,4
+tha,ax48.s2,unknown-none,,,,,,,
+tha,ax48.s3,unknown-none,,,,,,,
+tha,ax49.s0,unknown-named,,,,,,,
+tha,ax49.s1,unknown-none,,,,,,,
+tha,ax49.s2,unknown-none,,,,,,,
+tha,ax49.s3,unknown-named,,,,,,,
+tha,ax49.s4,unknown-none,,,,,,,
+tha,ax49.s5,unknown-named,,,,,,,
+tha,ax49.s6,unknown-none,,,,,,,
+tha,ax50.s0,unknown-named,,,,,,,
+tha,ax50.s1,unknown-named,,,,,,,
+tha,ax50.s2,exposed-dedicated,2,0.57,6.04,g per person per day,supply of these foods per person,proxy,4
+tha,ax50.s3,unknown-none,,,,,,,
+tha,ax50.s4,unknown-none,,,,,,,
+tha,ax51.s0,unknown-none,,,,,,,
+tha,ax51.s1,unknown-none,,,,,,,
+tha,ax51.s2,unknown-named,,,,,,,
+tha,ax51.s3,unknown-none,,,,,,proxy,
+tha,ax51.s4,unknown-none,,,,,,,
+tha,ax52.s0,exposed-none,1,0.1,13.79,g per person per day,supply of these foods per person,proxy,4
+tha,ax52.s1,exposed-none,1,0.32,13.9,g per person per day,supply of these foods per person,proxy,4
+tha,ax52.s2,exposed-none,1,0.29,4.09,g per person per day,supply of these foods per person,proxy,4
+tha,ax52.s3,exposed-none,1,0.09,32.39,g per person per day,supply of these foods per person,proxy,4
+tha,ax52.s4,exposed-dedicated,1,0.37,0.051,g per person per day,supply of these foods per person,proxy,4
+tha,ax52.s5,exposed-none,2,0.4,0.749,g per person per day,supply of these foods per person,proxy,4
+tha,ax53.s0,exposed-none,2,0.54,1.36,g per person per day,supply of these foods per person,proxy,4
+tha,ax53.s1,unknown-named,,,,,,,
+tha,ax53.s2,unknown-none,,,,,,,
+tha,ax53.s3,unknown-named,,,,,,,
+tha,ax53.s4,unknown-none,,,,,,,
+tha,ax54.s0,unknown-none,,,,,,,
+tha,ax54.s1,unknown-none,,,,,,,
+tha,ax54.s2,unknown-none,,,,,,,
+tha,ax54.s3,unknown-none,,,,,,,
+tha,ax54.s4,unknown-none,,,,,,,
+tha,ax55.s0,exposed-none,1,0.36,0.065,g per person per day,supply of these foods per person,proxy,4
+tha,ax55.s1,exposed-none,2,0.5,0.16,g per person per day,supply of these foods per person,proxy,4
+tha,ax55.s2,unknown-none,,,,,,proxy,
+tha,ax55.s3,unknown-none,,,,,,,
+tha,ax55.s4,unknown-none,,,,,,,
+tha,ax56.s0,exposed-none,3,0.98,15.08,g per person per day,supply of these foods per person,proxy,4
+tha,ax56.s1,exposed-none,2,0.62,0.212,g per person per day,supply of these foods per person,proxy,4
+tha,ax56.s2,unknown-none,,0.95,3.87,g per person per day,supply of these foods per person,proxy,4
+tha,ax56.s3,exposed-none,2,0.5,0.16,g per person per day,supply of these foods per person,proxy,4
+tha,ax56.s4,unknown-named,,,,,,,
+tha,ax57.s0,exposed-none,1,0.26,0.226,g per person per day,supply of these foods per person,proxy,4
+tha,ax57.s1,exposed-none,2,0.64,7.56,g per person per day,supply of these foods per person,proxy,4
+tha,ax57.s2,exposed-none,2,0.57,0.819,g per person per day,supply of these foods per person,proxy,4
+tha,ax57.s3,unknown-named,,,,,,,
+tha,ax58.s0,exposed-none,1,0.07,31.29,g per person per day,supply of these foods per person,proxy,4
+tha,ax58.s1,exposed-source,3,0.89,316,g per person per day,supply of these foods per person,proxy,4
+tha,ax58.s2,exposed-none,1,0.32,1.84,g per person per day,supply of these foods per person,proxy,4
+tha,ax58.s3,unknown-named,,,,,,,
+tha,ax58.s4,exposed-none,1,0.22,0.307,g per person per day,supply of these foods per person,proxy,4
+tha,ax59.s0,exposed-none,3,0.81,3.54,g per person per day,supply of these foods per person,proxy,4
+tha,ax59.s1,unknown-none,,,,,,,
+tha,ax59.s2,exposed-none,1,0.26,0.107,g per person per day,supply of these foods per person,proxy,4
+tha,ax59.s3,unknown-none,3,0.81,3.54,g per person per day,supply of these foods per person,proxy,4
+tha,ax59.s4,unknown-none,,,,,,,
+tha,ax59.s5,unknown-none,,,,,,,
+tha,ax60.s0,exposed-source,1,0.18,29.36,g per person per day,supply of these foods per person,proxy,4
+tha,ax60.s1,exposed-none,1,0.35,0.714,g per person per day,supply of these foods per person,proxy,4
+tha,ax60.s2,exposed-dedicated,2,0.64,0.96,g per person per day,supply of these foods per person,proxy,4
+tha,ax60.s3,unknown-none,,,,,,,
+tha,ax60.s4,unknown-none,,,,,,,
+tha,ax61.s0,exposed-none,1,0.2,0.156,g per person per day,supply of these foods per person,proxy,4
+tha,ax61.s1,unknown-none,,,,,,proxy,
+tha,ax61.s2,unknown-named,,,,,,,
+tha,ax61.s3,exposed-none,2,0.49,76.08,g per person per day,supply of these foods per person,proxy,4
+tha,ax61.s4,unknown-named,,,,,,,
+tha,ax61.s5,exposed-none,2,0.74,0.791,g per person per day,supply of these foods per person,proxy,4
+tha,ax61.s6,unknown-none,,0.35,0.114,g per person per day,supply of these foods per person,proxy,4
+tha,ax61.s7,unknown-named,,,,,,,
+tha,ax61.s8,unknown-named,,,,,,,
+tha,ax62.s0,low-named,0,0.09,3.2,g per person per day,supply of these foods per person,proxy,4
+tha,ax62.s1,exposed-dedicated,1,0.29,53.23,g per person per day,supply of these foods per person,proxy,4
+tha,ax62.s2,exposed-dedicated,2,0.43,5.68,g per person per day,supply of these foods per person,proxy,4
+tha,ax62.s3,unknown-none,,,,,,,
+tha,ax62.s4,unknown-named,,,,,,,
+tha,ax62.s5,unknown-named,,,,,,,
+tha,ax63.s0,unknown-named,,,,,,,
+tha,ax63.s1,exposed-source,2,0.46,0.199,g per person per day,supply of these foods per person,proxy,4
+tha,ax63.s2,unknown-none,,,,,,,
+tha,ax63.s3,unknown-named,,,,,,,
+tha,ax63.s4,unknown-named,,,,,,,
+tha,ax64.s0,unknown-named,,,,,,,
+tha,ax64.s1,exposed-dedicated,2,0.64,77.77,g per person per day,supply of these foods per person,proxy,4
+tha,ax64.s2,exposed-none,2,0.54,5.5,g per person per day,supply of these foods per person,proxy,4
+tha,ax64.s3,unknown-none,,,,,,,
+tha,ax64.s4,unknown-none,,,,,,,
+por,ax00,exposed-dedicated,2,0.66,108,g per person per day,"Sugar and sweeteners, supply per person",proxy,7
+por,ax01,unknown-named,,0.76,11.42,g per person per day,"Lemons and limes, supply per person",proxy,7
+por,ax02,unknown-named,,,,,,,
+por,ax03,exposed-source,2,0.51,3541,mg sodium per day,"Sodium, intake per person",direct,7
+por,ax04,unknown-named,,,,,,,
+por,ax05,unknown-none,,,,,,,
+por,ax06,unknown-named,,,,,,,
+por,ax07,exposed-none,1,0.28,516,g per person per day,"Cereals and starchy roots, supply per person",proxy,7
+por,ax08,unknown-named,,,,,,,
+por,ax09,unknown-named,,,,,,,
+por,ax10,exposed-dedicated,1,0.15,0.0506,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,7
+por,ax11,unknown-named,,,,,,,
+por,ax12,unknown-named,,,,,,,
+por,ax13,unknown-named,,,,,,,
+por,ax14,unknown-named,,,,,,,
+por,ax15,unknown-named,,0.74,2.57,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,7
+por,ax16,unknown-named,,,,,,,
+por,ax17,unknown-named,,,,,,,
+por,ax18,unknown-named,,,,,,,
+por,ax19,unknown-named,,,,,,,
+por,ax20,unknown-named,,,,,,,
+por,ax21,unknown-named,,,,,,,
+por,ax22,unknown-named,,,,,,,
+por,ax23,unknown-named,,,,,,,
+por,ax24,unknown-named,,,,,,,
+por,ax25,unknown-named,,,,,,,
+por,ax26,unknown-named,,,,,,,
+por,ax27,unknown-named,,,,,,,
+por,ax28,unknown-named,,,,,,,
+por,ax29,unknown-named,,,,,,,
+por,ax30,unknown-named,,,,,,,
+por,ax31,unknown-named,,,,,,,
+por,ax32,unknown-named,,,,,,,
+por,ax33,unknown-named,,,,,,,
+por,ax34,unknown-named,,,,,,,
+por,ax35,unknown-named,,,,,,,
+por,ax36,unknown-named,,,,,,,
+por,ax37,unknown-named,,,,,,,
+por,ax38,unknown-named,,,,,,,
+por,ax39,unknown-named,,,,,,,
+por,ax40,unknown-named,,,,,,,
+por,ax41,unknown-named,,,,,,,
+por,ax42,unknown-named,,,,,,,
+por,ax43,unknown-named,,,,,,,
+por,ax44,unknown-named,,,,,,,
+por,ax45,unknown-named,,,,,,,
+por,ax46,unknown-named,,,,,,,
+por,ax47,unknown-named,,,,,,,
+por,ax48,unknown-named,,,,,,,
+por,ax49,unknown-named,,,,,,,
+por,ax50,unknown-named,,,,,,,
+por,ax51,unknown-named,,,,,,,
+por,ax52,unknown-named,,,,,,,
+por,ax53,unknown-named,,,,,,,
+por,ax54,unknown-named,,,,,,,
+por,ax55,unknown-named,,,,,,,
+por,ax56,unknown-named,,,,,,,
+por,ax57,unknown-named,,,,,,,
+por,ax58,unknown-named,,,,,,,
+por,ax59,unknown-named,,,,,,,
+por,ax60,unknown-named,,,,,,,
+por,ax61,unknown-named,,,,,,,
+por,ax62,unknown-named,,,,,,,
+por,ax63,unknown-named,,,,,,,
+por,ax64,unknown-named,,,,,,,
+por,ax00.s0,unknown-named,,,,,,,
+por,ax00.s1,unknown-named,,,,,,,
+por,ax00.s2,unknown-named,,,,,,,
+por,ax01.s0,unknown-named,,,,,,,
+por,ax01.s1,unknown-named,,,,,,,
+por,ax01.s2,unknown-named,,,,,,,
+por,ax01.s3,unknown-named,,,,,,,
+por,ax02.s0,unknown-named,,,,,,,
+por,ax02.s1,unknown-named,,,,,,,
+por,ax02.s2,unknown-named,,,,,,,
+por,ax03.s0,unknown-none,,,,,,,
+por,ax03.s1,unknown-named,,,,,,,
+por,ax03.s2,unknown-named,,,,,,,
+por,ax04.s0,unknown-none,,,,,,,
+por,ax04.s1,unknown-none,,,,,,,
+por,ax04.s2,unknown-none,,,,,,,
+por,ax05.s0,unknown-none,,,,,,,
+por,ax06.s0,unknown-named,,,,,,,
+por,ax07.s0,unknown-none,,,,,,,
+por,ax08.s0,unknown-none,,,,,,,
+por,ax09.s0,unknown-named,,,,,,,
+por,ax10.s0,unknown-named,,,,,,,
+por,ax10.s1,unknown-named,,,,,,,
+por,ax10.s2,unknown-named,,,,,,,
+por,ax11.s0,unknown-none,,,,,,,
+por,ax12.s0,unknown-named,,,,,,,
+por,ax12.s1,unknown-named,,,,,,,
+por,ax13.s0,unknown-none,,,,,,,
+por,ax14.s0,unknown-named,,,,,,,
+por,ax14.s1,unknown-named,,,,,,,
+por,ax15.s0,unknown-none,,,,,,,
+por,ax16.s0,unknown-named,,,,,,,
+por,ax16.s1,unknown-named,,,,,,,
+por,ax17.s0,unknown-named,,,,,,,
+por,ax17.s1,unknown-none,,,,,,,
+por,ax18.s0,unknown-named,,,,,,,
+por,ax18.s1,unknown-named,,,,,,,
+por,ax19.s0,unknown-named,,,,,,,
+por,ax19.s1,unknown-named,,,,,,,
+por,ax19.s2,unknown-named,,,,,,,
+por,ax19.s3,unknown-named,,,,,,,
+por,ax20.s0,unknown-named,,,,,,,
+por,ax20.s1,unknown-named,,,,,,,
+por,ax21.s0,unknown-named,,,,,,,
+por,ax22.s0,unknown-named,,,,,,,
+por,ax23.s0,unknown-named,,,,,,,
+por,ax24.s0,unknown-named,,,,,,,
+por,ax25.s0,unknown-none,,,,,,,
+por,ax26.s0,unknown-named,,,,,,,
+por,ax27.s0,unknown-named,,,,,,,
+por,ax28.s0,unknown-named,,,,,,,
+por,ax29.s0,unknown-named,,,,,,,
+por,ax30.s0,unknown-named,,,,,,,
+por,ax31.s0,unknown-named,,,,,,,
+por,ax32.s0,unknown-named,,,,,,,
+por,ax33.s0,unknown-named,,,,,,,
+por,ax34.s0,unknown-named,,,,,,,
+por,ax35.s0,unknown-named,,,,,,,
+por,ax36.s0,unknown-named,,,,,,,
+por,ax37.s0,unknown-named,,,,,,,
+por,ax38.s0,unknown-named,,,,,,,
+por,ax39.s0,unknown-named,,,,,,,
+por,ax40.s0,unknown-named,,,,,,,
+por,ax41.s0,unknown-named,,,,,,,
+por,ax42.s0,unknown-named,,,,,,,
+por,ax43.s0,unknown-none,,,,,,,
+por,ax44.s0,exposed-none,3,0.83,65.11,g per person per day,supply of these foods per person,proxy,7
+por,ax44.s1,exposed-none,3,0.78,11.1,g per person per day,supply of these foods per person,proxy,7
+por,ax44.s2,exposed-none,3,0.78,11.1,g per person per day,supply of these foods per person,proxy,7
+por,ax44.s3,exposed-none,2,0.41,0.7789,g per person per day,supply of these foods per person,proxy,7
+por,ax44.s4,unknown-none,,,,,,,
+por,ax45.s0,exposed-none,2,0.48,2.05,g per person per day,supply of these foods per person,proxy,7
+por,ax45.s1,low-none,0,0.77,0.013,g per person per day,supply of these foods per person,proxy,7
+por,ax45.s2,exposed-none,2,0.7,0.3263,g per person per day,supply of these foods per person,proxy,7
+por,ax45.s3,exposed-source,2,0.62,10.32,g per person per day,supply of these foods per person,proxy,7
+por,ax45.s4,unknown-named,,,,,,,
+por,ax46.s0,exposed-none,3,0.8,49.15,g per person per day,supply of these foods per person,proxy,7
+por,ax46.s1,exposed-none,3,0.9,25.35,g per person per day,supply of these foods per person,proxy,7
+por,ax46.s2,exposed-none,3,0.87,70.99,g per person per day,supply of these foods per person,proxy,7
+por,ax46.s3,exposed-none,2,0.74,28.6,g per person per day,supply of these foods per person,proxy,7
+por,ax46.s4,unknown-none,,,,,,,
+por,ax47.s0,exposed-none,2,0.55,7.44,g per person per day,supply of these foods per person,proxy,7
+por,ax47.s1,exposed-none,2,0.57,24.78,g per person per day,supply of these foods per person,proxy,7
+por,ax47.s2,unknown-named,,,,,,,
+por,ax48.s0,exposed-none,1,0.4,0.5893,g per person per day,supply of these foods per person,proxy,7
+por,ax48.s1,low-none,0,0.23,0.0369,g per person per day,supply of these foods per person,proxy,7
+por,ax48.s2,unknown-none,,,,,,,
+por,ax48.s3,unknown-named,,,,,,,
+por,ax49.s0,unknown-none,,,,,,,
+por,ax49.s1,unknown-none,,,,,,,
+por,ax49.s2,unknown-none,,,,,,,
+por,ax49.s3,unknown-none,,,,,,,
+por,ax49.s4,unknown-none,,,,,,,
+por,ax49.s5,unknown-named,,,,,,,
+por,ax49.s6,unknown-none,,,,,,,
+por,ax50.s0,unknown-named,,,,,,,
+por,ax50.s1,unknown-none,,,,,,,
+por,ax50.s2,exposed-source,1,0.24,0.5619,g per person per day,supply of these foods per person,proxy,7
+por,ax50.s3,unknown-none,,,,,,,
+por,ax50.s4,unknown-none,,,,,,,
+por,ax51.s0,unknown-none,,,,,,,
+por,ax51.s1,unknown-named,,,,,,,
+por,ax51.s2,unknown-none,,,,,,,
+por,ax51.s3,unknown-named,,,,,,proxy,
+por,ax51.s4,unknown-none,,,,,,,
+por,ax52.s0,exposed-source,2,0.47,28.73,g per person per day,supply of these foods per person,proxy,7
+por,ax52.s1,exposed-none,1,0.18,5.92,g per person per day,supply of these foods per person,proxy,7
+por,ax52.s2,exposed-none,1,0.36,4.36,g per person per day,supply of these foods per person,proxy,7
+por,ax52.s3,exposed-none,2,0.59,120,g per person per day,supply of these foods per person,proxy,7
+por,ax52.s4,exposed-none,2,0.42,0.2941,g per person per day,supply of these foods per person,proxy,7
+por,ax52.s5,exposed-none,2,0.6,2.83,g per person per day,supply of these foods per person,proxy,7
+por,ax53.s0,exposed-none,2,0.49,0.752,g per person per day,supply of these foods per person,proxy,7
+por,ax53.s1,unknown-named,,,,,,,
+por,ax53.s2,unknown-named,,,,,,,
+por,ax53.s3,unknown-named,,,,,,,
+por,ax53.s4,unknown-none,,,,,,,
+por,ax54.s0,unknown-named,,,,,,,
+por,ax54.s1,unknown-named,,,,,,,
+por,ax54.s2,unknown-named,,,,,,,
+por,ax54.s3,unknown-none,,,,,,,
+por,ax54.s4,unknown-named,,,,,,,
+por,ax55.s0,exposed-none,1,0.26,0.0439,g per person per day,supply of these foods per person,proxy,7
+por,ax55.s1,exposed-source,1,0.33,0.1117,g per person per day,supply of these foods per person,proxy,7
+por,ax55.s2,unknown-named,,,,,,proxy,
+por,ax55.s3,unknown-none,,,,,,,
+por,ax55.s4,unknown-none,,,,,,,
+por,ax56.s0,exposed-none,1,0.14,0.0333,g per person per day,supply of these foods per person,proxy,7
+por,ax56.s1,exposed-source,2,0.41,0.1524,g per person per day,supply of these foods per person,proxy,7
+por,ax56.s2,unknown-none,,0.2,0.0841,g per person per day,supply of these foods per person,proxy,7
+por,ax56.s3,exposed-none,1,0.33,0.1117,g per person per day,supply of these foods per person,proxy,7
+por,ax56.s4,unknown-named,,,,,,,
+por,ax57.s0,exposed-source,1,0.37,0.6051,g per person per day,supply of these foods per person,proxy,7
+por,ax57.s1,exposed-none,1,0.08,0.8959,g per person per day,supply of these foods per person,proxy,7
+por,ax57.s2,exposed-source,1,0.36,0.3919,g per person per day,supply of these foods per person,proxy,7
+por,ax57.s3,unknown-named,,,,,,,
+por,ax58.s0,exposed-none,2,0.4,116,g per person per day,supply of these foods per person,proxy,7
+por,ax58.s1,exposed-source,2,0.55,72.55,g per person per day,supply of these foods per person,proxy,7
+por,ax58.s2,exposed-dedicated,2,0.68,11.94,g per person per day,supply of these foods per person,proxy,7
+por,ax58.s3,unknown-none,,,,,,,
+por,ax58.s4,exposed-none,2,0.66,2.69,g per person per day,supply of these foods per person,proxy,7
+por,ax59.s0,exposed-source,2,0.53,0.6147,g per person per day,supply of these foods per person,proxy,7
+por,ax59.s1,unknown-none,,,,,,,
+por,ax59.s2,exposed-none,2,0.41,0.4606,g per person per day,supply of these foods per person,proxy,7
+por,ax59.s3,exposed-none,2,0.53,0.6147,g per person per day,supply of these foods per person,proxy,7
+por,ax59.s4,unknown-none,,,,,,,
+por,ax59.s5,unknown-none,,,,,,,
+por,ax60.s0,exposed-source,3,0.88,284,g per person per day,supply of these foods per person,proxy,7
+por,ax60.s1,exposed-none,2,0.5,5.5,g per person per day,supply of these foods per person,proxy,7
+por,ax60.s2,exposed-source,3,0.76,7.03,g per person per day,supply of these foods per person,proxy,7
+por,ax60.s3,unknown-none,,,,,,,
+por,ax60.s4,unknown-none,,,,,,,
+por,ax61.s0,exposed-dedicated,2,0.71,21.66,g per person per day,supply of these foods per person,proxy,7
+por,ax61.s1,unknown-none,,,,,,proxy,
+por,ax61.s2,unknown-named,,,,,,,
+por,ax61.s3,exposed-source,3,0.8,183,g per person per day,supply of these foods per person,proxy,7
+por,ax61.s4,unknown-named,,,,,,,
+por,ax61.s5,low-none,0,0.27,0.022,g per person per day,supply of these foods per person,proxy,7
+por,ax61.s6,unknown-none,,0.28,0.0374,g per person per day,supply of these foods per person,proxy,7
+por,ax61.s7,unknown-named,,,,,,,
+por,ax61.s8,unknown-named,,,,,,,
+por,ax62.s0,exposed-source,3,0.89,81.58,g per person per day,supply of these foods per person,proxy,7
+por,ax62.s1,exposed-dedicated,3,0.85,142,g per person per day,supply of these foods per person,proxy,7
+por,ax62.s2,exposed-none,2,0.73,10.34,g per person per day,supply of these foods per person,proxy,7
+por,ax62.s3,unknown-named,,,,,,,
+por,ax62.s4,unknown-named,,,,,,,
+por,ax62.s5,unknown-named,,,,,,,
+por,ax63.s0,unknown-named,,,,,,,
+por,ax63.s1,exposed-source,3,0.79,1.13,g per person per day,supply of these foods per person,proxy,7
+por,ax63.s2,unknown-none,,,,,,,
+por,ax63.s3,unknown-none,,,,,,,
+por,ax63.s4,unknown-none,,,,,,,
+por,ax64.s0,unknown-named,,,,,,,
+por,ax64.s1,exposed-dedicated,2,0.43,42.24,g per person per day,supply of these foods per person,proxy,7
+por,ax64.s2,exposed-none,2,0.46,2.66,g per person per day,supply of these foods per person,proxy,7
+por,ax64.s3,unknown-named,,,,,,,
+por,ax64.s4,unknown-named,,,,,,,
+rus,ax00,exposed-dedicated,3,0.89,171,g per person per day,"Sugar and sweeteners, supply per person",proxy,1
+rus,ax01,unknown-named,,0.52,4.92,g per person per day,"Lemons and limes, supply per person",proxy,1
+rus,ax02,unknown-named,,,,,,,
+rus,ax03,exposed-source,2,0.6,3801,mg sodium per day,"Sodium, intake per person",direct,1
+rus,ax04,unknown-named,,,,,,,
+rus,ax05,unknown-none,,,,,,,
+rus,ax06,unknown-named,,,,,,,
+rus,ax07,exposed-source,2,0.68,680,g per person per day,"Cereals and starchy roots, supply per person",proxy,1
+rus,ax08,unknown-named,,,,,,,
+rus,ax09,unknown-named,,,,,,,
+rus,ax10,exposed-dedicated,1,0.22,0.137,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,1
+rus,ax11,unknown-named,,,,,,,
+rus,ax12,unknown-none,,,,,,,
+rus,ax13,unknown-named,,,,,,,
+rus,ax14,unknown-named,,,,,,,
+rus,ax15,unknown-named,,0.87,3.42,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,1
+rus,ax16,unknown-named,,,,,,,
+rus,ax17,unknown-named,,,,,,,
+rus,ax18,unknown-named,,,,,,,
+rus,ax19,unknown-named,,,,,,,
+rus,ax20,unknown-named,,,,,,,
+rus,ax21,unknown-named,,,,,,,
+rus,ax22,unknown-named,,,,,,,
+rus,ax23,unknown-named,,,,,,,
+rus,ax24,unknown-named,,,,,,,
+rus,ax25,unknown-named,,,,,,,
+rus,ax26,unknown-named,,,,,,,
+rus,ax27,unknown-named,,,,,,,
+rus,ax28,unknown-named,,,,,,,
+rus,ax29,unknown-named,,,,,,,
+rus,ax30,unknown-named,,,,,,,
+rus,ax31,unknown-named,,,,,,,
+rus,ax32,unknown-named,,,,,,,
+rus,ax33,unknown-named,,,,,,,
+rus,ax34,unknown-named,,,,,,,
+rus,ax35,unknown-named,,,,,,,
+rus,ax36,unknown-named,,,,,,,
+rus,ax37,unknown-named,,,,,,,
+rus,ax38,unknown-named,,,,,,,
+rus,ax39,unknown-named,,,,,,,
+rus,ax40,unknown-none,,,,,,,
+rus,ax41,unknown-none,,,,,,,
+rus,ax42,unknown-named,,,,,,,
+rus,ax43,unknown-named,,,,,,,
+rus,ax44,unknown-named,,,,,,,
+rus,ax45,unknown-named,,,,,,,
+rus,ax46,unknown-named,,,,,,,
+rus,ax47,unknown-named,,,,,,,
+rus,ax48,unknown-named,,,,,,,
+rus,ax49,unknown-named,,,,,,,
+rus,ax50,unknown-named,,,,,,,
+rus,ax51,unknown-named,,,,,,,
+rus,ax52,unknown-named,,,,,,,
+rus,ax53,unknown-named,,,,,,,
+rus,ax54,unknown-named,,,,,,,
+rus,ax55,unknown-named,,,,,,,
+rus,ax56,unknown-named,,,,,,,
+rus,ax57,unknown-named,,,,,,,
+rus,ax58,unknown-named,,,,,,,
+rus,ax59,unknown-named,,,,,,,
+rus,ax60,unknown-named,,,,,,,
+rus,ax61,unknown-named,,,,,,,
+rus,ax62,unknown-named,,,,,,,
+rus,ax63,unknown-named,,,,,,,
+rus,ax64,unknown-named,,,,,,,
+rus,ax00.s0,unknown-named,,,,,,,
+rus,ax00.s1,unknown-named,,,,,,,
+rus,ax00.s2,unknown-named,,,,,,,
+rus,ax01.s0,unknown-none,,,,,,,
+rus,ax01.s1,unknown-named,,,,,,,
+rus,ax01.s2,unknown-named,,,,,,,
+rus,ax01.s3,unknown-named,,,,,,,
+rus,ax02.s0,unknown-named,,,,,,,
+rus,ax02.s1,unknown-named,,,,,,,
+rus,ax02.s2,unknown-named,,,,,,,
+rus,ax03.s0,unknown-none,,,,,,,
+rus,ax03.s1,unknown-named,,,,,,,
+rus,ax03.s2,unknown-named,,,,,,,
+rus,ax04.s0,unknown-none,,,,,,,
+rus,ax04.s1,unknown-named,,,,,,,
+rus,ax04.s2,unknown-none,,,,,,,
+rus,ax05.s0,unknown-none,,,,,,,
+rus,ax06.s0,unknown-named,,,,,,,
+rus,ax07.s0,unknown-none,,,,,,,
+rus,ax08.s0,unknown-named,,,,,,,
+rus,ax09.s0,unknown-named,,,,,,,
+rus,ax10.s0,unknown-named,,,,,,,
+rus,ax10.s1,unknown-named,,,,,,,
+rus,ax10.s2,unknown-named,,,,,,,
+rus,ax11.s0,unknown-named,,,,,,,
+rus,ax12.s0,unknown-none,,,,,,,
+rus,ax12.s1,unknown-named,,,,,,,
+rus,ax13.s0,unknown-none,,,,,,,
+rus,ax14.s0,unknown-named,,,,,,,
+rus,ax14.s1,unknown-named,,,,,,,
+rus,ax15.s0,unknown-named,,,,,,,
+rus,ax16.s0,unknown-named,,,,,,,
+rus,ax16.s1,unknown-named,,,,,,,
+rus,ax17.s0,unknown-named,,,,,,,
+rus,ax17.s1,unknown-named,,,,,,,
+rus,ax18.s0,unknown-named,,,,,,,
+rus,ax18.s1,unknown-named,,,,,,,
+rus,ax19.s0,unknown-named,,,,,,,
+rus,ax19.s1,unknown-named,,,,,,,
+rus,ax19.s2,unknown-named,,,,,,,
+rus,ax19.s3,unknown-named,,,,,,,
+rus,ax20.s0,unknown-named,,,,,,,
+rus,ax20.s1,unknown-named,,,,,,,
+rus,ax21.s0,unknown-named,,,,,,,
+rus,ax22.s0,unknown-named,,,,,,,
+rus,ax23.s0,unknown-named,,,,,,,
+rus,ax24.s0,unknown-none,,,,,,,
+rus,ax25.s0,unknown-none,,,,,,,
+rus,ax26.s0,unknown-named,,,,,,,
+rus,ax27.s0,unknown-named,,,,,,,
+rus,ax28.s0,unknown-named,,,,,,,
+rus,ax29.s0,unknown-named,,,,,,,
+rus,ax30.s0,unknown-named,,,,,,,
+rus,ax31.s0,unknown-named,,,,,,,
+rus,ax32.s0,unknown-named,,,,,,,
+rus,ax33.s0,unknown-named,,,,,,,
+rus,ax34.s0,unknown-named,,,,,,,
+rus,ax35.s0,unknown-named,,,,,,,
+rus,ax36.s0,unknown-named,,,,,,,
+rus,ax37.s0,unknown-named,,,,,,,
+rus,ax38.s0,unknown-named,,,,,,,
+rus,ax39.s0,unknown-named,,,,,,,
+rus,ax40.s0,unknown-none,,,,,,,
+rus,ax41.s0,unknown-none,,,,,,,
+rus,ax42.s0,unknown-named,,,,,,,
+rus,ax43.s0,unknown-named,,,,,,,
+rus,ax44.s0,exposed-source,2,0.46,24.46,g per person per day,supply of these foods per person,proxy,1
+rus,ax44.s1,exposed-source,2,0.45,4.19,g per person per day,supply of these foods per person,proxy,1
+rus,ax44.s2,exposed-none,2,0.45,4.19,g per person per day,supply of these foods per person,proxy,1
+rus,ax44.s3,exposed-none,2,0.62,2.12,g per person per day,supply of these foods per person,proxy,1
+rus,ax44.s4,unknown-none,,,,,,,
+rus,ax45.s0,exposed-source,3,0.8,7.89,g per person per day,supply of these foods per person,proxy,1
+rus,ax45.s1,exposed-source,3,0.99,7.54,g per person per day,supply of these foods per person,proxy,1
+rus,ax45.s2,exposed-source,3,0.91,1.3,g per person per day,supply of these foods per person,proxy,1
+rus,ax45.s3,exposed-dedicated,2,0.48,6.5,g per person per day,supply of these foods per person,proxy,1
+rus,ax45.s4,unknown-none,,,,,,,
+rus,ax46.s0,exposed-source,1,0.12,2.94,g per person per day,supply of these foods per person,proxy,1
+rus,ax46.s1,exposed-source,1,0.23,0.299,g per person per day,supply of these foods per person,proxy,1
+rus,ax46.s2,exposed-source,2,0.45,26.54,g per person per day,supply of these foods per person,proxy,1
+rus,ax46.s3,exposed-source,2,0.44,15.62,g per person per day,supply of these foods per person,proxy,1
+rus,ax46.s4,unknown-none,,,,,,,
+rus,ax47.s0,exposed-source,2,0.73,18.89,g per person per day,supply of these foods per person,proxy,1
+rus,ax47.s1,exposed-source,3,0.79,48.54,g per person per day,supply of these foods per person,proxy,1
+rus,ax47.s2,unknown-none,,,,,,,
+rus,ax48.s0,exposed-source,2,0.51,0.744,g per person per day,supply of these foods per person,proxy,1
+rus,ax48.s1,exposed-source,2,0.41,0.288,g per person per day,supply of these foods per person,proxy,1
+rus,ax48.s2,unknown-none,,,,,,,
+rus,ax48.s3,unknown-none,,,,,,,
+rus,ax49.s0,unknown-named,,,,,,,
+rus,ax49.s1,unknown-none,,,,,,,
+rus,ax49.s2,unknown-named,,,,,,,
+rus,ax49.s3,unknown-named,,,,,,,
+rus,ax49.s4,unknown-named,,,,,,,
+rus,ax49.s5,unknown-named,,,,,,,
+rus,ax49.s6,unknown-none,,,,,,,
+rus,ax50.s0,unknown-named,,,,,,,
+rus,ax50.s1,unknown-named,,,,,,,
+rus,ax50.s2,exposed-dedicated,3,0.86,31.47,g per person per day,supply of these foods per person,proxy,1
+rus,ax50.s3,unknown-none,,,,,,,
+rus,ax50.s4,unknown-none,,,,,,,
+rus,ax51.s0,unknown-named,,,,,,,
+rus,ax51.s1,unknown-named,,,,,,,
+rus,ax51.s2,unknown-none,,,,,,,
+rus,ax51.s3,unknown-named,,,,,,proxy,
+rus,ax51.s4,unknown-none,,,,,,,
+rus,ax52.s0,exposed-source,2,0.62,39.73,g per person per day,supply of these foods per person,proxy,1
+rus,ax52.s1,exposed-source,2,0.7,28.54,g per person per day,supply of these foods per person,proxy,1
+rus,ax52.s2,exposed-source,3,0.8,23.31,g per person per day,supply of these foods per person,proxy,1
+rus,ax52.s3,exposed-source,1,0.36,74.41,g per person per day,supply of these foods per person,proxy,1
+rus,ax52.s4,low-named,0,0.35,0.024,g per person per day,supply of these foods per person,proxy,1
+rus,ax52.s5,exposed-none,2,0.51,1.79,g per person per day,supply of these foods per person,proxy,1
+rus,ax53.s0,exposed-source,2,0.61,2.18,g per person per day,supply of these foods per person,proxy,1
+rus,ax53.s1,unknown-named,,,,,,,
+rus,ax53.s2,unknown-named,,,,,,,
+rus,ax53.s3,unknown-named,,,,,,,
+rus,ax53.s4,unknown-none,,,,,,,
+rus,ax54.s0,unknown-named,,,,,,,
+rus,ax54.s1,unknown-named,,,,,,,
+rus,ax54.s2,unknown-named,,,,,,,
+rus,ax54.s3,unknown-named,,,,,,,
+rus,ax54.s4,unknown-named,,,,,,,
+rus,ax55.s0,exposed-none,1,0.14,0.026,g per person per day,supply of these foods per person,proxy,1
+rus,ax55.s1,exposed-source,2,0.73,0.312,g per person per day,supply of these foods per person,proxy,1
+rus,ax55.s2,unknown-named,,,,,,proxy,
+rus,ax55.s3,unknown-named,,,,,,,
+rus,ax55.s4,unknown-named,,,,,,,
+rus,ax56.s0,exposed-none,1,0.25,0.133,g per person per day,supply of these foods per person,proxy,1
+rus,ax56.s1,exposed-source,1,0.36,0.133,g per person per day,supply of these foods per person,proxy,1
+rus,ax56.s2,unknown-named,,0.31,0.165,g per person per day,supply of these foods per person,proxy,1
+rus,ax56.s3,exposed-none,2,0.73,0.312,g per person per day,supply of these foods per person,proxy,1
+rus,ax56.s4,unknown-named,,,,,,,
+rus,ax57.s0,exposed-dedicated,1,0.36,0.475,g per person per day,supply of these foods per person,proxy,1
+rus,ax57.s1,exposed-source,1,0.31,2.25,g per person per day,supply of these foods per person,proxy,1
+rus,ax57.s2,exposed-source,1,0.22,0.179,g per person per day,supply of these foods per person,proxy,1
+rus,ax57.s3,unknown-named,,,,,,,
+rus,ax58.s0,exposed-source,3,0.92,294,g per person per day,supply of these foods per person,proxy,1
+rus,ax58.s1,exposed-source,1,0.12,13.99,g per person per day,supply of these foods per person,proxy,1
+rus,ax58.s2,exposed-source,2,0.46,4.58,g per person per day,supply of these foods per person,proxy,1
+rus,ax58.s3,unknown-named,,,,,,,
+rus,ax58.s4,exposed-source,2,0.54,1.34,g per person per day,supply of these foods per person,proxy,1
+rus,ax59.s0,exposed-source,1,0.13,0.121,g per person per day,supply of these foods per person,proxy,1
+rus,ax59.s1,unknown-none,,,,,,,
+rus,ax59.s2,exposed-source,2,0.69,1.16,g per person per day,supply of these foods per person,proxy,1
+rus,ax59.s3,exposed-source,1,0.13,0.121,g per person per day,supply of these foods per person,proxy,1
+rus,ax59.s4,unknown-none,,,,,,,
+rus,ax59.s5,unknown-none,,,,,,,
+rus,ax60.s0,exposed-dedicated,3,0.95,369,g per person per day,supply of these foods per person,proxy,1
+rus,ax60.s1,exposed-source,2,0.68,18.41,g per person per day,supply of these foods per person,proxy,1
+rus,ax60.s2,exposed-source,3,0.78,11.17,g per person per day,supply of these foods per person,proxy,1
+rus,ax60.s3,unknown-none,,,,,,,
+rus,ax60.s4,unknown-none,,,,,,,
+rus,ax61.s0,exposed-source,2,0.7,19.5,g per person per day,supply of these foods per person,proxy,1
+rus,ax61.s1,unknown-none,,,,,,proxy,
+rus,ax61.s2,unknown-named,,,,,,,
+rus,ax61.s3,exposed-source,2,0.7,148,g per person per day,supply of these foods per person,proxy,1
+rus,ax61.s4,unknown-named,,,,,,,
+rus,ax61.s5,exposed-none,2,0.62,0.35,g per person per day,supply of these foods per person,proxy,1
+rus,ax61.s6,unknown-named,,0.8,1.78,g per person per day,supply of these foods per person,proxy,1
+rus,ax61.s7,unknown-named,,,,,,,
+rus,ax61.s8,unknown-named,,,,,,,
+rus,ax62.s0,exposed-none,2,0.66,39.0,g per person per day,supply of these foods per person,proxy,1
+rus,ax62.s1,exposed-none,3,0.81,129,g per person per day,supply of these foods per person,proxy,1
+rus,ax62.s2,exposed-source,3,0.82,11.62,g per person per day,supply of these foods per person,proxy,1
+rus,ax62.s3,unknown-named,,,,,,,
+rus,ax62.s4,unknown-named,,,,,,,
+rus,ax62.s5,unknown-named,,,,,,,
+rus,ax63.s0,unknown-named,,,,,,,
+rus,ax63.s1,exposed-source,2,0.45,0.191,g per person per day,supply of these foods per person,proxy,1
+rus,ax63.s2,unknown-named,,,,,,,
+rus,ax63.s3,unknown-named,,,,,,,
+rus,ax63.s4,unknown-named,,,,,,,
+rus,ax64.s0,unknown-named,,,,,,,
+rus,ax64.s1,exposed-source,2,0.5,58.37,g per person per day,supply of these foods per person,proxy,1
+rus,ax64.s2,exposed-source,2,0.44,2.16,g per person per day,supply of these foods per person,proxy,1
+rus,ax64.s3,unknown-named,,,,,,,
+rus,ax64.s4,unknown-named,,,,,,,
+deu,ax00,exposed-dedicated,2,0.73,114,g per person per day,"Sugar and sweeteners, supply per person",proxy,2
+deu,ax01,unknown-named,,0.68,7.6,g per person per day,"Lemons and limes, supply per person",proxy,2
+deu,ax02,unknown-named,,,,,,,
+deu,ax03,exposed-dedicated,1,0.39,3398,mg sodium per day,"Sodium, intake per person",direct,2
+deu,ax04,low-named,0,0.09,0.001,g per day,"Stock cubes, intake per person",proxy,2
+deu,ax05,unknown-none,,,,,,,
+deu,ax06,unknown-named,,,,,,,
+deu,ax07,exposed-none,1,0.04,453,g per person per day,"Cereals and starchy roots, supply per person",proxy,2
+deu,ax08,unknown-named,,,,,,,
+deu,ax09,unknown-named,,,,,,,
+deu,ax10,exposed-dedicated,2,0.64,0.726,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,2
+deu,ax11,exposed-dedicated,2,0.56,0.238,g per day,"Mustard, mild, intake per person",proxy,2
+deu,ax12,unknown-named,,,,,,,
+deu,ax13,unknown-named,,,,,,,
+deu,ax14,exposed-dedicated,1,0.03,0.007,g per day,"Chewing gum with added sugar, intake per person",proxy,1
+deu,ax15,unknown-named,,0.56,2.05,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,2
+deu,ax16,exposed-dedicated,3,0.88,57.28,g per day,"Cola with caffeine, intake per person",proxy,1
+deu,ax17,exposed-dedicated,1,0.06,3.54,g per day,"Ice cream, milk-based, intake per person",proxy,2
+deu,ax18,unknown-named,,,,,,,
+deu,ax19,unknown-named,,,,,,,
+deu,ax20,unknown-named,,,,,,,
+deu,ax21,unknown-named,,,,,,,
+deu,ax22,unknown-named,,,,,,,
+deu,ax23,unknown-named,,,,,,,
+deu,ax24,unknown-named,,,,,,,
+deu,ax25,unknown-named,,,,,,,
+deu,ax26,unknown-named,,,,,,,
+deu,ax27,unknown-named,,,,,,,
+deu,ax28,unknown-named,,,,,,,
+deu,ax29,unknown-named,,,,,,,
+deu,ax30,unknown-named,,,,,,,
+deu,ax31,unknown-named,,,,,,,
+deu,ax32,unknown-named,,,,,,,
+deu,ax33,unknown-named,,,,,,,
+deu,ax34,unknown-named,,,,,,,
+deu,ax35,unknown-named,,,,,,,
+deu,ax36,unknown-named,,,,,,,
+deu,ax37,unknown-named,,,,,,,
+deu,ax38,unknown-named,,,,,,,
+deu,ax39,unknown-named,,,,,,,
+deu,ax40,unknown-named,,,,,,,
+deu,ax41,unknown-none,,,,,,,
+deu,ax42,unknown-named,,,,,,,
+deu,ax43,unknown-named,,,,,,,
+deu,ax44,unknown-named,,,,,,,
+deu,ax45,unknown-named,,,,,,,
+deu,ax46,unknown-named,,,,,,,
+deu,ax47,unknown-named,,,,,,,
+deu,ax48,unknown-named,,,,,,,
+deu,ax49,unknown-named,,,,,,,
+deu,ax50,unknown-named,,,,,,,
+deu,ax51,unknown-named,,,,,,,
+deu,ax52,unknown-named,,,,,,,
+deu,ax53,unknown-named,,,,,,,
+deu,ax54,unknown-named,,,,,,,
+deu,ax55,unknown-named,,,,,,,
+deu,ax56,unknown-named,,,,,,,
+deu,ax57,unknown-named,,,,,,,
+deu,ax58,unknown-named,,,,,,,
+deu,ax59,unknown-named,,,,,,,
+deu,ax60,unknown-named,,,,,,,
+deu,ax61,unknown-named,,,,,,,
+deu,ax62,unknown-named,,,,,,,
+deu,ax63,unknown-named,,,,,,,
+deu,ax64,unknown-named,,,,,,,
+deu,ax00.s0,unknown-named,,,,,,,
+deu,ax00.s1,unknown-none,,,,,,,
+deu,ax00.s2,unknown-named,,,,,,,
+deu,ax01.s0,unknown-none,,,,,,,
+deu,ax01.s1,unknown-named,,,,,,,
+deu,ax01.s2,unknown-named,,,,,,,
+deu,ax01.s3,unknown-named,,,,,,,
+deu,ax02.s0,unknown-named,,,,,,,
+deu,ax02.s1,unknown-named,,,,,,,
+deu,ax02.s2,unknown-named,,,,,,,
+deu,ax03.s0,unknown-none,,,,,,,
+deu,ax03.s1,unknown-named,,,,,,,
+deu,ax03.s2,unknown-named,,,,,,,
+deu,ax04.s0,unknown-named,,,,,,,
+deu,ax04.s1,unknown-none,,,,,,,
+deu,ax04.s2,unknown-none,,,,,,,
+deu,ax05.s0,unknown-none,,,,,,,
+deu,ax06.s0,unknown-none,,,,,,,
+deu,ax07.s0,unknown-none,,,,,,,
+deu,ax08.s0,unknown-named,,,,,,,
+deu,ax09.s0,unknown-named,,,,,,,
+deu,ax10.s0,unknown-named,,,,,,,
+deu,ax10.s1,unknown-named,,,,,,,
+deu,ax10.s2,unknown-named,,,,,,,
+deu,ax11.s0,unknown-named,,,,,,,
+deu,ax12.s0,unknown-none,,,,,,,
+deu,ax12.s1,unknown-named,,,,,,,
+deu,ax13.s0,unknown-none,,,,,,,
+deu,ax14.s0,unknown-none,,,,,,,
+deu,ax14.s1,unknown-none,,,,,,,
+deu,ax15.s0,unknown-named,,,,,,,
+deu,ax16.s0,unknown-named,,,,,,,
+deu,ax16.s1,unknown-named,,,,,,,
+deu,ax17.s0,unknown-named,,,,,,,
+deu,ax17.s1,unknown-none,,,,,,,
+deu,ax18.s0,unknown-named,,,,,,,
+deu,ax18.s1,unknown-named,,,,,,,
+deu,ax19.s0,unknown-none,,,,,,,
+deu,ax19.s1,unknown-named,,,,,,,
+deu,ax19.s2,unknown-named,,,,,,,
+deu,ax19.s3,unknown-named,,,,,,,
+deu,ax20.s0,unknown-named,,,,,,,
+deu,ax20.s1,unknown-named,,,,,,,
+deu,ax21.s0,unknown-named,,,,,,,
+deu,ax22.s0,unknown-named,,,,,,,
+deu,ax23.s0,unknown-named,,,,,,,
+deu,ax24.s0,unknown-named,,,,,,,
+deu,ax25.s0,unknown-named,,,,,,,
+deu,ax26.s0,unknown-named,,,,,,,
+deu,ax27.s0,unknown-named,,,,,,,
+deu,ax28.s0,unknown-named,,,,,,,
+deu,ax29.s0,unknown-named,,,,,,,
+deu,ax30.s0,unknown-named,,,,,,,
+deu,ax31.s0,unknown-named,,,,,,,
+deu,ax32.s0,unknown-named,,,,,,,
+deu,ax33.s0,unknown-named,,,,,,,
+deu,ax34.s0,unknown-named,,,,,,,
+deu,ax35.s0,unknown-named,,,,,,,
+deu,ax36.s0,unknown-named,,,,,,,
+deu,ax37.s0,unknown-named,,,,,,,
+deu,ax38.s0,unknown-named,,,,,,,
+deu,ax39.s0,unknown-named,,,,,,,
+deu,ax40.s0,unknown-named,,,,,,,
+deu,ax41.s0,unknown-none,,,,,,,
+deu,ax42.s0,unknown-named,,,,,,,
+deu,ax43.s0,unknown-named,,,,,,,
+deu,ax44.s0,exposed-none,2,0.48,25.22,g per person per day,supply of these foods per person,proxy,2
+deu,ax44.s1,exposed-source,2,0.69,7.7,g per person per day,supply of these foods per person,proxy,2
+deu,ax44.s2,exposed-none,2,0.69,7.7,g per person per day,supply of these foods per person,proxy,2
+deu,ax44.s3,exposed-none,2,0.47,1.14,g per person per day,supply of these foods per person,proxy,2
+deu,ax44.s4,unknown-none,,,,,,,
+deu,ax45.s0,exposed-none,3,0.83,9.57,g per person per day,supply of these foods per person,proxy,2
+deu,ax45.s1,exposed-none,3,0.96,0.716,g per person per day,supply of these foods per person,proxy,2
+deu,ax45.s2,exposed-none,3,0.93,2.79,g per person per day,supply of these foods per person,proxy,2
+deu,ax45.s3,exposed-dedicated,3,0.75,13.68,g per person per day,supply of these foods per person,proxy,2
+deu,ax45.s4,unknown-named,,,,,,,
+deu,ax46.s0,exposed-none,1,0.37,10.52,g per person per day,supply of these foods per person,proxy,2
+deu,ax46.s1,exposed-none,1,0.38,0.5115,g per person per day,supply of these foods per person,proxy,2
+deu,ax46.s2,exposed-none,2,0.62,34.38,g per person per day,supply of these foods per person,proxy,2
+deu,ax46.s3,exposed-none,2,0.44,15.07,g per person per day,supply of these foods per person,proxy,2
+deu,ax46.s4,unknown-none,,,,,,,
+deu,ax47.s0,exposed-none,2,0.68,17.01,g per person per day,supply of these foods per person,proxy,2
+deu,ax47.s1,exposed-source,3,0.83,57.89,g per person per day,supply of these foods per person,proxy,2
+deu,ax47.s2,unknown-none,,,,,,,
+deu,ax48.s0,exposed-none,3,0.9,2.73,g per person per day,supply of these foods per person,proxy,2
+deu,ax48.s1,exposed-none,2,0.66,0.5815,g per person per day,supply of these foods per person,proxy,2
+deu,ax48.s2,unknown-none,,,,,,,
+deu,ax48.s3,unknown-named,,,,,,,
+deu,ax49.s0,unknown-none,,,,,,,
+deu,ax49.s1,unknown-named,,,,,,,
+deu,ax49.s2,unknown-named,,,,,,,
+deu,ax49.s3,unknown-none,,,,,,,
+deu,ax49.s4,unknown-named,,,,,,,
+deu,ax49.s5,unknown-named,,,,,,,
+deu,ax49.s6,unknown-none,,,,,,,
+deu,ax50.s0,unknown-named,,,,,,,
+deu,ax50.s1,unknown-named,,,,,,,
+deu,ax50.s2,exposed-dedicated,3,0.81,19.44,g per person per day,supply of these foods per person,proxy,2
+deu,ax50.s3,unknown-none,,,,,,,
+deu,ax50.s4,unknown-none,,,,,,,
+deu,ax51.s0,unknown-named,,,,,,,
+deu,ax51.s1,unknown-named,,,,,,,
+deu,ax51.s2,unknown-none,,,,,,,
+deu,ax51.s3,unknown-named,,,,,,proxy,
+deu,ax51.s4,unknown-none,,,,,,,
+deu,ax52.s0,exposed-source,2,0.54,30.66,g per person per day,supply of these foods per person,proxy,2
+deu,ax52.s1,exposed-source,2,0.69,26.51,g per person per day,supply of these foods per person,proxy,2
+deu,ax52.s2,exposed-none,3,0.82,24.32,g per person per day,supply of these foods per person,proxy,2
+deu,ax52.s3,exposed-source,1,0.38,77.62,g per person per day,supply of these foods per person,proxy,2
+deu,ax52.s4,exposed-none,3,0.78,3.06,g per person per day,supply of these foods per person,proxy,2
+deu,ax52.s5,exposed-none,2,0.72,4.84,g per person per day,supply of these foods per person,proxy,2
+deu,ax53.s0,exposed-source,3,0.87,5.97,g per person per day,supply of these foods per person,proxy,2
+deu,ax53.s1,unknown-named,,,,,,,
+deu,ax53.s2,unknown-named,,,,,,,
+deu,ax53.s3,unknown-named,,,,,,,
+deu,ax53.s4,unknown-none,,,,,,,
+deu,ax54.s0,unknown-named,,,,,,,
+deu,ax54.s1,unknown-named,,,,,,,
+deu,ax54.s2,unknown-named,,,,,,,
+deu,ax54.s3,unknown-named,,,,,,,
+deu,ax54.s4,unknown-none,,,,,,,
+deu,ax55.s0,exposed-none,3,0.76,0.175,g per person per day,supply of these foods per person,proxy,2
+deu,ax55.s1,exposed-none,3,0.76,0.3715,g per person per day,supply of these foods per person,proxy,2
+deu,ax55.s2,unknown-named,,,,,,proxy,
+deu,ax55.s3,unknown-named,,,,,,,
+deu,ax55.s4,unknown-none,,,,,,,
+deu,ax56.s0,exposed-none,2,0.62,0.6475,g per person per day,supply of these foods per person,proxy,2
+deu,ax56.s1,exposed-source,3,0.88,0.508,g per person per day,supply of these foods per person,proxy,2
+deu,ax56.s2,unknown-none,,0.57,0.723,g per person per day,supply of these foods per person,proxy,2
+deu,ax56.s3,exposed-none,3,0.76,0.3715,g per person per day,supply of these foods per person,proxy,2
+deu,ax56.s4,unknown-named,,,,,,,
+deu,ax57.s0,exposed-source,3,0.8,4.92,g per person per day,supply of these foods per person,proxy,2
+deu,ax57.s1,exposed-source,2,0.67,7.7,g per person per day,supply of these foods per person,proxy,2
+deu,ax57.s2,exposed-source,2,0.69,1.53,g per person per day,supply of these foods per person,proxy,2
+deu,ax57.s3,unknown-named,,,,,,,
+deu,ax58.s0,exposed-source,2,0.68,169,g per person per day,supply of these foods per person,proxy,2
+deu,ax58.s1,exposed-source,1,0.06,10.67,g per person per day,supply of these foods per person,proxy,2
+deu,ax58.s2,exposed-dedicated,3,0.9,18.78,g per person per day,supply of these foods per person,proxy,2
+deu,ax58.s3,unknown-named,,,,,,,
+deu,ax58.s4,exposed-none,1,0.4,0.6035,g per person per day,supply of these foods per person,proxy,2
+deu,ax59.s0,exposed-source,2,0.45,0.47,g per person per day,supply of these foods per person,proxy,2
+deu,ax59.s1,unknown-none,,,,,,,
+deu,ax59.s2,exposed-none,3,0.95,2.84,g per person per day,supply of these foods per person,proxy,2
+deu,ax59.s3,exposed-none,2,0.45,0.47,g per person per day,supply of these foods per person,proxy,2
+deu,ax59.s4,unknown-named,,,,,,,
+deu,ax59.s5,unknown-none,,,,,,,
+deu,ax60.s0,exposed-dedicated,2,0.5,113,g per person per day,supply of these foods per person,proxy,2
+deu,ax60.s1,exposed-source,3,0.94,74.14,g per person per day,supply of these foods per person,proxy,2
+deu,ax60.s2,exposed-source,3,0.97,48.8,g per person per day,supply of these foods per person,proxy,2
+deu,ax60.s3,unknown-none,,,,,,,
+deu,ax60.s4,unknown-none,,,,,,,
+deu,ax61.s0,exposed-dedicated,3,0.9,65.16,g per person per day,supply of these foods per person,proxy,2
+deu,ax61.s1,unknown-none,,,,,,proxy,
+deu,ax61.s2,unknown-named,,,,,,,
+deu,ax61.s3,exposed-dedicated,3,0.99,273,g per person per day,supply of these foods per person,proxy,2
+deu,ax61.s4,unknown-named,,,,,,,
+deu,ax61.s5,exposed-none,2,0.64,0.361,g per person per day,supply of these foods per person,proxy,2
+deu,ax61.s6,unknown-none,,0.54,0.4975,g per person per day,supply of these foods per person,proxy,2
+deu,ax61.s7,unknown-named,,,,,,,
+deu,ax61.s8,unknown-named,,,,,,,
+deu,ax62.s0,exposed-source,2,0.59,32.3,g per person per day,supply of these foods per person,proxy,2
+deu,ax62.s1,exposed-source,2,0.41,70.46,g per person per day,supply of these foods per person,proxy,2
+deu,ax62.s2,exposed-none,2,0.46,6.28,g per person per day,supply of these foods per person,proxy,2
+deu,ax62.s3,unknown-named,,,,,,,
+deu,ax62.s4,unknown-named,,,,,,,
+deu,ax62.s5,unknown-named,,,,,,,
+deu,ax63.s0,unknown-named,,,,,,,
+deu,ax63.s1,exposed-source,3,0.81,1.54,g per person per day,supply of these foods per person,proxy,2
+deu,ax63.s2,unknown-named,,,,,,,
+deu,ax63.s3,unknown-named,,,,,,,
+deu,ax63.s4,unknown-named,,,,,,,
+deu,ax64.s0,unknown-named,,,,,,,
+deu,ax64.s1,exposed-source,1,0.38,37.35,g per person per day,supply of these foods per person,proxy,2
+deu,ax64.s2,exposed-none,2,0.49,3.91,g per person per day,supply of these foods per person,proxy,2
+deu,ax64.s3,unknown-named,,,,,,,
+deu,ax64.s4,unknown-named,,,,,,,
+tur,ax00,exposed-dedicated,1,0.4,78.38,g per person per day,"Sugar and sweeteners, supply per person",proxy,5
+tur,ax01,unknown-named,,0.89,20.0,g per person per day,"Lemons and limes, supply per person",proxy,5
+tur,ax02,unknown-named,,,,,,,
+tur,ax03,exposed-dedicated,1,0.0,2071,mg sodium per day,"Sodium, intake per person",direct,5
+tur,ax04,unknown-named,,,,,,,
+tur,ax05,unknown-none,,,,,,,
+tur,ax06,unknown-named,,,,,,,
+tur,ax07,exposed-none,2,0.65,675,g per person per day,"Cereals and starchy roots, supply per person",proxy,5
+tur,ax08,unknown-named,,,,,,,
+tur,ax09,unknown-named,,,,,,,
+tur,ax10,exposed-dedicated,2,0.5,0.438,g per person per day,"Dried chillies (FAO item “Pimento”), supply per person",proxy,5
+tur,ax11,unknown-named,,,,,,,
+tur,ax12,unknown-named,,,,,,,
+tur,ax13,unknown-named,,,,,,,
+tur,ax14,unknown-named,,,,,,,
+tur,ax15,unknown-named,,0.29,0.55,litres of pure alcohol per person (15+) per year,"Spirits, supply per person",proxy,5
+tur,ax16,unknown-named,,,,,,,
+tur,ax17,unknown-named,,,,,,,
+tur,ax18,unknown-named,,,,,,,
+tur,ax19,unknown-named,,,,,,,
+tur,ax20,unknown-named,,,,,,,
+tur,ax21,unknown-named,,,,,,,
+tur,ax22,unknown-named,,,,,,,
+tur,ax23,unknown-named,,,,,,,
+tur,ax24,unknown-none,,,,,,,
+tur,ax25,unknown-named,,,,,,,
+tur,ax26,unknown-named,,,,,,,
+tur,ax27,unknown-named,,,,,,,
+tur,ax28,unknown-named,,,,,,,
+tur,ax29,unknown-named,,,,,,,
+tur,ax30,unknown-named,,,,,,,
+tur,ax31,unknown-named,,,,,,,
+tur,ax32,unknown-named,,,,,,,
+tur,ax33,unknown-named,,,,,,,
+tur,ax34,unknown-named,,,,,,,
+tur,ax35,unknown-named,,,,,,,
+tur,ax36,unknown-named,,,,,,,
+tur,ax37,unknown-named,,,,,,,
+tur,ax38,unknown-named,,,,,,,
+tur,ax39,unknown-named,,,,,,,
+tur,ax40,unknown-named,,,,,,,
+tur,ax41,unknown-none,,,,,,,
+tur,ax42,unknown-named,,,,,,,
+tur,ax43,unknown-named,,,,,,,
+tur,ax44,unknown-named,,,,,,,
+tur,ax45,unknown-named,,,,,,,
+tur,ax46,unknown-named,,,,,,,
+tur,ax47,unknown-named,,,,,,,
+tur,ax48,unknown-named,,,,,,,
+tur,ax49,unknown-named,,,,,,,
+tur,ax50,unknown-named,,,,,,,
+tur,ax51,unknown-named,,,,,,,
+tur,ax52,unknown-named,,,,,,,
+tur,ax53,unknown-named,,,,,,,
+tur,ax54,unknown-named,,,,,,,
+tur,ax55,unknown-named,,,,,,,
+tur,ax56,unknown-named,,,,,,,
+tur,ax57,unknown-named,,,,,,,
+tur,ax58,unknown-named,,,,,,,
+tur,ax59,unknown-named,,,,,,,
+tur,ax60,unknown-named,,,,,,,
+tur,ax61,unknown-named,,,,,,,
+tur,ax62,unknown-named,,,,,,,
+tur,ax63,unknown-named,,,,,,,
+tur,ax64,unknown-named,,,,,,,
+tur,ax00.s0,unknown-named,,,,,,,
+tur,ax00.s1,unknown-none,,,,,,,
+tur,ax00.s2,unknown-named,,,,,,,
+tur,ax01.s0,unknown-none,,,,,,,
+tur,ax01.s1,unknown-named,,,,,,,
+tur,ax01.s2,unknown-named,,,,,,,
+tur,ax01.s3,unknown-named,,,,,,,
+tur,ax02.s0,unknown-none,,,,,,,
+tur,ax02.s1,unknown-named,,,,,,,
+tur,ax02.s2,unknown-named,,,,,,,
+tur,ax03.s0,unknown-none,,,,,,,
+tur,ax03.s1,unknown-named,,,,,,,
+tur,ax03.s2,unknown-named,,,,,,,
+tur,ax04.s0,unknown-none,,,,,,,
+tur,ax04.s1,unknown-none,,,,,,,
+tur,ax04.s2,unknown-none,,,,,,,
+tur,ax05.s0,unknown-none,,,,,,,
+tur,ax06.s0,unknown-none,,,,,,,
+tur,ax07.s0,unknown-none,,,,,,,
+tur,ax08.s0,unknown-named,,,,,,,
+tur,ax09.s0,unknown-named,,,,,,,
+tur,ax10.s0,unknown-named,,,,,,,
+tur,ax10.s1,unknown-named,,,,,,,
+tur,ax10.s2,unknown-named,,,,,,,
+tur,ax11.s0,unknown-named,,,,,,,
+tur,ax12.s0,unknown-none,,,,,,,
+tur,ax12.s1,unknown-named,,,,,,,
+tur,ax13.s0,unknown-none,,,,,,,
+tur,ax14.s0,unknown-named,,,,,,,
+tur,ax14.s1,unknown-named,,,,,,,
+tur,ax15.s0,unknown-named,,,,,,,
+tur,ax16.s0,unknown-named,,,,,,,
+tur,ax16.s1,unknown-named,,,,,,,
+tur,ax17.s0,unknown-named,,,,,,,
+tur,ax17.s1,unknown-named,,,,,,,
+tur,ax18.s0,unknown-named,,,,,,,
+tur,ax18.s1,unknown-named,,,,,,,
+tur,ax19.s0,unknown-none,,,,,,,
+tur,ax19.s1,unknown-named,,,,,,,
+tur,ax19.s2,unknown-named,,,,,,,
+tur,ax19.s3,unknown-named,,,,,,,
+tur,ax20.s0,unknown-none,,,,,,,
+tur,ax20.s1,unknown-named,,,,,,,
+tur,ax21.s0,unknown-named,,,,,,,
+tur,ax22.s0,unknown-named,,,,,,,
+tur,ax23.s0,unknown-named,,,,,,,
+tur,ax24.s0,unknown-none,,,,,,,
+tur,ax25.s0,unknown-named,,,,,,,
+tur,ax26.s0,unknown-named,,,,,,,
+tur,ax27.s0,unknown-named,,,,,,,
+tur,ax28.s0,unknown-named,,,,,,,
+tur,ax29.s0,unknown-none,,,,,,,
+tur,ax30.s0,unknown-named,,,,,,,
+tur,ax31.s0,unknown-named,,,,,,,
+tur,ax32.s0,unknown-named,,,,,,,
+tur,ax33.s0,unknown-named,,,,,,,
+tur,ax34.s0,unknown-named,,,,,,,
+tur,ax35.s0,unknown-named,,,,,,,
+tur,ax36.s0,unknown-named,,,,,,,
+tur,ax37.s0,unknown-named,,,,,,,
+tur,ax38.s0,unknown-named,,,,,,,
+tur,ax39.s0,unknown-named,,,,,,,
+tur,ax40.s0,unknown-named,,,,,,,
+tur,ax41.s0,unknown-none,,,,,,,
+tur,ax42.s0,unknown-named,,,,,,,
+tur,ax43.s0,unknown-named,,,,,,,
+tur,ax44.s0,exposed-none,3,0.83,65.3,g per person per day,supply of these foods per person,proxy,5
+tur,ax44.s1,exposed-none,3,0.89,15.91,g per person per day,supply of these foods per person,proxy,5
+tur,ax44.s2,exposed-none,3,0.89,15.91,g per person per day,supply of these foods per person,proxy,5
+tur,ax44.s3,exposed-none,2,0.71,2.6,g per person per day,supply of these foods per person,proxy,5
+tur,ax44.s4,unknown-named,,,,,,,
+tur,ax45.s0,exposed-source,3,0.84,9.64,g per person per day,supply of these foods per person,proxy,5
+tur,ax45.s1,unknown-named,,,,,,proxy,
+tur,ax45.s2,unknown-none,,,,,,proxy,
+tur,ax45.s3,exposed-dedicated,3,0.97,60.1,g per person per day,supply of these foods per person,proxy,5
+tur,ax45.s4,unknown-none,,,,,,,
+tur,ax46.s0,low-named,0,0.04,0.746,g per person per day,supply of these foods per person,proxy,5
+tur,ax46.s1,exposed-none,2,0.41,0.521,g per person per day,supply of these foods per person,proxy,5
+tur,ax46.s2,exposed-none,1,0.33,20.14,g per person per day,supply of these foods per person,proxy,5
+tur,ax46.s3,exposed-none,3,0.87,79.56,g per person per day,supply of these foods per person,proxy,5
+tur,ax46.s4,unknown-none,,,,,,,
+tur,ax47.s0,exposed-none,3,0.96,51.09,g per person per day,supply of these foods per person,proxy,5
+tur,ax47.s1,exposed-none,3,0.97,88.14,g per person per day,supply of these foods per person,proxy,5
+tur,ax47.s2,unknown-named,,,,,,,
+tur,ax48.s0,exposed-source,2,0.69,1.58,g per person per day,supply of these foods per person,proxy,5
+tur,ax48.s1,exposed-none,3,0.9,2.6,g per person per day,supply of these foods per person,proxy,5
+tur,ax48.s2,unknown-none,,,,,,,
+tur,ax48.s3,unknown-none,,,,,,,
+tur,ax49.s0,unknown-none,,,,,,,
+tur,ax49.s1,unknown-named,,,,,,,
+tur,ax49.s2,unknown-none,,,,,,,
+tur,ax49.s3,unknown-none,,,,,,,
+tur,ax49.s4,unknown-named,,,,,,,
+tur,ax49.s5,unknown-named,,,,,,,
+tur,ax49.s6,unknown-none,,,,,,,
+tur,ax50.s0,unknown-named,,,,,,,
+tur,ax50.s1,unknown-none,,,,,,,
+tur,ax50.s2,exposed-dedicated,3,0.88,48.34,g per person per day,supply of these foods per person,proxy,5
+tur,ax50.s3,unknown-none,,,,,,,
+tur,ax50.s4,unknown-none,,,,,,,
+tur,ax51.s0,unknown-none,,,,,,,
+tur,ax51.s1,unknown-named,,,,,,,
+tur,ax51.s2,unknown-none,,,,,,,
+tur,ax51.s3,unknown-none,,,,,,proxy,
+tur,ax51.s4,unknown-none,,,,,,,
+tur,ax52.s0,exposed-none,3,0.86,60.23,g per person per day,supply of these foods per person,proxy,5
+tur,ax52.s1,exposed-none,2,0.62,21.34,g per person per day,supply of these foods per person,proxy,5
+tur,ax52.s2,exposed-none,2,0.69,14.4,g per person per day,supply of these foods per person,proxy,5
+tur,ax52.s3,exposed-dedicated,3,0.98,384,g per person per day,supply of these foods per person,proxy,5
+tur,ax52.s4,exposed-none,3,0.87,5.25,g per person per day,supply of these foods per person,proxy,5
+tur,ax52.s5,exposed-source,3,0.89,11.35,g per person per day,supply of these foods per person,proxy,5
+tur,ax53.s0,exposed-none,2,0.56,1.44,g per person per day,supply of these foods per person,proxy,5
+tur,ax53.s1,unknown-named,,,,,,,
+tur,ax53.s2,unknown-none,,,,,,,
+tur,ax53.s3,unknown-named,,,,,,,
+tur,ax53.s4,unknown-none,,,,,,,
+tur,ax54.s0,unknown-named,,,,,,,
+tur,ax54.s1,unknown-named,,,,,,,
+tur,ax54.s2,unknown-none,,,,,,,
+tur,ax54.s3,unknown-named,,,,,,,
+tur,ax54.s4,unknown-none,,,,,,,
+tur,ax55.s0,exposed-none,2,0.47,0.077,g per person per day,supply of these foods per person,proxy,5
+tur,ax55.s1,exposed-source,3,0.98,3.19,g per person per day,supply of these foods per person,proxy,5
+tur,ax55.s2,unknown-none,,,,,,proxy,
+tur,ax55.s3,unknown-named,,,,,,,
+tur,ax55.s4,unknown-none,,,,,,,
+tur,ax56.s0,exposed-source,2,0.57,0.51,g per person per day,supply of these foods per person,proxy,5
+tur,ax56.s1,exposed-none,2,0.42,0.159,g per person per day,supply of these foods per person,proxy,5
+tur,ax56.s2,unknown-none,,0.22,0.107,g per person per day,supply of these foods per person,proxy,5
+tur,ax56.s3,exposed-source,3,0.98,3.19,g per person per day,supply of these foods per person,proxy,5
+tur,ax56.s4,unknown-named,,,,,,,
+tur,ax57.s0,exposed-dedicated,3,0.97,8.31,g per person per day,supply of these foods per person,proxy,5
+tur,ax57.s1,exposed-dedicated,2,0.55,3.98,g per person per day,supply of these foods per person,proxy,5
+tur,ax57.s2,exposed-none,3,0.9,2.77,g per person per day,supply of these foods per person,proxy,5
+tur,ax57.s3,unknown-named,,,,,,,
+tur,ax58.s0,exposed-dedicated,3,0.95,351,g per person per day,supply of these foods per person,proxy,5
+tur,ax58.s1,exposed-dedicated,1,0.39,25.38,g per person per day,supply of these foods per person,proxy,5
+tur,ax58.s2,exposed-source,2,0.42,3.85,g per person per day,supply of these foods per person,proxy,5
+tur,ax58.s3,unknown-named,,,,,,,
+tur,ax58.s4,exposed-none,2,0.73,4.16,g per person per day,supply of these foods per person,proxy,5
+tur,ax59.s0,low-none,0,0.1,0.046,g per person per day,supply of these foods per person,proxy,5
+tur,ax59.s1,unknown-named,,,,,,,
+tur,ax59.s2,exposed-dedicated,3,0.96,3.14,g per person per day,supply of these foods per person,proxy,5
+tur,ax59.s3,low-named,0,0.1,0.046,g per person per day,supply of these foods per person,proxy,5
+tur,ax59.s4,unknown-none,,,,,,,
+tur,ax59.s5,unknown-none,,,,,,,
+tur,ax60.s0,exposed-dedicated,3,0.97,434,g per person per day,supply of these foods per person,proxy,5
+tur,ax60.s1,exposed-dedicated,2,0.62,12.89,g per person per day,supply of these foods per person,proxy,5
+tur,ax60.s2,exposed-dedicated,2,0.52,0.205,g per person per day,supply of these foods per person,proxy,5
+tur,ax60.s3,unknown-none,,,,,,,
+tur,ax60.s4,unknown-none,,,,,,,
+tur,ax61.s0,exposed-source,2,0.43,2.66,g per person per day,supply of these foods per person,proxy,5
+tur,ax61.s1,unknown-none,,,,,,proxy,
+tur,ax61.s2,unknown-none,,,,,,,
+tur,ax61.s3,exposed-source,1,0.25,28.97,g per person per day,supply of these foods per person,proxy,5
+tur,ax61.s4,unknown-named,,,,,,,
+tur,ax61.s5,low-none,0,0.32,0.046,g per person per day,supply of these foods per person,proxy,5
+tur,ax61.s6,unknown-named,,0.97,7.76,g per person per day,supply of these foods per person,proxy,5
+tur,ax61.s7,unknown-named,,,,,,,
+tur,ax61.s8,unknown-named,,,,,,,
+tur,ax62.s0,exposed-dedicated,3,0.76,48.85,g per person per day,supply of these foods per person,proxy,5
+tur,ax62.s1,exposed-source,2,0.48,78.12,g per person per day,supply of these foods per person,proxy,5
+tur,ax62.s2,exposed-none,1,0.37,4.72,g per person per day,supply of these foods per person,proxy,5
+tur,ax62.s3,unknown-named,,,,,,,
+tur,ax62.s4,unknown-named,,,,,,,
+tur,ax62.s5,unknown-named,,,,,,,
+tur,ax63.s0,unknown-named,,,,,,,
+tur,ax63.s1,exposed-source,1,0.35,0.094,g per person per day,supply of these foods per person,proxy,5
+tur,ax63.s2,unknown-named,,,,,,,
+tur,ax63.s3,unknown-named,,,,,,,
+tur,ax63.s4,unknown-named,,,,,,,
+tur,ax64.s0,unknown-named,,,,,,,
+tur,ax64.s1,exposed-dedicated,1,0.1,14.55,g per person per day,supply of these foods per person,proxy,5
+tur,ax64.s2,low-none,0,0.1,0.144,g per person per day,supply of these foods per person,proxy,5
+tur,ax64.s3,unknown-named,,,,,,,
+tur,ax64.s4,unknown-named,,,,,,,

@@ -1,0 +1,7 @@
+{
+ "usage": {"cite": "Editor's attestation from current Chinese usage (menus, food media, tasting notes, social platforms), December 2026. Used where a word is in everyday circulation but is not a headword in the reference dictionaries.", "url": "", "type": "usage evidence", "licence": "not applicable"},
+ "gbt10781_1": {"cite": "GB/T 10781.1-2021 白酒质量要求 第1部分：浓香型白酒. 国家市场监督管理总局, 国家标准化管理委员会, 2021.", "url": "https://openstd.samr.gov.cn/", "type": "standard", "licence": "national standard, cited as reference only"},
+ "gbt48009": {"cite": "GB/T 48009-2026 白酒质量通则. 2026. 据光明网报道《首个白酒通用国标实施：喝酒的“学问”有了更通俗的说法》转述其风味轮术语（柔和度、纯净度、丰满度、协调度、持久度）.", "url": "https://m.gmw.cn/2026-11/20/content_1304587818.htm", "type": "standard (via news report)", "licence": "national standard, cited as reference only"},
+ "jiemian_tea": {"cite": "叶青. 牢记这些茶叶审评术语 让你喝个明白茶. 界面新闻, 2017-06-01.", "url": "https://www.jiemian.com/article/1361305.html", "type": "article", "licence": "copyrighted, cited as reference only"},
+ "maigoo_beer": {"cite": "买购网. 【啤酒知识百科】啤酒的好处 啤酒的酿造方法.", "url": "https://www.maigoo.com/goomai/175327.html", "type": "web page", "licence": "copyrighted, cited as reference only"}
+}

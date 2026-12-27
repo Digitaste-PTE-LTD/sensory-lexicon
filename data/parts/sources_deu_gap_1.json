@@ -1,0 +1,14 @@
+{
+ "bierling2025": {
+  "cite": "Bierling, A. L.; Croy, A.; Bilem, F.; et al. (2025). A standardized lexicon of body odor words crafted from 17 countries. Scientific Data 12, 325. Word lists (BOW) in the project's data repository.",
+  "url": "https://osf.io/rpzjk/",
+  "type": "journal article with open data",
+  "licence": "CC BY 4.0"
+ },
+ "usage_deu": {
+  "cite": "Editor's judgement of current German usage, December 2026. Used where no reference consulted states the food sense.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

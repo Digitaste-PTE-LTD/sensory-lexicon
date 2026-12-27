@@ -1,0 +1,158 @@
+{
+ "abc_cuistots": {
+  "cite": "Centre de services scolaire de Montréal. ABC des petits cuistots : vocabulaire de dégustation, 2021.",
+  "url": "https://communauteweb.cssdm.gouv.qc.ca/nutrition/wp-content/uploads/sites/16/2021/05/ABC-des-petits-cuistots_vocabulaire-degustation.pdf",
+  "type": "teaching sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "auchan_vin": {
+  "cite": "Auchan. Guide d'achat vin : lexique (A to Z glossary of wine tasting terms).",
+  "url": "https://auchan.fr/guide-d-achat-vin-lexique/ep-guide-d-achat-vin-lexique",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bondu2022": {
+  "cite": "Bondu C., Salles C., Weber M., Guichard E., Visalli M. Construction of a generic and evolutive wheel and lexicon of food textures. Foods 11(19), 3097, 2022. Article only: the French and English dataset could not be reached (repository in maintenance).",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9562153",
+  "type": "journal article",
+  "licence": "CC BY 4.0"
+ },
+ "cecconi2011": {
+  "cite": "Cecconi F. Lexique des termes de cuisine, V1.7. Hôtellerie-restauration, académie de Versailles, 2011.",
+  "url": "https://www.hotellerie-restauration.ac-versailles.fr/IMG/pdf/Lexique_termes_cuisine_V1_7_F_Cecconi_2011.pdf",
+  "type": "teaching glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cheesedesc1996": {
+  "cite": "INRAE open archive hal-02696286. Expert and consumer descriptors of the flavour and texture of cheese (word lists).",
+  "url": "https://hal.inrae.fr/hal-02696286v1/document",
+  "type": "research paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi15_fr": {
+  "cite": "Conseil oléicole international. COI/T.20/Doc. nº 15/Rév. 11. Analyse sensorielle de l'huile d'olive : méthode d'évaluation organoleptique de l'huile d'olive vierge, 2024.",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/07/COI-T20-Doc.-15-REV-11-2024-FR.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "cours_vin": {
+  "cite": "Cours et fiches. Vocabulaire du vin.",
+  "url": "https://cours-et-fiches.com/vocabulaire-du-vin/",
+  "type": "teaching sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "filiere_lait": {
+  "cite": "Filière laitière, press service. Document on the texture, taste and aroma families of cheese.",
+  "url": "https://presse.filiere-laitiere.fr/download-pdf/65b7d788a8dfc24b5806cf0e",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gaultmillau_huile": {
+  "cite": "Meignan G. Tout comprendre au langage de l'huile d'olive. Gault&Millau, 28 August 2026.",
+  "url": "https://fr.gaultmillau.com/fr/news/tout-comprendre-au-langage-de-l-huile-d-olive",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gdt": {
+  "cite": "Office québécois de la langue française. Grand dictionnaire terminologique (Vitrine linguistique): entries goût, saveur âcre, goût métallique, crème sure, lait sur, boisson gazeuse, grossier (tea).",
+  "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/",
+  "type": "terminology database",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hachette_vin": {
+  "cite": "Guide Hachette des Vins. Les mots du vin : le glossaire, online version.",
+  "url": "https://www.hachette-vins.com/tout-sur-le-vin/glossaire-vins/",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hotellerie_vin": {
+  "cite": "L'Hôtellerie Restauration. Fiche pratique : savoir parler du vin, July 2019.",
+  "url": "https://www.lhotellerie-restauration.fr/journal/produit-boisson/2019-07/fiche-pratique-savoir-parler-du-vin.htm",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "inra_verrat": {
+  "cite": "Bee G., Quiniou N. Review of feeding strategies for entire and immunocastrated male pigs and boar taint. Journées de la Recherche Porcine 54, 2022.",
+  "url": "https://hal.inrae.fr/hal-03748611v1/file/a09.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "iso5492fr92": {
+  "cite": "ISO 5492:1992 (E/F). Sensory analysis, vocabulary / Analyse sensorielle, vocabulaire (bilingual first edition; superseded by ISO 5492:2008).",
+  "url": "https://cdn.standards.iteh.ai/samples/11533/afab8070f1164ff183c16d4d06322ef2/ISO-5492-1992.pdf",
+  "type": "standard",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jura_jaune": {
+  "cite": "Jura Tourisme. Vin jaune.",
+  "url": "https://www.jura-tourism.com/vivre-le-jura/deguster/vins-du-jura/vins-jura-appellations/vin-jaune/",
+  "type": "web page",
+  "licence": "see site for terms"
+ },
+ "lalibre_sauvignon": {
+  "cite": "La Libre Belgique. Le sauvignon blanc, cépage paradoxal, 28 August 2010.",
+  "url": "https://www.lalibre.be/lifestyle/food/2010/08/28/le-sauvignon-blanc-cepage-paradoxal-35ZHE6BEXZG3NLHWVMWT2DJFZ4/",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "odeuropa_fr": {
+  "cite": "Menini S., Paccosi T., Tekiroğlu S. S., Tonelli S. Building a multilingual taxonomy of olfactory terms with timestamps. LREC 2022, 4030-4039; French file of the Odeuropa multilingual taxonomies, v2.",
+  "url": "https://github.com/Odeuropa/multilingualTaxonomies",
+  "type": "dataset",
+  "licence": "CC BY 4.0"
+ },
+ "planelles": {
+  "cite": "Planelles Iváñez M. La lengua de la fase gustativa de la cata del vino en francés y en español. In: Vino y alimentación. Estudios humanísticos y científicos, pp. 197-210 (annex of 95 French and Spanish pairs).",
+  "url": "https://core.ac.uk/download/32320901.pdf",
+  "type": "book chapter",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "quechoisir_choco": {
+  "cite": "UFC-Que Choisir. Glossaire : chocolat noir.",
+  "url": "https://www.quechoisir.org/glossaire-chocolat-noir-glossaire-n15985",
+  "type": "consumer guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "roussel2010": {
+  "cite": "Roussel P., Chiron H., Della Valle G., Ndiaye A. Recueil de connaissances sur les descripteurs de qualité des pâtes et des pains. Glossaire terminologique appliqué aux pains français. INRA, 2010.",
+  "url": "https://hal.inrae.fr/hal-02823534v1/file/Roussel_Glossaire_1.pdf",
+  "type": "expert glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "slate_chewy": {
+  "cite": "Slate.fr. Article on the best way to make chewy cookies.",
+  "url": "https://www.slate.fr/story/223557/cuisine-recette-meilleure-facon-faire-cookies-chewy",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tlfi": {
+  "cite": "ATILF (CNRS, Université de Lorraine). Trésor de la langue française informatisé, consulted through CNRTL.",
+  "url": "https://www.cnrtl.fr/definition/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_fra": {
+  "cite": "Compiler's judgement from general current French usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "vitis_4mmp": {
+  "cite": "Vitis, article 4943 (paper on 4-mercapto-4-methylpentan-2-one in Sauvignon).",
+  "url": "https://ojs.openagrar.de/index.php/VITIS/article/view/4943/4734",
+  "type": "journal article",
+  "licence": "see site for terms"
+ },
+ "wiktfr": {
+  "cite": "Wiktionnaire, le dictionnaire libre (French-language Wiktionary).",
+  "url": "https://fr.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wset3_fr": {
+  "cite": "Wine & Spirit Education Trust. Approche systématique de la dégustation des vins, niveau 3, French version, issue 2, May 2022.",
+  "url": "https://www.WSETglobal.com/media/11347/wset_l3wines_sat_fr_may2022_issue2.pdf",
+  "type": "trade teaching sheet",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

@@ -1,0 +1,24 @@
+card	tha:โอ่	โอ่: กลิ่นกับข้าวใกล้บูด	คุณใช้คำว่า โอ่ กับกลิ่นข้าวหรือกับข้าวที่ใกล้บูดไหม หรือใช้กับอย่างอื่น	an old or regional word; not confirmed, could be dropped
+card	tha:ด้าน	ด้าน: ไข่เจียวหรือขนมไม่ขึ้นฟู	ไข่เจียวที่ไม่ฟูและแข็ง เรียกว่า ด้าน ได้ไหม หรือใช้เฉพาะกับขนม	natural for steamed cakes, less sure for omelettes
+card	tha:ลื่นคอ	ลื่นคอ: กลืนสะดวก	คนไทยพูดว่า ลื่นคอ จริงไหม หรือพูดว่า คล่องคอ มากกว่า	understood, but คล่องคอ is commoner
+card	tha:หอมไหม้	หอมไหม้: หอมเกรียมนิดเดียว	พูดว่า หอมไหม้ ในทางชมได้ไหม หรือต้องพูดว่า หอมกลิ่นกระทะ	understood, but not a fixed word
+card	tha:ฟุ	ฟุ: เนื้อแอปเปิลหลวม ไม่กรอบ	เนื้อแอปเปิลเก่าที่ไม่แน่น เรียกว่า ฟุ ได้ไหม หรือเรียกว่า ซุย หรือ ฟ่าม	possible, rare in everyday speech
+card	tha:ทื่อ	ทื่อ: รสไม่มีจุดเด่น	ใช้คำว่า ทื่อ กับรสอาหารได้เป็นธรรมชาติไหม	understood as a metaphor
+card	tha:รสมือ	รสมือ: รสเฉพาะของแม่ครัว	ในการนวดไทย รสมือ หมายถึงน้ำหนักมือของหมอนวดด้วยใช่ไหม	yes; could be added to the note
+card	tha:ร้อน#2	ร้อน: เผ็ด (ภาษาถิ่นใต้)	คนใต้ยังพูดว่า ร้อน แทน เผ็ด อยู่ไหม และจะพูดประโยคตัวอย่างเป็นภาษาใต้ว่าอย่างไร	sense is recorded; the example is in Central Thai
+card	tha:ขิว	ขิว: เหม็นไหม้ฉุนหรือเหม็นสาบ	ในภาษาอีสาน เหม็นขิว คือกลิ่นไหม้ กลิ่นสาบ หรือทั้งสองอย่าง	mainly the smell of singed hair or feathers
+card	tha:ฝาดหยั่งก้นตุ๊	ฝาดหยั่งก้นตุ๊: ฝาดจัด (คำเมือง)	สำนวนนี้คนเหนือยังพูดกันไหม และหยาบแค่ไหน	known as a joke; mildly disrespectful to monks
+card	tha:จ๋างแจ้ดแผ้ด	จ๋างแจ้ดแผ้ด: ไร้รส (คำเมือง)	สะกดว่า จ๋างแจ้ดแผ้ด ถูกไหม หรือเขียนแบบอื่น	spelling varies
+card	tha:หม่าล่า	หม่าล่า	ควรสะกดว่า หม่าล่า หรือ หมาล่า ในงานเขียนทั่วไป	หม่าล่า, used throughout
+food	it1819	น้ำควัน (liquid smoke)	liquid smoke ในภาษาไทยเรียกว่า น้ำควัน หรือ ควันเหลว	ควันเหลว
+food	it1010	ปวยเล้ง (spinach)	ผักสปิแนชฝรั่ง ควรเรียกว่า ปวยเล้ง หรือ ผักโขม	ปวยเล้ง is exact, but menus say ผักโขม (so fd2455, fd3192, fd3317); fd3015 has สปิแนช
+food	it1015	ผักกาดก้าน (celtuce)	ผัก celtuce หรือ วอซุ่น ในตลาดไทยเรียกว่าอะไร	unsettled; also affects fd3012
+food	it0889	โกฐจุฬาลำพา (mugwort)	mugwort ที่ใช้ทำขนม ควรเรียกว่า โกฐจุฬาลำพา จิงจูฉ่าย หรือ โยโมงิ	โยโมงิ for the food; โกฐจุฬาลำพา is a medicinal herb
+food	it0141	เนื้อในขนมปัง (bread crumb)	คำนี้ควรหมายถึงเนื้อนุ่มข้างในขนมปัง หรือเกล็ดขนมปัง	right if the soft inside is meant; dry crumbs are เกล็ดขนมปัง
+food	it1710	เนื้อแดดเดียว (beef jerky)	beef jerky ควรเรียกว่า เนื้อแดดเดียว เนื้อแห้ง หรือ บีฟเจอร์กี	บีฟเจอร์กี; เนื้อแดดเดียว is a softer Thai product
+food	it0493	อู่เว่ยจื่อ (schisandra)	สมุนไพรนี้คนไทยรู้จักในชื่อ อู่เว่ยจื่อ หรือ โหงวบี่จี้ มากกว่ากัน	both; โหงวบี่จี้ in older shops
+food	it1932	หมึกยักษ์ (octopus)	octopus ที่กินเป็นอาหาร ควรเรียกว่า หมึกยักษ์ หรือ หมึกสาย	หมึกยักษ์ is fine; small ones (fd2775) may be หมึกสาย
+food	fd2254	มันเปลวหมู (caul fat)	แผ่นไขมันลายตาข่ายที่ใช้ห่ออาหาร เรียกว่า มันเปลว หรือ มันร่างแห	มันร่างแห; มันเปลว may be leaf fat
+food	fd0772	หัวผักคางไก่ (arrowhead tuber)	หัวพืชน้ำชนิดนี้ในตลาดเรียกว่าอะไร ผักคางไก่ ขาเขียด หรือชื่อจีน	unsettled
+food	fd1058	ปลาโลช (loach)	ปลา loach ที่กินเป็นอาหาร ควรใช้ชื่อไทยว่าอะไร	unsettled
+food	fd3059	เห็ดมันสน (saffron milk cap)	เห็ดชนิดนี้ (Lactarius deliciosus) มีชื่อไทยว่า เห็ดมันสน จริงไหม	unsettled

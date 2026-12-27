@@ -1,0 +1,89 @@
+{
+ "ax07": {
+  "status": "word",
+  "words": [
+   "jpn:糊味"
+  ],
+  "note": "Sake trade term for a gluey, starchy heaviness; an official term. There is still no everyday taste word, and the sweetness of chewed rice is called amami."
+ },
+ "ax52.s1": {
+  "status": "word",
+  "words": [
+   "jpn:野菜加熱臭"
+  ],
+  "note": "Beer trade term for the cooked cabbage and sweetcorn smell of dimethyl sulphide. Single brassicas are still named by source."
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "jpn:カラメル香"
+  ],
+  "note": "Settled noun in the sake, awamori, bread and beer lexicons."
+ },
+ "ax59.s1": {
+  "status": "word",
+  "words": [
+   "jpn:甘臭"
+  ],
+  "note": "Sake judging term for a malt-syrup or amazake smell, a fault. Brown sugar and syrup are otherwise named by source."
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "jpn:酵母臭",
+   "jpn:ホップ香"
+  ],
+  "note": "Yeast and hop smells both have settled nouns, first of the trade and now common with beer drinkers."
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "jpn:たくあん臭"
+  ],
+  "note": "Pickled radish only, a term of the sake and awamori systems and of daily speech. Vinegar is named by source or by sanshū."
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "jpn:汗臭い"
+  ],
+  "note": "Dictionary adjective, chiefly of people and clothes; of food it is said of washed-rind cheese and over-fermented nattō."
+ },
+ "ax63.s2": {
+  "status": "word",
+  "words": [
+   "jpn:ヤニ臭い"
+  ],
+  "note": "Tar and stale tobacco smell; a shochu judging fault as yanishū. Tobacco itself is named by source."
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "jpn:ゴム臭"
+  ],
+  "note": "Rubber only, a class of the sake, shochu and awamori systems."
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "jpn:樹脂臭",
+   "jpn:石鹸臭",
+   "jpn:石油臭"
+  ],
+  "note": "Plastic, soap and petrol each have a settled noun in the drinks lexicons."
+ },
+ "ax81": {
+  "status": "word",
+  "words": [
+   "jpn:塩が効いている"
+  ],
+  "note": "Fixed phrase of praise for salt that does its work. The faults either side are shoppai and usui."
+ },
+ "ax93": {
+  "status": "word",
+  "words": [
+   "jpn:ほっとする"
+  ],
+  "note": "Everyday phrase for food and drink that lets the body relax, listed by Matsuo 2014 and the BMFT surveys."
+ }
+}

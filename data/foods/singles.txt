@@ -1,0 +1,64 @@
+@ax45.s0
+枸杞子/goji berries:sw;草莓干/dried strawberries:sw,so
+@ax45.s2
+蔓越橘/lingonberries:so,as;刺梨/roxburgh rose fruit:so,as;灯笼果/physalis:so,sw;嘉宝果/jabuticaba:sw;树葡萄酱/açaí:bi,fa;马基莓/maqui berry:as
+@ax46.s0
+大蕉/plantain:st;番荔枝/custard apple:sw,sm;凤梨释迦/atemoya:sw,sm;红毛榴莲/soursop:so,sw;卡姆果/camu camu:so;腰果苹果/cashew apple:as,ju;巴西莓/açaí berries:fa;苦橙/bitter orange:bi;龙宫果/langsat:sw,so;木奶果/rambai fruit:so;山苹果/rose apple:cr,ju
+@ax46.s3
+白兰瓜/honeydew melon:sw,ju;甜瓜冰镇/chilled melon:cold,ju;无籽西瓜/seedless watermelon:sw,ju
+@ax44.s0
+丑橘/dekopon:sw,ju;血橙汁/blood orange juice:so,sw;沃柑/orah mandarin:sw,ju
+@ax44.s3
+柚子胡椒/yuzu kosho:ho,sa;酸橘/sudachi:so;苦柚/bitter pomelo:bi
+@ax47.s0
+蟠桃/flat peach:sw,ju;李子干/prunes:sw,ch;布林/plum (red-fleshed):sw,so;杏脯/apricot fruit leather:sw,so
+@ax47.s1
+嘎啦苹果/Gala apple:sw,cr;红富士/Fuji apple:sw,cr;脆柿/crisp persimmon:cr,sw;软柿子/soft persimmon:sm,sw;香梨/Korla pear:sw,ju;欧楂/medlar:sm,sw;山楂糖葫芦/candied hawthorn:so,sw
+@ax49.s5
+玫瑰鲜花饼/rose petal pastry:fl,sw;蜂花粉/bee pollen:bi,mepow
+@ax50.s2
+豌豆荚/mangetout:crunchy,sw;荷兰豆/snow peas:crunchy,sw
+@ax51.s0
+罗勒叶/fresh basil leaves:cool;野蒜/wild garlic:veg
+@ax52.s0
+生红洋葱/raw red onion:ho,crunchy;珍珠洋葱/pearl onions:sw;葱花/chopped spring onion:crunchy
+@ax52.s1
+紫甘蓝/red cabbage:crunchy;娃娃菜/baby napa cabbage:sw;菜心/choy sum:crunchy;苤蓝/kohlrabi:crunchy,sw;芥菜叶/mustard greens:ho,bi;雪里蕻/potherb mustard:sa;西兰苔/broccolini:sw;罗马花椰菜/romanesco:nut;白萝卜/daikon:ju,ho;西兰花茎/broccoli stem:crunchy
+@ax52.s2
+紫薯/purple sweet potato:sw,me;小土豆/new potatoes:sm;木薯/cassava:st;荸荠/water chestnut:crunchy,sw;慈姑/arrowhead tuber:bi;菊芋/Jerusalem artichoke:sw,nut;凉薯/jicama:crunchy,ju;百合根/lily bulb:me,sw;牛蒡根/burdock root:earth;魔芋丝/konjac noodles:sp
+@ax52.s3
+樱桃番茄/cherry tomatoes:bu,sw;绿豆芽/mung bean sprouts:crunchy;黄豆芽/soybean sprouts:crunchy,nut;豇豆/yard-long beans:crunchy;节瓜/fuzzy melon:ju;佛手瓜/chayote:crunchy;贝贝南瓜/kabocha squash:me,sw;奶油南瓜/butternut squash:sw,sm;迷你黄瓜/baby cucumbers:crunchy;玉米笋/baby corn:crunchy;角瓜花/courgette flowers:sw;芸豆/kidney beans:me;黑豆/black beans:me;白豆/white beans:me,sm;蚕豆干/roasted broad beans:cr
+@ax52.s4
+油麦菜/romaine-type lettuce:crunchy;红薯叶/sweet potato leaves:sl;木耳菜/Malabar spinach:sl;芝麻叶/sesame leaves (perilla):herb;羽衣甘蓝脆片/kale crisps:cr;瑞士甜菜/Swiss chard:earth;芹菜叶/celery leaves:bi;地瓜叶炒/stir-fried greens with chilli:ho;球生菜/iceberg lettuce:crunchy,ju;混合沙拉叶/mixed salad leaves:crunchy;野菜/wild greens:bi
+@ax52.s5
+豆皮/tofu skin:ch;芋梗/taro stems:sp;茭白/water bamboo:crunchy,sw;芦笋罐头/tinned asparagus:sm;冷冻蔬菜/frozen vegetables:sw;酸豆角炒肉/pickled beans with pork:so,ho;腌橄榄/marinated olives:sa,fa;棕榈芯/palm hearts:sm;仙人掌叶/nopales:sl,so;黄花菜/daylily buds:crunchy
+@ax53.s0
+杏鲍菇/king oyster mushroom:ch;蟹味菇/shimeji mushrooms:crunchy,um;口蘑/button mushrooms:um;舞茸/maitake:um;猴头菇/lion's mane mushroom:fib;茶树菇/tea tree mushroom:ch,um;鸡枞/termite mushroom:um;滑子菇/nameko:sl;草菇/straw mushroom:bu,um;腌蘑菇/pickled mushrooms:so
+@ax57.s0
+核桃仁/walnut halves:bi;腰果仁烤/roasted cashews:cr,sw;碧根果糖/candied pecans:sw,cr;杏仁片/flaked almonds:cr;椰子片/toasted coconut flakes:trop,cr;榧子/torreya nuts:cr;莲子/lotus seeds:me,bi;开心果酱/pistachio paste:sm,sw
+@ax57.s1
+水煮花生/boiled peanuts:me;鹰嘴豆烤/roasted chickpeas:cr;红扁豆/red lentils:me;豌豆黄/split pea cake:sw,sm
+@ax57.s2
+奇亚籽/chia seeds:sl;藜麦/quinoa:gr;芝麻盐/sesame salt:sa;葡萄籽油/grapeseed oil:fa;芝麻球馅/black sesame filling:sw
+@ax58.s1
+粗麦粉/semolina:gr;小米/millet:gr;珍珠大麦/pearl barley:ch;布格麦/bulgur:gr;黑米/black rice grains:ch;薏米/Job's tears:ch;米花/puffed rice:cr;燕麦/rolled oats:gr;玉米面/cornmeal:gr;巴斯马蒂香米/basmati rice:st;新米/new-crop rice:sk,sw
+@ax59.s1
+枣花蜜糖/date molasses:sw;石榴糖蜜/pomegranate molasses:so,sw;龙舌兰糖浆/agave syrup:sw;黑糖水/brown sugar syrup:sw
+@ax59.s2
+百花蜜/wildflower honey:sw;结晶蜂蜜/crystallised honey:sw,gr;桉树蜜/eucalyptus honey:sw,cool;蜂蜜水/honey water:sw
+@ax60.s0
+脱脂牛奶/skimmed milk:none;全脂牛奶/whole milk:sm;常温奶/UHT milk:sw;山羊奶/goat's milk:sa;骆驼奶/camel milk:sa;奶泡/milk foam:ai;凝脂奶油/clotted cream:fa;奶盖/cheese foam topping:sa,sm;喷射奶油/whipped cream:ai,sw
+@ax60.s1
+菲达奶酪/feta:sa,so;山羊奶酪/goat's cheese:so;高达奶酪/gouda:sw,nut;埃曼塔/emmental:nut;格吕耶尔/gruyère:nut,um;里科塔/ricotta:sm;布拉塔/burrata:bu,sm;马斯卡彭/mascarpone:sm,fa;哈罗米/halloumi:sp,sa;茅屋奶酪/cottage cheese:gr,so;奶酪片/processed cheese slices:sa,sm;印度奶酪/paneer:sp;罗克福/Roquefort:sa,ho;戈贡佐拉/Gorgonzola:sa,sm;曼彻格/manchego:nut;佩科里诺/pecorino:sa,um;熏奶酪丝/string cheese:str;奶酪粉/grated cheese powder:um,sa;奶酪棒/cheese sticks:sm,sw;奶皮子/milk skin snack:ch
+@ax60.s2
+希腊酸奶/Greek yoghurt:so,sm;原味酸奶/plain yoghurt:so;草莓酸奶/strawberry yoghurt:sw,berry;冰岛酸奶/skyr:so,sm;拉布内/labneh:so,sm;酸奶疙瘩/dried curd (kurt):so,sa
+@ax61.s4
+雪菜/pickled snow vegetable:sa;小酸黄瓜/gherkins:so,crunchy;腌萝卜/pickled radish:crunchy,so;萝卜泡菜/radish kimchi:crunchy,ho;腌柠檬/preserved lemon:sa,ci;醋腌鲱鱼/pickled herring:so,sea;梅干腌/umeboshi:so,sa;糖蒜/sweet pickled garlic:sw,so;巴萨米克醋/balsamic vinegar:so,sw;甘蓝泡菜/sauerkraut:so,crunchy;白菜泡菜/cabbage kimchi:ho,so,crunchy
+@ax62.s0
+肥牛/sliced fatty beef:fa,mel;羊排/rack of lamb:fa;猪里脊/pork loin:fib;熏香肠/smoked sausage:smoke,sa;风干牛肉/biltong:ch,sa;血豆腐/pork blood curd:metal,sm;骨髓/bone marrow:fa,mel;羊杂/lamb offal:ch;猪肝/pig's liver:metal;鸡肝/chicken liver:sm,metal;腰子/kidneys:metal;鸡心/chicken hearts:ch;鸡胗/chicken gizzards:ch,crunchy
+@ax64.s0
+海葡萄/sea grapes:bu,sa;石莼/sea lettuce:um;羊栖菜/hijiki:um;烤紫菜/roasted seaweed sheets:cr
+@ax64.s1
+秋刀鱼/Pacific saury:fa,bi;比目鱼/flounder:sm;带鱼/ribbonfish:fa;黄鱼/yellow croaker:sm;凤尾鱼罐头/tinned anchovies:sa,um;沙丁鱼罐头/tinned sardines:fa,sa;鱼干片/dried fish slices:ch;烟熏鲱鱼/kippers:smoke,sa;罗非鱼/tilapia:earth
+@ax64.s2
+基围虾/shrimp in the shell:sw,sp;皮皮虾/mantis shrimp:sw;花甲/carpet shell clams:um;蛏子/razor clams:ch;鱿鱼干/dried squid:ch,um;干贝/dried scallops:um;帝王蟹/king crab:sw;大闸蟹/hairy crab:um,fa;蜗牛/escargots:ch,herb

@@ -1,0 +1,172 @@
+{
+"food": {
+"n": "Aliments du quotidien",
+"desc": "Les plats, les aliments de base, les douceurs, les boissons et les sauces de tous les jours, chacun relié à ses goûts, à ses textures et à ses arômes."
+},
+"ax44": {
+"n": "Agrumes"
+},
+"ax45": {
+"n": "Baies et petits fruits"
+},
+"ax46": {
+"n": "Fruits tropicaux"
+},
+"ax47": {
+"n": "Fruits à noyau et à pépins"
+},
+"ax48": {
+"n": "Fruits secs"
+},
+"ax49": {
+"n": "Fleurs"
+},
+"ax50": {
+"n": "Herbe et feuilles vertes"
+},
+"ax51": {
+"n": "Herbes aromatiques"
+},
+"ax52": {
+"n": "Légumes"
+},
+"ax53": {
+"n": "Champignons et terre"
+},
+"ax54": {
+"n": "Bois et résines"
+},
+"ax55": {
+"n": "Épices douces"
+},
+"ax56": {
+"n": "Épices piquantes"
+},
+"ax57": {
+"n": "Fruits à coque et graines"
+},
+"ax58": {
+"n": "Céréales et boulangerie"
+},
+"ax59": {
+"n": "Sucre et caramel"
+},
+"ax60": {
+"n": "Lait et produits laitiers"
+},
+"ax61": {
+"n": "Aliments fermentés et alcools"
+},
+"ax62": {
+"n": "Viande, œufs et animaux"
+},
+"ax63": {
+"n": "Fumée et aliments fumés"
+},
+"ax64": {
+"n": "Mer et minéraux"
+},
+"ax95": {
+"n": "Aliments de base",
+"desc": "Riz, nouilles, raviolis, pains et bouillies : ce que la plupart des gens mangent chaque jour."
+},
+"ax96": {
+"n": "Soupes et ragoûts",
+"desc": "Les soupes, les plats longuement mijotés et ceux que l’on cuit dans une seule marmite."
+},
+"ax97": {
+"n": "Plats",
+"desc": "Les plats de tous les jours : sautés, poêlés, rôtis, cuits à la vapeur ou servis froids."
+},
+"ax98": {
+"n": "En-cas et restauration rapide",
+"desc": "Cuisine de rue, restauration rapide et grignotages en sachet."
+},
+"ax99": {
+"n": "Desserts et confiseries",
+"desc": "Gâteaux, desserts glacés, crèmes et bonbons."
+},
+"ax100": {
+"n": "Boissons",
+"desc": "Eau, thé, café, jus de fruits et alcools."
+},
+"ax101": {
+"n": "Sauces et assaisonnements",
+"desc": "Sauces, vinaigrettes, huiles, vinaigres et mélanges d’assaisonnement."
+},
+"ax95.s0": {
+"n": "Plats de riz"
+},
+"ax95.s1": {
+"n": "Nouilles et pâtes"
+},
+"ax95.s2": {
+"n": "Raviolis et brioches farcies"
+},
+"ax95.s3": {
+"n": "Pains, galettes et sandwichs"
+},
+"ax95.s4": {
+"n": "Bouillies et céréales"
+},
+"ax96.s0": {
+"n": "Soupes"
+},
+"ax96.s1": {
+"n": "Ragoûts et plats braisés"
+},
+"ax96.s2": {
+"n": "Fondues asiatiques"
+},
+"ax96.s3": {
+"n": "Currys"
+},
+"ax97.s0": {
+"n": "Plats de viande"
+},
+"ax97.s1": {
+"n": "Plats de poisson et de fruits de mer"
+},
+"ax97.s2": {
+"n": "Plats d’œufs et de tofu"
+},
+"ax97.s3": {
+"n": "Plats de légumes et salades"
+},
+"ax98.s0": {
+"n": "Cuisine de rue"
+},
+"ax98.s1": {
+"n": "Restauration rapide"
+},
+"ax98.s2": {
+"n": "Grignotages en sachet"
+},
+"ax99.s0": {
+"n": "Gâteaux et pâtisseries"
+},
+"ax99.s1": {
+"n": "Entremets et desserts glacés"
+},
+"ax99.s2": {
+"n": "Bonbons et chocolat"
+},
+"ax100.s0": {
+"n": "Eaux et boissons sans alcool"
+},
+"ax100.s1": {
+"n": "Boissons au thé"
+},
+"ax100.s2": {
+"n": "Boissons au café"
+},
+"ax100.s3": {
+"n": "Boissons alcoolisées"
+},
+"ax101.s0": {
+"n": "Sauces"
+},
+"ax101.s1": {
+"n": "Condiments et ingrédients"
+}
+}

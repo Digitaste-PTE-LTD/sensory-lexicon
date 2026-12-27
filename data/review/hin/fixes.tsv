@@ -1,0 +1,104 @@
+card	hin:छौंक	def	गरम घी-तेल में हींग, जीरा, मिर्च आदि डालकर दाल-सब्ज़ी में मिलाना; उससे उठी महक।	standard Hindi spelling is जीरा, as in the foods list
+card	hin:छौंक	ex	हींग-जीरे का छौंक लगते ही दाल महक उठी।	standard Hindi spelling is जीरा, as in the foods list
+card	hin:चटपटा	def	खट्टे, तीखे और नमकीन स्वादों के मेल वाला, जिसे खाकर चटख़ारा लेने का मन हो।	one does not 'bring' a चटख़ारा to the mouth; spelling now matches the headword चटख़ारा
+card	hin:महमहाना	gloss	सुगंध से भर उठना, गमकना	the verb is intransitive, as the example (आँगन महमहा उठा) shows
+card	hin:महमहाना	def	सुगंध से भर उठना; चारों ओर ख़ुशबू बिखरना।	the verb is intransitive; the old definition did not fit the example
+card	hin:मीठा पानी	ex	गाँव में मीठा पानी बस इसी कुएँ का है, बाक़ी सब कुएँ खारे हैं।	old example repeated itself clumsily
+card	hin:रूह	ex	असली रूह-ए-गुलाब की दो बूँदें पूरे कमरे को महका देती हैं।	the attar is called रूह-ए-गुलाब; रूह गुलाब without the link reads as an error
+card	hin:ख़राब	gloss	बिगड़ा हुआ, खाने लायक़ नहीं	nukta: लायक़, as elsewhere in the file
+card	hin:ख़राब	def	(खाने की चीज़) जो बिगड़ गई हो और खाने लायक़ न रही हो।	nukta: लायक़, as elsewhere in the file
+card	hin:चटकीला	def	जिसका स्वाद फीका न हो; नमक, मिर्च और खटाई से ख़ूब उभरा हुआ।	nukta: ख़ूब, as elsewhere in the file
+card	hin:अम्लीय	ex	ख़ाली पेट ज़्यादा अम्लीय चीज़ें मत लीजिए।	nukta: ख़ाली, in line with the file's spelling
+food	it0981	name	बाँस की कोंपलें	कोंपल is feminine; same form as the other bamboo shoot entries
+food	it1018	name	चीनी टून की कोंपलें	कोंपल is feminine; same form as the other bamboo shoot entries
+food	it1654	name	बाँस की ख़मीरी कोंपलें	कोंपल is feminine; same form as the other bamboo shoot entries
+food	it0953	name	पत्ता गोभी	spelling unified with the 16 entries that write पत्ता गोभी
+food	it0954	name	उबली पत्ता गोभी	spelling unified with the 16 entries that write पत्ता गोभी
+food	it0959	name	चीनी पत्ता गोभी	spelling unified with the 16 entries that write पत्ता गोभी
+food	fd1451	name	सिरके वाली चीनी पत्ता गोभी	spelling unified with the 16 entries that write पत्ता गोभी
+food	fd3134	name	सुआन त्साई (ख़मीरी चीनी पत्ता गोभी)	spelling unified with the 16 entries that write पत्ता गोभी
+food	it0956	name	फूल गोभी	spelling unified with the 4 entries that write फूल गोभी
+food	it0338	name	उदोन	same form as करी उदोन, कित्सुने उदोन
+food	it0531	name	ड्यूरियन	same form as the 3 other durian entries
+food	it1081	name	चुकंदर	standard Hindi spelling, used in the 6 other beetroot entries
+food	it1345	name	खसखस	standard Hindi spelling, as in fd2626
+food	it0888	name	पांडन	पांदान reads as पानदान (betel box); same form as fd1104
+food	it0960	name	बोक चोय	same form as fd2902
+food	it0963	name	यू चोय	same choy spelling as the other entries
+food	it1015	name	तने वाला सलाद (सेल्टस)	same form as fd3012 and fd3013
+food	it1022	name	एस्पैरागस	शतावरी is mainly the medicinal root Asparagus racemosus; the 4 other entries say एस्पैरागस
+food	it0985	name	टमाटर सॉस	टमाटर की चटनी is a different food (tomato chutney)
+food	it1273	name	चंद्रमूला	sand ginger is Kaempferia galanga, Hindi चंद्रमूला; कपूर कचरी is Hedychium spicatum in Hindi
+food	it1389	name	तले लगे चावल की खुरचन	old word order was ungrammatical
+food	it1628	name	आईपीए	wrong script; other abbreviations are in Devanagari (यूएचटी, एमएसजी)
+food	fd0674	name	एक्सओ सॉस	wrong script; other abbreviations are in Devanagari
+food	it1656	name	सुखाए हुए सरसों के साग का अचार	सरसों साग without के is ungrammatical
+food	fd0287	name	सरसों के खट्टे साग वाली मछली	सरसों साग without के is ungrammatical
+food	it1711	name	मेमने का मांस	lamb is मेमना, as in the other lamb entries; भेड़ का मांस is mutton (fd2151)
+food	fd0906	name	मेमने के अंदरूनी अंग	lamb is मेमना; same wording as fd1322
+food	it1924	name	शेलफ़िश	सीप वर्ग is a made-up term nobody uses for food
+food	it1751	name	मसाले में धीमी आँच पर पका सूअर का मांस	'धीमे/धीमी पका' is not idiomatic; one says धीमी आँच पर पका
+food	fd0387	name	धीमी आँच पर पकी पत्ता गोभी	'धीमे/धीमी पका' is not idiomatic; one says धीमी आँच पर पका
+food	fd1024	name	धीमी आँच पर पका बीफ़ का गाल	'धीमे/धीमी पका' is not idiomatic; one says धीमी आँच पर पका
+food	fd1025	name	धीमी आँच पर पकी मटन नल्ली	'धीमे/धीमी पका' is not idiomatic; one says धीमी आँच पर पका
+food	fd3316	name	धीमी आँच पर पकी लाल पत्ता गोभी	'धीमे/धीमी पका' is not idiomatic; one says धीमी आँच पर पका
+food	fd2143	name	बीफ़ का गाल	needs का, as in बीफ़ का दिल, बीफ़ की जीभ
+food	fd0251	name	भुना पोर्क शैंक	नकल reads as the Hindi word for copy or cheating
+food	fd0203	name	मा-ला हॉट पॉट	माला means garland; same form as it1290 मा-ला
+food	fd1357	name	मा-ला ड्राई पॉट	माला means garland; same form as it1290 मा-ला
+food	fd1418	name	मा-ला क्रेफ़िश	माला means garland; same form as it1290 मा-ला
+food	fd2212	name	सिचुआन मा-ला सॉसेज	माला means garland; same form as it1290 मा-ला
+food	fd0378	name	भरवाँ ज़ुकीनी	तोरी is luffa; courgette is ज़ुकीनी (it0994)
+food	fd0787	name	ज़ुकीनी के फूल	तोरी is luffa; courgette is ज़ुकीनी (it0994)
+food	fd2580	name	ज़ुकीनी कैवियार	तोरी is luffa; this spread is made of courgette
+food	fd1170	name	लिंडन की चाय	same form as it0742
+food	fd1293	name	याकिसोबा ब्रेड	पान reads as betel leaf
+food	fd1506	name	मेलन पैन (जापानी मीठी ब्रेड)	पान reads as betel leaf
+food	fd1447	name	तला हुआ टेम्पे	same form as it1670
+food	fd1564	name	व्हाइटकरंट	same pattern as रेडकरंट, ब्लैककरंट; सफ़ेद करंट reads as white electric current
+food	fd1643	name	लक्ष्मण फल का रस	same word as it0536
+food	fd1652	name	ताज़े नारियल की गिरी	oblique form needed before की
+food	fd1726	name	बिही का पेस्ट (मेम्ब्रीयो)	quince is बिही in it0622 and fd1122
+food	fd1813	name	दूध के स्वाद वाला मैकाडेमिया	same form as it1316
+food	fd1869	name	बिना छिलके वाली जई का आटा	नंगी जई is a word for word translation nobody uses
+food	fd1921	name	यूत्याओ भरा स्टिकी राइस रोल	same form as it1387
+food	fd1955	name	डंपलिंग शीट	पपड़ी is a crust or scab; same pattern as स्प्रिंग रोल शीट
+food	fd1956	name	वॉन्टन शीट	पपड़ी is a crust or scab; same pattern as स्प्रिंग रोल शीट
+food	fd2295	name	ख़लीअ (चर्बी में रखा सूखा मांस)	खली is oil cake (cattle feed) in Hindi
+food	fd2410	name	उबालकर तले हुए अंडे	छिलकेदार means with the shell on; these eggs are peeled, then fried
+food	fd2834	name	नमक में बेक की हुई मछली	बेक की मछली is incomplete without हुई
+food	fd3057	name	बादाम मशरूम	बादामी means almond coloured, i.e. brown
+food	fd3170	name	सूखा हरा शैवाल	शैवाल is masculine, as in the other seaweed entries
+food	fd3381	name	बादाम क्रोसाँ	same form as it1379
+food	fd3439	name	एस्प्रेसो मैकियाटो	same form as it1510 and fd0975
+food	fd3493	name	व्हाइट रशियन	same form as व्हाइट चॉकलेट, फ़्लैट व्हाइट
+food	fd0799	name	भुनी शकरकंद की पत्तियाँ	introductions
+food	it0698	name	रातरानी	introductions
+food	fd1775	name	ड्रैगन फ़्रूट का सूखा फूल	introductions
+food	fd1783	name	चीनी में पगी लाल अंबाड़ी	introductions
+food	itx125	name	नोनानल	introductions
+food	it1532	name	लैक्टिक अम्ल	introductions
+food	it0337	name	क्यूक्यू कैंडी	introductions
+food	fd0562	name	लेमनेड	introductions
+food	fd0727	name	रामफल	introductions
+food	fd0792	name	चीनी रोमेन लेट्यूस	introductions
+food	it1009	name	अंकुरित फलियाँ	introductions
+food	fd3102	name	मंडूकपर्णी (गोटू कोला)	introductions
+food	it0405	name	मैंडरिन संतरा	introductions
+food	it0336	name	राइस केक (त्तोक और नियानगाओ)	introductions
+food	fd4983	name	पत्रोड़े	introductions
+food	fd0349	name	टोफ़ू पुडिंग (दोउहुआ)	introductions
+food	it1450	name	बेक की हुई मेरिंग	introductions
+food	fd0512	name	आइस कैंडी	introductions
+food	fd0398	name	मांस की सीख़ें	introductions
+food	fd3974	name	अमेरिकी पर्सिमन पुडिंग	introductions
+food	it1506	name	चाशनी चढ़ा शकरकंद	introductions
+food	fd5021	name	इला अडा	introductions
+food	fd2323	name	डबल टोंड दूध	introductions
+food	it1211	name	विलायती सौंफ का लिकर	introductions
+food	it1467	name	मस्कोवाडो	introductions
+food	fd4337	name	मांस और आलू की पाई	introductions
+food	fd0916	name	साउरी मछली	introductions
+food	it1750	name	चीनी मसालेदार शोरबा	introductions
+food	fd0142	name	त्साम्पा	introductions
+food	fd0710	name	शॉर्टनिंग	introductions

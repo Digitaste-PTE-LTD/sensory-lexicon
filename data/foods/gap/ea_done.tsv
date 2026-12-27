@@ -1,0 +1,280 @@
+Bamia	have	fd1021
+Stuffed squash	have	fd0378
+Stuffed sorrel	add	酿酸模叶卷
+Chickpea bread	add	鹰嘴豆发酵面包
+Shakshouka	have	fd0334
+Harqma	add	北非羊蹄浓炖
+Baghrir	add	摩洛哥蜂窝煎饼
+Moambe	have	add_gap_am 刚果棕榈酱炖鸡
+Nazook	add	亚美尼亚黄油核桃酥卷
+Ghapama	add	亚美尼亚果干米饭酿南瓜
+Piti	add	阿塞拜疆瓦罐羊肉鹰嘴豆汤
+Sujuk	have	fd2202
+Helzel	add	犹太酿鸡颈
+Shorgoghal	add	阿塞拜疆姜黄咸酥饼
+Dovga	add	阿塞拜疆香草酸奶汤
+Levengi	add	阿塞拜疆核桃洋葱酿鸡
+Boortsog	have	fd2594
+Salsat Toum	have	fd2129
+Khubz	have	fd0096
+Kichel	add	犹太蝴蝶结脆饼
+Holishkes	have	fd2519
+Potato bread	add	土豆面包
+Mish-mash	add	保加利亚彩椒奶酪炒蛋
+Panagyurishte-style eggs	add	保加利亚酸奶水波蛋
+Bob chorba	add	保加利亚薄荷白豆汤
+Lukanka	add	保加利亚扁形孜然肠
+Cifantuan	have	fd1195
+Jiuniang	have	it1605
+Ciba cake	have	it0348
+Fa gao	have	fd0484
+Lüdagun	have	fd0402
+Song gao	add	松糕
+White sugar sponge cake	add	白糖糕
+Tangyuan	have	fd0523
+Chow mein	have	fd0039
+Lo mein	add	广式捞面
+Laping	add	藏式辣凉粉
+Lanzhou beef noodle soup	have	fd0032
+Liangpi	have	fd0396
+Su-style noodles	add	苏式汤面
+Jiaozi	have	fd0067
+Pidan doufu	have	fd1441
+Tofu skin roll	add	鲜虾腐皮卷
+Mantau	have	it1368
+Wotou	have	fd1277
+Cha siu bao	have	fd0073
+Gaobuli	skip	brand of filled buns from Tianjin; the food is fd0072
+Shengjian mantou	have	fd0071
+Da bao	add	鸡球大包
+Lotus seed bun	add	莲蓉包
+Longevity peach	add	寿桃包
+Steamed meatball	add	山竹牛肉球
+Le̍k-tāu-phòng	add	绿豆椪
+Naiyou subing	add	台式奶油酥饼
+Suncake	add	太阳饼
+Balep korkun	add	藏式平锅青稞饼
+Shuangbaotai	add	双胞胎炸面
+Shaobing	have	it1386
+Zhaliang	add	炸两
+Water chestnut cake	add	马蹄糕
+Coconut bar	have	fd0520
+Chee Cheong Fun	have	fd0078
+Salted duck egg	have	it1741
+Wandouhuang	have	fd0834
+Liangfen	have	fd0528
+Red bean ice	have	fd0515
+Red bean cake	add	红豆糕
+Chai tow kway	have	fd1485
+Huai'an Pingqiao tofu	add	平桥豆腐
+Gundain	skip	Tibetan New Year dish described in conflicting ways, as pastry and as warm barley ale porridge
+Ji dan gao	add	老式鸡蛋糕
+Masan	add	藏式糌粑奶渣酥油糕
+Yurla	skip	Tibetan butter pastry, too little known to say what it is made of
+Ham and egg bun	add	港式火腿蛋面包
+Hokkien fried rice	add	福建炒饭
+Hellimli	add	塞浦路斯哈罗米奶酪面包
+Balila	add	黎凡特孜然鹰嘴豆
+Vánočka	add	捷克圣诞辫子面包
+Koshary	have	fd1967
+Eish merahrah	add	埃及葫芦巴玉米薄饼
+Fesikh	add	埃及发酵咸鲻鱼
+Eggah	add	阿拉伯香草厚蛋饼
+Duqqa	have	fd1838
+Rissole	add	英式炸肉末饼
+Tonis puri	add	格鲁吉亚圆形窑烤面包
+Shotis puri	add	格鲁吉亚船形窑烤面包
+Badrijani	add	格鲁吉亚核桃酱茄子卷
+Kupati	add	格鲁吉亚辣味鲜肠
+Rice bread	add	米面包
+Rice Krispies	have	fd1893
+Steamed clams	add	蒸蛤蜊配黄油
+Almond biscuit	have	it1357
+Fudge cookie	add	软心巧克力布朗尼曲奇
+Sandwich cookie	have	fd0453
+Butterkaka	add	瑞典黄油拼接甜面包
+Lattice	skip	a way of topping a pie, not a food
+Toaster pastry	add	吐司机果酱夹心酥饼
+Turnover	add	水果酥角
+Raspberry pie	add	树莓派
+Strawberry pie	add	草莓派
+Walnut pie	add	核桃派
+Sprouted bread	add	发芽谷物面包
+Beer bread	add	啤酒面包
+Carrot bread	add	胡萝卜面包
+French roll	have	fd1000
+Hardtack	add	航海硬饼干
+Hoagie roll	add	潜艇三明治面包胚
+Pocket sandwich	skip	a word for any sandwich in a closed bread
+Banana boat	add	炭烤巧克力棉花糖香蕉
+Egg in the basket	add	面包窝煎蛋
+Stuffed cucumber	add	酿黄瓜
+Sticky bun	add	焦糖坚果黏面包卷
+Coddled egg	add	瓷杯隔水嫩蛋
+Deep fried egg	have	fd2410
+Deep-fried peanuts	have	fd1819
+Chocolate brownie	have	it1445
+Carrot pudding	add	胡萝卜蒸布丁
+Candied carrots	add	红糖黄油胡萝卜
+Carrot chip	have	fd0452
+Puffed rice cakes	add	膨化大米圆饼
+Croline	add	咸馅小酥包
+Flaky pastry	have	it0330
+Nunt	add	犹太蜂蜜核桃糖
+Frejon	add	尼日利亚椰奶豆糊
+Spiced bun	add	牙买加香料果干面包
+Stuffed squid	add	酿鱿鱼
+Beef bun	add	港式牛肉餐包
+Buttered pineapple bun	have	fd1290
+Peanut butter bun	add	港式花生酱面包
+Black sesame roll	add	黑芝麻卷
+Trdelník	have	fd2628
+Hortobágyi palacsinta	add	匈牙利红椒肉馅薄饼
+Főzelék	add	匈牙利浓稠炖蔬菜
+Pörkölt	add	匈牙利红椒洋葱焖肉
+Kürtőskalács	have	fd2628
+Bakpia pathok	add	日惹绿豆酥饼
+Tapai	add	东南亚甜发酵糯米
+Bappir	skip	ancient Sumerian brewing bread, not eaten today
+Laffa	add	伊拉克大软饼
+Piyaz	add	土耳其白豆沙拉
+Kleicha	add	伊拉克椰枣卷饼干
+Orez Shu'it	add	以色列番茄白豆饭
+Hamantash	add	犹太三角罂粟籽饼
+Tahini cookie	add	芝麻酱曲奇
+Sufganiyah	have	fd3367
+Matzah	have	fd1909
+Tzimmes	add	犹太胡萝卜果干甜炖
+Bamba	have	fd3358
+Israeli couscous	have	fd1996
+Krembo	have	add_gap_eu 巧克力裹蛋白软糖球
+Kubaneh	add	也门犹太慢烤黄油面包
+Bourekas	add	以色列芝麻奶酪酥角
+Tzfatit	add	采法特鲜奶酪
+Moffle	add	年糕华夫饼
+Yakimochi	add	日式酱油烤年糕
+Zosui	add	日式杂炊粥
+Otaru Ankake Yakisoba	add	小樽浇汁炒面
+Shirataki noodles	have	fd0776
+Tensoba	add	天妇罗荞麦面
+Abura Soba	add	日式油拌拉面
+Gyoza	have	it1453
+Inarizushi	have	fd1206
+Hello Panda	skip	brand
+Ohaw	add	阿伊努鲑鱼蔬菜汤
+Fugu chiri	add	河豚锅
+Harihari-nabe	add	鲸肉水菜锅
+Hayashi rice	add	日式牛肉烩饭
+Chinsukō	add	冲绳猪油酥饼
+Raindrop cake	add	水信玄饼
+Anmitsu	add	日式蜜豆红豆沙
+Hishi mochi	add	日式三色菱饼
+Kuzumochi	add	日式葛饼
+Momiji manjū	add	枫叶馒头
+Katemeshi	add	日式掺菜饭
+Tenmusu	add	天妇罗虾饭团
+Nanakusa-no-sekku	add	七草粥
+Tekkadon	add	金枪鱼生鱼片盖饭
+Wappameshi	add	日式木盒蒸饭
+Chirashizushi	have	fd2853
+Satsuma-age	add	萨摩炸鱼饼
+Kakiage	add	日式什锦天妇罗饼
+Tokushima Ramen	add	德岛拉面
+Ishikari-nabe	add	石狩三文鱼味噌锅
+Yudoufu	add	日式汤豆腐
+Mizutaki	add	博多鸡肉水炊锅
+Katsuobushi	have	it0117
+Gyūhi	add	求肥
+Hong dou tang	have	fd0525
+Kuurdak	add	中亚羊肉土豆煎炖
+Qarta	add	哈萨克煮马大肠
+Bokkeum-bap	have	fd0002
+Siru-tteok	add	韩式红豆蒸糕
+Bibim guksu	add	韩式辣拌素面
+Janchi guksu	add	韩式宴席汤面
+Sundubu-jjigae	have	fd0185
+Andong jjimdak	have	fd1350
+Mujigae-tteok	add	韩式彩虹蒸糕
+Hwangnam-ppang	add	庆州红豆小饼
+Sundae sausage	have	fd1401
+Penang hokkien mee	have	fd1263
+Ahriche	add	摩洛哥缠肠烤羊肚串
+Mrouzia	add	摩洛哥蜂蜜葡萄干炖羊肉
+Qrashel	add	摩洛哥茴香芝麻小甜面包
+Szczecin paprikash	add	什切青番茄鱼米酱罐头
+Racuchy	add	波兰苹果发面小煎饼
+Toruń gingerbread	add	托伦姜饼
+Rugelach	add	犹太奶油奶酪酥卷
+Bialy	add	犹太洋葱凹心面包
+Obwarzanek krakowski	add	克拉科夫扭绳面包圈
+Gołąbki	have	fd2519
+Szczecin pasztecik	add	什切青炸夹馅酵母卷
+Stuffed racuchy	have	variant of 波兰苹果发面小煎饼, added here
+Flaki	add	波兰香料牛肚汤
+Drob	add	罗马尼亚香草羊杂糕
+Tocană	add	罗马尼亚番茄洋葱炖肉
+Ostropel	add	罗马尼亚蒜香番茄炖鸡
+Fasole cu cârnați	add	罗马尼亚熏肠焖豆
+Scovardă	add	罗马尼亚炸奶酪面饼
+Cornulețe	add	罗马尼亚果酱月牙酥
+Papanași	add	罗马尼亚奶渣甜甜圈
+Sfințișori	add	罗马尼亚八字蜂蜜核桃面包
+Pască	add	罗马尼亚复活节奶酪面包
+Alexandertorte	add	里加树莓酥饼
+Uchpuchmak	add	鞑靼土豆牛肉三角包
+Qistibi	add	鞑靼土豆泥折饼
+Zakuski	skip	word for a whole table of cold starters
+Pyshka	have	it1434
+Curd snack	have	fd2398
+Balyk	add	俄式风干鲟鱼背
+Singapore hae mee	have	fd1263
+Morkovcha	have	fd2577
+Buñuelo	add	西班牙炸面球
+Chicharrón	have	fd0450
+Manjar blanco	have	fd0679
+Shahan ful	have	fd2505
+Dan zai noodles	add	担仔面
+Ageh	add	淡水阿给
+Danbing	add	台式蛋饼
+Lablabi	add	突尼斯鹰嘴豆面包汤
+Assidat Zgougou	add	突尼斯松籽糊奶羹
+Mechouia salad	add	突尼斯烤椒番茄沙拉
+Tabil	add	突尼斯芫荽籽混合香料
+Kesme	add	土耳其手切蛋面
+Acıbadem kurabiyesi	add	土耳其苦杏仁蛋白饼
+Flour kurabiye	add	土耳其黄油酥饼
+Boyoz	add	伊兹密尔油酥面包
+Lady's navel	add	土耳其凹心糖浆炸面团
+Paçanga böreği	add	土耳其腌牛肉奶酪炸酥卷
+Walnut stuffed figs	add	核桃酿无花果
+Mücver	add	土耳其西葫芦煎饼
+Şöbiyet	add	奶油馅开心果酥角
+Patlıcanlı kebap	add	土耳其茄子肉丸烤串
+Kapuska	add	土耳其番茄炖卷心菜
+Sulu köfte	add	土耳其米粒肉丸汤
+Mercimek köftesi	add	土耳其扁豆麦饼
+Cezerye	add	土耳其胡萝卜坚果软糖
+Stuffed ribs	add	土耳其米饭酿羊排
+Stuffed melon	add	奥斯曼肉馅酿蜜瓜
+Türlü	add	土耳其什锦炖蔬菜
+Sač	skip	the iron lid or pan, not one dish
+Stuffed mussels	have	fd2558
+Stuffed eggplant	have	fd2570
+Stuffed apples	add	肉馅酿苹果
+Stuffed quinces	add	肉馅酿榅桲
+Çılbır	add	土耳其蒜味酸奶水波蛋
+Savory spinach pie	add	菠菜奶酪酥皮派
+Sarma	have	fd0028
+Stuffed tomatoes	add	酿番茄
+Stuffed mallow	add	酿锦葵叶卷
+Picnic biscuit	skip	name of brand biscuits; plain biscuits are there
+Mandelbrot	add	犹太杏仁脆饼
+Fleischkuekle	add	黑海德裔炸牛肉饼
+Pampushka	add	乌克兰蒜香小面包
+Palianytsia	add	乌克兰白圆面包
+Knish	add	犹太土豆馅饼
+Fortune cookie	add	幸运签饼
+Plov	have	fd0013
+Bichak	add	中亚南瓜三角烤包
+Jachnun	add	也门犹太慢烤酥面卷
+Saltah	add	也门葫芦巴泡沫炖肉

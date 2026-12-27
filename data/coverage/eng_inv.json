@@ -1,0 +1,11 @@
+{
+ "ax45.s0": {"status": "word", "words": ["eng:red fruit"], "note": "Settled cover term of wine and coffee tasting, listed by Croijmans et al. 2020; the single berries stay nouns."},
+ "ax46.s2": {"status": "word", "words": ["eng:pear drop"], "note": "British trade word for the isoamyl acetate note, on the beer flavour wheel; banana itself stays a noun."},
+ "ax46.s3": {"status": "word", "words": ["eng:melony"], "note": "Official beer term (Meilgaard 0145), otherwise rare."},
+ "ax48": {"status": "word", "words": ["eng:dried fruit"], "note": "Cover term in the coffee lexicon and on the ASBC beer wheel."},
+ "ax55.s0": {"status": "word", "words": ["eng:cinnamony", "eng:clovey"], "note": "Several product lexicons give cinnamon and clove as nouns; the adjectives are current in tasting notes."},
+ "ax57.s0": {"status": "word", "words": ["eng:marzipan"], "note": "Settled for the bitter-almond note; hazelnut and walnut stay nouns, nutty is the general word."},
+ "ax63.s2": {"status": "word", "words": ["eng:tobacco"], "note": "Settled note word in wine, coffee, beer and whisky for unlit cured leaf."},
+ "ax63.s3": {"status": "word", "words": ["eng:incense", "eng:struck match"], "note": "Incense for resin smoke, struck match for sulphur dioxide and thiols."},
+ "ax19.s0": {"status": "word", "words": ["eng:buttery", "eng:tallowy"], "note": "Tallowy joins buttery as a word for one fat; lard and olive oil still need a noun."}
+}

@@ -1,0 +1,83 @@
+{
+ "lang": "tha",
+ "best_overall": {
+  "n": null,
+  "what": "No single count over taste + smell + texture. Best per-sense counts: 177 touch terms (source 0); 8 basic + 80 non-basic taste terms in Bangkok Thai (source 1); at least 7 single-word smell terms, 22 smell items tested (source 2). Different methods: do not add.",
+  "source": null
+ },
+ "sources": [
+  {
+   "n": 177,
+   "what": "touch (haptic) terms: 25 basic (24 categories) + 152 non-basic; 247 collected before filtering",
+   "kind": "linguistic",
+   "method": "two dictionaries, ten novels, written task with 50 informants, touch interviews with 20",
+   "authors": "Kanthima Rakwongwan (กัณฑิมา รักวงษ์วาน)",
+   "year": 2007,
+   "title": "การศึกษาคำเรียกสัมผัสและคำแสดงทัศนคติเกี่ยวกับสัมผัสในภาษาไทยตามแนวอรรถศาสตร์ชาติพันธุ์",
+   "venue": "MA thesis, Chulalongkorn University",
+   "url": "https://digital.car.chula.ac.th/chulaetd/24670",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://cuir.car.chula.ac.th/dspace/bitstream/123456789/19411/1/Kantima.pdf",
+   "note": "Read through a page-extraction tool, not by eye. Chapters 4 to 6 read, appendices not. Tables 4.4 and 4.5 list the terms. General touch by hand, not mouthfeel: includes wetness, temperature, surface; filter for food use. 25 + 152 = 177 agrees with the thesis's own figure."
+  },
+  {
+   "n": 80,
+   "what": "non-basic taste terms in Bangkok Thai, beside 8 basic terms (เปรี้ยว หวาน เค็ม ขม เผ็ด จืด ฝาด มัน)",
+   "kind": "linguistic",
+   "method": "ethnosemantic interviews, 5 speakers per dialect, 150 foods",
+   "authors": "Anchalika Phasukkit (อัญชลิกา ผาสุขกิจ)",
+   "year": 2000,
+   "title": "คำเรียกรสในภาษาไทยถิ่นตามแนวอรรถศาสตร์ชาติพันธุ์",
+   "venue": "MA thesis, Chulalongkorn University",
+   "url": "https://digital.car.chula.ac.th/chulaetd/24037",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://cuir.car.chula.ac.th/dspace/bitstream/123456789/72160/5/Anchalika_ph_ch4_p.pdf",
+   "note": "Read through a page-extraction tool, not by eye. Chapters 3, 4 and 6 read. Thesis is inconsistent: 80 in the breakdown, 79 once in the text. Other dialects, non-basic: Chiang Mai 138, Ubon 192, Nakhon Si Thammarat 188; stated total 627, but the four dialect figures sum to 598. Basic terms: abstract gives Chiang Mai 8+2 and Ubon 8+3 categories; body lists 13, 13 and 9 (Nakhon) words. Table 16 is the list; its text layer is damaged, so read it from page images."
+  },
+  {
+   "n": 7,
+   "what": "single-word smell terms (the paper says 'at least seven'); 22 smell words and lexicalised compounds used in the task",
+   "kind": "linguistic",
+   "method": "corpus, dictionaries, interviews with 2 speakers, exemplar listing by 301 speakers",
+   "authors": "Wnuk E, Laophairoj R, Majid A",
+   "year": 2020,
+   "title": "Smell terms are not rara: A semantic investigation of odor vocabulary in Thai",
+   "venue": "Linguistics",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/158698",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://eprints.whiterose.ac.uk/158698/8/_1613396X_Linguistics_Smell_terms_are_not_rara_A_semantic_investigation_of_odor_vocabulary_in_Thai.pdf",
+   "note": "Table 1 prints all 22 (romanised, with glosses). Regional terms such as Isan khiw and Southern chong named but left out of the count."
+  },
+  {
+   "n": null,
+   "what": "taste terms and their compounds in everyday Thai (no total stated)",
+   "kind": "linguistic",
+   "method": "9 informants aged 20s to 80s; Table 1 of terms with foods",
+   "authors": "Miyamoto Marasri",
+   "year": 2011,
+   "title": "タイ語における味覚語の体系的関係",
+   "venue": "大阪大学世界言語研究センター論集 5:79-100",
+   "url": "https://hdl.handle.net/11094/10036",
+   "read": "full",
+   "list": "open",
+   "list_url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/10036/riwl_005_079.pdf",
+   "note": "First half read. Thai text in the PDF uses a broken font encoding: read from page images. Companion papers: 2012 on evaluative taste words (hdl 11094/8282) and 2013 on taste metaphors (hdl 11094/24698); these give klomklom, praa, saep and similar."
+  }
+ ],
+ "our_count": 256,
+ "advice": "Best-supplied of the five. Check our Thai list against (1) Wnuk Table 1 (22 smell items), (2) Phasukkit Table 16, Bangkok column, (3) Rakwongwan Tables 4.4/4.5 for texture, food-relevant words only, (4) Miyamoto 2012/2013 for evaluative words. Many non-basic items are productive reduplications or intensified forms (หวานๆ, เย็นจัด); admit only lexicalised ones. Realistic target, my estimate and not a published figure: about 320 to 380.",
+ "searched": [
+  "number of Thai taste words smell words",
+  "คำบอกกลิ่นในภาษาไทย อรรถศาสตร์ชาติพันธุ์",
+  "คำเรียกกลิ่น คำแสดงทัศนคติ จุฬาลงกรณ์",
+  "Thai food texture lexicon / คำศัพท์เนื้อสัมผัสอาหาร",
+  "Thai flavor lexicon Chambers Kasetsart",
+  "มอก. ISO 5492 ศัพท์ประสาทสัมผัส",
+  "Thai taste terms Prasithrathsint คำเรียกรส",
+  "Chula ETD 24670, 24671, 24037, 24399",
+  "No Thai food-texture term collection and no Thai text of ISO 5492 found"
+ ]
+}

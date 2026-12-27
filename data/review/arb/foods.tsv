@@ -1,0 +1,4621 @@
+it0005	rock sugar	سكر نبات
+it0044	sour candy	سكاكر حامضة
+it0072	bitter medicine	دواء مرّ
+it0086	rock salt	ملح صخري
+it0087	fleur de sel	زهرة الملح
+it0088	soy sauce salt	ملوحة صلصة الصويا
+it0089	bamboo salt	ملح الخيزران
+it0109	yeast extract	خلاصة الخميرة
+it0110	hydrolyzed protein	بروتين متحلّل
+it0111	kombu	كومبو
+it0117	bonito flakes	رقائق البونيتو
+it0118	dry-aged beef	لحم بقر معتّق
+it0130	aged cheese	جبن معتّق
+it0137	tin can	علبة معدنية
+it0141	bread crumb	لبّ الخبز
+it0146	hard water	ماء عسر
+it0149	baking soda	بيكربونات الصودا
+it0150	alkaline noodles	نودلز قلوية
+it0153	lye water	ماء القِلي
+it0160	strong alcohol	كحول مركّز
+it0216	moderate alcohol	كحول معتدل
+it0220	soft drinks	مشروبات غازية
+it0223	beer foam	رغوة الجعة
+it0225	popping candy	سكاكر متفرقعة
+it0237	ice cube	مكعب ثلج
+it0239	shaved ice	ثلج مبشور
+it0240	ice water	ماء مثلّج
+it0241	crushed ice	ثلج مجروش
+it0243	chilled drink	مشروب مبرّد
+it0244	cold noodles	نودلز باردة
+it0245	cold soup	حساء بارد
+it0252	hot soup	حساء ساخن
+it0253	hot tea	شاي ساخن
+it0255	warm milk	حليب دافئ
+it0257	warm wine	نبيذ دافئ
+it0258	hot pot	قدر ساخن صيني
+it0271	oxidized fat	دهن مؤكسد
+it0275	whole milk	حليب كامل الدسم
+it0285	red wine tannin	تانين النبيذ الأحمر
+it0287	unripe persimmon	كاكي غير ناضج
+it0289	walnut skin	قشرة الجوز
+it0297	dry bread	خبز يابس
+it0298	cocoa powder	مسحوق الكاكاو
+it0299	protein powder	مسحوق بروتين
+it0302	orange	برتقال
+it0303	juicy steak	شريحة لحم عصارية
+it0308	grated yam	يام مبشور
+it0311	bird’s nest	عش الطائر
+it0312	cocoa butter bloom	ابيضاض زبدة الكاكاو
+it0314	non-dairy creamer	مبيّض قهوة غير لبني
+it0316	calcium tablet	قرص كالسيوم
+it0317	protein powder	مسحوق بروتين
+it0318	raw starch	نشا نيّئ
+it0319	matcha powder	مسحوق الماتشا
+it0321	pudding	بودينغ
+it0323	nuts	مكسرات
+it0324	cartilage	غضروف
+it0327	raw apple	تفاح نيّئ
+it0328	fried chicken skin	جلد دجاج مقلي
+it0330	puff pastry	عجين مورّق
+it0335	beef tendon ball	كرة أوتار البقر
+it0336	rice cake	كعك الأرز
+it0337	gummy candy	حلوى مطاطية
+it0338	udon	أودون
+it0341	mochi	موتشي
+it0342	bagel	بيغل
+it0348	ciba	كعك أرز دبق مهروس
+it0349	water	ماء
+it0354	jelly	جيلي
+it0355	konjac	كونجاك
+it0356	grass jelly	جيلي الأعشاب
+it0357	guilinggao	هلام غويلينغ
+it0358	agar	آغار
+it0360	brisket	لحم الصدر
+it0365	coarse sugar	سكر خشن
+it0368	floury potato	بطاطس نشوية
+it0369	cooked chestnut	كستناء مطبوخة
+it0371	boiled beans	بقول مسلوقة
+it0373	mousse	موس
+it0374	soufflé	سوفليه
+it0375	meringue	ميرينغ
+it0377	velouté	حساء الفيلوتيه
+it0379	mayonnaise	مايونيز
+it0380	silky chocolate	شوكولاتة حريرية
+it0382	fatty pork	لحم خنزير دهني
+it0386	sugar cube	مكعب سكر
+it0387	instant powder	مسحوق فوري الذوبان
+it0388	edible rice paper	ورق الأرز الصالح للأكل
+it0389	popping boba	لآلئ بوبا متفجرة
+it0391	soup dumpling	زلابية الحساء
+it0393	molten cheese	جبن سائل
+it0396	maltose syrup	شراب المالتوز
+it0402	sweet orange	برتقال حلو
+it0403	blood orange	برتقال دموي
+it0404	navel orange	برتقال أبو سرة
+it0405	mandarin	يوسفي
+it0406	sugar tangerine	يوسفي سكري
+it0407	satsuma	ساتسوما
+it0408	clementine	كليمنتين
+it0409	green mandarin	يوسفي أخضر
+it0410	orange peel	قشر البرتقال
+it0411	citrus pith	لبّ القشرة الأبيض
+it0412	orange juice	عصير برتقال
+it0414	candied orange peel	قشر برتقال مسكّر
+it0415	orange gummy	حلوى مطاطية بالبرتقال
+it0416	orange soda	صودا البرتقال
+it0417	aged tangerine peel	قشر اليوسفي المعتّق
+it0418	mandarin pith	ألياف اليوسفي البيضاء
+it0419	lemon	ليمون
+it0420	lemon peel	قشر الليمون
+it0421	lemon juice	عصير ليمون
+it0422	citron	أترجّ
+it0423	finger lime	ليمون الإصبع
+it0424	Meyer lemon	ليمون ماير
+it0425	lemon sorbet	سوربيه الليمون
+it0426	lemon drop candy	سكاكر الليمون
+it0429	lemon-lime soda	صودا الليمون
+it0430	lemon cake	كعكة الليمون
+it0431	lemon curd	كريمة الليمون
+it0432	lemon tea	شاي بالليمون
+it0433	lime	ليمون أخضر
+it0434	lime zest	بشر الليمون الأخضر
+it0435	kaffir lime leaf	ورق الليمون الكفيري
+it0436	lime juice	عصير الليمون الأخضر
+it0437	kumquat	كمكوات
+it0438	mojito	موخيتو
+it0439	grapefruit	غريب فروت
+it0440	pink grapefruit	غريب فروت وردي
+it0441	grapefruit peel	قشر الغريب فروت
+it0442	grapefruit juice	عصير الغريب فروت
+it0443	pomelo	بوملي
+it0444	pomelo peel	قشر البوملي
+it0445	yuzu	يوزو
+it0446	yuzu tea	شاي اليوزو
+it0447	bitter orange	نارنج
+it0448	bergamot	برغموت
+it0449	hyuganatsu	هيوغاناتسو
+it0453	citrus vinegar	خل الحمضيات
+it0455	citrus hard candy	سكاكر الحمضيات
+it0456	citrus slush	عصير حمضيات مثلّج
+it0457	lemongrass candy	سكاكر عشب الليمون
+it0458	strawberry	فراولة
+it0459	wild strawberry	فراولة برية
+it0460	green strawberry	فراولة خضراء
+it0461	overripe strawberry	فراولة مفرطة النضج
+it0462	strawberry jam	مربى الفراولة
+it0463	strawberry candy	سكاكر الفراولة
+it0464	strawberry milkshake	ميلك شيك الفراولة
+it0465	raspberry	توت العليق
+it0466	raspberry jam	مربى توت العليق
+it0468	redcurrant	كشمش أحمر
+it0469	cranberry	توت بري
+it0470	cranberry juice	عصير التوت البري
+it0471	red fruit candy	سكاكر الفواكه الحمراء
+it0472	red berry jelly	جيلي التوت الأحمر
+it0473	mixed berry compote	كومبوت التوت المشكّل
+it0474	blackberry	توت أسود
+it0475	blackberry jam	مربى التوت الأسود
+it0476	blackcurrant	كشمش أسود
+it0477	blackcurrant bud	براعم الكشمش الأسود
+it0478	blackcurrant cordial	شراب الكشمش الأسود
+it0479	cassis liqueur	ليكيور الكشمش
+it0480	blueberry	توت أزرق
+it0481	blueberry jam	مربى التوت الأزرق
+it0482	mulberry	توت شامي
+it0483	elderberry	ثمر البيلسان
+it0484	boysenberry	بويزنبيري
+it0485	loganberry	لوغانبيري
+it0486	haskap	توت العسل
+it0487	sea buckthorn	نبق البحر
+it0488	goji berry	توت الغوجي
+it0489	gooseberry	عنب الثعلب
+it0490	cloudberry	توت السحاب
+it0491	lingonberry	توت اللينغون
+it0492	rowan berry	ثمر الغبيراء
+it0493	schisandra	شيساندرا
+it0494	yangmei	يانغمي
+it0495	pomegranate	رمان
+it0496	grenadine	شراب الرمان
+it0497	grape	عنب
+it0498	Kyoho grape	عنب كيوهو
+it0499	Muscat grape	عنب المسكات
+it0500	green grape	عنب أخضر
+it0501	grape skin	قشر العنب
+it0502	grape juice	عصير العنب
+it0503	grape candy	سكاكر العنب
+it0504	grape seed	بذور العنب
+it0505	berry liqueur	ليكيور التوت
+it0506	berry smoothie	سموذي التوت
+it0507	berry yogurt	زبادي بالتوت
+it0508	berry tea	شاي التوت
+it0509	freeze-dried berries	توت مجفف بالتجميد
+it0510	candied raspberry	توت عليق مسكّر
+it0511	pineapple	أناناس
+it0512	ripe pineapple	أناناس ناضج
+it0513	canned pineapple	أناناس معلّب
+it0514	pineapple juice	عصير الأناناس
+it0515	mango	مانجو
+it0516	green mango	مانجو خضراء
+it0517	mango juice	عصير المانجو
+it0518	mango smoothie	سموذي المانجو
+it0519	papaya	بابايا
+it0520	papaya seed	بذور البابايا
+it0521	guava	جوافة
+it0522	pink guava	جوافة وردية
+it0523	guava paste	معجون الجوافة
+it0524	passion fruit	فاكهة الباشن
+it0525	passion fruit syrup	شراب الباشن
+it0526	lychee	ليتشي
+it0527	lychee soda	صودا الليتشي
+it0528	longan	لونغان
+it0529	rambutan	رامبوتان
+it0530	mangosteen	مانغوستين
+it0531	durian	دوريان
+it0532	jackfruit	جاك فروت
+it0533	starfruit	فاكهة النجمة
+it0534	dragon fruit	فاكهة التنين
+it0535	sugar apple	قشطة هندية
+it0536	soursop	قشطة شائكة
+it0537	salak	سالاك
+it0538	wax apple	تفاح شمعي
+it0539	sapodilla	سابوديلا
+it0540	wampee	وامبي
+it0541	canistel	كانيستيل
+it0542	kiwi	كيوي
+it0543	golden kiwi	كيوي ذهبي
+it0544	fresh fig	تين طازج
+it0545	prickly pear	تين شوكي
+it0546	tamarind	تمر هندي
+it0547	noni	نوني
+it0548	feijoa	فيجوا
+it0549	breadfruit	ثمرة الخبز
+it0550	avocado	أفوكادو
+it0551	plantain	موز الطبخ
+it0552	coconut	جوز الهند
+it0553	coconut water	ماء جوز الهند
+it0554	coconut milk	حليب جوز الهند
+it0555	toasted coconut	جوز هند محمّص
+it0556	desiccated coconut	جوز هند مجروش
+it0557	coconut oil	زيت جوز الهند
+it0558	piña colada	بينيا كولادا
+it0560	banana	موز
+it0561	overripe banana	موز مفرط النضج
+it0562	green banana	موز أخضر
+it0563	banana candy	سكاكر الموز
+it0565	banana chips	رقائق الموز
+it0566	banana bread	خبز الموز
+it0568	cantaloupe	شمّام
+it0569	honeydew melon	شمّام عسلي
+it0570	watermelon	بطيخ
+it0572	muskmelon	شمّام شبكي
+it0573	oriental melon	شمّام شرقي
+it0575	tropical fruit punch	عصير فواكه استوائية مشكّل
+it0576	tropical fruit candy	سكاكر الفواكه الاستوائية
+it0577	dried pineapple	أناناس مجفف
+it0578	dried mango	مانجو مجففة
+it0579	mango pudding	بودينغ المانجو
+it0580	coconut sago	ساغو بحليب جوز الهند
+it0584	peach	خوخ
+it0585	white peach	خوخ أبيض
+it0586	yellow peach	خوخ أصفر
+it0587	honey peach	خوخ عسلي
+it0588	peach skin	قشر الخوخ
+it0589	canned peach	خوخ معلّب
+it0590	peach soda	صودا الخوخ
+it0591	peach yogurt	زبادي بالخوخ
+it0592	nectarine	نكتارين
+it0593	apricot	مشمش
+it0594	apricot jam	مربى المشمش
+it0595	plum	برقوق
+it0596	black plum	برقوق أسود
+it0597	red plum	برقوق أحمر
+it0598	green plum	برقوق أخضر
+it0599	ume	أومي
+it0600	cherry	كرز
+it0601	black cherry	كرز أسود
+it0602	sour cherry	كرز حامض
+it0603	kirsch	كيرش
+it0604	cherry candy	سكاكر الكرز
+it0605	cherry pit	نواة الكرز
+it0606	loquat	إسكدنيا
+it0609	apple	تفاح
+it0610	green apple	تفاح أخضر
+it0611	red apple	تفاح أحمر
+it0612	ripe apple	تفاح ناضج
+it0613	apple skin	قشر التفاح
+it0614	apple juice	عصير التفاح
+it0615	apple sauce	هريس التفاح
+it0616	baked apple	تفاح مخبوز
+it0617	apple core	قلب التفاحة
+it0618	pear	كمثرى
+it0619	Bartlett pear	كمثرى بارتلت
+it0620	snow pear	كمثرى الثلج الصينية
+it0621	pear juice	عصير الكمثرى
+it0622	quince	سفرجل
+it0623	hawthorn	زعرور
+it0624	persimmon	كاكي
+it0625	crabapple	تفاح بري
+it0627	apple candy	سكاكر التفاح
+it0628	peach cobbler	فطيرة الخوخ
+it0629	apricot almond jam	مربى المشمش باللوز
+it0630	plum sauce	صلصة البرقوق
+it0631	cherry pie	فطيرة الكرز
+it0632	plum candy	سكاكر البرقوق
+it0635	ripe pulp	لبّ ثمرة ناضجة
+it0637	raisin	زبيب
+it0638	golden raisin	زبيب ذهبي
+it0639	dried currant	كشمش مجفف
+it0640	prune	برقوق مجفف
+it0641	dried fig	تين مجفف
+it0642	dried apricot	مشمش مجفف
+it0643	dried cranberry	توت بري مجفف
+it0644	dried apple	تفاح مجفف
+it0645	dried persimmon	كاكي مجفف
+it0646	dried mulberry	توت شامي مجفف
+it0647	dried blueberry	توت أزرق مجفف
+it0648	dried cherry	كرز مجفف
+it0649	glacé cherry	كرز مسكّر
+it0650	mixed dried fruit	فواكه مجففة مشكّلة
+it0651	candied fruit	فواكه مسكّرة
+it0652	red date	عنّاب أحمر
+it0653	black date	عنّاب أسود
+it0654	candied date	عنّاب مسكّر
+it0655	medjool date	تمر المجدول
+it0656	date syrup	دبس التمر
+it0657	date paste	معجون العنّاب
+it0658	dried longan	لونغان مجفف
+it0659	salted dried plum	برقوق مجفف مملّح
+it0660	smoked dark plum	برقوق داكن مدخّن
+it0661	sour plum drink	شراب البرقوق الحامض
+it0662	sour plum powder	مسحوق البرقوق الحامض
+it0663	hawthorn flakes	رقائق الزعرور
+it0664	hawthorn cake	حلوى الزعرور الهلامية
+it0665	hawthorn roll	لفائف الزعرور
+it0666	dried rosehip	ثمر ورد مجفف
+it0667	monk fruit	فاكهة الراهب
+it0668	dried fruit tea	شاي الفواكه المجففة
+it0669	Christmas pudding	بودينغ عيد الميلاد
+it0670	fruitcake	كعكة الفواكه
+it0671	raisin bread	خبز بالزبيب
+it0672	jam	مربى
+it0674	pomace	ثفل الفاكهة
+it0676	late-harvest grape	عنب متأخر القطاف
+it0677	botrytis	عفن نبيل
+it0678	raisin wine	نبيذ الزبيب
+it0679	toasted dried fruit	فواكه مجففة محمّصة
+it0680	trail mix	خليط مكسرات وفواكه مجففة
+it0681	dried apple rings	حلقات تفاح مجففة
+it0682	candied ginger	زنجبيل مسكّر
+it0683	candied peel	قشور فاكهة مسكّرة
+it0684	dried ume	أومي مجفف
+it0685	aged fruit chutney	تشاتني فواكه معتّق
+it0686	jam tart	تارت المربى
+it0703	jasmine tea	شاي بالياسمين
+it0713	rose water	ماء الورد
+it0716	rose candy	سكاكر الورد
+it0717	rose jam	مربى الورد
+it0731	violet candy	سكاكر البنفسج
+it0739	osmanthus	أوسمانثوس
+it0740	osmanthus syrup	شراب الأوسمانثوس
+it0741	mimosa	ميموزا
+it0742	linden blossom	زهر الزيزفون
+it0743	calendula	آذريون
+it0744	sunflower	دوار الشمس
+it0745	rapeseed blossom	زهر السلجم
+it0746	wintersweet	زهر الشتاء العطري
+it0747	beeswax	شمع العسل
+it0748	nectar	رحيق
+it0749	pollen	غبار الطلع
+it0752	chrysanthemum	أقحوان
+it0754	chrysanthemum tea	شاي الأقحوان
+it0755	elderflower	زهر البيلسان
+it0758	roselle	كركديه
+it0799	green leaf	ورقة خضراء
+it0800	young leaves	أوراق غضّة
+it0804	tomato leaf	ورق الطماطم
+it0806	fig leaf	ورق التين
+it0807	vine leaf	ورق العنب
+it0810	lotus leaf	ورق اللوتس
+it0811	banana leaf	ورق الموز
+it0812	bamboo wrapper leaf	ورق خيزران للفّ
+it0813	fern	سرخس
+it0814	nettle	قرّاص
+it0815	dandelion greens	أوراق الهندباء البرية
+it0817	green walnut husk	قشرة الجوز الخضراء
+it0818	corn silk	شعر الذرة
+it0819	corn husk	قشر الذرة
+it0820	sugarcane	قصب السكر
+it0822	unripe fruit	ثمرة غير ناضجة
+it0823	green tomato	طماطم خضراء
+it0824	cucumber	خيار
+it0825	cucumber peel	قشر الخيار
+it0826	green pea pod	قرون البازلاء الخضراء
+it0827	pea shoots	براعم البازلاء
+it0828	sprouts	براعم
+it0829	wheatgrass juice	عصير عشبة القمح
+it0830	matcha	ماتشا
+it0831	grassy olive oil	زيت زيتون عشبي
+it0832	raw soybeans	فول صويا نيّئ
+it0842	aloe vera	ألوفيرا
+it0847	mung bean soup	حساء الماش
+it0848	pea soup	حساء البازلاء
+it0850	basil	ريحان
+it0851	Thai basil	ريحان تايلاندي
+it0852	thyme	زعتر
+it0853	lemon thyme	زعتر ليموني
+it0854	rosemary	إكليل الجبل
+it0855	oregano	أوريغانو
+it0856	marjoram	مردقوش
+it0857	sage	ميرمية
+it0858	bay leaf	ورق الغار
+it0859	tarragon	طرخون
+it0860	dill	شبت
+it0861	parsley	بقدونس
+it0862	chervil	سرفيل
+it0863	cilantro	كزبرة خضراء
+it0864	fennel fronds	أوراق الشمر
+it0865	fennel	شمر
+it0866	hyssop	زوفا
+it0867	savory	ندغ
+it0868	rue	سذاب
+it0869	borage	لسان الثور
+it0870	herbes de Provence	أعشاب بروفانس
+it0871	dried herbs	أعشاب مجففة
+it0873	mint	نعناع
+it0874	spearmint	نعناع أخضر
+it0875	peppermint	نعناع فلفلي
+it0877	wintergreen	غولتيريا
+it0878	mint candy	سكاكر النعناع
+it0879	mint tea	شاي بالنعناع
+it0882	lemon balm	مليسة
+it0883	shiso	شيسو
+it0884	lemongrass	عشب الليمون
+it0885	culantro	كزبرة شائكة
+it0886	laksa leaf	ورق اللاكسا
+it0887	curry leaf	ورق الكاري
+it0888	pandan	باندان
+it0889	mugwort	حبق الراعي
+it0890	houttuynia	هوتوينيا
+it0891	Korean mint	نعناع كوري
+it0894	chamomile	بابونج
+it0895	licorice root	عرق السوس
+it0896	ginseng	جنسنغ
+it0897	dang gui	دانغ غوي
+it0898	astragalus	قتاد صيني
+it0899	Chinese herbal medicine	أعشاب طبية صينية
+it0901	wormwood	شيح أفسنتين
+it0902	verbena	رعي الحمام
+it0903	lemon verbena	لويزة
+it0904	yarrow	أخيليا
+it0906	eucalyptus	أوكالبتوس
+it0910	herbal tea	شاي أعشاب
+it0911	cooling herbal tea	شاي أعشاب صيني مبرِّد
+it0912	bitter herbs	أعشاب مُرّة
+it0913	gentian	جنطيانا
+it0914	cinchona	كينا
+it0915	tonic water	ماء التونيك
+it0916	bitters	بيترز
+it0917	juniper berry	حبّ العرعر
+it0918	dandelion root	جذر الهندباء البرية
+it0919	goji leaf	ورق الغوجي
+it0920	ginkgo leaf	ورق الجنكة
+it0921	schizonepeta	شيزونيبيتا
+it0922	herb butter	زبدة بالأعشاب
+it0923	pesto	بيستو
+it0924	herb bread	خبز بالأعشاب
+it0925	rosemary potatoes	بطاطس بإكليل الجبل
+it0926	herb salt	ملح بالأعشاب
+it0927	herbal liqueur	ليكيور الأعشاب
+it0928	Chartreuse	شارتروز
+it0931	mint chocolate	شوكولاتة بالنعناع
+it0932	herbal syrup	شراب أعشاب مركّز
+it0933	loquat syrup	شراب الإسكدنيا للسعال
+it0934	thyme honey	عسل الزعتر
+it0935	thyme tea	شاي الزعتر
+it0937	onion	بصل
+it0938	raw onion	بصل نيّئ
+it0939	sautéed onion	بصل مقلي
+it0940	garlic	ثوم
+it0941	raw garlic	ثوم نيّئ
+it0942	roasted garlic	ثوم مشوي
+it0943	garlic oil	زيت الثوم
+it0944	garlic sprouts	سيقان الثوم الخضراء
+it0945	Chinese chives	كرّاث صيني
+it0946	chives	ثوم معمّر
+it0947	scallion	بصل أخضر
+it0948	shallot	كرّاث أندلسي
+it0949	yellow chives	كرّاث صيني أصفر
+it0952	onion soup	حساء البصل
+it0953	cabbage	ملفوف
+it0954	boiled cabbage	ملفوف مسلوق
+it0955	broccoli	بروكلي
+it0956	cauliflower	قرنبيط
+it0957	Brussels sprouts	كرنب بروكسل
+it0958	kale	كيل
+it0959	napa cabbage	ملفوف صيني
+it0960	bok choy	بوك تشوي
+it0961	mustard greens	أوراق الخردل
+it0962	Chinese broccoli	بروكلي صيني
+it0963	yu choy	يو تشوي
+it0964	daikon	دايكون
+it0965	radish	فجل
+it0966	turnip	لفت
+it0967	watercress	جرجير الماء
+it0968	arugula	جرجير
+it0969	carrot	جزر
+it0970	potato	بطاطس
+it0971	raw potato	بطاطس نيئة
+it0972	boiled potato	بطاطس مسلوقة
+it0973	mashed potato	بطاطس مهروسة
+it0974	sweet potato	بطاطا حلوة
+it0975	roasted sweet potato	بطاطا حلوة مشوية
+it0976	celeriac	كرفس جذري
+it0977	parsnip	جزر أبيض
+it0978	yam	يام
+it0979	taro	قلقاس
+it0980	lotus root	جذر اللوتس
+it0981	bamboo shoot	براعم الخيزران
+it0982	rhubarb	راوند
+it0983	tomato	طماطم
+it0984	ripe tomato	طماطم ناضجة
+it0985	tomato sauce	صلصة طماطم
+it0986	tomato paste	معجون طماطم
+it0987	sun-dried tomato	طماطم مجففة بالشمس
+it0988	eggplant	باذنجان
+it0989	roasted eggplant	باذنجان مشوي
+it0990	green bell pepper	فلفل حلو أخضر
+it0991	red bell pepper	فلفل حلو أحمر
+it0992	roasted bell pepper	فلفل حلو مشوي
+it0994	zucchini	كوسا
+it0995	pumpkin	يقطين
+it0996	winter melon	قرع شتوي
+it0997	bitter melon	قرع مرّ
+it0998	luffa	لوف
+it0999	okra	بامية
+it1000	corn	ذرة
+it1001	sweet corn	ذرة حلوة
+it1002	boiled corn	ذرة مسلوقة
+it1003	canned corn	ذرة معلّبة
+it1004	green peas	بازلاء خضراء
+it1005	canned peas	بازلاء معلّبة
+it1006	fava bean	فول أخضر
+it1007	green beans	فاصوليا خضراء
+it1008	edamame	إدامامي
+it1009	bean sprouts	براعم الفاصوليا
+it1010	spinach	سبانخ
+it1011	lettuce	خس
+it1012	endive	هندباء مجعّدة
+it1013	chicory	شيكوريا
+it1014	celery	كرفس
+it1015	celtuce	خس الساق
+it1016	water spinach	سبانخ الماء
+it1017	chrysanthemum greens	أوراق الأقحوان
+it1018	toon shoots	براعم التون الصيني
+it1019	shepherd's purse	كيس الراعي
+it1020	purslane	رجلة
+it1021	amaranth greens	أوراق القطيفة
+it1022	asparagus	هليون
+it1023	artichoke	خرشوف
+it1024	green olive	زيتون أخضر
+it1025	black olive	زيتون أسود
+it1026	caper	كَبَر
+it1027	tofu	توفو
+it1028	vegetable broth	مرق خضار
+it1029	boiled vegetables	خضار مسلوقة
+it1030	vegetable juice	عصير خضار
+it1031	canned vegetables	خضار معلّبة
+it1032	roasted vegetables	خضار مشوية
+it1033	vegetable stew	يخنة خضار
+it1036	cold dressed vegetables	خضار متبّلة باردة
+it1037	garden salad	سلطة خضراء
+it1038	stir-fried greens	خضار ورقية مقلية بالتحريك
+it1039	mushroom	فطر
+it1040	raw mushroom	فطر نيّئ
+it1041	sautéed mushroom	فطر مقلي
+it1042	shiitake	شيتاكي
+it1043	dried shiitake	شيتاكي مجفف
+it1044	porcini	بورسيني
+it1045	dried porcini	بورسيني مجفف
+it1046	matsutake	ماتسوتاكي
+it1047	chanterelle	شانتريل
+it1048	morel	غوشنة
+it1049	oyster mushroom	فطر محاري
+it1050	enoki	إينوكي
+it1051	wood ear	أذن الخشب
+it1052	snow fungus	فطر الثلج
+it1053	bamboo fungus	فطر الخيزران
+it1054	truffle	كمأة
+it1055	black truffle	كمأة سوداء
+it1056	white truffle	كمأة بيضاء
+it1057	truffle oil	زيت الكمأة
+it1058	mushroom soup	حساء الفطر
+it1059	mycelium	غزل فطري
+it1081	beetroot	شمندر
+it1082	burdock root	جذر الأرقطيون
+it1083	potato skin	قشر البطاطس
+it1086	pu-erh	بو إر
+it1195	cinnamon	قرفة
+it1196	cassia	سليخة
+it1197	Ceylon cinnamon	قرفة سيلان
+it1198	cinnamon sugar	سكر بالقرفة
+it1200	clove	قرنفل
+it1202	nutmeg	جوزة الطيب
+it1203	mace	بسباسة
+it1204	allspice	بهار حلو
+it1205	cardamom	هيل
+it1206	black cardamom	هيل أسود
+it1207	star anise	يانسون نجمي
+it1208	aniseed	يانسون
+it1209	fennel seed	بذور الشمر
+it1210	licorice candy	سكاكر عرق السوس
+it1211	anise liqueur	ليكيور اليانسون
+it1212	caraway	كراوية
+it1213	dill seed	بذور الشبت
+it1214	coriander seed	بذور الكزبرة
+it1215	vanilla	فانيليا
+it1216	vanilla bean	قرن الفانيليا
+it1218	tonka bean	تونكا
+it1220	saffron	زعفران
+it1221	gingerbread spice	توابل خبز الزنجبيل
+it1222	pumpkin spice	توابل اليقطين
+it1223	five-spice	خلطة التوابل الخمس
+it1224	chai spice	توابل الشاي الهندي
+it1225	mulled wine spice	توابل النبيذ الساخن
+it1226	Christmas spices	توابل عيد الميلاد
+it1227	garam masala	غارام ماسالا
+it1228	ras el hanout	راس الحانوت
+it1229	baharat	بهارات
+it1232	cinnamon apple	تفاح بالقرفة
+it1233	spiced honey	عسل بالتوابل
+it1234	spiced tea	شاي متبّل
+it1235	spiced rum	رم متبّل
+it1236	spice cookies	بسكويت التوابل
+it1237	clove-studded orange	برتقالة مرصّعة بالقرنفل
+it1238	cinnamon tea	شاي بالقرفة
+it1239	cardamom coffee	قهوة بالهيل
+it1240	vanilla milkshake	ميلك شيك الفانيليا
+it1241	vanilla latte	لاتيه بالفانيليا
+it1242	cinnamon toast	توست بالقرفة
+it1243	chili pepper	فلفل حار
+it1244	dried chili	فلفل حار مجفف
+it1245	chili powder	مسحوق الفلفل الحار
+it1246	red pepper flakes	رقائق الفلفل الأحمر
+it1247	chipotle	تشيبوتلي
+it1248	smoked paprika	بابريكا مدخّنة
+it1249	paprika	بابريكا
+it1250	cayenne	فلفل كايين
+it1251	habanero	هابانيرو
+it1252	bird's eye chili	فلفل عين الطائر
+it1253	green chili	فلفل حار أخضر
+it1254	chili oil	زيت الفلفل الحار
+it1255	hot sauce	صلصة حارة
+it1257	black pepper	فلفل أسود
+it1258	white pepper	فلفل أبيض
+it1259	green peppercorn	حبّ الفلفل الأخضر
+it1260	pink peppercorn	حبّ الفلفل الوردي
+it1261	long pepper	دار فلفل
+it1262	Sichuan pepper	فلفل سيتشوان
+it1263	green Sichuan pepper	فلفل سيتشوان الأخضر
+it1264	sansho	سانشو
+it1265	cubeb	كبابة
+it1267	ginger	زنجبيل
+it1268	dried ginger	زنجبيل مجفف
+it1269	ginger candy	سكاكر الزنجبيل
+it1270	ginger tea	شاي الزنجبيل
+it1271	galangal	خولنجان
+it1272	turmeric	كركم
+it1273	sand ginger	خولنجان رملي
+it1274	horseradish	فجل حار
+it1275	mustard	خردل
+it1276	yellow mustard	خردل أصفر
+it1277	Dijon mustard	خردل ديجون
+it1278	mustard seed	بذور الخردل
+it1279	wasabi	واسابي
+it1280	mustard oil	زيت الخردل
+it1281	cumin	كمون
+it1282	nigella	حبة البركة
+it1283	fenugreek	حلبة
+it1284	celery seed	بذور الكرفس
+it1285	asafoetida	حلتيت
+it1286	curry powder	مسحوق الكاري
+it1287	curry	كاري
+it1288	red curry paste	معجون الكاري الأحمر
+it1289	green curry paste	معجون الكاري الأخضر
+it1290	mala	مالا
+it1291	hotpot base	أساس القدر الساخن
+it1292	thirteen-spice	خلطة التوابل الثلاث عشرة
+it1294	horseradish sauce	صلصة الفجل الحار
+it1295	salt and pepper	ملح وفلفل
+it1296	harissa	هريسة
+it1297	gochugaru	غوتشوغارو
+it1298	spicy peanuts	فول سوداني حار
+it1299	chili candy	سكاكر الفلفل الحار
+it1300	chili chocolate	شوكولاتة بالفلفل الحار
+it1301	chili threads	خيوط الفلفل الحار
+it1302	pickled chili chicken feet	أقدام دجاج بالفلفل المخلل
+it1303	almond	لوز
+it1304	toasted almond	لوز محمّص
+it1305	bitter almond	لوز مرّ
+it1307	marzipan	مرصبان
+it1308	almond milk	حليب اللوز
+it1309	walnut	جوز
+it1310	hazelnut	بندق
+it1311	roasted hazelnut	بندق محمّص
+it1312	hazelnut spread	كريمة البندق
+it1313	cashew	كاجو
+it1314	pistachio	فستق
+it1315	pine nut	حبّ الصنوبر
+it1316	macadamia	ماكاداميا
+it1317	pecan	بيكان
+it1318	Brazil nut	جوز برازيلي
+it1319	chestnut	كستناء
+it1320	roasted chestnut	كستناء مشوية
+it1321	sugar-roasted chestnut	كستناء محمّصة بالسكر
+it1322	chestnut purée	هريس الكستناء
+it1323	ginkgo nut	جوز الجنكة
+it1324	peanut	فول سوداني
+it1325	roasted peanut	فول سوداني محمّص
+it1326	peanut butter	زبدة الفول السوداني
+it1328	peanut brittle	حلوى الفول السوداني الهشّة
+it1329	peanut oil	زيت الفول السوداني
+it1330	soybean	فول الصويا
+it1331	roasted soybean	فول صويا محمّص
+it1332	kinako	كيناكو
+it1333	chickpea	حمّص
+it1334	lentil	عدس
+it1335	red bean	فاصوليا أدزوكي
+it1336	red bean paste	معجون الفاصوليا الحمراء
+it1337	mung bean	ماش
+it1338	sesame	سمسم
+it1339	toasted sesame	سمسم محمّص
+it1340	black sesame	سمسم أسود
+it1341	sesame oil	زيت السمسم
+it1342	tahini	طحينة
+it1343	sunflower seeds	بذور دوار الشمس
+it1344	pumpkin seeds	بذور اليقطين
+it1345	poppy seed	بذور الخشخاش
+it1346	flaxseed	بذور الكتان
+it1347	walnut oil	زيت الجوز
+it1348	rapeseed oil	زيت السلجم
+it1349	olive oil	زيت زيتون
+it1350	sunflower oil	زيت دوار الشمس
+it1351	raw nuts	مكسرات نيئة
+it1352	rancid nuts	مكسرات زنخة
+it1353	nut skin	قشرة المكسرات الرقيقة
+it1355	nut cake	كعكة المكسرات
+it1356	nut chocolate	شوكولاتة بالمكسرات
+it1357	almond biscotti	بسكوتي باللوز
+it1358	peanut soup	حساء الفول السوداني
+it1359	walnut pastry	معجّنات الجوز
+it1360	black sesame paste	معجون السمسم الأسود
+it1361	nutty granola	غرانولا بالمكسرات
+it1362	bread	خبز
+it1363	bread crust	قشرة الخبز
+it1364	toast	توست
+it1365	baguette	باغيت
+it1366	whole wheat bread	خبز القمح الكامل
+it1367	rye bread	خبز الجاودار
+it1368	steamed bun	خبز صيني بالبخار
+it1370	dough	عجين
+it1371	biscuit	بسكويت
+it1372	cookie	كوكيز
+it1373	cracker	بسكويت مالح
+it1374	waffle	وافل
+it1375	pancake	فطيرة محلاة
+it1376	cake	كعكة
+it1377	sponge cake	كعك إسفنجي
+it1378	egg tart	تارت البيض
+it1379	croissant	كرواسون
+it1380	pie crust	قشرة الفطيرة
+it1381	apple pie	فطيرة التفاح
+it1382	cinnamon roll	لفائف القرفة
+it1383	blueberry muffin	مافن بالتوت الأزرق
+it1384	tortilla	تورتيلا
+it1385	flatbread	خبز مسطّح
+it1386	sesame flatbread	خبز مسطّح بالسمسم
+it1387	youtiao	عجين مقلي صيني يوتياو
+it1388	cooked rice	أرز مطبوخ
+it1389	scorched rice	قشرة أرز محمّرة
+it1390	jasmine rice	أرز الياسمين
+it1391	glutinous rice	أرز دبق
+it1392	popcorn	فشار
+it1393	oatmeal	شوفان مطبوخ
+it1394	porridge	عصيدة الشوفان
+it1395	cereal	حبوب
+it1396	cornflakes	رقائق الذرة
+it1397	rice bran	نخالة الأرز
+it1398	malt	ملت
+it1399	toasted malt	ملت محمّص
+it1401	wheat	قمح
+it1402	flour	دقيق
+it1403	buckwheat	حنطة سوداء
+it1404	soba	سوبا
+it1405	roasted buckwheat tea	شاي الحنطة السوداء المحمّصة
+it1406	genmaicha	غينمايتشا
+it1407	roasted barley tea	شاي الشعير المحمّص
+it1408	toasted oats	شوفان محمّص
+it1409	roasted corn	ذرة مشوية
+it1410	hojicha	هوجيتشا
+it1411	coffee	قهوة
+it1412	roasted coffee beans	حبوب قهوة محمّصة
+it1413	freshly ground coffee	قهوة مطحونة للتوّ
+it1414	espresso	إسبريسو
+it1415	dark roast coffee	قهوة داكنة التحميص
+it1416	light roast coffee	قهوة فاتحة التحميص
+it1417	cold brew	قهوة منقوعة على البارد
+it1418	instant coffee	قهوة سريعة الذوبان
+it1419	coffee grounds	ثفل القهوة
+it1421	cocoa	كاكاو
+it1422	cocoa bean	حبوب الكاكاو
+it1423	chocolate	شوكولاتة
+it1424	dark chocolate	شوكولاتة داكنة
+it1425	milk chocolate	شوكولاتة بالحليب
+it1426	hot chocolate	شوكولاتة ساخنة
+it1427	cacao nibs	كسارة الكاكاو
+it1428	pizza	بيتزا
+it1429	baked potato	بطاطس مشوية
+it1430	french fries	بطاطس مقلية
+it1431	potato chips	رقائق البطاطس
+it1432	fried food	مقليات
+it1433	fried dough	عجين مقلي
+it1434	doughnut	دونات
+it1435	frying oil	زيت القلي
+it1438	mooncake	كعكة القمر
+it1439	Chinese shortbread	غريبة صينية
+it1440	egg roll wafer	لفائف البيض الرقيقة
+it1441	wafer	ويفر
+it1442	scone	سكون
+it1443	butter cookie	بسكويت الزبدة
+it1444	gingerbread	خبز الزنجبيل
+it1445	brownie	براوني
+it1446	pretzel	بريتزل
+it1447	bagel	بيغل
+it1448	English muffin	مافن إنجليزي
+it1449	crumpet	كرمبت
+it1450	meringue	ميرينغ
+it1451	macaron	ماكارون
+it1452	sesame ball	كرة السمسم المقلية
+it1453	fried dumpling	زلابية مقلية
+it1454	baked bun	خبز محشو مخبوز
+it1455	scallion pancake	فطيرة البصل الأخضر
+it1456	caramel	كراميل
+it1457	light caramel	كراميل فاتح
+it1458	dark caramel	كراميل داكن
+it1459	caramelized sugar	سكر مكرمل
+it1460	caramel sauce	صلصة الكراميل
+it1461	toffee	توفي
+it1462	butterscotch	بترسكوتش
+it1463	nougat	نوغا
+it1464	crème brûlée	كريم بروليه
+it1465	burnt sugar	سكر محروق
+it1466	brown sugar	سكر بني
+it1467	muscovado	سكر مسكوفادو
+it1468	maple syrup	شراب القيقب
+it1469	maple sugar	سكر القيقب
+it1470	molasses	دبس السكر
+it1471	syrup	شراب محلّى
+it1472	golden syrup	شراب السكر الذهبي
+it1473	maltose	مالتوز
+it1474	cane sugar	سكر القصب
+it1475	sugarcane juice	عصير قصب السكر
+it1476	palm sugar	سكر النخيل
+it1478	brown sugar boba	بوبا بالسكر البني
+it1479	icing	سكر التزيين
+it1480	glaze	طبقة تلميع محلّاة
+it1481	honey	عسل
+it1482	buckwheat honey	عسل الحنطة السوداء
+it1483	acacia honey	عسل الأكاسيا
+it1484	honeycomb	قرص العسل
+it1485	mead	نبيذ العسل
+it1486	honey cake	كعكة العسل
+it1487	longan honey	عسل اللونغان
+it1488	manuka honey	عسل المانوكا
+it1489	candy	حلوى
+it1490	hard candy	سكاكر صلبة
+it1491	cotton candy	غزل البنات
+it1492	marshmallow	مارشميلو
+it1493	toasted marshmallow	مارشميلو مشوي
+it1494	gummy candy	حلوى مطاطية
+it1495	milk candy	حلوى الحليب
+it1496	candied hawthorn	زعرور مكرمل
+it1497	candied nuts	مكسرات مسكّرة
+it1498	toffee apple	تفاح بالتوفي
+it1499	pulled sugar	سكر مسحوب
+it1500	dragon beard candy	حلوى لحية التنين
+it1501	caramel popcorn	فشار بالكراميل
+it1502	caramelized onion	بصل مكرمل
+it1503	caramelized banana	موز مكرمل
+it1504	grilled pineapple	أناناس مشوي
+it1505	caramel apple	تفاح بالكراميل
+it1506	candied sweet potato	بطاطا حلوة مكرملة
+it1507	roasted carrot	جزر مشوي
+it1508	roasted pumpkin	يقطين مشوي
+it1509	caramel milk tea	شاي بالحليب والكراميل
+it1510	caramel macchiato	ماكياتو الكراميل
+it1516	milk	حليب
+it1517	warm milk	حليب دافئ
+it1518	scalded milk	حليب مغلي
+it1519	milk powder	حليب مجفف
+it1520	condensed milk	حليب مكثف
+it1521	evaporated milk	حليب مبخّر
+it1522	cream	قشدة
+it1523	whipped cream	كريمة مخفوقة
+it1524	sour cream	قشدة حامضة
+it1525	butter	زبدة
+it1526	melted butter	زبدة مذابة
+it1527	brown butter	زبدة محمّرة
+it1528	ghee	سمن
+it1530	milk fat	دهن الحليب
+it1531	milk skin	قشرة الحليب
+it1533	goat milk	حليب الماعز
+it1534	breast milk	حليب الأم
+it1535	infant formula	حليب الرضّع الصناعي
+it1536	cheese	جبن
+it1537	fresh cheese	جبن طازج
+it1538	cheddar	شيدر
+it1539	Parmesan	بارميزان
+it1540	Brie	بري
+it1541	Camembert	كاممبير
+it1542	blue cheese	جبن أزرق
+it1543	goat cheese	جبن الماعز
+it1544	sheep cheese	جبن الأغنام
+it1545	mozzarella	موزاريلا
+it1546	cream cheese	جبن كريمي
+it1547	Swiss cheese	جبن سويسري
+it1548	washed-rind cheese	جبن مغسول القشرة
+it1549	stinky cheese	جبن نتن الرائحة
+it1550	cheese rind	قشرة الجبن
+it1551	melted cheese	جبن مذاب
+it1552	baked cheese	جبن مخبوز
+it1553	cheesecake	تشيز كيك
+it1554	fondue	فوندو
+it1555	dried milk curd	خثارة حليب مجففة
+it1556	yogurt	زبادي
+it1557	fruit yogurt	زبادي بالفواكه
+it1558	kefir	كفير
+it1559	buttermilk	مخيض
+it1560	whey	مصل اللبن
+it1561	kumis	كوميس
+it1562	sour milk	حليب حامض
+it1563	spoiled milk	حليب فاسد
+it1564	milkshake	ميلك شيك
+it1565	ice cream	مثلجات
+it1566	vanilla ice cream	مثلجات الفانيليا
+it1567	milk tea	شاي بالحليب
+it1568	latte	لاتيه
+it1569	custard	كاسترد
+it1570	custard pudding	بودينغ الكاسترد
+it1571	cream cake	كعكة بالكريمة
+it1572	cream puff	بروفيترول
+it1573	vanilla cream	كريمة الفانيليا
+it1574	cream soup	حساء كريمي
+it1575	béchamel	بشاميل
+it1576	butter tea	شاي بالزبدة
+it1577	milk pudding	بودينغ الحليب
+it1578	creamy pasta	معكرونة كريمية
+it1580	soy milk	حليب الصويا
+it1581	oat milk	حليب الشوفان
+it1582	rice milk	حليب الأرز
+it1583	cashew milk	حليب الكاجو
+it1584	wine	نبيذ
+it1585	red wine	نبيذ أحمر
+it1586	white wine	نبيذ أبيض
+it1587	sparkling wine	نبيذ فوّار
+it1588	champagne	شمبانيا
+it1589	lees	رواسب خميرة النبيذ
+it1590	aged wine	نبيذ معتّق
+it1591	sherry	شيري
+it1592	port	بورت
+it1593	Madeira	ماديرا
+it1594	vermouth	فيرموث
+it1595	cider	سيدر
+it1596	perry	نبيذ الكمثرى
+it1597	umeshu	أوميشو
+it1598	fruit wine	نبيذ الفواكه
+it1599	Brettanomyces	خميرة بريتانومايسس
+it1600	volatile acidity	حموضة طيّارة
+it1602	rice wine	نبيذ الأرز
+it1603	Shaoxing wine	نبيذ شاوشينغ
+it1604	sake	ساكي
+it1605	sweet fermented rice	أرز مخمّر حلو
+it1606	makgeolli	ماكغولي
+it1607	baijiu	بايجيو
+it1608	sauce-aroma baijiu	بايجيو بعبق الصلصة
+it1609	strong-aroma baijiu	بايجيو قوي العبق
+it1610	light-aroma baijiu	بايجيو خفيف العبق
+it1611	sorghum spirit	مشروب الذرة الرفيعة المقطّر
+it1612	shochu	شوتشو
+it1613	whisky	ويسكي
+it1614	bourbon	بوربون
+it1615	rum	رم
+it1616	brandy	براندي
+it1617	cognac	كونياك
+it1618	gin	جن
+it1619	vodka	فودكا
+it1620	tequila	تيكيلا
+it1621	liqueur	ليكيور
+it1625	beer	جعة
+it1626	lager	لاغر
+it1627	ale	إيل
+it1628	IPA	آي بي إيه
+it1629	stout	ستاوت
+it1630	wheat beer	جعة القمح
+it1631	sour beer	جعة حامضة
+it1632	hops	حشيشة الدينار
+it1633	yeast	خميرة
+it1634	baker's yeast	خميرة الخبز
+it1635	brewer's yeast	خميرة الجعة
+it1636	yeast extract	خلاصة الخميرة
+it1637	sourdough	عجين مخمّر طبيعي
+it1638	rising dough	عجين يختمر
+it1639	spent grain	تفل الشعير
+it1640	kvass	كفاس
+it1642	vinegar	خل
+it1643	white vinegar	خل أبيض
+it1644	rice vinegar	خل الأرز
+it1645	aged black vinegar	خل أسود معتّق
+it1646	balsamic vinegar	خل بلسمي
+it1647	apple cider vinegar	خل التفاح
+it1648	red wine vinegar	خل النبيذ الأحمر
+it1650	sauerkraut	ملفوف مخلل
+it1651	kimchi	كيمتشي
+it1652	pickles	مخللات الخيار
+it1653	pickled chili	فلفل حار مخلل
+it1654	fermented bamboo shoot	براعم خيزران مخمّرة
+it1655	pickled long beans	لوبيا مخللة
+it1656	preserved mustard greens	أوراق خردل محفوظة
+it1657	zha cai	تشا تساي
+it1658	dried radish pickle	مخلل الفجل المجفف
+it1659	sour broth	مرق حامض
+it1660	kombucha	كومبوتشا
+it1661	soy sauce	صلصة الصويا
+it1662	light soy sauce	صلصة صويا فاتحة
+it1663	dark soy sauce	صلصة صويا داكنة
+it1664	miso	ميسو
+it1665	doubanjiang	دوبانجيانغ
+it1666	fermented black beans	فاصوليا سوداء مخمّرة
+it1667	fermented tofu	توفو مخمّر
+it1668	stinky tofu	توفو نتن
+it1669	natto	ناتو
+it1670	tempeh	تيمبيه
+it1671	sweet bean paste	معجون الدقيق الحلو المخمّر
+it1672	yellow soybean paste	معجون الصويا الأصفر
+it1673	green tea	شاي أخضر
+it1674	black tea	شاي أسود
+it1675	oolong	أولونغ
+it1676	Tieguanyin	تيه غوان ين
+it1677	rock oolong	أولونغ الصخور
+it1678	white tea	شاي أبيض
+it1679	dark tea	شاي داكن مخمّر
+it1680	Earl Grey	إيرل غراي
+it1681	yerba mate	يربا متة
+it1682	aged tea	شاي معتّق
+it1683	tea egg	بيض بالشاي
+it1701	fermented batter	عجين سائل مخمّر
+it1702	mash	هريس التخمير
+it1703	beef	لحم بقر
+it1704	raw beef	لحم بقر نيّئ
+it1705	roast beef	لحم بقر مشوي
+it1706	steak	شريحة لحم
+it1707	seared steak	شريحة لحم محمّرة
+it1708	beef broth	مرق البقر
+it1709	beef tallow	شحم البقر
+it1710	beef jerky	لحم بقر مقدد
+it1711	lamb	لحم ضأن
+it1713	grilled lamb	ضأن مشوي
+it1714	pork	لحم خنزير
+it1715	roast pork	لحم خنزير مشوي
+it1716	lard	شحم الخنزير
+it1717	pork belly	بطن الخنزير
+it1718	bacon	بيكون
+it1719	ham	فخذ خنزير مقدد
+it1720	Jinhua ham	جامبون جينهوا
+it1721	jamón ibérico	جامون إيبيريكو
+it1722	sausage	نقانق
+it1723	Chinese sausage	نقانق صينية
+it1724	salami	سلامي
+it1725	pork floss	خيوط لحم الخنزير المجففة
+it1726	dried meat slices	شرائح لحم مجففة
+it1727	venison	لحم الغزال
+it1728	game	لحوم الصيد
+it1729	chicken	دجاج
+it1730	roast chicken	دجاج مشوي
+it1731	chicken soup	حساء الدجاج
+it1732	chicken skin	جلد الدجاج
+it1733	fried chicken	دجاج مقلي
+it1734	duck	بط
+it1735	roast duck	بط مشوي
+it1736	foie gras	كبد الإوز
+it1737	egg	بيض
+it1738	boiled egg	بيض مسلوق
+it1739	fried egg	بيض مقلي
+it1740	egg yolk	صفار البيض
+it1741	salted egg	بيض مملّح
+it1742	century egg	بيض مئوي
+it1743	offal	أحشاء
+it1744	liver	كبد
+it1745	blood	دم
+it1746	bone	عظم
+it1747	bone broth	مرق العظام
+it1748	stock	مرق مركّز
+it1749	gravy	صلصة اللحم
+it1750	braising liquid	سائل التسبيك الصيني
+it1751	braised pork	لحم خنزير مسبّك
+it1752	red-braised pork	بطن خنزير بصلصة الصويا الحمراء
+it1753	stewed meat	لحم مطبوخ بالمرق
+it1754	minced meat	لحم مفروم
+it1755	hamburger	همبرغر
+it1756	barbecue	شواء
+it1757	kebab	كباب
+it1758	raw meat	لحم نيّئ
+it1760	animal fat	دهن حيواني
+it1762	chicken bouillon	مسحوق مرق الدجاج
+it1819	liquid smoke	دخان سائل
+it1820	smoked meat	لحم مدخّن
+it1821	smoked cured pork	لحم خنزير مقدد مدخّن
+it1822	smoked fish	سمك مدخّن
+it1823	smoked salmon	سلمون مدخّن
+it1824	smoked cheese	جبن مدخّن
+it1825	lapsang souchong	لابسانغ سوشونغ
+it1826	peaty whisky	ويسكي خثّي
+it1827	peat smoke	دخان الخث
+it1828	mezcal	ميزكال
+it1829	smoked salt	ملح مدخّن
+it1830	tea-smoked duck	بط مدخّن بالشاي
+it1831	smoked almonds	لوز مدخّن
+it1832	smoked maple	شراب قيقب مدخّن
+it1833	smoked olive oil	زيت زيتون مدخّن
+it1871	sea salt	ملح البحر
+it1874	seaweed	أعشاب بحرية
+it1875	nori	نوري
+it1876	kelp	عشب الكيلب
+it1877	wakame	واكامي
+it1885	ice	جليد
+it1891	fish	سمك
+it1892	raw fish	سمك نيّئ
+it1894	salmon	سلمون
+it1895	tuna	تونة
+it1896	sardine	سردين
+it1897	anchovy	أنشوجة
+it1898	mackerel	ماكريل
+it1899	eel	أنقليس
+it1900	grilled fish	سمك مشوي
+it1901	poached fish	سمك مسلوق
+it1902	fish soup	حساء السمك
+it1903	fish sauce	صلصة السمك
+it1904	dried fish	سمك مجفف
+it1905	salted fish	سمك مملّح
+it1906	fish roe	بيض السمك
+it1907	caviar	كافيار
+it1908	mentaiko	مينتايكو
+it1909	fish oil	زيت السمك
+it1911	fermented fish	سمك مخمّر
+it1912	rotten fish	سمك متعفّن
+it1913	freshwater fish	سمك المياه العذبة
+it1915	sushi	سوشي
+it1916	fish ball	كرة سمك
+it1917	shrimp	روبيان
+it1918	grilled shrimp	روبيان مشوي
+it1919	dried shrimp	روبيان مجفف
+it1920	shrimp paste	معجون الروبيان
+it1921	crab	سلطعون
+it1922	crab roe	بيض السلطعون
+it1923	lobster	كركند
+it1924	shellfish	صدفيات
+it1925	oyster	محار
+it1926	oyster sauce	صلصة المحار
+it1927	clam	بطلينوس
+it1928	scallop	أسقلوب
+it1929	mussel	بلح البحر
+it1930	squid	حبّار
+it1931	grilled squid	حبّار مشوي
+it1932	octopus	أخطبوط
+it1933	sea urchin	قنفذ البحر
+it1934	sea cucumber	خيار البحر
+it1937	seafood bisque	حساء ثمار البحر الكريمي
+it1946	salt	ملح
+it1953	mineral water	ماء معدني
+it1954	sparkling water	ماء فوّار
+fd0001	brown rice	أرز بنّي
+fd0002	fried rice	أرز مقلي
+fd0003	egg fried rice	أرز مقلي بالبيض
+fd0004	sushi rice	أرز السوشي
+fd0005	rice ball	كرات الأرز
+fd0006	rice bowl with topping	وعاء أرز مع إضافات
+fd0007	curry rice	أرز بالكاري
+fd0008	bibimbap	بيبيمباب
+fd0009	claypot rice	أرز في قدر فخاري
+fd0010	Hainanese chicken rice	أرز هاينان بالدجاج
+fd0011	coconut rice (nasi lemak)	أرز بحليب جوز الهند
+fd0012	biryani	برياني
+fd0013	pilaf	أرز بيلاف
+fd0014	paella	باييا
+fd0015	risotto	ريزوتو
+fd0016	sticky rice	أرز دبق بالبخار
+fd0017	eight-treasure rice	أرز الكنوز الثمانية
+fd0018	zongzi	زونغزي
+fd0019	black rice	أرز أسود
+fd0020	mixed-grain rice	أرز بالحبوب المشكّلة
+fd0021	turmeric rice	أرز بالكركم
+fd0022	saffron rice	أرز بالزعفران
+fd0023	rice and beans	أرز بالفاصوليا
+fd0024	tomato rice (jollof)	أرز جولوف
+fd0025	rice with tea (ochazuke)	أرز بالشاي
+fd0026	day-old rice	أرز بايت
+fd0027	sliced rice cake	شرائح كعك الأرز
+fd0028	stuffed vine leaves	ورق عنب محشو
+fd0029	rice in a leaf parcel	أرز ملفوف بورق الشجر
+fd0030	wheat noodles	نودلز القمح
+fd0031	ramen	رامن
+fd0032	hand-pulled beef noodles	نودلز مسحوبة بلحم البقر
+fd0033	beef noodle soup	شوربة نودلز بلحم البقر
+fd0034	knife-cut noodles	نودلز مقطوعة بالسكين
+fd0035	noodles with soybean paste	نودلز بمعجون الصويا
+fd0036	dandan noodles	نودلز دان دان
+fd0037	hot dry noodles	نودلز ووهان بالسمسم
+fd0038	Korean cold noodles	نودلز كورية باردة
+fd0039	fried noodles	نودلز مقلية
+fd0040	instant noodles	نودلز سريعة التحضير
+fd0041	rice noodles	نودلز الأرز
+fd0042	rice vermicelli	شعيرية الأرز
+fd0043	flat rice noodles	نودلز أرز عريضة
+fd0044	pho	شوربة فو
+fd0045	pad thai	باد تاي
+fd0046	laksa	لاكسا
+fd0047	glass noodles	نودلز زجاجية
+fd0048	somen noodles	نودلز سومن
+fd0049	cold soba	سوبا باردة
+fd0050	hot and sour noodles	نودلز حامضة حارة
+fd0051	river snail noodles	نودلز بحلزون النهر
+fd0052	spaghetti	سباغيتي
+fd0053	macaroni	معكرونة
+fd0054	lasagne	لازانيا
+fd0055	pasta with tomato sauce	معكرونة بصلصة الطماطم
+fd0056	spaghetti bolognese	سباغيتي بولونيز
+fd0057	carbonara	كاربونارا
+fd0058	pasta with pesto	معكرونة بالبيستو
+fd0059	garlic and oil pasta	معكرونة بالثوم والزيت
+fd0060	macaroni cheese	معكرونة بالجبن
+fd0061	tortellini	تورتيليني
+fd0062	ravioli	رافيولي
+fd0063	gnocchi	نيوكي
+fd0064	couscous	كسكس
+fd0065	egg noodles	نودلز البيض
+fd0066	spätzle	شبيتزله
+fd0067	dumplings	زلابية صينية
+fd0069	steamed dumplings	زلابية صينية بالبخار
+fd0070	wonton	ونتون
+fd0071	pan-fried pork buns	خبز محشو بالخنزير محمّر
+fd0072	steamed stuffed buns	خبز محشو بالبخار
+fd0073	barbecue pork buns	خبز محشو بلحم الخنزير المشوي
+fd0074	red bean buns	خبز محشو بالفاصوليا الحمراء
+fd0075	steamed twisted rolls	لفائف خبز مجدولة بالبخار
+fd0076	shumai	شوماي
+fd0077	prawn dumplings	زلابية الروبيان
+fd0078	rice noodle rolls	لفائف نودلز الأرز
+fd0079	pelmeni	بيلميني
+fd0080	pierogi	بيروغي
+fd0081	khinkali	خينكالي
+fd0082	manti	مانتي
+fd0083	momo	مومو
+fd0084	samosa	سمبوسة
+fd0085	empanada	إمبانادا
+fd0086	tamales	تامالي
+fd0087	spring rolls	سبرنغ رول
+fd0088	fresh summer rolls	لفائف ورق الأرز الطازجة
+fd0089	piroshki	بيروشكي
+fd0090	white bread	خبز أبيض
+fd0092	sourdough bread	خبز الساوردو
+fd0093	brioche	بريوش
+fd0094	ciabatta	تشاباتا
+fd0095	focaccia	فوكاتشا
+fd0096	pita	خبز عربي
+fd0097	naan	نان
+fd0098	chapati	شباتي
+fd0099	roti canai	روتي كاناي
+fd0100	dosa	دوسا
+fd0101	tacos	تاكو
+fd0102	burrito	بوريتو
+fd0103	quesadilla	كيساديا
+fd0104	jianbing	جيانبينغ
+fd0105	flaky scallion pancake	فطيرة بصل أخضر مورّقة
+fd0106	roujiamo	ساندويتش صيني باللحم
+fd0107	sandwich	ساندويتش
+fd0108	ham sandwich	ساندويتش جامبون
+fd0109	grilled cheese sandwich	ساندويتش جبن محمّص
+fd0110	baguette sandwich	ساندويتش باغيت
+fd0111	banh mi	بان مي
+fd0112	club sandwich	كلوب ساندويتش
+fd0113	avocado toast	توست بالأفوكادو
+fd0114	garlic bread	خبز بالثوم
+fd0115	cornbread	خبز الذرة
+fd0116	rusks	بقسماط
+fd0117	breadcrumbs	فتات الخبز
+fd0118	croutons	مكعبات خبز محمّص
+fd0119	leavened flatbread	خبز مسطّح مخمّر
+fd0120	savoury egg crepe	كريب البيض المالح
+fd0121	crepes	كريب
+fd0122	French toast	توست فرنسي
+fd0123	tea sandwiches	ساندويتشات الشاي
+fd0124	calzone	كالزوني
+fd0125	pide	بيدا تركية
+fd0126	simit	سميط
+fd0127	plain rice porridge	عصيدة الأرز السادة
+fd0128	century egg and pork congee	عصيدة الأرز بالخنزير والبيض المئوي
+fd0129	millet porridge	عصيدة الدخن
+fd0130	eight-treasure porridge	عصيدة الكنوز الثمانية
+fd0131	mung bean porridge	عصيدة الماش
+fd0132	maize porridge	عصيدة الذرة
+fd0133	polenta	بولينتا
+fd0134	semolina porridge	عصيدة السميد
+fd0135	buckwheat kasha	عصيدة الحنطة السوداء
+fd0136	ground rice gruel	عصيدة الأرز المطحون
+fd0137	oatmeal with milk	شوفان بالحليب
+fd0138	overnight oats	شوفان منقوع ليلة
+fd0139	muesli	موسلي
+fd0140	granola	غرانولا
+fd0141	breakfast cereal	حبوب الإفطار
+fd0142	tsampa	تسامبا
+fd0143	clear broth	مرق صافٍ
+fd0144	tomato and egg soup	شوربة الطماطم بالبيض
+fd0145	seaweed egg soup	شوربة الأعشاب البحرية بالبيض
+fd0146	hot and sour soup	شوربة حامضة حارة
+fd0147	miso soup	شوربة الميسو
+fd0148	sweetcorn soup	شوربة الذرة
+fd0149	pumpkin soup	شوربة اليقطين
+fd0150	cream of mushroom soup	شوربة الفطر بالكريمة
+fd0151	tomato soup	شوربة الطماطم
+fd0152	potato soup	شوربة البطاطس
+fd0153	gazpacho	غازباتشو
+fd0154	borscht	بورش
+fd0155	clam chowder	شوربة البطلينوس بالكريمة
+fd0156	bisque	بيسك
+fd0157	bouillabaisse	بويابيس
+fd0158	tom yum	توم يام
+fd0159	coconut chicken soup	شوربة الدجاج بجوز الهند
+fd0160	minestrone	مينستروني
+fd0161	lentil soup	شوربة العدس
+fd0162	bean soup	شوربة الفاصوليا
+fd0163	pork rib soup	شوربة ضلوع الخنزير
+fd0164	oxtail soup	شوربة ذيل الثور
+fd0165	ginseng chicken soup	شوربة الدجاج بالجنسنغ
+fd0166	tripe soup	شوربة الكرشة
+fd0167	mutton soup	شوربة لحم الغنم
+fd0168	fish head soup	شوربة رأس السمك
+fd0169	harira	حريرة
+fd0170	yoghurt soup	شوربة اللبن
+fd0171	soup with dough pieces	شوربة قطع العجين
+fd0172	French onion soup with cheese	شوربة البصل الفرنسية بالجبن
+fd0173	beef stew	يخنة لحم البقر
+fd0174	beef bourguignon	لحم بقر بالنبيذ الأحمر
+fd0175	goulash	غولاش
+fd0176	braised beef brisket	صدر بقر مطهو ببطء
+fd0177	beef and potato stew	يخنة البطاطس بلحم البقر
+fd0178	chicken and mushroom stew	يخنة الدجاج بالفطر
+fd0179	coq au vin	دجاج بالنبيذ الأحمر
+fd0180	tagine	طاجن
+fd0181	tofu in clay pot	توفو في قدر فخاري
+fd0182	doenjang jjigae	يخنة الدوينجانغ
+fd0183	kimchi stew	يخنة الكيمتشي
+fd0184	army stew	يخنة الجيش الكورية
+fd0185	soft tofu stew	يخنة التوفو الطري
+fd0186	sukiyaki	سوكياكي
+fd0187	oden	أودن
+fd0188	cassoulet	كاسوليه
+fd0189	feijoada	فيجوادا
+fd0190	chilli con carne	تشيلي كون كارني
+fd0191	Irish stew	يخنة أيرلندية
+fd0192	ratatouille	راتاتوي
+fd0193	mixed vegetable stew	يخنة خضار مشكّلة
+fd0194	pork belly with preserved greens	بطن الخنزير بالخردل المجفف
+fd0195	steamed pork with rice flour	لحم خنزير بالبخار مع دقيق الأرز
+fd0196	braised pork meatballs	كرات لحم الخنزير المسبّكة
+fd0197	stewed beans	فاصوليا مطبوخة
+fd0198	chickpea stew	يخنة الحمّص
+fd0199	cassava leaf stew	يخنة ورق الكسافا
+fd0200	groundnut stew	يخنة الفول السوداني
+fd0201	casserole	صينية يخنة بالفرن
+fd0202	clear-broth hotpot	قدر ساخن بمرق صافٍ
+fd0203	mala hotpot	قدر مالا الساخن
+fd0204	malatang	مالاتانغ
+fd0205	lamb hotpot	قدر ساخن بلحم الضأن
+fd0206	shabu-shabu	شابو شابو
+fd0207	maocai	ماوتساي
+fd0208	Japanese curry	كاري ياباني
+fd0209	butter chicken	دجاج بالزبدة
+fd0210	chicken tikka masala	دجاج تكا ماسالا
+fd0211	green curry with chicken	كاري أخضر بالدجاج
+fd0212	red curry with beef	كاري أحمر بلحم البقر
+fd0213	massaman curry	كاري ماسامان
+fd0214	rendang	ريندانغ
+fd0215	dal	دال
+fd0216	palak paneer	بالاك بانير
+fd0217	chana masala	تشانا ماسالا
+fd0218	fish curry	كاري السمك
+fd0219	aloo gobi	ألو غوبي
+fd0220	sweet and sour ribs	ضلوع بصلصة حلوة حامضة
+fd0221	sweet and sour pork	لحم خنزير بصلصة حلوة حامضة
+fd0222	twice-cooked pork	لحم خنزير مطبوخ مرتين
+fd0223	shredded pork in garlic sauce	شرائح خنزير بصلصة الثوم
+fd0224	kung pao chicken	دجاج كونغ باو
+fd0225	chicken with dried chillies	دجاج بالفلفل الحار المجفف
+fd0226	three-cup chicken	دجاج الأكواب الثلاثة
+fd0227	poached chicken	دجاج مسلوق
+fd0228	salt-baked chicken	دجاج مخبوز في الملح
+fd0229	chicken in chilli oil	دجاج بزيت الفلفل الحار
+fd0230	char siu	تشار سيو
+fd0231	Peking duck	بط بكين
+fd0232	Dongpo pork	خنزير دونغبو
+fd0233	pork with green peppers	لحم خنزير بالفلفل الأخضر
+fd0234	cumin lamb	لحم ضأن بالكمون
+fd0235	beef in chilli broth	لحم بقر بمرق الفلفل الحار
+fd0236	sizzling beef	لحم بقر على صاج ساخن
+fd0237	tonkatsu	تونكاتسو
+fd0238	schnitzel	شنيتزل
+fd0239	meatballs	كرات اللحم
+fd0240	meat loaf	رغيف اللحم
+fd0241	hamburg steak	ستيك لحم مفروم ياباني
+fd0242	teriyaki chicken	دجاج ترياكي
+fd0243	fried chicken pieces	قطع الدجاج المقلي
+fd0244	karaage	كاراغي
+fd0245	Korean barbecue	شواء كوري
+fd0246	grilled ribs	ضلوع مشوية
+fd0247	lamb chops	ريش ضأن
+fd0248	pork chop	ريش خنزير
+fd0249	roast leg of lamb	فخذ ضأن بالفرن
+fd0250	roast suckling pig	خنزير رضيع مشوي
+fd0251	roast pork knuckle	كوع خنزير مشوي
+fd0252	doner kebab	دونر كباب
+fd0253	shawarma	شاورما
+fd0254	chicken skewers	شيش طاووق
+fd0255	satay	ساتيه
+fd0256	tandoori chicken	دجاج تندوري
+fd0257	lemon chicken	دجاج بالليمون
+fd0258	pig's trotters	أقدام الخنزير
+fd0259	chicken feet	أقدام الدجاج
+fd0260	beef tongue	لسان البقر
+fd0261	tripe	كرشة
+fd0262	pig's ears	آذان الخنزير
+fd0263	chicken breast	صدر الدجاج
+fd0264	chicken thigh	فخذ الدجاج
+fd0265	chicken wings	أجنحة الدجاج
+fd0266	turkey	ديك رومي
+fd0267	goose	إوز
+fd0268	rabbit	أرنب
+fd0269	veal	لحم عجل
+fd0270	marbled beef	لحم بقر معرّق بالدهن
+fd0271	beef shank	موزة بقري
+fd0272	beef tendon	أوتار البقر
+fd0273	duck breast	صدر البط
+fd0274	beef carpaccio	كارباتشيو لحم البقر
+fd0275	steak tartare	ستيك تارتار
+fd0276	blood sausage	نقانق الدم
+fd0277	liver pâté	باتيه الكبد
+fd0278	luncheon meat	لانشون
+fd0279	prosciutto	بروشوتو
+fd0280	mortadella	مورتاديلا
+fd0281	chorizo	تشوريزو
+fd0282	frankfurter	نقانق فرانكفورت
+fd0283	Sunday roast	روستو يوم الأحد
+fd0284	camel meat	لحم الإبل
+fd0285	steamed fish	سمك على البخار
+fd0286	braised fish in soy sauce	سمك مطبوخ بصلصة الصويا
+fd0287	fish with pickled mustard greens	سمك بأوراق الخردل المخللة
+fd0288	fish in chilli oil	سمك بزيت الفلفل الحار
+fd0289	grilled eel	أنقليس مشوي
+fd0290	sashimi	ساشيمي
+fd0291	tempura	تمبورا
+fd0292	fish and chips	سمك وبطاطس مقلية
+fd0293	ceviche	سيفيتشي
+fd0294	pan-fried salmon	سلمون محمّر بالمقلاة
+fd0295	cod	سمك القد
+fd0296	salt cod	قد مملّح
+fd0297	sea bream	دنيس
+fd0298	sea bass	قاروص
+fd0299	sole	سمك موسى
+fd0300	carp	شبّوط
+fd0301	catfish	سلّور
+fd0302	trout	سلمون مرقّط
+fd0303	herring	رنجة
+fd0304	tinned tuna	تونة معلّبة
+fd0305	fried prawns	روبيان مقلي
+fd0306	garlic prawns	روبيان بالثوم
+fd0307	crayfish	جراد النهر
+fd0308	shelled prawns	روبيان مقشّر
+fd0309	crab meat	لحم السلطعون
+fd0310	fried squid rings	حلقات الحبّار المقلية
+fd0311	cuttlefish	سبيدج
+fd0312	jellyfish	قنديل البحر
+fd0313	abalone	أذن البحر
+fd0314	river snails	حلزون النهر
+fd0315	fish cake	كعك السمك
+fd0316	crab sticks	أصابع السلطعون
+fd0317	fish tofu	توفو السمك
+fd0318	salmon roe	بيض السلمون
+fd0319	mussels in cream	بلح البحر بالكريمة
+fd0320	clams with garlic	بطلينوس بالثوم
+fd0321	fish fillet	فيليه السمك
+fd0322	fish fingers	أصابع السمك
+fd0323	fish maw	مثانة السمك
+fd0324	prawn crackers	رقائق الروبيان
+fd0325	fish floss	خيوط السمك المجففة
+fd0326	fish skin	جلد السمك
+fd0327	soft-boiled egg	بيض نصف مسلوق
+fd0329	scrambled eggs	بيض مخفوق
+fd0330	omelette	أومليت
+fd0331	steamed egg custard	كاسترد البيض بالبخار
+fd0332	poached egg	بيض بوشيه
+fd0333	tomatoes and scrambled eggs	بيض بالطماطم
+fd0334	shakshuka	شكشوكة
+fd0335	rolled omelette	أومليت ياباني ملفوف
+fd0336	eggs Benedict	بيض بنديكت
+fd0337	soy-braised egg	بيض بصلصة الصويا
+fd0338	egg white	بياض البيض
+fd0339	quail eggs	بيض السمّان
+fd0340	tortilla española	تورتيلا إسبانية بالبطاطس
+fd0341	mapo tofu	مابو توفو
+fd0342	home-style fried tofu	توفو مقلي بالخضار
+fd0343	silken tofu	توفو حريري
+fd0344	firm tofu	توفو متماسك
+fd0345	fried tofu	توفو مقلي
+fd0346	frozen tofu	توفو مجمّد
+fd0347	pressed tofu	توفو مضغوط
+fd0348	dried tofu skin	قشرة التوفو المجففة
+fd0349	tofu pudding	بودينغ التوفو
+fd0350	vegetarian chicken	دجاج نباتي
+fd0351	braised wheat gluten	غلوتين القمح المسبّك
+fd0352	plant-based meat	لحم نباتي
+fd0353	greens with garlic	خضار ورقية بالثوم
+fd0354	dry-fried green beans	فاصوليا خضراء مقلية
+fd0355	fried potato, aubergine and pepper	بطاطس وباذنجان وفلفل مقلية
+fd0356	aubergine in garlic sauce	باذنجان بصلصة الثوم
+fd0357	shredded potato with vinegar	خيوط البطاطس بالخل
+fd0358	hand-torn cabbage	ملفوف مقلي
+fd0359	smashed cucumber salad	سلطة الخيار المدقوق
+fd0360	wood ear salad	سلطة أذن الخشب
+fd0361	seaweed salad	سلطة الأعشاب البحرية
+fd0362	Caesar salad	سلطة سيزر
+fd0363	Greek salad	سلطة يونانية
+fd0364	potato salad	سلطة البطاطس
+fd0365	salade niçoise	سلطة نيسواز
+fd0366	tabbouleh	تبولة
+fd0367	coleslaw	كول سلو
+fd0368	caprese salad	سلطة كابريزي
+fd0369	green papaya salad	سلطة البابايا الخضراء
+fd0370	fruit salad	سلطة فواكه
+fd0371	roast potatoes	بطاطس محمّرة بالفرن
+fd0372	hash browns	هاش براون
+fd0373	croquettes	كروكيت
+fd0374	gratin	غراتان
+fd0375	baba ghanoush	بابا غنوج
+fd0376	stuffed peppers	محشي فلفل
+fd0377	vegetable fritters	أقراص الخضار المقلية
+fd0378	stuffed courgettes	محشي كوسا
+fd0379	blanched greens	خضار ورقية مسلوقة
+fd0380	braised bamboo shoots	براعم الخيزران المسبّكة
+fd0381	stir-fried bean sprouts	براعم فاصوليا مقلية
+fd0382	boiled broccoli	بروكلي مسلوق
+fd0383	grilled asparagus	هليون مشوي
+fd0384	blanched choy sum	تشوي سوم مسلوق
+fd0385	banchan side dishes	مقبلات كورية
+fd0386	spinach with sesame	سبانخ بالسمسم
+fd0387	stewed cabbage	ملفوف مطبوخ
+fd0388	braised sauerkraut	ملفوف مخلل مطبوخ
+fd0389	takoyaki	تاكوياكي
+fd0390	okonomiyaki	أوكونومياكي
+fd0391	taiyaki	تاياكي
+fd0392	tteokbokki	توكبوكي
+fd0393	gimbap	كيمباب
+fd0394	egg waffle	وافل الفقاعات
+fd0395	fried stinky tofu	توفو نتن مقلي
+fd0396	cold skin noodles	نودلز ليانغبي الباردة
+fd0397	mutton soup with bread	خبز بمرق لحم الغنم
+fd0398	meat skewers	أسياخ اللحم
+fd0399	corn on the cob	كوز ذرة
+fd0400	sugar painting	رسوم السكر
+fd0401	fried rice cake	كعك أرز مقلي
+fd0402	rolling donkey rice cake	لفائف الأرز بدقيق الصويا
+fd0403	falafel	فلافل
+fd0404	hummus	حمّص بالطحينة
+fd0405	fried cheese	جبن مقلي
+fd0406	churros	تشوروس
+fd0407	arancini	أرانشيني
+fd0408	cheese bread (pão de queijo)	خبز الجبن البرازيلي
+fd0409	fried banana	موز مقلي
+fd0410	cassava chips	أصابع الكسافا المقلية
+fd0411	pani puri	باني بوري
+fd0412	onion bhaji	بهاجي البصل
+fd0413	spicy snails	حلزون حار
+fd0414	nachos	ناتشوز
+fd0415	currywurst	نقانق بالكاري
+fd0416	Scotch egg	بيض إسكتلندي
+fd0417	roast chestnuts on the street	كستناء مشوية في الشارع
+fd0418	beef burger	برغر لحم
+fd0419	cheeseburger	تشيز برغر
+fd0420	hot dog	هوت دوغ
+fd0421	chicken nuggets	ناغتس الدجاج
+fd0422	onion rings	حلقات البصل
+fd0423	fries with cheese	بطاطس مقلية بالجبن
+fd0424	pepperoni pizza	بيتزا بيبروني
+fd0425	margherita pizza	بيتزا مارغريتا
+fd0426	fried chicken burger	برغر الدجاج المقلي
+fd0427	corn dog	كورن دوغ
+fd0428	frozen pizza	بيتزا مجمّدة
+fd0429	bento lunch box	علبة بينتو
+fd0430	airline meal	وجبة الطائرة
+fd0431	canteen food	أكل المقصف
+fd0432	salted crisps	شيبس مملّح
+fd0433	barbecue crisps	شيبس بنكهة الشواء
+fd0434	corn chips	شيبس الذرة
+fd0435	prawn sticks	أصابع الروبيان المقرمشة
+fd0436	puffed snacks	مقرمشات منفوشة
+fd0437	rice crackers	مقرمشات الأرز
+fd0438	puffed rice squares	مربعات الأرز المنفوخ
+fd0439	seaweed snack	مقرمشات الأعشاب البحرية
+fd0440	spicy gluten strips	أصابع الغلوتين الحارة
+fd0441	salted crackers	مقرمشات مملّحة
+fd0442	cheese crackers	بسكويت بالجبن
+fd0443	mixed nuts	مكسرات مشكّلة
+fd0444	salted cashews	كاجو مملّح
+fd0445	energy bar	لوح طاقة
+fd0446	protein bar	لوح بروتين
+fd0447	crispy rice snack	مقرمشات قشرة الأرز
+fd0448	salted popcorn	فشار مالح
+fd0449	sweet popcorn	فشار حلو
+fd0450	pork crackling	جلد الخنزير المقرمش
+fd0451	shredded dried squid	خيوط الحبّار المجففة
+fd0452	vegetable crisps	شيبس الخضار
+fd0453	sandwich biscuits	بسكويت محشو
+fd0454	chocolate biscuits	بسكويت بالشوكولاتة
+fd0455	digestive biscuits	بسكويت دايجستيف
+fd0456	oat biscuits	بسكويت الشوفان
+fd0457	chocolate wafer bar	ويفر بالشوكولاتة
+fd0458	salted plum sweets	سكاكر البرقوق المملّح
+fd0459	chocolate cake	كيك الشوكولاتة
+fd0460	chiffon cake	كيك الشيفون
+fd0461	pound cake	باوند كيك
+fd0462	carrot cake	كيك الجزر
+fd0463	red velvet cake	كيك ريد فلفت
+fd0464	tiramisu	تيراميسو
+fd0465	Black Forest cake	كيك الغابة السوداء
+fd0466	strawberry shortcake	كيك الفراولة بالكريمة
+fd0467	cupcakes	كب كيك
+fd0468	mille-feuille	ميلفاي
+fd0469	éclairs	إكلير
+fd0470	fruit tart	تارت الفواكه
+fd0471	lemon tart	تارت الليمون
+fd0472	pain au chocolat	كرواسون بالشوكولاتة
+fd0473	Danish pastry	دانيش
+fd0474	apple strudel	شترودل التفاح
+fd0475	madeleines	مادلين
+fd0476	financiers	فينانسييه
+fd0477	waffles with cream	وافل بالكريمة
+fd0478	soufflé pancakes	بان كيك سوفليه
+fd0479	dorayaki	دوراياكي
+fd0480	mung bean cake	كعك الماش
+fd0481	pineapple cake	كعك الأناناس
+fd0482	sweetheart cake	فطيرة القرع الشتوي الصينية
+fd0483	egg yolk pastry	معجّنات صفار البيض
+fd0484	steamed sponge cake	كعك إسفنجي بالبخار
+fd0485	sweet rice cake	كعك الأرز الحلو
+fd0486	baklava	بقلاوة
+fd0487	kunafa	كنافة
+fd0488	halva	حلاوة طحينية
+fd0489	rum baba	بابا بالرم
+fd0490	panettone	بانيتوني
+fd0491	stollen	شتولن
+fd0492	banana cake	كيك الموز
+fd0493	cheese tart	تارت الجبن
+fd0494	cream bun	خبز محشو بالكريمة
+fd0495	pineapple bun	خبز الأناناس
+fd0496	red bean bread	خبز ياباني بالفاصوليا الحمراء
+fd0497	lemon meringue pie	فطيرة الليمون بالميرينغ
+fd0498	pumpkin pie	فطيرة اليقطين
+fd0499	pecan pie	فطيرة البيكان
+fd0500	rice pudding	أرز بالحليب
+fd0501	crème caramel	كريم كراميل
+fd0502	panna cotta	باناكوتا
+fd0503	chocolate mousse	موس الشوكولاتة
+fd0504	chocolate pudding	بودينغ الشوكولاتة
+fd0505	bread pudding	بودينغ الخبز
+fd0506	eggnog	شراب البيض والحليب
+fd0507	sorbet	سوربيه
+fd0508	gelato	جيلاتو
+fd0509	chocolate ice cream	مثلجات الشوكولاتة
+fd0510	strawberry ice cream	مثلجات الفراولة
+fd0511	matcha ice cream	مثلجات الماتشا
+fd0512	ice lolly	مصاصة مثلّجة
+fd0513	ice cream bar	مثلجات على عود
+fd0514	slush	سلاش
+fd0515	shaved ice with red beans	ثلج مبشور بالفاصوليا الحمراء
+fd0516	milk shaved ice	ثلج الحليب المبشور
+fd0517	sundae	صنداي
+fd0518	frozen yoghurt	زبادي مجمّد
+fd0519	almond jelly	جيلي اللوز
+fd0520	coconut jelly	جيلي جوز الهند
+fd0521	mango pomelo sago	مانجو وبوملي بالساغو
+fd0522	mango sticky rice	أرز دبق بالمانجو
+fd0523	glutinous rice balls in syrup	كرات الأرز الدبق بالقطر
+fd0524	taro balls	كرات القلقاس
+fd0525	red bean soup	شوربة الفاصوليا الحمراء الحلوة
+fd0526	snow fungus soup	شوربة فطر الثلج الحلوة
+fd0527	sweet tofu pudding	بودينغ التوفو الحلو
+fd0528	starch jelly	جيلي النشا
+fd0529	yokan	يوكان
+fd0530	gulab jamun	غولاب جامون
+fd0531	rasgulla	راسغولا
+fd0532	fruit in syrup	فواكه بالقطر
+fd0533	white chocolate	شوكولاتة بيضاء
+fd0534	chocolate truffles	ترافل الشوكولاتة
+fd0535	filled chocolates	شوكولاتة محشوة
+fd0536	chocolate spread	شوكولاتة للدهن
+fd0537	chewing gum	علكة
+fd0538	bubble gum	علكة البالونات
+fd0539	fruit drops	سكاكر الفواكه
+fd0540	gummy bears	دببة مطاطية
+fd0542	milk sweets	سكاكر الحليب
+fd0543	salted caramel	كراميل مملّح
+fd0544	sesame brittle	سمسمية
+fd0545	Turkish delight	راحة الحلقوم
+fd0546	fudge	فدج
+fd0547	sugared almonds	ملبّس اللوز
+fd0548	throat lozenges	أقراص استحلاب للحلق
+fd0549	sour gummies	حلوى مطاطية حامضة
+fd0550	lollipop	مصاصة
+fd0551	jelly sweets	حلوى الجيلي
+fd0552	drinking water	ماء الشرب
+fd0553	tap water	ماء الصنبور
+fd0554	bottled water	ماء معبأ
+fd0555	soda water	ماء الصودا
+fd0556	fizzy drink	صودا
+fd0557	cola	كولا
+fd0558	diet cola	كولا دايت
+fd0559	ginger ale	مشروب الزنجبيل الغازي
+fd0560	energy drink	مشروب طاقة
+fd0561	sports drink	مشروب رياضي
+fd0562	lemonade	ليموناضة
+fd0563	fruit juice	عصير فواكه
+fd0564	tomato juice	عصير طماطم
+fd0565	carrot juice	عصير جزر
+fd0566	green juice	عصير أخضر
+fd0567	smoothie	سموذي
+fd0568	almond drink	شراب اللوز
+fd0569	sweetcorn drink	شراب الذرة الحلوة
+fd0570	coconut milk drink	شراب جوز الهند
+fd0571	yoghurt drink	شراب الزبادي
+fd0572	fermented milk drink	شراب الحليب المخمّر
+fd0573	lassi	لاسي
+fd0574	ayran	عيران
+fd0575	malted milk drink	حليب بالملت
+fd0576	chocolate milk	حليب بالشوكولاتة
+fd0577	strawberry milk	حليب بالفراولة
+fd0578	protein shake	مخفوق البروتين
+fd0579	iced herbal drink	شراب أعشاب مثلّج
+fd0580	tamarind drink	شراب التمر الهندي
+fd0581	hibiscus tea	شراب الكركديه
+fd0583	sweet fermented rice soup	شوربة الأرز المخمّر الحلوة
+fd0584	strong tea	شاي ثقيل
+fd0585	weak tea	شاي خفيف
+fd0586	iced tea	شاي مثلّج
+fd0587	sencha	سنتشا
+fd0588	gyokuro	غيوكورو
+fd0589	Longjing tea	شاي لونغ جينغ
+fd0590	Biluochun tea	شاي بي لو تشون
+fd0592	Darjeeling tea	شاي دارجيلنغ
+fd0593	Assam tea	شاي آسام
+fd0594	Ceylon tea	شاي سيلان
+fd0595	green tea with milk	شاي أخضر بالحليب
+fd0596	bubble tea	شاي البوبا
+fd0597	Thai iced tea	شاي تايلاندي مثلّج
+fd0598	masala chai	شاي ماسالا
+fd0599	English tea with milk	شاي إنجليزي بالحليب
+fd0600	iced lemon tea	شاي مثلّج بالليمون
+fd0601	fruit tea	شاي بالفواكه
+fd0602	matcha latte	ماتشا لاتيه
+fd0603	Moroccan mint tea	أتاي مغربي بالنعناع
+fd0604	honey citron tea	شاي اليوزو بالعسل
+fd0605	rooibos	شاي الرويبوس
+fd0607	black coffee	قهوة سوداء
+fd0608	filter coffee	قهوة مقطّرة
+fd0609	americano	أمريكانو
+fd0610	cappuccino	كابتشينو
+fd0611	mocha	موكا
+fd0612	flat white	فلات وايت
+fd0613	iced coffee	قهوة مثلّجة
+fd0614	Turkish coffee	قهوة تركية
+fd0615	Vietnamese iced coffee	قهوة فيتنامية مثلّجة
+fd0616	affogato	أفوغاتو
+fd0617	three-in-one coffee	قهوة ثلاثة في واحد
+fd0618	decaf coffee	قهوة منزوعة الكافيين
+fd0619	rosé wine	نبيذ وردي
+fd0620	dry white wine	نبيذ أبيض جاف
+fd0621	sweet wine	نبيذ حلو
+fd0622	prosecco	بروسيكو
+fd0623	fortified wine	نبيذ مقوّى
+fd0624	mulled wine	نبيذ ساخن بالتوابل
+fd0625	sangria	سانغريا
+fd0626	cocktail	كوكتيل
+fd0627	gin and tonic	جن تونيك
+fd0628	margarita	مارغريتا
+fd0629	Bloody Mary	بلادي ماري
+fd0630	bitter aperitif	مشروب مرّ فاتح للشهية
+fd0631	pilsner	بيلسنر
+fd0632	dark beer	جعة داكنة
+fd0633	draught beer	جعة البرميل
+fd0634	alcohol-free beer	جعة بلا كحول
+fd0635	fruit beer	جعة بالفواكه
+fd0636	hard seltzer	ماء فوّار كحولي
+fd0637	highland barley spirit	مشروب شعير التبت المقطّر
+fd0638	raki and ouzo	راكي وأوزو
+fd0639	cachaça	كاشاسا
+fd0640	pisco	بيسكو
+fd0641	grappa	غرابا
+fd0642	absinthe	أبسنت
+fd0643	Irish cream liqueur	ليكيور الكريمة الأيرلندي
+fd0644	sparkling cider	سيدر فوّار
+fd0645	ketchup	كاتشب
+fd0646	tomato and basil sauce	صلصة الطماطم بالريحان
+fd0647	meat sauce	صلصة اللحم المفروم
+fd0649	hollandaise	صلصة هولنديز
+fd0650	aioli	ثومية بالمايونيز
+fd0651	tartare sauce	صلصة التارتار
+fd0652	Thousand Island dressing	صلصة الألف جزيرة
+fd0653	Caesar dressing	صلصة السيزر
+fd0654	vinaigrette	صلصة الخل والزيت
+fd0655	barbecue sauce	صلصة الباربكيو
+fd0656	teriyaki sauce	صلصة ترياكي
+fd0657	Worcestershire sauce	صلصة ورشستر
+fd0658	hot pepper vinegar sauce	صلصة الفلفل الحار بالخل
+fd0659	sriracha	سريراتشا
+fd0660	sweet chilli sauce	صلصة حلوة حارة
+fd0661	gochujang	غوتشوجانغ
+fd0662	doenjang	دوينجانغ
+fd0663	chilli crisp	زيت الفلفل الحار المقرمش
+fd0664	sambal	سامبال
+fd0665	guacamole	غواكامولي
+fd0666	salsa	سالسا
+fd0667	chutney	شاتني
+fd0668	mint sauce	صلصة النعناع
+fd0669	tzatziki	تزاتزيكي
+fd0670	sesame dressing	صلصة السمسم للسلطة
+fd0671	peanut sauce	صلصة الفول السوداني
+fd0672	hoisin sauce	صلصة هويسن
+fd0673	shacha sauce	صلصة شاتشا
+fd0674	XO sauce	صلصة XO
+fd0675	ponzu	بونزو
+fd0676	mentaiko mayonnaise	مايونيز المينتايكو
+fd0677	cheese sauce	صلصة الجبن
+fd0678	cranberry sauce	صلصة التوت البري
+fd0679	dulce de leche	دولسي دي ليتشي
+fd0680	bread and jam	خبز بالمربى
+fd0681	hazelnut chocolate spread	كريمة البندق بالشوكولاتة
+fd0682	yeast extract spread	معجون الخميرة للدهن
+fd0683	tapenade	معجون الزيتون
+fd0684	cream cheese dip	غموس الجبن الكريمي
+fd0685	granulated sugar	سكر أبيض
+fd0686	icing sugar	سكر بودرة
+fd0687	table salt	ملح الطعام
+fd0688	coarse sea salt	ملح بحري خشن
+fd0689	monosodium glutamate	ملح صيني
+fd0690	stock cube	مكعب مرق
+fd0691	curry roux block	مكعبات الكاري
+fd0692	scallion oil	زيت البصل الأخضر
+fd0693	ginger juice	عصير الزنجبيل
+fd0694	cooking wine	نبيذ الطبخ
+fd0695	mirin	ميرين
+fd0696	lemon zest	بشر الليمون
+fd0697	vanilla extract	خلاصة الفانيليا
+fd0698	baking powder	بيكنغ باودر
+fd0699	starch	نشا
+fd0700	dried yeast	خميرة جافة
+fd0701	gelatine	جيلاتين
+fd0702	artificial sweetener	محلٍّ صناعي
+fd0703	shichimi	شيتشيمي
+fd0704	spiced salt	ملح متبّل
+fd0705	za'atar	خلطة الزعتر
+fd0706	sumac	سمّاق
+fd0707	cooking oil	زيت الطبخ
+fd0708	palm oil	زيت النخيل
+fd0709	margarine	مرغرين
+fd0710	vegetable shortening	سمن نباتي
+fd0711	chicken fat	دهن الدجاج
+fd0712	duck fat	دهن البط
+fd0713	pickled ginger	زنجبيل مخلل
+fd0714	pickled onions	بصل مخلل
+fd0715	salted pickled vegetables	خضار مخللة مملّحة
+fd0716	pickled daikon (takuan)	فجل أصفر مخلل
+fd0717	taramasalata	تاراماسالاتا
+fd0718	nutritional yeast	خميرة غذائية
+fd0719	cassava flour	دقيق الكسافا
+fd0720	tapioca pearls	لآلئ التابيوكا
+fd0721	dried strawberries	فراولة مجففة
+fd0722	roxburgh rose fruit	ثمر ورد روكسبورغ
+fd0723	physalis	حرنكش
+fd0724	jabuticaba	جابوتيكابا
+fd0725	açaí	أساي
+fd0726	maqui berry	توت الماكي
+fd0727	custard apple	قشطة (فاكهة)
+fd0728	atemoya	أتيمويا
+fd0729	camu camu	كامو كامو
+fd0730	cashew apple	تفاح الكاجو
+fd0731	açaí berries	توت الأساي
+fd0732	langsat	لانغسات
+fd0733	rambai fruit	رامباي
+fd0734	rose apple	تفاح الورد
+fd0735	chilled melon	شمّام مبرّد
+fd0736	seedless watermelon	بطيخ بلا بذور
+fd0737	dekopon	ديكوبون
+fd0738	blood orange juice	عصير البرتقال الدموي
+fd0739	orah mandarin	يوسفي أوراه
+fd0740	yuzu kosho	يوزو كوشو
+fd0741	sudachi	سوداتشي
+fd0742	bitter pomelo	بوملي مرّ
+fd0743	flat peach	خوخ مسطّح
+fd0744	apricot fruit leather	قمر الدين
+fd0745	Gala apple	تفاح غالا
+fd0746	Fuji apple	تفاح فوجي
+fd0747	crisp persimmon	كاكي مقرمش
+fd0748	soft persimmon	كاكي طري
+fd0749	Korla pear	كمثرى كورلا
+fd0750	medlar	مشملة
+fd0751	rose petal pastry	معجّنات بتلات الورد
+fd0752	bee pollen	حبوب لقاح النحل
+fd0753	mangetout	بازلاء سكرية بقرونها
+fd0754	snow peas	بازلاء ثلجية
+fd0755	fresh basil leaves	أوراق الريحان الطازجة
+fd0756	wild garlic	ثوم بري
+fd0757	raw red onion	بصل أحمر نيّئ
+fd0758	pearl onions	بصل لؤلؤي
+fd0759	chopped spring onion	بصل أخضر مفروم
+fd0760	red cabbage	ملفوف أحمر
+fd0761	baby napa cabbage	ملفوف صيني صغير
+fd0763	kohlrabi	كولرابي
+fd0764	potherb mustard	خردل أخضر صيني
+fd0765	broccolini	بروكليني
+fd0766	romanesco	قرنبيط رومانيسكو
+fd0767	broccoli stem	ساق البروكلي
+fd0768	purple sweet potato	بطاطا حلوة بنفسجية
+fd0769	new potatoes	بطاطس جديدة
+fd0770	cassava	كسافا
+fd0771	water chestnut	كستناء الماء
+fd0772	arrowhead tuber	درنات السهمية
+fd0773	Jerusalem artichoke	طرطوفة
+fd0774	jicama	خيكاما
+fd0775	lily bulb	بصلات الزنبق
+fd0776	konjac noodles	نودلز الكونجاك
+fd0777	cherry tomatoes	طماطم كرزية
+fd0778	mung bean sprouts	براعم الماش
+fd0779	soybean sprouts	براعم الصويا
+fd0780	yard-long beans	لوبيا خضراء طويلة
+fd0781	fuzzy melon	قرع زغبي
+fd0782	chayote	شايوت
+fd0783	kabocha squash	قرع كابوتشا
+fd0784	butternut squash	قرع بترنت
+fd0785	baby cucumbers	خيار صغير
+fd0786	baby corn	ذرة صغيرة
+fd0787	courgette flowers	زهر الكوسا
+fd0788	kidney beans	فاصوليا حمراء
+fd0789	black beans	فاصوليا سوداء
+fd0790	white beans	فاصوليا بيضاء
+fd0791	roasted broad beans	فول محمّص
+fd0792	romaine-type lettuce	خس روماني
+fd0793	sweet potato leaves	ورق البطاطا الحلوة
+fd0794	Malabar spinach	سبانخ مالابار
+fd0795	sesame leaves (perilla)	ورق البيريلا
+fd0796	kale crisps	رقائق الكيل
+fd0797	Swiss chard	سلق
+fd0798	celery leaves	ورق الكرفس
+fd0799	stir-fried greens with chilli	خضار ورقية مقلية بالفلفل الحار
+fd0800	iceberg lettuce	خس آيسبرغ
+fd0801	mixed salad leaves	أوراق سلطة مشكّلة
+fd0802	wild greens	بقول برية
+fd0803	tofu skin	قشرة التوفو
+fd0804	taro stems	سيقان القلقاس
+fd0805	water bamboo	خيزران الماء
+fd0806	tinned asparagus	هليون معلّب
+fd0807	frozen vegetables	خضار مجمّدة
+fd0808	pickled beans with pork	لوبيا مخللة بلحم الخنزير
+fd0809	marinated olives	زيتون متبّل
+fd0810	palm hearts	قلوب النخيل
+fd0811	nopales	ألواح التين الشوكي
+fd0812	daylily buds	براعم زنبق النهار
+fd0813	king oyster mushroom	فطر إرينغي
+fd0814	shimeji mushrooms	شيميجي
+fd0815	button mushrooms	شامبينيون
+fd0816	maitake	مايتاكي
+fd0817	lion's mane mushroom	فطر عرف الأسد
+fd0818	tea tree mushroom	فطر شجرة الشاي
+fd0819	termite mushroom	فطر النمل الأبيض
+fd0820	nameko	ناميكو
+fd0821	straw mushroom	فطر القش
+fd0822	pickled mushrooms	فطر مخلل
+fd0823	walnut halves	أنصاف الجوز
+fd0824	roasted cashews	كاجو محمّص
+fd0825	candied pecans	بيكان مسكّر
+fd0826	flaked almonds	شرائح اللوز
+fd0827	toasted coconut flakes	رقائق جوز الهند المحمّصة
+fd0828	torreya nuts	جوز التوريا
+fd0829	lotus seeds	بذور اللوتس
+fd0830	pistachio paste	معجون الفستق
+fd0831	boiled peanuts	فول سوداني مسلوق
+fd0832	roasted chickpeas	قضامة
+fd0833	red lentils	عدس أحمر
+fd0834	split pea cake	كعك البازلاء الصفراء
+fd0835	chia seeds	بذور الشيا
+fd0836	quinoa	كينوا
+fd0837	sesame salt	ملح بالسمسم
+fd0838	grapeseed oil	زيت بذور العنب
+fd0839	black sesame filling	حشوة السمسم الأسود
+fd0840	semolina	سميد
+fd0841	millet	دخن
+fd0842	pearl barley	شعير لؤلؤي
+fd0843	bulgur	برغل
+fd0844	black rice grains	حبوب الأرز الأسود
+fd0845	Job's tears	دموع أيوب
+fd0846	puffed rice	أرز منفوخ
+fd0848	cornmeal	دقيق الذرة
+fd0849	basmati rice	أرز بسمتي
+fd0850	new-crop rice	أرز المحصول الجديد
+fd0851	date molasses	دبس التمر
+fd0852	pomegranate molasses	دبس الرمان
+fd0853	agave syrup	شراب الأغاف
+fd0854	brown sugar syrup	شراب السكر البني
+fd0855	wildflower honey	عسل الأزهار البرية
+fd0856	crystallised honey	عسل متبلور
+fd0857	eucalyptus honey	عسل الأوكالبتوس
+fd0858	honey water	ماء بالعسل
+fd0859	skimmed milk	حليب خالي الدسم
+fd0860	UHT milk	حليب طويل الأجل
+fd0861	camel milk	حليب الإبل
+fd0862	milk foam	رغوة الحليب
+fd0863	clotted cream	قشطة
+fd0864	cheese foam topping	رغوة الجبن الكريمي
+fd0865	feta	جبن الفيتا
+fd0866	gouda	غودا
+fd0867	emmental	إيمنتال
+fd0868	gruyère	غرويير
+fd0869	ricotta	ريكوتا
+fd0870	burrata	بوراتا
+fd0871	mascarpone	ماسكاربوني
+fd0872	halloumi	جبن حلوم
+fd0873	cottage cheese	جبن قريش
+fd0874	processed cheese slices	شرائح الجبن المطبوخ
+fd0875	paneer	بانير
+fd0876	Roquefort	روكفور
+fd0877	Gorgonzola	غورغونزولا
+fd0878	manchego	مانشيغو
+fd0879	pecorino	بيكورينو
+fd0880	string cheese	جبن مشلّل
+fd0881	grated cheese powder	مسحوق الجبن
+fd0882	cheese sticks	أصابع الجبن
+fd0883	milk skin snack	رقائق قشطة الحليب
+fd0884	Greek yoghurt	زبادي يوناني
+fd0885	plain yoghurt	زبادي سادة
+fd0886	strawberry yoghurt	زبادي بالفراولة
+fd0887	skyr	سكير
+fd0888	labneh	لبنة
+fd0889	dried curd (kurt)	أقط
+fd0890	pickled snow vegetable	مخلل الخردل الأخضر الصيني
+fd0891	gherkins	خيار صغير مخلل
+fd0892	pickled radish	فجل مخلل
+fd0893	radish kimchi	كيمتشي الفجل
+fd0894	preserved lemon	ليمون مخلل
+fd0895	pickled herring	رنجة مخللة
+fd0896	umeboshi	أوميبوشي
+fd0897	sweet pickled garlic	ثوم مخلل حلو
+fd0898	cabbage kimchi	كيمتشي الملفوف
+fd0899	sliced fatty beef	شرائح لحم البقر الدهنية
+fd0900	rack of lamb	ضلع ضأن كامل
+fd0901	pork loin	لحم ظهر الخنزير
+fd0902	smoked sausage	نقانق مدخّنة
+fd0903	biltong	بيلتونغ
+fd0904	pork blood curd	دم الخنزير المتخثّر
+fd0905	bone marrow	نخاع العظم
+fd0906	lamb offal	أحشاء الضأن
+fd0907	pig's liver	كبدة الخنزير
+fd0908	chicken liver	كبدة الدجاج
+fd0909	kidneys	كلاوي
+fd0910	chicken hearts	قلوب الدجاج
+fd0911	chicken gizzards	قوانص الدجاج
+fd0912	sea grapes	عنب البحر
+fd0913	sea lettuce	خس البحر
+fd0914	hijiki	هيجيكي
+fd0915	roasted seaweed sheets	رقائق نوري محمّصة
+fd0916	Pacific saury	سمك السانما
+fd0917	flounder	سمك مفلطح
+fd0918	ribbonfish	سمك الشريط
+fd0919	yellow croaker	نعّاق أصفر
+fd0920	tinned anchovies	أنشوجة معلّبة
+fd0921	tinned sardines	سردين معلّب
+fd0922	dried fish slices	شرائح السمك المجفف
+fd0923	kippers	رنجة مدخّنة
+fd0924	tilapia	بلطي
+fd0925	shrimp in the shell	روبيان بقشره
+fd0926	mantis shrimp	روبيان السرعوف
+fd0927	carpet shell clams	جندوفلي
+fd0928	razor clams	محار السكين
+fd0929	dried squid	حبّار مجفف
+fd0930	dried scallops	أسقلوب مجفف
+fd0931	king crab	سلطعون ملكي
+fd0932	hairy crab	سلطعون شنغهاي
+fd0933	escargots	إسكارغو
+fd0934	Sauvignon Blanc	سوفينيون بلان
+fd0935	Chardonnay	شاردونيه
+fd0936	Riesling	ريسلينغ
+fd0937	Cabernet Sauvignon	كابرنيه سوفينيون
+fd0938	Merlot	ميرلو
+fd0939	Pinot Noir	بينو نوار
+fd0940	Syrah	سيرا
+fd0941	Gewürztraminer	غيفورتسترامينر
+fd0942	Chablis	شابلي
+fd0943	Rioja	ريوخا
+fd0944	Barolo	بارولو
+fd0945	Sauternes	سوتيرن
+fd0946	cava	كافا
+fd0947	crémant	كريمان
+fd0948	Beaujolais	بوجوليه
+fd0949	fruit liqueur	ليكيور الفواكه
+fd0950	craft beer	جعة حِرفية
+fd0951	light lager	لاغر خفيفة
+fd0952	pale ale	بيل إيل
+fd0953	rice spirit	مشروب الأرز المقطّر
+fd0954	home-made spirit	مشروب مقطّر منزلي
+fd0955	advocaat	ليكيور البيض
+fd0956	single malt whisky	ويسكي سنغل مولت
+fd0957	daiquiri	دايكيري
+fd0958	shandy	جعة بالليمون
+fd0959	spring water	ماء الينابيع
+fd0960	well water	ماء البئر
+fd0961	boiled water	ماء مغلي
+fd0962	sparkling mineral water	ماء معدني فوّار
+fd0963	fruit soda	مشروب غازي بالفواكه
+fd0964	pomegranate juice	عصير الرمان
+fd0965	peach juice	عصير الخوخ
+fd0966	watermelon juice	عصير البطيخ
+fd0967	aloe drink	شراب الألوفيرا
+fd0968	grass jelly drink	شراب جيلي الأعشاب
+fd0969	banana milk	حليب بالموز
+fd0970	palm toddy	لاقمي النخيل
+fd0971	speciality coffee	قهوة مختصة
+fd0972	natural-process coffee	قهوة مجففة طبيعيًا
+fd0973	washed coffee	قهوة مغسولة
+fd0974	over-extracted coffee	قهوة زائدة الاستخلاص
+fd0975	latte macchiato	لاتيه ماكياتو
+fd0976	French press coffee	قهوة فرنش برس
+fd0977	capsule coffee	قهوة الكبسولات
+fd0978	robusta coffee	قهوة روبوستا
+fd0979	arabica coffee	قهوة أرابيكا
+fd0980	leftover rice	أرز متبقٍّ
+fd0981	rice cooked with mixed ingredients	أرز بمكونات مشكّلة
+fd0982	bamboo rice	أرز مطهو في الخيزران
+fd0983	lamb with rice	أرز بلحم الضأن
+fd0984	couscous salad	سلطة الكسكس
+fd0985	rice salad	سلطة الأرز
+fd0986	wide starch noodles	نودلز نشا عريضة
+fd0987	noodle soup	شوربة النودلز
+fd0988	plain noodles in broth	نودلز سادة بالمرق
+fd0989	chicken noodle soup	شوربة الدجاج بالشعيرية
+fd0990	fusilli	فوسيلي
+fd0991	penne	بيني
+fd0992	pasta salad	سلطة المعكرونة
+fd0993	udon-style thick noodles	نودلز سميكة
+fd0995	fried wontons	ونتون مقلي
+fd0996	rice flour dumplings	كرات دقيق الأرز
+fd0997	bread dumplings	كرات الخبز المسلوقة
+fd0998	deep-fried dumplings	زلابية محشوة مقلية
+fd0999	varenyky	فارينيكي
+fd1000	bread rolls	خبز صغير مدوّر
+fd1001	breadsticks	أصابع الخبز
+fd1002	country bread	خبز ريفي
+fd1003	milk bread	خبز الحليب
+fd1004	puri	بوري
+fd1005	roti	روتي
+fd1006	lavash	خبز لافاش
+fd1007	khachapuri	خاتشابوري
+fd1008	meat pie	فطيرة اللحم
+fd1009	börek	بوريك
+fd1010	quiche	كيش
+fd1011	savoury pancake	بان كيك مالح
+fd1012	potato pancakes	فطائر البطاطس
+fd1013	vegetable soup	شوربة الخضار
+fd1014	cabbage soup	شوربة الملفوف
+fd1015	beef consommé	كونسوميه لحم البقر
+fd1016	tinned soup	شوربة معلّبة
+fd1017	winter melon soup	شوربة القرع الشتوي
+fd1019	cream of chicken soup	شوربة الدجاج بالكريمة
+fd1020	bean sprout soup	شوربة براعم الفاصوليا
+fd1021	okra stew	يخنة البامية
+fd1022	lentil stew	يخنة العدس
+fd1023	cream stew	يخنة بالكريمة
+fd1024	braised ox cheek	خدّ البقر المطهو ببطء
+fd1025	braised lamb shank	موزة ضأن مطهوة ببطء
+fd1026	chicken in mole	دجاج بصلصة المولي
+fd1027	braised chicken with potatoes	دجاج مطبوخ بالبطاطس
+fd1028	coconut curry	كاري بجوز الهند
+fd1029	goat curry	كاري لحم الماعز
+fd1030	korma	كورما
+fd1031	fillet steak	ستيك فيليه
+fd1032	ribeye steak	ستيك ريب آي
+fd1033	pepper steak	ستيك بالفلفل الأسود
+fd1034	pulled pork	لحم خنزير مفتّت
+fd1035	duck confit	كونفي البط
+fd1036	roast goose	إوز مشوي
+fd1037	turkey breast	صدر الديك الرومي
+fd1038	pork intestines	أمعاء الخنزير
+fd1039	chicken cartilage	غضروف الدجاج
+fd1040	wild boar	خنزير بري
+fd1041	pheasant	تدرج
+fd1042	hare	أرنب بري
+fd1043	wild duck	بط بري
+fd1044	aspic	هلام اللحم
+fd1045	chicken Kiev	دجاج كييف
+fd1046	grilled sausage	نقانق مشوية
+fd1047	'nduja	ندويا
+fd1048	marinated meat	لحم متبّل
+fd1049	lean pork	لحم خنزير هبر
+fd1050	beef tenderloin	فيليه بقري
+fd1051	pork neck	رقبة الخنزير
+fd1052	chicken tenders	أصابع الدجاج
+fd1053	pork balls	كرات لحم الخنزير
+fd1054	fatty tuna	تونة دهنية
+fd1055	flying fish roe	بيض السمك الطائر
+fd1056	poached cod	قد مسلوق
+fd1057	skate	ورنك
+fd1058	loach	سمك اللوتش
+fd1059	river fish	سمك النهر
+fd1060	salted anchovies	أنشوجة مملّحة
+fd1061	tuna in oil	تونة بالزيت
+fd1062	salt cod fritters	كرات القد المقلية
+fd1063	seafood platter	طبق ثمار البحر
+fd1064	drunken shrimp	روبيان منقوع بالخمر
+fd1065	pan-fried fish	سمك محمّر بالمقلاة
+fd1066	salted egg yolk	صفار بيض مملّح
+fd1067	raw egg	بيض نيّئ
+fd1068	soft scrambled eggs	بيض مخفوق طري
+fd1069	runny egg yolk	صفار بيض سائل
+fd1070	soya pulp	تفل الصويا
+fd1071	cheese omelette	أومليت بالجبن
+fd1072	tomato salad	سلطة الطماطم
+fd1073	Olivier salad	سلطة روسية
+fd1074	aligot	بطاطس مهروسة بالجبن
+fd1075	fried aubergine	باذنجان مقلي
+fd1076	fried cassava	كسافا مقلية
+fd1077	cauliflower cheese	قرنبيط بالجبن
+fd1078	steamed sweet potato	بطاطا حلوة بالبخار
+fd1079	steamed pumpkin	يقطين بالبخار
+fd1080	steamed potato	بطاطس بالبخار
+fd1081	pickled vegetable plate	طبق مخللات
+fd1082	potato wedges	بطاطس ودجز
+fd1083	Padrón peppers	فلفل بادرون
+fd1084	raita	رايتا
+fd1085	grilled skewered seafood	أسياخ ثمار البحر المشوية
+fd1086	fried starch sausage	نقانق النشا المقلية
+fd1087	spicy fried chicken	دجاج مقلي حار
+fd1088	bhel puri	بهيل بوري
+fd1089	cheese puffs	بفك الجبن
+fd1090	salted biscuits	بسكويت مملّح
+fd1091	betel nut	فوفل
+fd1092	roasted sunflower seeds	بذور دوار الشمس المحمّصة
+fd1093	sugar-free gum	علكة بلا سكر
+fd1094	chocolate with puffed cereal	شوكولاتة بالحبوب المنفوخة
+fd1095	Portuguese custard tart	تارت الكاسترد البرتغالي
+fd1096	canelés	كانيليه
+fd1098	molten chocolate cake	مولتن كيك
+fd1099	tres leches cake	كيك الحليب بثلاثة أنواع
+fd1100	Japanese cheesecake	تشيز كيك ياباني
+fd1101	yoghurt cake	كيك الزبادي
+fd1102	shortbread	غريبة
+fd1103	soft cookies	كوكيز طرية
+fd1104	pandan layer cake	كيك الباندان بالطبقات
+fd1105	cassava cake	كيك الكسافا
+fd1106	petits fours	بيتي فور
+fd1107	speculaas	سبيكولاس
+fd1108	buttercream	كريمة الزبدة
+fd1109	fondant icing	عجينة السكر
+fd1110	chocolate ganache	غاناش الشوكولاتة
+fd1111	filo pastry	عجينة الجلاش
+fd1112	shortcrust pastry	عجينة التارت
+fd1113	milk biscuits	بسكويت الحليب
+fd1114	chilled rice cake	كعك أرز مبرّد
+fd1115	fruit jelly	جيلي الفواكه
+fd1116	fruit compote	كومبوت الفواكه
+fd1117	granita	غرانيتا
+fd1118	chia pudding	بودينغ الشيا
+fd1119	banana split	بنانا سبليت
+fd1120	coconut ice cream	مثلجات جوز الهند
+fd1121	tapioca pudding	بودينغ التابيوكا
+fd1122	quince jelly	جيلي السفرجل
+fd1123	agar jelly	جيلي الآغار
+fd1124	liqueur chocolates	شوكولاتة بالليكيور
+fd1125	rum balls	كرات الرم
+fd1126	cinder toffee	توفي إسفنجي
+fd1127	tamarind sweets	سكاكر التمر الهندي
+fd1128	strawberry sweets	حلوى بنكهة الفراولة
+fd1129	filled boiled sweets	سكاكر محشوة
+fd1130	compound chocolate	شوكولاتة ببدائل زبدة الكاكاو
+fd1131	sherbet powder	مسحوق حلوى فوّار
+fd1132	chocolate-coated almonds	لوز بالشوكولاتة
+fd1133	chilli sauce	صلصة الفلفل الحار
+fd1134	salad dressing	صلصة السلطة
+fd1135	sweet and sour sauce	صلصة حلوة حامضة
+fd1136	cream sauce	صلصة الكريمة
+fd1137	butter sauce	صلصة الزبدة
+fd1138	ajvar	أيفار الفلفل الأحمر
+fd1139	chocolate sauce	صلصة الشوكولاتة
+fd1140	raspberry coulis	صلصة توت العليق
+fd1141	marinade	تتبيلة
+fd1142	almond butter	زبدة اللوز
+fd1143	curry ketchup	كاتشب بالكاري
+fd1144	habanero sauce	صلصة الهابانيرو
+fd1145	dipping sauce	صلصة للتغميس
+fd1146	mole sauce	صلصة مولي
+fd1147	squid ink sauce	صلصة حبر الحبّار
+fd1148	garlic powder	ثوم بودرة
+fd1149	onion powder	بصل بودرة
+fd1150	pickle brine	ماء المخلل
+fd1151	fried shallots	كرّاث أندلسي مقلي
+fd1152	fried garlic	ثوم مقلي
+fd1153	avocado oil	زيت الأفوكادو
+fd1154	hazelnut oil	زيت البندق
+fd1155	lamb tail fat	لية الغنم
+fd1156	verjuice	عصير الحصرم
+fd1157	pickled chilli brine	ماء الفلفل المخلل
+fd1158	Himalayan salt	ملح الهيمالايا
+fd1159	fine salt	ملح ناعم
+fd1161	leeks	كرّاث
+fd1162	garden cress	رشاد
+fd1163	bracken shoots	براعم السرخس
+fd1164	sorrel	حمّيض
+fd1165	baby artichokes	خرشوف صغير
+fd1166	stink beans	فول البيتاي
+fd1167	acorn jelly	جيلي البلوط
+fd1168	astringent persimmon	كاكي قابض
+fd1169	tart fruit	فاكهة حامضة
+fd1170	linden tea	شاي الزيزفون
+fd1171	chamomile tea	شاي البابونج
+fd1172	cough syrup	شراب السعال
+fd1173	hard cheese	جبن صلب
+fd1174	soft cheese	جبن طري
+fd1175	alpine cheese	جبن جبال الألب
+fd1176	taleggio	تاليجيو
+fd1177	Grana Padano	غرانا بادانو
+fd1178	Havarti	هافارتي
+fd1179	quark	كوارك
+fd1180	Munster	مونستر
+fd1181	kaymak	قيمر
+fd1187	uncooked rice	أرز غير مطبوخ
+fd1182	spelt	قمح السبلت
+fd1183	amaranth grain	حبوب القطيفة
+fd1184	oat bran	نخالة الشوفان
+fd1185	royal jelly	غذاء ملكات النحل
+fd1186	seafood salad	سلطة ثمار البحر
+fd1188	Sichuan pickles	مخللات سيتشوان
+fd1189	Yangzhou fried rice	أرز يانغتشو المقلي
+fd1190	rice with cured meats	أرز باللحوم المقددة الصينية
+fd1191	Taiwanese braised pork rice	أرز تايواني بلحم الخنزير المطبوخ
+fd1192	pork knuckle rice	أرز بكوع الخنزير
+fd1193	roast duck rice	أرز بالبط المشوي
+fd1194	char siu rice	أرز بالتشار سيو
+fd1195	Shanghai sticky rice roll	لفافة شنغهاي بالأرز الدبق
+fd1196	sticky rice with chicken in lotus leaf	أرز دبق بالدجاج في ورق اللوتس
+fd1197	Hong Kong baked pork chop rice	أرز بريش الخنزير بالفرن
+fd1198	gyudon	غيودون
+fd1199	oyakodon	أوياكودون
+fd1200	katsudon	كاتسودون
+fd1201	unagi rice	أرز بالأنقليس
+fd1202	kaisendon	كايسندون
+fd1203	omurice	أومورايس
+fd1204	katsu curry	كاري الكاتسو
+fd1205	tamago kake gohan	أرز بالبيض النيّئ
+fd1206	inari sushi	إيناري سوشي
+fd1207	nigiri sushi	نيغيري سوشي
+fd1208	temaki	تيماكي
+fd1209	dolsot bibimbap	بيبيمباب في قدر حجري
+fd1210	kimchi fried rice	أرز مقلي بالكيمتشي
+fd1211	gukbap	غوكباب
+fd1212	com tam	أرز فيتنامي مكسّر
+fd1213	khao pad	أرز مقلي تايلاندي
+fd1214	pineapple fried rice	أرز مقلي بالأناناس
+fd1215	nasi goreng	ناسي غورينغ
+fd1216	economy rice	أرز بأطباق مشكّلة
+fd1217	sinangag	أرز مقلي بالثوم
+fd1218	scallion oil noodles	نودلز بزيت البصل الأخضر
+fd1219	Chongqing spicy noodles	نودلز تشونغتشينغ الحارة
+fd1220	biangbiang noodles	نودلز بيانغ بيانغ
+fd1221	Shaanxi saozi noodles	نودلز ساوزي
+fd1222	Henan stewed noodles	نودلز خنان المطهوة بالمرق
+fd1223	noodles with thick gravy	نودلز بصلصة كثيفة
+fd1224	tomato and egg noodles	نودلز بالطماطم والبيض
+fd1225	noodles with snow vegetable and pork	نودلز بالخردل المخلل ولحم الخنزير
+fd1226	wonton noodles	نودلز بالونتون
+fd1227	beef brisket noodles	نودلز بصدر البقر
+fd1228	beef chow fun	نودلز أرز مقلية بلحم البقر
+fd1229	Singapore-style fried vermicelli	شعيرية أرز مقلية سنغافورية
+fd1230	crossing-the-bridge noodles	نودلز عبور الجسر
+fd1231	Guilin rice noodles	نودلز أرز غويلين
+fd1232	Hunan rice noodle soup	شوربة نودلز أرز هونان
+fd1233	oyster vermicelli	شعيرية بالمحار
+fd1234	laghman	لغمان
+fd1235	braised noodles with green beans	نودلز مطبوخة بالفاصوليا الخضراء
+fd1236	Hong Kong cart noodles	نودلز عربات هونغ كونغ
+fd1237	instant noodles with luncheon meat and egg	نودلز سريعة باللانشون والبيض
+fd1238	potato starch noodles	نودلز نشا البطاطس
+fd1239	yakisoba	ياكيسوبا
+fd1240	shoyu ramen	رامن الصويا
+fd1241	tonkotsu ramen	رامن التونكوتسو
+fd1242	miso ramen	رامن الميسو
+fd1243	tsukemen	تسوكيمن
+fd1244	curry udon	أودون بالكاري
+fd1245	kitsune udon	كيتسونه أودون
+fd1246	hiyashi chuka	رامن بارد ياباني
+fd1247	mentaiko spaghetti	سباغيتي بالمينتايكو
+fd1248	spaghetti Napolitan	سباغيتي نابوليتان اليابانية
+fd1249	japchae	جابتشي
+fd1250	kalguksu	كالغوكسو
+fd1251	jajangmyeon	جاجانغميون
+fd1252	jjamppong	جامبونغ
+fd1253	bun cha	بون تشا
+fd1254	bun bo Hue	بون بو هوي
+fd1255	bun rieu	بون ريو
+fd1256	pad see ew	باد سي إيو
+fd1257	pad kee mao	باد كي ماو
+fd1258	boat noodles	نودلز القوارب التايلاندية
+fd1259	khao soi	كاو سوي
+fd1260	mie goreng	مي غورينغ
+fd1261	mie ayam	مي أيام
+fd1262	char kway teow	تشار كواي تياو
+fd1263	prawn noodle soup	شوربة نودلز بالروبيان
+fd1264	Singapore Hokkien mee	هوكين مي سنغافوري
+fd1265	mee rebus	مي ريبوس
+fd1266	assam laksa	لاكسا أسام
+fd1267	pan mee	بان مي ماليزي
+fd1268	bak chor mee	نودلز باللحم المفروم والخل
+fd1269	pancit canton	بانسيت كانتون
+fd1270	wontons in chilli oil	ونتون بزيت الفلفل الحار
+fd1271	Chinese chive pockets	فطائر الثوم المعمّر الصيني
+fd1272	custard buns	خبز محشو بالكاسترد
+fd1273	salted egg yolk lava buns	خبز محشو بصفار البيض المملّح السائل
+fd1274	vegetable buns	خبز محشو بالخضار
+fd1275	gua bao	غوا باو
+fd1276	fried glutinous rice dumplings	زلابية الأرز الدبق المقلية
+fd1277	steamed corn buns	خبز الذرة الصيني بالبخار
+fd1278	Taiwanese ba-wan	زلابية با وان التايوانية
+fd1279	mandu	ماندو
+fd1280	banh cuon	بان كوون
+fd1281	cha gio	سبرنغ رول فيتنامي
+fd1282	popiah	بوبياه
+fd1283	curry puff	كاري باف
+fd1284	lumpia	لومبيا
+fd1285	guokui	خبز غوكوي
+fd1286	egg-filled pancake	فطيرة محشوة بالبيض
+fd1287	spicy sauce flatbread	خبز مسطّح بالصلصة الحارة
+fd1288	pan-fried beef pie	فطيرة لحم البقر المحمّرة
+fd1289	Taiwanese pepper bun	خبز الفلفل التايواني
+fd1290	pineapple bun with butter	خبز الأناناس بالزبدة
+fd1291	Hong Kong French toast	توست فرنسي على طريقة هونغ كونغ
+fd1292	Macau pork chop bun	خبز ماكاو بريش الخنزير
+fd1293	yakisoba bread	خبز بالياكيسوبا
+fd1294	Japanese curry bread	خبز الكاري الياباني
+fd1295	egg sandwich	ساندويتش بيض
+fd1296	katsu sandwich	ساندويتش كاتسو
+fd1297	kaya toast	توست الكايا
+fd1298	murtabak	مطبّق
+fd1299	pandesal	بانديسال
+fd1300	sliced fish congee	عصيدة الأرز بشرائح السمك
+fd1301	Chaoshan clay pot congee	عصيدة تشاوشان في قدر فخاري
+fd1302	shredded chicken congee	عصيدة الأرز بالدجاج
+fd1303	sweet potato congee	عصيدة الأرز بالبطاطا الحلوة
+fd1304	pumpkin porridge	عصيدة اليقطين
+fd1305	rice in hot broth	أرز بالمرق الساخن
+fd1306	hobakjuk	هوباكجوك
+fd1307	abalone porridge	عصيدة أذن البحر
+fd1308	bubur ayam	بوبور أيام
+fd1309	arroz caldo	عصيدة الأرز الفلبينية بالدجاج
+fd1310	Henan peppery soup	شوربة خنان بالفلفل
+fd1311	dough drop soup	شوربة كتل العجين
+fd1312	egg drop soup	شوربة خيوط البيض
+fd1313	crucian carp and tofu soup	شوربة الشبّوط والتوفو
+fd1314	sweetcorn and pork rib soup	شوربة الذرة بضلوع الخنزير
+fd1315	lotus root and pork rib soup	شوربة جذر اللوتس بضلوع الخنزير
+fd1316	winter melon and meatball soup	شوربة القرع الشتوي بكرات اللحم
+fd1317	salted pork and bamboo shoot soup	شوربة الخنزير المملّح وبراعم الخيزران
+fd1318	silkie chicken soup	شوربة الدجاج السيلكي
+fd1319	chicken and sweetcorn soup	شوربة الدجاج بالذرة
+fd1320	fish ball soup	شوربة كرات السمك
+fd1321	duck blood and glass noodle soup	شوربة دم البط بالنودلز الزجاجية
+fd1322	lamb offal soup	شوربة أحشاء الضأن
+fd1323	tonjiru	تونجيرو
+fd1324	tteokguk	توكغوك
+fd1325	miyeokguk	ميوكغوك
+fd1326	seolleongtang	سيولونغتانغ
+fd1327	yukgaejang	يوكغيجانغ
+fd1328	canh chua	شوربة السمك الفيتنامية الحامضة
+fd1329	soto ayam	سوتو أيام
+fd1330	rawon	راوون
+fd1331	bakso	باكسو
+fd1332	sayur asem	سايور أسيم
+fd1333	bak kut teh	باك كوت تيه
+fd1334	sinigang	سينيغانغ
+fd1335	tinola	تينولا
+fd1336	Xinjiang big plate chicken	دجاج الطبق الكبير
+fd1337	braised chicken with shiitake	دجاج مطبوخ بالشيتاكي
+fd1338	beef brisket with tomato	صدر بقر بالطماطم
+fd1339	braised lamb	لحم ضأن مطهو بصلصة الصويا
+fd1340	duck braised in beer	بط مطهو بالجعة
+fd1341	pork stewed with glass noodles	يخنة الخنزير بالنودلز الزجاجية
+fd1342	chicken braised with chestnuts	دجاج مطبوخ بالكستناء
+fd1343	braised pig's trotters in soy sauce	أقدام الخنزير بصلصة الصويا
+fd1344	duck blood and tripe in chilli broth	دم البط والكرشة بمرق حار
+fd1345	aubergine and salted fish in clay pot	باذنجان بالسمك المملّح في قدر فخاري
+fd1346	Buddha jumps over the wall	شوربة بوذا يقفز فوق السور
+fd1347	nikujaga	نيكوجاغا
+fd1348	gamjatang	غامجاتانغ
+fd1349	galbi-jjim	غالبي جيم
+fd1350	jjimdak	جيمداك
+fd1351	bo kho	يخنة لحم البقر الفيتنامية
+fd1352	thit kho	لحم خنزير فيتنامي بالكراميل والبيض
+fd1353	gudeg	غوديغ
+fd1354	sayur lodeh	سايور لوديه
+fd1355	adobo	أدوبو فلبيني
+fd1356	kare-kare	كاري كاري فلبيني
+fd1357	mala dry pot	مالا على الناشف
+fd1358	Chaoshan beef hotpot	قدر تشاوشان الساخن بلحم البقر
+fd1359	tomato hotpot	قدر ساخن بالطماطم
+fd1360	coconut water chicken hotpot	قدر ساخن بالدجاج وماء جوز الهند
+fd1361	chuanchuan hotpot skewers	أسياخ القدر الساخن
+fd1362	Guizhou sour soup fish	سمك بمرق غويتشو الحامض
+fd1363	mookata	موكاتا
+fd1364	curry beef brisket	صدر بقر بالكاري
+fd1365	panang curry	كاري بانانغ
+fd1366	Thai yellow curry	كاري تايلاندي أصفر
+fd1367	chicken curry with potatoes	كاري الدجاج بالبطاطس
+fd1368	fish head curry	كاري رأس السمك
+fd1369	shredded pork in sweet bean sauce	شرائح خنزير بصلصة الفاصوليا الحلوة
+fd1370	guobaorou	غوباوروه
+fd1371	moo shu pork	خنزير مو شو
+fd1372	Hunan stir-fried pork with chillies	لحم خنزير هونان المقلي بالفلفل
+fd1373	crispy fried pork strips	أصابع الخنزير المقلية المقرمشة
+fd1374	sliced pork with garlic sauce	شرائح خنزير مسلوق بصلصة الثوم
+fd1375	sliced beef and tripe in chilli oil	شرائح لحم البقر والكرشة بزيت الفلفل الحار
+fd1376	soy-braised beef shank	موزة بقري بصلصة الصويا
+fd1377	lamb stir-fried with scallions	لحم ضأن مقلي بالبصل الأخضر
+fd1378	glass noodles with minced pork	نودلز زجاجية بلحم الخنزير المفروم
+fd1379	pork with celery	لحم خنزير بالكرفس
+fd1380	beef in oyster sauce	لحم بقر بصلصة المحار
+fd1381	beef strips with black pepper	شرائح لحم بقر بالفلفل الأسود
+fd1382	steamed ribs with black beans	ضلوع بالبخار مع الفاصوليا السوداء
+fd1383	cola chicken wings	أجنحة الدجاج بالكولا
+fd1384	soy sauce chicken	دجاج بصلصة الصويا
+fd1385	Taiwanese popcorn chicken	دجاج تايواني مقرمش بالريحان
+fd1386	Taiwanese fried chicken cutlet	شريحة دجاج مقلية تايوانية
+fd1387	dim sum chicken feet	أقدام الدجاج بالفاصوليا السوداء
+fd1388	Nanjing salted duck	بط نانجينغ المملّح
+fd1389	crispy roast pork belly	بطن خنزير مشوي مقرمش
+fd1390	stir-fried pork liver	كبدة خنزير مقلية
+fd1391	soy-braised pork ribs	ضلوع خنزير بصلصة الصويا
+fd1392	Chinese salt-cured pork	لحم خنزير صيني مملّح
+fd1393	spicy braised duck neck	رقبة البط الحارة
+fd1394	shogayaki	شوغاياكي
+fd1395	bulgogi	بولغوغي
+fd1396	samgyeopsal	سامغيوبسال
+fd1397	jeyuk bokkeum	جيوك بوكوم
+fd1398	dakgalbi	داكغالبي
+fd1399	bossam	بوسام
+fd1400	yangnyeom chicken	دجاج كوري مقلي بصلصة حلوة حارة
+fd1401	soondae	سونداي
+fd1402	cha lua	تشا لوا
+fd1403	pad kra pao	باد كرا باو
+fd1404	larb	لارب
+fd1405	gai yang	دجاج تايلاندي مشوي
+fd1406	moo ping	أسياخ الخنزير التايلاندية
+fd1407	ayam goreng	أيام غورينغ
+fd1408	ayam geprek	أيام غيبريك
+fd1409	sisig	سيسيغ
+fd1410	longganisa	نقانق فلبينية حلوة
+fd1411	fish head with chopped chillies	رأس السمك بالفلفل الحار المفروم
+fd1412	squirrel-shaped sweet and sour fish	سمك السنجاب بصلصة حلوة حامضة
+fd1413	Chongqing grilled fish in chilli sauce	سمك تشونغتشينغ المشوي بالصلصة الحارة
+fd1414	braised ribbonfish	سمك الشريط بصلصة الصويا
+fd1415	braised prawns in soy and sugar	روبيان بالصويا والسكر
+fd1416	plain boiled prawns	روبيان مسلوق
+fd1417	salt and pepper prawns	روبيان بالملح والفلفل
+fd1418	mala crayfish	جراد النهر بالمالا
+fd1419	steamed scallops with garlic and glass noodles	أسقلوب بالبخار مع الثوم والنودلز الزجاجية
+fd1420	crab with ginger and scallion	سلطعون بالزنجبيل والبصل الأخضر
+fd1421	clams stir-fried with chilli	بطلينوس مقلي بالفلفل الحار
+fd1422	oyster omelette	أومليت المحار
+fd1423	tinned dace with black beans	سمك الدايس المعلّب بالفاصوليا السوداء
+fd1424	minced prawn balls for hotpot	روبيان مفروم للقدر الساخن
+fd1425	mackerel simmered in miso	إسقمري مطبوخ بالميسو
+fd1426	Japanese fried oysters	محار مقلي ياباني
+fd1427	ojingeo bokkeum	حبّار كوري مقلي حار
+fd1428	ganjang gejang	سلطعون بصلصة الصويا الكورية
+fd1429	ca kho to	سمك فيتنامي بالكراميل في الفخار
+fd1430	tod mun pla	أقراص السمك التايلاندية
+fd1431	crab in yellow curry sauce	سلطعون بصلصة الكاري الأصفر
+fd1432	otak-otak	أوتاك أوتاك
+fd1433	chilli crab	سلطعون سنغافوري بالفلفل الحار
+fd1434	cereal prawns	روبيان بالحبوب المقرمشة
+fd1435	sambal stingray	سمك الراي بالسامبال
+fd1436	eggs with Chinese chives	بيض بالثوم المعمّر الصيني
+fd1437	bitter melon with eggs	بيض بالقرع المرّ
+fd1438	shrimp with scrambled eggs	بيض مخفوق بالروبيان
+fd1439	steamed egg with minced pork	بيض بالبخار مع لحم الخنزير المفروم
+fd1440	cold tofu with scallions	توفو بارد بالبصل الأخضر
+fd1441	cold tofu with century egg	توفو بارد بالبيض المئوي
+fd1442	Hakka stuffed tofu	توفو محشو على طريقة الهاكا
+fd1443	pressed tofu with green peppers	توفو مضغوط بالفلفل الأخضر
+fd1444	chawanmushi	تشاوانموشي
+fd1445	agedashi tofu	أغيداشي توفو
+fd1446	khai jiao	أومليت تايلاندي
+fd1447	tempe goreng	تمبيه مقلي
+fd1448	blistered green peppers	فلفل أخضر محمّر
+fd1449	braised aubergine in soy sauce	باذنجان بصلصة الصويا
+fd1450	grilled aubergine with garlic	باذنجان مشوي بالثوم
+fd1451	napa cabbage with vinegar	ملفوف صيني بالخل
+fd1452	dry pot cauliflower	قرنبيط بالقدر الجاف
+fd1453	lettuce in oyster sauce	خس بصلصة المحار
+fd1454	baby cabbage in broth	ملفوف صيني صغير بالمرق
+fd1455	sweetcorn with pine nuts	ذرة حلوة بالصنوبر
+fd1456	Buddha's delight	خضار بوذا
+fd1457	lotus root salad	سلطة جذر اللوتس
+fd1458	lotus root stuffed with sticky rice	جذر اللوتس المحشو بالأرز الدبق
+fd1459	peanuts in black vinegar	فول سوداني بالخل الأسود
+fd1460	houttuynia root salad	سلطة جذور الهوتوينيا
+fd1461	fried lotus root sandwiches	شطائر جذر اللوتس المقلية
+fd1462	kinpira gobo	كينبيرا غوبو
+fd1463	gado-gado	غادو غادو
+fd1464	rojak	روجاك
+fd1465	water spinach with shrimp paste	سبانخ الماء بمعجون الروبيان
+fd1466	yum woon sen	سلطة النودلز الزجاجية التايلاندية
+fd1467	pinakbet	بيناكبيت
+fd1468	lamb skewers	أسياخ لحم الضأن
+fd1469	Dongbei grilled cold noodles	نودلز باردة على الصاج
+fd1470	spicy crinkle-cut fried potatoes	بطاطس مقلية مموّجة حارة
+fd1471	grilled gluten skewers	أسياخ الغلوتين المشوية
+fd1472	deep-fried skewers	أسياخ مقلية
+fd1473	grilled oysters with garlic	محار مشوي بالثوم
+fd1474	curry fish balls	كرات السمك بالكاري
+fd1475	beef offal with daikon	أحشاء البقر بالدايكون
+fd1476	turnip cake	كعك الدايكون
+fd1477	Taiwanese sausage in sticky rice sausage	نقانق تايوانية في نقانق الأرز
+fd1478	Wuhan doupi	دوبي ووهان
+fd1479	Beijing offal stew with bread	يخنة أحشاء بكين بالخبز
+fd1480	kimchi pancake	فطيرة الكيمتشي
+fd1481	haemul pajeon	باجون بثمار البحر
+fd1482	hotteok	هوتوك
+fd1483	gyeran-ppang	خبز البيض الكوري
+fd1484	banh xeo	بان سيو
+fd1485	Singapore fried carrot cake	كعك الدايكون المقلي السنغافوري
+fd1486	pempek	بيمبيك
+fd1487	turon	تورون الموز الفلبيني
+fd1488	balut	بالوت
+fd1489	fried dough twists	ضفائر العجين المقلية
+fd1490	crunchy coated peanuts	فول سوداني مغلّف مقرمش
+fd1491	spicy konjac strips	شرائح الكونجاك الحارة
+fd1492	kaki no tane	كاكي نو تاني
+fd1493	salted egg fish skin	جلد السمك بصفار البيض المملّح
+fd1494	qingtuan	تشينغتوان
+fd1495	sachima	ساتشيما
+fd1496	Cantonese steamed brown sugar cake	كعك كانتوني بالسكر البني على البخار
+fd1497	osmanthus cake	كعك الأوسمانثوس
+fd1498	fried ciba with brown sugar	كعك أرز دبق مقلي بالسكر البني
+fd1499	snow skin mochi with cream	موتشي بالكريمة
+fd1500	pork mooncake	كعك القمر بلحم الخنزير
+fd1501	snow skin mooncake	كعك القمر الثلجي
+fd1502	taro pastry	معجّنات القلقاس
+fd1503	daifuku	دايفوكو
+fd1504	mitarashi dango	ميتاراشي دانغو
+fd1505	warabi mochi	وارابي موتشي
+fd1506	melon pan	ميلون بان
+fd1507	imagawayaki	إيماغاواياكي
+fd1508	injeolmi	إنجولمي
+fd1509	yakgwa	ياكغوا
+fd1510	khanom krok	أقراص جوز الهند التايلاندية
+fd1511	martabak manis	مارتاباك إندونيسي حلو
+fd1512	klepon	كليبون
+fd1513	kuih lapis	كويه لابيس
+fd1514	bibingka	بيبينغكا
+fd1515	ginger milk curd	خثارة الحليب بالزنجبيل
+fd1516	rice balls in sweet fermented rice	كرات الأرز بالأرز المخمّر الحلو
+fd1517	Sichuan ice jelly	جيلي سيتشوان المثلّج
+fd1518	sweet taro paste	هريس القلقاس الحلو
+fd1519	pear stewed with rock sugar	كمثرى مطبوخة بسكر النبات
+fd1520	zenzai	زينزاي
+fd1521	che	تشيه فيتنامية
+fd1522	bananas in coconut milk	موز بحليب جوز الهند
+fd1523	cendol	تشيندول
+fd1524	bubur cha cha	بوبور تشا تشا
+fd1525	halo-halo	هالو هالو
+fd1526	ube halaya	مربى اليام البنفسجي
+fd1527	Valencia orange	برتقال فالنسيا
+fd1528	Bingtang orange	برتقال بينغتانغ السكري
+fd1529	Cara Cara orange	برتقال كارا كارا
+fd1530	Ehime jelly orange	برتقال إهيمه الجيلي
+fd1531	ponkan	يوسفي بونكان
+fd1532	Harumi mandarin	يوسفي هارومي
+fd1533	Murcott mandarin	يوسفي موركوت
+fd1534	Gonggan mandarin	يوسفي غونغ غان
+fd1535	Nanfeng tangerine	يوسفي نانفنغ الصغير
+fd1536	canned mandarin segments	فصوص اليوسفي المعلّبة
+fd1537	mandarin juice	عصير اليوسفي
+fd1538	orange squash	شراب البرتقال المركّز
+fd1539	marmalade	مربى البرتقال
+fd1540	liquorice tangerine peel	قشر اليوسفي بعرق السوس
+fd1541	sweet lime (mosambi)	ليمون حلو
+fd1542	Buddha's hand	أترجّ يد بوذا
+fd1543	dried lemon slices	شرائح الليمون المجففة
+fd1544	honey-soaked lemon slices	شرائح الليمون بالعسل
+fd1545	lemon and rock sugar syrup	شراب الليمون بسكر النبات
+fd1546	calamansi	كالامانسي
+fd1547	shikuwasa	شيكواسا
+fd1548	dried black lime (loomi)	لومي أسود
+fd1549	lime cordial	شراب الليمون الأخضر المركّز
+fd1550	nimbu pani	ليموناضة هندية متبّلة
+fd1551	salted kumquat	كمكوات مملّح
+fd1552	candied kumquat	كمكوات مسكّر
+fd1553	lime pickle	مخلل الليمون الهندي
+fd1554	Shatian pomelo	بوملي شاتيان
+fd1555	red-fleshed pomelo	بوملي أحمر اللب
+fd1556	wendan pomelo	بوملي ويندان
+fd1557	Changshan huyou	هويو تشانغشان
+fd1558	kabosu	كابوسو
+fd1559	candied pomelo peel	قشر البوملي المسكّر
+fd1560	pineberry	فراولة بيضاء
+fd1561	Amaou strawberry	فراولة أماو
+fd1562	Benihoppe strawberry	فراولة بينيهوبيه
+fd1563	golden raspberry	توت العليق الأصفر
+fd1564	whitecurrant	كشمش أبيض
+fd1565	strawberry juice	عصير الفراولة
+fd1566	strawberry syrup	شراب الفراولة
+fd1567	raspberry syrup	شراب توت العليق
+fd1568	redcurrant jelly	جيلي الكشمش الأحمر
+fd1569	strawberry tanghulu	أسياخ الفراولة المسكّرة
+fd1570	chocolate-dipped strawberries	فراولة مغطاة بالشوكولاتة
+fd1571	bilberry	عنبية برية
+fd1572	aronia berry	أرونيا
+fd1573	black raspberry	توت العليق الأسود
+fd1574	white mulberry	توت أبيض
+fd1575	black goji berry	توت الغوجي الأسود
+fd1576	blackcurrant jam	مربى الكشمش الأسود
+fd1577	blueberry juice	عصير التوت الأزرق
+fd1578	mulberry juice	عصير التوت الشامي
+fd1579	elderberry syrup	شراب ثمر البيلسان
+fd1580	amla	أملج
+fd1581	cornelian cherry	قرانيا
+fd1582	guelder rose berry	ثمر الويبرنوم الأحمر
+fd1583	acerola	أسيرولا
+fd1584	pitanga	بيتانغا
+fd1585	phalsa berry	فالسا
+fd1586	oleaster fruit	ثمر الزيزفون الفضي
+fd1587	raisin tree fruit	ثمر شجرة الزبيب
+fd1588	akebia	أكيبيا
+fd1589	sea buckthorn juice	عصير نبق البحر
+fd1590	roxburgh rose juice	عصير ثمر ورد روكسبورغ
+fd1591	yangmei juice	عصير اليانغمي
+fd1592	omija tea	شاي الشيساندرا
+fd1593	amla murabba	مربى الأملج
+fd1594	Shine Muscat grape	عنب شاين مسكات
+fd1595	Summer Black grape	عنب أسود صيفي
+fd1596	Red Globe grape	عنب ريد غلوب
+fd1597	Thompson Seedless grape	عنب بناتي
+fd1598	black finger grape	عنب أسود أصابع
+fd1599	Concord grape	عنب كونكورد
+fd1600	mare's teat grape	عنب أصابع أبيض
+fd1601	grape jelly	جيلي العنب
+fd1602	grape molasses	دبس العنب
+fd1603	frozen mixed berries	توت مشكّل مجمّد
+fd1604	mors	شراب التوت الروسي
+fd1605	lingonberry jam	مربى توت اللينغون
+fd1606	cloudberry jam	مربى توت السحاب
+fd1607	rosehip jam	مربى ثمر الورد
+fd1608	rote Grütze	بودينغ التوت الأحمر الألماني
+fd1609	kissel	كيسيل الفواكه
+fd1610	varenye	مربى روسية بحبات الفاكهة
+fd1611	açaí bowl	وعاء الأساي
+fd1612	Alphonso mango	مانجو ألفونسو
+fd1613	Nam Dok Mai mango	مانجو نام دوك ماي
+fd1614	Tainong mango	مانجو تاينونغ
+fd1615	Irwin mango	مانجو إروين
+fd1616	Ataulfo mango	مانجو أتاولفو
+fd1617	golden pineapple	أناناس ذهبي
+fd1618	snack pineapple	أناناس يُقطّع باليد
+fd1619	Musang King durian	دوريان موسانغ كينغ
+fd1620	Monthong durian	دوريان مونتونغ
+fd1621	cempedak	تشيمبيداك
+fd1622	young jackfruit	جاك فروت أخضر
+fd1623	jackfruit seeds	بذور الجاك فروت
+fd1624	santol	سانتول
+fd1625	star apple	تفاح النجمة
+fd1626	ambarella	أمباريلا
+fd1627	red dragon fruit	فاكهة التنين الحمراء
+fd1628	yellow dragon fruit	فاكهة التنين الصفراء
+fd1629	tamarillo	طماطم الشجر
+fd1630	sweet granadilla	باشن فروت حلو
+fd1631	lulo (naranjilla)	لولو (نارانخيلا)
+fd1632	pepino melon	شمّام البيبينو
+fd1633	mamey sapote	مامي سابوتي
+fd1634	cherimoya	شيريمويا
+fd1635	cupuaçu	كوبواسو
+fd1636	cajá	كاجا
+fd1637	bael fruit	سفرجل البنغال
+fd1638	peach palm fruit (pupunha)	ثمر نخيل الخوخ
+fd1639	green papaya	بابايا خضراء
+fd1640	passion fruit juice	عصير الباشن فروت
+fd1641	guava juice	عصير الجوافة
+fd1642	lychee juice	عصير الليتشي
+fd1643	soursop juice	عصير القشطة الشائكة
+fd1644	papaya milk	حليب بالبابايا
+fd1645	avocado shake	ميلك شيك الأفوكادو
+fd1646	canned lychees	ليتشي معلّب
+fd1647	canned longans	لونغان معلّب
+fd1648	mango purée (aamras)	هريس المانجو
+fd1649	aam panna	شراب المانجو الخضراء الهندي
+fd1650	mango lassi	لاسي المانجو
+fd1651	young coconut	جوز هند أخضر
+fd1652	fresh coconut flesh	لبّ جوز الهند الطازج
+fd1653	coconut milk powder	حليب جوز الهند بودرة
+fd1654	nata de coco	مكعبات جيلي جوز الهند
+fd1655	coconut candy	سكاكر جوز الهند
+fd1656	kaya jam	مربى الكايا
+fd1657	toddy palm fruit	ثمر نخيل البلميرا
+fd1658	attap seeds	ثمر نخيل النيبا
+fd1659	cocada	حلوى جوز الهند البرازيلية
+fd1660	lady finger banana	موز الأصابع
+fd1661	red banana	موز أحمر
+fd1662	apple banana	موز تفاحي
+fd1663	pisang awak banana	موز أواك
+fd1664	plantain chips	شيبس موز الطبخ
+fd1665	banana blossom	زهرة الموز
+fd1666	yellow watermelon	بطيخ أصفر اللب
+fd1667	Bailan melon	شمّام بايلان
+fd1668	horn-shaped crisp melon	شمّام القرن المقرمش
+fd1669	Yubari melon	شمّام يوباري
+fd1670	Charentais melon	شمّام شارنتيه
+fd1671	Piel de Sapo melon	شمّام بيل دي سابو
+fd1672	kiwano	كيوانو
+fd1673	melon soda	صودا الشمّام
+fd1674	pickled watermelon	بطيخ مخلل
+fd1675	winter melon tea	شاي القرع الشتوي
+fd1676	durian paste sweet	حلوى معجون الدوريان
+fd1677	jackfruit chips	شيبس الجاك فروت
+fd1678	dried papaya	بابايا مجففة
+fd1679	pineapple jam	مربى الأناناس
+fd1680	mango chutney	شاتني المانجو
+fd1681	mango pickle	مخلل المانجو
+fd1682	mango leather	رقائق المانجو المجففة
+fd1683	amchur	مسحوق المانجو الخضراء
+fd1684	tamarind paste	معجون التمر الهندي
+fd1685	agua fresca	ماء الفواكه المكسيكي
+fd1686	mango with chilli and salt	مانجو بالملح والفلفل الحار
+fd1687	rujak	صلصة الروجاك
+fd1688	guaraná soda	صودا الغوارانا
+fd1689	eagle-beak peach	خوخ منقار النسر
+fd1690	mirabelle plum	ميرابيل
+fd1691	greengage	برقوق رين كلود الأخضر
+fd1692	damson	برقوق دامسون
+fd1693	Italian prune plum	برقوق إيطالي
+fd1694	Sanhua plum	برقوق سانهوا
+fd1695	crisp green plum	برقوق أخضر مقرمش
+fd1696	cherry plum	برقوق كرزي
+fd1697	can erik (sour green plums)	جانرك
+fd1698	Bing cherry	كرز بينغ
+fd1699	Rainier cherry	كرز رينييه
+fd1700	Indian jujube (ber)	نبق
+fd1701	peach gum	صمغ الخوخ
+fd1702	Red Delicious apple	تفاح ريد ديليشس
+fd1703	Golden Delicious apple	تفاح غولدن ديليشس
+fd1704	Cripps Pink apple	تفاح بينك ليدي
+fd1705	Honeycrisp apple	تفاح هوني كريسب
+fd1706	Ralls Janet apple	تفاح رولز جانيت
+fd1707	Bramley apple	تفاح براملي
+fd1708	Cox's Orange Pippin apple	تفاح كوكس
+fd1709	Antonovka apple	تفاح أنتونوفكا
+fd1710	Ya pear	كمثرى يالي
+fd1711	Huangguan pear	كمثرى التاج
+fd1712	Nanguo pear	كمثرى نانغو
+fd1713	nashi pear	كمثرى ناشي
+fd1714	Conference pear	كمثرى كونفرنس
+fd1715	Bosc pear	كمثرى بوسك
+fd1716	frozen black pear	كمثرى سوداء مجمّدة
+fd1717	frozen persimmon	كاكي مجمّد
+fd1718	tejocote	زعرور مكسيكي
+fd1719	apple spritzer (Apfelschorle)	عصير تفاح بالماء الفوّار
+fd1720	hot spiced apple cider	عصير تفاح ساخن بالتوابل
+fd1721	apple butter	زبدة التفاح
+fd1722	soaked apples	تفاح منقوع روسي
+fd1723	canned pears	كمثرى معلّبة
+fd1725	autumn pear syrup	شراب الكمثرى الخريفي
+fd1726	quince paste (membrillo)	معجون السفرجل
+fd1727	canned hawthorn	زعرور معلّب
+fd1728	hawthorn juice	عصير الزعرور
+fd1729	sugar-coated hawthorn balls	كرات الزعرور المغطاة بالسكر
+fd1730	peach jam	مربى الخوخ
+fd1731	cherry jam	مربى الكرز
+fd1732	plum butter (powidl)	معجون البرقوق المطبوخ
+fd1733	sour cherry juice	عصير الكرز الحامض
+fd1734	apricot nectar	نكتار المشمش
+fd1735	prune juice	عصير القراصيا
+fd1736	green plum syrup (maesil)	شراب البرقوق الأخضر الكوري
+fd1737	crunchy pickled green plum	برقوق أخضر مخلل مقرمش
+fd1738	maraschino cherries	كرز ماراسكينو
+fd1739	canned apricots	مشمش معلّب
+fd1740	kompot	شراب الكومبوت الروسي
+fd1741	green raisin	زبيب أخضر
+fd1742	dried lychee	ليتشي مجفف
+fd1743	dried peach	خوخ مجفف
+fd1744	dried kiwi	كيوي مجفف
+fd1745	dried Hami melon	شمّام هامي مجفف
+fd1746	candied cherry tomatoes	طماطم كرزية مسكّرة
+fd1747	candied winter melon	قرع شتوي مسكّر
+fd1748	grape leather (pestil)	ملبن العنب
+fd1749	churchkhela	تشورتشخيلا
+fd1750	fresh jujube	عنّاب طازج
+fd1751	winter jujube	عنّاب شتوي
+fd1752	Deglet Nour dates	دقلة نور
+fd1753	Ajwa dates	تمر العجوة
+fd1754	fresh Barhi dates	بلح برحي
+fd1755	crispy dried jujube	عنّاب مجفف مقرمش
+fd1756	ejiao jujubes	عنّاب بجيلاتين الحمير
+fd1757	walnut-stuffed jujube	عنّاب محشو بالجوز
+fd1758	jujube tea	شاي العنّاب
+fd1759	date and walnut candy	حلوى العنّاب والجوز
+fd1760	dried yangmei	يانغمي مجفف
+fd1761	jiayingzi preserved plum	برقوق جيايينغ المحفوظ
+fd1762	tangerine peel plums	برقوق بقشر اليوسفي
+fd1763	sugar-frosted preserved plum	برقوق محفوظ مغطى بالسكر
+fd1764	Chinese white olive	زيتون صيني أبيض
+fd1765	chamoy	صلصة التشاموي المكسيكية
+fd1766	fig jam	مربى التين
+fd1767	mincemeat	حشوة الفواكه المجففة بالتوابل
+fd1768	pâtes de fruits	مكعبات هلام الفواكه الفرنسية
+fd1769	pastila	باستيلا التفاح الروسية
+fd1770	qamar al-din drink	شراب قمر الدين
+fd1771	Dunhuang dried apricot drink	شراب المشمش المجفف الصيني
+fd1772	dried fruit kompot (uzvar)	خشاف أوكراني
+fd1774	orange blossom water	ماء الزهر
+fd1779	rosebud tea	شاي براعم الورد
+fd1782	cherry blossom tea	شاي أزهار الكرز
+fd1786	butterfly pea tea	شاي زهرة البازلاء الزرقاء
+fd1787	osmanthus tea	شاي الأوسمانثوس
+fd1792	five-flower tea	شاي الأزهار الخمس
+fd1793	Chinese hickory nut	جوز الهيكوري الصيني
+fd1794	black walnut	جوز أسود
+fd1795	fresh walnut	جوز طازج
+fd1796	green almonds	لوز أخضر
+fd1797	sweet apricot kernels	نوى المشمش الحلو
+fd1798	candlenut	جوز الشمع
+fd1799	olive kernels	نوى الزيتون الصيني
+fd1800	acorn	بلوط
+fd1801	fox nuts	بذور زنبق الماء الشائك
+fd1802	roasted makhana	ماخانا
+fd1803	water caltrop	كستناء الماء ذات القرنين
+fd1804	carob	خروب
+fd1805	carob molasses	دبس الخروب
+fd1806	tiger nuts	حب العزيز
+fd1807	salted pistachios	فستق مملّح
+fd1808	salted almonds	لوز مملّح
+fd1809	honey butter almonds	لوز بالزبدة والعسل
+fd1810	sugar-roasted almonds	لوز محمّص بالسكر
+fd1811	candied walnuts	جوز مسكّر
+fd1812	marrons glacés	كستناء مسكّرة
+fd1813	milk-flavoured macadamias	ماكاداميا بنكهة الحليب
+fd1814	cashew butter	زبدة الكاجو
+fd1815	praline paste	معجون البرالين
+fd1816	orgeat	شراب اللوز المركّز
+fd1817	turrón	تورّون
+fd1818	gianduja	جياندويا
+fd1819	fried peanuts	فول سوداني مقلي
+fd1820	five-spice peanuts	فول سوداني بالتوابل الخمس
+fd1821	garlic peanuts	فول سوداني بالثوم
+fd1822	crunchy peanut butter	زبدة الفول السوداني المقرمشة
+fd1823	peanut crisp candy	حلوى الفول السوداني الهشّة
+fd1824	paçoca	باسوكا
+fd1825	mazapán de cacahuate	مرزبان الفول السوداني المكسيكي
+fd1826	lupin beans	ترمس
+fd1827	roasted watermelon seeds	بزر البطيخ المحمّص
+fd1828	five-spice sunflower seeds	بذور دوار الشمس بالتوابل الخمس
+fd1829	hemp seeds	بذور القنّب
+fd1830	perilla seeds	بذور البيريلا
+fd1831	basil seeds	بذور الريحان
+fd1832	honey locust seeds	بذور الغلاديتشيا
+fd1833	pumpkin seed oil	زيت بذور اليقطين
+fd1834	sunflower halva	حلاوة بذور دوار الشمس
+fd1835	kozinaki	حلوى بذور دوار الشمس بالعسل
+fd1836	black sesame balls	كرات السمسم الأسود
+fd1837	nut bar	لوح المكسرات
+fd1838	dukkah	دقّة
+fd1839	walnut milk	حليب الجوز
+fd1840	peanut milk	حليب الفول السوداني
+fd1841	horchata de chufa	أورتشاتا حب العزيز
+fd1842	short-grain japonica rice	أرز قصير الحبة
+fd1843	long-grain indica rice	أرز طويل الحبة
+fd1844	Arborio rice	أرز أربوريو
+fd1845	red rice	أرز أحمر
+fd1846	black glutinous rice	أرز أسود دبق
+fd1847	sprouted brown rice	أرز بنّي منبّت
+fd1848	wild rice	أرز بري
+fd1849	flattened rice (poha)	رقائق الأرز المفلطح
+fd1850	sorghum grain	ذرة رفيعة
+fd1851	glutinous millet	دخن دبق
+fd1852	finger millet	دخن الإصبع
+fd1853	pearl millet	دخن لؤلؤي
+fd1854	highland barley	شعير التبت
+fd1855	steel-cut oats	شوفان مقطّع
+fd1856	wheat berries	حبوب القمح
+fd1857	freekeh	فريكة
+fd1858	wheat germ	جنين القمح
+fd1859	wheat bran	نخالة القمح
+fd1860	cracked corn	ذرة مجروشة
+fd1861	hominy	ذرة مقشورة كبيرة الحبة
+fd1862	bread flour	دقيق الخبز
+fd1863	cake flour	دقيق الكيك
+fd1864	whole wheat flour	دقيق القمح الكامل
+fd1865	self-raising flour	دقيق ذاتي التخمير
+fd1866	rye flour	دقيق الجاودار
+fd1867	buckwheat flour	دقيق الحنطة السوداء
+fd1868	oat flour	دقيق الشوفان
+fd1869	naked oat flour	دقيق الشوفان العاري
+fd1870	rice flour	دقيق الأرز
+fd1871	glutinous rice flour	دقيق الأرز الدبق
+fd1872	masa harina	دقيق ذرة الماسا
+fd1873	cornstarch	نشا الذرة
+fd1874	potato starch	نشا البطاطس
+fd1875	sweet potato starch	نشا البطاطا الحلوة
+fd1876	tapioca starch	نشا التابيوكا
+fd1877	wheat starch	نشا القمح
+fd1878	mung bean starch	نشا الماش
+fd1879	kudzu starch	نشا الكودزو
+fd1880	lotus root starch	نشا جذر اللوتس
+fd1881	water chestnut starch	نشا كستناء الماء
+fd1882	sago pearls	لآلئ الساغو
+fd1883	toasted rice powder	أرز محمّص مطحون
+fd1884	pancake mix	خلطة البان كيك
+fd1885	tempura flour	دقيق التمبورا
+fd1886	toasted flour gruel	عصيدة الدقيق المحمّص
+fd1887	misugaru	مسحوق الحبوب المحمّصة الكوري
+fd1888	instant cereal drink	شراب الحبوب سريع التحضير
+fd1889	bran flakes	رقائق النخالة
+fd1890	wheat biscuit cereal	بسكويت حبوب القمح للإفطار
+fd1891	shredded wheat	وسائد القمح المفتول
+fd1892	frosted corn flakes	كورن فليكس بالسكر
+fd1893	crisped rice cereal	حبوب الأرز المقرمشة
+fd1894	honey oat rings	حلقات الشوفان بالعسل
+fd1895	chocolate cereal	حبوب الإفطار بالشوكولاتة
+fd1896	cinnamon squares cereal	مربعات القرفة للإفطار
+fd1897	multigrain bread	خبز متعدد الحبوب
+fd1898	pumpernickel	خبز البمبرنيكل
+fd1899	Borodinsky bread	خبز بورودينسكي
+fd1900	Irish soda bread	خبز الصودا الأيرلندي
+fd1901	hamburger bun	خبز البرغر
+fd1902	hot dog bun	خبز الهوت دوغ
+fd1903	kaiser roll	خبز كايزر
+fd1904	rye crispbread	خبز الجاودار المقرمش
+fd1905	pão francês	خبز فرنسي برازيلي صغير
+fd1906	bolillo	خبز بوليو المكسيكي
+fd1907	concha	خبز الصدفة المكسيكي الحلو
+fd1908	challah	خبز الحلّة
+fd1909	matzo	خبز فطير
+fd1910	taralli	تارالي
+fd1911	salt butter roll	لفائف الزبدة المملّحة اليابانية
+fd1912	cream cheese garlic bread	خبز الثوم بالجبن الكريمي
+fd1913	coconut bun	خبز محشو بجوز الهند
+fd1914	panko	بانكو
+fd1915	fried dough strands	خيوط العجين المقلية
+fd1916	fried dough cake	أقراص العجين المقلية
+fd1917	griddled cornmeal cake	أقراص الذرة على الصاج
+fd1918	baiji flatbread bun	خبز بايجي
+fd1919	layered flatbread	خبز صيني متعدد الطبقات
+fd1920	thin spring pancakes	رقائق الربيع الصينية
+fd1921	sticky rice roll with youtiao	أرز دبق ملفوف بالعجين المقلي
+fd1922	paratha	براتا
+fd1923	aloo paratha	براتا بالبطاطس
+fd1924	makki roti	روتي الذرة
+fd1925	idli	إدلي
+fd1926	uttapam	أوتابام
+fd1927	appam	أبام
+fd1928	dhokla	دوكلا
+fd1929	papadum	بابادوم
+fd1930	flour tortilla	تورتيلا القمح
+fd1931	tostada	توستادا
+fd1932	taco shell	قشرة التاكو المقرمشة
+fd1933	arepa	أريبا
+fd1934	pupusa	بوبوسا
+fd1935	gordita	غورديتا
+fd1936	sopaipilla	سوبايبيا
+fd1937	piadina	بيادينا
+fd1938	tarte flambée	تارت فلامبيه
+fd1939	galette bretonne	غاليت بريتون بالحنطة السوداء
+fd1940	blini	بليني
+fd1941	oladyi	أولادي
+fd1942	lahmacun	لحم بعجين تركي
+fd1943	gözleme	غوزليمه
+fd1944	bazlama	بازلاما
+fd1945	poğaça	بوغاتشا
+fd1946	aish baladi	عيش بلدي
+fd1947	manakish	مناقيش
+fd1948	saj bread	خبز الصاج
+fd1949	khobz	خبز مغربي
+fd1950	msemen	مسمّن
+fd1951	pajeon	باجون
+fd1952	bindaetteok	بيندايتوك
+fd1953	martabak	مطبّق إندونيسي
+fd1954	brown sugar steamed triangles	خبز مثلّث محشو بالسكر البني
+fd1955	dumpling wrappers	عجينة الزلابية الصينية
+fd1956	wonton wrappers	عجينة الونتون
+fd1957	spring roll wrappers	عجينة السبرنغ رول
+fd1958	rice paper wrappers	ورق الأرز الفيتنامي
+fd1959	Maultaschen	ماولتاشن
+fd1960	potato dumplings (Knödel)	كرات البطاطس الألمانية
+fd1961	Schupfnudeln	شوبفنودلن
+fd1962	taro cake	كعك القلقاس المالح
+fd1963	kirimochi	مربعات الموتشي اليابانية
+fd1964	ketupat	كيتوبات
+fd1965	lontong	لونتونغ
+fd1966	rice with vermicelli	أرز بالشعيرية
+fd1967	koshari	كشري
+fd1968	khichdi	كيتشدي
+fd1969	dried wheat noodles	نودلز قمح مجففة
+fd1970	hand-rolled noodles	نودلز مفرودة باليد
+fd1971	yi mein	نودلز يي
+fd1972	thin salted wheat vermicelli	شعيرية قمح مملّحة
+fd1974	cat's ear noodles	نودلز أذن القط
+fd1975	buckwheat pressed noodles	نودلز الحنطة السوداء المضغوطة
+fd1976	steamed oat noodle rolls	لفائف الشوفان بالبخار
+fd1977	sweet potato noodles	نودلز البطاطا الحلوة
+fd1978	mung bean sheet jelly	رقائق نشا الماش
+fd1979	rice pin noodles	نودلز الأرز القصيرة
+fd1980	jjolmyeon	جولميون
+fd1981	sujebi	سوجيبي
+fd1982	wholemeal pasta	معكرونة القمح الكامل
+fd1983	angel hair pasta	معكرونة شعر الملاك
+fd1984	linguine	لينغويني
+fd1985	tagliatelle	تالياتيلي
+fd1986	fettuccine	فيتوتشيني
+fd1987	bucatini	بوكاتيني
+fd1988	farfalle	فارفالي
+fd1989	conchiglie	معكرونة الصدف
+fd1990	orecchiette	أوريكييتي
+fd1991	orzo	لسان العصفور
+fd1992	rigatoni	ريغاتوني
+fd1993	cannelloni	كانيلوني
+fd1994	fideos	شعيرية إسبانية
+fd1995	alphabet pasta	معكرونة الحروف
+fd1996	pearl couscous	مغربية
+fd1997	grits	غريتس
+fd1998	pearl barley porridge	عصيدة الشعير اللؤلؤي
+fd1999	upma	أوبما
+fd2000	atole	أتولي
+fd2001	demerara sugar	سكر ديميرارا
+fd2002	panela	سكر قصب خام (بانيلا)
+fd2003	jaggery	سكر الجاغري
+fd2004	vanilla sugar	سكر بالفانيليا
+fd2005	corn syrup	شراب الذرة
+fd2006	high-fructose corn syrup	شراب الذرة عالي الفركتوز
+fd2007	rice syrup	شراب الأرز
+fd2008	sugar beet syrup	دبس الشمندر السكري
+fd2009	erythritol	إريثريتول
+fd2010	xylitol	زيليتول
+fd2011	stevia sweetener	محلّي الستيفيا
+fd2012	sugar sprinkles	حبيبات السكر الملوّنة
+fd2013	cookie dough	عجينة الكوكيز
+fd2014	pizza dough	عجينة البيتزا
+fd2015	custard powder	مسحوق الكاسترد
+fd2016	cream of tartar	كريمة التارتار
+fd2017	almond extract	خلاصة اللوز
+fd2018	fresh yeast	خميرة طازجة
+fd2019	gram flour	دقيق الحمّص
+fd2020	urad beans	ماش أسود
+fd2021	soybean oil	زيت الصويا
+fd2022	almond flour	دقيق اللوز
+fd2023	corn oil	زيت الذرة
+fd2024	rice bran oil	زيت نخالة الأرز
+fd2025	safflower oil	زيت القرطم
+fd2026	camellia oil	زيت بذور الكاميليا
+fd2027	linseed oil	زيت بذور الكتان
+fd2028	perilla oil	زيت البيريلا
+fd2029	tahini sauce	طرطور
+fd2030	furikake	فوريكاكي
+fd2031	coconut cream	كريمة جوز الهند
+fd2032	coconut chutney	شاتني جوز الهند
+fd2033	Chinkiang vinegar	خل تشنجيانغ الأسود
+fd2034	Japanese black vinegar	خل أسود ياباني
+fd2035	sushi vinegar	خل السوشي
+fd2036	white wine vinegar	خل النبيذ الأبيض
+fd2037	sherry vinegar	خل الشيري
+fd2038	malt vinegar	خل الشعير
+fd2039	chopped salted chillies	فلفل حار مفروم مملّح
+fd2040	pickled jalapeños	هالبينو مخلل
+fd2041	sweet pickle relish	مخلل خيار حلو مفروم
+fd2042	piccalilli	بيكاليلي
+fd2043	tamari	تاماري
+fd2044	seasoned soy sauce for steamed fish	صلصة الصويا للسمك بالبخار
+fd2045	kecap manis	صلصة صويا إندونيسية حلوة
+fd2046	thick soy paste	معجون الصويا الكثيف
+fd2047	Korean soup soy sauce	صلصة صويا كورية للشوربة
+fd2048	mentsuyu	مرق مركّز للنودلز اليابانية
+fd2049	red miso	ميسو أحمر
+fd2050	white miso	ميسو أبيض
+fd2051	ssamjang	سامجانغ
+fd2052	cheonggukjang	تشونغوكجانغ
+fd2053	chu hou paste	معجون تشو هو
+fd2054	red fermented bean curd	توفو أحمر مخمّر
+fd2055	Thai fermented soybean paste	معجون الصويا التايلاندي المخمّر
+fd2056	rice koji	كوجي الأرز
+fd2057	shio koji	شيو كوجي
+fd2058	red yeast rice	أرز الخميرة الحمراء
+fd2059	sake lees	ثفل الساكي
+fd2060	okonomiyaki sauce	صلصة الأوكونومياكي
+fd2061	tonkatsu sauce	صلصة التونكاتسو
+fd2062	yakiniku sauce	صلصة الشواء الياباني
+fd2063	seitan	سيتان
+fd2064	Japanese soy dressing	صلصة سلطة يابانية بالصويا
+fd2065	passata	هريس الطماطم المصفّى
+fd2066	canned chopped tomatoes	طماطم مقطّعة معلّبة
+fd2067	pizza sauce	صلصة البيتزا
+fd2068	pico de gallo	بيكو دي غايو
+fd2069	salsa verde	سالسا خضراء
+fd2070	sofrito	سوفريتو
+fd2071	Turkish pepper paste	معجون الفلفل التركي
+fd2072	cocktail sauce	صلصة كوكتيل الروبيان
+fd2073	brown sauce	براون صوص
+fd2074	chimichurri	تشيميتشوري
+fd2075	green chutney	شاتني أخضر بالنعناع والكزبرة
+fd2076	ginger scallion sauce	صلصة الزنجبيل والبصل الأخضر
+fd2077	Italian seasoning	أعشاب إيطالية مشكّلة
+fd2078	Frankfurt green sauce	صلصة فرانكفورت الخضراء
+fd2079	rémoulade	ريمولاد
+fd2080	chive flower paste	معجون زهر الثوم المعمّر الصيني
+fd2081	dried fenugreek leaves	ورق الحلبة اليابس
+fd2082	Italian dressing	صلصة سلطة إيطالية
+fd2083	ranch dressing	صلصة الرانش
+fd2084	blue cheese dressing	صلصة الجبن الأزرق
+fd2085	alfredo sauce	صلصة ألفريدو
+fd2086	béarnaise sauce	صلصة بيارنيز
+fd2087	demi-glace	ديمي غلاس
+fd2088	gravy granules	حبيبات صلصة مرق اللحم
+fd2089	onion gravy	صلصة البصل بمرق اللحم
+fd2090	dashi	داشي
+fd2091	dried anchovy broth	مرق الأنشوجة المجففة
+fd2092	fish stock	مرق السمك
+fd2093	abalone sauce	صلصة أذن البحر
+fd2094	kala namak	ملح هندي أسود
+fd2095	vegetarian oyster sauce	صلصة المحار النباتية
+fd2096	mushroom seasoning powder	مسحوق الفطر للتتبيل
+fd2097	ajwain	نانخة
+fd2098	tsaoko	هيل صيني أسود
+fd2099	braising spice bag	كيس توابل اليخنة الصينية
+fd2100	Aleppo pepper flakes	فلفل حلبي مجروش
+fd2101	ancho chilli	فلفل أنتشو
+fd2102	guajillo chilli	فلفل غواخيو
+fd2103	Buffalo sauce	صلصة بافلو
+fd2104	piri-piri sauce	صلصة بيري بيري
+fd2105	garlic chilli sauce	صلصة الثوم والفلفل الحار
+fd2106	nam prik pao	معجون الفلفل المحمّص التايلاندي
+fd2107	enchilada sauce	صلصة الإنتشيلادا
+fd2108	adjika	أجيكا
+fd2109	Sichuan pepper oil	زيت فلفل سيتشوان
+fd2110	mountain pepper (litsea)	فلفل الجبل (ليتسيا)
+fd2111	black pepper sauce	صلصة الفلفل الأسود
+fd2112	lemon pepper	فلفل بالليمون
+fd2113	wholegrain mustard	خردل بالحبوب الكاملة
+fd2114	honey mustard	صلصة الخردل بالعسل
+fd2115	Bavarian sweet mustard	خردل بافاري حلو
+fd2116	karashi mustard	خردل كاراشي
+fd2117	mustard powder	مسحوق الخردل
+fd2118	yellow curry paste	معجون الكاري الأصفر
+fd2119	panang curry paste	معجون كاري بانانغ
+fd2120	chaat masala	تشات ماسالا
+fd2121	sambar powder	بهارات السامبار
+fd2122	tandoori masala	بهارات التندوري
+fd2123	panch phoron	خلطة البذور البنغالية الخمس
+fd2124	taco seasoning	بهارات التاكو
+fd2125	Cajun seasoning	بهارات الكيجن
+fd2126	barbecue skewer spice	بهارات أسياخ الشواء
+fd2127	annatto	أناتو
+fd2128	garlic salt	ملح بالثوم
+fd2129	toum	ثومية
+fd2130	tamarind chutney	شاتني التمر الهندي
+fd2131	tkemali sauce	صلصة تكيمالي بالبرقوق
+fd2132	Japanese mayonnaise	مايونيز ياباني
+fd2133	sirloin steak	ستيك سيرلوين
+fd2134	T-bone steak	ستيك تي بون
+fd2135	tomahawk steak	ستيك توماهوك
+fd2136	rump steak	ستيك الردف
+fd2137	flank steak	ستيك الخاصرة
+fd2138	skirt steak	ستيك سكيرت
+fd2139	picanha	بيكانيا
+fd2140	beef chuck	كتف بقري
+fd2141	beef short ribs	ضلوع بقري قصيرة
+fd2142	oxtail	ذيل البقر
+fd2143	beef cheek	خدّ البقر
+fd2144	minced beef	لحم بقر مفروم
+fd2145	wagyu	واغيو
+fd2146	buffalo meat	لحم الجاموس
+fd2147	yak meat	لحم الياك
+fd2148	horse meat	لحم الخيل
+fd2149	donkey meat	لحم الحمير
+fd2150	kangaroo meat	لحم الكنغر
+fd2151	mutton	لحم الغنم
+fd2152	goat meat	لحم الماعز
+fd2153	lamb shoulder	كتف ضأن
+fd2154	lamb spine	ظهر الضأن بالعظم
+fd2155	thin-sliced lamb rolls	لفائف شرائح الضأن الرقيقة
+fd2156	pork spare ribs	ضلوع الخنزير
+fd2157	pork shoulder	كتف الخنزير
+fd2158	pork hock	كوع الخنزير
+fd2159	fresh pork leg	فخذ الخنزير الطازج
+fd2160	pork tenderloin	فيليه الخنزير
+fd2161	pork jowl	لُغد الخنزير
+fd2162	minced pork	لحم خنزير مفروم
+fd2163	black pig pork	لحم الخنزير الأسود
+fd2164	pork back fat	دهن ظهر الخنزير
+fd2165	cooked ham	جامبون مطبوخ
+fd2166	jamón serrano	خامون سيرانو
+fd2167	presunto	بريزونتو برتغالي
+fd2168	Xuanwei ham	جامبون شوانوي
+fd2169	gammon	جامبون غامون
+fd2170	honey-glazed ham	جامبون بالعسل
+fd2171	turkey ham	جامبون الديك الرومي
+fd2172	back bacon	بيكون الظهر
+fd2173	turkey bacon	بيكون الديك الرومي
+fd2174	lardons	مكعبات البيكون
+fd2175	pancetta	بانشيتا
+fd2176	guanciale	غوانتشالي
+fd2177	salo	سالو
+fd2178	coppa	كوبا
+fd2179	bresaola	بريزاولا
+fd2180	pastirma	بسطرمة
+fd2181	carne seca	لحم بقر برازيلي مجفف
+fd2182	dendeng	ديندينغ
+fd2183	beef floss	خيوط لحم البقر المجففة
+fd2184	bratwurst	نقانق براتفورست
+fd2185	Weisswurst	نقانق بافارية بيضاء
+fd2186	Mettwurst	نقانق ميتفورست
+fd2187	bologna sausage	نقانق بولونيا
+fd2188	salsiccia	نقانق إيطالية طازجة
+fd2189	pepperoni	بيبروني
+fd2190	saucisson sec	نقانق فرنسية مجففة
+fd2191	merguez	مرقاز
+fd2192	andouillette	نقانق أندوييت
+fd2193	boudin blanc	نقانق فرنسية بيضاء
+fd2194	salchichón	سالتشيتشون
+fd2195	Mexican chorizo	تشوريزو مكسيكي
+fd2196	chorizo criollo	تشوريزو أرجنتيني
+fd2197	linguiça	نقانق لينغويسا
+fd2198	doktorskaya sausage	نقانق الطبيب الروسية
+fd2199	servelat	نقانق سيرفيلات
+fd2200	kabanos	نقانق كابانوس
+fd2201	kielbasa	نقانق كيلباسا
+fd2202	sucuk	سجق
+fd2203	makanek	مقانق
+fd2204	British banger	نقانق بريطانية
+fd2205	breakfast sausage	نقانق الإفطار
+fd2206	andouille	نقانق أندوي
+fd2207	Harbin red sausage	نقانق هاربين الحمراء
+fd2208	Chinese ham sausage	نقانق صينية جاهزة
+fd2209	starch sausage	نقانق النشا
+fd2210	cocktail sausages	نقانق كوكتيل
+fd2211	Taiwanese sausage	نقانق تايوانية
+fd2212	Sichuan mala sausage	نقانق سيتشوان الحارة
+fd2213	Cantonese liver sausage	نقانق الكبدة الكانتونية
+fd2214	sai ua	نقانق شمال تايلاند بالأعشاب
+fd2215	naem	لحم خنزير تايلاندي مخمّر
+fd2216	sai krok Isan	نقانق إيسان المخمّرة
+fd2217	mu yo	رغيف خنزير تايلاندي بالبخار
+fd2218	chicken sausage	نقانق الدجاج
+fd2219	kazy horse sausage	نقانق الخيل
+fd2220	chicken drumstick	دبوس الدجاج
+fd2221	chicken drumettes	أعلى جناح الدجاج
+fd2222	minced chicken	دجاج مفروم
+fd2223	free-range chicken	دجاج بلدي
+fd2224	yellow-feathered chicken	دجاج أصفر الريش
+fd2225	silkie chicken	دجاج سيلكي أسود
+fd2226	stewing hen	دجاجة بيّاضة للسلق
+fd2227	poussin	فرّوج صغير
+fd2228	guinea fowl	دجاج غينيا
+fd2229	squab	فراخ الحمام
+fd2230	quail	سمّان
+fd2231	duck leg	فخذ البط
+fd2232	turkey leg	فخذ الديك الرومي
+fd2233	duck egg	بيض البط
+fd2234	goose egg	بيض الإوز
+fd2235	pigeon egg	بيض الحمام
+fd2236	free-range egg	بيض بلدي
+fd2237	Korean roasted eggs	بيض كوري محمّص
+fd2238	pickled eggs	بيض مخلل
+fd2239	carton liquid egg	بيض سائل معبأ
+fd2240	Nanjing pressed duck	بط نانجينغ المضغوط
+fd2241	soy-cured duck	بط بصلصة الصويا
+fd2242	air-cured duck	بط مملّح مجفف بالهواء
+fd2243	ready-to-eat chicken breast	صدر دجاج جاهز للأكل
+fd2244	canned chicken	دجاج معلّب
+fd2245	pig's heart	قلب الخنزير
+fd2246	pork stomach	معدة الخنزير
+fd2247	pig's brain	مخ الخنزير
+fd2248	pork tongue	لسان الخنزير
+fd2249	pork skin	جلد الخنزير
+fd2250	pig's tail	ذيل الخنزير
+fd2251	pig's head meat	لحم رأس الخنزير
+fd2252	pork leg bone	عظم ساق الخنزير
+fd2253	pork tendons	أوتار الخنزير
+fd2254	caul fat	منديل الدهن
+fd2255	beef liver	كبدة بقري
+fd2256	calf's liver	كبدة عجل
+fd2257	beef heart	قلب البقر
+fd2258	honeycomb tripe	كرشة خلية النحل
+fd2259	beef aorta	أبهر البقر
+fd2260	beef small intestine	أمعاء البقر
+fd2261	cow foot	كوارع بقري
+fd2262	sweetbreads	غدد العجل
+fd2263	lamb's liver	كبدة ضأن
+fd2264	lamb kidneys	كلاوي ضأن
+fd2265	lamb tripe	كرشة ضأن
+fd2266	lamb brains	مخ ضأن
+fd2267	lamb trotters	مقادم ضأن
+fd2268	lamb blood curd	دم الضأن المتخثّر
+fd2269	duck blood curd	دم البط المتخثّر
+fd2270	duck gizzards	قوانص البط
+fd2271	duck intestines	أمعاء البط
+fd2272	duck tongues	ألسنة البط
+fd2273	duck feet	أقدام البط
+fd2274	duck head	رأس البط
+fd2275	duck liver	كبدة البط
+fd2276	chicken neck	رقبة الدجاج
+fd2277	chicken intestines	أمعاء الدجاج
+fd2278	chicken tail	ذيل الدجاج
+fd2279	chicken giblets	أحشاء الدجاج
+fd2280	goose fat	دهن الإوز
+fd2281	beef suet	شحم البقر
+fd2282	lard scraps	حثالة دهن الخنزير المقرمشة
+fd2283	corned beef	لحم بقر مملّح
+fd2284	tinned corned beef	كورند بيف معلّب
+fd2285	tushonka	يخنة لحم روسية معلّبة
+fd2286	tinned braised pork	لحم خنزير مطبوخ معلّب
+fd2287	rillettes	ريّيت
+fd2288	pâté de campagne	باتيه ريفي
+fd2289	head cheese	هلام رأس الخنزير
+fd2290	liverwurst	نقانق الكبدة
+fd2291	Leberkäse	رغيف اللحم البافاري
+fd2292	haggis	هاغيس
+fd2293	pork pie	فطيرة لحم الخنزير
+fd2294	kavurma	قاورما
+fd2295	khlea	خليع
+fd2296	kokoreç	كوكوريتش
+fd2297	lamb intestines	أمعاء الضأن
+fd2298	buzhenina	لحم خنزير روسي مخبوز
+fd2299	kholodets	هلام اللحم الروسي
+fd2301	pig's blood rice cake	كعك الأرز بدم الخنزير
+fd2302	Zhenjiang jellied pork	هلام خنزير تشنجيانغ
+fd2303	beef balls	كرات لحم البقر
+fd2304	chicken meatballs	كرات لحم الدجاج
+fd2305	burger patty	قرص برغر
+fd2306	chashu	تشاشو
+fd2307	cold cuts	لحوم باردة
+fd2308	basashi	لحم خيل نيّئ
+fd2309	cow skin crackers	جلد البقر المقرمش
+fd2310	cow skin	جلد البقر
+fd2311	pastrami	بسترامي
+fd2312	Texas smoked brisket	صدر بقر مدخّن على طريقة تكساس
+fd2313	smoked chicken	دجاج مدخّن
+fd2314	smoked turkey	ديك رومي مدخّن
+fd2315	smoked ham	جامبون مدخّن
+fd2316	Black Forest ham	جامبون الغابة السوداء
+fd2317	speck	سبيك
+fd2318	Kassler	كاسلر
+fd2319	smoked ham hock	كوع خنزير مدخّن
+fd2320	smoked ribs	ضلوع مدخّنة
+fd2321	cured pork ribs	ضلوع خنزير مملّحة مجففة
+fd2322	smoked eggs	بيض مدخّن
+fd2323	semi-skimmed milk	حليب قليل الدسم
+fd2324	raw milk	حليب خام
+fd2325	lactose-free milk	حليب خالٍ من اللاكتوز
+fd2326	buffalo milk	حليب الجاموس
+fd2327	sheep's milk	حليب الغنم
+fd2328	yak milk	حليب الياك
+fd2329	baked milk	حليب روسي مطهو بالفرن
+fd2330	skimmed milk powder	حليب بودرة خالي الدسم
+fd2331	pressed milk tablets	أقراص الحليب المضغوطة
+fd2332	double cream	كريمة كثيفة عالية الدسم
+fd2333	single cream	كريمة سائلة خفيفة
+fd2334	crème fraîche	كريم فريش
+fd2335	crema mexicana	كريمة مكسيكية حامضة
+fd2336	smetana	كريمة روسية حامضة
+fd2337	aerosol whipped cream	كريمة مخفوقة بخّاخ
+fd2338	salted butter	زبدة مملّحة
+fd2339	cultured butter	زبدة مخمّرة
+fd2340	garlic butter	زبدة بالثوم
+fd2341	malai	قشطة هندية (مالاي)
+fd2342	khoya	خويا
+fd2343	buffalo mozzarella	موزاريلا الجاموس
+fd2344	provolone	بروفولوني
+fd2345	fontina	فونتينا
+fd2346	Asiago	أسياغو
+fd2347	Comté	كونتيه
+fd2348	Reblochon	ريبلوشون
+fd2349	raclette cheese	جبن الراكليت
+fd2350	Mimolette	ميموليت
+fd2351	fromage blanc	جبن أبيض فرنسي طري
+fd2352	petit-suisse	بيتي سويس
+fd2353	garlic and herb cheese	جبن بالثوم والأعشاب
+fd2354	Stilton	ستيلتون
+fd2355	Red Leicester	ريد ليستر
+fd2356	Wensleydale	وينزليديل
+fd2357	Monterey Jack	مونتيري جاك
+fd2358	pepper jack	بيبر جاك
+fd2359	cheese curds	خثارة الجبن
+fd2360	cheese spread	جبن للدهن
+fd2361	Limburger	ليمبورغر
+fd2362	Butterkäse	جبن الزبدة الألماني
+fd2363	Edam	إيدام
+fd2364	Maasdam	مازدام
+fd2365	brunost	جبن بنّي نرويجي
+fd2366	queso fresco	جبن مكسيكي طازج
+fd2367	cotija	كوتيخا
+fd2368	Oaxaca cheese	جبن أواهاكا
+fd2369	panela cheese	جبن البانيلا المكسيكي
+fd2370	Minas cheese	جبن ميناس
+fd2371	queijo coalho	جبن برازيلي للشواء
+fd2372	requeijão	جبن كريمي برازيلي
+fd2373	beyaz peynir	جبن أبيض تركي
+fd2374	kaşar	جبن قشار التركي
+fd2375	tulum cheese	جبن تولوم
+fd2376	lor	جبن لور التركي
+fd2377	Akkawi	جبن عكّاوي
+fd2378	Nabulsi	جبن نابلسي
+fd2379	Domiati	جبن دمياطي
+fd2380	Rumi cheese	جبن رومي
+fd2381	tvorog	تفوروغ
+fd2382	Adyghe cheese	جبن الأديغة
+fd2383	sulguni	سولوغوني
+fd2384	bryndza	بريندزا
+fd2385	rushan	رقائق جبن روشان الصينية
+fd2386	rubing	جبن روبينغ الصيني
+fd2387	chhena	خثارة الحليب الهندية الطازجة
+fd2388	set yoghurt	زبادي متماسك
+fd2389	vanilla yoghurt	زبادي بالفانيليا
+fd2390	honey yoghurt	زبادي بالعسل
+fd2391	yoghurt with granola	زبادي بالغرانولا
+fd2392	mishti doi	زبادي بنغالي حلو
+fd2393	ryazhenka	ريازينكا
+fd2394	laban	لبن
+fd2395	chaas	لبن مخيض هندي بالتوابل
+fd2396	Beijing milk curd	خثارة الحليب البكينية الحلوة
+fd2397	fried milk custard	كاسترد الحليب المقلي
+fd2398	glazed curd bar	أصابع الجبن الحلو بالشوكولاتة
+fd2399	shrikhand	شريخاند
+fd2400	rabri	رابري
+fd2401	peda	بيدا هندية
+fd2402	pea milk	حليب البازلاء
+fd2403	hazelnut milk	حليب البندق
+fd2404	black soya milk	حليب الصويا السوداء
+fd2405	plant-based whipping cream	كريمة خفق نباتية
+fd2406	vegan cheese	جبن نباتي
+fd2407	soya yoghurt	زبادي الصويا
+fd2408	coconut yoghurt	زبادي جوز الهند
+fd2409	onsen egg	بيض أونسن
+fd2410	tiger-skin eggs	بيض مسلوق مقلي بقشرة مجعّدة
+fd2411	egg dumplings	زلابية البيض
+fd2412	egg tofu	توفو البيض
+fd2413	gyeran-jjim	بيض كوري بالبخار
+fd2414	ramen egg	بيض الرامن
+fd2415	devilled eggs	بيض محشو
+fd2416	egg salad	سلطة البيض
+fd2417	frittata	فريتاتا
+fd2418	menemen	مينيمين
+fd2419	huevos rancheros	هويفوس رانتشيروس
+fd2420	egg bhurji	بيض مخفوق هندي بالتوابل
+fd2421	son-in-law eggs	بيض الصهر التايلاندي
+fd2422	telur balado	بيض بصلصة البالادو
+fd2423	egg foo young	إيغ فو يونغ
+fd2424	plant-based burger patty	قرص برغر نباتي
+fd2425	vegetarian sausage	نقانق نباتية
+fd2426	vegetarian ham	جامبون نباتي
+fd2427	mock duck	بط نباتي
+fd2428	plant-based nuggets	ناغتس نباتية
+fd2429	vegetarian floss	خيوط لحم نباتية
+fd2430	textured soya protein	بروتين الصويا المنسّج
+fd2431	fried gluten puffs	كرات الغلوتين المقلية
+fd2432	pulled jackfruit	جاك فروت مفتّت كاللحم
+fd2433	aburaage	أبوراغي
+fd2434	smoked tofu	توفو مدخّن
+fd2435	oncom	أونتشوم
+fd2436	lemon rice	أرز بالليمون
+fd2437	curd rice	أرز باللبن
+fd2438	poha	بوها
+fd2439	mujaddara	مجدّرة
+fd2440	maqluba	مقلوبة
+fd2441	kabsa	كبسة
+fd2442	mandi	مندي
+fd2443	mansaf	منسف
+fd2444	tahdig	تهديغ
+fd2445	sabzi polo	سبزي بلو
+fd2446	chickpea pilaf	أرز تركي بالحمّص
+fd2447	thieboudienne	تشيبوجين
+fd2448	beshbarmak	بشبرمق
+fd2449	macarona bechamel	معكرونة بشاميل
+fd2450	navy-style macaroni	معكرونة روسية باللحم المفروم
+fd2451	chebureki	شيبوريكي
+fd2452	belyashi	بيلياشي
+fd2453	cherry varenyky	فارينيكي بالكرز
+fd2454	kibbeh	كبّة مقلية
+fd2455	spinach fatayer	فطائر السبانخ
+fd2456	pastilla	بسطيلة
+fd2457	kachori	كاتشوري
+fd2458	bhatura	بهاتورا
+fd2459	garlic naan	نان بالثوم
+fd2460	masala dosa	ماسالا دوسا
+fd2461	besan chilla	فطيرة دقيق الحمّص الهندية
+fd2462	kati roll	كاتي رول
+fd2463	sfiha	صفيحة
+fd2464	dürüm	دوروم
+fd2465	balık ekmek	ساندويتش السمك التركي
+fd2466	Ossetian pie	فطيرة أوسيتية
+fd2467	cheese blintzes	كريب محشو بالجبن الحلو
+fd2468	banitsa	بانيتسا
+fd2469	lángos	لانغوش
+fd2470	zapiekanka	زابيكانكا
+fd2471	bublik	بوبليك
+fd2472	injera	إنجيرا
+fd2473	Ugandan rolex	رولكس أوغندي
+fd2474	bunny chow	باني تشاو
+fd2475	haleem	حليم
+fd2476	pumpkin millet porridge	عصيدة الدخن باليقطين
+fd2477	ugali	أوغالي
+fd2478	fufu	فوفو
+fd2479	pounded yam	يام مهروس
+fd2480	garri	غاري
+fd2481	attiéké	أتييكيه
+fd2482	rasam	راسام
+fd2483	thukpa	توكبا
+fd2484	molokhia	ملوخية
+fd2485	tarhana soup	شوربة الترخانة
+fd2486	ezogelin soup	شوربة إزوغلين
+fd2487	ash reshteh	آش رشته
+fd2488	khash	شوربة الكوارع
+fd2489	kharcho	خارتشو
+fd2490	shurpa	شوربا آسيا الوسطى بالضأن
+fd2491	solyanka	سوليانكا
+fd2492	ukha	أوخا
+fd2493	rassolnik	راسولنيك
+fd2494	okroshka	أوكروشكا
+fd2495	cold beetroot soup	شوربة الشمندر الباردة
+fd2496	sorrel soup	شوربة الحمّيض
+fd2497	sauerkraut soup	شوربة الملفوف المخلل
+fd2498	żurek	جوريك
+fd2499	meatball soup	شوربة كرات اللحم
+fd2500	tarator	تاراتور بلغاري
+fd2501	milk noodle soup	شوربة الشعيرية بالحليب
+fd2502	egusi soup	شوربة الإيغوسي
+fd2503	pepper soup	شوربة الفلفل الأفريقية
+fd2504	palm nut soup	شوربة ثمر النخيل
+fd2505	ful medames	فول مدمّس
+fd2506	fatteh	فتّة حمّص
+fd2507	couscous with lamb and vegetables	كسكس بلحم الضأن والخضار
+fd2508	kefta tagine	طاجين الكفتة بالبيض
+fd2509	ghormeh sabzi	قورمه سبزي
+fd2510	fesenjan	فسنجان
+fd2511	abgoosht	آبكوشت
+fd2512	kuru fasulye	فاصوليا يابسة تركية
+fd2513	chakhokhbili	تشاخوخبيلي
+fd2514	lobio	لوبيو
+fd2515	beef stroganoff	بيف ستروغانوف
+fd2516	pot-roasted beef with potatoes	لحم بقر بالبطاطس في الفخار
+fd2517	bigos	بيغوس
+fd2518	chicken paprikash	دجاج بالبابريكا المجري
+fd2519	stuffed cabbage rolls	محشي ملفوف
+fd2520	doro wat	دورو وات
+fd2521	shiro wat	شيرو وات
+fd2522	misir wat	مسير وات
+fd2523	chicken yassa	ياسا الدجاج
+fd2524	efo riro	إيفو ريرو
+fd2525	red red	ريد ريد
+fd2526	chakalaka	تشاكالاكا
+fd2527	rogan josh	روغان جوش
+fd2528	vindaloo	فيندالو
+fd2529	dal makhani	دال مخني
+fd2530	rajma	راجما
+fd2531	sambar	سامبار
+fd2532	kadhi	كادي
+fd2533	keema	كيما
+fd2534	nihari	نهاري
+fd2535	egg curry	كاري البيض
+fd2536	prawn curry	كاري الروبيان
+fd2537	matar paneer	مطر بانير
+fd2538	paneer butter masala	بانير بالزبدة والماسالا
+fd2539	chicken karahi	دجاج كراهي
+fd2540	seekh kebab	سيخ كباب هندي
+fd2541	chicken tikka	دجاج تكا
+fd2542	chilli chicken	دجاج هندي بالفلفل الحار
+fd2543	shish tawook	شيش طاووق
+fd2544	joojeh kabab	جوجه كباب
+fd2545	kabab koobideh	كباب كوبيده
+fd2546	Adana kebab	كباب أضنة
+fd2547	İskender kebab	إسكندر كباب
+fd2548	köfte	كفتة تركية
+fd2549	karnıyarık	كارني ياريك
+fd2550	moussaka	مسقّعة
+fd2551	musakhan	مسخّن
+fd2552	kotlety	كتليت روسي
+fd2553	ćevapi	تشيفابي
+fd2554	suya	أسياخ لحم نيجيرية حارة
+fd2555	piri-piri chicken	دجاج بيري بيري
+fd2556	nyama choma	نياما تشوما
+fd2557	boerewors	نقانق بوريفورس
+fd2558	midye dolma	بلح البحر المحشو بالأرز
+fd2559	vobla	فوبلا
+fd2560	smoked sprats in oil	سبرات مدخّن بالزيت
+fd2561	dressed herring salad	رنجة تحت معطف الفرو
+fd2562	stuffed eggs	بيض محشو روسي
+fd2563	baingan bharta	بارتا الباذنجان
+fd2564	bhindi masala	بامية ماسالا
+fd2565	jeera aloo	بطاطس بالكمون
+fd2566	gobi manchurian	قرنبيط منشوريان
+fd2567	fattoush	فتّوش
+fd2568	batata harra	بطاطا حرّة
+fd2569	green beans in olive oil	فاصوليا خضراء بزيت الزيتون
+fd2570	imam bayıldı	إمام بايلدي
+fd2571	shepherd's salad	سلطة الراعي
+fd2572	çiğ köfte	تشي كفتة
+fd2573	zaalouk	زعلوك
+fd2574	vinegret	سلطة الشمندر الروسية
+fd2575	mimosa salad	سلطة ميموزا
+fd2576	crab stick salad	سلطة أصابع السلطعون
+fd2577	Korean-style carrot salad	سلطة الجزر على الطريقة الكورية
+fd2578	Shopska salad	سلطة شوبسكا
+fd2579	eggplant caviar	كافيار الباذنجان
+fd2580	squash caviar	كافيار الكوسا
+fd2581	sukuma wiki	سوكوما ويكي
+fd2582	pakora	باكورا
+fd2583	aloo tikki	ألو تيكي
+fd2584	vada pav	فادا باف
+fd2585	pav bhaji	باف باجي
+fd2586	chole bhature	تشولي بهاتوري
+fd2587	medu vada	ميدو فادا
+fd2588	dahi vada	داهي فادا
+fd2589	papdi chaat	بابدي تشات
+fd2590	paneer tikka	بانير تكا
+fd2591	kottu roti	كوتو روتي
+fd2592	hawawshi	حواوشي
+fd2593	kumpir	كومبير
+fd2594	baursak	باورساك
+fd2595	syrniki	سيرنيكي
+fd2596	akara	أكارا
+fd2597	moin moin	موين موين
+fd2598	fried sweet plantain	موز الطبخ الحلو المقلي
+fd2599	puff-puff	باف باف
+fd2600	mandazi	مندازي
+fd2601	sev	شعيرية الحمّص المقرمشة
+fd2602	murukku	موروكو
+fd2603	chivda	خلطة تشيفدا الهندية
+fd2604	paan	بان التنبول
+fd2605	sushki	سوشكي
+fd2606	rye croutons	مكعبات خبز الجاودار بالثوم
+fd2607	chin chin	تشين تشين
+fd2608	maamoul	معمول بالتمر
+fd2609	ghraybeh	غريبة عربية بالسمن
+fd2610	basbousa	بسبوسة
+fd2611	qatayef	قطايف
+fd2612	chebakia	شباكية
+fd2613	jalebi	جليبي
+fd2614	lokma	لقيمات
+fd2615	chak-chak	تشاك تشاك
+fd2616	angel wings	أجنحة الملاك المقلية
+fd2617	bird's milk cake	كيك حليب الطير
+fd2618	kartoshka cake	كيك كارتوشكا
+fd2619	pryanik	كعك العسل الروسي بالتوابل
+fd2620	vatrushka	فاتروشكا
+fd2621	tvorog zapekanka	كيك الجبن الروسي بالفرن
+fd2622	sharlotka	شارلوتكا التفاح
+fd2623	oreshki	أوريشكي
+fd2624	kulich	كوليتش
+fd2625	pączki	بونتشكي
+fd2626	poppy seed roll	رول بذور الخشخاش
+fd2627	babka	بابكا
+fd2628	chimney cake	كعك المدخنة
+fd2629	milk tart	تارت الحليب الجنوب أفريقي
+fd2630	kulfi	كولفي
+fd2631	ras malai	راس ملاي
+fd2632	gajar ka halwa	حلوى الجزر الهندية
+fd2633	sooji halwa	حلوى السميد الهندية
+fd2634	muhallebi	مهلبية
+fd2635	sütlaç	أرز بالحليب بالفرن
+fd2636	ashure	عاشوراء
+fd2637	dondurma	بوظة تركية
+fd2638	umm ali	أم علي
+fd2639	paskha	باسخا
+fd2640	barfi	برفي
+fd2641	kaju katli	كاجو كاتلي
+fd2642	besan laddu	لدو دقيق الحمّص
+fd2643	soan papdi	سون بابدي
+fd2644	pişmaniye	بشمانية
+fd2646	zefir	زيفير
+fd2647	krówki	توفي البقرة البولندي
+fd2648	sirene	جبن أبيض بلغاري
+fd2649	kashkaval	قشقوان
+fd2650	chechil	جبن مضفور مدخّن
+fd2652	falooda	فالودة
+fd2653	turmeric milk	حليب بالكركم
+fd2654	sahlab	سحلب
+fd2655	noon chai	شاي كشميري وردي
+fd2656	Turkish tea	شاي تركي
+fd2657	Arabic coffee	قهوة عربية
+fd2658	South Indian filter coffee	قهوة جنوب الهند المقطّرة بالحليب
+fd2661	lemon mint juice	عصير ليمون بالنعناع
+fd2662	West African ginger drink	شراب الزنجبيل الأفريقي
+fd2663	sbiten	شراب العسل الروسي بالتوابل
+fd2664	fireweed tea	شاي إيفان الروسي
+fd2665	birch sap	عصارة البتولا
+fd2666	tarragon soda	صودا الطرخون
+fd2667	boza	بوزا
+fd2668	slivovitz	سليفوفيتز
+fd2669	şalgam	شلغم تركي
+fd2670	pink pickled turnips	لفت مخلل وردي
+fd2671	pickled tomatoes	طماطم مخللة
+fd2673	muhammara	محمّرة
+fd2674	zhug	سحاوق
+fd2675	baobab fruit	تبلدي
+fd2676	berbere	بهارات البربري الإثيوبية
+fd2677	chana dal	حمّص مجروش
+fd2678	pigeon peas	بسلة هندية
+fd2679	egusi seeds	بذور الإيغوسي
+fd2681	teff	تيف
+fd2682	vermicelli noodles	شعيرية
+fd2683	drumstick pods	قرون المورينغا
+fd2684	bottle gourd	قرع الدبّاء
+fd2685	jute leaves	ورق الملوخية
+fd2686	grass carp	مبروك الحشائش
+fd2687	crucian carp	شبّوط بروسي
+fd2688	bighead carp	شبّوط كبير الرأس
+fd2689	mandarin fish	سمك الماندرين
+fd2690	Wuchang bream	أبراميس ووتشانغ
+fd2691	snakehead fish	سمك رأس الأفعى
+fd2692	ricefield eel	أنقليس حقول الأرز
+fd2693	pomfret	زبيدي
+fd2694	grouper	هامور
+fd2695	turbot	سمك الترس
+fd2696	halibut	هلبوت
+fd2697	plaice	سمك البلايس
+fd2698	tongue sole	سمك لسان البحر
+fd2699	Spanish mackerel	كنعد
+fd2700	horse mackerel	شاخورة
+fd2701	yellowtail	سمك الهاماتشي
+fd2702	skipjack tuna	تونة سكيب جاك
+fd2703	red snapper	نهّاش أحمر
+fd2704	grey mullet	بوري رمادي
+fd2705	swordfish	سمك أبو سيف
+fd2706	monkfish	سمك الراهب
+fd2707	haddock	حدوق
+fd2708	Alaska pollock	بولوك ألاسكا
+fd2709	hake	نازلي
+fd2710	black cod	قد أسود
+fd2711	capelin (shishamo)	كابلين (شيشامو)
+fd2712	milkfish	سمك الحليب
+fd2713	pangasius	باسا
+fd2714	barramundi	باراموندي
+fd2715	rohu	سمك الروهو
+fd2716	hilsa	سمك الهيلسا
+fd2717	sturgeon	حفش
+fd2718	zander	سمك الزاندر
+fd2719	freshwater perch	فرخ المياه العذبة
+fd2720	smelt	سمك الهف
+fd2721	icefish	سمك الجليد الصغير
+fd2722	gilt-head bream	دنيس ذهبي
+fd2723	bluefish	سمك المياس
+fd2724	Atlantic bonito	بونيتو أطلسي
+fd2725	stingray	سمك الراي اللاسع
+fd2726	smoked eel	أنقليس مدخّن
+fd2727	smoked mackerel	إسقمري مدخّن
+fd2728	smoked trout	سلمون مرقّط مدخّن
+fd2729	smoked sprats	سبرات مدخّن
+fd2730	gravlax	غرافلاكس
+fd2731	sardines in tomato sauce	سردين بصلصة الطماطم
+fd2732	tinned mackerel	إسقمري معلّب
+fd2733	tinned salmon	سلمون معلّب
+fd2735	tinned cod liver	كبد القد المعلّب
+fd2737	salted cod roe (tarako)	بيض القد المملّح
+fd2738	bottarga	بطارخ
+fd2739	matjes herring	رنجة ماتيس الهولندية
+fd2740	salted herring	رنجة مملّحة
+fd2742	stockfish	قد مجفف بالهواء
+fd2743	dried pollock (hwangtae)	بولوك مجفف كوري
+fd2744	dried anchovies	أنشوجة مجففة
+fd2745	conger eel	أنقليس البحر
+fd2746	mud carp	شبّوط الطين
+fd2747	sprat	سبرات
+fd2748	anchovies in vinegar (boquerones)	أنشوجة بالخل
+fd2749	pla ra	سمك مخمّر تايلاندي
+fd2750	anchovy paste	معجون الأنشوجة
+fd2751	chikuwa	تشيكوا
+fd2752	kamaboko	كامابوكو
+fd2753	fish sausage	نقانق السمك
+fd2754	Fuzhou stuffed fish balls	كرات سمك فوتشو المحشوة
+fd2755	crispy fried fish skin	جلد السمك المقلي المقرمش
+fd2756	fish crackers (kerupuk ikan)	رقائق السمك الإندونيسية
+fd2757	tiger prawn	روبيان النمر
+fd2758	sweet shrimp (amaebi)	روبيان حلو (أمايبي)
+fd2759	northern prawn	روبيان القطب الشمالي
+fd2760	small river shrimp	روبيان النهر الصغير
+fd2761	giant river prawn	روبيان النهر العملاق
+fd2762	brown shrimp	روبيان بنّي
+fd2763	langoustine	لانغوستين
+fd2764	swimming crab	سلطعون سبّاح
+fd2765	mud crab	سلطعون الطين
+fd2766	brown crab	سلطعون بنّي
+fd2767	snow crab	سلطعون الثلج
+fd2768	soft-shell crab	سلطعون طري القشرة
+fd2769	blood cockles	محار الدم
+fd2770	freshwater clams	بطلينوس المياه العذبة
+fd2771	pen shell scallop	محار القلم
+fd2772	surf clam	بطلينوس القطب الشمالي
+fd2773	whelk	حلزون البحر
+fd2774	babylon snail	حلزون بابل البحري
+fd2775	baby octopus	أخطبوط صغير
+fd2776	baby squid	حبّار صغير
+fd2777	tiny dried shrimp	روبيان مجفف صغير جدًا
+fd2778	dried cuttlefish	سبيدج مجفف
+fd2779	salted fermented shrimp (saeujeot)	روبيان كوري مملّح مخمّر
+fd2780	prawn balls	كرات الروبيان
+fd2781	cuttlefish balls	كرات السبيدج
+fd2783	sweet and sour fish	سمك بصلصة حلوة حامضة
+fd2784	West Lake fish in vinegar sauce	سمك البحيرة الغربية بصلصة الخل
+fd2785	fish fillets in tomato broth	فيليه سمك بمرق الطماطم
+fd2787	steamed hairy crab	سلطعون شنغهاي بالبخار
+fd2788	drunken crab	سلطعون منقوع بالخمر
+fd2789	stir-fried squid	حبّار مقلي سريعًا
+fd2790	steamed egg with clams	بيض بالبخار مع البطلينوس
+fd2791	yusheng raw fish salad	سلطة السمك النيّئ (يوشنغ)
+fd2792	salt-grilled fish (shioyaki)	سمك مشوي بالملح
+fd2793	teriyaki yellowtail	هاماتشي ترياكي
+fd2794	fish simmered in sweet soy (nitsuke)	سمك مطبوخ بالصويا الحلوة
+fd2795	breaded fried horse mackerel (aji fry)	شاخورة مقلية بالبانكو
+fd2797	spicy stir-fried octopus (nakji bokkeum)	أخطبوط كوري مقلي حار
+fd2798	spicy braised ribbonfish (galchi jorim)	سمك الشريط الكوري الحار
+fd2799	grilled mackerel	إسقمري مشوي
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	أنشوجة مجففة مقلية كورية
+fd2801	stir-fried fish cake (eomuk bokkeum)	كعك السمك المقلي الكوري
+fd2803	pulpo a la gallega	أخطبوط على الطريقة الغاليسية
+fd2804	fried small fish (pescaíto frito)	سمك صغير مقلي
+fd2805	fish escabeche	سمك إسكابيتشي
+fd2806	aguachile	أغواتشيلي
+fd2807	Mexican shrimp cocktail	كوكتيل روبيان مكسيكي
+fd2808	grilled sardines	سردين مشوي
+fd2809	moules marinières	بلح البحر بالنبيذ الأبيض
+fd2810	moules-frites	بلح البحر مع بطاطس مقلية
+fd2811	sole meunière	سمك موسى مونيير
+fd2812	brandade	برانداد
+fd2813	fritto misto di mare	ثمار بحر مقلية مشكّلة
+fd2814	masala fish fry	سمك مقلي بالماسالا
+fd2815	fish tikka	سمك تكا
+fd2816	masgouf	مسكوف
+fd2817	ikan bakar	سمك إندونيسي مشوي
+fd2818	pepes ikan	سمك بالتوابل في ورق الموز
+fd2819	pecel lele	سلّور مقلي بالسامبال
+fd2820	sambal prawns	روبيان بالسامبال
+fd2821	Thai steamed fish with lime	سمك بالبخار مع الليمون الأخضر
+fd2823	yum talay	سلطة ثمار البحر التايلاندية
+fd2824	bacalhau à Brás	قد مملّح بالبيض والبطاطس
+fd2825	bacalhau com natas	قد مملّح بالكريمة في الفرن
+fd2827	fish in aspic (zalivnaya ryba)	سمك في الهلام
+fd2828	fish cutlets (kotlety)	كتليت السمك
+fd2829	herring in cream sauce	رنجة بصلصة الكريمة
+fd2831	fried mussels (midye tava)	بلح البحر المقلي
+fd2832	fried anchovies (hamsi tava)	أنشوجة مقلية
+fd2833	grilled octopus	أخطبوط مشوي
+fd2834	salt-baked fish	سمك مخبوز في الملح
+fd2835	shrimp casserole (karides güveç)	طاجن الروبيان التركي
+fd2836	fish pie	فطيرة السمك
+fd2837	potato fishcakes	أقراص السمك بالبطاطس
+fd2838	prawn cocktail	كوكتيل الروبيان
+fd2839	crab cakes	أقراص السلطعون
+fd2840	tuna salad	سلطة التونة
+fd2841	seafood boil	ثمار بحر مسلوقة بالتوابل
+fd2842	spicy fish stew (maeuntang)	شوربة السمك الكورية الحارة
+fd2843	dried pollock soup (bugeoguk)	شوربة البولوك المجفف
+fd2844	fish cake soup (eomuk tang)	شوربة كعك السمك
+fd2845	miso soup with clams	شوربة الميسو بالبطلينوس
+fd2846	moqueca	موكيكا
+fd2847	caldeirada	كالديرادا
+fd2848	fish tagine with chermoula	طاجين السمك بالشرمولة
+fd2849	seafood hotpot	قدر ساخن بثمار البحر
+fd2850	Bengali mustard fish curry	كاري السمك البنغالي بالخردل
+fd2851	asam pedas fish	سمك أسام بيداس
+fd2852	maki rolls	ماكي سوشي
+fd2853	chirashi sushi	تشيراشي سوشي
+fd2854	California roll	كاليفورنيا رول
+fd2855	tempura rice bowl (tendon)	أرز بالتمبورا
+fd2856	tuna mayonnaise rice ball	كرات أرز بالتونة والمايونيز
+fd2857	raw fish bibimbap (hoedeopbap)	بيبيمباب بالسمك النيّئ
+fd2858	poke bowl	بوكي بول
+fd2859	prawn fried rice	أرز مقلي بالروبيان
+fd2860	fried rice with salted fish and chicken	أرز مقلي بالسمك المملّح والدجاج
+fd2861	black rice with squid ink (arroz negro)	أرز أسود بحبر الحبّار
+fd2862	seafood risotto	ريزوتو ثمار البحر
+fd2863	arroz de marisco	أرز برتغالي بثمار البحر
+fd2864	sayadieh	صيادية
+fd2865	prawn biryani	برياني الروبيان
+fd2866	jambalaya	جامبالايا
+fd2867	prawn wonton noodles	نودلز مع ونتون الروبيان
+fd2868	fish ball noodles	نودلز بكرات السمك
+fd2869	clam glass noodles	نودلز زجاجية بالبطلينوس
+fd2871	clam knife-cut noodles (bajirak kalguksu)	كالغوكسو بالبطلينوس
+fd2872	spaghetti with clams (vongole)	سباغيتي فونغولي
+fd2873	seafood spaghetti	سباغيتي بثمار البحر
+fd2874	tuna pasta bake	معكرونة بالتونة في الفرن
+fd2875	fideuà	فيديوا
+fd2876	Spanish mackerel dumplings	زلابية صينية بسمك الكنعد
+fd2877	crab roe soup dumplings	زلابية الحساء ببيض السلطعون
+fd2878	tuna sandwich	ساندويتش تونة
+fd2879	bagel with smoked salmon	بيغل بالسلمون المدخّن
+fd2880	lobster roll	ساندويتش لوبستر
+fd2881	herring sandwich (Fischbrötchen)	ساندويتش رنجة
+fd2882	fish tacos	تاكو السمك
+fd2883	tuna empanada	إمبانادا بالتونة
+fd2884	rasstegai	راستيغاي
+fd2885	blini with caviar	بليني بالكافيار
+fd2886	prawn toast	توست الروبيان
+fd2888	griddled squid skewers	أسياخ الحبّار على الصاج
+fd2889	acarajé	أكاراجيه
+fd2890	fish burger	برغر السمك
+fd2891	garlic scapes	سيقان الثوم
+fd2892	blanched garlic shoots	براعم الثوم الصفراء
+fd2893	Chinese chive flowers	زهر الثوم المعمّر الصيني
+fd2894	rakkyo bulbs	راكيو
+fd2895	wild Chinese garlic	ثوم بري صيني
+fd2896	Mongolian chives	بصل بري منغولي
+fd2897	single-clove garlic	ثوم بفصّ واحد
+fd2898	black garlic	ثوم أسود
+fd2899	sweet onion	بصل حلو
+fd2900	ramps	كرّاث بري أمريكي
+fd2901	calçots	بصل كالسوت
+fd2902	Shanghai bok choy	باك تشوي شنغهاي
+fd2903	baby pak choi greens	باك تشوي صغير الأوراق
+fd2904	tatsoi	تاتسوي
+fd2905	purple choy sum	تشوي سوم أرجواني
+fd2906	broccoli rabe	بروكلي رابي
+fd2907	baby mustard buds	براعم الخردل الصينية
+fd2908	fresh mustard stem	ساق الخردل الطازجة
+fd2909	root mustard	خردل جذري
+fd2910	heading mustard	خردل ملفوف
+fd2911	pointed cabbage	ملفوف مدبّب
+fd2912	savoy cabbage	ملفوف سافوي
+fd2913	spring greens	ملفوف ربيعي
+fd2914	collard greens	كرنب ورقي
+fd2915	cavolo nero	كيل توسكاني أسود
+fd2916	purple sprouting broccoli	بروكلي أرجواني
+fd2917	loose-curd cauliflower	قرنبيط متفرّق الزهرات
+fd2918	mizuna	ميزونا
+fd2919	komatsuna	كوماتسونا
+fd2920	radish greens	ورق الفجل
+fd2921	green radish	فجل أخضر
+fd2922	watermelon radish	فجل البطيخ
+fd2923	chonggak radish	فجل كوري صغير
+fd2924	swede	لفت سويدي
+fd2925	radish sprouts	براعم الفجل
+fd2926	broccoli sprouts	براعم البروكلي
+fd2927	wild rocket	جرجير بري
+fd2928	frozen broccoli	بروكلي مجمّد
+fd2929	eddoes	قلقاس صغير
+fd2930	betel-nut taro	قلقاس ليبو
+fd2931	ube	يام بنفسجي
+fd2932	honey sweet potato	بطاطا حلوة عسلية
+fd2933	white-fleshed sweet potato	بطاطا حلوة بيضاء
+fd2934	waxy potato	بطاطس شمعية
+fd2935	purple potato	بطاطس بنفسجية
+fd2936	chuño	بطاطس الأنديز المجففة بالتجميد
+fd2937	instant mashed potato	بطاطس مهروسة سريعة التحضير
+fd2938	frozen chips	بطاطس مقلية مجمّدة
+fd2939	baby carrots	جزر صغير
+fd2940	purple carrot	جزر بنفسجي
+fd2941	arrowroot	أراروت
+fd2942	kudzu root	جذر الكودزو
+fd2943	yacon	ياكون
+fd2944	arracacha	أراكاتشا
+fd2945	oca	أوكا
+fd2946	salsify	سلسفيل
+fd2947	parsley root	جذر البقدونس
+fd2948	lotus rootlets	براعم جذور اللوتس
+fd2949	Chinese artichoke	خرشوف صيني
+fd2950	bellflower root	جذر زهرة الجريس
+fd2951	yam bulbils	بصيلات اليام
+fd2952	dried Chinese yam slices	شرائح اليام الصيني المجففة
+fd2953	dried shredded daikon	دايكون مبشور مجفف
+fd2954	winter bamboo shoots	براعم الخيزران الشتوية
+fd2955	spring bamboo shoots	براعم الخيزران الربيعية
+fd2956	dried bamboo shoots	براعم الخيزران المجففة
+fd2957	tinned bamboo shoots	براعم الخيزران المعلّبة
+fd2958	menma	مينما
+fd2959	beefsteak tomato	طماطم بيف ستيك
+fd2960	plum tomato	طماطم بيضاوية
+fd2961	heirloom tomato	طماطم بلدية قديمة الأصناف
+fd2962	tinned tomatoes	طماطم معلّبة
+fd2963	tomatillo	توماتيو
+fd2964	yellow bell pepper	فلفل حلو أصفر
+fd2965	roasted peppers in a jar	فلفل مشوي في مرطبان
+fd2966	piquillo peppers	فلفل بيكيو
+fd2967	long Chinese aubergine	باذنجان صيني طويل
+fd2968	round aubergine	باذنجان مدوّر
+fd2969	Thai eggplant	باذنجان تايلاندي
+fd2970	pea eggplant	باذنجان البازلاء
+fd2971	jiló	باذنجان جيلو
+fd2972	dried aubergine shells	باذنجان مجفف للحشو
+fd2973	ridge gourd	لوف مضلّع
+fd2974	snake gourd	قرع الثعبان
+fd2975	ivy gourd	قرع اللبلاب
+fd2976	pointed gourd	قرع مدبّب
+fd2977	tinda	قرع تيندا
+fd2978	white bitter melon	قرع مرّ أبيض
+fd2979	kanpyo	كانبيو
+fd2980	pattypan squash	قرع باتيسون
+fd2981	spaghetti squash	قرع السباغيتي
+fd2982	red kuri squash	قرع هوكايدو الأحمر
+fd2983	tinned pumpkin purée	هريس اليقطين المعلّب
+fd2984	English cucumber	خيار إنجليزي
+fd2985	northern Chinese field cucumber	خيار بلدي صيني
+fd2986	old cucumber	خيار أصفر كبير
+fd2987	snake melon	فقّوس
+fd2988	maxixe	ماشيشي
+fd2989	waxy corn	ذرة شمعية
+fd2990	vacuum-packed corn cob	كوز ذرة مطبوخ مغلّف
+fd2991	frozen sweetcorn	ذرة حلوة مجمّدة
+fd2992	tinned hominy	ذرة مقشورة معلّبة
+fd2993	choclo	ذرة تشوكلو البيروفية
+fd2994	frozen peas	بازلاء مجمّدة
+fd2995	sugar snap peas	بازلاء شوغر سناب
+fd2996	haricots verts	فاصوليا خضراء رفيعة
+fd2997	wax beans	فاصوليا صفراء القرون
+fd2998	romano beans	فاصوليا رومانو عريضة
+fd2999	northeast Chinese fat beans	فاصوليا صينية سمينة
+fd3000	runner beans	فاصوليا متسلّقة
+fd3001	tinned green beans	فاصوليا خضراء معلّبة
+fd3002	dried long beans	لوبيا خضراء مجففة
+fd3003	hyacinth beans	لبلاب
+fd3004	winged beans	فاصوليا مجنّحة
+fd3005	romaine lettuce	خس رومين
+fd3006	butterhead lettuce	خس الزبدة
+fd3007	little gem lettuce	خس ليتل جيم
+fd3008	lamb's lettuce	خس الحَمَل
+fd3009	radicchio	راديكيو
+fd3010	Belgian endive	هندباء بلجيكية
+fd3011	escarole	هندباء عريضة الأوراق
+fd3012	celtuce leaves	ورق خس الساق
+fd3013	dried celtuce stems	سيقان خس الساق المجففة
+fd3014	ice plant	نبتة الثلج
+fd3015	baby spinach	سبانخ صغيرة الأوراق
+fd3016	frozen spinach	سبانخ مجمّدة
+fd3017	beet greens	ورق الشمندر
+fd3018	red amaranth	قطيفة حمراء
+fd3019	Okinawan spinach	سبانخ أوكيناوا
+fd3020	katuk	كاتوك
+fd3021	cassava leaves	ورق الكسافا
+fd3022	papaya leaves	ورق البابايا
+fd3023	taro leaves	ورق القلقاس
+fd3024	pumpkin vine tips	أطراف نبات اليقطين
+fd3025	moringa leaves	ورق المورينغا
+fd3026	fresh fenugreek leaves	ورق الحلبة الطازج
+fd3027	gongura	ورق الكركديه
+fd3028	water snowflake stems	سيقان زنبق الماء
+fd3029	water shield	براعم برازينيا المائية
+fd3030	cardoon	قرنون
+fd3031	Chinese celery	كرفس صيني
+fd3032	water dropwort	كرفس الماء
+fd3033	seleng wormwood stems	سيقان الشيح الصيني
+fd3034	Nanking chrysanthemum leaves	ورق أقحوان نانجينغ
+fd3035	bur clover greens	ورق النفل
+fd3036	jambu	ورق الجامبو
+fd3037	white asparagus	هليون أبيض
+fd3038	samphire	شمرة البحر
+fd3039	agretti	أغريتي
+fd3040	cattail shoots	براعم البردي
+fd3041	fennel bulb	شمر (بصلة)
+fd3042	artichoke hearts in oil	قلوب الخرشوف بالزيت
+fd3043	caperberries	ثمر القبّار
+fd3044	black bean sprouts	براعم الفاصوليا السوداء
+fd3045	alfalfa sprouts	براعم البرسيم
+fd3046	peanut sprouts	براعم الفول السوداني
+fd3047	microgreens	خضار مايكروغرين
+fd3048	Kalamata olives	زيتون كالاماتا
+fd3049	stuffed olives	زيتون محشو
+fd3050	dried vegetable flakes	رقائق الخضار المجففة
+fd3051	portobello mushroom	فطر بورتوبيلو
+fd3052	chestnut mushroom	فطر كريميني
+fd3053	phoenix oyster mushroom	فطر محاري صغير
+fd3054	golden oyster mushroom	فطر محاري ذهبي
+fd3055	white beech mushroom	فطر الزان الأبيض
+fd3056	seafood mushroom	فطر ثمار البحر
+fd3057	almond mushroom	فطر اللوز
+fd3058	honey mushroom	فطر العسل
+fd3059	saffron milk cap	فطر الزعفران
+fd3060	bluing bolete	فطر البوليط المزرقّ
+fd3061	ganba fungus	فطر غانبا
+fd3062	desert truffle	كمأة
+fd3063	cordyceps flowers	أزهار الكورديسيبس
+fd3064	golden ear fungus	فطر الأذن الذهبية
+fd3065	nostoc	طحلب نوستوك
+fd3066	fat choy	طحلب فات تشوي
+fd3067	tinned mushrooms	فطر معلّب
+fd3068	crispy shiitake chips	شيبس الشيتاكي
+fd3069	lima beans	فاصوليا ليما
+fd3070	cannellini beans	فاصوليا كانيليني
+fd3071	navy beans	فاصوليا نيفي
+fd3072	pinto beans	فاصوليا بينتو
+fd3073	carioca beans	فاصوليا كاريوكا
+fd3074	borlotti beans	فاصوليا بورلوتي
+fd3075	gigantes beans	فاصوليا يونانية عملاقة
+fd3076	black-eyed peas	لوبيا
+fd3077	green lentils	عدس أخضر
+fd3078	Puy lentils	عدس بوي
+fd3079	dried peas	بازلاء يابسة
+fd3080	split peas	بازلاء مجروشة
+fd3081	dried fava beans	فول يابس
+fd3082	mushy peas	بازلاء مهروسة
+fd3083	refried beans	فاصوليا مكسيكية مهروسة
+fd3084	baked beans in tomato sauce	فاصوليا بصلصة الطماطم
+fd3085	tinned chickpeas	حمّص معلّب
+fd3086	tinned kidney beans	فاصوليا حمراء معلّبة
+fd3087	tinned mixed beans	بقول مشكّلة معلّبة
+fd3088	dried mixed beans	بقول مشكّلة يابسة
+fd3090	Indian aster greens	أوراق الأستر الهندي
+fd3091	lamb's quarters	رجل الإوز
+fd3092	sow thistle	جعضيض
+fd3093	cudweed	عشبة الصوفان
+fd3094	elm seeds	بذور الدردار
+fd3096	mallow leaves	خبّيزة
+fd3097	aralia shoots	براعم الأراليا
+fd3098	fuki stalks	سيقان الفوكي
+fd3099	ostrich fern fiddleheads	براعم سرخس النعام
+fd3100	vegetable fern	سرخس الخضار
+fd3101	cha-om	أوراق تشا أوم
+fd3102	gotu kola	غوتو كولا
+fd3103	flat-leaf parsley	بقدونس عريض الأوراق
+fd3104	curly parsley	بقدونس مجعّد
+fd3105	dried oregano	أوريغانو مجفف
+fd3106	dried mint	نعناع يابس
+fd3107	huacatay	نعناع أسود بيروفي
+fd3108	holy basil	ريحان مقدّس
+fd3109	lemon basil	ريحان ليموني
+fd3110	rice paddy herb	عشبة حقول الأرز
+fd3111	mitsuba	ميتسوبا
+fd3112	red shiso	شيسو أحمر
+fd3113	wild betel leaf	ورق التنبول البري
+fd3114	betel leaf	ورق التنبول
+fd3115	coriander root	جذور الكزبرة
+fd3116	salam leaves	ورق الغار الإندونيسي
+fd3117	epazote	إيباسوتي
+fd3118	hoja santa	هوخا سانتا
+fd3119	long green pepper	فلفل أخضر طويل
+fd3120	twisted green chilli	فلفل أخضر حلزوني
+fd3121	Hangzhou pepper	فلفل هانغتشو
+fd3122	thin long chilli	فلفل حار رفيع طويل
+fd3123	shishito peppers	فلفل شيشيتو
+fd3124	erjingtiao chilli	فلفل أرجينغتياو
+fd3125	jalapeño	هالبينو
+fd3126	poblano	فلفل بوبلانو
+fd3127	Scotch bonnet	فلفل سكوتش بونيه
+fd3128	ají amarillo	فلفل أصفر بيروفي
+fd3129	pepperoncini	فلفل بيبرونتشيني المخلل
+fd3130	young ginger	زنجبيل غضّ
+fd3131	myoga	ميوغا
+fd3132	fingerroot	زنجبيل الأصابع
+fd3133	fresh turmeric	كركم طازج
+fd3134	suan cai	ملفوف صيني مخمّر
+fd3135	pickled mustard greens	أوراق الخردل المخللة
+fd3136	preserved root mustard	لفت الخردل المحفوظ
+fd3137	Tianjin preserved cabbage	ملفوف تيانجين المحفوظ
+fd3138	Yibin yacai	براعم خردل ييبين المحفوظة
+fd3139	preserved olive vegetable	خردل محفوظ بالزيتون الصيني
+fd3140	soy-pickled cucumber	خيار مخلل بصلصة الصويا
+fd3141	assorted soy pickles	مخللات مشكّلة بصلصة الصويا
+fd3142	Sichuan pickled ginger	زنجبيل مخلل على طريقة سيتشوان
+fd3143	pickled rakkyo	راكيو مخلل
+fd3144	beni shoga	زنجبيل أحمر مخلل
+fd3145	fukujinzuke	فوكوجينزوكي
+fd3146	nukazuke	مخلل بنخالة الأرز
+fd3147	asazuke	مخلل ياباني سريع
+fd3148	narazuke	مخلل نارا بثفل الساكي
+fd3149	cucumber kimchi	كيمتشي الخيار
+fd3150	green onion kimchi	كيمتشي البصل الأخضر
+fd3151	white kimchi	كيمتشي أبيض
+fd3152	dongchimi	كيمتشي الفجل بالماء
+fd3153	pickled perilla leaves	ورق البيريلا المخلل
+fd3154	giardiniera	جاردينييرا
+fd3155	bread and butter pickles	شرائح خيار مخللة حلوة
+fd3156	lightly salted cucumbers	خيار خفيف التمليح
+fd3157	pickled beetroot	شمندر مخلل
+fd3158	pickled red cabbage	ملفوف أحمر مخلل
+fd3159	pickled turnips	لفت مخلل
+fd3160	pickled aubergine	باذنجان مخلل
+fd3161	makdous	مكدوس
+fd3162	brined vine leaves	ورق عنب مخلل
+fd3163	curtido	كورتيدو
+fd3164	acar	أتشار إندونيسي
+fd3165	kelp knots	عُقد عشب الكيلب
+fd3166	wakame stems	سيقان الواكامي
+fd3167	mekabu	ميكابو
+fd3168	mozuku	موزوكو
+fd3169	aonori	أونوري
+fd3170	dried green laver	طحالب خضراء مجففة
+fd3171	arame	أرامي
+fd3172	tengusa	تينغوسا
+fd3173	eucheuma	طحلب اليوكوما
+fd3174	dulse	دَلس
+fd3175	shio kombu	كومبو مملّح
+fd3176	nori tsukudani	نوري مطبوخ بالصويا
+fd3177	laverbread	معجون الأعشاب البحرية الويلزي
+fd3178	risotto alla milanese	ريزوتو ميلانيز
+fd3179	mushroom risotto	ريزوتو الفطر
+fd3180	Mexican red rice	أرز مكسيكي أحمر
+fd3181	arroz con pollo	أرز لاتيني بالدجاج
+fd3182	gallo pinto	غايو بينتو
+fd3183	cacio e pepe	كاتشو إي بيبي
+fd3184	penne all'arrabbiata	بيني أرابياتا
+fd3185	amatriciana	معكرونة أماتريتشانا
+fd3186	fettuccine Alfredo	فيتوتشيني ألفريدو
+fd3187	spaghetti and meatballs	سباغيتي بكرات اللحم
+fd3188	pasta alla Norma	معكرونة ألا نورما
+fd3189	Käsespätzle	شبيتزله بالجبن
+fd3190	tinned spaghetti	سباغيتي معلّبة
+fd3191	spaghetti alla puttanesca	سباغيتي بوتانيسكا
+fd3192	spinach and ricotta ravioli	رافيولي بالسبانخ والريكوتا
+fd3193	coxinha	كوشينيا
+fd3194	pastel	باستيل برازيلي مقلي
+fd3195	BLT sandwich	ساندويتش بيكون وخس وطماطم
+fd3196	egg mayonnaise sandwich	ساندويتش بيض بالمايونيز
+fd3197	chicken sandwich	ساندويتش دجاج
+fd3198	turkey sandwich	ساندويتش ديك رومي
+fd3199	peanut butter and jelly sandwich	ساندويتش زبدة الفول السوداني والمربى
+fd3200	Reuben sandwich	ساندويتش روبن
+fd3201	Philly cheesesteak	فيلي تشيز ستيك
+fd3202	submarine sandwich	ساندويتش صب مارين
+fd3203	panini	بانيني
+fd3204	Cuban sandwich	ساندويتش كوبي
+fd3205	croque-monsieur	كروك مسيو
+fd3206	bacon sandwich	ساندويتش بيكون
+fd3207	breakfast muffin sandwich	ساندويتش مافن الإفطار
+fd3208	chicken wrap	راب الدجاج
+fd3209	cheese on toast	توست بالجبن
+fd3210	beans on toast	توست بالفاصوليا
+fd3211	bruschetta	بروسكيتا
+fd3212	pan con tomate	خبز بالطماطم الكتالوني
+fd3213	smørrebrød	سموربرود
+fd3214	bifana	بيفانا
+fd3215	choripán	تشوريبان
+fd3216	torta	تورتا مكسيكية
+fd3217	fajitas	فاهيتا
+fd3218	enchiladas	إنتشيلادا
+fd3219	Brazilian tapioca crepe	كريب التابيوكا البرازيلي
+fd3220	Cornish pasty	فطيرة كورنوال باللحم
+fd3221	steak and kidney pie	فطيرة لحم البقر والكلاوي
+fd3222	chicken pot pie	فطيرة الدجاج
+fd3223	sausage roll	سوسيس رول
+fd3224	Yorkshire pudding	يوركشاير بودينغ
+fd3225	buttermilk biscuits	بسكويت اللبن المخيض الأمريكي
+fd3226	tuna melt	ساندويتش تونة بالجبن الذائب
+fd3227	pastrami on rye	ساندويتش بسترامي
+fd3228	French dip sandwich	ساندويتش فرنش ديب
+fd3229	sloppy joe	سلوبي جو
+fd3230	po' boy	ساندويتش بو بوي
+fd3231	croque-madame	كروك مدام
+fd3232	chip butty	ساندويتش بطاطس مقلية
+fd3233	Welsh rarebit	توست ويلز بالجبن
+fd3234	taquitos	تاكيتوس
+fd3235	breakfast burrito	بوريتو الإفطار
+fd3236	cachapa	كاتشابا
+fd3237	vol-au-vent	فول أو فان
+fd3238	oatcakes	رقائق خبز الشوفان
+fd3239	leek and potato soup	شوربة الكرّاث والبطاطس
+fd3240	creamy salmon soup	شوربة السلمون بالكريمة
+fd3241	broccoli cheese soup	شوربة البروكلي بالجبن
+fd3242	carrot soup	شوربة الجزر
+fd3243	caldo verde	كالدو فيردي
+fd3244	salmorejo	سالموريخو
+fd3245	tortilla soup	شوربة التورتيلا
+fd3246	pozole	بوسولي
+fd3247	black bean soup	شوربة الفاصوليا السوداء
+fd3248	Scotch broth	شوربة إسكتلندية بالشعير والضأن
+fd3249	cream of asparagus soup	شوربة الهليون بالكريمة
+fd3250	cauliflower soup	شوربة القرنبيط
+fd3251	pasta e fagioli	شوربة المعكرونة بالفاصوليا
+fd3252	tortellini in brodo	تورتيليني بالمرق
+fd3253	ajiaco	أخياكو
+fd3254	beef and ale stew	يخنة لحم البقر بالجعة
+fd3255	pot roast	روستو لحم البقر في القدر
+fd3256	gumbo	غامبو
+fd3257	blanquette de veau	بلانكيت لحم العجل
+fd3258	pot-au-feu	بوت أو فو
+fd3259	osso buco	أوسو بوكو
+fd3260	chicken cacciatore	دجاج كاتشاتوري
+fd3261	sauerbraten	ساوربراتن
+fd3262	beef rouladen	رولادن لحم البقر
+fd3263	fårikål	يخنة الضأن بالملفوف النرويجية
+fd3264	cocido madrileño	كوسيدو مدريدي
+fd3265	fabada	فابادا
+fd3266	birria	بيريا
+fd3267	ají de gallina	دجاج بيروفي بصلصة الفلفل الكريمية
+fd3268	Lancashire hotpot	يخنة لانكشاير
+fd3269	sausage casserole	يخنة النقانق
+fd3270	chicken and dumplings	يخنة الدجاج بكرات العجين
+fd3271	choucroute garnie	ملفوف مخلل باللحوم الألزاسي
+fd3272	Tafelspitz	تافلشبيتز
+fd3273	locro	لوكرو
+fd3274	full English breakfast	فطور إنجليزي كامل
+fd3275	shepherd's pie	فطيرة الراعي
+fd3276	cottage pie	فطيرة الكوخ
+fd3277	bangers and mash	نقانق مع بطاطس مهروسة
+fd3278	toad in the hole	نقانق مخبوزة بالعجينة
+fd3279	beef Wellington	بيف ولينغتون
+fd3280	bacon and cabbage	بيكون مع ملفوف
+fd3281	steak frites	ستيك مع بطاطس مقلية
+fd3282	cotoletta alla milanese	كوتوليتا ميلانيز
+fd3283	chicken parmigiana	دجاج بارميجانا
+fd3284	Frikadellen	فريكاديلن
+fd3285	Zürcher Geschnetzeltes	لحم عجل زيورخ بالكريمة
+fd3286	Swedish meatballs	كرات اللحم السويدية
+fd3287	flæskesteg	خنزير دنماركي مشوي بالجلد المقرمش
+fd3288	buffalo wings	أجنحة بافلو
+fd3289	stuffing	حشوة الخبز بالأعشاب
+fd3290	carnitas	كارنيتاس
+fd3291	al pastor	تاكو الباستور
+fd3292	carne asada	كارني أسادا
+fd3293	asado	أسادو
+fd3294	lomo saltado	لومو سالتادو
+fd3295	pollo a la brasa	دجاج بيروفي على الفحم
+fd3296	corned beef hash	كورند بيف مقلي بالبطاطس
+fd3297	coronation chicken	دجاج التتويج
+fd3298	saltimbocca	سالتيمبوكا
+fd3299	Jägerschnitzel	شنيتزل بصلصة الفطر
+fd3300	chicken-fried steak	ستيك مقلي على طريقة الدجاج
+fd3301	biscuits and gravy	بسكويت أمريكي بصلصة مرق اللحم
+fd3302	chicken and waffles	دجاج مقلي مع وافل
+fd3303	pigs in blankets	نقانق ملفوفة بالبيكون
+fd3304	ropa vieja	روبا فييخا
+fd3305	cordon bleu	كوردون بلو
+fd3306	rollmops	لفائف الرنجة المخللة
+fd3307	bacon and eggs	بيض مع بيكون
+fd3308	ham and cheese omelette	أومليت بالجامبون والجبن
+fd3309	chilaquiles	تشيلاكيليس
+fd3310	Cobb salad	سلطة كوب
+fd3311	Waldorf salad	سلطة والدورف
+fd3312	chicken salad	سلطة الدجاج
+fd3313	grated carrot salad	سلطة الجزر المبشور
+fd3314	German cucumber salad	سلطة الخيار الألمانية
+fd3315	colcannon	كولكانون
+fd3316	braised red cabbage	ملفوف أحمر مطبوخ
+fd3317	creamed spinach	سبانخ بالكريمة
+fd3318	crispy fried onions	بصل مقلي مقرمش
+fd3319	gratin dauphinois	غراتان البطاطس
+fd3320	rösti	روستي
+fd3321	Bratkartoffeln	بطاطس ألمانية محمّرة
+fd3322	patatas bravas	باتاتاس برافاس
+fd3323	aubergine parmigiana	باذنجان بارميجانا
+fd3324	caponata	كابوناتا
+fd3325	tostones	توستونيس
+fd3326	farofa	فاروفا
+fd3327	papa a la huancaína	بطاطس هوانكاينا
+fd3328	three-bean salad	سلطة الفاصوليا الثلاثية
+fd3329	celeriac remoulade	سلطة جذر الكرفس بالريمولاد
+fd3330	panzanella	بانزانيلا
+fd3331	bubble and squeak	بطاطس وملفوف محمّران
+fd3332	creamed corn	ذرة بالكريمة
+fd3333	green bean casserole	صينية الفاصوليا الخضراء بالكريمة
+fd3334	sweet potato casserole	صينية البطاطا الحلوة
+fd3335	stuffed mushrooms	فطر محشو
+fd3336	chiles rellenos	فلفل محشو مكسيكي
+fd3337	elote	كوز ذرة مكسيكي
+fd3338	mozzarella sticks	أصابع الموزاريلا المقلية
+fd3339	raclette	راكليت
+fd3340	esquites	ذرة مكسيكية في كوب
+fd3341	tequeños	تيكينيوس
+fd3342	salchipapas	سالتشيباباس
+fd3343	poutine	بوتين
+fd3344	chilli cheese fries	بطاطس مقلية بالجبن واللحم الحار
+fd3345	sweet potato fries	بطاطا حلوة مقلية
+fd3346	potato tots	تيتر توتس
+fd3347	popcorn chicken	بوب كورن الدجاج
+fd3348	veggie burger	برغر نباتي
+fd3349	Hawaiian pizza	بيتزا هاواي
+fd3350	quattro formaggi pizza	بيتزا الأجبان الأربعة
+fd3351	mushroom pizza	بيتزا الفطر
+fd3352	deep-dish pizza	بيتزا شيكاغو العميقة
+fd3353	chilli dog	هوت دوغ باللحم الحار
+fd3354	salt and vinegar crisps	شيبس بالملح والخل
+fd3355	cheese and onion crisps	شيبس بالجبن والبصل
+fd3356	sour cream and onion crisps	شيبس بالكريمة الحامضة والبصل
+fd3357	pretzel sticks	أصابع البريتزل
+fd3358	peanut puffs	بفك الفول السوداني
+fd3359	buttered popcorn	فشار بالزبدة
+fd3360	honey roasted peanuts	فول سوداني محمّص بالعسل
+fd3361	granola bar	لوح الغرانولا
+fd3362	crispy rice treats	مربعات الأرز بالمارشميلو
+fd3363	Victoria sponge	كيك فيكتوريا
+fd3364	lemon drizzle cake	كيك الليمون بالقطر
+fd3365	coffee and walnut cake	كيك القهوة والجوز
+fd3366	Swiss roll	سويس رول
+fd3367	jam doughnut	دونات بالمربى
+fd3368	mince pies	فطائر المينس باي
+fd3369	hot cross buns	خبز الصليب بالزبيب
+fd3370	flapjack	مربعات الشوفان بالشراب الذهبي
+fd3371	apple crumble	كرامبل التفاح
+fd3372	banoffee pie	فطيرة بانوفي
+fd3373	jaffa cakes	كيك جافا
+fd3374	ginger biscuits	بسكويت الزنجبيل
+fd3375	tarte tatin	تارت تاتان
+fd3376	galette des rois	كعكة الملوك الفرنسية
+fd3377	yule log	كيك جذع الميلاد
+fd3378	opera cake	كيك الأوبرا
+fd3379	clafoutis	كلافوتي
+fd3380	palmiers	بالمييه
+fd3381	almond croissant	كرواسون باللوز
+fd3382	Mont Blanc	مون بلان
+fd3383	Sachertorte	زاخر تورته
+fd3384	Kaiserschmarrn	كايزرشمارن
+fd3385	Vanillekipferl	هلاليات الفانيليا
+fd3386	Baumkuchen	باومكوخن
+fd3387	streusel cake	كيك الشترويزل
+fd3388	lebkuchen	ليبكوخن
+fd3389	cannoli	كانولي
+fd3390	amaretti	أماريتي
+fd3391	ladyfingers	سافوياردي
+fd3392	roscón de reyes	كعكة الملوك الإسبانية
+fd3393	Basque cheesecake	تشيز كيك الباسك
+fd3394	cardamom buns	لفائف الهيل
+fd3395	semla	سيملا
+fd3396	chocolate chip cookies	كوكيز بحبيبات الشوكولاتة
+fd3397	oatmeal raisin cookies	كوكيز الشوفان بالزبيب
+fd3398	s'mores	سمورز
+fd3399	graham crackers	بسكويت غراهام
+fd3400	chocolate muffin	مافن الشوكولاتة
+fd3401	angel food cake	كيك طعام الملائكة
+fd3402	New York cheesecake	تشيز كيك نيويورك
+fd3403	key lime pie	فطيرة الليمون الأخضر
+fd3404	blueberry pie	فطيرة التوت الأزرق
+fd3405	butter tarts	تارت الزبدة الكندي
+fd3406	alfajores	ألفاخوريس
+fd3407	lamington	لامنغتون
+fd3408	pavlova	بافلوفا
+fd3409	Anzac biscuits	بسكويت أنزاك
+fd3410	Bakewell tart	تارت بيكويل
+fd3411	treacle tart	تارت الشراب الذهبي
+fd3412	fig rolls	بسكويت محشو بالتين
+fd3413	pandoro	باندورو
+fd3414	peanut butter cookies	كوكيز زبدة الفول السوداني
+fd3415	snickerdoodles	كوكيز القرفة
+fd3416	pineapple upside-down cake	كيك الأناناس المقلوب
+fd3417	beignets	بينييه
+fd3418	pain aux raisins	لفائف الزبيب الفرنسية
+fd3419	gugelhupf	غوغلهوبف
+fd3420	sticky toffee pudding	بودينغ التمر بالتوفي
+fd3421	trifle	ترايفل
+fd3422	Eton mess	إيتون ميس
+fd3423	crema catalana	كريما كاتالانا
+fd3424	passion fruit mousse	موس الباشن فروت
+fd3425	ice cream sandwich	ساندويتش مثلجات
+fd3426	mint chocolate chip ice cream	مثلجات النعناع بالشوكولاتة
+fd3427	rum and raisin ice cream	مثلجات الرم بالزبيب
+fd3428	pistachio ice cream	مثلجات الفستق
+fd3429	coffee ice cream	مثلجات القهوة
+fd3430	île flottante	الجزيرة العائمة
+fd3431	pears in red wine	كمثرى بالنبيذ الأحمر
+fd3432	brigadeiro	بريغاديرو
+fd3433	peanut butter cups	أكواب زبدة الفول السوداني بالشوكولاتة
+fd3434	chocolate peppermint creams	شوكولاتة محشوة بكريمة النعناع
+fd3435	candy cane	عصا الحلوى
+fd3436	jelly beans	جيلي بينز
+fd3437	salty liquorice	عرق السوس المملّح
+fd3438	chocolate-coated raisins	زبيب بالشوكولاتة
+fd3439	espresso macchiato	إسبريسو ماكياتو
+fd3440	cortado	كورتادو
+fd3441	café au lait	كافيه أوليه
+fd3442	iced latte	آيس لاتيه
+fd3443	Irish coffee	قهوة أيرلندية
+fd3444	moka pot coffee	قهوة إبريق الموكا
+fd3445	chicory coffee	قهوة الهندباء
+fd3446	pumpkin spice latte	لاتيه اليقطين بالتوابل
+fd3447	Viennese coffee	قهوة فيينا بالكريمة
+fd3448	ice cream float	مشروب غازي بالمثلجات
+fd3449	Mexican horchata	أورتشاتا مكسيكية بالأرز
+fd3450	limeade	ليموناضة الليمون الأخضر
+fd3451	grapefruit soda	صودا الغريب فروت
+fd3452	pink lemonade	ليموناضة وردية
+fd3453	cherry cola	كولا بالكرز
+fd3454	cream soda	صودا الكريمة
+fd3455	ginger beer	جعة الزنجبيل
+fd3456	root beer	روت بير
+fd3457	iced peach tea	شاي مثلّج بالخوخ
+fd3458	English breakfast tea	شاي الإفطار الإنجليزي
+fd3459	spritz	سبريتز
+fd3460	mimosa cocktail	كوكتيل ميموزا
+fd3461	kir	كير
+fd3462	tinto de verano	نبيذ أحمر بصودا الليمون
+fd3463	Bellini	بيليني
+fd3464	English bitter	جعة إنجليزية مرّة
+fd3465	porter	جعة بورتر
+fd3466	Kölsch	جعة كولش
+fd3467	michelada	ميتشيلادا
+fd3468	Scotch whisky	ويسكي إسكتلندي
+fd3469	Irish whiskey	ويسكي أيرلندي
+fd3470	dark rum	رم داكن
+fd3471	calvados	كالفادوس
+fd3472	akvavit	أكفافيت
+fd3473	fruit schnapps	شنابس الفواكه
+fd3474	amaro	أمارو
+fd3475	limoncello	ليمونتشيلو
+fd3476	amaretto	أماريتو
+fd3477	coffee liqueur	ليكيور القهوة
+fd3478	triple sec	تريبل سيك
+fd3479	pastis	باستيس
+fd3480	dry martini	دراي مارتيني
+fd3481	Negroni	نيغروني
+fd3482	old fashioned	أولد فاشند
+fd3483	Manhattan cocktail	كوكتيل مانهاتن
+fd3484	whisky sour	ويسكي ساور
+fd3485	Moscow mule	موسكو ميول
+fd3486	cosmopolitan	كوزموبوليتان
+fd3487	Long Island iced tea	لونغ آيلاند آيس تي
+fd3488	Cuba libre	كوبا ليبري
+fd3489	espresso martini	إسبريسو مارتيني
+fd3490	caipirinha	كايبيرينيا
+fd3491	pisco sour	بيسكو ساور
+fd3492	hot toddy	هوت تودي
+fd3493	White Russian	وايت راشن

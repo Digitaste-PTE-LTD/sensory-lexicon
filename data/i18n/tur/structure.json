@@ -1,0 +1,1177 @@
+{
+ "taste": {
+  "n": "Tat",
+  "desc": "Dildeki reseptörlerin algıladığı temel ve aday tatlar."
+ },
+ "chem": {
+  "n": "Kemestezi",
+  "desc": "Üçlü sinirin taşıdığı yanma, karıncalanma, serinlik ve gazlılık."
+ },
+ "temp": {
+  "n": "Sıcaklık",
+  "desc": "Yiyeceğin ağızdaki soğukluğu ve sıcaklığı."
+ },
+ "texture": {
+  "n": "Doku ve ağız hissi",
+  "desc": "Isırırken, çiğnerken ve yutarken duyulan mekanik, yüzeysel ve faz değişimine bağlı izlenimler."
+ },
+ "aroma": {
+  "n": "Aroma",
+  "desc": "Ortonazal ve retronazal yolla algılanan yirmi bir koku ailesi."
+ },
+ "whole": {
+  "n": "Bütün olarak lezzet",
+  "desc": "Tek bir tat, koku veya doku değil; lezzetin bütün olarak gücü, yapısı, zaman içindeki seyri ve etkisi."
+ },
+ "ax00": {
+  "n": "Tatlı",
+  "desc": "Şekerin ve enerjinin işareti, dilin öğrendiği ilk beğeni. Yenidoğanlar ona gülümser; öğrenmeye en az gerek duyan tattır.",
+  "group": "Reseptör tatları"
+ },
+ "ax01": {
+  "n": "Ekşi",
+  "desc": "Asitliğin iğnesi; hamlığı, fermantasyonu veya tazeliği sezdirir. Yoğunluğuna ve yanındakilere göre ferahlatır da uyarır da.",
+  "group": "Reseptör tatları"
+ },
+ "ax02": {
+  "n": "Acı",
+  "desc": "Doğuştan korkulan, sonradan öğrenilen tat; kahvenin ve çayın zemin notası. Çoğu insan onu sevmeyi ancak yetişkinlikte öğrenir, herkes de başka birini.",
+  "group": "Reseptör tatları"
+ },
+ "ax03": {
+  "n": "Tuzlu",
+  "desc": "Minerallerin ve elektrolitlerin tadı; öteki bütün tatları öne iter. Azı yavan kalır, çoğu her şeyi örter; doğru nokta dardır.",
+  "group": "Reseptör tatları"
+ },
+ "ax04": {
+  "n": "Umami",
+  "desc": "Glutamatın ve nükleotitlerin dolgunluğu, et suyunun ve olgunlaşmanın tadı. Bir lokma daha istetir; doygunluktan önceki son itiştir.",
+  "group": "Reseptör tatları"
+ },
+ "ax05": {
+  "n": "Kokumi",
+  "desc": "Kendi başına bir tat değil; öteki tatları daha koyu, daha uzun ve daha yuvarlak kılan duyum. Ona ilk adı Japon mayalama ustaları verdi; tadı değil, koyuluğu anlatır.",
+  "group": "Aday tatlar"
+ },
+ "ax06": {
+  "n": "Metalik",
+  "desc": "Demir ve bakır iyonlarının tenekemsi, kanlı notası. Çoğu insan sevmez, ama kan sosisi ve bazı kırmızı şaraplar onu bir üslup olarak taşır.",
+  "group": "Aday tatlar"
+ },
+ "ax07": {
+  "n": "Nişastamsı",
+  "desc": "Tükürük amilazının serbest bıraktığı maltooligosakkaritler; pilavın ve ekmek içinin tadı. Batılı tat kuramı onu uzun süre görmezden geldi, Asya sofraları ise hep tanıdı.",
+  "group": "Aday tatlar"
+ },
+ "ax08": {
+  "n": "Kalsiyum",
+  "desc": "Sert suyun ve koyu yeşil yaprakların kalsiyumu; hafif acı, hafif kurutucu. Tat sayılıp sayılmayacağı hâlâ tartışılıyor, ama dil sert suyu yumuşak sudan açıkça ayırıyor.",
+  "group": "Aday tatlar"
+ },
+ "ax09": {
+  "n": "Alkali",
+  "desc": "Yüksek pH'ın kaygan, sabunsu hissi: alkali erişte ve yüzyıl yumurtası. Daha çok, yiyeceğin bu pH'ta olmaması gerektiğini söyleyen dokunsal bir uyarı gibidir.",
+  "group": "Aday tatlar"
+ },
+ "ax10": {
+  "n": "Biber acılığı",
+  "desc": "Kapsaisinin yakması; tat değil, ağrı reseptörleri taşır. Bu bir ağrıdır ve insan onu aramayı öğrenmiştir.",
+  "group": "Kemestezi"
+ },
+ "ax11": {
+  "n": "Genze vuran keskinlik",
+  "desc": "Burna fırlayan iğne: hardal, vasabi ve çiğ soğan. Ağızdan burna çıkar ve saniyeler içinde geçer.",
+  "group": "Kemestezi"
+ },
+ "ax12": {
+  "n": "Karıncalanma",
+  "desc": "Siçuan biberinin titreşimi, 50 hertz dolayında dokunsal bir yanılsama. Dudaklara hafif bir akım veriliyormuş gibi gelir.",
+  "group": "Kemestezi"
+ },
+ "ax13": {
+  "n": "Uyuşma",
+  "desc": "Duyumun körelmesi: karanfil ve yüksek dozda mentol. Diş hekimleri de karanfil de duyumu bir süreliğine sahneden indirir.",
+  "group": "Kemestezi"
+ },
+ "ax14": {
+  "n": "Serinletici",
+  "desc": "Mentol soğuk reseptörünü kandırır; sıcaklık değişmez, serinlik gelir. Ağızdaki en yaygın yanılsamalardan biri.",
+  "group": "Kemestezi"
+ },
+ "ax15": {
+  "n": "Isıtıcı",
+  "desc": "Yakmayan sıcaklık: düşük dozda tarçın, zencefil ve alkol. Alkolün ve kış baharatlarının ortak alt tonu.",
+  "group": "Kemestezi"
+ },
+ "ax16": {
+  "n": "Gazlılık",
+  "desc": "Dile batan karbondioksit; tadından çok hissedilen bir ekşilik. Dokunma, ekşilik ve sesten oluşan üçlü bir uyaran.",
+  "group": "Kemestezi"
+ },
+ "ax17": {
+  "n": "Buz gibi",
+  "desc": "Düşük sıcaklığın kendisi; aromayı sıkar, tatlılığı yavaşlatır. Tatlıyı ve acıyı bastırır, buzlu içeceklerde şekerin genellikle daha çok olması bundandır.",
+  "group": "Sıcaklık"
+ },
+ "ax18": {
+  "n": "Sıcak",
+  "desc": "Yüksek sıcaklığın kendisi; uçucuları dışarı iter ve aromayı büyütür. Aromayı daha gür, biberi daha yakıcı kılar.",
+  "group": "Sıcaklık"
+ },
+ "ax19": {
+  "n": "Yağlı",
+  "desc": "Yağın kaplayıcılığı ve uzunluğu; yakın zamanda altıncı tat olarak önerildi. O olmadan pek çok yiyecekten geriye yalnızca iskelet kalır.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax20": {
+  "n": "Buruk",
+  "desc": "Tanenin tükürüğe bağlanmasıyla gelen kuruluk ve tutuculuk. Bir tat değil, ağızdaki sürtünmenin birden artması.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax21": {
+  "n": "Kurutucu",
+  "desc": "Tükürüğü emen kuruluk: un ve kuru ekmek. İnsanı su bardağına ve çorba kâsesine yöneltir.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax22": {
+  "n": "Sulu",
+  "desc": "İlk ısırıkta gelen sıvı: karpuz ve bal şeftalisi. Tazeliğin en dolaysız kanıtı.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax23": {
+  "n": "Kaygan",
+  "desc": "Müsilajın kayganlığı: bamya, natto ve istiridye. Kimi kültürler ona değer verir, kimileri ondan irkilir.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax24": {
+  "n": "Mumsu",
+  "desc": "Erimeyen bir yağ filmi: yüzeyi ağarmış kakao yağı ve mumsu kabuk. Çoğu kez bayat veya ucuz sanılır.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax25": {
+  "n": "Tebeşirimsi",
+  "desc": "Ağza sıvanan çözünmez toz: kalsiyum tableti ve matcha. Sıvıyı karışmamış, katıyı pişmemiş gibi gösterir.",
+  "group": "Yüzey ve kayganlık"
+ },
+ "ax26": {
+  "n": "Sertlik",
+  "desc": "Tofudan sert şekere: ısırığın ne kadar güç istediği. Isırığın ilk yargısı; çiğnemenin nasıl gideceğini o belirler.",
+  "group": "Mekanik"
+ },
+ "ax27": {
+  "n": "Çıtır",
+  "desc": "Sesle kırılır: cips ve çiğ elma. İşin yarısı sestir; kulaklık takınca cips çıtır olmaktan çıkar.",
+  "group": "Mekanik"
+ },
+ "ax28": {
+  "n": "Kat kat dağılan",
+  "desc": "Dokununca dökülen katmanlar ve kırıntılar: milföy ve kurabiye. Yağ ile un ayrı katmanlardadır; ilk ısırıkta çöker.",
+  "group": "Mekanik"
+ },
+ "ax29": {
+  "n": "Yaylanan",
+  "desc": "Bastırınca geri iter: balık köftesi ve pirinç keki. Doğu Asya doku beğenisinin temel sözcüklerinden; Q denen şey budur.",
+  "group": "Mekanik"
+ },
+ "ax30": {
+  "n": "Çiğnemelik",
+  "desc": "Uzun uzun çiğnenir: kurutulmuş dana eti ve mochi. Yemeği de, onunla birlikte lezzetin salınımını da uzatır.",
+  "group": "Mekanik"
+ },
+ "ax31": {
+  "n": "Yapışkan",
+  "desc": "Dişe ve damağa yapışır: fıstık ezmesi ve toffee. Çiğnedikçe belirginleşir; kurtulması en zor doku.",
+  "group": "Mekanik"
+ },
+ "ax32": {
+  "n": "Koyu kıvamlı",
+  "desc": "Sudan tahine: ne kadar yavaş aktığı. Lezzetin dile ulaşma hızını düşürür.",
+  "group": "Mekanik"
+ },
+ "ax33": {
+  "n": "Jelimsi",
+  "desc": "Katılaşmış su: jöle ve konjak. Suya bir biçim verir, neredeyse hiç tat vermez.",
+  "group": "Mekanik"
+ },
+ "ax34": {
+  "n": "Lifli",
+  "desc": "Çiğneyince ayrılan lifler: kereviz sapı ve döş eti. Bunun bir zamanlar canlı olduğunu hatırlatır.",
+  "group": "Mekanik"
+ },
+ "ax35": {
+  "n": "Kumlu",
+  "desc": "Kum gibi tanecikler: armudun taş hücreleri ve kumsu fasulye ezmesi. Kararında üsluptur, fazlası kabalık.",
+  "group": "Mekanik"
+ },
+ "ax36": {
+  "n": "Unumsu",
+  "desc": "Yumuşak ve dağılan: unlu patates ve pişmiş kestane. Su gitmiş, nişasta kalmıştır.",
+  "group": "Mekanik"
+ },
+ "ax37": {
+  "n": "Havalı",
+  "desc": "Hava dolu: pandispanya ve sufle. Hava hem ana malzemesidir hem de hafifliğinin kaynağı.",
+  "group": "Mekanik"
+ },
+ "ax38": {
+  "n": "Pürüzsüz",
+  "desc": "Hissedilen tek bir tanecik yok: velouté ve ipeksi çikolata. Fransız mutfağı bunu tekniğin kanıtı sayar.",
+  "group": "Mekanik"
+ },
+ "ax39": {
+  "n": "Eriyen",
+  "desc": "Ağızda katıdan sıvıya döner: çikolata ve kaz ciğeri. Kakao yağı vücut sıcaklığının hemen altında erir; bu bir rastlantı değildir.",
+  "group": "Faz değişimi ve dinamik"
+ },
+ "ax40": {
+  "n": "Çözünen",
+  "desc": "Tükürükte çözünür: pamuk şeker ve hazır toz. Tatlılık çabuk gelir, erken gider.",
+  "group": "Faz değişimi ve dinamik"
+ },
+ "ax41": {
+  "n": "Ağızda patlayan",
+  "desc": "Zarı ısırırsınız, içindeki sıvı boşalır. Yiyeceğin yapısına yerleştirilmiş bir sürpriz.",
+  "group": "Faz değişimi ve dinamik"
+ },
+ "ax42": {
+  "n": "Uzayan",
+  "desc": "Çekince tel tel uzar: mozzarella ve karamelli tatlı patates. Bir gösteridir; yenmeden önce seyredilir.",
+  "group": "Faz değişimi ve dinamik"
+ },
+ "ax43": {
+  "n": "Ağızda kalan",
+  "desc": "Yuttuktan sonra kalan film. Bir sonraki lokmanın istek mi bıkkınlık mı olacağına o karar verir.",
+  "group": "Faz değişimi ve dinamik"
+ },
+ "ax44": {
+  "n": "Narenciye",
+  "desc": "Portakalın, limonun ve pomelonun kabuğu ve suyu; parlak ve çabuk uçar. Omurgası limonendir; hemen her ferahlık duygusu burada başlar."
+ },
+ "ax45": {
+  "n": "Orman meyveleri",
+  "desc": "Çilekten siyah frenk üzümüne küçük meyveler; tatlı, ucunda asit. Meyve ile çiçek arasındaki köprü; çoğu kez yeşilimsi bir kenar ve biraz ekşilik taşır."
+ },
+ "ax46": {
+  "n": "Tropikal meyve",
+  "desc": "Ananas, mango ve hindistan cevizi: esterlerin tatlılığı, kremanın yumuşaklığı. Kükürtlü bileşikler ve laktonlar onları ılıman iklim meyvelerinden daha olgun ve ağır kılar."
+ },
+ "ax47": {
+  "n": "Sert ve yumuşak çekirdekli meyve",
+  "desc": "Şeftali, kayısı, elma ve armut: laktonların kadifesi. Hamdan aşırı olguna birkaç gün; zamanın insafına en çok kalan aroma grubu."
+ },
+ "ax48": {
+  "n": "Kuru meyve",
+  "desc": "Suyu gidince yoğunlaşan meyve: kuru üzüm, hurma ve tuzlu erik. Zaman ve oksitlenme, taze meyveyi bal, çay ve odun notalarına çevirir."
+ },
+ "ax49": {
+  "n": "Çiçeksi",
+  "desc": "Yaseminden güle, lavantaya: çiçeklerin tozlaştırıcılarla konuştuğu dil. Aynı çiçek bir yoğunlukta tatlı, başka bir yoğunlukta baş döndürücü olabilir."
+ },
+ "ax50": {
+  "n": "Yeşil",
+  "desc": "Biçilmiş çim ve ezilmiş yaprak: altı karbonlu aldehitlerin keskin tazeliği. Bitkinin yaralanınca saldığı moleküller; insan onları tazelik diye okur."
+ },
+ "ax51": {
+  "n": "Otsu",
+  "desc": "Fesleğen, nane ve papatya: mutfak otlarının ve şifalı otların temiz acılığı. Mutfak ile eczane arasında duran raf."
+ },
+ "ax52": {
+  "n": "Sebze",
+  "desc": "Soğangiller, lahanagiller, domates ve kökler: pişmiş yemeğin zemin notası. Çiğken keskin ve kükürtlü, pişince tatlı ve umamili."
+ },
+ "ax53": {
+  "n": "Mantarsı ve topraksı",
+  "desc": "Mantar, ıslak toprak ve küf; yağmuru hatırlatan geosmin. Geosminin eşiği son derece düşüktür; birkaç molekül bir yağmuru çağırmaya yeter."
+ },
+ "ax54": {
+  "n": "Odunsu",
+  "desc": "Çam reçinesi, meşe fıçı ve deri; kuru ve kalıcı. Reçine ile tanenin kokusu; yıllanma da fıçı da ondan ödünç alır."
+ },
+ "ax55": {
+  "n": "Tatlı baharat",
+  "desc": "Tarçın, karanfil, vanilya ve anason: sıcak baharatlar. Kendileri tatlı değildir, yalnızca şekerin yanında fazla uzun oturmuşlardır."
+ },
+ "ax56": {
+  "n": "Keskin baharat",
+  "desc": "Acı biber, karabiber, zencefil ve kimyon: sivri baharatlar. Kokuyla birlikte dokunma da taşırlar; burun ile üçlü sinir birlikte çalışır."
+ },
+ "ax57": {
+  "n": "Kuruyemişsi",
+  "desc": "Badem, yer fıstığı ve susam: kavurmanın pirazin notası. Çiğken yavandır; kavurma ve pirazinleri onlara karakter verir."
+ },
+ "ax58": {
+  "n": "Fırınlanmış ve kavrulmuş",
+  "desc": "Ekmek, pirinç, kahve ve kızartma: Maillard tepkimesinin yaptıkları. Şeker ısıda amino asitle buluşur; insanın evcilleştirdiği ilk aromalardan biri."
+ },
+ "ax59": {
+  "n": "Karamel",
+  "desc": "Isıtılmış şekerin kahverengi aroması: bal, akçaağaç ve toffee. Yalnızca şeker ve ateş yeter; en yalın ve en evrensel tatlı aroma."
+ },
+ "ax60": {
+  "n": "Sütlü",
+  "desc": "Süt, krema ve peynir: yağın ve laktik asidin kokusu. Tazeden mayalanmışa, oradan olgunlaşmışa; üç dünyaya yayılan tek bir ham madde."
+ },
+ "ax61": {
+  "n": "Fermente",
+  "desc": "Şarap, sirke, soya sosu ve çay: mikropların yeniden yazdığı aromalar. Lezzete dönüştürülerek evcilleştirilmiş çürüme."
+ },
+ "ax62": {
+  "n": "Etsi",
+  "desc": "Kızarmış et, et suyu ve hayvan: iştahtan vücut kokusuna. Yağ, kan ve Maillard tepkimesi bir arada; tiksintiye en kolay dönen grup da budur."
+ },
+ "ax63": {
+  "n": "Dumanlı",
+  "desc": "Odun dumanı, tütün, tütsü ve yanık: yanmanın ardında bıraktığı. Fenollerin kokusu; aynı anda hem saklama hem bellek."
+ },
+ "ax64": {
+  "n": "Deniz ve mineral",
+  "desc": "Deniz esintisi, balık, çakmak taşı ve petrol: tuzlu olan ile mineral olan. Bromofenoller ve dimetil sülfür kıyıyı hatırlatır; mineral ve petrol kayadan ve yıllanmadan gelir."
+ },
+ "ax65": {
+  "n": "Yoğunluk",
+  "desc": "Bir tadın veya aromanın ne kadar güçlü olduğu, yavandan yoğuna. Pek çok dil zayıf ve güçlü demekle yetinir; Çincede her iki uçta da ince ince derecelenmiş bir sözcük dizisi vardır."
+ },
+ "ax66": {
+  "n": "Gövde ve yuvarlaklık",
+  "desc": "Bir lezzetin ağızdaki ağırlığı ve kenarları: ince değil dolgun, sert değil yuvarlak. Kokumiye yakındır ama genel hissi anlatır; en çok çay, damıtık içki ve et suları için söylenir."
+ },
+ "ax67": {
+  "n": "Denge ve katmanlılık",
+  "desc": "Yiyecekteki tatların birbiriyle uyuşup uyuşmadığı ve katman katman açılıp açılmadığı."
+ },
+ "ax68": {
+  "n": "Zaman içindeki seyir",
+  "desc": "Bir lezzetin zamanla nasıl değiştiği: ağza girişte, yuttuktan sonra ve ağızda, boğazda kalanda. Huigan ve houyun gibi sözcükler bu bölümü adlandırır."
+ },
+ "ax69": {
+  "n": "Yemeye etkisi",
+  "desc": "Lezzetin yeme eylemine yaptığı: iştah açar, pilavı yedirir, ağırlığı keser, içine işler. Bunlar duyumu değil, sonucu adlandırır."
+ },
+ "ax70": {
+  "n": "Genel sözcükler ve beğeni",
+  "desc": "Tat ve koku için genel adlar ile hiçbir kaynağa işaret etmeden yalnızca hoşu nahoştan ayıran sözcükler, örneğin xiang ve chou."
+ },
+ "ax71": {
+  "n": "Yıllanma",
+  "desc": "Saklamanın ve olgunlaşmanın getirdiği lezzet; yıllanmış aroma olarak makbul, bayatlık olarak istenmez."
+ },
+ "ax72": {
+  "n": "Temiz ve diri ısırık",
+  "desc": "Yapışmadan, takılmadan gelen temiz ve diri bir ısırık. Ne çıtır ne kaygan; ikisinin paylaşabildiği ferahlık. İngilizcede bunun sözcüğü yok.",
+  "group": "Dillerin eklediği"
+ },
+ "ax73": {
+  "n": "Yumuşaklık ve pişme derecesi",
+  "desc": "Yumuşaktan serte uzanan çizgi; nem, lif ve yiyeceğin ne kadar piştiği belirler. Yalnızca sertlikten fazlasıdır.",
+  "group": "Dillerin eklediği"
+ },
+ "ax74": {
+  "n": "Sıkılık ve tutunma",
+  "desc": "Yiyeceğin ne kadar sıkı bir arada durduğu: bir uçta sıkı ve yoğun, öteki uçta gevşek veya topak topak.",
+  "group": "Dillerin eklediği"
+ },
+ "ax75": {
+  "n": "Nemlilik",
+  "desc": "Ne kuru olan ne de su salan yiyeceğin hoş nemliliği.",
+  "group": "Dillerin eklediği"
+ },
+ "ax76": {
+  "n": "Yitirilmiş çıtırlık",
+  "desc": "Bir zamanlar çıtır olan bir şey nem alınca veya fazla bekleyince olan: kayışlaşır ya da gevşer.",
+  "group": "Dillerin eklediği"
+ },
+ "ax77": {
+  "n": "Çiğneme artığı",
+  "desc": "Çiğnemenin sonunda ağızda lif ve parça kalıp kalmadığı. Hiç kalmaması övgü, çok kalması kusurdur.",
+  "group": "Dillerin eklediği"
+ },
+ "ax78": {
+  "n": "Yutma kolaylığı",
+  "desc": "Yiyeceğin kolayca inip inmediği veya boğaza takılıp takılmadığı.",
+  "group": "Dillerin eklediği"
+ },
+ "ax79": {
+  "n": "Tek ısırıkta karşıtlık",
+  "desc": "Dışı ile içi karşıt dokuda; ikisi tek ısırıkta birlikte hissedilir. Çincede bunlar dört karakterli söz öbekleriyle adlandırılır.",
+  "group": "Dillerin eklediği"
+ },
+ "ax80": {
+  "n": "Isırık sesi",
+  "desc": "Isırmanın ve çiğnemenin sesi; Çincede ses sözcüklerinin kendisi doku sözcüğü olarak kullanılır.",
+  "group": "Dillerin eklediği"
+ },
+ "ax81": {
+  "n": "Tuz düzeyi",
+  "desc": "Tuzun eksik mi, yerinde mi, fazla mı olduğu; iki yandaki sevilen ara tonlar da buna dahildir. Bir tuzluluk türünü değil, tuzun ayarını değerlendirir.",
+  "group": "Dillerin eklediği"
+ },
+ "ax82": {
+  "n": "Tatlı olmayan",
+  "desc": "Tatlılığın yokluğu, başlı başına bir nitelik olarak: az şeker kalmış bir şarap, şekersiz kahve, tuzlu yanı ağır basan bir börek.",
+  "group": "Dillerin eklediği"
+ },
+ "ax83": {
+  "n": "Suyun tadı",
+  "desc": "Suyun kendi tadı: taze ve temizden sert ve hafif tuzluya, oradan acıya dönen tuzlu suya.",
+  "group": "Dillerin eklediği"
+ },
+ "ax84": {
+  "n": "Oda sıcaklığı",
+  "desc": "Ne soğutulmuş ne ısıtılmış. Su veya şarap ısmarlarken soğuğun yanında başlı başına bir seçenektir.",
+  "group": "Dillerin eklediği"
+ },
+ "ax85": {
+  "n": "Boğazı yakan burukluk",
+  "desc": "İyi işlenmemiş bambu filizinin, taronun veya yabani otların sertliği: acı ve kurutucu, dilde batma, boğazda takılma.",
+  "group": "Dillerin eklediği"
+ },
+ "ax86": {
+  "n": "Sıvıda şişmiş",
+  "desc": "Sıvıda bırakılan eriştenin, ekmeğin veya hamurun başına gelen: şişer, gevşer ve diriliğini yitirir.",
+  "group": "Dillerin eklediği"
+ },
+ "ax87": {
+  "n": "Genel doku terimleri",
+  "desc": "Doku için genel adlar; kimileri diş, dil ve ağza göre ayrılır. Hangi doku olduğunu söylemezler.",
+  "group": "Dillerin eklediği"
+ },
+ "ax88": {
+  "n": "Pilavın ve hamurun suyu",
+  "desc": "Pişmiş pirince veya hamura ne kadar su girdiği: fazla kuru ve sert, tam kararında ya da ıslak ve lapamsı.",
+  "group": "Dillerin eklediği"
+ },
+ "ax89": {
+  "n": "Çiğ hayvan kokusu",
+  "desc": "Çiğ balık, kümes hayvanı, et, yumurta ve kanın paylaştığı koku; pişiren onu gidermeye çalışır. Temel sınıflama onu kaynağına göre böler, bu diller tek bir koku sayar.",
+  "group": "Dillerin eklediği"
+ },
+ "ax90": {
+  "n": "Kokunun yayılması ve kalması",
+  "desc": "Bir kokunun nasıl geldiği, yayıldığı ve kaldığı: esintide ince bir iz, yüze çarpan bir dalga, dolup taşan bir oda.",
+  "group": "Dillerin eklediği"
+ },
+ "ax91": {
+  "n": "Temiz ya da bayıcı",
+  "desc": "Yiyeceğin ağzı temiz ve hafif mi bıraktığı, yoksa yağın, şekerin ve baharatın gereğinden uzun mu kaldığı. Ne yoğunluktur ne de yalnızca yağ miktarı.",
+  "group": "Dillerin eklediği"
+ },
+ "ax92": {
+  "n": "Bir arada ekşi, acı ve tuzlu",
+  "desc": "Ekşi, acı, tuzlu ve baharatlı birlikte gelir; insan dudaklarını şapırdatır, daha fazlasını ister. Tek bir tat değil, bütün bir lezzet tipi.",
+  "group": "Dillerin eklediği"
+ },
+ "ax93": {
+  "n": "Bedendeki rahatlama",
+  "desc": "Çoğunlukla sıcak bir çorbanın yutulduktan sonra göğse ve mideye getirdiği gevşeme. Bedenin verdiği karşılıktır.",
+  "group": "Dillerin eklediği"
+ },
+ "ax94": {
+  "n": "Isıtan veya serinleten doğa",
+  "desc": "Yerel anlayışa göre bir yiyeceğin, sıcaklığı ve biber acılığı ne olursa olsun, yendikten sonra bedeni ısıtıp ısıtmadığı veya serinletip serinletmediği. Bir ölçüm değil, beslenme inancıdır.",
+  "group": "Dillerin eklediği"
+ },
+ "ax00.s0": {
+  "n": "Şekerler",
+  "desc": "Sakaroz, fruktoz ve glikoz: tatlılığın kendisi."
+ },
+ "ax00.s1": {
+  "n": "Polioller ve tatlandırıcılar",
+  "desc": "Şeker olmadığı hâlde tatlı reseptörünü uyaran moleküller."
+ },
+ "ax00.s2": {
+  "n": "Tatlılığın nitelikleri",
+  "desc": "Temizden bayıcıya: tatlılığın gidebileceği yollar."
+ },
+ "ax01.s0": {
+  "n": "Organik asitler",
+  "desc": "Sitrik, malik ve laktik: ekşinin molekülleri."
+ },
+ "ax01.s1": {
+  "n": "Ekşinin kaynakları",
+  "desc": "Meyve, sirke ve fermantasyon: ekşiliğin geldiği yer."
+ },
+ "ax01.s2": {
+  "n": "Ağız büzen",
+  "desc": "Yüksek asit mukozayı sıkar; burukluktan farklı olarak sürtünme artmaz."
+ },
+ "ax01.s3": {
+  "n": "Ekşiliğin nitelikleri",
+  "desc": "Keskin, yumuşak, kalıcı: bir asidin dış çizgisi."
+ },
+ "ax02.s0": {
+  "n": "Acı bileşikler",
+  "desc": "Kinin, kafein ve tanen: acının molekülleri."
+ },
+ "ax02.s1": {
+  "n": "Acının kaynakları",
+  "desc": "Kahve, çay, bitter çikolata ve kudret narı."
+ },
+ "ax02.s2": {
+  "n": "Acılığın nitelikleri",
+  "desc": "Temiz, tatlıya dönen, kalıcı: acılığın gittiği yer."
+ },
+ "ax03.s0": {
+  "n": "Tuzlar",
+  "desc": "Sodyum klorür, potasyum klorür, deniz tuzu ve fleur de sel."
+ },
+ "ax03.s1": {
+  "n": "Tuzlunun kaynakları",
+  "desc": "Salamura, kürlenmiş et ve peynir."
+ },
+ "ax03.s2": {
+  "n": "Tuzluluğun nitelikleri",
+  "desc": "Az tuzludan aşırı tuzluya; umamili tuzlu, tatlılı tuzlu."
+ },
+ "ax04.s0": {
+  "n": "Umami bileşikleri",
+  "desc": "Monosodyum glutamat, inozinat ve guanilat: umaminin molekülleri."
+ },
+ "ax04.s1": {
+  "n": "Umaminin kaynakları",
+  "desc": "Kombu, domates, parmesan, balık sosu ve olgunlaştırma."
+ },
+ "ax04.s2": {
+  "n": "Umaminin nitelikleri",
+  "desc": "Dolgun, ağız sulandıran, bitişi uzun."
+ },
+ "ax05.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Gama-glutamil peptitler ve glutatyon; olgun peynir, deniz tarağı ve ağır ağır kaynatılmış et suyu."
+ },
+ "ax06.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Demir sülfat, bakır sülfat, kan, konserve kutusu ve tatlandırıcının ağızda bıraktığı tat."
+ },
+ "ax07.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Maltodekstrin, pişmiş pirinç, ekmek içi ve patates."
+ },
+ "ax08.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Kalsiyum laktat, kalsiyum klorür, sert su, kıvırcık kara lahana ve ıspanak."
+ },
+ "ax09.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Kabartma sodası, alkali erişte, yüzyıl yumurtası ve sabunsuluk."
+ },
+ "ax10.s0": {
+  "n": "Biber acılığının kaynakları",
+  "desc": "Kapsaisin, piperin, gingerol, allisin ve sert alkol."
+ },
+ "ax10.s1": {
+  "n": "Acılık dereceleri",
+  "desc": "Hafiften ateş gibiye."
+ },
+ "ax10.s2": {
+  "n": "Yaktığı yer",
+  "desc": "Önde, yavaş yavaş artan, boğazda, dudaklarda."
+ },
+ "ax11.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Alil izotiyosiyanat, sinnamaldehit, akrolein ve soğan sülfürleri."
+ },
+ "ax12.s0": {
+  "n": "Karıncalanmanın kaynakları",
+  "desc": "Siçuan biberi, elektrik papatyası ve sanshool."
+ },
+ "ax12.s1": {
+  "n": "Karıncalanmanın nitelikleri",
+  "desc": "Dudakta, dilde, elektrikli."
+ },
+ "ax13.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Öjenol, benzokain ve yüksek dozda mentol."
+ },
+ "ax14.s0": {
+  "n": "Serinleticiler",
+  "desc": "Mentol, ökaliptol, WS-3, WS-23 ve borneol."
+ },
+ "ax14.s1": {
+  "n": "Serinliğin nitelikleri",
+  "desc": "Dilde serinlik, boğazda serinlik, önce serin sonra tatlı."
+ },
+ "ax15.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Vanilil bütil eter, hafif tarçın, orta derecede alkol ve hafif zencefil."
+ },
+ "ax16.s0": {
+  "n": "Gazlılığın kaynakları",
+  "desc": "Gazlı içecekler, köpüklü şarap, bira ve patlayan şeker."
+ },
+ "ax16.s1": {
+  "n": "Gazlılığın nitelikleri",
+  "desc": "İnce, iri, batan, kremsi."
+ },
+ "ax17.s0": {
+  "n": "Soğukluk dereceleri",
+  "desc": "Buz gibi, soğutulmuş, serin."
+ },
+ "ax17.s1": {
+  "n": "Soğuğun biçimleri",
+  "desc": "Buz küpü, rendelenmiş buz, soğuk içecekler ve soğuk erişte."
+ },
+ "ax18.s0": {
+  "n": "Sıcaklık dereceleri",
+  "desc": "Ilık, sıcak, haşlayan."
+ },
+ "ax18.s1": {
+  "n": "Sıcağın biçimleri",
+  "desc": "Sıcak çorba, sıcak çay, ılık süt, hot pot."
+ },
+ "ax19.s0": {
+  "n": "Yağın kaynakları",
+  "desc": "Tereyağı, domuz yağı, zeytinyağı, domuz göbeği ve avokado."
+ },
+ "ax19.s1": {
+  "n": "Oleogustus",
+  "desc": "Serbest yağ asitlerinin kendi tadı: oleik, linoleik ve oksitlenmiş yağ."
+ },
+ "ax19.s2": {
+  "n": "Kremsi",
+  "desc": "Yağ, viskozite ve ince bir emülsiyon bir arada."
+ },
+ "ax19.s3": {
+  "n": "Yağlılığın nitelikleri",
+  "desc": "Yağlı, kaplayan, kalıcı, ağır."
+ },
+ "ax20.s0": {
+  "n": "Burukluğun kaynakları",
+  "desc": "Kırmızı şarap taneni, çay kateşinleri, ham Trabzon hurması, şap ve ceviz zarı."
+ },
+ "ax20.s1": {
+  "n": "Burukluğun nitelikleri",
+  "desc": "Tebeşirimsi, büzücü, ipeksi tanen."
+ },
+ "ax21.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Un, kuru ekmek, kakao tozu ve protein tozu."
+ },
+ "ax22.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Karpuz, portakal, sulu biftek, bal şeftalisi ve domates."
+ },
+ "ax23.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Bamya, natto, rendelenmiş yam, istiridye, kelp ve kuş yuvası."
+ },
+ "ax24.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Kakao yağının ağarması, mumsu elma kabuğu, bitkisel kahve kreması ve ruj hissi."
+ },
+ "ax25.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Kalsiyum tableti, protein tozu, çiğ nişasta ve matcha tozu."
+ },
+ "ax26.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Yumuşak tofu ve puding; sert şeker ve kuruyemiş."
+ },
+ "ax27.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Patates cipsi, kraker, çiğ elma, kızarmış tavuk derisi ve salatalık."
+ },
+ "ax28.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Milföy, Çin kurabiyesi, kurabiye ve kruvasan."
+ },
+ "ax29.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Balık köftesi, dana tendonu köftesi, pirinç keki, jelibon ve udon."
+ },
+ "ax30.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Kurutulmuş dana eti, kalamar, mochi, bagel ve nuga."
+ },
+ "ax31.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Yapışkan pirinç, fıstık ezmesi, toffee ve bal."
+ },
+ "ax32.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Su, süt, şurup, şekerli yoğun süt ve tahin."
+ },
+ "ax33.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Jöle, konjak, ot jölesi, guilinggao ve agar."
+ },
+ "ax34.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Kereviz sapı, döş eti, ananas, şeker kamışı ve mango çekirdeği."
+ },
+ "ax35.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Armudun taş hücreleri, iri şeker, susam ezmesi ve kumsu fasulye ezmesi."
+ },
+ "ax36.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Unlu patates, pişmiş kestane, unumsu elma ve haşlanmış fasulye."
+ },
+ "ax37.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Pandispanya, mus, sufle ve beze."
+ },
+ "ax38.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Velouté, krem peynir, mayonez ve ipeksi çikolata."
+ },
+ "ax39.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Çikolata, yağlı domuz eti ve kaz ciğeri."
+ },
+ "ax40.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Pamuk şeker, küp şeker, hazır toz ve yenebilir pirinç kâğıdı."
+ },
+ "ax41.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Patlayan boba, balık yumurtası, çorbalı mantı, üzüm ve akışkan peynir."
+ },
+ "ax42.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Mozzarella, karamelli tatlı patates, maltoz şurubu ve pirinç keki."
+ },
+ "ax43.s0": {
+  "n": "Tipik uyaranlar",
+  "desc": "Şurup filmi, yağ filmi, tanenin bıraktığı tat ve çorbanın ağzı kaplaması."
+ },
+ "ax44.s0": {
+  "n": "Tatlı portakal",
+  "desc": "Portakalın ve mandalinanın eti; ekşiden çok tatlı."
+ },
+ "ax44.s1": {
+  "n": "Limon",
+  "desc": "Limon kabuğunun ve suyunun keskin, asitli parlaklığı."
+ },
+ "ax44.s2": {
+  "n": "Misket limonu",
+  "desc": "Limondan daha yeşil ve daha acı."
+ },
+ "ax44.s3": {
+  "n": "Greyfurt ve pomelo",
+  "desc": "Greyfurt ve pomelo: içinden acılık geçen iri narenciyeler."
+ },
+ "ax44.s4": {
+  "n": "Narenciyeye komşu",
+  "desc": "Limonen ve narenciye koksun diye yapılan ürünler."
+ },
+ "ax45.s0": {
+  "n": "Kırmızı meyveler",
+  "desc": "Çilek, ahududu ve kiraz: kırmızı tatlılık."
+ },
+ "ax45.s1": {
+  "n": "Siyah meyveler",
+  "desc": "Böğürtlen, siyah frenk üzümü ve yaban mersini: daha derin ve daha koyu."
+ },
+ "ax45.s2": {
+  "n": "Yabani ve diğer meyveler",
+  "desc": "Yalancı iğde, goji ve kırmızı yaban mersini: daha az rastlanan yabani meyveler."
+ },
+ "ax45.s3": {
+  "n": "Üzüm",
+  "desc": "Yeşil üzümden misket üzümüne."
+ },
+ "ax45.s4": {
+  "n": "İşlenmiş orman meyveleri",
+  "desc": "Likör, reçel ve içecek olmuş meyveler."
+ },
+ "ax46.s0": {
+  "n": "Tropikal meyve",
+  "desc": "Ananas, mango ve çarkıfelek meyvesi: esterlerin öne çıktığı bir tatlılık."
+ },
+ "ax46.s1": {
+  "n": "Hindistan cevizi",
+  "desc": "Hindistan cevizi etinin ve sütünün kremsi lakton notası."
+ },
+ "ax46.s2": {
+  "n": "Muz",
+  "desc": "İzoamil asetatın muz notası, yeşili ve olgunu."
+ },
+ "ax46.s3": {
+  "n": "Kavun ve karpuz",
+  "desc": "Kantalup kavunu ve karpuz: sulu, hafif tatlılık."
+ },
+ "ax46.s4": {
+  "n": "İşlenmiş tropikal ürünler ve bileşikler",
+  "desc": "Kurutulmuş tropikal meyve, tatlılar ve onları taklit eden moleküller."
+ },
+ "ax47.s0": {
+  "n": "Sert çekirdekli meyve",
+  "desc": "Şeftali, kayısı, erik ve kiraz: çekirdekli, kadifemsi meyveler."
+ },
+ "ax47.s1": {
+  "n": "Yumuşak çekirdekli meyve",
+  "desc": "Elma, armut ve ayva: içi küçük çekirdekli çıtır meyveler."
+ },
+ "ax47.s2": {
+  "n": "İşlenmiş sert çekirdekli meyve",
+  "desc": "Turtalar, reçeller ve bir meyve bahçesinin kokusu."
+ },
+ "ax48.s0": {
+  "n": "Kuru üzüm ve kuru meyve",
+  "desc": "Kurutularak yoğunlaşmış üzüm, incir ve kayısı."
+ },
+ "ax48.s1": {
+  "n": "Hurma ve hünnap",
+  "desc": "Hünnabın, hurmanın ve kuru longanın ballı tatlılığı."
+ },
+ "ax48.s2": {
+  "n": "Ekşi kuru meyve",
+  "desc": "Tuzlu erik, tütsülenmiş erik ve alıç: tuzlu ekşi kuru meyveler."
+ },
+ "ax48.s3": {
+  "n": "Hamur işinde ve şarapta kuru meyve",
+  "desc": "Meyveli kek, şeri ve yıllanmış meyvenin aroması."
+ },
+ "ax49.s0": {
+  "n": "Beyaz çiçekler",
+  "desc": "Yasemin, gardenya ve portakal çiçeği: baş döndüren beyaz çiçekler."
+ },
+ "ax49.s1": {
+  "n": "Gül ve pembe çiçekler",
+  "desc": "Gül; suyu, yağı ve şekerlemeleriyle."
+ },
+ "ax49.s2": {
+  "n": "Mor ve mavi çiçekler",
+  "desc": "Lavanta, menekşe ve süsen: serin, pudramsı çiçekler."
+ },
+ "ax49.s3": {
+  "n": "Sarı ve ballı çiçekler",
+  "desc": "Osmanthus, ıhlamur ve mimoza: içinde bal olan çiçekler."
+ },
+ "ax49.s4": {
+  "n": "Baharatlı çiçekler",
+  "desc": "Karanfil çiçeği, sardunya ve kasımpatı: baharatlı bir kenarı olan çiçekler."
+ },
+ "ax49.s5": {
+  "n": "Çiçekli ürünler",
+  "desc": "Parfümün, sabunun ve talk pudrasının içindeki çiçekler."
+ },
+ "ax49.s6": {
+  "n": "Çiçeksi bileşikler",
+  "desc": "Linalol, geraniol ve çiçek notasını kuran öteki moleküller."
+ },
+ "ax50.s0": {
+  "n": "Taze yeşil",
+  "desc": "Yeni biçilmiş çim ve kuru ot."
+ },
+ "ax50.s1": {
+  "n": "Yeşil yapraklar",
+  "desc": "Ezilmiş yaprakların ve sapların yeşili."
+ },
+ "ax50.s2": {
+  "n": "Yeşil ve ham",
+  "desc": "Salatalık, yeşil domates ve ham meyve."
+ },
+ "ax50.s3": {
+  "n": "Yeşil bileşikler",
+  "desc": "cis-3-hekzenol ve hekzanal: yeşilin molekülleri."
+ },
+ "ax50.s4": {
+  "n": "Diğer yeşiller",
+  "desc": "Çit bitkisi, aloe ve sukulent: öteki bitki yeşilleri."
+ },
+ "ax51.s0": {
+  "n": "Akdeniz otları",
+  "desc": "Fesleğen, kekik ve biberiye: mutfağın otları."
+ },
+ "ax51.s1": {
+  "n": "Naneler",
+  "desc": "Nane ve mentolün serinliği."
+ },
+ "ax51.s2": {
+  "n": "Asya otları",
+  "desc": "Shiso, limon otu ve pandan: Asya mutfaklarının otları."
+ },
+ "ax51.s3": {
+  "n": "Şifalı otlar ve bitki çayları",
+  "desc": "Meyan kökü, ginseng ve bir aktar dükkânının kokusu."
+ },
+ "ax51.s4": {
+  "n": "Otlu ürünler",
+  "desc": "Pesto, otlu tereyağı ve ot likörü."
+ },
+ "ax52.s0": {
+  "n": "Soğangiller",
+  "desc": "Soğan, sarımsak ve frenk soğanı: kükürtlü keskinlik."
+ },
+ "ax52.s1": {
+  "n": "Lahanagiller",
+  "desc": "Lahana, brokoli ve hardal yaprağı: lahanagillerin kükürdü."
+ },
+ "ax52.s2": {
+  "n": "Kökler ve yumrular",
+  "desc": "Havuç, patates ve tatlı patates: toprak altında büyüyen tatlılık."
+ },
+ "ax52.s3": {
+  "n": "Meyvesi yenen sebzeler ve baklagiller",
+  "desc": "Domates, patlıcan, dolmalık biber ve fasulye."
+ },
+ "ax52.s4": {
+  "n": "Yapraklı sebzeler",
+  "desc": "Ispanak, marul ve kereviz sapı: yapraklı yeşillikler."
+ },
+ "ax52.s5": {
+  "n": "Diğer sebzeler",
+  "desc": "Kuşkonmaz, zeytin, tofu ve sebze suyu."
+ },
+ "ax53.s0": {
+  "n": "Mantarlar",
+  "desc": "Taze mantardan kuru porçiniye ve trüfe."
+ },
+ "ax53.s1": {
+  "n": "Toprak",
+  "desc": "Islak toprak, humus ve yağmurun geosmini."
+ },
+ "ax53.s2": {
+  "n": "Topraksı kökler",
+  "desc": "Pancar, paçuli ve vetiver: köklerdeki toprak."
+ },
+ "ax53.s3": {
+  "n": "Küflü ve eskimiş",
+  "desc": "Küf, mantar kusuru ve mahzen."
+ },
+ "ax53.s4": {
+  "n": "Diğer topraksılar",
+  "desc": "Mağara, yağmur ormanı ve kompost."
+ },
+ "ax54.s0": {
+  "n": "İğne yapraklılar ve reçine",
+  "desc": "Çam iğnesi, reçine ve servi: iğne yapraklıların kokusu."
+ },
+ "ax54.s1": {
+  "n": "Kereste ve odun",
+  "desc": "Yeni kesilmiş odun, meşe fıçı ve sedir."
+ },
+ "ax54.s2": {
+  "n": "Odunsu notalar",
+  "desc": "Guayak, meşe yosunu ve santalol: parfümörün odunları."
+ },
+ "ax54.s3": {
+  "n": "Deri ve malzemeler",
+  "desc": "Deri, eyer ve puro kutusu."
+ },
+ "ax54.s4": {
+  "n": "Diğer odunsular",
+  "desc": "Orman, odun yığını ve hızarhane."
+ },
+ "ax55.s0": {
+  "n": "Tarçın ve karanfil",
+  "desc": "Sinnamaldehit ile öjenolün sıcaklığı."
+ },
+ "ax55.s1": {
+  "n": "Anason ailesi",
+  "desc": "Yıldız anason, rezene tohumu ve meyan şekerlemesi: tatlı ve baharatlı."
+ },
+ "ax55.s2": {
+  "n": "Vanilya",
+  "desc": "Vanilya çubuğu, tonka ve safran."
+ },
+ "ax55.s3": {
+  "n": "Baharat karışımları",
+  "desc": "Zencefilli kurabiye, beş baharat ve sıcak şarap karışımları."
+ },
+ "ax55.s4": {
+  "n": "Tatlı baharatlı ürünler",
+  "desc": "Tarçınlı elma, baharatlı çay ve baharatlı kurabiye."
+ },
+ "ax56.s0": {
+  "n": "Acı biber",
+  "desc": "Taze acı biberden tütsülenmiş kırmızı toz bibere."
+ },
+ "ax56.s1": {
+  "n": "Karabiber ve benzerleri",
+  "desc": "Karabiber, beyaz biber ve Siçuan biberinin titreşimi."
+ },
+ "ax56.s2": {
+  "n": "Zencefil ve rizomlar",
+  "desc": "Zencefil, havlıcan ve zerdeçal."
+ },
+ "ax56.s3": {
+  "n": "Tohum baharatları",
+  "desc": "Kimyon, çemen otu ve köri tozu."
+ },
+ "ax56.s4": {
+  "n": "Sivri ve keskin",
+  "desc": "Amonyak, yaban turpu ve burna çarpan keskinlik."
+ },
+ "ax57.s0": {
+  "n": "Sert kabuklu yemişler",
+  "desc": "Badem, ceviz, fındık ve Antep fıstığı."
+ },
+ "ax57.s1": {
+  "n": "Yer fıstığı ve baklagiller",
+  "desc": "Yer fıstığı, fıstık ezmesi ve soya fasulyesi."
+ },
+ "ax57.s2": {
+  "n": "Tohumlar ve yağlar",
+  "desc": "Susam, ay çekirdeği ve onlardan sıkılan yağlar."
+ },
+ "ax57.s3": {
+  "n": "Kuruyemişin hâlleri",
+  "desc": "Çiğ, kavrulmuş, acımış: bir kuruyemişin hâlleri."
+ },
+ "ax58.s0": {
+  "n": "Ekmek ve tahıllar",
+  "desc": "Ekmek kabuğu, kızarmış ekmek ve buharda pişmiş ekmek."
+ },
+ "ax58.s1": {
+  "n": "Pirinç ve tahıllar",
+  "desc": "Pişmiş pirinç, dibi tutmuş pirinç, patlamış mısır ve yulaf."
+ },
+ "ax58.s2": {
+  "n": "Kahve ve kakao",
+  "desc": "Kavrulmuş kahve, espresso ve kakao."
+ },
+ "ax58.s3": {
+  "n": "Kızartılmış ve fırınlanmış",
+  "desc": "Patates kızartması, kızartmalar ve pizza."
+ },
+ "ax58.s4": {
+  "n": "Hamur işleri",
+  "desc": "Ay keki, scone, tereyağlı kurabiye ve zencefilli kurabiye."
+ },
+ "ax59.s0": {
+  "n": "Karamel",
+  "desc": "Açıktan koyuya karamel, toffee ve butterscotch."
+ },
+ "ax59.s1": {
+  "n": "Şeker ve şurup",
+  "desc": "Esmer şeker, akçaağaç şurubu ve melas."
+ },
+ "ax59.s2": {
+  "n": "Bal",
+  "desc": "Bal, bal peteği ve bal şarabı."
+ },
+ "ax59.s3": {
+  "n": "Şekerleme",
+  "desc": "Sert şeker, marshmallow ve jelibon."
+ },
+ "ax59.s4": {
+  "n": "Karamelize yiyecekler",
+  "desc": "Karamelize soğan, ızgara ananas ve karamelli tatlı patates."
+ },
+ "ax59.s5": {
+  "n": "Karamel bileşikleri",
+  "desc": "Maltol ve furaneol: karamelin molekülleri."
+ },
+ "ax60.s0": {
+  "n": "Süt ve krema",
+  "desc": "Süt, süt tozu, şekerli yoğun süt ve krema."
+ },
+ "ax60.s1": {
+  "n": "Peynir",
+  "desc": "Taze peynirden küflü ve olgun sert peynire."
+ },
+ "ax60.s2": {
+  "n": "Yoğurt ve mayalanmış süt",
+  "desc": "Yoğurt, kefir ve yayık ayranı: laktik nota."
+ },
+ "ax60.s3": {
+  "n": "Sütlü tatlılar ve içecekler",
+  "desc": "Dondurma, sütlü çay, latte ve muhallebi kreması."
+ },
+ "ax60.s4": {
+  "n": "Bitkisel sütler",
+  "desc": "Soya sütü, yulaf sütü ve kaju sütü."
+ },
+ "ax61.s0": {
+  "n": "Şarap ve fermente meyve",
+  "desc": "Kırmızı ve beyaz şarap, şampanya ve tortu."
+ },
+ "ax61.s1": {
+  "n": "Pirinç şarabı ve baijiu",
+  "desc": "Shaoxing şarabı, sake ve baijiunun aroma tipleri."
+ },
+ "ax61.s2": {
+  "n": "Damıtık içkiler",
+  "desc": "Viski, rom, brendi ve cin."
+ },
+ "ax61.s3": {
+  "n": "Bira ve maya",
+  "desc": "Lager, IPA, stout ve maya."
+ },
+ "ax61.s4": {
+  "n": "Sirke ve turşu",
+  "desc": "Sirkeler, kimchi ve salatalık turşusu."
+ },
+ "ax61.s5": {
+  "n": "Fermente soya ve fasulye",
+  "desc": "Soya sosu, miso, fermente siyah fasulye ve fermente tofu."
+ },
+ "ax61.s6": {
+  "n": "Çay",
+  "desc": "Yeşil çay, oolong, siyah çay ve koyu çay."
+ },
+ "ax61.s7": {
+  "n": "Çözücü ve indirgenmiş",
+  "desc": "Etil asetat, aseton ve hidrojen sülfür: yoldan çıkmış fermantasyon."
+ },
+ "ax61.s8": {
+  "n": "Bozulmuş",
+  "desc": "Ekşiyerek bozulmuş, çürüyen ve bütirik asit."
+ },
+ "ax62.s0": {
+  "n": "Kırmızı et",
+  "desc": "Dana, kuzu ve domuz; çiğden kızarmışa."
+ },
+ "ax62.s1": {
+  "n": "Kümes hayvanları ve yumurta",
+  "desc": "Tavuk, ördek ve yumurta."
+ },
+ "ax62.s2": {
+  "n": "Sakatat ve kemik",
+  "desc": "Karaciğer, kan, kemik suyu ve et sosu."
+ },
+ "ax62.s3": {
+  "n": "Pişmiş et",
+  "desc": "Baharatlı suda pişmiş, kırmızı usul pişmiş, güveçte ve mangalda."
+ },
+ "ax62.s4": {
+  "n": "Hayvansı",
+  "desc": "Köpek, kedi, at ve ahır: hayvansı kokular."
+ },
+ "ax62.s5": {
+  "n": "Beden",
+  "desc": "Ter, deri, saç ve nefes."
+ },
+ "ax63.s0": {
+  "n": "Duman ve ateş",
+  "desc": "Odun dumanı, kamp ateşi ve kül."
+ },
+ "ax63.s1": {
+  "n": "Tütsülenmiş yiyecekler",
+  "desc": "Tütsülenmiş domuz eti, tütsülenmiş balık ve lapsang souchong."
+ },
+ "ax63.s2": {
+  "n": "Tütün",
+  "desc": "Puro, pipo ve sigara."
+ },
+ "ax63.s3": {
+  "n": "Tütsü ve mum",
+  "desc": "Tütsü çubuğu, tapınak ve söndürülmüş mum."
+ },
+ "ax63.s4": {
+  "n": "Endüstriyel duman",
+  "desc": "Kaynak, yanık lastik ve yanan plastik."
+ },
+ "ax64.s0": {
+  "n": "Deniz",
+  "desc": "Deniz esintisi, deniz suyu, yosun ve çekilen deniz."
+ },
+ "ax64.s1": {
+  "n": "Balık",
+  "desc": "Çiğ balık, balıksılık ve balıkların kendisi."
+ },
+ "ax64.s2": {
+  "n": "Kabuklu deniz ürünleri",
+  "desc": "Karides, yengeç, istiridye ve karides ezmesi."
+ },
+ "ax64.s3": {
+  "n": "Mineral",
+  "desc": "Çakmak taşı, ıslak taş ve tebeşir."
+ },
+ "ax64.s4": {
+  "n": "Petrol ve kimyasal",
+  "desc": "Benzin, gaz yağı ve TDN'nin petrol notası."
+ }
+}

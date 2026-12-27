@@ -1,0 +1,519 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "ind:manis",
+   "ind:tawar#2",
+   "ind:pahit#2"
+  ],
+  "note": "basic taste word, with two ordering words for its absence, see the proposal not-sweet"
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "manis gula merah, manis madu, manis gula jawa: sweet plus the sugar's name"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "manis sakarin, manis pemanis buatan; no word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "ind:legit",
+   "ind:giung",
+   "ind:kemanisan",
+   "ind:manis gurih",
+   "ind:asam manis",
+   "ind:pedas manis",
+   "ind:enek"
+  ],
+  "note": "a praised dense sweetness (legit) and three ways of being too sweet; no single word for clean sweetness or for sweetness that returns after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "ind:asam",
+   "ind:masam"
+  ],
+  "note": "asam also names tamarind, so the taste and its commonest source share a word"
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "asam sitrat, asam laktat, asam cuka: names of acids used as tasting terms"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "ind:asam pedas",
+   "ind:masam",
+   "ind:basi"
+  ],
+  "note": "fruit, vinegar and tamarind sourness are otherwise named by source: asam jawa, asam cuka, asam jeruk nipis"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "ind:ngilu",
+   "ind:kecut",
+   "ind:perih"
+  ],
+  "note": "ngilu covers teeth on edge"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "ind:kecut",
+   "ind:kemasam-masaman",
+   "ind:asam manis",
+   "ind:tajam",
+   "ind:segar",
+   "ind:nano-nano"
+  ],
+  "note": ""
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "ind:pahit"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; only compound names, kafein, tanin, kina"
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "pahit kopi, pahit jamu, pahit pare: bitter plus the source"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "ind:getir",
+   "ind:pedar",
+   "ind:sengir"
+  ],
+  "note": "bitterness with a prick is the well-developed part; no word for bitterness that turns sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "ind:asin",
+   "ind:masin"
+  ],
+  "note": ""
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "asin garam laut, asin kecap; garam himalaya and the like are only names of salts"
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "asin ikan asin, asin telur asin; pickled and cured salt named by the food"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "ind:keasinan",
+   "ind:payau",
+   "ind:anta",
+   "ind:manis gurih",
+   "ind:cemplang",
+   "ind:pas",
+   "ind:gurih",
+   "ind:tawar",
+   "ind:nano-nano"
+  ],
+  "note": "see the proposals salt-level and water-taste"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "ind:umami",
+   "ind:gurih",
+   "ind:micin",
+   "ind:lemak"
+  ],
+  "note": "umami is the technical loan; gurih is the everyday word but needs fat and salt as well"
+ },
+ "ax04.s0": {
+  "status": "word",
+  "words": [
+   "ind:micin"
+  ],
+  "note": "vernacular for MSG, used of the taste it leaves"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa kaldu, rasa terasi, rasa ebi"
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "ind:gurih",
+   "ind:manis gurih"
+  ],
+  "note": "no separate word for lingering or mouthwatering umami"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; medok and kental describe seasoning and thickness, not a mouth-filling taste of its own"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa besi, rasa logam, rasa karat"
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa darah, rasa kaleng"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "checked although rice is the staple; plain cooked starch is called tawar, gurih or manis"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa tepung, rasa pati, said mostly of undercooked flour"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "ind:air sadah",
+   "ind:air tawar",
+   "ind:anta"
+  ],
+  "note": "see the proposal water-taste; names the water, not an isolated taste; anta overlaps for wells"
+ },
+ "ax08.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa kapur"
+ },
+ "ax09": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa sabun, rasa soda kue, rasa abu; no quality word"
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "as above"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "ind:pedas",
+   "ind:menggigit"
+  ],
+  "note": "pedas is kept apart from panas, heat of temperature"
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "ind:balado"
+  ],
+  "note": "other sources by pattern: pedas cabai, pedas lada, pedas jahe"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "ind:level",
+   "ind:mercon",
+   "ind:nampol",
+   "ind:nendang",
+   "ind:kepedasan",
+   "ind:huh hah"
+  ],
+  "note": "ordering by numbered level is now the norm in hot-food shops; mild is only tidak pedas or sedang"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "ind:kepedasan",
+   "ind:nyegrak",
+   "ind:megap-megap",
+   "ind:huh hah",
+   "ind:panas#2"
+  ],
+  "note": "throat has nyegrak and panas; lips and tongue tip have no taste word (jontor is swollen lips in general)"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "ind:menyengat",
+   "ind:nyegrak",
+   "ind:perih",
+   "ind:gatal",
+   "ind:lidas"
+  ],
+  "note": "gatal and lidas are the itch of taro and pineapple, see the proposal acrid-egumi; no word reserved for mustard or wasabi sting"
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "ind:perih"
+  ],
+  "note": "perih of eyes over shallots; mustard and wasabi by source only"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "ind:kesemutan",
+   "ind:senyar",
+   "ind:menggetarkan lidah"
+  ],
+  "note": "no everyday basic word, although andaliman is native to North Sumatra; speakers describe the effect"
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "ind:menggetarkan lidah"
+  ],
+  "note": "fixed description of andaliman"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "ind:menggetarkan lidah",
+   "ind:kesemutan",
+   "ind:kelu"
+  ],
+  "note": ""
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "ind:kebas",
+   "ind:kelu",
+   "ind:mati rasa"
+  ],
+  "note": ""
+ },
+ "ax13.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa cengkih; no word tied to one stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "ind:semriwing",
+   "ind:segar"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "rasa mint, rasa mentol, dingin mint"
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "ind:semriwing",
+   "ind:nyes",
+   "ind:plong"
+  ],
+  "note": ""
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "ind:menghangatkan",
+   "ind:panas#2"
+  ],
+  "note": ""
+ },
+ "ax15.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "hangat jahe, panas jahe"
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "ind:bersoda"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "ind:bersoda"
+  ],
+  "note": ""
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "ind:menggelitik",
+   "ind:nyegrak"
+  ],
+  "note": "no word for a drink gone flat beyond sodanya sudah hilang"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "ind:dingin",
+   "ind:es"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "ind:sejuk",
+   "ind:adem",
+   "ind:nyes",
+   "ind:beku",
+   "ind:es",
+   "ind:ngilu"
+  ],
+  "note": ""
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "ind:es"
+  ],
+  "note": "es heads the names of all iced drinks and desserts; shaved and crushed ice are es serut, es batu"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "ind:panas"
+  ],
+  "note": ""
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "ind:hangat",
+   "ind:suam-suam kuku",
+   "ind:ngebul",
+   "ind:suhu ruang"
+  ],
+  "note": ""
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "ind:panas-panas",
+   "ind:nasgitel"
+  ],
+  "note": ""
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "ind:tawar",
+   "ind:hambar",
+   "ind:tidak berasa",
+   "ind:cemplang",
+   "ind:sepa",
+   "ind:adem#2",
+   "ind:anyep",
+   "ind:campah",
+   "ind:netral",
+   "ind:original",
+   "ind:kuat",
+   "ind:keras#2",
+   "ind:pekat",
+   "ind:tajam",
+   "ind:nendang",
+   "ind:nampol"
+  ],
+  "note": "the weak end is finely divided, much of it with Javanese words"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "ind:medok",
+   "ind:lekoh",
+   "ind:body",
+   "ind:pekat",
+   "ind:ringan",
+   "ind:legit",
+   "ind:mantap"
+  ],
+  "note": ""
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "ind:pas",
+   "ind:seimbang",
+   "ind:kaya rempah",
+   "ind:berbumbu",
+   "ind:nano-nano"
+  ],
+  "note": "layering only as rasa berlapis, a phrase from reviews"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "ind:aftertaste"
+  ],
+  "note": "loan only; native speech uses a clause, rasanya masih tertinggal di lidah; no word for finish or for sweetness that returns"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "ind:meresap",
+   "ind:selera",
+   "ind:menggugah selera",
+   "ind:nagih",
+   "ind:mengenyangkan",
+   "ind:enek",
+   "ind:giung",
+   "ind:panas dalam",
+   "ind:plong",
+   "ind:menghangatkan",
+   "ind:segar"
+  ],
+  "note": ""
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "ind:rasa",
+   "ind:cita rasa",
+   "ind:enak",
+   "ind:lezat",
+   "ind:sedap",
+   "ind:nikmat",
+   "ind:maknyus",
+   "ind:mantap",
+   "ind:menggoyang lidah",
+   "ind:rumahan",
+   "ind:selera"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "ind:basi",
+   "ind:blendrang"
+  ],
+  "note": "welcome ageing has only blendrang, for reheated stews; no general word for maturity in tea, coffee or sauces"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡胀发软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "面条、粉丝在汤里放久，吸水胀大、失去筋道。",
+   "en": "Noodles left standing in broth, which take up water, swell and lose their bite."
+  },
+  "words": [
+   "tha:อืด"
+  ],
+  "why": "Same key as the Japanese part B proposal, which it supports. ax76 is about crisp food going limp; noodles were never crisp and what is lost here is chew."
+ },
+ "grain-wetness": {
+  "domain": "texture",
+  "zh": "饭与面团的干湿",
+  "en": "Wetness of cooked rice and dough",
+  "desc": {
+   "zh": "煮饭时水放得多还是少：粒粒发硬、软得正好、湿烂。",
+   "en": "How much water went into cooked rice: separate and firm, exactly soft enough, or wet."
+  },
+  "words": [
+   "tha:ละมุนละไม",
+   "tha:แฉะ"
+  ],
+  "why": "Same key as the Korean part B proposal, which it supports. The Royal Institute dictionary gives a sense of ละมุนละไม just for rice that is neither firm nor wet, and แฉะ is the standing complaint at the other end; เรียงเม็ด belongs beside them."
+ },
+ "texture-general": {
+  "domain": "texture",
+  "zh": "口感统称与感知部位",
+  "en": "General texture terms by mouth part",
+  "desc": {
+   "zh": "统称质地和口感的名词，不指明是哪一种。",
+   "en": "Cover nouns for texture and mouthfeel that do not say which texture is meant."
+  },
+  "words": [
+   "tha:เนื้อสัมผัส",
+   "tha:รสสัมผัส"
+  ],
+  "why": "Same key as the Japanese part B proposal, which it supports. ax70 holds cover terms for taste and smell only."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的扩散与留驻",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样来、怎样散、怎样留：随风一缕、扑面一冲、弥漫满屋、去而复返。",
+   "en": "How a smell arrives, spreads and stays: a thread on the breeze, a blast in the face, a whole room filled, a scent that goes and returns."
+  },
+  "words": [
+   "tha:โฉ่",
+   "tha:หึ่ง",
+   "tha:คลุ้ง",
+   "tha:ฟุ้ง",
+   "tha:อบอวล",
+   "tha:ตลบอบอวล",
+   "tha:หอมฉุย",
+   "tha:หอมหวน",
+   "tha:โชย",
+   "tha:เตะจมูก",
+   "tha:ขจร"
+  ],
+  "why": "Same key as the Arabic, Hindi and Korean part B proposals, which it supports strongly. Thai has a dozen words for the movement of smells and sorts them by valence: หึ่ง and โฉ่ for stenches, หอมฉุย and ขจร for fragrance. ax65 records strength only."
+ },
+ "raw-animal-odour": {
+  "domain": "aroma",
+  "zh": "生腥膻臊",
+  "en": "Raw animal odour",
+  "desc": {
+   "zh": "生鱼、血、生肉、生蛋共有的腥气，做饭时要设法去掉。",
+   "en": "The rawness shared by fresh fish, blood, raw meat and egg, which the cook works to remove."
+  },
+  "words": [
+   "tha:คาว",
+   "tha:ดับคาว"
+  ],
+  "why": "Same key as the Arabic, Hindi and Korean part B proposals, which it supports. In a listing task Thai speakers gave fish, blood, seafood and meat for คาว; the base splits these over ax64.s1, ax62.s2 and ax62.s0. The body smell of land animals is a separate word, สาบ, and fits ax62.s4."
+ }
+}

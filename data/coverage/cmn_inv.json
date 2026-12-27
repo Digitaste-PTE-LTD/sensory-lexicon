@@ -1,0 +1,73 @@
+{
+ "ax44.s4": {
+  "status": "word",
+  "words": [
+   "cmn:柑橘调"
+  ],
+  "note": "Perfume family term, also used of tea and coffee; covers citrus as a class. Single fruits stay source plus 味."
+ },
+ "ax45.s0": {
+  "status": "word",
+  "words": [
+   "cmn:红色水果"
+  ],
+  "note": "Wine tasting category in T/BWDP 0007-2025. Single berries stay source plus 味."
+ },
+ "ax45.s1": {
+  "status": "word",
+  "words": [
+   "cmn:黑色水果"
+  ],
+  "note": "Wine tasting category in T/BWDP 0007-2025. Single berries stay source plus 味."
+ },
+ "ax46.s1": {
+  "status": "word",
+  "words": [
+   "cmn:椰香"
+  ],
+  "note": "Common in food writing and recipes and listed in the COCD olfactory lexicon; still in no general dictionary."
+ },
+ "ax46.s3": {
+  "status": "word",
+  "words": [
+   "cmn:瓜香"
+  ],
+  "note": "Fixed two-character compound for melon and cucumber aroma."
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "cmn:凉香",
+   "cmn:辛凉"
+  ],
+  "note": "凉香 is the perfumers' cool, camphoraceous note; 辛凉 comes from herbal medicine. Mint by name stays 薄荷味."
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "cmn:皮革味"
+  ],
+  "note": "Wine and perfume descriptor (T/BWDP 0007-2025, COCD). Paper and furniture stay source plus 味."
+ },
+ "ax54.s4": {
+  "status": "word",
+  "words": [
+   "cmn:草木香"
+  ],
+  "note": "The mixed scent of leaves, wood and earth; baijiu and tea descriptor."
+ },
+ "ax63.s2": {
+  "status": "word",
+  "words": [
+   "cmn:烟草味"
+  ],
+  "note": "Wine and coffee descriptor for unlit tobacco leaf; 烟味 stays ambiguous."
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "cmn:蜡香"
+  ],
+  "note": "Only the waxy side is named, by a perfumery and baijiu term. Petrol, plastic and disinfectant stay source plus 味."
+ }
+}

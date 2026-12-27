@@ -1,0 +1,172 @@
+{
+ "food": {
+  "n": "Alltägliche Speisen",
+  "desc": "Was täglich auf den Tisch kommt: Gerichte, Beilagen, Süßes, Getränke und Saucen. Jedes davon ist mit seinem Geschmack, seiner Textur und seinen Aromen verknüpft."
+ },
+ "ax44": {
+  "n": "Zitrusfrüchte"
+ },
+ "ax45": {
+  "n": "Beeren"
+ },
+ "ax46": {
+  "n": "Tropische Früchte"
+ },
+ "ax47": {
+  "n": "Stein- und Kernobst"
+ },
+ "ax48": {
+  "n": "Trockenfrüchte"
+ },
+ "ax49": {
+  "n": "Blüten"
+ },
+ "ax50": {
+  "n": "Gras und grüne Blätter"
+ },
+ "ax51": {
+  "n": "Kräuter"
+ },
+ "ax52": {
+  "n": "Gemüse"
+ },
+ "ax53": {
+  "n": "Pilze und Erde"
+ },
+ "ax54": {
+  "n": "Holz und Harz"
+ },
+ "ax55": {
+  "n": "Süße Gewürze"
+ },
+ "ax56": {
+  "n": "Scharfe Gewürze"
+ },
+ "ax57": {
+  "n": "Nüsse und Samen"
+ },
+ "ax58": {
+  "n": "Getreide und Gebackenes"
+ },
+ "ax59": {
+  "n": "Zucker und Karamell"
+ },
+ "ax60": {
+  "n": "Milch und Milchprodukte"
+ },
+ "ax61": {
+  "n": "Fermentiertes und Alkohol"
+ },
+ "ax62": {
+  "n": "Fleisch, Eier und Tiere"
+ },
+ "ax63": {
+  "n": "Rauch und Geräuchertes"
+ },
+ "ax64": {
+  "n": "Meer und Mineralien"
+ },
+ "ax95": {
+  "n": "Grundnahrungsmittel",
+  "desc": "Reis, Nudeln, Teigtaschen, Brot und Brei: was die meisten Menschen jeden Tag essen."
+ },
+ "ax96": {
+  "n": "Suppen und Eintöpfe",
+  "desc": "Suppen, langsam Geschmortes und alles, was in einem Topf gart."
+ },
+ "ax97": {
+  "n": "Gerichte",
+  "desc": "Hausmannskost: pfannengerührt, gebraten, aus dem Ofen, gedämpft oder kalt angemacht."
+ },
+ "ax98": {
+  "n": "Snacks und Fast Food",
+  "desc": "Essen von der Straße, Fast Food und Knabbereien aus der Tüte."
+ },
+ "ax99": {
+  "n": "Desserts und Süßwaren",
+  "desc": "Kuchen, Eis, Pudding und Süßigkeiten."
+ },
+ "ax100": {
+  "n": "Getränke",
+  "desc": "Wasser, Tee, Kaffee, Saft und Alkohol."
+ },
+ "ax101": {
+  "n": "Saucen und Würzmittel",
+  "desc": "Saucen, Dressings, Öle, Essige und Gewürzmischungen."
+ },
+ "ax95.s0": {
+  "n": "Reisgerichte"
+ },
+ "ax95.s1": {
+  "n": "Nudeln und Pasta"
+ },
+ "ax95.s2": {
+  "n": "Teigtaschen und gefüllte Brötchen"
+ },
+ "ax95.s3": {
+  "n": "Brote, Wraps und Sandwiches"
+ },
+ "ax95.s4": {
+  "n": "Brei und Grütze"
+ },
+ "ax96.s0": {
+  "n": "Suppen"
+ },
+ "ax96.s1": {
+  "n": "Eintöpfe und Schmorgerichte"
+ },
+ "ax96.s2": {
+  "n": "Feuertopf"
+ },
+ "ax96.s3": {
+  "n": "Currys"
+ },
+ "ax97.s0": {
+  "n": "Fleischgerichte"
+ },
+ "ax97.s1": {
+  "n": "Fisch und Meeresfrüchte"
+ },
+ "ax97.s2": {
+  "n": "Eier- und Tofugerichte"
+ },
+ "ax97.s3": {
+  "n": "Gemüsegerichte und Salate"
+ },
+ "ax98.s0": {
+  "n": "Streetfood"
+ },
+ "ax98.s1": {
+  "n": "Fast Food"
+ },
+ "ax98.s2": {
+  "n": "Knabbereien"
+ },
+ "ax99.s0": {
+  "n": "Kuchen und Gebäck"
+ },
+ "ax99.s1": {
+  "n": "Pudding und Eis"
+ },
+ "ax99.s2": {
+  "n": "Süßigkeiten und Schokolade"
+ },
+ "ax100.s0": {
+  "n": "Wasser und Erfrischungsgetränke"
+ },
+ "ax100.s1": {
+  "n": "Teegetränke"
+ },
+ "ax100.s2": {
+  "n": "Kaffeegetränke"
+ },
+ "ax100.s3": {
+  "n": "Alkoholische Getränke"
+ },
+ "ax101.s0": {
+  "n": "Saucen"
+ },
+ "ax101.s1": {
+  "n": "Gewürze und Zutaten"
+ }
+}

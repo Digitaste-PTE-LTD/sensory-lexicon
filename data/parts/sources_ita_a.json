@@ -1,0 +1,110 @@
+{
+ "dmau": {
+  "cite": "De Mauro T. Il Nuovo De Mauro. Dizionario della lingua italiana, online edition, Internazionale.",
+  "url": "https://dizionario.internazionale.it/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi15it": {
+  "cite": "Consiglio Oleicolo Internazionale. COI/T.20/Doc. n. 15/Rev. 11. Analisi sensoriale dell'olio di oliva: metodo per la valutazione organolettica dell'olio di oliva vergine, 2024.",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/10/COI-T20-Doc.-15-REV-11-2024-IT.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "lucisano": {
+  "cite": "Il vocabolario del vino. Franco Lucisano Editore, Servizi e tecniche di enogastronomia, Sala e vendita, online supplement, 2012.",
+  "url": "https://online.scuola.zanichelli.it/enogastronomiasala/wp-content/uploads/Il%20vocabolario%20del%20vino.pdf",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_ita": {
+  "cite": "Compiler's judgement from general current Italian usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "treccani": {
+  "cite": "Istituto della Enciclopedia Italiana. Vocabolario Treccani, online edition.",
+  "url": "https://www.treccani.it/vocabolario/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "unipd_wine": {
+  "cite": "Terminologia della degustazione (tasting sheet for visual, olfactory and gustatory examination of wine). Teaching handout hosted on S. De Marchi's page, Università di Padova.",
+  "url": "https://www.math.unipd.it/~demarchi/vino/terminologiadegustazione.pdf.gz",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "altroc": {
+  "cite": "Lussignoli M. Glossario del vino. Altroconsumo, 11 September 2024.",
+  "url": "https://www.altroconsumo.it/alimentazione/vino/speciali/parole-del-vino",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "altroc_vino": {
+  "cite": "Altroconsumo. Come scegliere il vino al ristorante: 10 consigli pratici per non sbagliare.",
+  "url": "https://www.altroconsumo.it/alimentazione/vino/consigli/vino-come-sceglierlo-al-ristorante",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gazz_espr": {
+  "cite": "Gazzetta del Gusto. Come si valuta un espresso: esame olfattivo e gustativo.",
+  "url": "https://gazzettadelgusto.it/bevande/come-si-valuta-un-espresso-esame-olfattivo-e-gustativo/",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "onaf_rf": {
+  "cite": "ONAF, Organizzazione nazionale degli assaggiatori di formaggio. Ricotta forte (product sheet).",
+  "url": "https://www.onaf.it/uploads/public/10373_ricotta-forte.pdf",
+  "type": "product sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "slow_rf": {
+  "cite": "Fondazione Slow Food. Ricotta forte. Arca del Gusto.",
+  "url": "https://www.fondazioneslowfood.com/it/arca-del-gusto-slow-food/ricotta-forte/",
+  "type": "product sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mich_most": {
+  "cite": "Morichini M. La mostarda, una piccante eccellenza. Guida Michelin.",
+  "url": "https://guide.michelin.com/it/it/notizia/features/la-mostarda-una-piccante-eccellenza",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "crusca16": {
+  "cite": "Accademia della Crusca. Perché la pasta è sciocca? Published in Linkiesta, January 2016.",
+  "url": "https://www.linkiesta.it/2016/01/perche-la-pasta-e-sciocca-risponde-la-crusca/",
+  "type": "language advice column",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "linkiesta22": {
+  "cite": "Linkiesta. Ai nostri dolor insieme brindiam: quando il rosso si dà una mossa, February 2022.",
+  "url": "https://www.linkiesta.it/2022/02/vino-rosso-frizzante-barbera-migliore/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "linkiesta26": {
+  "cite": "Linkiesta. Palati educati (on the Italian taste for bitterness), November 2026.",
+  "url": "https://www.linkiesta.it/2026/11/come-litalia-ha-imparato-e-disimparato-ad-amare-lamaro/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "post22": {
+  "cite": "Il Post. Breve guida alle bollicine, 28 December 2022.",
+  "url": "https://www.ilpost.it/2022/12/28/guida-spumanti/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "geopop_wasabi": {
+  "cite": "Geopop. Perché il wasabi è piccante? La differenza con il peperoncino.",
+  "url": "https://www.geopop.it/perche-il-wasabi-e-piccante-la-differenza-con-il-peperoncino/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "compiler_ita": {
+  "cite": "Compiler's synthesis (Italian regional cuisines): written from general knowledge of Italian food culture; no single published source consulted. Cards that rest on this key alone are marked conf medium.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

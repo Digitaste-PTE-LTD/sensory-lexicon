@@ -1,0 +1,45 @@
+{"key": "new:ethyl-hexanoate", "sub": "ax61.s1", "zh": "己酸乙酯", "en": "Ethyl hexanoate", "why": "dominant ester of strong-aroma (Luzhou) Baijiu and of pit aroma; Baijiu review PMC10739939"}
+{"key": "new:ethyl-lactate", "sub": "ax61.s1", "zh": "乳酸乙酯", "en": "Ethyl lactate", "why": "main ester of rice-, light- and Laobaigan-type Baijiu; Baijiu review PMC10739939"}
+{"key": "new:methionol", "sub": "ax61.s1", "zh": "3-甲硫基丙醇", "en": "Methionol (3-methylthio-1-propanol)", "why": "marker of sesame-aroma Baijiu; Baijiu review PMC10739939 (not decisive in Chixiang type, doi 10.1021/jf506238f)"}
+{"key": "new:beta-damascenone", "sub": "ax47.s2", "zh": "β-大马士酮", "en": "beta-Damascenone", "why": "cooked-apple, honeyed ripe-fruit odorant; key in light-type (PMC10739939) and Te-type Baijiu (doi 10.1021/acs.jafc.3c07053)"}
+{"key": "new:2-methylisoborneol", "sub": "ax53.s1", "zh": "2-甲基异莰醇", "en": "2-Methylisoborneol (MIB)", "why": "earthy-musty off-odour of pond fish and water, with geosmin; standard flavour and water chemistry"}
+{"key": "new:4-ethyloctanoic-acid", "sub": "ax62.s4", "zh": "4-乙基辛酸", "en": "4-Ethyloctanoic acid", "why": "branched fatty acid behind the goaty note of mutton and goat milk; standard flavour chemistry"}
+{"key": "new:4-methyloctanoic-acid", "sub": "ax62.s4", "zh": "4-甲基辛酸", "en": "4-Methyloctanoic acid", "why": "branched fatty acid behind mutton odour of sheep fat; standard flavour chemistry"}
+{"key": "new:androstenone", "sub": "ax62.s4", "zh": "雄烯酮", "en": "Androstenone", "why": "urine-like component of boar taint, with skatole; standard meat science"}
+{"key": "new:p-cresol", "sub": "ax62.s4", "zh": "对甲酚", "en": "p-Cresol", "why": "most important odorant of fermented bamboo shoots, highest OAV; PMC9319723; also in stinky tofu brine, doi 10.3390/molecules23123155"}
+{"key": "new:muscone", "sub": "ax62.s4", "zh": "麝香酮", "en": "Muscone", "why": "principal odorant of natural musk; standard perfumery chemistry"}
+{"key": "new:civetone", "sub": "ax62.s4", "zh": "灵猫酮", "en": "Civetone", "why": "principal odorant of civet; standard perfumery chemistry"}
+{"key": "new:ambroxide", "sub": "ax62.s4", "zh": "降龙涎香醚", "en": "Ambroxide", "why": "principal ambergris odorant; standard perfumery chemistry"}
+{"key": "new:12-methyltridecanal", "sub": "ax62.s0", "zh": "12-甲基十三醛", "en": "12-Methyltridecanal", "why": "tallowy, beefy key odorant of stewed beef; standard flavour chemistry"}
+{"key": "new:epoxydecenal", "sub": "ax62.s2", "zh": "反式-4,5-环氧-(E)-2-癸烯醛", "en": "trans-4,5-Epoxy-(E)-2-decenal", "why": "metallic odorant of mammalian blood; PMC5651850"}
+{"key": "new:methanethiol", "sub": "ax61.s7", "zh": "甲硫醇", "en": "Methanethiol", "why": "rotten-cabbage odour of reduced wine and decay; standard wine and flavour chemistry"}
+{"key": "new:dimethyl-trisulfide", "sub": "ax61.s7", "zh": "二甲基三硫", "en": "Dimethyl trisulfide", "why": "sulphurous odorant of Baijiu (PMC10739939) and douchi (doi 10.1016/j.fochx.2024.101170)"}
+{"key": "new:cadaverine", "sub": "ax61.s8", "zh": "尸胺", "en": "Cadaverine", "why": "amine formed as fish and meat rot; listed as key in spoiled carp, PMC11664276"}
+{"key": "new:2-furfurylthiol", "sub": "ax58.s2", "zh": "2-糠硫醇", "en": "2-Furfurylthiol", "why": "roasted coffee and sesame odorant; key in sesame- and sauce-type Baijiu, PMC10739939"}
+{"key": "new:2-4-decadienal", "sub": "ax58.s3", "zh": "2,4-癸二烯醛", "en": "(E,E)-2,4-Decadienal", "why": "deep-fried odour from linoleic acid oxidation; standard lipid chemistry"}
+{"key": "new:3-methylbutanal", "sub": "ax58.s1", "zh": "3-甲基丁醛", "en": "3-Methylbutanal", "why": "malty odorant of malt and bread; key in chestnut-like green tea, doi 10.1016/j.foodres.2018.03.026"}
+{"key": "new:2-nonenal", "sub": "ax53.s3", "zh": "反式-2-壬烯醛", "en": "(E)-2-Nonenal", "why": "stale, fatty, cardboard odour; key odorant of Chixiang-type Baijiu, doi 10.1021/jf506238f"}
+{"key": "new:1-2-3-trimethoxybenzene", "sub": "ax53.s3", "zh": "1,2,3-三甲氧基苯", "en": "1,2,3-Trimethoxybenzene", "why": "methoxybenzene behind the aged aroma of ripened Pu-erh; PMC11673521"}
+{"key": "new:lenthionine", "sub": "ax53.s0", "zh": "香菇精", "en": "Lenthionine", "why": "characteristic cyclic polysulfide of dried shiitake; standard flavour chemistry"}
+{"key": "new:nerolidol", "sub": "ax49.s6", "zh": "橙花叔醇", "en": "Nerolidol", "why": "floral-woody terpene alcohol accumulated by turning over oolong leaves; standard tea chemistry"}
+{"key": "new:methyl-epijasmonate", "sub": "ax49.s6", "zh": "表茉莉酮酸甲酯", "en": "(Z)-Methyl epijasmonate", "why": "key contributor to orchid-like aroma of oolong and green teas; doi 10.1016/j.foodres.2019.108841"}
+{"key": "new:heliotropin", "sub": "ax49.s5", "zh": "洋茉莉醛", "en": "Heliotropin (piperonal)", "why": "sweet powdery heliotrope material; standard perfumery chemistry"}
+{"key": "new:irone", "sub": "ax49.s2", "zh": "鸢尾酮", "en": "Irone", "why": "powdery violet odorant of orris root; standard perfumery chemistry"}
+{"key": "new:phenylacetaldehyde", "sub": "ax59.s2", "zh": "苯乙醛", "en": "Phenylacetaldehyde", "why": "honey odorant; essential to honey-like aroma of rice-type Baijiu, doi 10.1016/j.foodres.2026.119679"}
+{"key": "new:methyl-anthranilate", "sub": "ax45.s3", "zh": "邻氨基苯甲酸甲酯", "en": "Methyl anthranilate", "why": "foxy odorant of Vitis labrusca grapes; also in jasmine tea; standard flavour chemistry"}
+{"key": "new:delta-decalactone", "sub": "ax60.s0", "zh": "δ-癸内酯", "en": "delta-Decalactone", "why": "creamy lactone of butter and cream; standard dairy chemistry"}
+{"key": "new:cis-3-hexenal", "sub": "ax50.s3", "zh": "顺-3-己烯醛", "en": "(Z)-3-Hexenal", "why": "freshly cut grass odorant, first C6 aldehyde of damaged leaves; standard plant chemistry"}
+{"key": "new:ligustilide", "sub": "ax51.s3", "zh": "藁本内酯", "en": "Ligustilide", "why": "main volatile of Angelica sinensis (danggui) root; standard phytochemistry"}
+{"key": "new:camphor", "sub": "ax51.s3", "zh": "樟脑（化合物）", "en": "Camphor (compound)", "why": "odorant of camphor wood; it0909 is the same substance but is filed as a product, so it cannot take cause"}
+{"key": "new:cuminaldehyde", "sub": "ax56.s3", "zh": "枯茗醛", "en": "Cuminaldehyde", "why": "characteristic aldehyde of cumin seed; standard spice chemistry"}
+{"key": "new:linalyl-acetate", "sub": "ax56.s1", "zh": "乙酸芳樟酯", "en": "Linalyl acetate", "why": "major aroma ester of red Sichuan pepper oil, with linalool; standard spice chemistry"}
+{"key": "new:anethole", "sub": "ax55.s1", "zh": "反式茴香脑", "en": "trans-Anethole", "why": "main odorant of star anise and fennel; standard spice chemistry"}
+{"key": "new:filbertone", "sub": "ax57.s0", "zh": "榛子酮", "en": "Filbertone", "why": "nut-specific character compound of hazelnut; standard flavour chemistry"}
+{"key": "new:dipropyl-disulfide", "sub": "ax52.s0", "zh": "二丙基二硫", "en": "Dipropyl disulfide", "why": "major volatile of onion and scallion; standard Allium chemistry"}
+{"key": "new:oak-lactone", "sub": "ax54.s1", "zh": "橡木内酯", "en": "Oak lactone (whisky lactone)", "why": "woody, coconut odorant extracted from oak barrels; standard wine and spirits chemistry"}
+{"key": "new:longifolene", "sub": "ax54.s0", "zh": "长叶烯", "en": "Longifolene", "why": "pine terpenoid most abundant in lapsang souchong aroma; doi 10.1021/jf058059i"}
+{"key": "new:evernyl", "sub": "ax54.s2", "zh": "橡苔酯", "en": "Evernyl (methyl atratate)", "why": "main odorant of oakmoss, base of the chypre accord; standard perfumery chemistry"}
+{"key": "new:4-ethylguaiacol", "sub": "ax63.s0", "zh": "4-乙基愈创木酚", "en": "4-Ethylguaiacol", "why": "smoky-spicy phenol of soy sauce; found in lapsang souchong, doi 10.1021/jf058059i"}
+{"key": "new:hemf", "sub": "ax61.s5", "zh": "酱油酮", "en": "HEMF (homofuraneol)", "why": "4-hydroxy-2(or 5)-ethyl-5(or 2)-methyl-3(2H)-furanone, caramel-like key odorant of brewed soy sauce; standard flavour chemistry"}
+{"key": "new:sulfur-dioxide", "sub": "ax63.s3", "zh": "二氧化硫", "en": "Sulfur dioxide", "why": "pungent gas of burning sulphur, matches and firecrackers; general chemistry"}
+{"key": "new:benzyl-mercaptan", "sub": "ax64.s3", "zh": "苄硫醇", "en": "Benzyl mercaptan (phenylmethanethiol)", "why": "struck-flint, gunsmoke odorant of some white wines; standard wine chemistry"}

@@ -1,0 +1,26 @@
+card	arb:خانس	خانس: طعام ينقصه الملح (نجد)	هل يقول أهل نجد «خانس» لما ينقصه الملح، وكيف تُكتب؟	unsure the word exists in this form; دلع or ماصخ is the usual word
+card	arb:ماسط	ماسط: ماء فيه مرارة وملوحة	هل «ماسط» في تونس يعني الماء المائل إلى الملوحة أم كل ما لا طعم له؟	mostly tasteless or dull in Tunisia; brackish is the classical sense
+card	arb:باسل	باسل: بلا طعم	هل تقال «باسل» لقليل الطعم في بلاد الشام أيضًا أم في المغرب العربي وحده؟	Maghrebi first; the Levantine use is doubtful
+card	arb:رائحة المطر	ليس لهذه الرائحة اسم من كلمة واحدة	هل في لهجتكم كلمة واحدة لرائحة الأرض بعد المطر؟	perhaps a dialect word exists, so the note may be too strong
+card	arb:حراق	حرّاق، ويقوله المصريون في الأسعار والحب	هل يقول المصريون «حرّاق» في الأسعار والحب؟	for prices نار is more usual
+card	arb:شب	شب: شديد الملوحة	هل يقال «الشربة شبّ» وحدها أم «مالحة شبّ»؟	probably مالحة شب is commoner
+card	arb:يشعط	يشعط: يلهب اللسان	هل يقال «شعط» أم «شعوط» لحرقة الفلفل؟	شعط is Levantine, شعوط is closer to scorching
+card	arb:مضبوط	المانو: درجة بين درجات السكر	ما مقدار السكر في قهوة «مانو» في مصر؟	slightly less than مضبوط
+card	arb:مزعفر	مزعفر: طبق حلو من الشعيرية	في أي بلد يُسمى طبق الشعيرية الحلو «مزعفر»؟	the Gulf and Hijaz, through India
+card	arb:زهك	زهك: علقت به رائحة البيض	هل تثبت المعاجم «زهكة» لليد التي علق بها البيض؟	only in the old lists of hand smells
+food	fd1908	خبز الحلّة	ما الاسم المعروف بالعربية لخبز السبت اليهودي المضفور؟	خبز الشالا or خبز الحالا; الحلّة reads as cooking pot
+food	fd2374	جبن قشار التركي	هل تسمّون جبن kaşar «قشار» أم «كاشار» أم «قشقوان تركي»؟	جبن كاشار التركي
+food	it0337	حلوى مطاطية	هل تقولون «حلوى مطاطية» أم «حلوى جيلاتينية» أم «جيلي»؟	حلوى جيلاتينية, also in it0415, it1494, fd0540, fd0549
+food	it0489	عنب الثعلب	هل «عنب الثعلب» عندكم ثمر gooseberry أم نبات بري آخر؟	often the black nightshade; كشمش شائك would be clearer
+food	fd0067	زلابية صينية	هل يُفهم من «زلابية صينية» العجين المحشو أم الحلوى المقلية؟	many would say دمبلنغ
+food	it0258	قدر ساخن صيني	هل تقولون «القدر الساخن» أم «هوت بوت»؟	هوت بوت in restaurants, قدر ساخن in writing
+food	fd0251	كوع خنزير مشوي	هل يقال «كوع الخنزير» لهذه القطعة أم «ساق» أم «موزة»؟	ساق الخنزير, also in fd1192, fd2158, fd2319
+food	it1336	معجون الفاصوليا الحمراء	هل يلتبس هذا الاسم بالفاصوليا الحمراء الكبيرة المعروفة؟	yes; أدزوكي, as in it1335, would be more exact
+food	it1479	سكر التزيين	ماذا تسمون الطبقة السكرية على الكيك؟	كريمة or طبقة سكرية, since سكر التزيين reads as sprinkles
+food	it0657	معجون العنّاب	هل المقصود معجون العنّاب الصيني أم معجون التمر؟	jujube paste if the item is Chinese, otherwise معجون التمر
+food	fd3062	كمأة	ما الاسم الذي يميز كمأة الصحراء من الترافل الأوروبي؟	فقع in the Gulf; now the same name as it1054
+food	fd2700	شاخورة	هل «شاخورة» هو سمك horse mackerel عندكم؟	yes in Egypt; the Gulf may use another name
+food	fd0919	نعّاق أصفر	ما الاسم المتداول لسمك yellow croaker في السوق؟	unsure; نعّاق is a book name
+food	fd3276	فطيرة الكوخ	هل تفهمون «فطيرة الكوخ» أم تقولون «كوتيج باي»؟	كوتيج باي
+food	fd1586	ثمر الزيزفون الفضي	ماذا تسمون ثمر Elaeagnus angustifolia؟	زيزفون in Syria and Iraq, which clashes with linden
+food	fd3005	خس رومين	هل تقولون «خس رومين» أم «خس روماني»؟	خس روماني; that name is now on fd0792

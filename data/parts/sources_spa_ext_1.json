@@ -1,0 +1,116 @@
+{
+ "antmann2011": {
+  "cite": "Antmann G., Ares G., Varela P., Salvador A., Coste B., Fiszman S. M. Consumers' texture vocabulary: results from a free listing study in three Spanish-speaking countries. Food Quality and Preference 22(1), 165-172, 2011.",
+  "url": "https://doi.org/10.1016/j.foodqual.2010.09.007",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kumar2019": {
+  "cite": "Kumar R., Chambers E. Understanding the terminology for snack foods and their texture by consumers in four languages: a qualitative study. Foods 8(10), 484, 2019.",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6835815",
+  "type": "study",
+  "licence": "CC BY 4.0"
+ },
+ "usage_spa": {
+  "cite": "Compiler's judgement from general current Spanish usage (menus, food media, everyday speech), December 2026. Used where a word or regional nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "damer": {
+  "cite": "Asociación de Academias de la Lengua Española. Diccionario de americanismos. Santillana, 2010, online version.",
+  "url": "https://www.asale.org/damer/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ncsiso5492": {
+  "cite": "NC ISO 5492:2012. Análisis sensorial. Vocabulario (Spanish-language national adoption of ISO 5492:2008). Oficina Nacional de Normalización, Cuba, 2012.",
+  "url": "https://ftp.isdi.co.cu/Biblioteca/BIBLIOTECA%20UNIVERSITARIA%20DEL%20ISDI/COLECCION%20DIGITAL%20DE%20NORMAS%20CUBANAS/2012/NC%20ISO%205492%20a2012%2028p%20wmi.pdf",
+  "type": "standard",
+  "licence": "national standard, cited as reference only"
+ },
+ "queso_ipa": {
+  "cite": "Gago Argüello L. M. Guía breve de cata de quesos para aficionados. Cátedra IPA, Universidad de Oviedo, 2020.",
+  "url": "https://www.unioviedo.es/catedraIPA/wp-content/uploads/2020/04/GU%C3%8DA-BREVE-DE-CATA-DE-QUESOS.pdf",
+  "type": "tasting guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "planelles": {
+  "cite": "Planelles Iváñez M. La lengua de la fase gustativa de la cata del vino en francés y en español. In: Vino y alimentación. Estudios humanísticos y científicos, pp. 197-210. Year not visible in the copy read.",
+  "url": "https://core.ac.uk/download/32320901.pdf",
+  "type": "study",
+  "licence": "cited as reference only"
+ },
+ "vino_infoagro": {
+  "cite": "Infoagro. Diccionario del vino.",
+  "url": "https://www.infoagro.com/documentos/diccionario_del_vino.asp",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "uprm_cafe": {
+  "cite": "Universidad de Puerto Rico en Mayagüez, Ecos del Café. Glosario de café, 2018.",
+  "url": "https://www.uprm.edu/ecosdelcafe/wp-content/uploads/sites/133/2018/11/Glosario-de-Cafe-FF.pdf",
+  "type": "trade glossary",
+  "licence": "cited as reference only"
+ },
+ "dle": {
+  "cite": "Real Academia Española y Asociación de Academias de la Lengua Española. Diccionario de la lengua española, 23.ª ed., versión en línea.",
+  "url": "https://dle.rae.es/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "irta_jamon": {
+  "cite": "IRTA. Manual de evaluación sensorial de jamón y paleta curados, 2022; with the companion IRTA volume on sensory problems of cured ham.",
+  "url": "https://www.irta.cat/wp-content/uploads/2022/06/Manual-de-evaluacion-sensorial-de-jamon-y-paleta-curados_31052022.pdf",
+  "type": "technical manual",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "coi15": {
+  "cite": "Consejo Oleícola Internacional. COI/T.20/Doc. n.º 15/Rev. 11. Análisis sensorial del aceite de oliva: método de valoración organoléptica del aceite de oliva virgen, 2024.",
+  "url": "https://www.internationaloliveoil.org/wp-content/uploads/2024/10/COI-T20-Doc.-15-REV-11-2024-ES.pdf",
+  "type": "standard",
+  "licence": "cited as reference only"
+ },
+ "cenicafe461": {
+  "cite": "Centro Nacional de Investigaciones de Café. Avances Técnicos Cenicafé 461 (cup and bean defects of coffee). Colombia.",
+  "url": "https://www.cenicafe.org/es/publications/avt0461.pdf",
+  "type": "trade glossary",
+  "licence": "cited as reference only"
+ },
+ "vinetur": {
+  "cite": "Vinetur. De la A a la Z: términos para hablar del sabor del vino, 2019.",
+  "url": "https://www.vinetur.com/2019070850491/de-la-a-a-la-z-terminos-para-hablar-del-sabor-del-vino.html",
+  "type": "trade glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "quiroz2010": {
+  "cite": "Quiroz Marcial M. Semiótica del olor. Thesis, Universidad Nacional Autónoma de México, 2010.",
+  "url": "https://ru.dgb.unam.mx/bitstream/20.500.14330/TES01000665892/3/0665892_A1.pdf",
+  "type": "thesis",
+  "licence": "cited as reference only"
+ },
+ "consumer_olor": {
+  "cite": "Eroski Consumer. El 67% de los consumidores son sensibles al olor sexual de la carne de cerdo, 2010 (report of an IRTA study).",
+  "url": "https://www.consumer.es/?p=226304",
+  "type": "media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vinissimus_def": {
+  "cite": "Vinissimus. Defectos del vino más comunes.",
+  "url": "https://www.vinissimus.com/es/content/defectos-del-vino/",
+  "type": "trade article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "icco_arriba": {
+  "cite": "International Cocoa Organization (conference paper T1.201). Desarrollo de nichos específicos de cacao con alta productividad y calidad sensorial: experiencia ecuatoriana.",
+  "url": "https://www.icco.org/wp-content/uploads/T1.201.DESARROLLO-DE-NICHOS-ESPECIFICOS-DE-CACAO-CON-ALTA-PRODUCTIVIDAD-Y-CALIDAD-SENSORIAL-EXPERIENCIA-ECUATORIANA.pdf",
+  "type": "study",
+  "licence": "cited as reference only"
+ },
+ "primicias_cacao": {
+  "cite": "Primicias (Ecuador). Los mejores chocolates de Ecuador: ¿cuáles son y cómo catarlos?",
+  "url": "https://www.primicias.ec/entretenimiento/gastronomia/mejores-chocolates-ecuador-cata-premios-bios-93555",
+  "type": "media",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

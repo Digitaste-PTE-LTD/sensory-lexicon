@@ -1,0 +1,1372 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "deu:cremig",
+   "deu:sahnig",
+   "deu:fettig"
+  ],
+  "note": "fett names meat with its own fat, fettig the surplus on the surface, cremig and sahnig the pleasant side"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pattern -geschmack or schmeckt nach: Buttergeschmack, nach Schmalz, nach Olivenöl"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "deu:ranzig",
+   "deu:tranig"
+  ],
+  "note": "ranzig oxidised fat, tranig old fish fat; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "deu:cremig",
+   "deu:sahnig",
+   "deu:Schmelz",
+   "deu:schlotzig"
+  ],
+  "note": "cremig need not contain cream, sahnig does or could"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "deu:fettig",
+   "deu:Schmelz"
+  ],
+  "note": "complaint against praise; ölig exists for salad and fried food, not carded"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "deu:adstringierend",
+   "deu:pelzig",
+   "deu:stumpf",
+   "deu:den Mund zusammenziehen"
+  ],
+  "note": "the learned word covers all; everyday herb belongs with taste (part A)"
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "by source: Gerbstoff, Tannin; gerbstoffbetont and tanninhaltig only in wine notes"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "deu:pelzig",
+   "deu:stumpf",
+   "deu:samtig"
+  ],
+  "note": "furred tongue, rough teeth, and the smooth end of tannin"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "deu:trocken",
+   "deu:strohig",
+   "deu:altbacken"
+  ],
+  "note": "staubtrocken and furztrocken intensify trocken"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "deu:trocken"
+  ],
+  "note": "dry powder has no word of its own"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "deu:saftig"
+  ],
+  "note": "one word for juicy fruit, juicy meat and moist cake"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "deu:saftig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "deu:glitschig",
+   "deu:schleimig",
+   "deu:glibberig"
+  ],
+  "note": "all three lean negative; no word praises slipperiness"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "deu:schleimig",
+   "deu:glitschig"
+  ],
+  "note": "okra, natto and grated yam are outside the native tradition"
+ },
+ "ax24": {
+  "status": "source_only",
+  "words": [],
+  "note": "wachsartig, wie Wachs: dictionary word, but of materials; not found as a settled word for food"
+ },
+ "ax24.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "as above"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "deu:mehlig"
+  ],
+  "note": "kreidig is in the dictionaries for chalk itself and turns up only occasionally in wine notes"
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "deu:mehlig"
+  ],
+  "note": "undissolved powder is described as pulvrig or by schmeckt nach Mehl"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "deu:hart",
+   "deu:fest",
+   "deu:weich",
+   "deu:Biss",
+   "deu:festkochend",
+   "deu:matschig"
+  ],
+  "note": "full scale; steinhart, bretthart and butterweich as intensifiers"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "deu:hart",
+   "deu:fest",
+   "deu:weich"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "deu:knusprig",
+   "deu:kross",
+   "deu:resch",
+   "deu:rösch",
+   "deu:knackig"
+  ],
+  "note": "dry crust against watery snap, with northern and southern doublets on the dry side"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "deu:knusprig",
+   "deu:kross",
+   "deu:knackig"
+  ],
+  "note": "apple and cucumber are knackig, crisps and crackling knusprig"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "deu:mürbe",
+   "deu:blättrig",
+   "deu:bröselig"
+  ],
+  "note": "short, leaved and crumbling are kept apart"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "deu:mürbe",
+   "deu:blättrig"
+  ],
+  "note": "Mürbeteig and Blätterteig are named from the two textures"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "deu:elastisch",
+   "deu:gummiartig"
+  ],
+  "note": "one neutral expert word, one complaint; no word that praises bounce"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "deu:gummiartig",
+   "deu:elastisch"
+  ],
+  "note": "overdone squid is the native exemplar; fish balls and rice cakes are recent and have no German word of their own"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "deu:zäh",
+   "deu:gummiartig"
+  ],
+  "note": "both negative; pleasant chew has no settled word"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "deu:zäh"
+  ],
+  "note": "toffee and liquorice are described as zäh or by the noun Kaubonbon"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "deu:klebrig",
+   "deu:pappig"
+  ],
+  "note": "sugar against damp starch"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "deu:klebrig",
+   "deu:pappig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "deu:dickflüssig",
+   "deu:sämig",
+   "deu:schlotzig",
+   "deu:breiig"
+  ],
+  "note": "dünnflüssig, zähflüssig and suppig also exist, not carded; as does wässrig; none is carded"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "deu:dickflüssig",
+   "deu:sämig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "deu:wabbelig",
+   "deu:glibberig"
+  ],
+  "note": "gallertartig is the written, neutral word"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "deu:wabbelig",
+   "deu:glibberig"
+  ],
+  "note": "jelly is popularly called Wackelpudding"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "deu:faserig",
+   "deu:holzig",
+   "deu:sehnig"
+  ],
+  "note": "vegetable fibre, lignified fibre, tendon (flachsig in Austria and Bavaria)"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "deu:faserig",
+   "deu:holzig"
+  ],
+  "note": "asparagus and kohlrabi are the native exemplars"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "deu:körnig",
+   "deu:sandig",
+   "deu:klumpig",
+   "deu:knirschen"
+  ],
+  "note": "graded by size, with a verb for real grit; grießig between körnig and sandig, not carded"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "deu:körnig",
+   "deu:sandig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "deu:mehlig",
+   "deu:pelzig"
+  ],
+  "note": "wanted in mashing potatoes, unwanted in apples; pelzig for woolly radish and peach"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "deu:mehlig",
+   "deu:festkochend"
+  ],
+  "note": "potatoes are sold by this axis: mehligkochend against festkochend"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "deu:luftig",
+   "deu:locker",
+   "deu:fluffig",
+   "deu:flaumig"
+  ],
+  "note": "crowded field: structure, air, imported fluffiness, and the Austrian word"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "deu:luftig",
+   "deu:locker",
+   "deu:fluffig",
+   "deu:flaumig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "deu:cremig",
+   "deu:samtig",
+   "deu:geschmeidig",
+   "deu:Schmelz"
+  ],
+  "note": "glatt only means free of lumps or visibly smooth"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "deu:cremig",
+   "deu:samtig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "deu:auf der Zunge zergehen",
+   "deu:Schmelz"
+  ],
+  "note": "zartschmelzend is a stock phrase of chocolate packaging"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "deu:auf der Zunge zergehen",
+   "deu:Schmelz"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "deu:auf der Zunge zergehen"
+  ],
+  "note": "melting and dissolving are not named apart; zergehen covers both"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "deu:auf der Zunge zergehen"
+  ],
+  "note": "candyfloss, meringue"
+ },
+ "ax41": {
+  "status": "unsure",
+  "words": [],
+  "note": "platzen, zerplatzen and mit flüssigem Kern occur, but no fixed expression was confirmed"
+ },
+ "ax41.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "as above; sausage skin that bursts is knackig"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "deu:Fäden ziehen"
+  ],
+  "note": "verb phrase; no adjective in the dictionaries"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "deu:Fäden ziehen"
+  ],
+  "note": "fondue, pizza, cheese spaetzle"
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "deu:pelzig"
+  ],
+  "note": "the furred film after tannin; fat film only by free description such as Fettfilm"
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "deu:pelzig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "deu:zitronig"
+  ],
+  "note": "only lemon has an everyday adjective; Zitrusnote in tasting notes"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Orangenduft, nach Orange, nach Mandarine"
+ },
+ "ax44.s1": {
+  "status": "word",
+  "words": [
+   "deu:zitronig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Limette"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Grapefruit, nach Bergamotte"
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Zitrusnote, zitrusartig: free formations of the trades"
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "deu:fruchtig"
+  ],
+  "note": "beerig occurs in wine notes without a dictionary entry"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Erdbeere, Himbeernote"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Brombeere, nach Cassis"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Stachelbeere, nach Holunder: stock comparisons for white wine"
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "deu:Muskatton"
+  ],
+  "note": "also Foxton or fuchsig for American grapes, not carded"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Marmelade, nach roter Grütze"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [
+   "deu:fruchtig"
+  ],
+  "note": "exotische Früchte is the tasting group"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Ananas, nach Maracuja, nach Litschi"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Kokos"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Banane, Bananenaroma: stock note of wheat beer"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Melone"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax47": {
+  "status": "word",
+  "words": [
+   "deu:fruchtig"
+  ],
+  "note": "Kernobst and Steinobst as tasting groups"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Pfirsich, nach Aprikose, nach Kirsche"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Apfel, nach Birne; mostig in the Austrian bread vocabulary for fermenting apple must"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Kompott, nach Pflaumenmus"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "Trockenfrüchte, Dörrobst as tasting groups"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Rosinen, nach Dörrpflaume"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Datteln; jujube is unknown"
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression for salted or sour dried fruit"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Früchtebrot, nach Rumtopf"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "deu:blumig",
+   "deu:Duft"
+  ],
+  "note": "blumig is also the perfumers' family name"
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Jasminduft, Lindenduft, nach Akazienblüten"
+ },
+ "ax49.s1": {
+  "status": "word",
+  "words": [
+   "deu:Rosenduft"
+  ],
+  "note": "dictionary headword"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Veilchenduft and Fliederduft are listed by DWDS without a definition, Lavendelduft is formed freely"
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Honig, nach Lindenblüten"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Holunderblüten, nach Geranien; Geranienton is a wine fault"
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "deu:seifig"
+  ],
+  "note": "soap only; otherwise nach Parfüm, parfümiert as a complaint"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "deu:grasig",
+   "deu:krautig"
+  ],
+  "note": "grasig fresh, krautig coarse and leafy"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "deu:grasig"
+  ],
+  "note": "heuig is rare; Heuduft is a free compound"
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "deu:krautig"
+  ],
+  "note": "also nach Tomatenblatt, nach grünem Tee"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "deu:grasig",
+   "deu:krautig"
+  ],
+  "note": "unripe fruit is grün or unreif; nach grüner Paprika is the stock comparison"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by plant name only"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "deu:krautig",
+   "deu:minzig",
+   "deu:Würze"
+  ],
+  "note": "no everyday adjective for fine herbs; kräuterig occurs but is in neither dictionary"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Thymian, nach Rosmarin, nach Kräutern"
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "deu:minzig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax51.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; lemongrass alone is familiar, as Zitronengras"
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Kamille, nach Eukalyptus; medizinisch in whisky talk was not confirmed as settled"
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only, such as Kräuterlikör"
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "deu:krautig",
+   "deu:Knoblauchgeruch"
+  ],
+  "note": "otherwise nach Gemüse, Gemüseton in beer and wine"
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "deu:Knoblauchgeruch"
+  ],
+  "note": "garlic is a Duden headword, onion only a free compound; Knoblauchfahne names the breath"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Kohlgeruch, nach Kohl"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Kartoffeln, nach Sellerie"
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "deu:krautig"
+  ],
+  "note": "green pepper in unripe red wine; otherwise nach grüner Paprika"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Spinat, nach Sellerie"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Spargel, nach Artischocke"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "deu:erdig",
+   "deu:muffig",
+   "deu:modrig",
+   "deu:Muff",
+   "deu:Mief",
+   "deu:dumpf",
+   "deu:pilzig"
+  ],
+  "note": "one of the richest areas, all on the damp and stale side"
+ },
+ "ax53.s0": {
+  "status": "word",
+  "words": [
+   "deu:pilzig"
+  ],
+  "note": "everyday speech prefers nach Pilzen"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "deu:erdig",
+   "deu:Petrichor",
+   "deu:modrig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "deu:erdig"
+  ],
+  "note": "beetroot is the usual example"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "deu:muffig",
+   "deu:Muff",
+   "deu:Mief",
+   "deu:müffeln",
+   "deu:modrig",
+   "deu:dumpf",
+   "deu:Korkton"
+  ],
+  "note": "graded from unaired to rotting; stockig and kellerig also in Duden"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Keller, nach Kompost"
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "deu:holzig#2",
+   "deu:harzig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "deu:harzig"
+  ],
+  "note": "also the headword Tannenduft"
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "deu:holzig#2"
+  ],
+  "note": "single woods by name: Eiche, Zeder; Holzton in wine"
+ },
+ "ax54.s2": {
+  "status": "word",
+  "words": [
+   "deu:holzig#2"
+  ],
+  "note": "one of the perfume families"
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "deu:animalisch"
+  ],
+  "note": "leather is ledrig or nach Leder in wine notes, not in the dictionaries as a smell"
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Wald, Waldduft"
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "deu:vanillig",
+   "deu:würzig",
+   "deu:Würze"
+  ],
+  "note": "würzig (part A) covers both spice families"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Zimt, Zimtduft, nach Nelke"
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Anis, nach Kümmel; no adjective in use although caraway is a national spice"
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "deu:vanillig"
+  ],
+  "note": "trade lists have it, dictionaries mostly not"
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Lebkuchen, nach Glühwein: strong Christmas associations, but free phrases"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "deu:würzig",
+   "deu:Würze",
+   "deu:pfeffrig",
+   "deu:stechend"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Paprika, nach Chili"
+ },
+ "ax56.s1": {
+  "status": "word",
+  "words": [
+   "deu:pfeffrig"
+  ],
+  "note": "dictionary word for taste and smell"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Ingwer, nach Senf"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Curry, nach Kreuzkümmel"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "deu:stechend",
+   "deu:beißend"
+  ],
+  "note": "a jab against a lasting burn"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "deu:nussig"
+  ],
+  "note": "one word for all nuts"
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [
+   "deu:nussig"
+  ],
+  "note": "single nuts by name: nach Haselnuss, nach Mandel, nach Marzipan"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Erdnuss"
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "deu:fruchtig"
+  ],
+  "note": "olive oil only; other seeds by name"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "deu:ranzig"
+  ],
+  "note": "stale nuts"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "deu:Röstaroma",
+   "deu:malzig"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [
+   "deu:Röstaroma",
+   "deu:malzig"
+  ],
+  "note": "Brotduft, nach frischem Brot: constant in daily life, yet no adjective in use"
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "deu:malzig"
+  ],
+  "note": "rice and popcorn by name"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "deu:Kaffeeduft",
+   "deu:schokoladig"
+  ],
+  "note": "noun for coffee, adjective for chocolate"
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "deu:Röstaroma"
+  ],
+  "note": "stale frying fat only as nach Frittenfett, nach Pommesbude"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Plätzchenduft, nach Keksen, nach Kuchen"
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [
+   "deu:malzig"
+  ],
+  "note": "karamellig is widely written but in neither dictionary; treated as the free -ig pattern"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "karamellig, Karamellnote, nach gebranntem Zucker"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Melasse, nach Rübensirup"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "honigartig, Honignote, nach Honig; honigsüß names the taste"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Bonbon, Eisbonbon as a beer note"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by food name only; gebrannte Mandeln is the fairground smell"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "deu:buttrig",
+   "deu:sahnig"
+  ],
+  "note": "milchig mainly names a colour"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "deu:buttrig",
+   "deu:sahnig"
+  ],
+  "note": "milk itself by nach Milch; milchig-rahmig is a heading in the Austrian cheese vocabulary"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "deu:streng",
+   "deu:böckeln",
+   "deu:animalisch"
+  ],
+  "note": "käsig is in the dictionaries for texture and pallor, not for a smell"
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Joghurt, nach Buttermilch; Milchsäureton in wine"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Soja, nach Hafer"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "deu:Bukett",
+   "deu:Blume",
+   "deu:Böckser",
+   "deu:hefig",
+   "deu:faulig"
+  ],
+  "note": "dense in wine and beer, thin elsewhere"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "deu:Blume",
+   "deu:Bukett"
+  ],
+  "note": "weinig is in the dictionaries but rare"
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; East Asian grain spirits are outside the tradition"
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "deu:Fahne"
+  ],
+  "note": "the breath of a drinker; spirits themselves by nach Schnaps, nach Rum"
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "deu:hefig",
+   "deu:hopfig",
+   "deu:malzig"
+  ],
+  "note": "the native heartland: beer and yeast dough"
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "deu:stechend"
+  ],
+  "note": "vinegar fumes; otherwise nach Essig, and Essigstich for wine"
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression beyond nach Sojasoße; recent import"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Tee, nach Schwarztee"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "deu:Böckser",
+   "deu:schweflig",
+   "deu:Lichtgeschmack",
+   "deu:mäuseln"
+  ],
+  "note": "named fault by fault"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "deu:faulig",
+   "deu:modrig",
+   "deu:Gestank"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "deu:streng",
+   "deu:wildeln",
+   "deu:Hautgout",
+   "deu:Bratenduft",
+   "deu:animalisch"
+  ],
+  "note": "own words for game and goat; appetising side only through Bratenduft"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "deu:wildeln",
+   "deu:Hautgout",
+   "deu:streng"
+  ],
+  "note": "sheep and game; beef and pork by name"
+ },
+ "ax62.s1": {
+  "status": "none",
+  "words": [],
+  "note": "egg and poultry odour has no settled word; nach Ei, nach faulen Eiern"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Blut, nach Leber"
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "deu:Bratenduft"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "deu:Stallgeruch",
+   "deu:animalisch",
+   "deu:böckeln",
+   "deu:mäuseln"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "deu:Käsefüße",
+   "deu:Fahne",
+   "deu:müffeln"
+  ],
+  "note": "also the headwords Schweißgeruch, Körpergeruch, Mundgeruch"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "deu:rauchig",
+   "deu:brenzlig",
+   "deu:angebrannt",
+   "deu:torfig",
+   "deu:beißend"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "deu:brenzlig",
+   "deu:angebrannt",
+   "deu:beißend"
+  ],
+  "note": "brenzlig ageing towards its figurative sense"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "deu:rauchig",
+   "deu:torfig"
+  ],
+  "note": "geräuchert names the process"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Tabak, nach kaltem Rauch"
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "deu:schweflig"
+  ],
+  "note": "struck match; incense by nach Weihrauch"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "deu:brenzlig"
+  ],
+  "note": "scorched cable or cloth; otherwise nach verbranntem Gummi"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "deu:fischig",
+   "deu:mineralisch",
+   "deu:Petrolton",
+   "deu:fischeln"
+  ],
+  "note": "same words as the parent axis"
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Meer, nach Algen; jodig occurs in whisky and oyster talk without a dictionary entry"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "deu:fischig",
+   "deu:fischeln",
+   "deu:tranig"
+  ],
+  "note": "southern verb, general adjective, and old fish fat"
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "nach Austern, nach Krabben"
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "deu:mineralisch",
+   "deu:schweflig"
+  ],
+  "note": "Feuerstein is the stock comparison for flint"
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "deu:Petrolton",
+   "deu:seifig"
+  ],
+  "note": "petrol and solvents otherwise by Benzingeruch, nach Lösungsmittel"
+ },
+ "ax72": {
+  "status": "word",
+  "words": [
+   "deu:knackig"
+  ],
+  "note": "only partly: knackig adds the snap; clean bite without a snap has no word"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "deu:zart",
+   "deu:zäh",
+   "deu:mürbe",
+   "deu:sehnig",
+   "deu:bissfest",
+   "deu:al dente",
+   "deu:rosa",
+   "deu:wachsweich",
+   "deu:verkocht"
+  ],
+  "note": "doneness is named food by food: meat, pasta, egg"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "deu:kompakt",
+   "deu:fest",
+   "deu:locker",
+   "deu:bröselig",
+   "deu:klitschig",
+   "deu:speckig",
+   "deu:teigig"
+  ],
+  "note": "underbaked density has several regional words, see proposal"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "deu:saftig"
+  ],
+  "note": "saftig covers moist cake; feucht only states the fact"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "deu:labberig",
+   "deu:letschert",
+   "deu:pappig",
+   "deu:durchgeweicht",
+   "deu:gatschig",
+   "deu:altbacken"
+  ],
+  "note": "well named; letschert is the exact counterpart of resch"
+ },
+ "ax77": {
+  "status": "source_only",
+  "words": [],
+  "note": "only through fibre: faserig, holzig, Fäden zwischen den Zähnen; no word for residue as such"
+ },
+ "ax78": {
+  "status": "unsure",
+  "words": [],
+  "note": "im Hals stecken bleiben and rutscht gut are free phrases; none confirmed as settled for food texture"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "deu:außen knusprig, innen saftig"
+  ],
+  "note": "recipe formula with a variable second half"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "deu:knirschen",
+   "deu:knackig"
+  ],
+  "note": "the verbs knacken and knuspern also exist; verbs carry the sound, adjectives the texture"
+ }
+}

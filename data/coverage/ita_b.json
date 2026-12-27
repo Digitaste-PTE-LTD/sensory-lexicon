@@ -1,0 +1,1368 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "ita:grasso",
+   "ita:untuoso",
+   "ita:unto",
+   "ita:burroso"
+  ],
+  "note": "grasso is the plain word for fatty; unto is grease on the surface, untuoso the texture"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [
+   "ita:burroso"
+  ],
+  "note": "sapore or odore di burro, di strutto, di lardo; burroso also means soft as butter; oleoso describes liquids"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "ita:rancido"
+  ],
+  "note": "oxidised fat only; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "ita:cremoso",
+   "ita:mantecato",
+   "ita:burroso"
+  ],
+  "note": "mantecato names creaminess made by hand with starch and fat"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "ita:untuoso",
+   "ita:unto"
+  ],
+  "note": "untuoso can praise, unto rarely does"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "ita:allappare",
+   "ita:legare i denti",
+   "ita:astringente",
+   "ita:tannico"
+  ],
+  "note": "a dedicated everyday verb, allappare; astringente is technical"
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "ita:tannico",
+   "ita:allappare"
+  ],
+  "note": "tannin has its adjective; other sources by name, with the unripe persimmon as the stock example"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "ita:tannico",
+   "ita:astringente",
+   "ita:vellutato"
+  ],
+  "note": "graded in wine teaching from soft to astringent; ruvido also exists for rough wine"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "ita:asciutto",
+   "ita:stopposo",
+   "ita:raffermo"
+  ],
+  "note": "secco is the general opposite of wet and also a wine sweetness term; asciutto is used for food lacking moisture"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "ita:asciutto",
+   "ita:farinoso"
+  ],
+  "note": "no separate word for the drying effect of powder"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "ita:succoso"
+  ],
+  "note": "sugoso is a near synonym that also means well sauced"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "ita:succoso",
+   "ita:carnoso"
+  ],
+  "note": "succoso for fruit and meat alike"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "ita:viscido"
+  ],
+  "note": "only as a dislike; no favourable word for mucilage"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "ita:viscido"
+  ],
+  "note": "mucillaginoso is a scientific word, sometimes used of okra"
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "ita:ceroso"
+  ],
+  "note": "used of chocolate, cheese and apple skin"
+ },
+ "ax24.s0": {
+  "status": "word",
+  "words": [
+   "ita:ceroso"
+  ],
+  "note": "same word"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "ita:gessoso"
+  ],
+  "note": "mostly in cheese tasting"
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "ita:gessoso"
+  ],
+  "note": "same word; for undissolved powder people say farinoso or che si sente la polvere"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "ita:duro",
+   "ita:sodo",
+   "ita:morbido",
+   "ita:molle",
+   "ita:tenero"
+  ],
+  "note": "soft side much finer than hard side: morbido, soffice, tenero, molle and moscio all differ"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "ita:duro",
+   "ita:sodo",
+   "ita:morbido",
+   "ita:molle"
+  ],
+  "note": "sodo is firm with approval"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "ita:croccante",
+   "ita:scrocchiarella"
+  ],
+  "note": "one word for crisp and crunchy; scrocchiarella only for thin pizza"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "ita:croccante"
+  ],
+  "note": "same word for crisps, crust and raw vegetables"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "ita:friabile",
+   "ita:frollo",
+   "ita:sfogliato"
+  ],
+  "note": "crumbs, shortness and leaves kept apart"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "ita:sfogliato",
+   "ita:frollo",
+   "ita:friabile"
+  ],
+  "note": "pasta sfoglia and pasta frolla are also the names of the two doughs"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "ita:elastico",
+   "ita:gommoso"
+  ],
+  "note": "elastico neutral, gommoso a fault; no praise word for bounce"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "ita:gommoso",
+   "ita:elastico"
+  ],
+  "note": "foods prized for bounce are few in the tradition; octopus and mozzarella are the nearest"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "ita:coriaceo",
+   "ita:tiglioso",
+   "ita:gommoso"
+  ],
+  "note": "only negative words; no neutral or favourable word for a long chew"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "ita:coriaceo",
+   "ita:gommoso"
+  ],
+  "note": "as above"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "ita:appiccicoso",
+   "ita:colloso",
+   "ita:pastoso"
+  ],
+  "note": "vischioso also exists"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "ita:appiccicoso",
+   "ita:colloso"
+  ],
+  "note": "colloso for overcooked starch"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "ita:denso",
+   "ita:viscoso",
+   "ita:brodoso",
+   "ita:acquoso",
+   "ita:all'onda"
+  ],
+  "note": "all'onda fixes one exact consistency of risotto"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "ita:denso",
+   "ita:viscoso",
+   "ita:acquoso"
+  ],
+  "note": "sciropposo exists too, and carries sweetness"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "ita:gelatinoso"
+  ],
+  "note": "divides opinion rather than names a favourite texture"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "ita:gelatinoso"
+  ],
+  "note": "budino and panna cotta are said to be tremolante"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "ita:fibroso",
+   "ita:tiglioso",
+   "ita:stopposo",
+   "ita:legnoso"
+  ],
+  "note": "graded by toughness and dryness; filamentoso and filaccioso are further synonyms"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "ita:fibroso",
+   "ita:tiglioso",
+   "ita:legnoso"
+  ],
+  "note": "same words for meat and vegetables"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "ita:granuloso",
+   "ita:sabbioso",
+   "ita:grumoso"
+  ],
+  "note": "grain is a virtue in grana cheese, a fault elsewhere"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "ita:granuloso",
+   "ita:sabbioso"
+  ],
+  "note": "same words"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "ita:farinoso"
+  ],
+  "note": "praise for gnocchi potatoes, complaint for apples"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "ita:farinoso"
+  ],
+  "note": "same word"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "ita:arioso",
+   "ita:soffice",
+   "ita:alveolato",
+   "ita:spumoso"
+  ],
+  "note": "baking and pizza talk has made this area richer in recent years"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "ita:soffice",
+   "ita:spumoso",
+   "ita:arioso"
+  ],
+  "note": "soffice for cakes, spumoso for beaten mixtures"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "ita:liscio",
+   "ita:vellutato",
+   "ita:cremoso"
+  ],
+  "note": "liscio only denies roughness; setoso exists but is mostly said of cloth and tannin"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "ita:vellutato",
+   "ita:liscio"
+  ],
+  "note": "vellutata is also the name of the soup"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "ita:scioglievole",
+   "ita:sciogliersi in bocca",
+   "ita:fondente"
+  ],
+  "note": "scioglievole spread through chocolate advertising in the late 1990s"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "ita:sciogliersi in bocca",
+   "ita:scioglievole"
+  ],
+  "note": "same words"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "ita:solubile"
+  ],
+  "note": "cheese tasters' term only; in everyday speech dissolving and melting are both sciogliersi"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "ita:solubile"
+  ],
+  "note": "professional only"
+ },
+ "ax41": {
+  "status": "none",
+  "words": [],
+  "note": "free phrases such as scoppia in bocca; no settled word. dal cuore morbido or fondente describes the filling, not the burst"
+ },
+ "ax41.s0": {
+  "status": "none",
+  "words": [],
+  "note": "as above"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "ita:filante"
+  ],
+  "note": "always favourable for food, yet the name of a disease in wine"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "ita:filante"
+  ],
+  "note": "pasta filata cheeses take their name from the same verb"
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "ita:impastare la bocca",
+   "ita:untuoso"
+  ],
+  "note": "verb phrase for unpleasant coating; aftertaste words belong to part A"
+ },
+ "ax43.s0": {
+  "status": "word",
+  "words": [
+   "ita:impastare la bocca",
+   "ita:allappare"
+  ],
+  "note": "starch and sugar against tannin"
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "ita:agrumato"
+  ],
+  "note": "recent but common; not in every dictionary"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo or sentore di arancia, di mandarino; aranciato is a colour"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di limone, profumo di scorza di limone; no adjective in use"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di lime"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di pompelmo, di bergamotto, di chinotto"
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [
+   "ita:agrumato"
+  ],
+  "note": "products by name"
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [
+   "ita:fruttato"
+  ],
+  "note": "frutti rossi and frutti di bosco are tasting groups; no berry adjective"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di fragola, di lampone, di ribes"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di mora, di mirtillo, di cassis"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [
+   "ita:sottobosco"
+  ],
+  "note": "by fruit name; sottobosco can loosely mean wild berries"
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "ita:foxy",
+   "ita:aromatico"
+  ],
+  "note": "aromatico is reserved in wine for Muscat-type grapes; uva fragola for foxy ones. moscato itself comes from musk"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di confettura, di frutta cotta"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [
+   "ita:fruttato"
+  ],
+  "note": "frutta esotica or frutta tropicale is the tasting group"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di ananas, di mango, di frutto della passione"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di cocco"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di banana, in young and novello wines"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di melone, di anguria"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [
+   "ita:fruttato"
+  ],
+  "note": "frutta a polpa bianca, a polpa gialla are tasting groups"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di pesca, di albicocca, di marasca"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di mela, di mela cotogna, di pera"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di confettura, di ciliegie sotto spirito"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "frutta secca means nuts first; dried fruit is frutta disidratata or named singly"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di uva passa, di prugna secca, di fico secco; passito names the wine, not a smell"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di dattero; giuggiole are known but local"
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression for salted or sour dried fruit"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di frutta candita, di panettone, di surmaturazione"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "ita:floreale",
+   "ita:fragranza",
+   "ita:inebriante"
+  ],
+  "note": "floreale is the tasting term"
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [
+   "ita:inebriante"
+  ],
+  "note": "profumo di gelsomino, di zagara; fiori bianchi is the tasting group. zagara is the flower itself, a southern word from Arabic"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di rosa; rosato is a colour and a wine, and only acqua rosata keeps the scent"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di viola, di lavanda, di glicine, di iris"
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di ginestra, di tiglio, di mimosa; mielato is a taste word"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di geranio, di sambuco, di garofano"
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [
+   "ita:muschiato"
+  ],
+  "note": "profumo di bucato, di sapone, di cipria, all fixed collocations"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "ita:erbaceo"
+  ],
+  "note": "vegetale is the wider technical family"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "ita:erbaceo"
+  ],
+  "note": "also odore di erba tagliata, di fieno; fienoso is not a smell word"
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "ita:erbaceo"
+  ],
+  "note": "foglia di pomodoro and foglia di fico are stock comparisons for oil"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "ita:erbaceo",
+   "ita:fruttato"
+  ],
+  "note": "fruttato verde for unripe olives; peperone verde for wine; acerbo belongs to part A"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by plant name: bosso, foglia di olivo"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "ita:balsamico",
+   "ita:aromatico"
+  ],
+  "note": "erbe aromatiche is the kitchen group; gli odori is its household name"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [
+   "ita:aromatico"
+  ],
+  "note": "profumo di basilico, di rosmarino, di timo; macchia mediterranea as a group scent in wine writing"
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [
+   "ita:balsamico"
+  ],
+  "note": "sa di menta; mentolato, in part A, means containing menthol"
+ },
+ "ax51.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; citronella is the one familiar plant"
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "ita:balsamico"
+  ],
+  "note": "eucalyptus, camphor and herb drops; also odore di farmacia"
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name: pesto, amaro, genepì"
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [
+   "ita:agliaceo",
+   "ita:erbaceo"
+  ],
+  "note": "odore di plus the vegetable"
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "ita:agliaceo"
+  ],
+  "note": "learned word; everyday sa d'aglio, di cipolla"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "puzza di cavolo is a fixed everyday comparison"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di patata, di carota"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di peperone, di pomodoro"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di sedano, di cicoria"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di carciofo, di asparago, di cappero; carciofo is the key note for oil"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "ita:muffa",
+   "ita:chiuso",
+   "ita:sottobosco",
+   "ita:petricore",
+   "ita:tanfo"
+  ],
+  "note": "damp and stale much better named than earth itself"
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [
+   "ita:sottobosco"
+  ],
+  "note": "odore di funghi; tartufato means with truffle added, fungino is biological"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "ita:sottobosco",
+   "ita:petricore"
+  ],
+  "note": "terra bagnata is the everyday phrase; terroso is seldom a smell word"
+ },
+ "ax53.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di terra, for beetroot"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "ita:muffa",
+   "ita:chiuso",
+   "ita:tanfo",
+   "ita:sapere di tappo",
+   "ita:stantio"
+  ],
+  "note": "graded from stuffy to mouldy; cork taint only as a verb phrase"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di cantina, di grotta, di concime"
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "ita:legnoso#2",
+   "ita:resinoso",
+   "ita:balsamico"
+  ],
+  "note": "legnoso leans to criticism; there is no settled praise word for wood, and boisé is borrowed at times"
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "ita:resinoso",
+   "ita:balsamico"
+  ],
+  "note": "resinoso keeps to the tree"
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "ita:legnoso#2"
+  ],
+  "note": "single woods by name: rovere, castagno, cedro"
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [
+   "ita:legnoso#2"
+  ],
+  "note": "note legnose in perfumery"
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [
+   "ita:animale"
+  ],
+  "note": "cuoio as a noun is the usual wine descriptor; carta and cartone by name"
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [
+   "ita:sottobosco"
+  ],
+  "note": "profumo di bosco, odore di segatura"
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "ita:speziato",
+   "ita:vanigliato"
+  ],
+  "note": "speziato never means hot"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [
+   "ita:speziato"
+  ],
+  "note": "sentore di cannella, di chiodi di garofano, di noce moscata"
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sa di anice, di liquirizia, di finocchietto; anisato is in use but not in the dictionary consulted"
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "ita:vanigliato"
+  ],
+  "note": "dictionary word"
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [
+   "ita:speziato"
+  ],
+  "note": "by name: panforte, pan di zenzero, vin brulé"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "ita:pungente",
+   "ita:speziato"
+  ],
+  "note": "hotness is part A"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di peperoncino, di paprica"
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [
+   "ita:speziato"
+  ],
+  "note": "note di pepe nero; pepato is a taste word"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di zenzero, di senape"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di cumino, di curry"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "ita:pungente"
+  ],
+  "note": "vinegar and ammonia; ammoniacale is also used of overripe cheese"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "ita:tostato",
+   "ita:fruttato"
+  ],
+  "note": "frutta secca is the tasting group"
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di mandorla, di nocciola; nocciolato means made with hazelnuts, ammandorlato a slightly bitter finish"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di arachide"
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "ita:fruttato"
+  ],
+  "note": "olive oil only; other seeds by name"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "ita:tostato",
+   "ita:rancido"
+  ],
+  "note": "toasted against stale"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "ita:tostato",
+   "ita:fragrante"
+  ],
+  "note": "tostato is a family of its own in coffee, wine and cheese tasting"
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "ita:crosta di pane",
+   "ita:fragrante",
+   "ita:tostato"
+  ],
+  "note": "crosta di pane is the fixed term for yeast in sparkling wine"
+ },
+ "ax58.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di orzo, di cereali, di malto"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "ita:empireumatico",
+   "ita:tostato"
+  ],
+  "note": "otherwise sentore di caffè, di cacao"
+ },
+ "ax58.s3": {
+  "status": "source_only",
+  "words": [
+   "ita:crosticina",
+   "ita:bruciaticcio"
+  ],
+  "note": "profumo di fritto, di arrosto, di patate al forno; crosticina names the crust itself; bad frying smell is puzza di fritto, a fixed collocation with no word of its own"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di pasticceria, di biscotti, di torta"
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "no adjective for caramel-like smells"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di caramello, di zucchero bruciato; caramellato describes the cooking"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di melassa, di zucchero di canna"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "sentore di miele; mielato is recorded as a taste and as a manner"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di zucchero filato, di caramella inglese"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by food name"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "chemical names only"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "ita:lattico"
+  ],
+  "note": "the first family in cheese tasting"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "ita:lattico"
+  ],
+  "note": "fresh and cooked lactic kept apart; burro fuso for the second"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "ita:caprino",
+   "ita:erborinato"
+  ],
+  "note": "crosta di formaggio as a descriptor for Grana; formaggioso is not a dictionary word"
+ },
+ "ax60.s2": {
+  "status": "word",
+  "words": [
+   "ita:lattico"
+  ],
+  "note": "yoghurt and whey"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name: panna, crema, gelato alla crema"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di soia, di mandorla"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "ita:bouquet",
+   "ita:vinoso",
+   "ita:ridotto",
+   "ita:ossidato",
+   "ita:riscaldo"
+  ],
+  "note": "dense for wine and olive oil, thin for everything else"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "ita:vinoso",
+   "ita:etereo",
+   "ita:bouquet",
+   "ita:ossidato",
+   "ita:avvinato"
+  ],
+  "note": "young and old wine have separate words"
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; grain and rice spirits of East Asia are outside the tradition"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [
+   "ita:etereo"
+  ],
+  "note": "odore di alcol, di grappa, di rum"
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "ita:crosta di pane"
+  ],
+  "note": "otherwise sa di lievito, odore di birra"
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "ita:avvinato",
+   "ita:pungente"
+  ],
+  "note": "olive oil term; otherwise odore di aceto, di salamoia"
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression beyond odore di salsa di soia; recent import"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di tè, di camomilla"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "ita:ridotto",
+   "ita:etereo",
+   "ita:marcio"
+  ],
+  "note": "uova marce for sulphide, smalto for esters"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "ita:marcio",
+   "ita:fetore",
+   "ita:riscaldo",
+   "ita:morchia"
+  ],
+  "note": "separate words for olives fermented in heaps and for oil left on its lees"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "ita:selvatico",
+   "ita:animale",
+   "ita:freschino",
+   "ita:lezzo"
+  ],
+  "note": "cooked meat only through its source, raw and wild by dedicated words"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "ita:selvatico"
+  ],
+  "note": "game; lamb by sa di pecora, sa di montone"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "ita:freschino",
+   "ita:lezzo"
+  ],
+  "note": "egg residue on dishes; freschino northern, lezzo Tuscan, no standard word"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di sangue, di fegato, di brodo di carne"
+ },
+ "ax62.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di arrosto, di ragù, di brace; everyday and warm but always by source"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "ita:animale",
+   "ita:caprino",
+   "ita:muschiato",
+   "ita:selvatico"
+  ],
+  "note": "odore di stalla and pipì di gatto are stock wine and cheese notes"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "ita:afrore"
+  ],
+  "note": "literary; everyday puzza di sudore, di piedi"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "ita:affumicato",
+   "ita:bruciato",
+   "ita:bruciaticcio",
+   "ita:attaccaticcio",
+   "ita:strinato",
+   "ita:empireumatico",
+   "ita:goudron"
+  ],
+  "note": "finely divided: chosen smoke, burnt, slightly burnt, stuck to the pan, singed"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "ita:bruciato",
+   "ita:bruciaticcio",
+   "ita:attaccaticcio",
+   "ita:empireumatico",
+   "ita:goudron"
+  ],
+  "note": "odore di fumo, di legna, di cenere for the fire itself"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "ita:affumicato"
+  ],
+  "note": "torbato for peated whisky also exists"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di tabacco, di sigaro, puzza di fumo"
+ },
+ "ax63.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odore di incenso, di cera, di candela spenta, di polvere da sparo"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "ita:strinato"
+  ],
+  "note": "singed hair, feathers and cloth; gomma bruciata by name"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "ita:minerale",
+   "ita:freschino",
+   "ita:salmastro"
+  ],
+  "note": "salmastro, carded in part A, is brackish taste and salty air; no settled word for the open sea"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "ita:salmastro"
+  ],
+  "note": "part A card, for lagoon and salty air; otherwise odore di mare, di salsedine, di alghe; iodato is a chemical word in the dictionary, though wine writers use it"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "ita:freschino",
+   "ita:lezzo"
+  ],
+  "note": "regional and only as residue; elsewhere puzza di pesce"
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "profumo di mare, di crostacei, di ostrica"
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "ita:minerale"
+  ],
+  "note": "pietra focaia and grafite as stock comparisons"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [
+   "ita:minerale"
+  ],
+  "note": "sentore di idrocarburi, di cherosene; odore di benzina, di vernice"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "no word for a clean, brisk bite; croccante and fresco come nearest"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "ita:al dente",
+   "ita:al chiodo",
+   "ita:scotto",
+   "ita:tenero",
+   "ita:frollo",
+   "ita:al sangue",
+   "ita:bazzotto",
+   "ita:sfatto"
+  ],
+  "note": "doneness of pasta, meat and eggs each has its own fixed words"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "ita:compatto",
+   "ita:sgranato",
+   "ita:mappazzone",
+   "ita:grumoso"
+  ],
+  "note": "sgranato is right for couscous and wrong for risotto"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "ita:umido",
+   "ita:asciutto"
+  ],
+  "note": "umido for cakes, succoso for meat"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "ita:moscio",
+   "ita:raffermo"
+  ],
+  "note": "colloquial; dry biscuits, crisps, salad. raffermo is hardening, not softening"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "ita:stopposo"
+  ],
+  "note": "negative only; no word that praises leaving no residue"
+ },
+ "ax78": {
+  "status": "none",
+  "words": [],
+  "note": "free phrases only, such as non va giù or va giù bene"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "ita:croccante fuori e morbido dentro",
+   "ita:crosticina"
+  ],
+  "note": "phrase and noun, no compound adjective"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "ita:scrocchiare",
+   "ita:sgranocchiare",
+   "ita:scrocchiarella"
+  ],
+  "note": "separate verbs for the food that cracks and the person who munches"
+ }
+}

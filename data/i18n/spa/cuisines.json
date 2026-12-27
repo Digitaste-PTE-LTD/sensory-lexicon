@@ -1,0 +1,74 @@
+{
+"cui:spa:andaluza": {
+"group": "Cocinas regionales de España",
+"region": "Sur de España",
+"desc": "El calor dio origen a toda una familia de sopas frías: el gazpacho de tomate y el salmorejo, más espeso, animados con aceite de oliva, vinagre y ajo. La costa tiene fama por su pescado frito, de capa fina y seca. De la tierra del jerez salen el fino y la manzanilla, con su punto salino, para beber con jamón y almendras. El aceite de oliva está en la base de todo, y se aprecia que amargue y pique un poco."
+},
+"cui:spa:canaria": {
+"group": "Cocinas regionales de España",
+"region": "Islas Canarias (España)",
+"desc": "La mesa gira en torno a los mojos: el rojo, con pimienta picante y comino, que arde, y el verde, con cilantro, que refresca. Las papas pequeñas se cuecen con piel en agua muy salada hasta que se arrugan, y luego se mojan en la salsa. El gofio, harina de cereal tostado, se mezcla con caldo, leche o miel. El conjunto recuerda a Portugal y al Caribe."
+},
+"cui:spa:caribena": {
+"group": "Cocinas del Caribe",
+"region": "Cuba, República Dominicana y Puerto Rico",
+"desc": "En contra de lo que muchos esperan, no es una cocina picante. El sabor viene del sofrito, con ajo, cebolla, pimiento dulce y hierbas hechos a fuego lento, y de los adobos de naranja agria. El plátano verde se fríe crujiente y hace de pan; el maduro es una guarnición dulce, así que lo salado y lo dulce comparten plato. Al cerdo asado se le exige que el cuero truene. El ron se valora por sus años, y la cerveza, por su capa de escarcha."
+},
+"cui:spa:castellana": {
+"group": "Cocinas regionales de España",
+"region": "Meseta central de España",
+"desc": "Los inviernos son duros y la cocina es de horno de leña y de puchero. El cochinillo y el cordero lechal se asan con poco más que sal y agua, hasta que la piel cruje y la carne queda tierna. El cocido se sirve por vuelcos: la sopa, los garbanzos y las carnes. El queso se clasifica por su curación, y el manchego, de leche de oveja, gana fuerza con ella. La sopa de ajo tiene que llegar hirviendo a la mesa."
+},
+"cui:spa:chilena": {
+"group": "Cocinas de América del Sur",
+"region": "Chile",
+"desc": "Una costa larguísima da erizos, locos y almejas, que a menudo se comen crudos con limón. Tierra adentro, el choclo fresco se muele para platos dulces y salados a la vez. El pebre, de tomate, cebolla, cilantro y ají, es ácido y pica apenas; del sur llega el merkén, el ají ahumado de los mapuches. Los postres se apoyan en el manjar y empalagan con facilidad."
+},
+"cui:spa:colombiana": {
+"group": "Cocinas de América del Sur",
+"region": "Colombia",
+"desc": "Es suave en general, y el ají se pone en la mesa para quien lo quiera. En las tierras altas se comen sopas espesas y bandejas enormes de fríjoles con arroz; en la costa, el arroz y el pescado se hacen con leche de coco. La base es el hogao, tomate y cebolla larga sofritos a fuego lento. Hay fruta por todas partes, incluido el mango verde con sal y limón. El café es suave y dulce, y los fríjoles y el arroz de anoche se calientan para el desayuno."
+},
+"cui:spa:gallega": {
+"group": "Cocinas regionales de España",
+"region": "Noroeste de España",
+"desc": "El marisco y el pescado del Atlántico apenas se aderezan: se cuecen en agua con sal y se comen por su sabor a mar. El pulpo se cuece hasta que queda tierno y se termina con sal gorda, aceite de oliva y pimentón, dulce o picante. En el interior está el caldo de grelos, patata y cerdo salado, con el amargor de la hoja. De los pimientos de Padrón se dice que unos pican y otros no.",
+"motto": "Pimientos de Padrón: unos pican y otros no"
+},
+"cui:spa:mexicana": {
+"group": "Cocinas de México",
+"region": "Todo México; Oaxaca y Yucatán tienen su propia ficha",
+"desc": "El maíz, el frijol y el chile sostienen todas las comidas. Hay muchas maneras de picar: verde y aguda la del chile fresco, afrutada y ahumada la del seco. La salsa se añade en la mesa, así que lo primero que se pregunta es si pica. El limón y la sal se ponen al final. Hasta los dulces son a la vez dulces, ácidos y picosos.",
+"motto": "Chiquito pero picoso"
+},
+"cui:spa:oaxaquena": {
+"group": "Cocinas de México",
+"region": "Oaxaca, sur de México",
+"desc": "Es famosa por sus moles, siete según la tradición. El mole negro parte de chiles secos tostados casi hasta quemarse y les suma chocolate, especias y nueces, de modo que lo dulce, lo amargo, lo ahumado y lo picante quedan en capas. El chocolate se hace con agua y se bate hasta levantar mucha espuma. El mezcal es ahumado, y muchos conocedores lo beben sin nada de madera."
+},
+"cui:spa:peruana": {
+"group": "Cocinas de América del Sur",
+"region": "Perú",
+"desc": "En la costa, el ceviche cuaja el pescado crudo en jugo de limón, con ají y cebolla roja, y el líquido que queda, la leche de tigre, se bebe para despertar el apetito. Los Andes aportan la papa, el maíz y la hoja de coca. El ají amarillo, afrutado y de picor moderado, está en la base de casi todas las salsas. Los inmigrantes chinos y japoneses sumaron el wok y el corte a cuchillo."
+},
+"cui:spa:rioplatense": {
+"group": "Cocinas de América del Sur",
+"region": "Argentina y Uruguay",
+"desc": "El centro es la carne de vaca a las brasas, con sal gruesa por todo aderezo, y se juzga por el punto y el jugo; el chimichurri que la acompaña es ácido y herbal, y pica poco. El otro hilo es el mate: amargo, nunca con agua hirviendo, y se cambia la yerba cuando está lavada. Los inmigrantes italianos dejaron la pasta y los aperitivos amargos, y el dulce de leche se ocupa de lo dulce."
+},
+"cui:spa:valenciana": {
+"group": "Cocinas regionales de España",
+"region": "Este de España",
+"desc": "Es tierra de arroz. El grano solo sabe a poco y se juzga por el caldo que ha bebido; por la costra tostada del fondo, el socarrat, hay peleas. Los arroces se dividen, según el líquido, en secos, melosos y caldosos. En verano se bebe horchata de chufa bien fría, y de aquí sale también el turrón de almendra de Navidad."
+},
+"cui:spa:vasca": {
+"group": "Cocinas regionales de España",
+"region": "País Vasco, norte de España",
+"desc": "Primero va el producto; el aliño se contiene y el punto lo es todo. El bacalao se menea con el aceite hasta que su propia gelatina liga el pilpil, una salsa blanca; el chuletón, grueso y con hueso, se hace deprisa a la brasa y queda rojo por dentro. En los bares, pinchos de un bocado con guindilla en vinagre, anchoa y aceituna abren el apetito, junto a un chacolí ácido y con algo de aguja."
+},
+"cui:spa:yucateca": {
+"group": "Cocinas de México",
+"region": "Península de Yucatán (México)",
+"desc": "La base es el recado, una pasta de achiote, especias o incluso chile quemado, que se deslíe en jugo de naranja agria. La carne se envuelve en hoja de plátano y se cuece despacio hasta quedar blanda y ligeramente ácida. Los guisos en sí suelen ser suaves; el fuego espera aparte, en una salsa de habanero que pica con furia. La cebolla morada encurtida aviva cada bocado."
+}
+}

@@ -1,0 +1,62 @@
+{
+ "csld": {
+  "cite": "中华文化总会编. 两岸常用词典. 经萌典（moedict-data-csld）开放数据查核。",
+  "url": "https://www.moedict.tw/",
+  "type": "dictionary",
+  "licence": "CC BY-NC-ND 3.0 TW, consulted as reference only"
+ },
+ "cxinhua": {
+  "cite": "chinese-xinhua 开源词语与成语释义数据（ci.json, idiom.json）. pwxcoo, GitHub. 仅用于核对词条和义项.",
+  "url": "https://github.com/pwxcoo/chinese-xinhua",
+  "type": "dictionary dataset",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jieba": {
+  "cite": "jieba 0.42.1 中文分词词表 dict.txt（附词频）. 只作词语成词的旁证，不提供释义.",
+  "url": "https://pypi.org/project/jieba/0.42.1/",
+  "type": "word list",
+  "licence": "MIT"
+ },
+ "zhao2019": {
+  "cite": "赵青青, 熊佳娟, 黄居仁. 通感、隐喻与认知：通感现象在汉语中的系统性表现与语言学价值. 中国语文, 2019(2). 例(4)列出21个有通感用法的味觉形容词.",
+  "url": "https://ira.lib.polyu.edu.hk/handle/10397/87595",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jyutdict": {
+  "cite": "Jyut Dictionary, entry 惹味 (collating words.hk and other Cantonese dictionaries).",
+  "url": "https://jyutdictionary.com/dictionary/entry/%E6%83%B9%E5%91%B3",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michelin_hk": {
+  "cite": "区佩嫦. 厨房术语：煎. 米其林指南（香港澳门）. 文中以“香口”形容煎透的肉排.",
+  "url": "https://guide.michelin.com/mo/zh_HK/article/dining-in/kitchen-language-what-is-pan-fry",
+  "type": "article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "sutian": {
+  "cite": "教育部（台湾）. 臺灣台語常用詞辭典, “紲喙”(suà-tshuì)条.",
+  "url": "https://sutian.moe.edu.tw/zh-hant/tshiau/?lui=tai_su&tsha=%E7%B4%B2%E5%96%99",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tvbs_shuazui": {
+  "cite": "周嘉茹. 台灣「最邪惡小吃」超涮嘴！老饕一吃停不了：到底誰發明. TVBS新聞, 2022-04-02.",
+  "url": "https://news.tvbs.com.tw/life/1756452",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "udn_youhao": {
+  "cite": "食力. 別貪小便宜囤貨！除了油耗味，你該擔心堅果產生黃麴毒素！ 元氣網, 2018-10-28.",
+  "url": "https://health.udn.com/health/story/6037/3442104",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "fragplace": {
+  "cite": "香水的气味为何不同？完整指南. FragPlace. 说明前调、中调、基调的结构.",
+  "url": "https://fragplace.com/zh/blog/why-perfumes-smell-different-complete-guide",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

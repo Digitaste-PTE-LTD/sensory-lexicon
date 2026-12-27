@@ -1,0 +1,14 @@
+{
+ "morucci2019": {
+  "cite": "Morucci, P.; Bottini, R.; Crepaldi, D. (2019). Augmented modality exclusivity norms for concrete and abstract Italian property words. Journal of Cognition (data set).",
+  "url": "https://osf.io/s8gv9",
+  "type": "journal article with open data",
+  "licence": "see the project page"
+ },
+ "bierling2025": {
+  "cite": "Bierling, A. L.; Croy, A.; Bilem, F.; et al. (2025). A standardized lexicon of body odor words crafted from 17 countries. Scientific Data 12, 325. Word lists (BOW) in the project's data repository.",
+  "url": "https://osf.io/rpzjk/",
+  "type": "journal article with open data",
+  "licence": "CC BY 4.0"
+ }
+}

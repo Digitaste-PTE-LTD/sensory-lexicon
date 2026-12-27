@@ -1,0 +1,98 @@
+{
+ "rid": {
+  "cite": "สำนักงานราชบัณฑิตยสภา. พจนานุกรม ฉบับราชบัณฑิตยสถาน พ.ศ. ๒๕๕๔ (Dictionary of the Royal Institute, 2011 edition), online version.",
+  "url": "https://dictionary.orst.go.th/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "phasukit2000": {
+  "cite": "อัญชลิกา ผาสุขกิจ. การศึกษาคำเรียกรสในภาษาไทยถิ่น (An ethnosemantic study of taste terms in Thai dialects). MA thesis, Department of Linguistics, Chulalongkorn University, 2000.",
+  "url": "https://cuir.car.chula.ac.th/handle/123456789/72160",
+  "type": "thesis",
+  "licence": "cited as reference only"
+ },
+ "miyamoto2011": {
+  "cite": "宮本マラシー (Miyamoto Marasri). タイ語における味覚語の体系的関係 (Systematic relations of taste terms in Thai). 大阪大学世界言語研究センター論集 5, 79-100, 2011.",
+  "url": "https://hdl.handle.net/11094/10036",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "miyamoto2012": {
+  "cite": "宮本マラシー (Miyamoto Marasri). タイ語における味の評価表現 (Evaluative words for taste in Thai). 大阪大学世界言語研究センター論集 7, 55-73, 2012.",
+  "url": "https://hdl.handle.net/11094/8282",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "amarin_rosya": {
+  "cite": "Amarin TV. Article on the nine tastes of Thai traditional medicine (รสยา ๙ รส) and their properties.",
+  "url": "https://www.amarintv.com/lifestyle/beauty/516608",
+  "type": "health article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "silpa_kamchat": {
+  "cite": "กองบรรณาธิการศิลปวัฒนธรรม. “กำจัด” สมุนไพรพื้นบ้านที่เผ็ดซ่าชาลิ้น แบบพริกหมาล่า. ศิลปวัฒนธรรม ออนไลน์, 2023, updated 2026.",
+  "url": "https://www.silpa-mag.com/?p=116776",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "silpa_royal": {
+  "cite": "สุนทรี อาสะไวย์. อาหารชาววัง ไม่ได้เน้นรสหวาน! อาหารชาววังแท้จริงเป็นอย่างไร? ศิลปวัฒนธรรม ออนไลน์, 2021, updated 2025.",
+  "url": "https://www.silpa-mag.com/?p=71328",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michelin_east": {
+  "cite": "MICHELIN Guide Thailand. Feature on seven eastern Thai dishes recommended by a Michelin restaurant chef (Thai edition), 21 June 2023.",
+  "url": "https://guide.michelin.com/th/th/article/features/7-eastern-thai-dishes-a-michelin-restaurant-chef-wants-you-to-try",
+  "type": "food media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michelin_north": {
+  "cite": "MICHELIN Guide Thailand. Feature on four lesser-known northern Thai dishes (Thai edition), 3 January 2020.",
+  "url": "https://guide.michelin.com/th/th/article/features/northern-thailand-s-4-best-kept-secrets",
+  "type": "food media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "marketeer_mala": {
+  "cite": "Marketeer Online. กระแสเผ็ดจนชา “หม่าล่า” มาจากไหน ทำไมถึงเป็นที่นิยม, 12 April 2023.",
+  "url": "https://marketeeronline.co/archives/304340",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wongnai_south": {
+  "cite": "Wongnai. Guide to southern Thai dishes (อาหารใต้).",
+  "url": "https://www.wongnai.com/food-tips/southern-thai-food",
+  "type": "food media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wongnai_north": {
+  "cite": "Wongnai. Guide to Northern Thai words for visitors (ภาษาเหนือ).",
+  "url": "https://www.wongnai.com/articles/northern-language",
+  "type": "glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dailynews_south": {
+  "cite": "Punrawee Pisapak. 5ร้านอาหารใต้ หรอยแรงจังฮู้! เดลินิวส์, 21 June 2024.",
+  "url": "https://www.dailynews.co.th/articles/3558268/",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "siam_mon": {
+  "cite": "ศรุดา นิติวรการ. สำรับอาหารมอญเกาะเกร็ด จังหวัดนนทบุรี (Mon food set menus at Koh Kred community, Nonthaburi). กระแสวัฒนธรรม 15(28), 39-58.",
+  "url": "https://www.culturalapproach.siam.edu/images/magazine/w15ch28/39-58.pdf",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "gac_muslim": {
+  "cite": "Office of Arts and Culture, Suan Sunandha Rajabhat University. Muslim food in southern Thailand. Google Arts & Culture.",
+  "url": "https://artsandculture.google.com/story/7wURgqrrtBGL6A",
+  "type": "online exhibition",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "compiler_tha": {
+  "cite": "Compiler's judgement (Thai, part A and cuisines): written from general knowledge of current Thai usage and food culture; no single published source consulted. Cards that rest on this key alone are marked conf medium.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

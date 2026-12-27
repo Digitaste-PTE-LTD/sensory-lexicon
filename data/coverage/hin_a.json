@@ -1,0 +1,487 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "hin:मीठा",
+   "hin:मिठास",
+   "hin:मधुर",
+   "hin:फीका#2"
+  ],
+  "note": "everyday adjective and noun, a Sanskrit rasa term, and a word for unsweetened"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "hin:चाशनीदार"
+  ],
+  "note": "only syrup is lexicalised; other sugars by noun + का मीठापन (गुड़ का, शहद का)"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "शुगर-फ़्री का स्वाद; no taste word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "hin:मन भर जाना",
+   "hin:खट्टा-मीठा"
+  ],
+  "note": "surfeit is a phrase about the eater; no adjective for cloying, none for clean sweetness or sweetness returning after bitterness; faint sweetness is the free phrase हल्का मीठा"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "hin:खट्टा",
+   "hin:खटास",
+   "hin:खटाई",
+   "hin:अम्ल",
+   "hin:तुर्श"
+  ],
+  "note": "everyday, Sanskrit and Persian layers"
+ },
+ "ax01.s0": {
+  "status": "word",
+  "words": [
+   "hin:अम्लीय",
+   "hin:अम्ल"
+  ],
+  "note": "technical words for acids in general; single acids only as साइट्रिक अम्ल and the like"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "hin:खटाई",
+   "hin:खटाना"
+  ],
+  "note": "a noun for the souring agent and a verb for going sour; otherwise source naming (इमली की खटास)"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "hin:खट्टा चूक",
+   "hin:दाँत पर न रखा जाना"
+  ],
+  "note": "extreme sourness; दाँत खट्टे होना now means only to be defeated"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "hin:खट्टा-मीठा",
+   "hin:खटमिट्ठा",
+   "hin:चटपटा"
+  ],
+  "note": "sweet-sour is lexicalised twice; faint sourness is हल्की खटास"
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "hin:कड़वा",
+   "hin:कड़वाहट",
+   "hin:तिक्त",
+   "hin:तल्ख़",
+   "hin:तीता"
+  ],
+  "note": "कटु moved from pungent in the classical scheme to bitter in modern usage; तिक्त keeps the old sense of bitter in Ayurveda"
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "compound names only (कुनैन, कैफ़ीन)"
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "source + की कड़वाहट (करेले की, नीम की)"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "hin:कड़वा ज़हर"
+  ],
+  "note": "extreme bitterness only; no word for pleasant bitterness or for bitter turning sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "hin:नमकीन",
+   "hin:लवण"
+  ],
+  "note": "नमकीन is for food, खारा for water"
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "salts are named (सेंधा नमक, काला नमक, समुद्री नमक) but give no taste word"
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "hin:नमकीन"
+  ],
+  "note": "as a noun the class of salty snacks; otherwise source naming"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "hin:खारा",
+   "hin:सलोना",
+   "hin:नमक तेज़ होना"
+  ],
+  "note": "brackish, pleasantly salted and over-salted; see the salt-level proposal for अलोना and फीका"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "hin:उमामी"
+  ],
+  "note": "recent loan, usually glossed as the fifth taste; absent from the six rasa"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "अजीनोमोटो is only a trade name for the additive"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "शोरबे का स्वाद, यख़नी का स्वाद"
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "hin:मुँह में पानी आना"
+  ],
+  "note": "only the mouthwatering effect, and it is not limited to umami"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word for thickness of taste as such, गाढ़ा is texture"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "as above"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "hin:कसाना"
+  ],
+  "note": "a verb for food that takes on the taste of its bronze or brass vessel; now an older household word"
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "hin:कसाना"
+  ],
+  "note": "of bronze and brass; blood and tins only by source (लोहे जैसा स्वाद)"
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [],
+  "note": "no taste word; आटे का स्वाद, चावल का स्वाद"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "as above"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "hin:भारी पानी",
+   "hin:मीठा पानी",
+   "hin:खारा"
+  ],
+  "note": "hard, soft and brackish water are told apart by taste words"
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "hin:भारी पानी"
+  ],
+  "note": "hard water; nothing for calcium in greens"
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "hin:खार"
+  ],
+  "note": "noun; the adjective क्षारीय is technical and has no card"
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "hin:खार"
+  ],
+  "note": "said of papad alkali; soapy is source only (साबुन जैसा)"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "hin:तीखा",
+   "hin:तीखापन",
+   "hin:तीता",
+   "hin:झाल",
+   "hin:कटु",
+   "hin:चरका"
+  ],
+  "note": "eastern and western regional words beside the standard one"
+ },
+ "ax10.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "source + का तीखापन (अदरक का, काली मिर्च का); चरपरा leans to pepper without being limited to it"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "hin:चरपरा",
+   "hin:तीखापन",
+   "hin:तेज़"
+  ],
+  "note": "no fixed scale; mild heat is हल्का तीखा or कम मिर्च"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "hin:मिर्च लगना",
+   "hin:परपराना",
+   "hin:जलन",
+   "hin:सी-सी करना"
+  ],
+  "note": "burning is told by verbs and sounds; the place is added (जीभ, गला, होंठ)"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "hin:झाँस",
+   "hin:नाक में चढ़ना",
+   "hin:कड़वा#2",
+   "hin:झाल",
+   "hin:धाँस",
+   "hin:ठसका"
+  ],
+  "note": "nose and throat sting have separate nouns; धाँस is carded in part B"
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "hin:झाँस",
+   "hin:कड़वा#2",
+   "hin:झाल"
+  ],
+  "note": "said of mustard oil, mustard seed and onion"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "hin:झनझनाहट"
+  ],
+  "note": "general word for tingling, lent to timur pepper; no dedicated taste word"
+ },
+ "ax12.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "तिमूर की झनझनाहट"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "hin:झनझनाहट",
+   "hin:चुनचुनाना"
+  ],
+  "note": "not graded"
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "hin:सुन्न"
+  ],
+  "note": ""
+ },
+ "ax13.s0": {
+  "status": "word",
+  "words": [
+   "hin:सुन्न"
+  ],
+  "note": "the stock example is clove on an aching tooth"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "hin:ठंडक"
+  ],
+  "note": "same noun for real cold and mint cooling"
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "पुदीने की ठंडक, मेंथॉल"
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "hin:ठंडक",
+   "hin:शीतल",
+   "hin:मुखशुद्धि"
+  ],
+  "note": "no separate words for tongue, throat and breath"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "hin:गरमाहट"
+  ],
+  "note": "the humoral sense गरम#2 is a different idea, see the thermal-nature proposal"
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "hin:गरमाहट"
+  ],
+  "note": "said of ginger, clove and spirits"
+ },
+ "ax16": {
+  "status": "source_only",
+  "words": [],
+  "note": "गैस, गैस वाला; the liveliness is named by its cause"
+ },
+ "ax16.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "सोडा, गैस; foam is झागदार in part B"
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "hin:गैस निकल जाना"
+  ],
+  "note": "only going flat has a fixed phrase; no word for fine, coarse or prickly bubbles"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "hin:ठंडा"
+  ],
+  "note": "no split between cold and cool"
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "hin:ठंडा बर्फ़",
+   "hin:शीतल",
+   "hin:दाँतों में लगना",
+   "hin:ठंडा"
+  ],
+  "note": "चिल्ड is a menu loan without a card"
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "dish names only (कुल्फ़ी, बर्फ़ का गोला)"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "hin:गरम",
+   "hin:तत्ता"
+  ],
+  "note": "covers warm to scalding"
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "hin:गुनगुना",
+   "hin:कुनकुना",
+   "hin:सुहाता",
+   "hin:खौलता हुआ",
+   "hin:जीभ जलना"
+  ],
+  "note": "finely graded on the warm side"
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "hin:गरमागरम"
+  ],
+  "note": "fresh off the fire"
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "hin:फीका",
+   "hin:बेस्वाद",
+   "hin:सीठा",
+   "hin:हल्का",
+   "hin:तेज़",
+   "hin:कड़क#2",
+   "hin:सादा"
+  ],
+  "note": "more words at the weak end than the strong"
+ },
+ "ax66": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no settled word for body or roundness of flavour. शाही and नफ़ीस touch it but name style; गाढ़ा is texture"
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "hin:संतुलित",
+   "hin:षड्रस"
+  ],
+  "note": "balance has a formal word and an ideal of six tastes; no word for layering"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "hin:अनुरस",
+   "hin:मुँह का स्वाद बिगड़ना"
+  ],
+  "note": "specialist Ayurvedic term only; everyday Hindi paraphrases (बाद का स्वाद); a bad aftertaste is the phrase मुँह का स्वाद बिगड़ना"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "hin:भारी",
+   "hin:गरिष्ठ",
+   "hin:सुपाच्य",
+   "hin:मुँह में पानी आना",
+   "hin:भूख खुलना",
+   "hin:मन भर जाना",
+   "hin:रच-बस जाना",
+   "hin:मुखशुद्धि",
+   "hin:पाचक",
+   "hin:चस्का",
+   "hin:रुचिकर",
+   "hin:ज़बान पर चढ़ना",
+   "hin:चटख़ारा"
+  ],
+  "note": "rich field, strongest on digestion"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "hin:स्वाद",
+   "hin:ज़ायका",
+   "hin:रस",
+   "hin:स्वादिष्ट",
+   "hin:लज़ीज़",
+   "hin:मज़ेदार",
+   "hin:बदमज़ा"
+  ],
+  "note": "Sanskrit, Persian and Arabic layers side by side"
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "hin:पुराना",
+   "hin:बासी",
+   "hin:ताज़ा"
+  ],
+  "note": "same passage of time praised in rice and pickle, blamed in cooked food"
+ }
+}

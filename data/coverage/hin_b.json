@@ -1,0 +1,1304 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "hin:चिकनाई",
+   "hin:चिकना",
+   "hin:तैलीय",
+   "hin:तर",
+   "hin:मलाईदार"
+  ],
+  "note": "Welcome richness (tar, malāīdār) and unwelcome oiliness (tailīy) are kept apart; ciknāī is neutral."
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ghī kī mahak, sarsom̐ ke tel kī gandh, makkhan jaisā. Ciknāī covers fat of every kind."
+ },
+ "ax19.s1": {
+  "status": "unsure",
+  "words": [],
+  "note": "Oxidised fat is only described (purāne ghī kī gandh); hīk can include stale ghee but its core is goat. No confirmed single word for rancid."
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "hin:मलाईदार",
+   "hin:क्रीमी",
+   "hin:मख़मली"
+  ],
+  "note": "Native word built on malāī, milk skin; loan krīmī for restaurant sauces."
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "hin:चिकना",
+   "hin:चिकनाई",
+   "hin:तैलीय",
+   "hin:तर"
+  ],
+  "note": "Ciknā is smooth, slippery and greasy at once."
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "hin:कसैला"
+  ],
+  "note": "Astringency is one of the six classical tastes, so the word sits in part A. A focus group called the mouthfeel sūkhāpan, dryness."
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "hin:कसैला"
+  ],
+  "note": "Dictionaries exemplify it with āmlā, haṛ and betel nut."
+ },
+ "ax20.s1": {
+  "status": "none",
+  "words": [],
+  "note": "No settled words for kinds of astringency such as chalky, silky or coarse."
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "hin:रूखा",
+   "hin:सूखा",
+   "hin:ख़ुश्क"
+  ],
+  "note": "Dry for want of fat (rūkhā) is separated from dry for want of water (sūkhā, k͟huśk)."
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "hin:रूखा",
+   "hin:सूखा",
+   "hin:ख़ुश्क"
+  ],
+  "note": "Dry for want of fat (rūkhā) is separated from dry for want of water (sūkhā, k͟huśk)."
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "hin:रसीला",
+   "hin:रसदार",
+   "hin:गूदेदार"
+  ],
+  "note": "Built on ras, juice; gūdedār is fleshy rather than juicy."
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "hin:रसीला",
+   "hin:रसदार",
+   "hin:गूदेदार"
+  ],
+  "note": "Built on ras, juice; gūdedār is fleshy rather than juicy."
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "hin:लसलसा",
+   "hin:लिसलिसा",
+   "hin:लुआबदार",
+   "hin:लसदार",
+   "hin:लिजलिजा"
+  ],
+  "note": "Mostly complaint, with okra as the standing example; no praise word for slipperiness was found."
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "hin:लसलसा",
+   "hin:लिसलिसा",
+   "hin:लुआबदार",
+   "hin:लसदार",
+   "hin:लिजलिजा"
+  ],
+  "note": "Mostly complaint, with okra as the standing example; no praise word for slipperiness was found."
+ },
+ "ax24": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: mom jaisā, like wax. No adjective in food use."
+ },
+ "ax24.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: mom jaisā, like wax. No adjective in food use."
+ },
+ "ax25": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pāuḍar jaisā and āṭe jaisā (powder-like, flour-like), both consensus terms in the Hindi focus group."
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pāuḍar jaisā and āṭe jaisā (powder-like, flour-like), both consensus terms in the Hindi focus group."
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "hin:कड़ा",
+   "hin:सख़्त",
+   "hin:कड़क",
+   "hin:ठोस",
+   "hin:नरम",
+   "hin:मुलायम",
+   "hin:पिलपिला",
+   "hin:गुदगुदा"
+  ],
+  "note": "Dense at the soft end, where approval and disgust have separate reduplicated forms."
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "hin:कड़ा",
+   "hin:सख़्त",
+   "hin:कड़क",
+   "hin:ठोस",
+   "hin:नरम",
+   "hin:मुलायम",
+   "hin:पिलपिला",
+   "hin:गुदगुदा"
+  ],
+  "note": "Dense at the soft end, where approval and disgust have separate reduplicated forms."
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "hin:कुरकुरा",
+   "hin:करारा",
+   "hin:चुरमुरा",
+   "hin:कड़क",
+   "hin:क्रिस्पी",
+   "hin:क्रंची"
+  ],
+  "note": "One core word for both crisp and crunchy; karārā adds firmness and thorough cooking."
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "hin:कुरकुरा",
+   "hin:करारा",
+   "hin:चुरमुरा",
+   "hin:कड़क",
+   "hin:क्रिस्पी",
+   "hin:क्रंची"
+  ],
+  "note": "One core word for both crisp and crunchy; karārā adds firmness and thorough cooking."
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "hin:खस्ता",
+   "hin:परतदार",
+   "hin:चूर-चूर",
+   "hin:लच्छेदार"
+  ],
+  "note": "Shortness from fat, layers, and crushed layers each have a word."
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "hin:खस्ता",
+   "hin:परतदार",
+   "hin:चूर-चूर",
+   "hin:लच्छेदार"
+  ],
+  "note": "Shortness from fat, layers, and crushed layers each have a word."
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "hin:स्पंजी",
+   "hin:लोच",
+   "hin:गुदगुदा"
+  ],
+  "note": "Rebound is praised only in sponges and dough. Nothing matches Mandarin tan or Q for a bouncy bite."
+ },
+ "ax29.s0": {
+  "status": "none",
+  "words": [],
+  "note": "Fish balls, rice cake and udon are not traditional foods of the area; the usual remark on bouncy food is the complaint rabaṛ jaisā."
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "hin:चीमड़",
+   "hin:रबड़ जैसा"
+  ],
+  "note": "Both are complaints; pleasant chewiness has no settled word."
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "hin:चीमड़",
+   "hin:रबड़ जैसा"
+  ],
+  "note": "Both are complaints; pleasant chewiness has no settled word."
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "hin:चिपचिपा",
+   "hin:लसलसा",
+   "hin:लसदार"
+  ],
+  "note": "Plain cling against gluey, thread-drawing stickiness."
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "hin:चिपचिपा",
+   "hin:लसलसा",
+   "hin:लसदार"
+  ],
+  "note": "Plain cling against gluey, thread-drawing stickiness."
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "hin:गाढ़ा",
+   "hin:पतला",
+   "hin:पनीला",
+   "hin:लटपटा"
+  ],
+  "note": "Laṭpaṭā names the middle stage where sauce just clings to the food."
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "hin:गाढ़ा",
+   "hin:पतला",
+   "hin:पनीला",
+   "hin:लटपटा"
+  ],
+  "note": "Laṭpaṭā names the middle stage where sauce just clings to the food."
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "hin:जमना"
+  ],
+  "note": "Only the change is named, to set; the texture of a gel has no adjective."
+ },
+ "ax33.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jelī jaisā, like jelly."
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "hin:रेशेदार",
+   "hin:सीठी",
+   "hin:छीछड़ा"
+  ],
+  "note": "Fibre, its chewed leavings, and gristle."
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "hin:रेशेदार",
+   "hin:सीठी",
+   "hin:छीछड़ा"
+  ],
+  "note": "Fibre, its chewed leavings, and gristle."
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "hin:दानेदार",
+   "hin:रवेदार",
+   "hin:दरदरा",
+   "hin:किरकिरा"
+  ],
+  "note": "Welcome grain (dānedār) and unwelcome grit (kirkirā) are different words, and dardarā names coarse grinding."
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "hin:दानेदार",
+   "hin:रवेदार",
+   "hin:दरदरा",
+   "hin:किरकिरा"
+  ],
+  "note": "Welcome grain (dānedār) and unwelcome grit (kirkirā) are different words, and dardarā names coarse grinding."
+ },
+ "ax36": {
+  "status": "unsure",
+  "words": [],
+  "note": "Floury potato and chestnut are not singled out; bhurbhurā comes near but means crumbly. Not confirmed for mealy apple or potato."
+ },
+ "ax36.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "Floury potato and chestnut are not singled out; bhurbhurā comes near but means crumbly. Not confirmed for mealy apple or potato."
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "hin:जालीदार",
+   "hin:स्पंजी",
+   "hin:फूला-फूला",
+   "hin:झागदार",
+   "hin:रूई जैसा",
+   "hin:पोला"
+  ],
+  "note": "The visible holes have a word of their own, from pierced stone screens."
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "hin:जालीदार",
+   "hin:स्पंजी",
+   "hin:फूला-फूला",
+   "hin:झागदार",
+   "hin:रूई जैसा",
+   "hin:पोला"
+  ],
+  "note": "The visible holes have a word of their own, from pierced stone screens."
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "hin:चिकना",
+   "hin:मख़मली",
+   "hin:रेशमी",
+   "hin:बारीक"
+  ],
+  "note": "Smooth surface and fine grain are separate."
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "hin:चिकना",
+   "hin:मख़मली",
+   "hin:रेशमी",
+   "hin:बारीक"
+  ],
+  "note": "Smooth surface and fine grain are separate."
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "hin:मुँह में घुल जाना",
+   "hin:पिघलना"
+  ],
+  "note": "Melting by heat (pighalnā) is distinct from melting in the mouth (ghul jānā)."
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "hin:मुँह में घुल जाना",
+   "hin:पिघलना"
+  ],
+  "note": "Melting by heat (pighalnā) is distinct from melting in the mouth (ghul jānā)."
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "hin:मुँह में घुल जाना"
+  ],
+  "note": "The verb ghulnā means to dissolve; a consensus term in the focus group."
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "hin:मुँह में घुल जाना"
+  ],
+  "note": "The verb ghulnā means to dissolve; a consensus term in the focus group."
+ },
+ "ax41": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word for a skin that bursts and floods the mouth. Panipuri is described by the act of eating it, not by a texture word."
+ },
+ "ax41.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word for a skin that bursts and floods the mouth. Panipuri is described by the act of eating it, not by a texture word."
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "hin:एक तार की चाशनी",
+   "hin:लसलसा"
+  ],
+  "note": "Strings are counted in sugar syrup; for cheese the English stretchy or a description is used."
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "hin:एक तार की चाशनी",
+   "hin:लसलसा"
+  ],
+  "note": "Strings are counted in sugar syrup; for cheese the English stretchy or a description is used."
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "hin:मुँह में रह जाना"
+  ],
+  "note": "A verb phrase, and the consensus wording in the focus group; no noun."
+ },
+ "ax43.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Only free description, such as muṁh mem̐ ciknāī rah jānā."
+ },
+ "ax44": {
+  "status": "source_only",
+  "words": [],
+  "note": "Named only by source: X kī mahak / kī k͟huśbū (welcome) or kī gandh / kī bū (neutral or bad); santarā, nīmbū."
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: santare kī k͟huśbū."
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: nīmbū kī k͟huśbū; nīmbū covers lemon and lime."
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: nīmbū kī k͟huśbū, the same word as for lemon."
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: cakotre kī k͟huśbū, little used; pomelo is a minor fruit."
+ },
+ "ax44.s4": {
+  "status": "none",
+  "words": [],
+  "note": "No expression in general use beyond naming the product."
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X kī k͟huśbū; most temperate berries are recent arrivals."
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: sṭrauberī flevar, a loan."
+ },
+ "ax45.s1": {
+  "status": "none",
+  "words": [],
+  "note": "No expression in general use beyond naming the product."
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jāmun kī k͟huśbū, phālse kī k͟huśbū; the native berries are prized for taste, not smell."
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: aṅgūr kī k͟huśbū."
+ },
+ "ax45.s4": {
+  "status": "none",
+  "words": [],
+  "note": "No expression in general use beyond naming the product."
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X kī k͟huśbū."
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pake ām kī mahak is a very frequent phrase, but no adjective exists."
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: nāriyal kī k͟huśbū."
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kele kī k͟huśbū."
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: k͟harbūze kī k͟huśbū."
+ },
+ "ax46.s4": {
+  "status": "none",
+  "words": [],
+  "note": "No expression in general use beyond naming the product."
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X kī k͟huśbū."
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: āṛū kī k͟huśbū."
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: seb kī k͟huśbū."
+ },
+ "ax47.s2": {
+  "status": "none",
+  "words": [],
+  "note": "No expression in general use beyond naming the product."
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: sūkhe mevom̐ kī k͟huśbū."
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kiśmiś kī k͟huśbū."
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: khajūr kī k͟huśbū."
+ },
+ "ax48.s2": {
+  "status": "unsure",
+  "words": [],
+  "note": "Dried sour plum and green mango powder are named as tastes, not smells; amcūr kī k͟huśbū not confirmed as usual."
+ },
+ "ax48.s3": {
+  "status": "none",
+  "words": [],
+  "note": "No expression in general use beyond naming the product."
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "hin:मोगरा",
+   "hin:केवड़ा",
+   "hin:गुलाबी",
+   "hin:सुगंध",
+   "hin:सौरभ",
+   "hin:महमहाना"
+  ],
+  "note": "Kinds of floral scent go by flower names that are themselves trade scents; no general word for floral."
+ },
+ "ax49.s0": {
+  "status": "word",
+  "words": [
+   "hin:मोगरा",
+   "hin:केवड़ा"
+  ],
+  "note": "Named by flower, with separate words for several jasmines (belā, camelī, jūhī)."
+ },
+ "ax49.s1": {
+  "status": "word",
+  "words": [
+   "hin:गुलाबी"
+  ],
+  "note": "Rose-scented in the names of sweets; otherwise gulāb kī k͟huśbū."
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: laivenḍar kī k͟huśbū, a loan."
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the flower by name (gendā, campā) plus kī k͟huśbū."
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the flower by name plus kī k͟huśbū."
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "hin:इत्र",
+   "hin:केवड़ा"
+  ],
+  "note": "Attar vocabulary."
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names used by specialists only."
+ },
+ "ax50": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: harī ghās kī mahak; kacāyam̐dh covers rawness only."
+ },
+ "ax50.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tāzī kaṭī ghās kī mahak."
+ },
+ "ax50.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pattiyom̐ kī gandh."
+ },
+ "ax50.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kacce ām kī gandh. Kacāyam̐dh is rawness lost in cooking, not greenness."
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names used by specialists only."
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the plant by name plus kī gandh."
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: X kī k͟huśbū."
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tulsī kī k͟huśbū, ajvāin kī k͟huśbū."
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pudīne kī k͟huśbū; the coolness has its own words in part A."
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: karī patte kī k͟huśbū, dhaniye kī k͟huśbū."
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jaṛī-būṭī kī gandh, davā jaisī gandh. Śamāmā contains herbs but names a finished perfume."
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the product by name."
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "hin:कचायँध"
+  ],
+  "note": "The raw smell of any uncooked vegetable or paste; kinds go by source."
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pyāz kī bū, lahsun kī bū, and lahsun kā taṛkā for the fried side."
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: gobhī kī gandh, mūlī kī bū."
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the root by name plus kī gandh."
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the vegetable by name plus kī gandh."
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: methī kī k͟huśbū, very common for dried fenugreek leaf."
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: ublī sabzī kī gandh."
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "hin:सोंधा",
+   "hin:सीलन",
+   "hin:फफूँदी",
+   "hin:ख़स"
+  ],
+  "note": "Wet earth is loved and mould is not, and no word joins them."
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: maśrūm kī gandh."
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "hin:सोंधा",
+   "hin:मिट्टी का इत्र"
+  ],
+  "note": "Sondhā is an everyday adjective for petrichor, extended to dry roasting."
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "hin:ख़स"
+  ],
+  "note": "Vetiver has its own name as a scent."
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "hin:सीलन",
+   "hin:फफूँदी"
+  ],
+  "note": "Damp before mould, and mould itself."
+ },
+ "ax53.s4": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression found."
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "hin:चंदन"
+  ],
+  "note": "No general word for woody; sandalwood stands apart from other woods (lakṛī kī gandh)."
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "hin:लोबान",
+   "hin:कपूरी"
+  ],
+  "note": "Resins known from incense; pine and cedar go by source."
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "hin:चंदन"
+  ],
+  "note": "Sandalwood only; other woods as lakṛī kī gandh."
+ },
+ "ax54.s2": {
+  "status": "word",
+  "words": [
+   "hin:चंदन"
+  ],
+  "note": "Sandalwood only; other woods as lakṛī kī gandh."
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: camṛe kī gandh."
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jaṅgal kī mahak."
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "hin:केसरिया",
+   "hin:शमामा"
+  ],
+  "note": "Single spices go by source; k͟huśbūdār garam masālā is the usual description."
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: dālcīnī kī k͟huśbū, laum̐g kī k͟huśbū."
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: sauṁph kī k͟huśbū."
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "hin:केसरिया"
+  ],
+  "note": "Saffron; vanilla is the loan vanīlā."
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "hin:शमामा"
+  ],
+  "note": "A spiced attar; for food, garam masāle kī k͟huśbū."
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the product by name."
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "hin:छौंक",
+   "hin:तड़का",
+   "hin:बघार",
+   "hin:धाँस"
+  ],
+  "note": "Named by the act of frying spice in fat and by its cough-making fumes."
+ },
+ "ax56.s0": {
+  "status": "word",
+  "words": [
+   "hin:धाँस"
+  ],
+  "note": "Fumes of chilli or tobacco that make people cough; chilli aroma without the sting goes by source."
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kālī mirc kī k͟huśbū."
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: adrak kī k͟huśbū."
+ },
+ "ax56.s3": {
+  "status": "word",
+  "words": [
+   "hin:छौंक",
+   "hin:तड़का",
+   "hin:बघार"
+  ],
+  "note": "Cumin, mustard seed and asafoetida in hot fat. Alone: hīṁg kī mahak."
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "hin:धाँस",
+   "hin:झाँस"
+  ],
+  "note": "Dhām̐s catches the throat (chilli, tobacco); jhām̐s, in part A, stings nose and eyes (mustard, onion)."
+ },
+ "ax57": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: bhune X kī k͟huśbū; som̐dhā covers the roasted note."
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: bādām kī k͟huśbū."
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "hin:सोंधा"
+  ],
+  "note": "The usual word for roasted gram and peanuts."
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: til kī k͟huśbū."
+ },
+ "ax57.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: bhunī mūṁgphalī kī k͟huśbū."
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "hin:सोंधा",
+   "hin:बासमती",
+   "hin:कचायँध"
+  ],
+  "note": "Dry roasting is praised, rawness is the opposite pole."
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "hin:ख़मीरी"
+  ],
+  "note": "Leavened bread; fresh bread otherwise by source."
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "hin:सोंधा",
+   "hin:बासमती"
+  ],
+  "note": "Roasted grain flour, and rice named for its smell."
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kôfī kī k͟huśbū."
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "hin:छौंक",
+   "hin:तड़का"
+  ],
+  "note": "Hot fat with spice; frying oil alone by source."
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: bekarī kī k͟huśbū."
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: guṛ kī mahak, kairemal flevar (loan)."
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kairemal flevar, a loan."
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: guṛ kī mahak, frequent and well liked."
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: śahad kī k͟huśbū."
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the sweet by name plus kī k͟huśbū."
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the food by name."
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names used by specialists only."
+ },
+ "ax60": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: dūdh kī mahak, ghī kī k͟huśbū; hīk only for the goaty side."
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "hin:हीक"
+  ],
+  "note": "Goat milk and tired ghee only; pleasant milkiness by source."
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: panīr kī gandh, cīz kī gandh."
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: dahī kī khaṭṭī mahak."
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: the sweet by name plus kī k͟huśbū."
+ },
+ "ax60.s4": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression; soy milk is recent."
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "hin:ख़मीरी",
+   "hin:सड़ायँध",
+   "hin:बास"
+  ],
+  "note": "Good ferment and spoilage have separate words, with nothing in between."
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: vāin kī gandh."
+ },
+ "ax61.s1": {
+  "status": "unsure",
+  "words": [],
+  "note": "Rice beers are local to hill and tribal areas and no Hindi smell word for them was confirmed."
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: śarāb kī bū; bhabhkā is the blast of it but is not limited to drink."
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "hin:ख़मीरी"
+  ],
+  "note": "Yeast in dough; beer by source."
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: sirke kī gandh, acār kī k͟huśbū."
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression; soy ferments are outside the diet of the Hindi area."
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: cāy kī k͟huśbū."
+ },
+ "ax61.s7": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: thinar kī bū, sparit kī gandh, saṛe aṇḍe kī badbū."
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "hin:सड़ायँध",
+   "hin:बास",
+   "hin:बदबू",
+   "hin:भभका"
+  ],
+  "note": "Exact word for rot, with milder and more sudden neighbours."
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "hin:बिसायँध",
+   "hin:हीक",
+   "hin:मुश्की"
+  ],
+  "note": "The disliked raw and rank side is named; the pleasure of cooked meat goes by source."
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "hin:बिसायँध",
+   "hin:हीक"
+  ],
+  "note": "Raw meat against goat or mutton rankness."
+ },
+ "ax62.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: aṇḍe kī gandh, or bisāyam̐dh for the raw side."
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: kalejī kī gandh, k͟hūn kī bū."
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "hin:तंदूरी"
+  ],
+  "note": "Clay-oven char; otherwise kabāb kī k͟huśbū."
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "hin:हीक",
+   "hin:मुश्की"
+  ],
+  "note": "Goaty and musky."
+ },
+ "ax62.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: pasīne kī badbū."
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "hin:धुंगार",
+   "hin:धुआँयँध",
+   "hin:चिरायँध",
+   "hin:लोबान",
+   "hin:अगरबत्ती",
+   "hin:जला हुआ"
+  ],
+  "note": "Smoke given on purpose, smoke by accident, burning hair and incense all have words."
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "hin:धुंगार",
+   "hin:धुआँयँध",
+   "hin:जला हुआ"
+  ],
+  "note": "Wanted smoke, unwanted smoke, scorch."
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "hin:धुंगार",
+   "hin:तंदूरी"
+  ],
+  "note": "Smoking with a live coal and ghee; tandoor."
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: tambākū kī gandh."
+ },
+ "ax63.s3": {
+  "status": "word",
+  "words": [
+   "hin:अगरबत्ती",
+   "hin:लोबान"
+  ],
+  "note": "Stick incense and resin on coals."
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "hin:चिरायँध"
+  ],
+  "note": "Burning hair, hide or fat; rubber and wiring by source (jale rabaṛ kī bū)."
+ },
+ "ax64": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: samudrī havā kī gandh."
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: samudr kī gandh."
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "hin:बिसायँध"
+  ],
+  "note": "Covers fish, raw meat and egg together."
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: jhīṁge kī gandh, or bisāyam̐dh."
+ },
+ "ax64.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: lohe jaisī gandh."
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Pattern: peṭrol kī gandh, miṭṭī ke tel kī bū."
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "No word for a clean, brisk bite; karārā is dry and fried, kacar-kacar is a sound."
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "hin:गलना",
+   "hin:अधपका",
+   "hin:कनी",
+   "hin:कोमल",
+   "hin:सख़्त",
+   "hin:चीमड़"
+  ],
+  "note": "Doneness is spoken of with the verb galnā; kanī is the hard core left in rice."
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "hin:खिला-खिला",
+   "hin:भुरभुरा",
+   "hin:ठस",
+   "hin:ठोस",
+   "hin:बिखरना",
+   "hin:फुसफुसा",
+   "hin:गुठली"
+  ],
+  "note": "Separate grains, packed mass, crumbling and lumps are all named."
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "hin:तर",
+   "hin:नम"
+  ],
+  "note": "Moist from fat or syrup (tar) and faintly damp (nam)."
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "hin:सीला",
+   "hin:अकड़ना"
+  ],
+  "note": "Exact match for crispness lost to damp, plus a verb for soft bread going stiff."
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "hin:सीठी",
+   "hin:छीछड़ा",
+   "hin:मुँह में रह जाना"
+  ],
+  "note": "The residue has a noun; residue-free chewing has no term."
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "hin:गले में अटकना"
+  ],
+  "note": "Only the difficulty is a set phrase."
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "hin:बाहर से कुरकुरा, अंदर से नरम"
+  ],
+  "note": "A frame with exchangeable adjectives."
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "hin:कुरकुर",
+   "hin:कचर-कचर",
+   "hin:चुरमुरा"
+  ],
+  "note": "Dry crunch and the wet crunch of raw vegetables are separate sound words."
+ }
+}

@@ -1,0 +1,1376 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "fra:gras",
+   "fra:onctueux",
+   "fra:crémeux"
+  ],
+  "note": "gras covers both good and bad fat; onctueux and crémeux only the good"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût de beurre, de saindoux, d'huile d'olive; beurré exists but means buttered"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "fra:rance",
+   "fra:graillon"
+  ],
+  "note": "rance is oxidised fat, graillon overheated fat; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "fra:crémeux",
+   "fra:velouté",
+   "fra:onctueux"
+  ],
+  "note": "very frequent praise words"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "fra:onctueux",
+   "fra:gras",
+   "fra:nappant"
+  ],
+  "note": "richly named; nappant is coating judged as a cooking stage"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "fra:astringent",
+   "fra:râpeux",
+   "fra:tannique"
+  ],
+  "note": "âpre, the everyday word, belongs with taste and is left to part A"
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "fra:tannique"
+  ],
+  "note": "other sources by name: thé trop infusé, kaki vert, brou de noix"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "fra:râpeux",
+   "fra:soyeux"
+  ],
+  "note": "coarse and silky ends; tanins fondus is a further wine phrase"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "fra:sec",
+   "fra:étouffe-chrétien",
+   "fra:cotonneux",
+   "fra:rassis"
+  ],
+  "note": "sec is general, the others are kinds of dry food"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "fra:sec",
+   "fra:étouffe-chrétien"
+  ],
+  "note": "dry powder has no adjective of its own at table"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "fra:juteux"
+  ],
+  "note": "same word for fruit and meat"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "fra:juteux"
+  ],
+  "note": "gorgé de soleil and gorgé de jus are advertising phrases"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "fra:gluant",
+   "fra:visqueux"
+  ],
+  "note": "both negative; no favourable word for slipperiness"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "fra:gluant"
+  ],
+  "note": "okra and natto are exotic exemplars; the native ones are snail slime and raw egg white"
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "fra:cireux"
+  ],
+  "note": "rare in talk about food; more often of a complexion"
+ },
+ "ax24.s0": {
+  "status": "word",
+  "words": [
+   "fra:cireux"
+  ],
+  "note": "poor chocolate and tired cheese"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "fra:crayeux",
+   "fra:farineux"
+  ],
+  "note": "crayeux is mainly a cheese word and need not be a fault"
+ },
+ "ax25.s0": {
+  "status": "word",
+  "words": [
+   "fra:farineux"
+  ],
+  "note": "undissolved powder also as goût de craie, impression de poudre"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "fra:dur",
+   "fra:ferme",
+   "fra:mou",
+   "fra:tendre"
+  ],
+  "note": "full scale; souple is the cheese and dough term for pliant"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "fra:dur",
+   "fra:ferme",
+   "fra:mou"
+  ],
+  "note": "general scale words"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "fra:croustillant",
+   "fra:croquant",
+   "fra:craquant",
+   "fra:cassant"
+  ],
+  "note": "three common words where Spanish has one or two; dry crust against wet hardness"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "fra:croustillant",
+   "fra:croquant",
+   "fra:craquant"
+  ],
+  "note": "raw vegetables are croquant, crust and pastry croustillant (Dacremont 1991)"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "fra:feuilleté",
+   "fra:sablé",
+   "fra:friable"
+  ],
+  "note": "layered and short crumble are kept apart"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "fra:feuilleté",
+   "fra:sablé"
+  ],
+  "note": "both named from the pastry technique"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "fra:élastique",
+   "fra:caoutchouteux"
+  ],
+  "note": "neutral and negative; no word that praises bounce"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "fra:caoutchouteux",
+   "fra:élastique"
+  ],
+  "note": "overcooked squid is the native exemplar; Asian fish balls have no French texture word"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "fra:coriace",
+   "fra:mâche",
+   "fra:caoutchouteux"
+  ],
+  "note": "coriace a fault, mâche a rare positive noun mostly for wine and bread"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "fra:coriace",
+   "fra:mâche"
+  ],
+  "note": "no plain adjective for pleasantly chewy sweets; collant or mou is used of caramel"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "fra:collant",
+   "fra:poisseux",
+   "fra:gluant",
+   "fra:pâteux"
+  ],
+  "note": "graded by sugar, slime and paste"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "fra:collant",
+   "fra:pâteux"
+  ],
+  "note": "colle aux dents is the everyday phrase for toffee"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "fra:épais",
+   "fra:visqueux",
+   "fra:nappant",
+   "fra:coulant",
+   "fra:filant"
+  ],
+  "note": "thick end well graded; the thin end is liquide or clair, of soup and sauce, not carded"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "fra:épais",
+   "fra:visqueux",
+   "fra:coulant"
+  ],
+  "note": "same words"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "fra:gélatineux",
+   "fra:tremblotant"
+  ],
+  "note": "substance and wobble"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "fra:gélatineux",
+   "fra:tremblotant"
+  ],
+  "note": "calf's head, aspic and set custards"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "fra:filandreux",
+   "fra:fibreux",
+   "fra:nerveux"
+  ],
+  "note": "complaint, neutral description, and sinew in meat"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "fra:filandreux",
+   "fra:fibreux"
+  ],
+  "note": "leeks, old beans, celery, stewing beef"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "fra:granuleux",
+   "fra:sableux",
+   "fra:grumeleux"
+  ],
+  "note": "graded by size"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "fra:granuleux",
+   "fra:sableux"
+  ],
+  "note": "pear grit also as pierreux in dictionaries"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "fra:farineux",
+   "fra:cotonneux"
+  ],
+  "note": "dry powder against woolly wad"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "fra:farineux"
+  ],
+  "note": "wanted in mashing potatoes, unwanted in apples"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "fra:aéré",
+   "fra:moelleux"
+  ],
+  "note": "structure against soft, moist spring; mousseux and aérien also exist"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "fra:aéré",
+   "fra:moelleux"
+  ],
+  "note": "sponge, brioche; alvéolé for large holes in bread"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "fra:lisse",
+   "fra:velouté",
+   "fra:soyeux",
+   "fra:onctueux"
+  ],
+  "note": "from absence of lumps to praise of the feel"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "fra:velouté",
+   "fra:soyeux",
+   "fra:lisse"
+  ],
+  "note": "soups, sauces, wine, chocolate"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "fra:fondant",
+   "fra:fondre dans la bouche",
+   "fra:coulant"
+  ],
+  "note": "fondant is central and covers tenderness as well as melting"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "fra:fondant",
+   "fra:fondre dans la bouche"
+  ],
+  "note": "long-cooked meat, ripe pear, foie gras, chocolate"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "fra:fondre dans la bouche"
+  ],
+  "note": "same phrase as melting; dissolving is not named apart"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "fra:fondre dans la bouche"
+  ],
+  "note": "meringue, candyfloss"
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "fra:éclater sous la dent",
+   "fra:coulant"
+  ],
+  "note": "phrase for the burst; coulant for a slow flow from the centre"
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "fra:éclater sous la dent",
+   "fra:coulant"
+  ],
+  "note": "roe and cherry tomatoes; molten cake"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "fra:filant"
+  ],
+  "note": "also the verb filer; aligot and fondue are the native exemplars"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "fra:filant"
+  ],
+  "note": "aligot, fondue, mozzarella"
+ },
+ "ax43": {
+  "status": "unsure",
+  "words": [
+   "fra:nappant"
+  ],
+  "note": "nappant describes the sauce, not the film left behind; tapisser le palais was not confirmed as settled"
+ },
+ "ax43.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "tapisse le palais, laisse un film gras: free descriptions, not confirmed as settled"
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "fra:citronné",
+   "fra:hespéridé"
+  ],
+  "note": "hespéridé only in perfumery; elsewhere notes d'agrumes"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût or odeur d'orange, de clémentine; orangé names only the colour"
+ },
+ "ax44.s1": {
+  "status": "word",
+  "words": [
+   "fra:citronné"
+  ],
+  "note": "everyday dictionary word, the firmest fruit adjective in -é"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de citron vert, de combava"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de pamplemousse, de bergamote, de yuzu"
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [
+   "fra:hespéridé"
+  ],
+  "note": "hespéridé for the scent as a class; products by name"
+ },
+ "ax45": {
+  "status": "word",
+  "words": [
+   "fra:fruité"
+  ],
+  "note": "fruits rouges and fruits noirs are the tasting groups; no berry adjective"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de fraise, de framboise; framboisé exists but mainly means flavoured with raspberry"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de cassis, de mûre, de bourgeon de cassis"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "by fruit name only"
+ },
+ "ax45.s3": {
+  "status": "word",
+  "words": [
+   "fra:foxé",
+   "fra:musqué"
+  ],
+  "note": "foxé for American grapes, musqué and muscaté for Muscat"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de confiture, de crème de cassis; confituré not confirmed in dictionaries"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [
+   "fra:fruité"
+  ],
+  "note": "fruits exotiques is the tasting group"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de mangue, d'ananas, de litchi, de fruit de la passion"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de coco, de noix de coco"
+ },
+ "ax46.s2": {
+  "status": "word",
+  "words": [
+   "fra:amylique"
+  ],
+  "note": "trade term for the banana ester in young wine; everyday goût de banane"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de melon, de pastèque"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [
+   "fra:fruité"
+  ],
+  "note": "fruits à noyau, fruits à chair blanche as tasting groups"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de pêche, d'abricot, de cerise, de mirabelle"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de pomme, de poire, de coing; pommé does not mean apple-scented"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de compote, de confiture"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "fruits secs is the tasting group, and in French it covers nuts as well"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de pruneau, de figue sèche, de raisin sec"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "arôme de datte; jujube is not in common use"
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression found for salted or sour dried fruit"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [
+   "fra:rancio"
+  ],
+  "note": "confit and rôti for sweet wines; confit falls to part A"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "fra:floral",
+   "fra:parfum",
+   "fra:embaumer"
+  ],
+  "note": "floral is the tasting term; fleuri is homelier"
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de jasmin, de tilleul; fleurs blanches as a tasting group"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de rose; rosat survives only in pharmacy names"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de lavande, de violette, d'iris"
+ },
+ "ax49.s3": {
+  "status": "word",
+  "words": [
+   "fra:miellé"
+  ],
+  "note": "honeyed flowers; otherwise odeur d'acacia, de mimosa"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur d'œillet, de géranium, de sureau"
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [
+   "fra:parfum"
+  ],
+  "note": "odeur de savon, d'eau de Cologne; poudré is the perfumers' term for powder"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "fra:végétal",
+   "fra:herbacé"
+  ],
+  "note": "herbacé grass and leaf, végétal the wider family"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "fra:herbacé"
+  ],
+  "note": "also odeur d'herbe coupée, de foin; herbeux describes a place with grass, not a smell"
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "fra:herbacé"
+  ],
+  "note": "also feuille de tomate, feuille de figuier, buis"
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "fra:végétal"
+  ],
+  "note": "poivron vert is the stock comparison; vert falls to part A"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by plant name only"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "fra:garrigue"
+  ],
+  "note": "collective scent of southern herbs; no general adjective for herbs"
+ },
+ "ax51.s0": {
+  "status": "word",
+  "words": [
+   "fra:garrigue"
+  ],
+  "note": "single herbs by odeur de thym, de romarin, de basilic"
+ },
+ "ax51.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de menthe; mentholé is left to part A"
+ },
+ "ax51.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; lemongrass alone is familiar, as citronnelle"
+ },
+ "ax51.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur d'eucalyptus, de camomille, de pharmacie; camphré mainly means containing camphor"
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only, such as chartreuse"
+ },
+ "ax52": {
+  "status": "word",
+  "words": [
+   "fra:végétal",
+   "fra:alliacé"
+  ],
+  "note": "végétal as a tasting term; otherwise odeur de plus the vegetable"
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "fra:alliacé"
+  ],
+  "note": "learned word; aillé means that garlic was added"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [
+   "fra:goût de lumière"
+  ],
+  "note": "odeur de chou, the usual comparison for sulphur faults"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de carotte, de pomme de terre"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de poivron, de tomate, de petit pois"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur d'épinard, de céleri"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [
+   "fra:fruité noir"
+  ],
+  "note": "odeur d'artichaut, d'olive noire, de légumes cuits"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "fra:sous-bois",
+   "fra:terreux",
+   "fra:moisi",
+   "fra:renfermé",
+   "fra:pétrichor"
+  ],
+  "note": "one of the best-named areas"
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [
+   "fra:sous-bois"
+  ],
+  "note": "odeur de champignon, de truffe; truffé means with truffle added"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "fra:sous-bois",
+   "fra:terreux",
+   "fra:pétrichor"
+  ],
+  "note": "praise, complaint and a recent loan"
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "fra:terreux"
+  ],
+  "note": "beetroot is the usual example"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "fra:renfermé",
+   "fra:moisi",
+   "fra:remugle",
+   "fra:bouchonné"
+  ],
+  "note": "graded from stuffy to mouldy; remugle literary, bouchonné wine only"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de cave, de grotte, de compost"
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "fra:boisé",
+   "fra:résineux"
+  ],
+  "note": "boisé for oak in wine and woods in perfume"
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "fra:résineux",
+   "fra:balsamique"
+  ],
+  "note": "résineux keeps to the tree, balsamique adds incense and vanilla"
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "fra:boisé"
+  ],
+  "note": "single woods by name: chêne, cèdre, santal"
+ },
+ "ax54.s2": {
+  "status": "word",
+  "words": [
+   "fra:boisé"
+  ],
+  "note": "one of the perfumers' families"
+ },
+ "ax54.s3": {
+  "status": "word",
+  "words": [
+   "fra:animal"
+  ],
+  "note": "odeur de cuir, de vieux papier; cuiré is perfumers' talk, not found in the dictionaries opened"
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [
+   "fra:sous-bois"
+  ],
+  "note": "odeur de forêt, de scierie"
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "fra:épicé",
+   "fra:vanillé",
+   "fra:anisé"
+  ],
+  "note": "épicé also means hot"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de cannelle, de clou de girofle, de muscade"
+ },
+ "ax55.s1": {
+  "status": "word",
+  "words": [
+   "fra:anisé"
+  ],
+  "note": "everyday word, helped by pastis"
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "fra:vanillé"
+  ],
+  "note": "everyday word"
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de pain d'épices, de vin chaud, de curry"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "fra:épicé",
+   "fra:poivré"
+  ],
+  "note": "épicé covers both spice families"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de piment, de paprika"
+ },
+ "ax56.s1": {
+  "status": "word",
+  "words": [
+   "fra:poivré"
+  ],
+  "note": "dictionary sense includes likeness of smell"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de gingembre, de moutarde"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de cumin, de curry"
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "fra:ammoniacal"
+  ],
+  "note": "ammonia in overripe cheese; piquant and âcre are left to part A"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "fra:noiseté",
+   "fra:rancio"
+  ],
+  "note": "fruits secs is the tasting group"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "fra:noiseté"
+  ],
+  "note": "trade word; everyday goût de noisette. amandé is not used for a smell"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de cacahuète, de pois chiche"
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "fra:fruité",
+   "fra:fruité noir"
+  ],
+  "note": "olive oil only; other seeds by name"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "fra:rance"
+  ],
+  "note": "stale nuts; toasted nuts are grillé or torréfié"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "fra:torréfié",
+   "fra:grillé",
+   "fra:empyreumatique"
+  ],
+  "note": "bean-roasting, grilling and the trade's umbrella term"
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "fra:brioché",
+   "fra:grillé"
+  ],
+  "note": "brioche and toast; otherwise odeur de pain chaud"
+ },
+ "ax58.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de riz, de pop-corn, de céréales; malté means made with malt"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "fra:torréfié"
+  ],
+  "note": "chocolaté and cacaoté mainly mean containing chocolate"
+ },
+ "ax58.s3": {
+  "status": "word",
+  "words": [
+   "fra:graillon",
+   "fra:grillé"
+  ],
+  "note": "bad frying smell has its own word; friture is neutral"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de biscuit, de gâteau; pâtissier as a champagne aroma family"
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [
+   "fra:gourmand",
+   "fra:miellé"
+  ],
+  "note": "odeur de caramel; gourmand is the perfumers' class for dessert notes"
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de caramel, de sucre brûlé; caramélisé describes the cooking"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de mélasse, de cassonade, de sirop d'érable"
+ },
+ "ax59.s2": {
+  "status": "word",
+  "words": [
+   "fra:miellé"
+  ],
+  "note": "mielleux has moved to insincere people"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [
+   "fra:amylique"
+  ],
+  "note": "odeur de bonbon anglais, de barbe à papa"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "by food name only"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "fra:lactique"
+  ],
+  "note": "tasting term with a slight sourness; lacté without it"
+ },
+ "ax60.s0": {
+  "status": "source_only",
+  "words": [
+   "fra:brioché"
+  ],
+  "note": "odeur de lait, de beurre frais, de crème; beurré means buttered"
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "fra:ammoniacal"
+  ],
+  "note": "only the overripe rind; otherwise odeur de fromage. fromagé is not used for a smell"
+ },
+ "ax60.s2": {
+  "status": "word",
+  "words": [
+   "fra:lactique"
+  ],
+  "note": "yoghurt, curd, young goat's cheese"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "by product name only"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de soja, d'amande"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "fra:bouquet",
+   "fra:réduit",
+   "fra:rancio",
+   "fra:chômé"
+  ],
+  "note": "dense in wine, thin elsewhere"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "fra:bouquet",
+   "fra:rancio",
+   "fra:nez"
+  ],
+  "note": "wine trade; vineux is left to part A"
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; grain and rice spirits of East Asia are outside the tradition"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur d'alcool, de rhum, d'eau-de-vie"
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [
+   "fra:brioché"
+  ],
+  "note": "odeur de levure, de bière, de levain; levuré not found in this sense"
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de vinaigre; piqué and aigre are left to part A"
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression beyond odeur de sauce soja; recent import"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de thé"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "fra:réduit",
+   "fra:goût de lumière"
+  ],
+  "note": "also odeur d'œuf pourri, de vernis à ongles"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "fra:pourri",
+   "fra:croupi",
+   "fra:faisandé",
+   "fra:chômé"
+  ],
+  "note": "separate words for water, game and olives"
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "fra:fumet",
+   "fra:faisandé",
+   "fra:animal",
+   "fra:sentir le fauve"
+  ],
+  "note": "fumet is one of the few dedicated words for pleasant meat smell"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "fra:faisandé"
+  ],
+  "note": "hung game only; lamb and goat by odeur de bélier, de bouc, and hircin is a rare learned word"
+ },
+ "ax62.s1": {
+  "status": "source_only",
+  "words": [
+   "fra:fraîchin"
+  ],
+  "note": "odeur d'œuf, de poulet rôti; use of fraîchin for egg is regional and to be checked"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de sang, de foie, de bouillon"
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "fra:fumet"
+  ],
+  "note": "smell of meat cooking"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "fra:animal",
+   "fra:musqué",
+   "fra:goût de souris"
+  ],
+  "note": "écurie for brett in wine, odeur de suint for wool"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "fra:sentir le fauve",
+   "fra:sentir des pieds"
+  ],
+  "note": "also sentir de la bouche, sentir la transpiration"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "fra:fumé",
+   "fra:cramé",
+   "fra:roussi",
+   "fra:empyreumatique"
+  ],
+  "note": "deliberate smoke and accidents kept apart"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "fra:cramé",
+   "fra:empyreumatique"
+  ],
+  "note": "odeur de fumée, de feu de bois for smoke itself"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "fra:fumé"
+  ],
+  "note": "tourbé for peated whisky also exists"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur de tabac, de tabac froid"
+ },
+ "ax63.s3": {
+  "status": "source_only",
+  "words": [
+   "fra:pierre à fusil"
+  ],
+  "note": "odeur d'encens, de bougie, de poudre"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "fra:roussi"
+  ],
+  "note": "scorched cloth and hair; odeur de caoutchouc brûlé for rubber"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "fra:iodé",
+   "fra:marée",
+   "fra:fraîchin",
+   "fra:minéral"
+  ],
+  "note": "fresh sea and fish market kept apart"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "fra:iodé"
+  ],
+  "note": "always favourable"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "fra:marée",
+   "fra:fraîchin"
+  ],
+  "note": "fraîchin is the only dedicated word and only western"
+ },
+ "ax64.s2": {
+  "status": "word",
+  "words": [
+   "fra:iodé"
+  ],
+  "note": "oysters, sea urchins"
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "fra:minéral",
+   "fra:pierre à fusil"
+  ],
+  "note": "vague impression against precise flint"
+ },
+ "ax64.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "odeur d'essence, de pétrole, de vernis, de savon"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "no word for a clean, brisk bite; croquant and frais come nearest and miss it"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "fra:tendre",
+   "fra:fondant",
+   "fra:coriace",
+   "fra:semelle",
+   "fra:saignant",
+   "fra:à point",
+   "fra:nacré",
+   "fra:al dente",
+   "fra:baveux",
+   "fra:blet"
+  ],
+  "note": "very rich; doneness is named separately for steak, fish, pasta and eggs"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "fra:compact",
+   "fra:friable",
+   "fra:grumeleux",
+   "fra:motton"
+  ],
+  "note": "bread and sauce drive this area; no praise word for loose rice"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "fra:moelleux",
+   "fra:nacré"
+  ],
+  "note": "moelleux joins moistness and spring"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "fra:ramolli",
+   "fra:rassis",
+   "fra:mou"
+  ],
+  "note": "rassis only for bread and pastry"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "fra:filandreux"
+  ],
+  "note": "only the fault; no praise for leaving no residue"
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "fra:étouffe-chrétien",
+   "fra:bourratif"
+  ],
+  "note": "what sticks is named; what goes down easily, gouleyant or passer tout seul, is left to part A"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "fra:croustillant dehors, moelleux dedans"
+  ],
+  "note": "phrase with swappable parts, no compound word"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "fra:craquant",
+   "fra:crisser",
+   "fra:couic-couic"
+  ],
+  "note": "breaking, grating and squeaking; the squeak of curds only in Quebec"
+ }
+}

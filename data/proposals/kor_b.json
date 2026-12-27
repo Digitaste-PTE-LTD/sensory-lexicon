@@ -1,0 +1,74 @@
+{
+ "grain-wetness": {
+  "domain": "texture",
+  "zh": "饭与面团的干湿",
+  "en": "Wetness of cooked rice and dough",
+  "desc": {
+   "zh": "米饭和面团水放得多还是少：偏干偏硬、恰到好处、软烂粘手。它由煮和揉时的水量决定，与汤汁的稠度、糕点的湿润都不是一回事。",
+   "en": "How much water went into cooked rice or dough: too dry and firm, just right, or wet and pasty. It is set in the cooking or kneading, and is neither the thickness of a liquid nor the moistness of a cake."
+  },
+  "words": [
+   "kor:고슬고슬하다",
+   "kor:되다",
+   "kor:질다"
+  ],
+  "why": "ax32 is about liquids, ax75 about comfortable moistness, ax74 about cohesion. Korean has a basic adjective at each end and one for the ideal between them, and everyone states a preference. Mandarin and Japanese also grade rice this way."
+ },
+ "texture-general": {
+  "domain": "texture",
+  "zh": "口感统称与感知部位",
+  "en": "General texture terms by mouth part",
+  "desc": {
+   "zh": "统称口感的名词，以及把“嚼”本身当作乐趣来说的词。不指明具体是哪种口感。",
+   "en": "Cover nouns for texture and words for the pleasure of chewing as such. They do not say which texture is meant."
+  },
+  "words": [
+   "kor:식감",
+   "kor:씹는 맛"
+  ],
+  "why": "Same key as the Japanese part B proposal, which it supports. ax70 holds cover terms for taste and smell only."
+ },
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡胀发软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "面条、米饭等在汤水里放久或煮过头，吸水胀大、失去劲道。",
+   "en": "Noodles or rice left standing in liquid or cooked too long, which take up water, swell and lose their bite."
+  },
+  "words": [
+   "kor:퍼지다",
+   "kor:붇다"
+  ],
+  "why": "Same key as the Japanese part B proposal, which it supports. ax76 is about crisp food going limp in damp air."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的扩散与留驻",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样到来：丝丝飘来，还是一下子充满整个屋子。",
+   "en": "How a smell arrives: drifting in thread by thread, or taking over a whole space at once."
+  },
+  "words": [
+   "kor:진동하다",
+   "kor:솔솔"
+  ],
+  "why": "Same key as the Arabic and Hindi part B proposals, which it supports. Korean uses mimetic adverbs graded by vowel (폴폴, 풀풀) for the manner of diffusion; ax65 records strength only."
+ },
+ "raw-animal-odour": {
+  "domain": "aroma",
+  "zh": "生腥膻臊",
+  "en": "Raw animal odour",
+  "desc": {
+   "zh": "鱼、血、生蛋共有的腥气，韩语还把生豆子算在内。兽肉的膻臊另有一词。",
+   "en": "The rawness shared by fish, blood and egg, to which Korean adds uncooked beans. The rankness of land animals has a separate word."
+  },
+  "words": [
+   "kor:비린내",
+   "kor:비리다",
+   "kor:비릿하다"
+  ],
+  "why": "Same key as the Arabic and Hindi part B proposals, which it supports in part: 비리다 spans ax64.s1, ax62.s1, ax62.s2 and ax50.s2, but 누린내 stays outside it and fits ax62.s4."
+ }
+}

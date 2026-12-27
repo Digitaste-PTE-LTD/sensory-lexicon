@@ -1,0 +1,146 @@
+{
+ "usage_eng": {
+  "cite": "Editor's judgement of current English usage in menus, recipes, tasting notes and conversation, December 2026. Used where the food sense is in everyday circulation but no reference consulted states it.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "jr": {
+  "cite": "Robinson, Jancis. Tasting terms. JancisRobinson.com. Accessed December 2026.",
+  "url": "https://www.jancisrobinson.com/learn/vocabulary/tasting-terms",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "jr_language": {
+  "cite": "JancisRobinson.com. The evolving language of wine. Accessed December 2026.",
+  "url": "https://www.jancisrobinson.com/articles/evolving-language-wine",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "wset": {
+  "cite": "Wine & Spirit Education Trust. WSET Level 3 Systematic Approach to Tasting Wine. WSET, 2022.",
+  "url": "https://www.WSETglobal.com/media/11766/wset_l3wines_sat_en_may2022_issue2.pdf",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "bjcp": {
+  "cite": "Beer Judge Certification Program. 2021 beer style guidelines: glossary. Accessed December 2026.",
+  "url": "https://styles.bjcp.org/bjcp-2021-beer/introduction-to-beer-styles/glossary",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "wcr": {
+  "cite": "World Coffee Research. Sensory lexicon.",
+  "url": "https://worldcoffeeresearch.org/download/5806d8c7-cd7c-4882-a81a-2850bd6fbd36",
+  "type": "trade vocabulary",
+  "licence": "cited as reference only"
+ },
+ "culture_cheese": {
+  "cite": "Culture: the word on cheese. Ask the monger: sharp cheese. Accessed December 2026.",
+  "url": "https://culturecheesemag.com/cheese-iq/ask-the-monger/ask-the-monger-sharp-cheese/",
+  "type": "trade press",
+  "licence": "cited as reference only"
+ },
+ "dsl": {
+  "cite": "Dictionaries of the Scots Language. Scottish National Dictionary: wersh. Accessed December 2026.",
+  "url": "https://dsl.ac.uk/entry/snd/wersh",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "oald": {
+  "cite": "Oxford Learner's Dictionaries. moreish. Accessed December 2026.",
+  "url": "https://www.oxfordlearnersdictionaries.com/definition/english/moreish",
+  "type": "dictionary",
+  "licence": "cited as reference only"
+ },
+ "singlish_oed": {
+  "cite": "Coconuts Singapore. Shiok and lepak: just some of the Singlish words added to the Oxford English Dictionary. 2016.",
+  "url": "https://coconuts.co/singapore/news/shiok-and-lepak-just-some-singlish-words-added-oxford-english-dictionary",
+  "type": "news",
+  "licence": "cited as reference only"
+ },
+ "smithsonian_jerk": {
+  "cite": "Smithsonian Magazine. A brief history of Jamaican jerk. Accessed December 2026.",
+  "url": "https://www.smithsonianmag.com/arts-culture/brief-history-jamaican-jerk-180976597/",
+  "type": "magazine",
+  "licence": "cited as reference only"
+ },
+ "saveur_au": {
+  "cite": "Saveur. An introduction to Australia's Indigenous ingredients. Accessed December 2026.",
+  "url": "https://www.saveur.com/australian-indigenous-native-ingredients",
+  "type": "magazine",
+  "licence": "cited as reference only"
+ },
+ "nz_tourism": {
+  "cite": "Tourism New Zealand. New Zealand's favourite food and drinks. Accessed December 2026.",
+  "url": "https://www.newzealand.com/uk/feature/favourite-new-zealand-foods/",
+  "type": "tourism board",
+  "licence": "cited as reference only"
+ },
+ "visitscotland": {
+  "cite": "VisitScotland. Traditional Scottish food. Accessed December 2026.",
+  "url": "https://www.visitscotland.com/things-to-do/food-drink/traditional-food",
+  "type": "tourism board",
+  "licence": "cited as reference only"
+ },
+ "louisiana": {
+  "cite": "Explore Louisiana. Cajun vs. Creole food: what is the difference? Accessed December 2026.",
+  "url": "https://www.explorelouisiana.com/articles/cajun-vs-creole-food-what-difference",
+  "type": "tourism board",
+  "licence": "cited as reference only"
+ },
+ "history_texmex": {
+  "cite": "Pruitt, Sarah. Tracing the history of Tex-Mex. History.com. Accessed December 2026.",
+  "url": "https://www.history.com/articles/tracing-the-history-of-tex-mex",
+  "type": "magazine",
+  "licence": "cited as reference only"
+ },
+ "hsw_southern": {
+  "cite": "HowStuffWorks. Ultimate guide to Southern food. Accessed December 2026.",
+  "url": "https://recipes.howstuffworks.com/southern-food.htm",
+  "type": "magazine",
+  "licence": "cited as reference only"
+ },
+ "wiki_british": {
+  "cite": "Wikipedia. British cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/British_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_irish": {
+  "cite": "Wikipedia. Irish cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Irish_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_newengland": {
+  "cite": "Wikipedia. Cuisine of New England. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Cuisine_of_New_England",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_california": {
+  "cite": "Wikipedia. California cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/California_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_singapore": {
+  "cite": "Wikipedia. Singaporean cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Singaporean_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_bbq": {
+  "cite": "Wikipedia. Barbecue in the United States. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/Barbecue_in_the_United_States",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ },
+ "wiki_southafrica": {
+  "cite": "Wikipedia. South African cuisine. Accessed December 2026.",
+  "url": "https://en.wikipedia.org/wiki/South_African_cuisine",
+  "type": "encyclopedia",
+  "licence": "CC BY-SA 4.0"
+ }
+}

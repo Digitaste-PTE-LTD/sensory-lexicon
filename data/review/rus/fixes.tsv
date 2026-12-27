@@ -1,0 +1,77 @@
+card	rus:анисовый	def	Со сладким холодящим запахом аниса: о микстуре от кашля, водке, пряниках.	"яблоках анис" is ungrammatical, and Anis is an apple variety that need not smell of aniseed
+card	rus:минеральный	ex	Белое лёгкое, минеральное, с лимонной кислинкой.	"лимонная кислота" is citric acid, the additive, not a lemony acidity
+card	rus:меловой	ex	После протеинового коктейля во рту остаётся неприятный меловой налёт.	"осадок во рту" is not said; a drink leaves a налёт in the mouth
+card	rus:нести	def	Безлично, с творительным падежом, о сильном и неприятном запахе: от него несёт табаком.	two colons in a row and a bare "с творительным" made it hard to read
+card	rus:подмороженный	def	Задетый морозом: овощи и ягоды от этого мягчеют, а картошка становится сладковатой.	"сладит" for "tastes sweet" is unusual and likely to be misread
+card	rus:потный	def	С запахом пота: о теле и одежде, а переносно о сыре, зире, неудачном вине.	"в переносе" does not mean figuratively; the sweaty spice is cumin (зира), not caraway (тмин)
+card	rus:пропитанный	ex	Медовик простоял ночь и стал мягким, хорошо пропитанным.	"стал" needs the instrumental in edited prose
+card	rus:пьянящий	ex	После дождя от сирени идёт пьянящий запах.	"пахнет так, что запах пьянящий" repeats itself and nobody would say it
+card	rus:лёгкий	ex	Летом хочется чего-то лёгкого, окрошки, например.	missing comma before the parenthetical "например"
+card	rus:фужерный	def	О духах, построенных на сочетании лаванды, дубового мха и кумарина.	"духах на сочетании" lacks the participle
+card	rus:шипровый	def	О духах, построенных на сочетании бергамота, дубового мха, лабданума и пачули.	"духах на сочетании" lacks the participle
+food	fd1557	name	Чаншаньское помело (цитрусовый гибрид)	the transcription "хую" is identical to a form of the strongest Russian obscenity
+food	fd0080	name	Польские вареники (пероги)	"пироги" are baked pies in Russian; pierogi are вареники
+food	fd1663	name	Банан писанг авак	misspelt: the variety is Pisang Awak
+food	fd1939	name	Бретонская галета	wrong gender: галета is feminine, as in fd3376
+food	fd2282	name	Шкварки из сала	wrong: смалец is the fat already rendered; cracklings are left from сало
+food	fd1044	name	Заливное	холодец is the jellied meat dish already given at fd2299; aspic is заливное
+food	fd2824	name	Бакальяу а браш (треска с картофелем и яйцом)	"по-бразски" is not a Russian word; Brás is a name
+food	it0649	name	Засахаренная вишня	коктейльная вишня is the maraschino cherry (fd1738), not a glacé cherry
+food	it1479	name	Сахарная глазурь	помадка is fondant or fudge (fd0546); icing is глазурь
+food	it0817	name	Зелёная кожура грецкого ореха	скорлупа is the hard shell, not the green husk
+food	it0411	name	Белый слой цитрусовой кожуры	мякоть is the pulp of the fruit, not the pith
+food	it0312	name	Жировое поседение шоколада	it is chocolate that is said to bloom, not cocoa butter
+food	it0327	name	Свежее яблоко	"сырое яблоко" is a literal translation
+food	it1036	name	Холодные овощи с заправкой	"заправленные овощи" is a literal translation
+food	it1038	name	Листовые овощи стир-фрай	зелень in cooking means dill, parsley and the like, not leafy vegetables
+food	fd0353	name	Листовые овощи с чесноком	same: зелень means herbs
+food	fd0379	name	Бланшированные листовые овощи	same: зелень means herbs
+food	fd0799	name	Жареные листовые овощи с чили	same: зелень means herbs
+food	it1337	name	Маш	the usual name, already used in fd0131, fd0480, fd0778, fd1878
+food	it0847	name	Суп из маша	same: маш is the word used elsewhere in the file
+food	it1281	name	Зира (кумин)	the usual name; fd0234 already has зира
+food	it1403	name	Гречка	гречиха is the plant in the field; the food is гречка
+food	it1223	name	Смесь пяти специй	the seasoning is always called a смесь; matches it1292
+food	it1583	name	Молоко из кешью	кешью does not decline, so "из" is needed; matches fd2403
+food	it1628	name	Индийский пейл-эль (IPA)	only a Latin abbreviation; matches fd0952 пейл-эль
+food	it1328	name	Арахисовые козинаки	козинаки is normally plural, as in fd1835
+food	fd0438	name	Козинаки из воздушного риса	козинаки is normally plural
+food	fd0544	name	Кунжутные козинаки	козинаки is normally plural
+food	fd1213	name	Кхао пад (тайский жареный рис)	same Thai word for rice as in fd1259 кхао сой
+food	fd1254	name	Бун бо Хюэ	Хюэ is a city and takes a capital
+food	fd1710	name	Груша яли	"груша я" reads as "pear I"; the variety is sold as яли
+food	fd2914	name	Капуста коллард	"колларда" is a genitive, as if Collard were a person
+food	fd2934	name	Неразваристый картофель	"восковой картофель" is a literal translation; неразваристый is the pair of рассыпчатый
+food	fd3103	name	Плосколистная петрушка	"плоская петрушка" is a literal translation; it is the leaf that is flat
+food	fd0799	name	Жареные листья батата	introductions
+food	it1395	name	Зерновые	introductions
+food	it1039	name	Гриб	introductions
+food	it0337	name	Мармелад QQ	introductions
+food	it1532	name	Молочная кислота	introductions
+food	it1968	name	Моющее средство	introductions
+food	it1969	name	Средство для стирки	introductions
+food	it0944	name	Молодой чеснок	introductions
+food	fd2891	name	Чесночные стрелки	introductions
+food	it0088	name	Соль со вкусом соевого соуса	introductions
+food	fd0792	name	Китайский ромэн (юмайцай)	introductions
+food	fd3005	name	Салат ромэн	introductions
+food	fd4142	name	Яйца, сваренные в чашечке	introductions
+food	fd0320	name	Моллюски с чесноком	introductions
+food	it1611	name	Дистиллят из сорго (гаолян)	introductions
+food	it1711	name	Ягнятина	introductions
+food	fd2628	name	Кюртёшкалач	introductions
+food	fd4651	name	Сабайон (дзабайоне)	introductions
+food	it1577	name	Молоко с двойной пенкой (Шуньдэ)	introductions
+food	fd3370	name	Флэпджек (овсяный батончик)	introductions
+food	fd3373	name	Джаффа-кейкс	introductions
+food	fd4578	name	Брутти ма буони (итальянское ореховое печенье)	introductions
+food	fd4524	name	Бат-бан (булочка с сахаром)	introductions
+food	fd4358	name	Латышские пирожки со шпиком	introductions
+food	fd3678	name	Суп из омара на молоке	introductions
+food	fd3223	name	Рулет с колбасным фаршем в слоёном тесте	introductions
+food	fd1020	name	Суп с ростками сои или маша	introductions
+food	fd0145	name	Суп с порфирой и яйцом	introductions
+food	fd1116	name	Фруктовый компот	introductions
+food	fd1092	name	Очищенные жареные семечки	introductions
+food	fd3563	name	Спам мусуби (гавайский онигири с консервированной свининой)	introductions
+food	fd0981	name	Рис с овощами и мясом в одном котле	introductions

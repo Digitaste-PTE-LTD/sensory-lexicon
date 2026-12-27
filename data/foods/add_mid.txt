@@ -1,0 +1,362 @@
+@ax95.s0
+柠檬饭/lemon rice:so,st,ci=米饭,柠檬汁,花生,芥末籽
+酸奶饭/curd rice:so,cold,st=米饭,酸奶,咖喱叶,芥末籽
+炒压扁米/poha:st,sa,spice=压扁米,洋葱,姜黄,花生
+扁豆焖饭/mujaddara:st,cara,sa=米饭,扁豆,洋葱
+中东倒扣饭/maqluba:st,meat,swsp=米饭,炸茄子,鸡肉,中东七香
+卡布萨鸡肉饭/kabsa:st,meat,swsp=巴斯马蒂香米,鸡肉,番茄,黑豆蔻
+也门曼迪烤肉饭/mandi:st,meat,smoke=巴斯马蒂香米,羊肉,小豆蔻
+约旦酸奶羊肉饭/mansaf:so,meat,dairy=羊肉,酸奶,米饭,杏仁
+埃及豆面饭/koshari:st,so,ho=米饭,扁豆,通心粉,番茄酱
+细面米饭/rice with vermicelli:st,fa,nut=米饭,细面条,黄油
+波斯锅巴/tahdig:cr,fa,st=巴斯马蒂香米,黄油,番红花
+波斯香草饭/sabzi polo:herb,st=巴斯马蒂香米,莳萝,欧芹,香菜
+土耳其鹰嘴豆饭/chickpea pilaf:st,fa,nut=米饭,鹰嘴豆,黄油
+塞内加尔鱼饭/thieboudienne:um,st,sea=米饭,鱼,番茄糊,胡萝卜
+@ax95.s1
+拉条子/laghman:ch,um,meat=面条,羊肉,青椒,番茄
+手抓肉面片/beshbarmak:meat,ch,um=羊肉,面粉,洋葱,马肉
+埃及白酱焗通心粉/macarona bechamel:st,dairy,meat=通心粉,白酱,肉馅
+海军通心粉/navy-style macaroni:st,meat,sa=通心粉,肉馅,洋葱
+@ax95.s2
+炸肉馅薄饼/chebureki:cr,ju,meat=面粉,羊肉,洋葱
+圆孔炸肉饼/belyashi:fa,meat,ju=面粉,肉馅,洋葱
+樱桃水饺/cherry varenyky:sw,so,ch=面粉,酸樱桃,白砂糖
+炸羊肉麦团/kibbeh:cr,meat,nut=布格麦,羊肉,洋葱,松子
+菠菜三角饼/spinach fatayer:so,bake,veg=面粉,菠菜,洋葱,盐肤木
+摩洛哥酥皮鸽肉派/pastilla:fl,sw,meat=薄饼皮,鸽肉,杏仁,肉桂
+炸豆馅饼/kachori:cr,spice,ho=面粉,绿豆,印度香料
+印度蒸米糕/idli:ai,so,st=米饭,黑吉豆
+@ax95.s3
+印度酥油饼/paratha:fl,bake,fa=全麦面粉,酥油
+土豆馅烤饼/aloo paratha:st,bake,spice=全麦面粉,土豆,酥油,孜然
+炸发面饼/bhatura:ai,ch,fa=面粉,酸奶
+蒜香馕/garlic naan:bake,fa,ch=馕,大蒜,黄油
+土豆馅多萨/masala dosa:cr,spice,st=多萨饼,土豆,洋葱,芥末籽
+碗形米饼/appam:ai,cr,trop=粘米粉,椰奶
+鹰嘴豆粉煎饼/besan chilla:sa,spice,nut=鹰嘴豆粉,洋葱,青辣椒
+印度肉卷饼/kati roll:meat,ho,ch=印度酥油饼,烤串,洋葱
+扎塔尔烤饼/manakish:herb,bake,sa=面粉,扎塔尔,橄榄油
+阿拉伯肉末饼/sfiha:meat,so,bake=面粉,羊肉,番茄,洋葱
+阿拉伯铁盘薄饼/saj bread:bake,ch=面粉
+埃及全麦饼/aish baladi:bake,ch,earth=全麦面粉,酵母
+土耳其肉末薄饼/lahmacun:cr,meat,spice=面粉,肉馅,番茄,洋葱
+土耳其煎馅薄饼/gözleme:bake,dairy,ch=面粉,菠菜,土耳其白奶酪
+土耳其咸面包/poğaça:bake,dairy,sa=面粉,酸奶,土耳其白奶酪
+土耳其烤肉卷/dürüm:meat,ch,sa=薄脆面饼,土耳其烤肉,番茄,洋葱
+土耳其鱼肉三明治/balık ekmek:sea,bake,ju=面包,鲭鱼,洋葱,生菜
+奥塞梯馅饼/Ossetian pie:dairy,bake,st=面粉,新鲜奶酪,土豆
+俄式薄煎饼/blini:bake,dairy,sm=面粉,牛奶,蛋,黄油
+俄式厚松饼/oladyi:ai,sw,so=面粉,开菲尔,蛋
+奶渣薄饼卷/cheese blintzes:sw,dairy,sm=俄式薄煎饼,夸克,酸奶油
+保加利亚奶酪酥饼/banitsa:fl,dairy,sa=薄饼皮,保加利亚白奶酪,蛋,酸奶
+匈牙利炸面饼/lángos:cr,fa,dairy=面粉,酸奶油,奶酪,大蒜
+波兰长条烤吐司/zapiekanka:bake,dairy,sa=法棍,蘑菇,融化奶酪,番茄沙司
+俄式面包圈/bublik:bake,ch,sw=面粉,罂粟籽
+辫子面包/challah:bake,sw,ai=面粉,蛋,蜂蜜
+英吉拉/injera:so,sp,ai=苔麸
+摩洛哥千层煎饼/msemen:fl,ch,fa=面粉,粗麦粉,黄油
+摩洛哥圆面包/khobz:bake,ch=面粉,粗麦粉
+乌干达蛋卷饼/Ugandan rolex:sa,ch,fa=印度薄饼,煎蛋卷,番茄,卷心菜
+南非面包咖喱/bunny chow:ho,spice,bake=白面包,羊肉,咖喱粉
+@ax95.s4
+印度豆米粥/khichdi:st,sm,spice=米饭,绿豆,姜黄,酥油
+粗麦咸粥/upma:st,gr,sa=粗麦粉,洋葱,芥末籽,咖喱叶
+麦肉糊/haleem:vi,meat,spice=小麦,牛肉,扁豆,炒洋葱
+大麦米粥/pearl barley porridge:ch,st=珍珠大麦,黄油
+南瓜小米甜粥/pumpkin millet porridge:sw,sm,dairy=小米,南瓜,牛奶
+乌加利玉米团/ugali:st,sk=玉米面
+富富/fufu:st,sk,sm=木薯,芭蕉
+捣山药团/pounded yam:st,sk,sm=山药
+加里木薯碎/garri:so,gr,cr=木薯
+木薯古斯米/attiéké:gr,so,st=木薯
+@ax96.s0
+罗望子胡椒汤/rasam:so,ho,hot=罗望子,番茄,黑胡椒,孜然
+藏式汤面/thukpa:hot,um,ch=面条,牛肉,萝卜,生姜
+黄麻叶汤/molokhia:sl,green,um=黄麻叶,鸡汤,大蒜,芫荽籽
+塔尔哈纳酸奶麦汤/tarhana soup:so,hot,ferm=酸奶,面粉,番茄,薄荷
+土耳其新娘汤/ezogelin soup:hot,so,herb=红扁豆,布格麦,番茄糊,薄荷
+波斯香草面汤/ash reshteh:herb,vi,so=面条,菠菜,芸豆,酸奶
+牛蹄汤/khash:ge,meat,hot=牛蹄,大蒜,盐
+格鲁吉亚牛肉米汤/kharcho:so,spice,hot=牛肉,米饭,核桃,酸李子酱
+中亚羊肉蔬菜汤/shurpa:meat,hot,fa=羊肉,土豆,胡萝卜,洋葱
+索良卡浓汤/solyanka:so,sa,smoke=烟熏肉,酸黄瓜,橄榄,番茄糊
+俄式鱼清汤/ukha:sea,um,hot=河鱼,土豆,莳萝,洋葱
+酸黄瓜大麦汤/rassolnik:so,sa,hot=酸黄瓜,珍珠大麦,牛肉,土豆
+格瓦斯冷汤/okroshka:cold,so,herb=格瓦斯,黄瓜,煮鸡蛋,香肠
+冷甜菜汤/cold beetroot soup:cold,so,earth=甜菜根,开菲尔,黄瓜,莳萝
+酸模汤/sorrel soup:so,green,hot=酸模,土豆,煮鸡蛋,酸奶油
+酸菜汤/sauerkraut soup:so,hot,meat=酸菜,猪肉,土豆
+波兰酸黑麦汤/żurek:so,smoke,hot=黑麦粉,香肠,煮鸡蛋,土豆
+肉丸汤/meatball soup:meat,hot,um=肉丸,土豆,胡萝卜,莳萝
+保加利亚酸奶黄瓜冷汤/tarator:cold,so,herb=酸奶,黄瓜,核桃,莳萝
+牛奶面条汤/milk noodle soup:sw,dairy,hot=牛奶,细面条,黄油
+瓜子浓汤/egusi soup:nut,ho,vi=甜瓜籽,菠菜,棕榈油,牛肉
+西非胡椒汤/pepper soup:ho,hot,meat=山羊肉,哈瓦那辣椒,生姜
+棕榈果汤/palm nut soup:fa,earth,ho=棕榈果,熏鱼,番茄,牛肉
+@ax96.s1
+埃及炖蚕豆/ful medames:me,earth,fa=蚕豆,橄榄油,孜然,柠檬汁
+酸奶鹰嘴豆碎饼/fatteh:so,cr,dairy=皮塔饼,鹰嘴豆,酸奶,松子
+羊肉蔬菜古斯米/couscous with lamb and vegetables:meat,veg,st=古斯米,羊肉,胡萝卜,鹰嘴豆
+肉丸鸡蛋塔吉/kefta tagine:meat,spice,so=肉丸,番茄,蛋,孜然
+波斯香草炖肉/ghormeh sabzi:herb,so,meat=羊肉,欧芹,芸豆,干青柠
+石榴核桃炖鸡/fesenjan:so,sw,nut=鸡肉,核桃,石榴糖蜜
+波斯羊肉豆锅/abgoosht:meat,hot,so=羊肉,鹰嘴豆,土豆,干青柠
+土耳其番茄炖白豆/kuru fasulye:me,um,hot=白豆,番茄糊,洋葱,黄油
+格鲁吉亚番茄炖鸡/chakhokhbili:so,herb,meat=鸡肉,番茄,洋葱,香菜
+格鲁吉亚炖芸豆/lobio:me,herb,spice=芸豆,核桃,洋葱,香菜
+俄式酸奶油牛肉/beef stroganoff:dairy,meat,sm=牛里脊,酸奶油,蘑菇,洋葱
+罐焖牛肉/pot-roasted beef with potatoes:meat,hot,st=牛肉,土豆,胡萝卜,蘑菇
+猎人炖肉/bigos:so,smoke,meat=酸菜,猪肉,香肠,干牛肝菌
+匈牙利红椒鸡/chicken paprikash:spice,dairy,meat=鸡肉,甜椒粉,酸奶油,洋葱
+卷心菜卷/stuffed cabbage rolls:meat,veg,so=卷心菜,肉馅,米饭,番茄酱
+埃塞炖鸡/doro wat:ho,meat,spice=鸡肉,洋葱,埃塞辣椒香料,煮鸡蛋
+埃塞鹰嘴豆糊/shiro wat:sm,ho,nut=鹰嘴豆粉,洋葱,大蒜,埃塞辣椒香料
+埃塞辣扁豆/misir wat:ho,me,spice=红扁豆,洋葱,埃塞辣椒香料
+柠檬洋葱鸡/chicken yassa:so,cara,meat=鸡肉,洋葱,柠檬汁,第戎芥末
+约鲁巴菠菜炖菜/efo riro:ho,um,green=菠菜,红甜椒,棕榈油,虾米
+棕榈油炖豆/red red:fa,ho,me=豇豆,棕榈油,番茄,炸甜芭蕉
+南非辣蔬菜豆/chakalaka:ho,so,spice=白豆,胡萝卜,青椒,咖喱粉
+@ax96.s3
+咖喱鸡/chicken curry:spice,ho,meat=鸡肉,洋葱,番茄,印度香料
+克什米尔炖羊肉/rogan josh:spice,meat,ho=羊肉,酸奶,辣椒粉,小豆蔻
+文达卢咖喱/vindaloo:ho,so,meat=猪肉,醋,干辣椒,大蒜
+奶油黑扁豆/dal makhani:sm,dairy,smoke=黑吉豆,芸豆,黄油,奶油
+芸豆咖喱/rajma:me,spice,hot=芸豆,番茄,洋葱,印度香料
+桑巴蔬菜豆汤/sambar:so,spice,hot=木豆,罗望子,辣木荚,阿魏
+酸奶豆粉咖喱/kadhi:so,sm,spice=酸奶,鹰嘴豆粉,葫芦巴,姜黄
+咖喱肉末/keema:meat,spice,ho=肉馅,豌豆,洋葱,印度香料
+慢炖牛腱咖喱/nihari:meat,spice,ge=牛腱,骨髓,生姜,印度香料
+鸡蛋咖喱/egg curry:spice,ho=煮鸡蛋,洋葱,番茄,姜黄
+咖喱虾/prawn curry:sea,spice,trop=虾,椰奶,姜黄,咖喱叶
+豌豆奶酪咖喱/matar paneer:dairy,spice,green=印度奶酪,豌豆,番茄,印度香料
+黄油番茄奶酪咖喱/paneer butter masala:dairy,sw,spice=印度奶酪,番茄,黄油,腰果
+铁锅咖喱鸡/chicken karahi:ho,spice,meat=鸡肉,番茄,生姜,青辣椒
+@ax97.s0
+印度肉末烤串/seekh kebab:meat,spice,smoke=羊肉,洋葱,生姜,印度香料
+香料烤鸡块/chicken tikka:meat,spice,smoke=鸡肉,酸奶,辣椒粉,印度香料
+印式中餐辣鸡/chilli chicken:ho,um,meat=鸡肉,青椒,酱油,青辣椒
+酸奶蒜香鸡肉串/shish tawook:meat,so,smoke=鸡肉,酸奶,大蒜,柠檬汁
+藏红花烤鸡串/joojeh kabab:meat,so,smoke=鸡肉,番红花,柠檬汁,洋葱
+波斯碎肉串/kabab koobideh:meat,ju,smoke=羊肉,洋葱,盐肤木
+辣味碎羊肉串/Adana kebab:meat,ho,smoke=羊肉,羊尾油,红甜椒,红辣椒碎
+酸奶番茄烤肉/İskender kebab:meat,dairy,so=土耳其烤肉,皮塔饼,番茄酱,酸奶
+土耳其肉饼/köfte:meat,spice,ju=肉馅,洋葱,面包糠,孜然
+土耳其蒜肠/sucuk:meat,spice,sa=牛肉,大蒜,孜然,红辣椒碎
+香料风干牛肉/pastirma:meat,spice,sa=牛肉,葫芦巴,辣椒粉,大蒜
+肉末酿茄子/karnıyarık:meat,mel,fa=茄子,肉馅,番茄,青椒
+慕萨卡/moussaka:meat,dairy,mel=茄子,肉馅,白酱,番茄
+盐肤木洋葱烤鸡饼/musakhan:so,meat,bake=鸡肉,盐肤木,洋葱,烙饼
+北非辣羊肉肠/merguez:meat,ho,spice=羊肉,辣椒粉酱,孜然
+俄式肉饼/kotlety:meat,ju,fa=肉馅,面包,洋葱
+医生香肠/doctor's sausage:meat,sm,sa=猪肉,牛肉,牛奶,蛋
+腌肥猪肉/salo:fa,sa,mel=肥肉,粗盐,大蒜
+波兰香肠/kielbasa:meat,smoke,sa=猪肉,大蒜,马郁兰
+巴尔干肉条/ćevapi:meat,smoke,ju=肉馅,大蒜,洋葱
+花生辣味烤牛肉串/suya:ho,nut,meat=牛肉,花生,辣椒粉,干姜
+霹雳霹雳烤鸡/piri-piri chicken:ho,so,meat=鸡肉,小米辣,柠檬汁,大蒜
+肯尼亚烤羊肉/nyama choma:meat,smoke,sa=山羊肉,盐
+南非农家肠/boerewors:meat,swsp,ju=牛肉,芫荽籽,肉豆蔻,醋
+山羊肉/goat meat:meat,ch,fib
+马肉/horse meat:meat,sw,ch
+@ax97.s1
+酿青口/midye dolma:sea,so,st=青口,米饭,松子,柠檬汁
+俄式咸鱼干/vobla:sa,ch,sea=河鱼,粗盐
+油浸小熏鱼/smoked sprats in oil:smoke,fa,sea=鲱鱼,葵花籽油
+红菜鲱鱼沙拉/dressed herring salad:earth,sa,sm=醋腌鲱鱼,甜菜根,土豆,蛋黄酱
+@ax97.s2
+土耳其番茄炒蛋/menemen:so,ju,ho=蛋,番茄,青椒,洋葱
+印度辣味炒蛋/egg bhurji:ho,spice,sa=蛋,洋葱,番茄,青辣椒
+俄式酿鸡蛋/stuffed eggs:sm,fa,sa=煮鸡蛋,蛋黄酱,黄芥末
+@ax97.s3
+烤茄子咖喱泥/baingan bharta:smoke,spice,sm=烤茄子,番茄,洋葱,青辣椒
+香料炒秋葵/bhindi masala:spice,sl,green=秋葵,洋葱,芫荽籽,姜黄
+孜然土豆/jeera aloo:st,spice=土豆,孜然,姜黄
+满洲花椰菜/gobi manchurian:ho,um,cr=花椰菜,酱油,大蒜,番茄沙司
+脆饼蔬菜沙拉/fattoush:so,cr,herb=皮塔饼,番茄,黄瓜,盐肤木
+香辣土豆块/batata harra:ho,st,herb=土豆,辣椒粉,大蒜,香菜
+橄榄油炖四季豆/green beans in olive oil:fa,so,veg=四季豆,番茄,橄榄油,洋葱
+橄榄油酿茄子/imam bayıldı:fa,sw,mel=茄子,洋葱,番茄,橄榄油
+牧羊人沙拉/shepherd's salad:so,ju,herb=番茄,黄瓜,洋葱,欧芹
+土耳其辣麦团/çiğ köfte:ho,ch,gr=布格麦,红椒膏,番茄糊,欧芹
+摩洛哥茄子番茄泥/zaalouk:spice,sm,fa=茄子,番茄,大蒜,孜然
+红菜丁沙拉/vinegret:earth,so,sw=甜菜根,土豆,酸黄瓜,酸菜
+含羞草鱼蛋沙拉/mimosa salad:sm,sea,fa=罐头金枪鱼,煮鸡蛋,土豆,蛋黄酱
+蟹棒玉米沙拉/crab stick salad:sw,ju,sm=蟹棒,甜玉米,煮鸡蛋,蛋黄酱
+高丽人胡萝卜丝/Korean-style carrot salad:ho,so,cr=胡萝卜,大蒜,芫荽籽,醋
+保加利亚奶酪沙拉/Shopska salad:so,dairy,ju=番茄,黄瓜,保加利亚白奶酪,青椒
+茄子蔬菜酱/eggplant caviar:sm,sw,fa=茄子,番茄,洋葱,胡萝卜
+西葫芦酱/squash caviar:sm,sw,veg=西葫芦,胡萝卜,洋葱,番茄糊
+炒羽衣甘蓝番茄/sukuma wiki:green,bi,sa=羽衣甘蓝,番茄,洋葱
+@ax98.s0
+印度炸菜丸/pakora:cr,spice,fa=鹰嘴豆粉,土豆,洋葱,青辣椒
+香料土豆饼/aloo tikki:cr,st,spice=土豆,豌豆,孜然
+土豆丸汉堡/vada pav:ho,st,bake=小圆面包,土豆,鹰嘴豆粉,大蒜
+蔬菜泥配面包/pav bhaji:spice,fa,sm=小圆面包,土豆,番茄,黄油
+鹰嘴豆配炸饼/chole bhature:spice,ch,fa=鹰嘴豆咖喱,炸发面饼,洋葱
+豆面咸甜圈/medu vada:cr,sa,ai=黑吉豆,黑胡椒,咖喱叶
+酸奶豆饼/dahi vada:so,cold,sw=黑吉豆,酸奶,罗望子甜酸酱,孜然
+酸奶脆片小吃/papdi chaat:cr,so,sw=苏打饼,酸奶,鹰嘴豆,罗望子甜酸酱
+古吉拉特蒸糕/dhokla:ai,so,sp=鹰嘴豆粉,酸奶,芥末籽
+烤奶酪串/paneer tikka:dairy,spice,smoke=印度奶酪,酸奶,青椒,印度香料
+斯里兰卡碎饼炒/kottu roti:ho,ch,spice=飞饼,卷心菜,蛋,咖喱粉
+埃及肉馅烤饼/hawawshi:cr,meat,spice=埃及全麦饼,肉馅,洋葱,青椒
+土耳其酿烤土豆/kumpir:st,dairy,hot=烤土豆,黄油,奶酪,甜玉米
+哈萨克炸面团/baursak:ai,fa,ch=面粉,牛奶,酵母
+奶渣煎饼/syrniki:dairy,sw,so=夸克,蛋,面粉
+炸豇豆饼/akara:cr,ho,fa=豇豆,洋葱,哈瓦那辣椒
+蒸豆糕/moin moin:sm,ho,um=豇豆,红甜椒,煮鸡蛋,洋葱
+炸甜芭蕉/fried sweet plantain:sw,fa,cara=芭蕉
+西非炸面球/puff-puff:sw,ai,fa=面粉,白砂糖,酵母
+东非炸面包/mandazi:sw,trop,ai=面粉,椰奶,小豆蔻
+@ax98.s2
+印度脆豆饼/papadum:cr,sa,spice=黑吉豆,黑胡椒
+鹰嘴豆粉细丝/sev:cr,sa,nut=鹰嘴豆粉,姜黄
+印度米粉脆圈/murukku:cr,sa,spice=粘米粉,黑吉豆,孜然
+印度什锦脆米/chivda:cr,sa,sw=压扁米,花生,咖喱叶,葡萄干
+蒌叶包/paan:herb,cool,as=槟榔,蒌叶,茴香籽,玫瑰酱
+俄式小圈饼/sushki:cr,bake,sw=面粉,罂粟籽
+蒜香黑麦面包脆/rye croutons:cr,sa,bake=黑麦面包,大蒜,葵花籽油
+芭蕉脆片/plantain chips:cr,sa,st=芭蕉,盐
+西非脆面丁/chin chin:cr,sw,fa=面粉,白砂糖,黄油,肉豆蔻
+巧克力奶渣条/glazed curd bar:sw,dairy,sm=夸克,巧克力,香草
+@ax99.s0
+椰枣酥饼/maamoul:me,sw,dry=粗麦粉,枣泥,黄油,玫瑰水
+中东酥油饼干/ghraybeh:mel,sw,fa=面粉,酥油,糖粉
+粗麦糖浆蛋糕/basbousa:sw,gr,ju=粗麦粉,糖浆,酸奶,椰蓉
+斋月夹馅煎饼/qatayef:sw,ch,dairy=面粉,凯玛克,核桃,糖浆
+蜂蜜芝麻炸花/chebakia:sw,cr,swsp=面粉,蜂蜜,芝麻,茴芹籽
+糖浆炸圈/jalebi:sw,cr,ju=面粉,糖浆,番红花
+糖浆炸面球/lokma:sw,cr,ai=面粉,糖浆,肉桂
+恰克恰克/chak-chak:sw,cr,sk=面粉,蛋,蜂蜜
+脆炸糖粉面片/angel wings:cr,sw,ai=面粉,蛋黄,糖粉
+鸟奶蛋糕/bird's milk cake:ai,sw,dairy=蛋白,黄油,炼乳,巧克力
+俄式土豆蛋糕/kartoshka cake:sw,sm,bake=饼干,炼乳,可可,黄油
+俄式蜜糖饼/pryanik:sw,swsp,bake=面粉,蜂蜜,果酱,姜饼香料
+奶渣圆面包/vatrushka:sw,dairy,bake=面粉,夸克,蛋
+奶渣焗糕/tvorog zapekanka:sw,dairy,sm=夸克,粗麦粉,蛋,葡萄干
+苹果松糕/sharlotka:sw,ai,pome=苹果,蛋,面粉
+炼乳核桃饼/oreshki:sw,cr,cara=面粉,焦糖牛奶酱,核桃
+俄式复活节面包/kulich:sw,bake,dry=面粉,蛋,葡萄干,糖霜
+波兰果酱甜甜圈/pączki:sw,fa,flower=面粉,玫瑰酱,糖霜
+罂粟籽卷/poppy seed roll:sw,nut,bake=面粉,罂粟籽,蜂蜜
+巧克力扭纹面包/babka:sw,bake,bi=面粉,巧克力,黄油
+烟囱卷/chimney cake:cara,cr,sw=面粉,白砂糖,核桃
+南非牛奶挞/milk tart:dairy,sw,swsp=牛奶,酥油派皮,蛋,肉桂
+@ax99.s1
+印度冰糕/kulfi:sw,cold,dairy=淡奶,开心果,小豆蔻
+奶油奶渣饼/ras malai:sw,dairy,sp=奶渣球,牛奶,小豆蔻,番红花
+胡萝卜甜糊/gajar ka halwa:sw,dairy,fa=胡萝卜,牛奶,酥油,小豆蔻
+粗麦甜糊/sooji halwa:sw,gr,fa=粗麦粉,酥油,白砂糖,小豆蔻
+中东牛奶冻/muhallebi:sw,sm,dairy=牛奶,淀粉,玫瑰水
+烤米布丁/sütlaç:sw,dairy,cara=米饭,牛奶,白砂糖
+诺亚布丁/ashure:sw,dry,ch=小麦,鹰嘴豆,杏干,葡萄干
+土耳其拉丝冰淇淋/dondurma:cold,ch,sw=牛奶,白砂糖,兰茎粉
+埃及面包奶布丁/umm ali:sw,dairy,hot=酥皮,牛奶,坚果,葡萄干
+奶渣复活节糕/paskha:sw,dairy,sm=夸克,奶油,葡萄干,蛋黄
+果汁羹/kissel:sw,so,vi=蔓越莓,淀粉,白砂糖
+@ax99.s2
+印度奶糖糕/barfi:sw,dairy,me=浓缩奶块,白砂糖,小豆蔻
+腰果糖片/kaju katli:sw,nut,sm=腰果,白砂糖
+鹰嘴豆粉甜球/besan laddu:sw,nut,fa=鹰嘴豆粉,酥油,白砂糖
+印度酥丝糖/soan papdi:fl,sw,mel=鹰嘴豆粉,白砂糖,酥油,开心果
+土耳其拉丝糖/pişmaniye:sw,mel,fib=面粉,白砂糖,黄油
+葡萄汁核桃串/churchkhela:sw,ch,nut=葡萄汁,核桃,面粉
+葵花籽酥糖/sunflower seed halva:sw,nut,mepow=瓜子,白砂糖
+俄式果泥棉花糖/zefir:sw,ai,pome=苹果泥,蛋白,白砂糖
+俄式苹果糕/pastila:sw,so,ai=苹果泥,蛋白,白砂糖
+奶牛软糖/krówki:sw,dairy,me=炼乳,黄油,白砂糖
+@ax59.s1
+印度粗红糖/jaggery:sw,cara,earth=甘蔗汁
+@ax60.s0
+浓缩奶块/khoya:dairy,sw,me=牛奶
+俄式烤牛奶/baked milk:dairy,cara,sw=牛奶
+@ax60.s1
+土耳其白奶酪/beyaz peynir:sa,dairy,sm=绵羊奶酪
+保加利亚白奶酪/sirene:sa,so,dairy=牛奶
+卡什卡瓦尔奶酪/kashkaval:sa,dairy,str=牛奶
+苏鲁古尼奶酪/sulguni:sa,str,dairy=牛奶
+烟熏辫子奶酪/chechil:smoke,sa,str=牛奶
+@ax60.s2
+烤牛奶酸奶/ryazhenka:so,cara,sm=俄式烤牛奶
+香料酪乳/masala chaas:so,spice,cold=酪乳,孜然,香菜
+芒果拉西/mango lassi:sw,trop,sm=芒果,酸奶
+@ax60.s3
+玫瑰奶细粉/falooda:sw,flower,cold=牛奶,玫瑰水,粉丝,冰淇淋
+姜黄牛奶/turmeric milk:earth,hot,dairy=牛奶,姜黄,黑胡椒,蜂蜜
+兰茎粉热奶/sahlab:hot,vi,sw=牛奶,兰茎粉,肉桂
+牛油果奶昔/avocado shake:sm,sw,dairy=牛油果,牛奶,白砂糖
+@ax61.s6
+克什米尔粉红茶/noon chai:sa,dairy,hot=绿茶,牛奶,小苏打,盐
+土耳其红茶/Turkish tea:as,hot,bi=红茶
+@ax58.s2
+阿拉伯咖啡/Arabic coffee:swsp,bi,hot=浅烘咖啡,小豆蔻
+南印度滤滴奶咖啡/South Indian filter coffee:bi,sw,dairy=咖啡,热牛奶,菊苣,白砂糖
+@ax46.s4
+青芒果饮/aam panna:so,sa,cold=青芒果,孜然,印度粗红糖
+@ax48.s3
+果干水/kompot:sw,dry,ju=苹果干,西梅干,白砂糖
+杏皮饮/apricot leather drink:sw,so,pome=杏脯,橙花水
+@ax45.s4
+莓果饮/mors:so,berry,sw=蔓越莓,越橘,白砂糖
+@ax44.s2
+印度咸青柠水/nimbu pani:so,sa,cold=青柠汁,饮用水,印度黑盐
+干青柠/dried lime:so,bi,ferm=青柠
+@ax44.s1
+薄荷柠檬冰饮/lemon mint juice:so,cool,cold=柠檬汁,薄荷,白砂糖
+@ax51.s3
+西非姜汁饮/West African ginger drink:ho,sw,cold=生姜,柠檬汁,白砂糖
+香料蜂蜜热饮/sbiten:sw,swsp,hot=蜂蜜,丁香,肉桂,生姜
+柳兰茶/fireweed tea:herb,flower,hot
+桦树汁/birch sap:sw,cold,wood
+龙蒿汽水/tarragon soda:sw,herb,fizz=龙蒿,苏打水
+@ax61.s3
+博萨/boza:so,sw,vi=小米,白砂糖
+@ax61.s2
+李子白兰地/slivovitz:ho,pome=李子
+@ax61.s4
+芜菁紫萝卜汁/şalgam:so,sa,earth=胡萝卜,芜菁,布格麦
+粉红腌芜菁/pink pickled turnips:so,cr,sa=芜菁,甜菜根,醋
+芒果腌菜/mango pickle:so,ho,sa=青芒果,芥子油,辣椒粉,葫芦巴
+腌番茄/pickled tomatoes:so,sa,ju=番茄,大蒜,莳萝
+罗望子甜酸酱/tamarind chutney:sw,so,vi=罗望子,印度粗红糖,干姜
+酸李子酱/tkemali:so,herb,ho=青梅,大蒜,香菜
+@ax56.s4
+核桃红椒酱/muhammara:nut,sw,ho=烤甜椒,核桃,石榴糖蜜,面包糠
+也门青辣酱/zhug:ho,herb,spice=青辣椒,香菜,大蒜,孜然
+高加索辣椒酱/adjika:ho,sa,herb=辣椒,大蒜,芫荽籽,盐
+红椒膏/Turkish pepper paste:sw,ho,sa=红甜椒,辣椒,盐
+蒜泥酱/toum:ho,ai,fa=大蒜,葵花籽油,柠檬汁
+@ax51.s4
+香菜薄荷酱/green chutney:herb,ho,so=香菜,薄荷,青辣椒,柠檬汁
+@ax46.s1
+椰蓉酱/coconut chutney:trop,ho,sm=椰子,青辣椒,芥末籽,咖喱叶
+@ax46.s0
+猴面包果/baobab fruit:so,mepow,as
+@ax56.s3
+独活草籽/ajwain:herb,ho,bi
+埃塞辣椒香料/berbere:ho,spice,swsp=辣椒粉,葫芦巴,芫荽籽,生姜
+@ax64.s3
+印度黑盐/kala namak:sa,metal
+@ax57.s1
+鹰嘴豆粉/gram flour:nut,mepow,earth=鹰嘴豆瓣
+鹰嘴豆瓣/chana dal:me,nut
+黑吉豆/urad dal:earth,sl
+木豆/pigeon peas:me,earth
+@ax57.s2
+甜瓜籽/egusi seeds:nut,fa
+@ax58.s1
+高粱/sorghum:gr,st,earth
+苔麸/teff:earth,gr,nut
+烤青麦/freekeh:smoke,ch,nut
+压扁米/flattened rice:st,gr
+粘米粉/rice flour:mepow,st
+全麦面粉/whole wheat flour:mepow,bake
+黑麦粉/rye flour:mepow,earth
+西米/sago:ch,st
+细面条/vermicelli noodles:st,sm
+@ax52.s3
+辣木荚/drumstick pods:fib,veg,green
+瓠瓜/bottle gourd:ju,veg
+@ax52.s4
+黄麻叶/jute leaves:sl,green

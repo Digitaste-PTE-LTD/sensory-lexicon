@@ -1,0 +1,34 @@
+{
+ "clean-cloying": {
+  "domain": "whole",
+  "zh": "清爽与腻",
+  "en": "Clean versus cloying",
+  "desc": {
+   "zh": "吃完之后口里是干净轻快，还是油、甜、重味赖着不走。它不是味道的浓淡，也不只是油脂的多少：酸、凉、萝卜泥能让浓的东西变清爽，甜和香过头也会腻。",
+   "en": "Whether a food leaves the mouth clean and light or whether fat, sugar and seasoning outstay their welcome. It is not intensity, nor only the amount of fat: acid, cold or grated radish can make a rich dish feel clean, and sweetness or perfume can cloy without any fat."
+  },
+  "words": [
+   "jpn:さっぱり",
+   "jpn:あっさり",
+   "jpn:すっきり",
+   "jpn:しつこい",
+   "jpn:くどい"
+  ],
+  "why": "ax65 grades strength, ax19.s3 only fat, ax43 only residue and ax69 the act of eating. Japanese has a full everyday set for this one axis, with the light end as praise and the heavy end as complaint. Mandarin 清爽, 净爽 and 腻 would sit here too."
+ },
+ "acrid-egumi": {
+  "domain": "chem",
+  "zh": "戟喉的涩麻",
+  "en": "Acrid throat-catch",
+  "desc": {
+   "zh": "没去净涩水的竹笋、芋头、菠菜、野菜带来的味道：又苦又涩，同时扎舌头、刺喉咙，与草酸盐、尿黑酸等有关。",
+   "en": "The harshness of undertreated bamboo shoots, taro, spinach and wild greens: bitter and drying at once, with a prickle on the tongue and a catch in the throat, linked to oxalates and homogentisic acid."
+  },
+  "words": [
+   "jpn:えぐい",
+   "jpn:灰汁",
+   "jpn:いがらっぽい"
+  ],
+  "why": "ax02 has only the bitter part, ax20 only the drying part, ax10.s2 throat burn belongs to chilli and ax11 goes to the nose. Japanese names the whole as one quality, and a basic kitchen step, 灰汁抜き, exists to remove it."
+ }
+}

@@ -1,0 +1,60 @@
+@ax100.s3
+长相思/Sauvignon Blanc:so,green,ferm;霞多丽/Chardonnay:sm,dairy,ferm;雷司令/Riesling:so,ci,ferm;赤霞珠/Cabernet Sauvignon:as,berry,ferm;梅洛/Merlot:sm,berry,ferm;黑皮诺/Pinot Noir:berry,so,ferm;西拉/Syrah:spice,berry,ferm;琼瑶浆/Gewürztraminer:flower,trop,ferm;夏布利/Chablis:so,sea,ferm;里奥哈/Rioja:as,swsp,ferm;巴罗洛/Barolo:as,flower,ferm;苏玳甜酒/Sauternes:sw,cara,ferm;卡瓦酒/cava:fizz,so,ferm;克雷芒/crémant:fizz,so,ferm;博若莱/Beaujolais:berry,so,ferm;果子利口酒/fruit liqueur:sw,berry,ferm;精酿啤酒/craft beer:bi,fizz,ferm;淡啤酒/light lager:fizz,ferm;淡色艾尔/pale ale:bi,ci,ferm;米烧酒/rice spirit:ferm;自酿酒/home-made spirit:ho,ferm;蛋黄酒/advocaat:sm,sw,dairy;单一麦芽威士忌/single malt whisky:smoke,ferm;黛绮莉/daiquiri:so,sw,berry;柠檬啤酒/shandy:fizz,sw,ci
+@ax100.s0
+泉水/spring water:none;井水/well water:none;开水/boiled water:hot;气泡矿泉水/sparkling mineral water:fizz;果味汽水/fruit soda:fizz,sw;石榴汁/pomegranate juice:so,as;桃汁/peach juice:sw,pome;西瓜汁/watermelon juice:sw,trop;芦荟饮料/aloe drink:sw,green;烧仙草/grass jelly drink:bi,ge,herb;香蕉牛奶/banana milk:sw,trop,dairy;椰棕汁/palm toddy:sw,so,ferm
+@ax100.s2
+精品咖啡/speciality coffee:so,flower,bake;日晒咖啡/natural-process coffee:berry,ferm,bake;水洗咖啡/washed coffee:so,ci,bake;过萃咖啡/over-extracted coffee:bi,as,bake;拿铁玛奇朵/latte macchiato:sm,bi,dairy;法压壶咖啡/French press coffee:bi,gr,bake;咖啡胶囊/capsule coffee:bi,bake;罗布斯塔咖啡/robusta coffee:bi,bake;阿拉比卡咖啡/arabica coffee:so,bake
+@ax95.s0
+剩饭/leftover rice:dryt,st;什锦饭/rice cooked with mixed ingredients:um,sa;竹筒饭/bamboo rice:sk,leaf;羊肉饭/lamb with rice:um,fa,meat;古斯米沙拉/couscous salad:gr,so;米饭沙拉/rice salad:so,cold
+@ax95.s1
+宽粉/wide starch noodles:ch,sl;汤面/noodle soup:um,hot;清汤面/plain noodles in broth:st,um;鸡汤面/chicken noodle soup:um,meat;螺旋意面/fusilli:sp,st;笔管面/penne:sp,st;意面沙拉/pasta salad:cold,so;粗面条/udon-style thick noodles:sp,ch;奶油意大利面/pasta in cream sauce:sm,fa,dairy
+@ax95.s2
+炸馄饨/fried wontons:cr,meat;白玉团子/rice flour dumplings:sp,sk;面包丸子/bread dumplings:st,ai;炸饺/deep-fried dumplings:cr,fa,meat;酸奶油水饺/varenyky:so,ch,dairy
+@ax95.s3
+小圆面包/bread rolls:ai,bake;面包棒/breadsticks:cr,bake;乡村面包/country bread:ch,so,bake;牛奶面包/milk bread:ai,sw,dairy;炸油饼/puri:cr,fa;印度烤饼/roti:ch,st;薄脆面饼/lavash:cr,st;奶酪馅饼/khachapuri:str,sa,dairy;酥皮肉派/meat pie:fl,um,meat;博雷克/börek:fl,sa,dairy;洛林咸派/quiche:sm,sa,dairy;咸味煎饼/savoury pancake:cr,sa,veg;土豆煎饼/potato pancakes:cr,fa
+@ax96.s0
+蔬菜清汤/vegetable soup:sw,veg;白菜汤/cabbage soup:so,veg;牛肉清汤/beef consommé:um,meat;罐头汤/tinned soup:sa,um;冬瓜汤/winter melon soup:ju,um;骨头汤/bone soup:um,fa,meat;奶油鸡汤/cream of chicken soup:sm,um,meat;豆芽汤/bean sprout soup:crunchy,um
+@ax96.s1
+秋葵炖菜/okra stew:sl,so,veg;扁豆炖菜/lentil stew:me,spice;奶油炖菜/cream stew:sm,um,dairy;炖牛脸肉/braised ox cheek:ge,um,meat;炖羊腿/braised lamb shank:fib,um,meat;莫莱鸡/chicken in mole:ho,bi,cara;三杯炖鸡/braised chicken with potatoes:me,um,meat
+@ax96.s3
+椰汁咖喱/coconut curry:ho,fa,trop;山羊咖喱/goat curry:ho,spice,meat;科尔玛/korma:sm,nut,swsp
+@ax97.s0
+菲力牛排/fillet steak:sm,ju,meat;肋眼牛排/ribeye steak:fa,ju,meat;胡椒牛排/pepper steak:ho,meat;手撕猪肉/pulled pork:fib,sw,smoke;油封鸭/duck confit:fa,sa,meat;烤鹅/roast goose:cr,fa,meat;火鸡胸/turkey breast:fib,dryt,meat;猪大肠/pork intestines:ch,fa,meat;鸡软骨/chicken cartilage:crunchy,meat;野猪肉/wild boar:fib,meat;野鸡/pheasant:fib,meat;野兔/hare:fib,meat;野鸭/wild duck:fib,meat;肉冻/aspic:ge,sa,meat;基辅鸡/chicken Kiev:cr,fa,meat;烤香肠/grilled sausage:smoke,sa,meat;恩杜亚/'nduja:ho,fa,meat;腌肉/marinated meat:sa,meat;瘦肉/lean pork:fib,meat;肥肉/fatty meat:fa,mel,meat;牛里脊/beef tenderloin:sm,meat;猪梅花/pork neck:ju,fa,meat;鸡柳/chicken tenders:cr,meat;贡丸/pork balls:sp,um,meat
+@ax97.s1
+金枪鱼腩/fatty tuna:mel,fa,sea;飞鱼籽/flying fish roe:bu,crunchy,sea;煮鳕鱼/poached cod:sm,sea;鳐鱼/skate:fib,sea;泥鳅/loach:earth,sea;河鱼/river fish:earth,sea;腌鳀鱼/salted anchovies:sa,um,sea;油浸金枪鱼/tuna in oil:fa,sa,sea;炸鳕鱼球/salt cod fritters:cr,sa,sea;海鲜拼盘/seafood platter:sw,cold,sea;醉虾/drunken shrimp:ferm,sw,sea;煎鱼/pan-fried fish:cr,fa,sea
+@ax97.s2
+咸蛋黄/salted egg yolk:sa,gr,fa;生鸡蛋/raw egg:sl,meat;滑蛋/soft scrambled eggs:sm,meat;流心蛋黄/runny egg yolk:vi,fa,meat;豆渣/soya pulp:dryt,nut;奶酪煎蛋/cheese omelette:sm,str,dairy
+@ax97.s3
+番茄沙拉/tomato salad:so,ju,veg;奥利维耶沙拉/Olivier salad:sm,sa,veg;奶酪土豆泥/aligot:str,sm,dairy;炸茄子/fried aubergine:fa,sm,veg;炸木薯/fried cassava:cr,st;焗花菜/cauliflower cheese:sm,dairy,veg;蒸红薯/steamed sweet potato:sw,me;蒸南瓜/steamed pumpkin:sw,sm;蒸土豆/steamed potato:me,st;腌菜拼盘/pickled vegetable plate:so,crunchy;薯角/potato wedges:cr,st;帕德龙青椒/Padrón peppers:green,sa;酸奶蘸酱/raita:so,cold,dairy
+@ax98.s0
+烤海鲜串/grilled skewered seafood:smoke,sea;灌肠/fried starch sausage:cr,sa;辣炸鸡/spicy fried chicken:cr,ho,meat;印度脆米小吃/bhel puri:cr,so,ho
+@ax98.s2
+玉米球/cheese puffs:ai,sa,dairy;海盐饼干/salted biscuits:cr,sa;果干混合包/trail mix:cr,sw,nut;槟榔/betel nut:as,ho;瓜子仁/roasted sunflower seeds:cr,sa,nut;无糖口香糖/sugar-free gum:cool,ch;谷物巧克力/chocolate with puffed cereal:cr,sw,bake
+@ax99.s0
+葡式蛋挞/Portuguese custard tart:fl,sm,cara;可露丽/canelés:cr,ch,cara;水果蛋糕/fruit cake:sw,dry,bake;熔岩巧克力蛋糕/molten chocolate cake:sw,bu,bake;三奶蛋糕/tres leches cake:ju,sw,dairy;日式芝士蛋糕/Japanese cheesecake:ai,sm,dairy;酸奶蛋糕/yoghurt cake:so,ai,dairy;酥饼干/shortbread:fl,fa,bake;软曲奇/soft cookies:ch,sw,bake;斑斓糕/pandan layer cake:sp,sw,leaf;木薯糕/cassava cake:sk,sw,trop;小点心/petits fours:sw,bake;焦糖饼干/speculaas:cr,swsp,cara;奶油裱花/buttercream:fa,sw,dairy;翻糖/fondant icing:sw,ch;巧克力甘纳许/chocolate ganache:sm,sw,bake;薄饼皮/filo pastry:cr,fl;酥油派皮/shortcrust pastry:fl,fa,bake;牛奶饼干/milk biscuits:sw,cr,dairy;凉糕/chilled rice cake:cold,sk,sw
+@ax99.s1
+水果果冻/fruit jelly:ge,sw,berry;果泥/fruit compote:sm,sw,pome;意式冰沙/granita:cold,gr,ci;奇亚籽布丁/chia pudding:sl,sm;香蕉船/banana split:cold,sw,trop;椰子冰淇淋/coconut ice cream:cold,sw,trop;木薯布丁/tapioca pudding:sl,sw;榅桲果冻/quince jelly:ge,sw,pome;寒天/agar jelly:ge
+@ax99.s2
+酒心巧克力/liqueur chocolates:sw,ferm,bake;朗姆酒球/rum balls:sw,ferm,bake;蜂窝脆糖/cinder toffee:cr,ai,cara;罗望子糖/tamarind sweets:so,sw,ho;草莓味糖/strawberry sweets:sw,berry;夹心硬糖/filled boiled sweets:sw,bu;代可可脂巧克力/compound chocolate:sw,waxy;汽水粉糖/sherbet powder:fizz,so;杏仁巧克力/chocolate-coated almonds:cr,nut,bake
+@ax101.s0
+辣酱/chilli sauce:ho,sa;沙拉酱/salad dressing:so,fa;糖醋汁/sweet and sour sauce:sw,so;奶油酱/cream sauce:sm,fa,dairy;黄油酱汁/butter sauce:fa,sm,dairy;红椒酱/ajvar:sw,smoke,veg;巧克力淋酱/chocolate sauce:sw,vi,bake;树莓酱汁/raspberry coulis:so,sw,berry;腌料/marinade:sa,so,herb;杏仁酱/almond butter:sk,nut;咖喱番茄酱/curry ketchup:sw,ho,spice;哈瓦那辣椒酱/habanero sauce:ho,trop;蘸料/dipping sauce:sa,um;莫莱酱/mole sauce:ho,bi,cara;墨鱼汁酱/squid ink sauce:um,sea
+@ax101.s1
+蒜粉/garlic powder:veg,sa;洋葱粉/onion powder:veg,sw;腌黄瓜汁/pickle brine:so,sa;红葱酥/fried shallots:cr,fa,veg;炸蒜酥/fried garlic:cr,fa,veg;鳄梨油/avocado oil:fa;榛子油/hazelnut oil:fa,nut;羊尾油/lamb tail fat:fa,meat;青葡萄汁/verjuice:so,berry;泡椒水/pickled chilli brine:ho,so;喜马拉雅粉盐/Himalayan salt:sa;细盐/fine salt:sa
+@ax52.s0
+韭葱/leeks:sw,veg
+@ax52.s4
+水芹/garden cress:ho;蕨菜/bracken shoots:sl,bi;酸模/sorrel:so
+@ax52.s5
+小洋蓟/baby artichokes:bi;臭豆/stink beans:bi,ferm;橡子冻/acorn jelly:ge,bi
+@ax46.s0
+涩柿子/astringent persimmon:as;酸果/tart fruit:so
+@ax51.s3
+椴树花茶/linden tea:sw,flower;洋甘菊茶/chamomile tea:sw,flower;止咳糖浆/cough syrup:sw,bi
+@ax60.s1
+硬质奶酪/hard cheese:um,gr;软质奶酪/soft cheese:sm;高山奶酪/alpine cheese:nut,um;塔雷吉奥/taleggio:sm,ferm;帕达诺/Grana Padano:um,gr;哈瓦蒂/Havarti:sm;夸克/quark:so,sm;芒斯特/Munster:sm,ferm;凯玛克/kaymak:fa,sm
+@ax58.s1
+大米/uncooked rice:st;斯佩尔特小麦/spelt:ch;苋菜籽/amaranth grain:gr;燕麦麸/oat bran:gr
+@ax59.s2
+蜂王浆/royal jelly:so,ho
+@ax64.s2
+海鲜沙拉/seafood salad:cold,sm

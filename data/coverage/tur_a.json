@@ -1,0 +1,512 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "tur:tatlı",
+   "tur:tatlılık",
+   "tur:şekersiz",
+   "tur:sade",
+   "tur:sek"
+  ],
+  "note": "sweet is built on tat, taste; the last three name its absence and carry the proposal not-sweet"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "tur:şekerli",
+   "tur:şerbetli",
+   "tur:kıtlama",
+   "tur:yandan çarklı"
+  ],
+  "note": "from sugar and syrup, with two set ways of taking sugar beside the drink; other sugars only as bal tadı, pekmez tadı"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "tatlandırıcı tadı (sweetener taste), sakarin tadı, meyan kökü tadı; pattern X tadı"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "tur:tatlımsı",
+   "tur:bal gibi",
+   "tur:şerbet gibi",
+   "tur:iç bayıltıcı",
+   "tur:içi bayılmak",
+   "tur:baymak",
+   "tur:az şekerli",
+   "tur:orta şekerli",
+   "tur:ballanmak"
+  ],
+  "note": "excess and degree well filled; no settled word for a clean light sweetness or for sweetness returning after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "tur:ekşi",
+   "tur:ekşilik",
+   "tur:ekşimek"
+  ],
+  "note": ""
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sitrik, malik, laktik, asetik asit are chemical names; coffee notes say elma asiditesi (apple acidity) and the like"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "tur:ekşili",
+   "tur:ekşimek",
+   "tur:fıkramak",
+   "tur:ham"
+  ],
+  "note": "soured on purpose, soured by standing, sour because unripe; nar ekşisi, sumak ekşisi, koruk name the agents; vinegary only as sirke gibi, and sirkemsi as an olive oil defect"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "tur:kamaşmak"
+  ],
+  "note": "a dedicated verb said of the teeth"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "tur:mayhoş",
+   "tur:tatlı ekşi",
+   "tur:ekşimsi",
+   "tur:asidite",
+   "tur:barut gibi"
+  ],
+  "note": "mayhoş, pleasantly tart, is central"
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "tur:acı",
+   "tur:acılık"
+  ],
+  "note": "bitter and chilli-hot share one word; see acı and acı#2"
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; kinin, kafein are only names of the compounds"
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "tur:acı kahve",
+   "tur:mırra",
+   "tur:zift gibi",
+   "tur:acımak"
+  ],
+  "note": "coffee and stewed tea, and the bitterness of rancid nuts; otherwise kahve acısı, badem acısı"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "tur:acımsı",
+   "tur:apacı",
+   "tur:zehir gibi",
+   "tur:kekre",
+   "tur:kekremsi"
+  ],
+  "note": "graded from slight to extreme; no word for a pleasant bitterness or one that turns sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "tur:tuzlu",
+   "tur:tuzsuz",
+   "tur:tatlı su"
+  ],
+  "note": "tatlı su, sweet water, is water without salt"
+ },
+ "ax03.s0": {
+  "status": "none",
+  "words": [],
+  "note": "kinds of salt are named (kaya tuzu, deniz tuzu) but give no taste word"
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "tur:salamura"
+  ],
+  "note": "brine-cured; sea and ham saltiness only as deniz tadı, pastırma gibi"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "tur:şap gibi",
+   "tur:kararında",
+   "tur:kekirav",
+   "tur:hararet vermek"
+  ],
+  "note": "inedibly salty, just right, and the thirst that follows; slightly salty is hafif tuzlu or the dictionary form tuzlumsu, not carded; salty-savoury has no word"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "tur:umami"
+  ],
+  "note": "professional loan; at home lezzetli is far wider"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "glutamat and Çin tuzu (Chinese salt) are names of the additive"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "et suyu tadı, mantar tadı, eski kaşar tadı"
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "checked; dolgun and lezzetli touch it but are not about umami"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; the nearest, gövdeli and yoğun, belong to body and intensity"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "tur:metalik"
+  ],
+  "note": "a fault on professional score sheets"
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "demir tadı, teneke tadı, kan tadı"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "no taste word"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "çiğ un tadı, un tadı, the warning about undercooked flour"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "tur:acı su"
+  ],
+  "note": "names the water, not a taste of calcium as such"
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "tur:kireçli",
+   "tur:acı su"
+  ],
+  "note": "said of water"
+ },
+ "ax09": {
+  "status": "unsure",
+  "words": [],
+  "note": "sabunumsu (soapy) appears in dairy teaching notes as a flavour fault; no everyday word found and alkali is chemistry"
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "karbonat tadı (too much bicarbonate), sabun tadı"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "tur:acı#2",
+   "tur:acılı",
+   "tur:yakıcı",
+   "tur:yakmak"
+  ],
+  "note": ""
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "tur:acılı",
+   "tur:biberli",
+   "tur:isot",
+   "tur:sert#2"
+  ],
+  "note": "chilli and strong drink; ginger and garlic heat only as zencefil acısı, sarımsak acısı"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "tur:acısız",
+   "tur:apacı",
+   "tur:acı#2",
+   "tur:zehir gibi"
+  ],
+  "note": "grades of heat when ordering are free phrases: az acılı, orta acılı, bol acılı"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "tur:yakıcılık",
+   "tur:yakmak",
+   "tur:yakıcı"
+  ],
+  "note": "yakıcılık is the throat burn of olive oil; lips and tongue tip have no word of their own"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "tur:genzini yakmak",
+   "tur:keskin"
+  ],
+  "note": "geniz, the back of the nose, is named in the phrase"
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "tur:genzini yakmak"
+  ],
+  "note": "used of mustard and raw onion alike; otherwise hardal tadı"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "tur:karıncalanmak"
+  ],
+  "note": "borrowed from skin and limbs; the sensation is not native to the kitchen"
+ },
+ "ax12.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; Siçuan biberi is only the product's name"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "tur:karıncalanmak"
+  ],
+  "note": ""
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "tur:uyuşmak"
+  ],
+  "note": ""
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; cloves are said to numb, but no word is tied to a stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "tur:ferahlatıcı",
+   "tur:serinletici"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "tur:mentollü"
+  ],
+  "note": "naneli is about the herb"
+ },
+ "ax14.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "nane ferahlığı, nane serinliği"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "tur:içini ısıtmak"
+  ],
+  "note": ""
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "tur:içini ısıtmak"
+  ],
+  "note": "said of hot soup, salep and ginger tea; no word tied to cinnamon or alcohol"
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "tur:gazlı"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "tur:asitli",
+   "tur:gazlı"
+  ],
+  "note": "popular speech calls fizz acid"
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "tur:gazı kaçmış"
+  ],
+  "note": "flat; fine or coarse bubbles only as ince kabarcıklı, a free phrase"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "tur:soğuk",
+   "tur:serinletici"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "tur:serin",
+   "tur:buz gibi",
+   "tur:soğuk",
+   "tur:oda sıcaklığında"
+  ],
+  "note": ""
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "tur:buzlu"
+  ],
+  "note": "other forms are product names: dondurma, bici bici, karsambaç"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "tur:sıcak",
+   "tur:ısıcak"
+  ],
+  "note": "one word for warm and hot"
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "tur:ılık",
+   "tur:kaynar",
+   "tur:oda sıcaklığında",
+   "tur:paşa çayı",
+   "tur:yakıcı"
+  ],
+  "note": "haşlak, scalding, is also in the dictionary, not carded"
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "tur:sımsıcak",
+   "tur:dumanı üstünde",
+   "tur:içini ısıtmak"
+  ],
+  "note": ""
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "tur:yoğun",
+   "tur:hafif",
+   "tur:yavan",
+   "tur:tatsız",
+   "tur:tatsız tuzsuz",
+   "tur:baharatlı",
+   "tur:kabak",
+   "tur:bulaşık suyu gibi",
+   "tur:sert#2",
+   "tur:keskin",
+   "tur:demli",
+   "tur:açık"
+  ],
+  "note": "both ends well filled; tea has its own pair"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "tur:gövdeli",
+   "tur:yumuşak içimli",
+   "tur:içimli",
+   "tur:ağır"
+  ],
+  "note": "from wine, coffee and drinking water; round is yuvarlak in wine writing, not carded"
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "tur:dengeli",
+   "tur:kararında",
+   "tur:orta şekerli",
+   "tur:tavşankanı"
+  ],
+  "note": "balance is well covered; layering has only the loan kompleks in wine writing"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "tur:kalıcı",
+   "tur:tadı damağında kalmak",
+   "tur:kıtlama"
+  ],
+  "note": "aftertaste as such is the phrase ağızda kalan tat; no word for returning sweetness"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "tur:iştah açıcı",
+   "tur:katık",
+   "tur:doyurucu",
+   "tur:midesine oturmak",
+   "tur:hararet kesmek",
+   "tur:hararet vermek",
+   "tur:baymak",
+   "tur:içi bayılmak",
+   "tur:iç bayıltıcı",
+   "tur:ağır",
+   "tur:hafif",
+   "tur:ferahlatıcı"
+  ],
+  "note": "very rich: appetite, bread, fullness, thirst, surfeit"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "tur:tat",
+   "tur:lezzet",
+   "tur:çeşni",
+   "tur:lezzetli",
+   "tur:leziz",
+   "tur:nefis",
+   "tur:parmaklarını yemek",
+   "tur:tatsız"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "tur:bayat",
+   "tur:yıllanmış",
+   "tur:ham",
+   "tur:ballanmak"
+  ],
+  "note": ""
+ }
+}

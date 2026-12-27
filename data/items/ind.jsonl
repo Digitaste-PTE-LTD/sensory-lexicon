@@ -1,0 +1,244 @@
+{"id": "ind:adem", "items": [{"id": "it0234", "rel": "names"}, {"id": "it0356", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "ind:adem#2", "items": [{"id": "it1394", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}]}
+{"id": "ind:aftertaste", "items": [{"id": "it0127", "rel": "names"}, {"id": "it0122", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it0400", "rel": "said_of"}]}
+{"id": "ind:air sadah", "items": [{"id": "it0146", "rel": "names"}, {"id": "it1953", "rel": "said_of"}]}
+{"id": "ind:air tawar", "items": [{"id": "it0349", "rel": "names"}, {"id": "it1913", "rel": "said_of"}]}
+{"id": "ind:alot", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}]}
+{"id": "ind:amis", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1893", "rel": "names"}, {"id": "it1892", "rel": "said_of"}, {"id": "it1737", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}]}
+{"id": "ind:ampas", "items": [{"id": "it1419", "rel": "said_of"}, {"id": "it0362", "rel": "said_of"}, {"id": "it0556", "rel": "said_of"}]}
+{"id": "ind:anta", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "ind:anyep", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "ind:anyir", "items": [{"id": "itx014", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it1745", "rel": "names"}, {"id": "it1892", "rel": "names"}, {"id": "it1744", "rel": "said_of"}, {"id": "it1704", "rel": "said_of"}]}
+{"id": "ind:apak", "items": [{"id": "it1060", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1099", "rel": "names"}, {"id": "it1098", "rel": "said_of"}, {"id": "it1095", "rel": "said_of"}]}
+{"id": "ind:aroma", "items": []}
+{"id": "ind:asam", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0546", "rel": "said_of"}, {"id": "it0433", "rel": "said_of"}, {"id": "it0516", "rel": "said_of"}]}
+{"id": "ind:asam manis", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0052", "rel": "names"}, {"id": "it0511", "rel": "said_of"}, {"id": "it0405", "rel": "said_of"}]}
+{"id": "ind:asam pedas", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0041", "rel": "said_of"}, {"id": "it1898", "rel": "said_of"}]}
+{"id": "ind:asin", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0085", "rel": "names"}, {"id": "it1905", "rel": "said_of"}, {"id": "it0097", "rel": "said_of"}]}
+{"id": "ind:bacin", "items": [{"id": "it1910", "rel": "cause"}, {"id": "itx017", "rel": "cause"}, {"id": "it1912", "rel": "names"}, {"id": "it1920", "rel": "said_of"}]}
+{"id": "ind:balado", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1243", "rel": "names"}, {"id": "it0161", "rel": "names"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "ind:bantat", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ind:basi", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it1693", "rel": "names"}, {"id": "it1694", "rel": "names"}, {"id": "it1695", "rel": "names"}, {"id": "it1562", "rel": "said_of"}]}
+{"id": "ind:bau", "items": []}
+{"id": "ind:bau asing", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1958", "rel": "said_of"}, {"id": "it1968", "rel": "said_of"}]}
+{"id": "ind:bau badan", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1786", "rel": "names"}, {"id": "it1785", "rel": "names"}]}
+{"id": "ind:bau kemenyan", "items": [{"id": "it1130", "rel": "names"}, {"id": "it1843", "rel": "names"}, {"id": "it1846", "rel": "said_of"}]}
+{"id": "ind:bau kencur", "items": [{"id": "it1273", "rel": "names"}]}
+{"id": "ind:bau ketek", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1786", "rel": "names"}, {"id": "it1785", "rel": "names"}]}
+{"id": "ind:bau matahari", "items": [{"id": "it1785", "rel": "names"}, {"id": "it1788", "rel": "said_of"}, {"id": "it1787", "rel": "said_of"}]}
+{"id": "ind:bau mulut", "items": [{"id": "itx015", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1789", "rel": "names"}]}
+{"id": "ind:bau tanah", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1061", "rel": "names"}, {"id": "it1062", "rel": "names"}]}
+{"id": "ind:beku", "items": [{"id": "it0236", "rel": "names"}, {"id": "it0237", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}]}
+{"id": "ind:benyek", "items": [{"id": "it1694", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it0561", "rel": "said_of"}]}
+{"id": "ind:berair", "items": [{"id": "it0301", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}, {"id": "it0538", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "ind:berbumbu", "items": [{"id": "it1287", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1757", "rel": "said_of"}]}
+{"id": "ind:berderai", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ind:bergerindil", "items": [{"id": "it1575", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "ind:berjamur", "items": [{"id": "it1088", "rel": "names"}, {"id": "it1089", "rel": "names"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ind:berlapis", "items": [{"id": "it0330", "rel": "said_of"}, {"id": "it0333", "rel": "said_of"}]}
+{"id": "ind:berlemak", "items": [{"id": "it0264", "rel": "names"}, {"id": "it0360", "rel": "said_of"}, {"id": "it0266", "rel": "names"}, {"id": "it1736", "rel": "said_of"}]}
+{"id": "ind:berlendir", "items": [{"id": "it0306", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}, {"id": "it0842", "rel": "said_of"}]}
+{"id": "ind:berminyak", "items": [{"id": "it0278", "rel": "names"}, {"id": "it0281", "rel": "names"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}]}
+{"id": "ind:berpasir", "items": [{"id": "it1927", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}]}
+{"id": "ind:bersarang", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it1449", "rel": "said_of"}]}
+{"id": "ind:berserat", "items": [{"id": "it0361", "rel": "said_of"}, {"id": "it0359", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it0363", "rel": "said_of"}]}
+{"id": "ind:bersoda", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0220", "rel": "names"}, {"id": "it0222", "rel": "names"}]}
+{"id": "ind:blendrang", "items": [{"id": "it1033", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}]}
+{"id": "ind:body", "items": [{"id": "it0124", "rel": "names"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:bonyok", "items": [{"id": "it0561", "rel": "said_of"}, {"id": "it0635", "rel": "said_of"}, {"id": "it1698", "rel": "said_of"}]}
+{"id": "ind:bosok", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it1670", "rel": "said_of"}]}
+{"id": "ind:burket", "items": [{"id": "itx063", "rel": "cause"}, {"id": "it1786", "rel": "names"}]}
+{"id": "ind:busuk", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1689", "rel": "cause"}, {"id": "it1695", "rel": "names"}, {"id": "it1759", "rel": "names"}, {"id": "it1698", "rel": "names"}]}
+{"id": "ind:campah", "items": [{"id": "it1029", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "ind:cemplang", "items": [{"id": "it1028", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}]}
+{"id": "ind:chewy", "items": [{"id": "it1445", "rel": "said_of"}, {"id": "it0332", "rel": "said_of"}]}
+{"id": "ind:cita rasa", "items": []}
+{"id": "ind:creamy", "items": [{"id": "it0276", "rel": "names"}, {"id": "it0273", "rel": "names"}, {"id": "it0531", "rel": "said_of"}, {"id": "it0550", "rel": "said_of"}, {"id": "it1578", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}]}
+{"id": "ind:dingin", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0240", "rel": "said_of"}, {"id": "it0243", "rel": "said_of"}]}
+{"id": "ind:earthy", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1061", "rel": "names"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ind:empuk", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}]}
+{"id": "ind:enak", "items": []}
+{"id": "ind:encer", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "ind:enek", "items": [{"id": "it0018", "rel": "names"}, {"id": "it0281", "rel": "names"}, {"id": "it0554", "rel": "said_of"}]}
+{"id": "ind:es", "items": [{"id": "it0237", "rel": "names"}, {"id": "it0239", "rel": "said_of"}, {"id": "it0243", "rel": "names"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "ind:floral", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0687", "rel": "names"}, {"id": "it0690", "rel": "names"}, {"id": "it1416", "rel": "said_of"}]}
+{"id": "ind:fluffy", "items": [{"id": "it0376", "rel": "names"}, {"id": "it0372", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}]}
+{"id": "ind:fruity", "items": [{"id": "itx004", "rel": "cause"}, {"id": "it0473", "rel": "names"}, {"id": "it1416", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ind:fudgy", "items": [{"id": "it1445", "rel": "said_of"}]}
+{"id": "ind:garing", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}, {"id": "it1904", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "ind:gatal", "items": [{"id": "itx066", "rel": "cause"}, {"id": "itx067", "rel": "cause"}, {"id": "it0979", "rel": "said_of"}, {"id": "it0361", "rel": "said_of"}]}
+{"id": "ind:gembur", "items": [{"id": "it1061", "rel": "said_of"}]}
+{"id": "ind:getas", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it1441", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "ind:getir", "items": [{"id": "it0059", "rel": "cause"}, {"id": "it0410", "rel": "said_of"}, {"id": "it0520", "rel": "said_of"}, {"id": "it0069", "rel": "said_of"}]}
+{"id": "ind:giung", "items": [{"id": "it0024", "rel": "names"}, {"id": "it0018", "rel": "names"}]}
+{"id": "ind:gosong", "items": [{"id": "it0071", "rel": "names"}, {"id": "it1807", "rel": "names"}, {"id": "it1389", "rel": "said_of"}, {"id": "it1867", "rel": "said_of"}]}
+{"id": "ind:gurih", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0100", "rel": "names"}, {"id": "it0554", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "ind:halus", "items": [{"id": "it0379", "rel": "said_of"}, {"id": "it0321", "rel": "said_of"}, {"id": "it0377", "rel": "said_of"}]}
+{"id": "ind:hambar", "items": [{"id": "it1028", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}]}
+{"id": "ind:hangat", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it1270", "rel": "said_of"}]}
+{"id": "ind:hangus", "items": [{"id": "it1807", "rel": "names"}, {"id": "it1389", "rel": "said_of"}, {"id": "it1867", "rel": "said_of"}, {"id": "it1859", "rel": "said_of"}]}
+{"id": "ind:harum", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0711", "rel": "said_of"}, {"id": "it0697", "rel": "said_of"}, {"id": "it1200", "rel": "said_of"}]}
+{"id": "ind:huh hah", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "ind:juicy", "items": [{"id": "it0303", "rel": "names"}, {"id": "it0302", "rel": "said_of"}, {"id": "it1755", "rel": "said_of"}]}
+{"id": "ind:kalis", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "ind:kasar", "items": [{"id": "it0365", "rel": "said_of"}, {"id": "it1413", "rel": "said_of"}, {"id": "it1366", "rel": "said_of"}]}
+{"id": "ind:kaya rempah", "items": [{"id": "it1230", "rel": "names"}, {"id": "it1227", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "ind:keasinan", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "ind:kebas", "items": [{"id": "it0196", "rel": "cause"}, {"id": "it0198", "rel": "cause"}, {"id": "it0237", "rel": "said_of"}]}
+{"id": "ind:kecut", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0047", "rel": "names"}, {"id": "it0042", "rel": "said_of"}, {"id": "it0045", "rel": "said_of"}]}
+{"id": "ind:kelat", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0290", "rel": "names"}, {"id": "it0066", "rel": "said_of"}]}
+{"id": "ind:kelu", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0196", "rel": "cause"}, {"id": "it0186", "rel": "said_of"}]}
+{"id": "ind:kemanisan", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0024", "rel": "names"}]}
+{"id": "ind:kemasam-masaman", "items": [{"id": "it0053", "rel": "names"}, {"id": "it1556", "rel": "said_of"}, {"id": "it0533", "rel": "said_of"}]}
+{"id": "ind:kental", "items": [{"id": "it0274", "rel": "said_of"}, {"id": "it0352", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}, {"id": "it0554", "rel": "said_of"}]}
+{"id": "ind:kenyal", "items": [{"id": "itx065", "rel": "cause"}, {"id": "itx060", "rel": "cause"}, {"id": "it0334", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}, {"id": "it0337", "rel": "said_of"}]}
+{"id": "ind:kepedasan", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it0175", "rel": "names"}]}
+{"id": "ind:keras", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0324", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}]}
+{"id": "ind:keras#2", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1834", "rel": "said_of"}]}
+{"id": "ind:kering", "items": [{"id": "it0297", "rel": "names"}, {"id": "it1371", "rel": "said_of"}, {"id": "it1904", "rel": "said_of"}]}
+{"id": "ind:kersai", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ind:kesat", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0290", "rel": "said_of"}, {"id": "it0287", "rel": "said_of"}]}
+{"id": "ind:kesemutan", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0192", "rel": "names"}, {"id": "it0193", "rel": "names"}]}
+{"id": "ind:kompak", "items": [{"id": "it1891", "rel": "said_of"}, {"id": "it1916", "rel": "said_of"}, {"id": "it1670", "rel": "said_of"}]}
+{"id": "ind:kopong", "items": [{"id": "it0531", "rel": "said_of"}, {"id": "it1452", "rel": "said_of"}, {"id": "it1572", "rel": "said_of"}]}
+{"id": "ind:krenyes", "items": [{"id": "it1009", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}]}
+{"id": "ind:kres", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}, {"id": "it0327", "rel": "said_of"}]}
+{"id": "ind:krispi", "items": [{"id": "it0328", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}]}
+{"id": "ind:kriuk", "items": [{"id": "it1373", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}, {"id": "it1432", "rel": "said_of"}]}
+{"id": "ind:kuat", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:langu", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it0835", "rel": "cause"}, {"id": "it0832", "rel": "names"}, {"id": "it1330", "rel": "said_of"}, {"id": "it1580", "rel": "said_of"}, {"id": "it0801", "rel": "said_of"}]}
+{"id": "ind:larut", "items": [{"id": "it0386", "rel": "said_of"}, {"id": "it0387", "rel": "said_of"}]}
+{"id": "ind:layu", "items": [{"id": "it1011", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}, {"id": "it0771", "rel": "names"}]}
+{"id": "ind:legit", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0532", "rel": "said_of"}, {"id": "it0341", "rel": "said_of"}, {"id": "it1476", "rel": "said_of"}]}
+{"id": "ind:lekoh", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:lemak", "items": [{"id": "it0554", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "ind:lembap", "items": [{"id": "it1376", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}]}
+{"id": "ind:lembek", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it0561", "rel": "said_of"}]}
+{"id": "ind:lembut", "items": [{"id": "it0321", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}]}
+{"id": "ind:lengket", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0346", "rel": "said_of"}, {"id": "it0396", "rel": "said_of"}]}
+{"id": "ind:level", "items": [{"id": "it0165", "rel": "names"}, {"id": "it0166", "rel": "names"}, {"id": "it0168", "rel": "names"}, {"id": "it0169", "rel": "names"}]}
+{"id": "ind:lezat", "items": []}
+{"id": "ind:liat", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}, {"id": "it0342", "rel": "said_of"}]}
+{"id": "ind:licin", "items": [{"id": "it0354", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}, {"id": "it0358", "rel": "said_of"}]}
+{"id": "ind:lidas", "items": [{"id": "itx067", "rel": "cause"}, {"id": "it0361", "rel": "said_of"}]}
+{"id": "ind:lodoh", "items": [{"id": "it0561", "rel": "said_of"}, {"id": "it0972", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}]}
+{"id": "ind:lumer", "items": [{"id": "it0393", "rel": "names"}, {"id": "it0381", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}, {"id": "it0380", "rel": "said_of"}]}
+{"id": "ind:lumer di mulut", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0381", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}]}
+{"id": "ind:lunak", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0561", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ind:maknyus", "items": []}
+{"id": "ind:manis", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0006", "rel": "names"}, {"id": "it0512", "rel": "said_of"}, {"id": "it1476", "rel": "said_of"}]}
+{"id": "ind:manis gurih", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0125", "rel": "names"}, {"id": "it0101", "rel": "names"}]}
+{"id": "ind:mantap", "items": []}
+{"id": "ind:masam", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it0035", "rel": "names"}, {"id": "it0533", "rel": "said_of"}]}
+{"id": "ind:masin", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0094", "rel": "names"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "ind:masir", "items": [{"id": "it0367", "rel": "said_of"}, {"id": "it0097", "rel": "said_of"}, {"id": "it0537", "rel": "said_of"}, {"id": "it0535", "rel": "said_of"}]}
+{"id": "ind:mati rasa", "items": [{"id": "it0198", "rel": "cause"}, {"id": "it0196", "rel": "cause"}, {"id": "it0200", "rel": "names"}]}
+{"id": "ind:medok", "items": [{"id": "it1287", "rel": "said_of"}, {"id": "it1227", "rel": "said_of"}]}
+{"id": "ind:megap-megap", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0168", "rel": "names"}]}
+{"id": "ind:melar", "items": [{"id": "it0338", "rel": "said_of"}]}
+{"id": "ind:meleleh", "items": [{"id": "it1526", "rel": "said_of"}, {"id": "it0381", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}]}
+{"id": "ind:melempem", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}, {"id": "it1431", "rel": "said_of"}]}
+{"id": "ind:membal", "items": [{"id": "it0334", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}]}
+{"id": "ind:mempur", "items": [{"id": "it0368", "rel": "names"}, {"id": "it0369", "rel": "said_of"}]}
+{"id": "ind:mencium", "items": []}
+{"id": "ind:mengembang", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1638", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ind:mengendus", "items": []}
+{"id": "ind:mengenyangkan", "items": [{"id": "it1388", "rel": "said_of"}, {"id": "it0344", "rel": "said_of"}]}
+{"id": "ind:menggelitik", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0228", "rel": "names"}, {"id": "it0226", "rel": "names"}]}
+{"id": "ind:menggetarkan lidah", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0195", "rel": "names"}, {"id": "it1262", "rel": "said_of"}]}
+{"id": "ind:menggigit", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0161", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}]}
+{"id": "ind:menggoyang lidah", "items": []}
+{"id": "ind:menggugah selera", "items": [{"id": "it0123", "rel": "names"}]}
+{"id": "ind:menggumpal", "items": [{"id": "it1562", "rel": "said_of"}, {"id": "it1575", "rel": "said_of"}, {"id": "it1519", "rel": "said_of"}]}
+{"id": "ind:menghangatkan", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it0158", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it1270", "rel": "said_of"}]}
+{"id": "ind:mengkal", "items": [{"id": "it0516", "rel": "said_of"}, {"id": "it0521", "rel": "said_of"}]}
+{"id": "ind:menguar", "items": []}
+{"id": "ind:menusuk hidung", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0531", "rel": "said_of"}, {"id": "it1920", "rel": "said_of"}, {"id": "it1965", "rel": "said_of"}]}
+{"id": "ind:menyengat", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it0181", "rel": "cause"}, {"id": "it0531", "rel": "said_of"}, {"id": "it1642", "rel": "said_of"}]}
+{"id": "ind:mercon", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0168", "rel": "names"}]}
+{"id": "ind:merekah", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it1337", "rel": "said_of"}, {"id": "it1335", "rel": "said_of"}, {"id": "it0978", "rel": "said_of"}]}
+{"id": "ind:meresap", "items": [{"id": "it1751", "rel": "said_of"}, {"id": "it1750", "rel": "said_of"}]}
+{"id": "ind:mersik", "items": [{"id": "it0328", "rel": "said_of"}, {"id": "it1904", "rel": "said_of"}, {"id": "it1919", "rel": "said_of"}]}
+{"id": "ind:micin", "items": [{"id": "it0105", "rel": "names"}]}
+{"id": "ind:minyak wangi", "items": [{"id": "it0759", "rel": "names"}]}
+{"id": "ind:moist", "items": [{"id": "it1445", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}, {"id": "it0566", "rel": "said_of"}]}
+{"id": "ind:mulur", "items": [{"id": "it0394", "rel": "said_of"}, {"id": "it0393", "rel": "said_of"}, {"id": "it0397", "rel": "said_of"}]}
+{"id": "ind:nagih", "items": [{"id": "it1431", "rel": "said_of"}, {"id": "it1298", "rel": "said_of"}]}
+{"id": "ind:nampol", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "ind:nano-nano", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0044", "rel": "said_of"}, {"id": "it0659", "rel": "said_of"}]}
+{"id": "ind:nasgitel", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:nendang", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "ind:netral", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}]}
+{"id": "ind:ngebul", "items": [{"id": "it0250", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ind:ngelotok", "items": [{"id": "it0529", "rel": "said_of"}, {"id": "it0528", "rel": "said_of"}]}
+{"id": "ind:ngeprul", "items": [{"id": "it1443", "rel": "said_of"}, {"id": "it0332", "rel": "said_of"}]}
+{"id": "ind:ngilu", "items": [{"id": "it0046", "rel": "names"}, {"id": "it0235", "rel": "names"}, {"id": "it0237", "rel": "said_of"}, {"id": "it0042", "rel": "said_of"}]}
+{"id": "ind:nikmat", "items": []}
+{"id": "ind:nutty", "items": [{"id": "it1354", "rel": "cause"}, {"id": "it1310", "rel": "names"}, {"id": "it1324", "rel": "names"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "ind:nyegrak", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0219", "rel": "cause"}, {"id": "it1244", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}]}
+{"id": "ind:nyemek", "items": [{"id": "it1287", "rel": "said_of"}]}
+{"id": "ind:nyes", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0210", "rel": "names"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "ind:original", "items": []}
+{"id": "ind:padat", "items": [{"id": "it1553", "rel": "said_of"}, {"id": "it1445", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}]}
+{"id": "ind:pahit", "items": [{"id": "it0055", "rel": "cause"}, {"id": "itx053", "rel": "cause"}, {"id": "it0054", "rel": "cause"}, {"id": "it0068", "rel": "said_of"}, {"id": "it0065", "rel": "said_of"}, {"id": "it0072", "rel": "said_of"}]}
+{"id": "ind:pahit#2", "items": [{"id": "it1411", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}]}
+{"id": "ind:panas", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0248", "rel": "names"}, {"id": "it0253", "rel": "said_of"}]}
+{"id": "ind:panas dalam", "items": [{"id": "it1432", "rel": "said_of"}, {"id": "it0531", "rel": "said_of"}]}
+{"id": "ind:panas#2", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0160", "rel": "names"}, {"id": "it0172", "rel": "names"}]}
+{"id": "ind:panas-panas", "items": [{"id": "it0254", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}]}
+{"id": "ind:pandan wangi", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it0888", "rel": "names"}, {"id": "it1390", "rel": "said_of"}]}
+{"id": "ind:pas", "items": []}
+{"id": "ind:payau", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1870", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "ind:pecah", "items": [{"id": "it0554", "rel": "said_of"}, {"id": "it0379", "rel": "said_of"}]}
+{"id": "ind:pecah di mulut", "items": [{"id": "it0389", "rel": "said_of"}, {"id": "it0390", "rel": "said_of"}, {"id": "it0392", "rel": "said_of"}]}
+{"id": "ind:pedar", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "names"}, {"id": "it0557", "rel": "said_of"}]}
+{"id": "ind:pedas", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1252", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "ind:pedas manis", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "ind:pekat", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}]}
+{"id": "ind:pengap", "items": [{"id": "it1092", "rel": "names"}, {"id": "it1095", "rel": "names"}, {"id": "it1096", "rel": "names"}]}
+{"id": "ind:pengar", "items": [{"id": "new:1-2-4-trithiolane", "rel": "cause"}, {"id": "it0950", "rel": "names"}]}
+{"id": "ind:pera", "items": [{"id": "itx064", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ind:perengus", "items": [{"id": "itx006", "rel": "cause"}, {"id": "itx007", "rel": "cause"}, {"id": "it1712", "rel": "names"}, {"id": "it1533", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "ind:perih", "items": [{"id": "it0182", "rel": "cause"}, {"id": "it0181", "rel": "cause"}, {"id": "it0183", "rel": "said_of"}, {"id": "it0948", "rel": "said_of"}]}
+{"id": "ind:pesing", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it1791", "rel": "names"}]}
+{"id": "ind:petrikor", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1063", "rel": "names"}]}
+{"id": "ind:plong", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it0213", "rel": "names"}, {"id": "it1270", "rel": "said_of"}]}
+{"id": "ind:pulen", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it1390", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "ind:rapuh", "items": [{"id": "it0332", "rel": "said_of"}, {"id": "it1441", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}]}
+{"id": "ind:rasa", "items": []}
+{"id": "ind:renyah", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it0326", "rel": "said_of"}, {"id": "it0327", "rel": "said_of"}]}
+{"id": "ind:renyah di luar lembut di dalam", "items": [{"id": "it1430", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1434", "rel": "said_of"}]}
+{"id": "ind:ringan", "items": [{"id": "it1416", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}]}
+{"id": "ind:rumahan", "items": []}
+{"id": "ind:sangit", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1389", "rel": "names"}, {"id": "it1807", "rel": "names"}, {"id": "it1580", "rel": "said_of"}]}
+{"id": "ind:sedap", "items": []}
+{"id": "ind:segar", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0201", "rel": "cause"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0553", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}]}
+{"id": "ind:seimbang", "items": [{"id": "it1411", "rel": "said_of"}]}
+{"id": "ind:sejuk", "items": [{"id": "it0234", "rel": "names"}, {"id": "it0553", "rel": "said_of"}]}
+{"id": "ind:selera", "items": []}
+{"id": "ind:semangit", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it1670", "rel": "names"}]}
+{"id": "ind:semerbak", "items": [{"id": "it0687", "rel": "said_of"}, {"id": "it0689", "rel": "said_of"}, {"id": "it1412", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "ind:semriwing", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0203", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0213", "rel": "names"}, {"id": "it0878", "rel": "said_of"}]}
+{"id": "ind:sengak", "items": [{"id": "it1293", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "it1642", "rel": "said_of"}]}
+{"id": "ind:sengir", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0410", "rel": "said_of"}, {"id": "it0434", "rel": "said_of"}]}
+{"id": "ind:senyar", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0410", "rel": "said_of"}, {"id": "it0160", "rel": "said_of"}]}
+{"id": "ind:sepa", "items": [{"id": "it0402", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it0443", "rel": "said_of"}]}
+{"id": "ind:sepah", "items": [{"id": "it0362", "rel": "said_of"}]}
+{"id": "ind:sepat", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0537", "rel": "said_of"}, {"id": "it0290", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:seret", "items": [{"id": "it0300", "rel": "names"}, {"id": "it1740", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it0975", "rel": "said_of"}, {"id": "it1377", "rel": "said_of"}]}
+{"id": "ind:setengah matang", "items": [{"id": "it1738", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "ind:smoky", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1797", "rel": "names"}, {"id": "it1820", "rel": "said_of"}, {"id": "it1756", "rel": "said_of"}]}
+{"id": "ind:suam-suam kuku", "items": [{"id": "it0249", "rel": "names"}, {"id": "it0256", "rel": "names"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "ind:suhu ruang", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0261", "rel": "said_of"}]}
+{"id": "ind:tajam", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0047", "rel": "names"}, {"id": "it1642", "rel": "said_of"}]}
+{"id": "ind:tak sedap", "items": [{"id": "it1695", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "ind:tawar", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "ind:tawar#2", "items": [{"id": "it0253", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:teh wangi", "items": [{"id": "it0780", "rel": "cause"}, {"id": "it0703", "rel": "names"}, {"id": "it0687", "rel": "names"}]}
+{"id": "ind:tengik", "items": [{"id": "it0834", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1352", "rel": "names"}, {"id": "it0557", "rel": "said_of"}, {"id": "it1435", "rel": "said_of"}]}
+{"id": "ind:tidak berasa", "items": [{"id": "it0349", "rel": "said_of"}]}
+{"id": "ind:tulang lunak", "items": [{"id": "it1901", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "ind:ulet", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "ind:umami", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0111", "rel": "said_of"}, {"id": "it1042", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "ind:wangi", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it1390", "rel": "said_of"}, {"id": "it0687", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "ind:wangi melati", "items": [{"id": "it0780", "rel": "cause"}, {"id": "it0782", "rel": "cause"}, {"id": "it0779", "rel": "cause"}, {"id": "it0687", "rel": "names"}, {"id": "it0703", "rel": "said_of"}]}

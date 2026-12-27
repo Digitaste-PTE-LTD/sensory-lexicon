@@ -1,0 +1,30 @@
+@ax58.s1
+大麦粉/barley flour:nut,earth
+紫玉米/purple corn:sw,earth
+@ax64.s1
+鲨鱼肉/shark meat:fib,sea
+@ax62.s3
+鸵鸟肉/ostrich meat:meat,metal
+豚鼠肉/guinea pig meat:fa,meat
+海豹肉/seal meat:fa,metal,sea
+@ax45.s0
+萨斯卡通莓/saskatoon berries:sw,berry,nut
+圆叶葡萄/muscadine grapes:sw,sk,berry
+@ax52.s4
+水叶菜/waterleaf:sl,green
+西非南瓜叶/fluted pumpkin leaves:green,earth
+买麻藤叶/okazi leaves:ch,green
+猴面包叶/baobab leaves:sl,green
+水花菜/waterblommetjies:green,so
+@ax53.s0
+海地黑菇/djon djon mushrooms:um,earth
+@ax57.s1
+非洲刺槐豆/African locust beans:sw,earth
+@ax57.s2
+西非野芒果籽/African wild mango seeds:sl,nut
+@ax52.s2
+假蕉/enset:st,sp
+@ax49.s3
+万寿菊花瓣/marigold petals:flower,bi,ci
+@ax97.s3
+公爵夫人土豆/duchess potatoes:bu,sm,bake=土豆,蛋黄,黄油

@@ -1,0 +1,67 @@
+{
+ "cui:tur:adana": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Güney Türkiye: Adana, Mersin",
+  "desc": "Kömür ateşinin ve acı biberin ovası. Zırhla kıyılan kuzu eti acı biberle yoğrulur, enli şişe sarılıp közde pişer; kuyruk yağı ateşe damlar, yanına sumaklı soğan konur. İçeceği şalgamdır: mayalanmış havucun mor, tuzlu ve ekşi suyu, isteyene acılısı. Bunaltıcı yazlarda sokakta rendelenmiş buzla bici bici satılır."
+ },
+ "cui:tur:antep": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Gaziantep, Güneydoğu Anadolu",
+  "desc": "Ülkenin en titiz şehir mutfaklarından biri. Burada nar ekşisinin, sumağın ve koruğun ekşisi birbirine karıştırılmaz. Biber salçası ile kuru biber kokulu bir acılık verir, minik köfteler yoğurtlu suda ağır ağır pişer. Yeşil altın fıstıktır: baklava ince ve çıtır olmalı, şerbeti de baymayacak ölçüde verilmelidir."
+ },
+ "cui:tur:doguanadolu": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Erzurum, Kars, Van",
+  "desc": "Uzun kışın hayvancı mutfağı: tereyağı, peynir, koyun ve kaz eti; önce ısıtsın, güç versin istenir. Cağ kebabı yatık şişte döner, cağ cağ servis edilir. Van kahvaltısında sofra peynirle dolar, otlu peynir tuzlu ve sarımsaklıdır. Kars'ın iri tekerlekler hâlinde sert peyniri ve balı ünlüdür. Çay sabahtan geceye kadar, ağızda tutulan şekerle kıtlama içilir."
+ },
+ "cui:tur:ege": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Batı Türkiye: İzmir, Aydın, Muğla",
+  "desc": "Zeytinyağının ve yabani otların mutfağı. Baharda dağdan bayırdan hindiba, ısırgan, deniz börülcesi toplanır; haşlanıp yağ ve limonla tatlandırılır: hafif acı, tuzlu, ferah. Erken hasat yağ acı olmalı, boğazı yakmalıdır. İncir dalında ballanır, beyaz peynirle domates bir öğündür. Et az, acı biber daha da azdır."
+ },
+ "cui:tur:hatay": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Türkiye'nin en güneyi, Antakya",
+  "desc": "Suriye sınırındaki bu ilin sofrası Doğu Akdeniz havası taşır: humus, közlenmiş patlıcan, zahter salatası, tuzlu yoğurt. Mezeler onar onar gelir; ekşi, acı ve zeytinyağı söz sahibidir. Biberli harç hamura sürülüp mahalle fırınına gönderilir. Künefe sıcak yenir; peyniri tuzsuz, şerbeti dışındadır."
+ },
+ "cui:tur:icanadolu": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Konya, Kayseri, Ankara, Çorum",
+  "desc": "Buğday yaylasının yemekleri: yufka, mantı, bulgur, et suyuna doğranmış ekmek. Hepsini tereyağı ile koyun eti ayakta tutar, amaç doyurmaktır. Tahıl ile yoğurdun mayalanıp kurutulmasıyla yapılan tarhana, ekşimsi ve iç ısıtan bir çorba olur. Kayseri pastırmasının sarımsaklı çemeni tuzlu ve keskindir. Öğünün aslı ekmektir, gerisi ona katıktır."
+ },
+ "cui:tur:istanbul": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "İstanbul",
+  "desc": "Boğaz'ın balığı, meyhane mezesi, zeytinyağlılar ve dört bir yandan gelmiş aşçılar. Meyhanede küçük tabaklar ağır ağır gelir, yanında su katılınca beyazlayan rakı içilir. Zeytinyağlılar oda sıcaklığında, hafif tatlımsı sunulur. Kahve isterken şekerini söylemek şarttır. Damak tadı yumuşaktır, ölçüyü sever."
+ },
+ "cui:tur:karadeniz": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Kuzey kıyısı: Trabzon, Rize, Ordu",
+  "desc": "Mısır unu, hamsi, karalahana ve tereyağı. Mısır unu ile peynir tereyağında eriyip uzayan, tuzlu ve çok doyurucu bir yemeğe dönüşür. Turşu soğuk yenmekle kalmaz, kavrulur da; en başta fasulye turşusu. Rize'nin yamaçları çaylıktır, çayın bardağa berrak kırmızı dökülmesi beklenir. Balıktan yalnızca taze olması istenir, baharat neredeyse hiç kullanılmaz."
+ },
+ "cui:tur:mardin": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Mardin ve Midyat, Güneydoğu Anadolu",
+  "desc": "Arapların, Kürtlerin, Süryanilerin ve Türklerin ortak mutfağı. Yenibahar, kakule, mahlep ve tarçın acı biberden önce gelir; erik ya da nar ete mayhoşluk katar. Süryani aileler sek ve buruk şarap yapar. Düğünün işareti badem şekeridir, mırra ise hem yasta hem konuk ağırlarken içilir."
+ },
+ "cui:tur:saray": {
+  "group": "Türkiye'nin tarihî mutfağı",
+  "region": "İstanbul",
+  "desc": "Saray mutfağından kalan üslupta et meyveyle buluşur, tatlı ekşiye yaslanır; badem, kuş üzümü ve tarçın hem tuzluda hem tatlıda yer alır. Tatlılar şerbetli hamur işleri ile sütlüler diye ikiye ayrılır. Şerbetler soğutulup içilir, sofra kahveyle kapanırdı. Bugün lokantalar eski tarifleri canlandırıyor: yumuşak, ev yemeğinden daha tatlı, neredeyse hiç acısız."
+ },
+ "cui:tur:sokak": {
+  "group": "Türkiye'de gündelik yemek",
+  "region": "Bütün Türkiye, en çok İstanbul ve İzmir",
+  "desc": "Ayakta yenenler: sabah simit, öğlen dürüm döner, gece geç saatte kokoreç, midye dolma ya da işkembe çorbası. Her siparişte “acılı mı, acısız mı?” diye sorulur, ardından limon ve pul biber gelir. Ekşisini turşu verir, ferahlığı ayran. Sıcak, çabuk ve tadı güçlü olsun istenir."
+ },
+ "cui:tur:trakya": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Türkiye'nin Avrupa yakası: Edirne, Tekirdağ, Kırklareli",
+  "desc": "Sığırın, koyunun, ayçiçeğinin ve bağların ovası; yemeklerinde Balkan havası vardır. Beyaz peynir salamurada olgunlaşıp tuzlu ve ekşimsi olur. Ciğer yaprak yaprak kesilip çıtır çıtır kızartılır, yanına kızarmış kuru biber konur. Tuzsuz taze peynir sıcakken tatlıya dönüşür. Ülke şarabının önemli bir bölümü burada yetişen üzümden gelir."
+ },
+ "cui:tur:urfa": {
+  "group": "Türkiye'nin yöresel mutfakları",
+  "region": "Şanlıurfa, Güneydoğu Anadolu",
+  "desc": "İsotun yurdu: acısı yavaş gelir, içinde isli ve kuru üzümü andıran bir tat taşır. Çiğ köfteyi yoğurmak ve biber yapar; ekşisi güneşte koyulaşan nar ekşisinden gelir, bunun da yanık kokmadan mayhoş olması istenir. Şaşırtıcı ama ızgara kebabı acısızdır. Konukluk bir yudum mırrayla, kaynata kaynata iyice acılaştırılmış kahveyle biter."
+ }
+}

@@ -1,0 +1,1290 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "eng:fatty",
+   "eng:greasy",
+   "eng:oily",
+   "eng:unctuous",
+   "eng:creamy"
+  ],
+  "note": "Well covered, mostly by words built on the fat's own name."
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:buttery"
+  ],
+  "note": "Name of fat plus -y or a noun phrase: buttery, lardy, tallowy, taste of olive oil. Only buttery is fully settled."
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "eng:rancid"
+  ],
+  "note": "Only the oxidised side has a word. Fatty acid taste itself has none; oleogustus is a coined scientific term, not in use."
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "eng:creamy",
+   "eng:velvety",
+   "eng:buttery"
+  ],
+  "note": "One word, exact fit."
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "eng:greasy",
+   "eng:oily",
+   "eng:unctuous",
+   "eng:fatty",
+   "eng:mouth-coating"
+  ],
+  "note": "Praise (unctuous) and blame (greasy) have separate words. No everyday word for lingering richness."
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "eng:astringent",
+   "eng:tannic"
+  ],
+  "note": "Exact but technical. Ordinary speakers say dry, bitter or puckery; there is no everyday word like Mandarin se. Tasters also say grippy."
+ },
+ "ax20.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:tannic"
+  ],
+  "note": "The substance is named: tannic. Tea, persimmon and walnut skin have no word."
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "eng:tannic",
+   "eng:chalky"
+  ],
+  "note": "Wine English grades tannins with borrowed texture words: silky, chalky, coarse, grippy, green."
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "eng:dry#2"
+  ],
+  "note": "Exact fit with a basic word. Drying and mouth-drying are the technical forms."
+ },
+ "ax21.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like flour). The quality words are on the parent axis."
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "eng:juicy",
+   "eng:succulent"
+  ],
+  "note": "Exact fit, one word, plus a more admiring second."
+ },
+ "ax22.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like watermelon). The quality words are on the parent axis."
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "eng:slippery",
+   "eng:slimy",
+   "eng:silky"
+  ],
+  "note": "Slippery is neutral and slimy hostile. No approving everyday word for mucilage; mucilaginous is technical."
+ },
+ "ax23.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like okra). The quality words are on the parent axis."
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "eng:waxy"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax24.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like cocoa butter bloom). The quality words are on the parent axis."
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "eng:chalky",
+   "eng:floury"
+  ],
+  "note": "Exact fit, one word; powdery is a near synonym without a card."
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like calcium tablet). The quality words are on the parent axis."
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "eng:hard",
+   "eng:firm",
+   "eng:soft",
+   "eng:bite",
+   "eng:squidgy",
+   "eng:mushy"
+  ],
+  "note": "No adjective for the axis itself, only for points along it."
+ },
+ "ax26.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like tofu). The quality words are on the parent axis."
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "eng:crisp",
+   "eng:crispy",
+   "eng:crunchy",
+   "eng:brittle",
+   "eng:crackly"
+  ],
+  "note": "Exact fit. English cuts the axis finer than the base, into crisp, crunchy and crackly."
+ },
+ "ax27.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like potato chips). The quality words are on the parent axis."
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "eng:flaky",
+   "eng:short",
+   "eng:crumbly"
+  ],
+  "note": "The base joins layers and crumbs; English splits them into flaky and crumbly, with short as the baker's word."
+ },
+ "ax28.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like puff pastry). The quality words are on the parent axis."
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "eng:springy",
+   "eng:bouncy",
+   "eng:rubbery"
+  ],
+  "note": "Exact fit with springy, but the word is mild, and the most frequent word, rubbery, is a complaint. Elastic is used of dough."
+ },
+ "ax29.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like fish ball). The quality words are on the parent axis."
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "eng:chewy",
+   "eng:tough",
+   "eng:leathery",
+   "eng:toothsome"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax30.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like beef jerky). The quality words are on the parent axis."
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "eng:sticky",
+   "eng:gooey",
+   "eng:claggy",
+   "eng:gummy"
+  ],
+  "note": "Exact fit with a rich set around it. Also gluey, tacky, without cards."
+ },
+ "ax31.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like glutinous rice). The quality words are on the parent axis."
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "eng:viscous",
+   "eng:thick",
+   "eng:thin",
+   "eng:runny",
+   "eng:syrupy",
+   "eng:gloopy"
+  ],
+  "note": "Viscous names the axis exactly, but only technically; daily speech uses thick and thin."
+ },
+ "ax32.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like water). The quality words are on the parent axis."
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "eng:gelatinous"
+  ],
+  "note": "Exact fit but faintly suspicious in tone. Wobbly and jellied are used for set desserts and cold savouries."
+ },
+ "ax33.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like jelly). The quality words are on the parent axis."
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "eng:fibrous",
+   "eng:stringy",
+   "eng:woody#2",
+   "eng:gristly"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax34.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like celery). The quality words are on the parent axis."
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "eng:gritty",
+   "eng:grainy",
+   "eng:sandy",
+   "eng:lumpy"
+  ],
+  "note": "Exact fit, one word; all are fault words except sandy among bakers."
+ },
+ "ax35.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like pear stone cells). The quality words are on the parent axis."
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "eng:mealy",
+   "eng:floury",
+   "eng:waxy#2"
+  ],
+  "note": "Exact fit, one word. The opposite pole, waxy, also has a word."
+ },
+ "ax36.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like floury potato). The quality words are on the parent axis."
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "eng:airy",
+   "eng:fluffy",
+   "eng:spongy"
+  ],
+  "note": "Aerated is the technical label; airy is the word in use. Also pillowy, frothy, foamy, light."
+ },
+ "ax37.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like sponge cake). The quality words are on the parent axis."
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "eng:smooth",
+   "eng:silky",
+   "eng:velvety",
+   "eng:creamy"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax38.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like velouté). The quality words are on the parent axis."
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "eng:melt-in-the-mouth",
+   "eng:gooey"
+  ],
+  "note": "Only a phrase names melting on the tongue. Melty describes cheese that melts well when heated."
+ },
+ "ax39.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like chocolate). The quality words are on the parent axis."
+ },
+ "ax40": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Speakers say it dissolves or melts, using the word for the previous axis."
+ },
+ "ax40.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like cotton candy). The quality words are on the parent axis."
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "eng:oozy",
+   "eng:runny"
+  ],
+  "note": "Only the slow end has words. The sudden burst of roe or a soup dumpling has none; speakers use verbs such as burst and pop."
+ },
+ "ax41.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like popping boba). The quality words are on the parent axis."
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "eng:stringy#2"
+  ],
+  "note": "One word, but it is the same word that condemns celery. Stretchy and cheese pull compete with it."
+ },
+ "ax42.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like mozzarella). The quality words are on the parent axis."
+ },
+ "ax43": {
+  "status": "word",
+  "words": [
+   "eng:mouth-coating"
+  ],
+  "note": "A technical compound. Lingering (part A) covers flavour, not film."
+ },
+ "ax43.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Exemplar foods: named by the food itself (like syrup film). The quality words are on the parent axis."
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "eng:citrusy"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Orangey exists but is informal and mostly about colour. Usually orange, orange peel, marmalade as nouns."
+ },
+ "ax44.s1": {
+  "status": "word",
+  "words": [
+   "eng:lemony"
+  ],
+  "note": "Exact fit: the one citrus with a fully settled adjective."
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Lime, lime zest; limey is rare and jocular."
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Grapefruit, bergamot, yuzu as nouns: notes of grapefruit."
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Citrusy stretched to cleaning products; zesty is about liveliness more than smell."
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [
+   "eng:fruity"
+  ],
+  "note": "Berry as a noun or modifier: berry fruit, red berries. Fruity covers it more broadly."
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Noun of the fruit: strawberry, raspberry; red fruit is the taster's cover term."
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Noun of the fruit; black fruit and cassis are the taster's cover terms. Catty is a brewers' word for the blackcurrant and tom-cat note."
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Noun of the fruit only."
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Grapey, for Muscat-like wine and grape sweets."
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Jammy, settled among wine tasters and usually slightly critical; no card written."
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [
+   "eng:fruity"
+  ],
+  "note": "Tropical, or tropical fruit, as a taster's modifier."
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Noun of the fruit: mango, pineapple, passion fruit."
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Coconut as a noun; coconutty is occasional."
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Banana as a noun; estery is the brewer's and distiller's general word."
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Melon as a noun; melony is listed on the beer wheel but rare elsewhere."
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Estery is the only general term, and it is a brewing and whisky word."
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [
+   "eng:fruity"
+  ],
+  "note": "Orchard fruit and stone fruit are taster's cover terms, both nouns."
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Peachy exists but usually means excellent; tasters say peach, apricot, cherry."
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Appley in cider and beer; otherwise apple, pear, quince as nouns."
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Stewed fruit, jam, compote as noun phrases."
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "Dried fruit as a noun phrase. No word for the smell class."
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Raisined is wine jargon for shrivelled grapes; otherwise raisin, prune, fig."
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Date as a noun. Jujube is unfamiliar to most speakers."
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression for salted or smoked sour plums. The foods arrived as translated or borrowed names."
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Christmas cake and fruitcake as comparisons; sherried in whisky."
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "eng:floral"
+  ],
+  "note": "Exact fit, one word; flowery is the everyday variant."
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Jasmine, orange blossom, honeysuckle as nouns; white flowers is the taster's cover phrase."
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Rose or rosewater as a noun. Rosy is about colour and mood, not smell."
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Lavender, violet, iris as nouns; Parma violets, a sweet, is a common British reference."
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Honeyed for the shared honey note; osmanthus has no English tradition."
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Elderflower, geranium, carnation as nouns."
+ },
+ "ax49.s5": {
+  "status": "word",
+  "words": [
+   "eng:musky"
+  ],
+  "note": "Only part of it: perfumed, soapy (part A) and powdery cover finished products."
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names only, apart from indolic in perfumery."
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "eng:green",
+   "eng:grassy",
+   "eng:herbaceous"
+  ],
+  "note": "Exact fit with a colour word used by tasters; in everyday speech green does not describe a smell."
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "eng:grassy"
+  ],
+  "note": "Exact fit, one word. Hay-like is the dried counterpart."
+ },
+ "ax50.s1": {
+  "status": "word",
+  "words": [
+   "eng:herbaceous"
+  ],
+  "note": "Close fit but technical; leafy is the plain alternative."
+ },
+ "ax50.s2": {
+  "status": "word",
+  "words": [
+   "eng:green"
+  ],
+  "note": "Green stands for unripe; beany covers raw soya and pea notes in trade use."
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names only."
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Nouns only: pea shoots, vine leaf, hedge."
+ },
+ "ax51": {
+  "status": "source_only",
+  "words": [
+   "eng:herbaceous"
+  ],
+  "note": "Herby and herbal, one for the kitchen, one for tea and medicine; listed as variants of herbaceous."
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Name of the herb; herby as cover word. Thymey is occasional."
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "eng:minty"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Borrowed plant names: lemongrass, shiso, pandan, curry leaf."
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "eng:medicinal"
+  ],
+  "note": "Partial and misleading: the English word means antiseptic, not dried roots and bark. Herbal covers the tisane side."
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Product names: pesto, cough sweets, bitters."
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [
+   "eng:herbaceous"
+  ],
+  "note": "Vegetal in wine and coffee, usually critical; no word for the pleasant smell of vegetables."
+ },
+ "ax52.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:sulphurous"
+  ],
+  "note": "Garlicky and oniony, both everyday."
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:sulphurous"
+  ],
+  "note": "Cabbagey, everyday and always a complaint."
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Nouns: carrot, parsnip, potato."
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [
+   "eng:herbaceous"
+  ],
+  "note": "Nouns: green pepper, tomato leaf, sweetcorn. Herbaceous covers the pepper note in wine."
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Nouns: celery, spinach."
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "Nouns: asparagus, olive, artichoke."
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "eng:earthy",
+   "eng:musty"
+  ],
+  "note": "The axis joins two things that English keeps apart, fresh soil and stale damp."
+ },
+ "ax53.s0": {
+  "status": "word",
+  "words": [
+   "eng:earthy"
+  ],
+  "note": "Shared with soil; mushroomy is the -y form."
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "eng:earthy",
+   "eng:petrichor",
+   "eng:dank"
+  ],
+  "note": "Exact fit, plus a rare noun that names one smell only."
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "eng:earthy"
+  ],
+  "note": "Same word as for soil."
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "eng:musty",
+   "eng:fusty",
+   "eng:stale",
+   "eng:corked"
+  ],
+  "note": "Exact fit with a true abstract word. Mouldy is the source word for visible mould."
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [
+   "eng:dank"
+  ],
+  "note": "Cave, compost as nouns; dank for the damp side."
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "eng:woody"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "eng:resinous"
+  ],
+  "note": "Exact fit; piney is the everyday form."
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "eng:oaky",
+   "eng:woody"
+  ],
+  "note": "Only oak has its own settled adjective, through wine. Cedar and sandalwood stay nouns."
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Perfumery nouns: vetiver, oakmoss, guaiac."
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Leathery, papery, cardboard: regular source forms."
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Forest floor as a wine phrase."
+ },
+ "ax55": {
+  "status": "source_only",
+  "words": [
+   "eng:spicy"
+  ],
+  "note": "Spicy (part A) must serve both warm spice and chilli heat; sweet spice, baking spice and warm spice are the ways round it."
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Cinnamony is occasional; cinnamon, clove and nutmeg as nouns. Phenolic in beer for clove."
+ },
+ "ax55.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Aniseedy in British use, licorice or liquorice as a noun."
+ },
+ "ax55.s2": {
+  "status": "source_only",
+  "words": [
+   "eng:oaky"
+  ],
+  "note": "Vanilla as noun and modifier."
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Mixed spice, pumpkin spice, chai: names of blends."
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "Spiced plus the food: spiced rum, spiced apple."
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "eng:pungent"
+  ],
+  "note": "Pungent names the strength, spicy and peppery (part A) name the source."
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Chilli, smoked paprika as nouns; spicy or hot for the sensation (part A)."
+ },
+ "ax56.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:peppery"
+  ],
+  "note": "Peppery, settled everyday word; card in part A."
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Gingery and mustardy, both regular."
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Cumin, fenugreek as nouns; curryish is loose."
+ },
+ "ax56.s4": {
+  "status": "word",
+  "words": [
+   "eng:pungent"
+  ],
+  "note": "Good fit; the word can praise or blame."
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "eng:nutty"
+  ],
+  "note": "Exact fit, one word, very widely used."
+ },
+ "ax57.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:nutty"
+  ],
+  "note": "Almond, hazelnut, walnut as nouns; marzipan for bitter almond."
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:nutty"
+  ],
+  "note": "Peanutty is informal; beany is the trade word for soya."
+ },
+ "ax57.s2": {
+  "status": "source_only",
+  "words": [
+   "eng:oily"
+  ],
+  "note": "Sesame, linseed as nouns."
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "eng:rancid",
+   "eng:nutty"
+  ],
+  "note": "Covers nuts gone rancid; the raw and roasted states are only raw and toasted."
+ },
+ "ax58": {
+  "status": "source_only",
+  "words": [
+   "eng:toasty"
+  ],
+  "note": "No single word for the smell of baking and roasting. Speakers name the thing: smells of fresh bread, of roasting meat."
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "eng:toasty"
+  ],
+  "note": "Close fit. Also bready, and biscuity in Britain."
+ },
+ "ax58.s1": {
+  "status": "word",
+  "words": [
+   "eng:malty"
+  ],
+  "note": "Only malt has a settled word. Cooked rice has none; popcorn is the taster's comparison."
+ },
+ "ax58.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Roasty in beer and coffee; chocolatey, coffee-like."
+ },
+ "ax58.s3": {
+  "status": "none",
+  "words": [],
+  "note": "No settled smell word for frying. Greasy describes the residue, and people say it smells of chips or of frying."
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [
+   "eng:buttery"
+  ],
+  "note": "Biscuity, buttery, and names of cakes."
+ },
+ "ax59": {
+  "status": "source_only",
+  "words": [],
+  "note": "Caramelly, toffee-ish: regular source forms, none dominant."
+ },
+ "ax59.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Caramelly and butterscotch."
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [
+   "eng:syrupy"
+  ],
+  "note": "Treacly in Britain, molasses in North America, syrupy for texture as much as smell."
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "Honeyed, literary and used by tasters."
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Candyfloss, boiled sweets, bubblegum as nouns; confected is a wine term of blame."
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [
+   "eng:burnt"
+  ],
+  "note": "Caramelised plus the food."
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "Chemical names only."
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "eng:buttery",
+   "eng:cheesy"
+  ],
+  "note": "No word for dairy smell as a class; milky and creamy lean towards taste and texture. Milk itself has no strong smell word like Mandarin naixiang."
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "eng:buttery"
+  ],
+  "note": "Butter only; milky is mostly about looks and taste."
+ },
+ "ax60.s1": {
+  "status": "word",
+  "words": [
+   "eng:cheesy"
+  ],
+  "note": "Exact fit, one word, also said of feet."
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [
+   "eng:off"
+  ],
+  "note": "Yoghurty, and lactic as the technical word; sour or off for spoiled milk."
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "Custardy and names of desserts."
+ },
+ "ax60.s4": {
+  "status": "none",
+  "words": [],
+  "note": "Too recent; the drinks are named, and beany is used for soya faults."
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "eng:funky",
+   "eng:yeasty",
+   "eng:off"
+  ],
+  "note": "No everyday word for fermented smell in general. Funky fills the gap for fans, fermented is a plain statement of process."
+ },
+ "ax61.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:bouquet",
+   "eng:nose"
+  ],
+  "note": "Winey and vinous; nose and bouquet name wine smell without describing it."
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression. These drinks are described with borrowed names or fruit words."
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [
+   "eng:boozy"
+  ],
+  "note": "Boozy (part A) for strong drink in general; whisky and rum as nouns."
+ },
+ "ax61.s3": {
+  "status": "word",
+  "words": [
+   "eng:yeasty",
+   "eng:malty"
+  ],
+  "note": "Exact fit; hoppy is the third settled brewery word."
+ },
+ "ax61.s4": {
+  "status": "source_only",
+  "words": [
+   "eng:vinegary"
+  ],
+  "note": "Vinegary (part A); pickled smells are named by the food."
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word for soy-sauce or bean-paste smell. Soy and miso are nouns; tasters say savoury or umami."
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [
+   "eng:malty",
+   "eng:tannic"
+  ],
+  "note": "Tea as a noun; tasters compare with other things. Tannic and malty describe black tea."
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "eng:sulphurous",
+   "eng:skunky"
+  ],
+  "note": "Sulphur side only. Solventy and nail-varnish remover are the source forms for the other half; reductive is a wine term."
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "eng:putrid",
+   "eng:off",
+   "eng:fetid"
+  ],
+  "note": "Several true abstract words. Mandarin sou, sour spoiled grain, has no match; sour or off is used."
+ },
+ "ax62": {
+  "status": "word",
+  "words": [
+   "eng:meaty",
+   "eng:gamy"
+  ],
+  "note": "Exact fit for cooked meat, one word."
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "eng:gamy",
+   "eng:meaty"
+  ],
+  "note": "Gamy covers venison and strong lamb. No separate word for mutton smell (Mandarin shan)."
+ },
+ "ax62.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "Eggy, everyday; chicken as a noun."
+ },
+ "ax62.s2": {
+  "status": "none",
+  "words": [],
+  "note": "No everyday word. Livery is rare and ambiguous; blood is called metallic (part A)."
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "eng:meaty"
+  ],
+  "note": "Same word as the axis; savoury (part A) is the praise word for cooking smells."
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "eng:barnyard",
+   "eng:musky",
+   "eng:gamy"
+  ],
+  "note": "Barnyard and animalic are professional; musky is everyday."
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "eng:rank",
+   "eng:smelly",
+   "eng:stench"
+  ],
+  "note": "No word names body smell alone except sweaty; the general bad-smell words are used, plus the initials BO."
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "eng:smoky",
+   "eng:burnt",
+   "eng:acrid"
+  ],
+  "note": "Exact fit, one word."
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "eng:burnt",
+   "eng:acrid",
+   "eng:smoky"
+  ],
+  "note": "Pleasant and unpleasant smoke have separate words."
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "eng:smoky",
+   "eng:peaty"
+  ],
+  "note": "Exact fit; peaty is a whisky word."
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [
+   "eng:smoky"
+  ],
+  "note": "Tobacco, cigar box as nouns; smoky for rooms and clothes."
+ },
+ "ax63.s3": {
+  "status": "source_only",
+  "words": [
+   "eng:sulphurous"
+  ],
+  "note": "Incense as a noun; a struck match for sulphur."
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "eng:acrid"
+  ],
+  "note": "Acrid names the harsh side; burnt rubber and exhaust are noun phrases."
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "eng:fishy",
+   "eng:flinty"
+  ],
+  "note": "The axis joins sea, stone and petrol; English has no word for the whole."
+ },
+ "ax64.s0": {
+  "status": "source_only",
+  "words": [
+   "eng:briny"
+  ],
+  "note": "Briny (part A), mostly about salt; smells of the sea is the usual praise. Maritime in whisky."
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "eng:fishy"
+  ],
+  "note": "Exact fit, one word, nearly always a complaint."
+ },
+ "ax64.s2": {
+  "status": "none",
+  "words": [],
+  "note": "No settled word. Shellfish are named; briny is borrowed for oysters."
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "eng:flinty"
+  ],
+  "note": "Flinty is traditional and wine-only; mineral is the newer, vaguer word."
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "eng:medicinal"
+  ],
+  "note": "Covers antiseptic only. Petrolly for Riesling, plasticky and soapy are source forms."
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "No word. Crisp covers part of it for lettuce or cucumber, and refreshing (part A) covers the effect, but nothing names a clean, brisk, cling-free bite."
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "eng:tender",
+   "eng:tough",
+   "eng:al dente",
+   "eng:fall-off-the-bone"
+  ],
+  "note": "Both ends have basic one-word names. Doneness is split off into its own scale (rare, medium, well done), and young vegetables are said to be young or tender."
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "eng:dense",
+   "eng:stodgy",
+   "eng:doughy",
+   "eng:crumbly",
+   "eng:gummy"
+  ],
+  "note": "Dense is an exact fit for the tight end. The loose end is shared out among crumbly, light and fluffy; there is no word like Mandarin song."
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "eng:moist"
+  ],
+  "note": "Exact fit, one word, chiefly of cake and roast meat."
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "eng:soggy",
+   "eng:limp",
+   "eng:stale"
+  ],
+  "note": "Exact fit for damp softening. The leathery stage of biscuits left out is only stale or gone soft."
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "eng:bitty",
+   "eng:stringy"
+  ],
+  "note": "Only the bad side has words, and they are about bits in the food more than residue after chewing. Nothing praises food that leaves none."
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "eng:claggy"
+  ],
+  "note": "Partial: claggy implies hard to swallow. No adjective for food that goes down easily; the phrases are goes down easily and slips down."
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "eng:crusty"
+  ],
+  "note": "Partial: crusty implies a soft inside. The contrast itself is a free phrase, crisp on the outside, soft in the middle, not a fixed word."
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "eng:crunchy",
+   "eng:crackly",
+   "eng:snap",
+   "eng:squeaky",
+   "eng:squelchy"
+  ],
+  "note": "English also turns sound words into texture words, and does so readily."
+ }
+}

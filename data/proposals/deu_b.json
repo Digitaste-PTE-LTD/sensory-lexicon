@@ -1,0 +1,45 @@
+{
+ "underbaked": {
+  "domain": "texture",
+  "zh": "没烤透的湿实",
+  "en": "Underbaked, damp and dense",
+  "desc": {
+   "zh": "面包、蛋糕没烤透或没发起来，里面湿、实、粘，切面发亮。",
+   "en": "Bread or cake that has not baked through or not risen: wet, dense and sticky inside, with a glassy cut."
+  },
+  "words": [
+   "deu:klitschig",
+   "deu:speckig",
+   "deu:teigig"
+  ],
+  "why": "ax74 grades how tightly any food holds together and ax31 how it clings, but neither says that the heat was too little. German has several regional words for this one bakery fault. Brazilian solado and abatumado and Mandarin talk of steamed bread that failed to rise would sit here too."
+ },
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡胀发软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "面包、挞底、面衣等吸进汤汁或水分，软塌失形。",
+   "en": "Bread, pastry or batter that has taken up liquid and gone soft and shapeless."
+  },
+  "words": [
+   "deu:durchgeweicht",
+   "deu:gatschig"
+  ],
+  "why": "Same key as the Japanese part B proposal, which it supports. German separates a real soaking (durchgeweicht) from crispness lost to damp air (pappig, letschert), which is ax76."
+ },
+ "texture-general": {
+  "domain": "texture",
+  "zh": "口感统称",
+  "en": "General texture terms",
+  "desc": {
+   "zh": "统称质地和口感的名词，不说是哪一种。",
+   "en": "Cover nouns for how a food feels, which do not say which texture is meant."
+  },
+  "words": [
+   "deu:Konsistenz",
+   "deu:Mundgefühl"
+  ],
+  "why": "Same key as the Japanese part B proposal, which it supports. ax70 holds cover terms for taste and smell only."
+ }
+}

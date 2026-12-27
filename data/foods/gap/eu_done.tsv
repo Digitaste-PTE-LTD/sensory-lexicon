@@ -1,0 +1,451 @@
+Ballokume	add	阿尔巴尼亚玉米黄油饼干
+Gibanica	add	塞尔维亚奶酪蛋酥皮饼
+Proja	add	塞尔维亚玉米糕
+Tufahije	add	波斯尼亚核桃酿苹果
+Pasulj	add	塞尔维亚熏肉炖白豆
+Msabbaha	add	整粒鹰嘴豆芝麻酱
+Linzer torte	add	林茨果酱挞
+Milk-cream strudel	add	奥地利奶渣奶油卷
+Punschkrapfen	add	奥地利朗姆酒粉霜小蛋糕
+Schaumrolle	add	奥地利蛋白霜酥皮筒
+Vienna bread	add	维也纳面包
+Mohnflesserl	add	奥地利罂粟籽辫子小面包
+Wiener schnitzel	have	fd0238
+Vanillerostbraten	add	奥地利蒜香煎牛排
+Nut roll	add	核桃馅面包卷
+Apple dumpling	add	酥皮包苹果
+Marillenknödel	add	奥地利杏子团子
+Vienna sausage	have	fd0282
+Cremeschnitte	add	卡仕达方块酥
+Belgian waffle	have	it1374
+Pistolet	add	比利时脆皮小圆面包
+Waterzooi	add	根特奶油炖鸡
+Currant bun	add	英式葡萄干小圆面包
+Zoervleis	add	林堡酸甜炖肉
+Mocotó	add	巴西牛蹄豆子炖
+Zelnik	add	马其顿菠菜奶酪酥饼
+Saffron bun	add	瑞典藏红花圣诞面包
+Paprenjak	add	克罗地亚胡椒蜂蜜饼干
+Soparnik	add	达尔马提亚甜菜叶馅饼
+Češnovka	add	克罗地亚蒜味香肠
+Zagorski štrukli	add	克罗地亚奶酪面卷
+Kotlovina	add	克罗地亚铁盘焖猪排
+Meso 'z tiblice	add	克罗地亚猪油封存猪肉
+Međimurska gibanica	add	梅吉穆列四馅千层糕
+Grahova pretepena juha	add	克罗地亚酸奶油豆汤
+Pašticada	add	达尔马提亚酸甜炖牛肉
+Turoš	add	克罗地亚红椒奶酪锥
+Fisherman's soup	add	匈牙利红椒鱼汤
+Frittella	add	威尼斯炸葡萄干面球
+Brudet	add	亚得里亚番茄炖鱼
+Kulen	add	斯拉沃尼亚红椒香肠
+Kroštule	have	fd2616
+Fritaja	add	伊斯特拉野芦笋炒蛋饼
+Krofne	have	fd3367
+Chocolate-coated marshmallow treats	add	巧克力裹蛋白软糖球
+Royal Dansk	skip	brand product (tinned butter cookies)
+Rugbrød	add	丹麦全谷黑麦面包
+Rullepølse	add	丹麦香料五花肉卷
+Rød pølse	add	丹麦红皮水煮肠
+Kringlea	add	北欧扭结酥
+Limpa	add	瑞典香料黑麦面包
+Medisterpølse	add	丹麦丁香猪肉粗肠
+Steak and kidney pudding	add	牛肉腰子蒸布丁
+Fat rascal	add	约克郡果干岩石司康
+Animal cracker	add	动物饼干
+Bath Oliver	add	巴斯奶酪配饼
+Charcoal biscuit	add	食用炭黑饼干
+Gingerbread man	have	it1444
+Nice biscuit	add	椰香糖粒饼干
+Shrewsbury cake	add	什鲁斯伯里柠檬饼干
+Bakewell pudding	add	贝克韦尔杏仁布丁
+Bacon and egg pie	add	培根鸡蛋派
+Butter pie	add	兰开夏土豆洋葱派
+Chess pie	add	美国南方糖蛋派
+Corned beef pie	add	咸牛肉土豆派
+Curry pie	add	咖喱肉派
+Homity pie	add	英式土豆韭葱奶酪派
+Manchester tart	add	曼彻斯特卡仕达椰丝挞
+Meat and potato pie	add	英式肉末土豆派
+Melton Mowbray pork pie	have	fd2293
+Scotch pie	add	苏格兰羊肉小派
+Stargazy pie	add	仰望星空派
+Steak pie	add	英式牛肉派
+Barm cake	add	兰开夏软圆面包
+Cottage loaf	add	英式葫芦形面包
+Chorley cake	add	乔利葡萄干酥饼
+Bath bun	add	巴斯糖粒甜面包
+Sally Lunn bun	add	莎莉伦大圆面包
+Pie and peas	add	肉派配豌豆糊
+Wensleydale cheese	have	fd2356
+Hot water crust pastry	add	热水油酥皮
+Huff paste	skip	medieval wrapping crust of flour and water, usually not eaten
+Colston bun	add	布里斯托尔果干香料面包
+Penny bun	skip	named after its price, no one recipe; also a name of porcini
+Bara brith	add	威尔士茶渍果干面包
+Pottage	add	英式谷物蔬菜浓汤
+Black pudding	have	fd0276
+Milk roll	have	fd1003
+Chicken and mushroom pie	add	鸡肉蘑菇派
+Rhubarb pie	add	大黄派
+Runeberg torte	add	鲁内贝格杏仁朗姆小蛋糕
+Kalakukko	add	芬兰黑麦面包包鱼
+Karelian pasty	add	卡累利阿米馅黑麦饼
+Rieska	add	芬兰大麦薄面包
+Läskisoosi	add	芬兰五花肉浓汁
+Rössypottu	add	奥卢血肠土豆炖
+Porkkanalaatikko	add	芬兰胡萝卜米饭焗
+Lanttusupikas	add	芬兰芜菁甘蓝黑麦馅饼
+Egg butter	add	芬兰鸡蛋黄油酱
+Joulutorttu	add	芬兰星形梅酱酥
+Teurgoule	add	诺曼底肉桂烤米布丁
+Bredele	add	阿尔萨斯圣诞小饼干
+Countess	skip	little known butter biscuit (kontès), make not settled beyond plain shortbread
+Sablé	add	法式沙布雷饼干
+Sandie	add	碧根果沙粒酥饼
+Bichon au citron	add	法式柠檬酱酥饺
+Chouquette	add	珍珠糖小泡芙
+Choux pastry	add	泡芙面糊
+Conversation tart	add	法式糖霜杏仁奶油挞
+Crêpes Suzette	add	橙香火焰可丽饼
+Cronut	add	可颂甜甜圈
+Croquembouche	add	焦糖泡芙塔
+Flaugnarde	add	法式苹果烤面糊布丁
+Gâteau Basque	add	巴斯克奶油馅蛋糕
+Jésuite	add	法式杏仁奶油三角酥
+Kouign-amann	add	布列塔尼焦糖黄油酥
+Paris–Brest	add	巴黎布雷斯特车轮泡芙
+Pithivier	add	皮蒂维耶杏仁酥饼
+Profiterole	add	热巧克力酱小泡芙
+Puits d'amour	add	法式焦糖奶油酥盅
+Viennoiserie	skip	word for a category of baked goods
+Fougasse	add	普罗旺斯叶形面包
+Pain de campagne	have	fd1002
+Pain de mie	add	法式方吐司
+Veal Orloff	add	奥尔洛夫焗小牛肉
+Charlotte	add	夏洛特慕斯蛋糕
+Galantine	add	法式填馅鸡肉冻卷
+Barbajuan	add	摩纳哥炸甜菜叶奶酪饺
+Lobster Thermidor	add	法式奶酪焗龙虾
+Galette-saucisse	add	布列塔尼荞麦饼卷香肠
+Ballotine	add	法式酿鸡腿肉卷
+Tripoux	add	奥弗涅羊肚包
+Pariser schnitzel	add	蛋衣煎小牛排
+Paupiette	add	法式填馅小牛肉卷
+Garbure	add	加斯科涅卷心菜鸭肉浓汤
+Ragout	have	it1753
+Navarin	add	法式春蔬炖羊肉
+Piperade	add	巴斯克彩椒番茄烩
+Jambon-beurre	add	法式火腿黄油长棍
+Floating island	have	fd3430
+Oeuf mayonnaise	add	法式蛋黄酱水煮蛋
+Alicot	add	法国西南炖禽杂
+Ollada	add	北加泰罗尼亚猪肉蔬菜锅
+Shirred eggs	add	奶油烤蛋盅
+Cat tongue	add	猫舌饼干
+Hochepot	add	佛兰德杂肉蔬菜锅
+Chestnut pie	add	栗子派
+Brési	add	汝拉烟熏风干牛肉
+Chipolata	add	细长鲜猪肉肠
+Nun's puffs	add	炸泡芙球
+Krapfen	have	fd3367
+Aachener Printen	add	亚琛硬姜饼
+Teiglach	add	犹太蜂蜜面团结
+Wibele	add	施瓦本香草小饼干
+Bethmännchen	add	法兰克福杏仁糖球
+Franzbrötchen	add	汉堡肉桂酥卷
+Haddekuche	add	法兰克福菱形硬姜饼
+Leipziger Lerche	add	莱比锡云雀杏仁挞
+Muskazine	add	德特尔巴赫肉豆蔻贝壳饼
+Schnecken	add	德式坚果蜗牛卷
+Schneeball	add	罗滕堡炸雪球
+Schuxen	add	巴伐利亚炸黑麦饼
+Stutenkerl	add	德式小人甜面包
+Krautshäuptchen	add	北黑森酿卷心菜
+Jelly doughnut	have	fd3367
+Bockwurst	add	德式水煮粗肠
+Ragout fin	add	柏林焗小牛肉丁
+Gaisburger Marsch	add	施瓦本牛肉土豆面疙瘩汤
+Pichelsteiner	add	巴伐利亚三肉蔬菜锅
+Toast Hawaii	add	德式菠萝火腿奶酪吐司
+Eisbein	add	柏林水煮咸猪肘
+Spanish fricco	add	威斯特法伦酸奶油肉锅
+Rauchkäse	have	it1824
+Germknödel	add	李子酱馅蒸面团
+Knieküchle	add	弗兰肯炸薄心甜饼
+Spelt bread	add	斯佩尔特小麦面包
+Schweinshaxe	have	fd0251
+Dampfnudel	add	德式焖煎甜面团
+Röggelchen	add	莱茵黑麦双联小面包
+Kaszanka	add	波兰荞麦血肠
+Spritzgebäck	add	德式挤花黄油饼干
+Lye roll	add	德式碱水小面包
+Heißwecke	add	北德香料热甜面包
+Zwieback	have	fd0116
+Springerle	add	德式茴香印花饼干
+Koulourakia	add	希腊黄油扭纹饼干
+Tiropita	add	希腊奶酪酥皮派
+Avgolemono	add	希腊柠檬蛋黄汤
+Gigantes plaki	add	希腊番茄焗巨豆
+Palatschinke	have	fd0121
+Guernsey bean jar	add	根西岛豆子炖猪蹄
+Kifli	add	匈牙利月牙面包
+Flatkaka	add	冰岛黑麦薄饼
+Laufabrauð	add	冰岛雕花炸脆饼
+Rijsttafel	skip	a spread of many Indonesian dishes, not one food
+Cream cracker	add	奶油苏打饼干
+Lincoln biscuit	add	林肯圆点饼干
+Lorna Doone	skip	brand product (shortbread biscuit)
+Jambon	add	爱尔兰火腿奶酪酥
+Barmbrack	add	爱尔兰茶渍果干面包
+Blaa	add	沃特福德粉面软面包
+Farl	add	爱尔兰平锅苏打饼
+Chicken fillet roll	add	爱尔兰炸鸡排长包
+Breakfast roll	add	爱尔兰早餐长包
+Skirts and kidneys	add	科克猪裙肉腰子炖
+Cotoletta alla bolognese	add	博洛尼亚火腿奶酪炸小牛排
+Amaretti di Saronno	have	fd3390
+Baci di dama	add	女士之吻榛子夹心饼
+Cavallucci	add	锡耶纳茴香核桃饼
+Cuccidati	add	西西里无花果糖霜饼
+Florentine biscuit	add	佛罗伦萨杏仁脆饼
+Jumble	add	英式环形香料饼干
+Krumiri	add	皮埃蒙特弯月黄油饼
+Nocciolini di Canzo	add	坎佐榛子粒小饼
+Pinolate	add	意式松子杏仁饼
+Pizzelle	add	意式花纹薄脆饼
+Ricciarelli	add	锡耶纳杏仁软饼
+Bruttiboni	add	托斯卡纳杏仁蛋白粗饼
+Crocetta di Caltanissetta	add	卡尔塔尼塞塔杏仁柠檬糕
+Pa de pessic	add	加泰罗尼亚松软蛋糕
+Panzerotti	add	普利亚炸奶酪番茄饺
+Rustico	add	莱切番茄奶酪酥饼
+Sfogliatella	add	那不勒斯贝壳酥
+Borlengo	add	摩德纳猪油蒜香薄脆饼
+Coppia ferrarese	add	费拉拉扭角脆面包
+Michetta	add	米兰空心小面包
+Sgabeo	add	利古里亚炸面包条
+Piadina romagnola	have	fd1937
+Pane di Altamura	add	阿尔塔穆拉硬麦面包
+Pan brioche	have	fd0093
+Figolla	add	马耳他复活节杏仁饼
+Scaccia	add	拉古萨番茄奶酪折饼
+Tortelloni	add	大号意式奶酪馄饨
+Pavese agnolotti	add	帕维亚炖肉馅方饺
+Paccheri	add	宽筒意面
+Casunziei	add	多洛米蒂甜菜根半月饺
+Casoncelli	add	贝加莫肉馅糖果饺
+Agnolotti	add	皮埃蒙特烤肉馅方饺
+Porchetta	add	意式香草烤猪肉卷
+Farsu magru	add	西西里酿牛肉大卷
+Piccata	add	柠檬酸豆煎小牛肉
+Scaloppine	add	意式煎小牛肉薄片
+Zabaione	add	意式蛋黄酒沫
+Stracciatella	add	罗马奶酪蛋花汤
+Rafanata	add	巴西利卡塔辣根烘蛋
+Panella	add	巴勒莫炸鹰嘴豆片
+Ciceri e tria	add	萨兰托鹰嘴豆炸面条
+Scamorza	have	斯卡莫扎奶酪 in add_gap_ing.txt
+Penia	add	意大利乡村复活节茴香面包
+Occhi di lupo	add	狼眼短管面
+Braciolone	add	西西里酿牛肉大卷
+Schlutzkrapfen	add	南蒂罗尔菠菜奶酪半月饺
+Jota	add	的里雅斯特酸菜豆汤
+Farinata	add	利古里亚鹰嘴豆烤薄饼
+Deviled egg	have	fd2415
+Speķrauši	add	拉脱维亚培根小面包
+Grey peas	add	拉脱维亚灰豌豆配培根
+Kūčiukai	add	立陶宛圣诞夜罂粟籽小饼
+Kibinai	add	立陶宛羊肉馅酥饺
+Judd mat Gaardebounen	add	卢森堡熏猪颈肉配蚕豆
+Bouneschlupp	add	卢森堡四季豆汤
+Pastizz	add	马耳他奶酪酥角
+Maltese bread	add	马耳他酸面包
+Bigilla	add	马耳他蚕豆泥
+Pickled pigs' feet	add	醋腌猪蹄
+Pannenkoek	add	荷兰培根大煎饼
+Poffertjes	add	荷兰小圆松饼
+Drabbelkoek	add	弗里斯兰黄油炸脆饼
+Dutch letter	add	荷兰杏仁字母酥
+Jodenkoek	add	荷兰大圆黄油饼
+Pepernoot	add	荷兰圣尼古拉香料小饼
+Stroopwafel	add	荷兰焦糖夹心华夫饼
+Bossche bol	add	登博斯巧克力奶油球
+Roze koek	add	荷兰粉红糖霜蛋糕
+Zeeuwse bolus	add	泽兰肉桂糖浆卷
+Tiger bread	add	虎皮面包
+Hachée	add	荷兰洋葱醋炖牛肉
+Rijstevlaai	add	林堡米布丁派
+Vlaai	add	林堡水果派
+Moorkop	add	荷兰巧克力顶奶油泡芙
+Hasenpfeffer	add	德式酸香炖野兔
+Tavče gravče	add	马其顿陶锅焗豆
+Flatbrød	add	挪威薄脆干饼
+Lefse	add	挪威土豆薄饼
+Lutefisk	add	挪威碱渍鳕鱼
+Krumkake	add	挪威花纹薄脆卷
+Zrazy	add	波兰酿牛肉卷
+Šoldra	add	西里西亚熏肉夹心面包
+Christmas wafer	add	波兰圣诞薄片饼
+Cabidela	add	葡式血汁鸡肉饭
+Bolo do caco	add	马德拉红薯石板饼
+Pao Alentejano	add	阿连特茹酸面包
+Portuguese sweet bread	add	葡式甜面包
+Francesinha	add	波尔图酱汁肉三明治
+Aletria	add	葡式细面甜布丁
+Queijada	add	葡式奶酪小挞
+Ovos moles	add	阿威罗甜蛋黄糯米纸糕
+Pastel de Tentúgal	add	滕图加尔蛋黄酥卷
+Papo-de-anjo	add	葡式糖水蛋黄糕
+Bacalhau à Zé do Pipo	add	葡式薯泥蛋黄酱焗鳕鱼
+Bacalhau à Gomes de Sá	add	葡式土豆洋葱焗鳕鱼
+Areias	add	葡式沙粒黄油饼
+Tripas à moda do Porto	add	波尔图牛肚炖白豆
+Broa de Avintes	add	阿温特什黑玉米面包
+Torricado	add	葡式蒜香橄榄油烤面包
+Folar	add	葡式肉馅复活节面包
+Queijo de Azeitão	add	阿泽唐绵羊奶酪
+Pão de Mafra	add	马夫拉乡村面包
+Polvo à lagareiro	add	葡式橄榄油蒜香烤章鱼
+Rojões	add	米尼奥炸煎猪肉块
+Cozido à portuguesa	add	葡式什锦肉菜锅
+Cebolada	add	葡式洋葱焖酱
+Chouriço doce	add	葡式蜂蜜血肠
+Bacalhau com todos	add	葡式圣诞水煮鳕鱼
+Chanfana	add	葡式红酒瓦锅炖羊
+Bife a cavalo	add	葡式煎蛋牛排
+Empadão	add	葡式薯泥夹肉焗
+Babic sausage	add	布泽乌辣味风干肠
+Sibiu Salami	add	锡比乌萨拉米
+Bierock	add	德裔牛肉卷心菜烤包
+Bannock	add	苏格兰大麦燕麦厚饼
+Lucky tattie	add	苏格兰肉桂粉糖饼
+Bridie	add	福弗尔牛肉酥饺
+Killie pie	skip	branded steak pie of one Kilmarnock bakery
+Black bun	add	苏格兰酥皮黑果蛋糕
+Maconochie	skip	brand of tinned army stew
+Crappit heid	add	苏格兰酿鳕鱼头
+Calf's liver and bacon	add	小牛肝煎培根
+Bundevara	add	塞尔维亚南瓜酥皮卷
+Česnica	add	塞尔维亚圣诞面包
+Karađorđeva šnicla	add	塞尔维亚凯玛克炸肉卷
+Čvarci	have	fd2282
+Prekmurska gibanica	add	普雷克穆列罂粟籽奶酪层糕
+Matevž	add	斯洛文尼亚豆子土豆泥
+Belokranjska povitica	add	白卡尼奥拉奶酪面卷
+Carniolan sausage	add	卡尼奥拉熏香肠
+Žganci	add	斯洛文尼亚荞麦碎糊
+Arròs negre	have	fd2861
+Arroz caldoso	add	西班牙带汤海鲜饭
+Panellets	add	加泰罗尼亚松子杏仁球
+Polvorón	add	西班牙猪油杏仁酥饼
+Fazuelos	add	塞法迪炸蜜糖面卷
+Flaó	add	伊维萨薄荷奶酪挞
+Miguelitos	add	拉罗达奶油酥
+Xuixo	add	赫罗纳炸卡仕达酥卷
+Hornazo	add	萨拉曼卡香肠火腿馅饼
+Tarta capuchina	add	西班牙糖浆蛋黄蛋糕
+Tarta de Santiago	add	圣地亚哥杏仁蛋糕
+Tocino de cielo	add	西班牙蛋黄焦糖冻
+Mollete	add	安达卢西亚软白面包
+Cachopo	add	阿斯图里亚斯火腿奶酪炸牛排
+Andrajos	add	哈恩面片炖兔肉
+Tombet	add	马略卡茄子土豆番茄叠
+Olla podrida	add	布尔戈斯红豆杂肉锅
+Pisto	add	西班牙番茄蔬菜烩
+Ajoblanco	add	西班牙杏仁大蒜冷汤
+Porra antequerana	add	安特克拉番茄面包冷浓汤
+Fabes con almejas	add	阿斯图里亚斯蛤蜊炖白豆
+Fabada asturiana	have	fd3265
+Escudella	add	加泰罗尼亚肉丸杂锅汤
+Cocido montañés	add	坎塔布里亚白豆甘蓝锅
+Gazpachuelo	add	马拉加蛋黄酱鱼汤
+Cocido lebaniego	add	列瓦纳鹰嘴豆杂肉锅
+Caparrones	add	里奥哈红豆炖辣肠
+Caldo galego	add	加利西亚青菜白豆汤
+Haminados	add	塞法迪慢烤褐色蛋
+Huevos estrellados	add	西班牙破蛋配炸土豆
+Spanish omelette	have	fd0340
+Tortillitas de camarones	add	加的斯小虾脆煎饼
+Callos	add	马德里辣味炖牛肚
+Botifarra	add	加泰罗尼亚鲜猪肉肠
+Mantecada	add	阿斯托加黄油小蛋糕
+Caldillo de perro	add	加的斯酸橙鱼汤
+Zoque	add	马拉加红椒番茄冷汤
+Sopa de gato	add	加的斯蒜香面包汤
+Tuna pot	add	巴斯克金枪鱼土豆锅
+Sobrassada	add	马略卡涂抹辣肠
+Botillo	add	比耶尔索熏排骨肠
+Paio	add	葡式熏猪里脊肠
+Hallongrotta	add	瑞典覆盆子果酱小饼
+Gustavus Adolphus pastry	skip	defined by the king's portrait on top; make differs from baker to baker
+Mandelkubb	add	瑞典杏仁小方饼
+Punsch-roll	add	瑞典绿杏仁膏酒香卷
+Tunnbröd	add	瑞典薄面饼
+Jellied veal	add	瑞典小牛肉冻
+Wallenbergare	add	瑞典奶油小牛肉饼
+Fläsklägg med rotmos	add	瑞典咸猪肘配根菜泥
+Kalops	add	瑞典多香果炖牛肉
+Finskepinner	add	北欧杏仁条饼干
+Basler Läckerli	add	巴塞尔蜂蜜香料硬饼
+Berner Haselnusslebkuchen	add	伯尔尼榛子饼
+Tirggel	add	苏黎世蜂蜜印花硬饼
+Birnbrot	add	瑞士梨干面包
+Bündner Nusstorte	add	格劳宾登焦糖核桃派
+Pane ticinese	add	提契诺掰块白面包
+Bündnerfleisch	add	格劳宾登风干牛肉
+Cholermus	add	上瓦尔登碎煎饼
+Zopf	add	瑞士黄油辫子面包
+Riz Casimir	add	瑞士水果咖喱肉片饭
+Cervelat	add	瑞士短粗熏煮肠
+Wähe	add	瑞士水果蛋奶挞
+Crempog	add	威尔士酪乳厚煎饼
+Cabinet pudding	add	英式果干蛋糕蒸布丁
+Figgy pudding	have	it0669
+Jam roly-poly	add	英式果酱卷布丁
+Spotted dick	add	英式葡萄干牛脂布丁
+Sussex pond pudding	add	萨塞克斯整柠檬布丁
+Melba toast	add	梅尔巴薄脆吐司
+Abernethy biscuit	add	阿伯内西葛缕子饼干
+Bourbon biscuit	add	波旁巧克力夹心饼干
+Carrot cake cookie	add	胡萝卜蛋糕曲奇
+Cornish fairing	add	康沃尔姜味饼干
+Custard cream	add	卡仕达奶油夹心饼干
+Empire biscuit	add	苏格兰果酱糖霜夹心饼
+Garibaldi biscuit	add	加里波第葡萄干夹心饼干
+Jammie Dodgers	skip	brand product (jam sandwich biscuit)
+Marie biscuit	add	玛丽饼干
+Rich tea	add	英式茶点薄饼干
+Viennese whirls	add	维也纳旋花夹心饼
+Bedfordshire clanger	add	贝德福德咸甜双馅卷
+Flies' graveyard	add	英式葡萄干夹心酥块
+Woolton pie	add	伍尔顿蔬菜派
+Pease pudding	add	英式黄豌豆泥
+Devils on horseback	add	培根裹西梅
+Arctic roll	add	英式冰淇淋蛋糕卷
+Goat water	add	蒙特塞拉特香料山羊汤
+Kig ha farz	add	布列塔尼荞麦布丁炖肉
+Scouse	add	利物浦土豆炖肉
+Belgian bun	add	英式糖霜樱桃葡萄干卷
+Chelsea bun	add	切尔西葡萄干卷
+Manchet	add	英国古式细白面包
+Ham and cheese sandwich	add	火腿奶酪三明治
+Scotch woodcock	add	鳀鱼炒蛋吐司
+Glamorgan sausage	add	威尔士奶酪韭葱素肠
+Stornoway black pudding	add	斯托诺韦燕麦血肠
+Hog's pudding	add	康沃尔猪肉谷物白肠
+Lincolnshire sausage	add	林肯郡鼠尾草香肠
+Oxford sausage	add	牛津柠檬香草香肠
+Lorne sausage	add	苏格兰方形香肠片
+Suet pudding	add	英式牛脂蒸布丁
+Fruit hat	add	英式水果馅牛脂布丁
+Carpetbag steak	add	生蚝酿牛排
+Stuffed chine	add	林肯郡欧芹酿咸猪肉
+Lobby	add	斯塔福德郡牛肉土豆锅
+London bun	add	伦敦糖霜葡萄干面包
+Iced bun	add	英式糖霜长条面包
+Rock cake	add	英式岩石果干饼
+Treacle sponge pudding	add	英式糖浆海绵布丁
+Dumb bread	add	维尔京群岛焖烤厚面包
+Blackberry pie	add	黑莓派
+Tatws Pum Munud	add	威尔士培根土豆锅

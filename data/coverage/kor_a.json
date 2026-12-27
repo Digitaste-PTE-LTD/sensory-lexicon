@@ -1,0 +1,567 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "kor:달다",
+   "kor:달콤하다",
+   "kor:달큼하다",
+   "kor:달달하다",
+   "kor:달짝지근하다",
+   "kor:다디달다",
+   "kor:감미롭다",
+   "kor:단짠"
+  ],
+  "note": "Finely graded: strength, cling and liking each have words."
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Kinds of sugar by source: 꿀맛 (honey taste, also just delicious), 설탕 단맛, 조청의 단맛."
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "사카린 맛, 인공 감미료 맛. 들쩍지근하다 is often said of sweeteners but names the liking, not the substance."
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "kor:달콤하다",
+   "kor:달큼하다",
+   "kor:달짝지근하다",
+   "kor:들큼하다",
+   "kor:들쩍지근하다",
+   "kor:달보드레하다",
+   "kor:달콤쌉싸름하다",
+   "kor:새콤달콤하다",
+   "kor:매콤달콤하다",
+   "kor:단짠"
+  ],
+  "note": "Bright vowel 달- approves, dark vowel 들- disapproves. No word matches Mandarin huigan."
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "kor:시다",
+   "kor:새콤하다",
+   "kor:시큼하다",
+   "kor:시디시다",
+   "kor:산미",
+   "kor:새그럽다"
+  ],
+  "note": "Core adjective plus graded and regional forms."
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [
+   "kor:산미"
+  ],
+  "note": "산미 is acidity as a quality in coffee and wine; single acids are technical (구연산의 신맛, 젖산의 신맛)."
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "kor:시큼하다",
+   "kor:시금하다",
+   "kor:시척지근하다",
+   "kor:새콤하다",
+   "kor:묵은지"
+  ],
+  "note": "Source is built into the choice of word: fresh fruit (새콤), ferment (시큼, 시금), spoilage (시척지근)."
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "kor:시디시다"
+  ],
+  "note": "Extreme sour. Teeth on edge is a free phrase, 이가 시다."
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "kor:새콤하다",
+   "kor:새큼하다",
+   "kor:시금하다",
+   "kor:시금털털하다",
+   "kor:새콤달콤하다",
+   "kor:상큼하다",
+   "kor:쩡하다"
+  ],
+  "note": "Sharp to soft, clean to rough."
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "kor:쓰다",
+   "kor:씁쓸하다",
+   "kor:쌉쌀하다",
+   "kor:쓰디쓰다",
+   "kor:소태"
+  ],
+  "note": "Core adjective."
+ },
+ "ax02.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Compound names only (카페인의 쓴맛, 홉의 쓴맛)."
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [
+   "kor:소태"
+  ],
+  "note": "Source + 쓴맛 (탄 쓴맛, 자몽의 쓴맛). 소태, quassia bark, is the proverbial bitter thing."
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "kor:쌉쌀하다",
+   "kor:쌉싸름하다",
+   "kor:씁쓸하다",
+   "kor:달콤쌉싸름하다"
+  ],
+  "note": "Pleasant and less pleasant mild bitterness are told apart by vowel alone."
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "kor:짜다",
+   "kor:짭짤하다",
+   "kor:짭조름하다",
+   "kor:간간하다",
+   "kor:간",
+   "kor:싱겁다"
+  ],
+  "note": "A noun for salt level (간) and a run of grades around the right point."
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "Salts by source: 천일염, 죽염 (bamboo salt), 구운 소금. No taste word of their own."
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [
+   "kor:짭짤하다"
+  ],
+  "note": "짭짤하다 is said of all of them; the source is added as a noun (젓갈의 짠맛)."
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "kor:짭짤하다",
+   "kor:짭조름하다",
+   "kor:찝찔하다",
+   "kor:짜디짜다",
+   "kor:소태",
+   "kor:단짠"
+  ],
+  "note": "Pleasant 짭- against unpleasant 찝-."
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "kor:감칠맛",
+   "kor:게미"
+  ],
+  "note": "감칠맛 is older than its use for umami and still means more than umami."
+ },
+ "ax04.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "MSG 맛, 조미료 맛, 미원 맛 (brand). Speakers set these against true 감칠맛."
+ },
+ "ax04.s1": {
+  "status": "word",
+  "words": [
+   "kor:감칠맛",
+   "kor:베지근하다"
+  ],
+  "note": "Broth savour; Jeju has a dedicated word for meat broth."
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "kor:감칠맛",
+   "kor:게미"
+  ],
+  "note": "Lingering, moreish savour."
+ },
+ "ax05": {
+  "status": "word",
+  "words": [
+   "kor:깊은 맛",
+   "kor:베지근하다",
+   "kor:게미",
+   "kor:곰삭다"
+  ],
+  "note": "Depth by long cooking or fermenting; no term equals kokumi exactly."
+ },
+ "ax05.s0": {
+  "status": "word",
+  "words": [
+   "kor:깊은 맛",
+   "kor:진국"
+  ],
+  "note": "Said of long-boiled stock and aged pastes."
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "kor:쇳내"
+  ],
+  "note": "Part B card: a settled word for the metallic smell of iron pots and tins, used of the mouth too. For taste alone only noun + 맛 (쇠 맛, 피 맛)."
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [
+   "kor:쇳내"
+  ],
+  "note": "Noun + 맛: 피 맛, 깡통 맛."
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [
+   "kor:구수하다"
+  ],
+  "note": "No word for starchiness as such. The savour of cooked grain is part of 구수하다; the sweetness of chewed rice is 단맛."
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [
+   "kor:구수하다"
+  ],
+  "note": "밥맛 is the taste of rice, and also appetite."
+ },
+ "ax08": {
+  "status": "none",
+  "words": [],
+  "note": "No settled taste word for calcium or hard water; 물맛 (taste of water) is only good or bad."
+ },
+ "ax08.s0": {
+  "status": "none",
+  "words": [],
+  "note": "As above."
+ },
+ "ax09": {
+  "status": "source_only",
+  "words": [],
+  "note": "소다 맛, 비누 맛 (soapy), 잿물 맛. No dedicated word like Mandarin jianwei."
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "As above."
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "kor:맵다",
+   "kor:매콤하다",
+   "kor:얼큰하다",
+   "kor:칼칼하다",
+   "kor:맵디맵다",
+   "kor:매운맛"
+  ],
+  "note": "One core adjective for chilli, mustard, garlic and onion; then split by broth or no broth."
+ },
+ "ax10.s0": {
+  "status": "source_only",
+  "words": [
+   "kor:알싸하다",
+   "kor:독하다"
+  ],
+  "note": "Source + 매운맛 (고추의 매운맛, 후추의 매운맛). 알싸하다 leans to garlic, 독하다 to alcohol."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "kor:순한 맛",
+   "kor:매운맛",
+   "kor:매콤하다",
+   "kor:맵디맵다"
+  ],
+  "note": "Printed grades on packets: chilli paste has five named steps."
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "kor:칼칼하다",
+   "kor:얼큰하다",
+   "kor:얼얼하다",
+   "kor:알알하다",
+   "kor:화끈하다",
+   "kor:컬컬하다"
+  ],
+  "note": "Throat (칼칼), whole mouth with sweat (얼큰), lips and tongue (얼얼), flare (화끈)."
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "kor:알싸하다",
+   "kor:맵싸하다",
+   "kor:톡 쏘다",
+   "kor:싸하다"
+  ],
+  "note": "맵다 also covers it. 코가 찡하다 is a free phrase for wasabi."
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "kor:알싸하다",
+   "kor:맵싸하다",
+   "kor:톡 쏘다",
+   "kor:아리다"
+  ],
+  "note": "Garlic, mustard leaf, wasabi, fermented skate; 아리다 for raw potato, taro and onion."
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "kor:마라 맛",
+   "kor:얼얼하다"
+  ],
+  "note": "No native adjective for the buzz: the Mandarin word was borrowed and 얼얼하다, burning-numb, was stretched."
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "kor:마라 맛"
+  ],
+  "note": "Native 산초 and 초피 are eaten but have no tingle word of their own."
+ },
+ "ax12.s1": {
+  "status": "source_only",
+  "words": [
+   "kor:얼얼하다"
+  ],
+  "note": "입술이 얼얼하다, 혀가 얼얼하다: body part added to the general word."
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "kor:얼얼하다"
+  ],
+  "note": "The same word covers smarting and numbness; 마비된 것 같다 is a free phrase."
+ },
+ "ax13.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "정향, 마취한 것처럼: free comparisons only."
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "kor:화하다",
+   "kor:싸하다",
+   "kor:청량감"
+  ],
+  "note": "화하다 is a dedicated everyday adjective for menthol cool."
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [
+   "kor:화하다"
+  ],
+  "note": "민트 맛, 박하 맛; cooling agents unnamed."
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "kor:화하다",
+   "kor:싸하다"
+  ],
+  "note": "Pleasant against sharp cool."
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "kor:후끈하다",
+   "kor:화끈하다",
+   "kor:얼큰하다",
+   "kor:속이 풀리다"
+  ],
+  "note": "Inner glow from ginger, spirits or hot soup."
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "kor:후끈하다"
+  ],
+  "note": "Said of ginger tea and spirits."
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "kor:톡 쏘다",
+   "kor:탄산감",
+   "kor:청량감"
+  ],
+  "note": "Also 김빠지다 for flat."
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "kor:탄산감",
+   "kor:쩡하다"
+  ],
+  "note": "쩡하다 is said of naturally fermented dongchimi."
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "kor:톡 쏘다",
+   "kor:쩡하다"
+  ],
+  "note": "No settled word for fine against coarse bubbles in food talk."
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "kor:차다",
+   "kor:차갑다",
+   "kor:시원하다",
+   "kor:이가 시리다"
+  ],
+  "note": "State, sensation, pleasure and pain of cold are kept apart."
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "kor:차다",
+   "kor:차갑다",
+   "kor:시원하다",
+   "kor:이가 시리다"
+  ],
+  "note": "Graded."
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "kor:살얼음"
+  ],
+  "note": "Thin ice on broth is a named attraction. Other forms are dish names (냉면, 냉국, 빙수)."
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "kor:뜨겁다",
+   "kor:따뜻하다",
+   "kor:따끈하다",
+   "kor:뜨끈하다",
+   "kor:뜨뜻하다",
+   "kor:미지근하다",
+   "kor:이열치열"
+  ],
+  "note": "Bright and dark vowel pairs again: 따끈 for things in the hand, 뜨끈 for soups."
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "kor:미지근하다",
+   "kor:뜨뜻하다",
+   "kor:따뜻하다",
+   "kor:따끈하다",
+   "kor:뜨끈하다",
+   "kor:뜨겁다",
+   "kor:모락모락"
+  ],
+  "note": "Finely graded."
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "kor:뜨끈하다",
+   "kor:따끈하다",
+   "kor:모락모락"
+  ],
+  "note": "Soup heat and hand-held heat have different words."
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "kor:진하다",
+   "kor:싱겁다",
+   "kor:심심하다",
+   "kor:슴슴하다",
+   "kor:삼삼하다",
+   "kor:밍밍하다",
+   "kor:맹탕",
+   "kor:독하다",
+   "kor:자극적",
+   "kor:담백하다",
+   "kor:산뜻하다"
+  ],
+  "note": "The mild end is the richer one, and much of it is praise."
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "kor:바디감",
+   "kor:진국",
+   "kor:순하다",
+   "kor:베지근하다",
+   "kor:부드럽다"
+  ],
+  "note": "Body is borrowed from English; roundness as such has no settled word (부드럽다 is used, part B)."
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "kor:어우러지다",
+   "kor:겉돌다",
+   "kor:간이 맞다",
+   "kor:잡맛"
+  ],
+  "note": "Blending and failing to blend are both verbs."
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "kor:뒷맛",
+   "kor:깔끔하다",
+   "kor:슴슴하다",
+   "kor:게미"
+  ],
+  "note": "Aftertaste words; 첫맛, 끝맛, 후미 fill out the sequence. 여운 is used as a metaphor."
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "kor:시원하다",
+   "kor:개운하다",
+   "kor:속이 풀리다",
+   "kor:간이 배다",
+   "kor:밥도둑",
+   "kor:당기다",
+   "kor:물리다",
+   "kor:느끼하다",
+   "kor:텁텁하다",
+   "kor:중독성"
+  ],
+  "note": "Very rich: Korean judges food by what it does to the eater."
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "kor:맛있다",
+   "kor:맛깔스럽다",
+   "kor:제맛",
+   "kor:손맛",
+   "kor:풍미",
+   "kor:오미",
+   "kor:입에 달라붙다"
+  ],
+  "note": "General liking."
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "kor:곰삭다",
+   "kor:맛이 들다",
+   "kor:맛이 가다",
+   "kor:묵은지"
+  ],
+  "note": "Coming into flavour and losing it are a matched pair of phrases."
+ }
+}

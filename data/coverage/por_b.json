@@ -1,0 +1,1340 @@
+{
+ "ax19": {
+  "status": "word",
+  "words": [
+   "por:untuoso",
+   "por:gorduroso",
+   "por:amanteigado"
+  ],
+  "note": "favourable untuoso and unfavourable gorduroso kept apart; oleoso also exists"
+ },
+ "ax19.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor or cheiro a (PT) or de (BR) manteiga, azeite, banha; amanteigado covers butter only"
+ },
+ "ax19.s1": {
+  "status": "word",
+  "words": [
+   "por:ranço"
+  ],
+  "note": "oxidised fat only; no word for fat as a basic taste"
+ },
+ "ax19.s2": {
+  "status": "word",
+  "words": [
+   "por:cremoso",
+   "por:amanteigado"
+  ],
+  "note": "cremoso needs no cream; amanteigado also names a class of Portuguese ewe's milk cheese"
+ },
+ "ax19.s3": {
+  "status": "word",
+  "words": [
+   "por:untuoso",
+   "por:gorduroso",
+   "por:enxuto",
+   "por:sequinho"
+  ],
+  "note": "two everyday words praise fried or cooked food for not being greasy"
+ },
+ "ax20": {
+  "status": "word",
+  "words": [
+   "por:adstringente",
+   "por:amarrar a boca",
+   "por:travoso"
+  ],
+  "note": "technical term, Brazilian household phrase, north-eastern adjective"
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "por:amarrar a boca"
+  ],
+  "note": "said of unripe banana, persimmon, cashew apple; the compound itself is tanino"
+ },
+ "ax20.s1": {
+  "status": "word",
+  "words": [
+   "por:áspero",
+   "por:aveludado",
+   "por:sedoso",
+   "por:rascante"
+  ],
+  "note": "wine vocabulary for coarse and fine tannin"
+ },
+ "ax21": {
+  "status": "word",
+  "words": [
+   "por:seco#2",
+   "por:ressequido",
+   "por:enxuto",
+   "por:sequinho"
+  ],
+  "note": "bad dryness and good dryness have separate words"
+ },
+ "ax21.s0": {
+  "status": "word",
+  "words": [
+   "por:seco#2",
+   "por:ressequido"
+  ],
+  "note": "dry crumb and dry meat; for powders one says it dries the mouth"
+ },
+ "ax22": {
+  "status": "word",
+  "words": [
+   "por:suculento",
+   "por:sumarento"
+  ],
+  "note": "sumarento for fruit, mainly Portugal"
+ },
+ "ax22.s0": {
+  "status": "word",
+  "words": [
+   "por:suculento",
+   "por:sumarento"
+  ],
+  "note": "fruit and meat share suculento"
+ },
+ "ax23": {
+  "status": "word",
+  "words": [
+   "por:baba",
+   "por:gosmento",
+   "por:escorregadio",
+   "por:visguento"
+  ],
+  "note": "baba is a noun for okra slime; no word praises slipperiness"
+ },
+ "ax23.s0": {
+  "status": "word",
+  "words": [
+   "por:baba",
+   "por:visguento"
+  ],
+  "note": "okra, jackfruit latex, raw egg white"
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "por:ceroso"
+  ],
+  "note": "technical; everyday comparison with a candle (parece vela)"
+ },
+ "ax24.s0": {
+  "status": "word",
+  "words": [
+   "por:ceroso"
+  ],
+  "note": "poor chocolate, waxed fruit"
+ },
+ "ax25": {
+  "status": "unsure",
+  "words": [
+   "por:farinhento"
+  ],
+  "note": "farinhento reaches floury powder; for chalk itself only parece giz, and no settled adjective was confirmed"
+ },
+ "ax25.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabe a giz (PT), gosto de giz (BR)"
+ },
+ "ax26": {
+  "status": "word",
+  "words": [
+   "por:duro",
+   "por:rijo",
+   "por:mole",
+   "por:macio",
+   "por:firme",
+   "por:papa"
+  ],
+  "note": "full scale; rijo mainly Portugal"
+ },
+ "ax26.s0": {
+  "status": "word",
+  "words": [
+   "por:duro",
+   "por:mole",
+   "por:firme"
+  ],
+  "note": "general scale words"
+ },
+ "ax27": {
+  "status": "word",
+  "words": [
+   "por:crocante",
+   "por:estaladiço",
+   "por:crocância",
+   "por:pururuca"
+  ],
+  "note": "split by country, not by crisp against crunchy; pururuca only for pork skin"
+ },
+ "ax27.s0": {
+  "status": "word",
+  "words": [
+   "por:crocante",
+   "por:estaladiço"
+  ],
+  "note": "raw vegetables take crocante; crusts in Portugal take estaladiço"
+ },
+ "ax28": {
+  "status": "word",
+  "words": [
+   "por:folhado",
+   "por:esfarelento",
+   "por:quebradiço",
+   "por:desmanchar na boca"
+  ],
+  "note": "layers, crumbs and brittleness named separately; no single word for fat-rich shortness"
+ },
+ "ax28.s0": {
+  "status": "word",
+  "words": [
+   "por:folhado",
+   "por:esfarelento"
+  ],
+  "note": "puff pastry, shortbread, maize bread"
+ },
+ "ax29": {
+  "status": "word",
+  "words": [
+   "por:elástico",
+   "por:borrachudo"
+  ],
+  "note": "neutral and unfavourable; no everyday praise of bounce"
+ },
+ "ax29.s0": {
+  "status": "word",
+  "words": [
+   "por:borrachudo",
+   "por:elástico"
+  ],
+  "note": "overcooked squid, cheese bread, grilled coalho cheese"
+ },
+ "ax30": {
+  "status": "word",
+  "words": [
+   "por:borrachudo",
+   "por:muxibento",
+   "por:sola de sapato",
+   "por:puxa-puxa"
+  ],
+  "note": "all complaints except the sweet puxa-puxa; no neutral word for pleasantly chewy"
+ },
+ "ax30.s0": {
+  "status": "word",
+  "words": [
+   "por:muxibento",
+   "por:puxa-puxa"
+  ],
+  "note": "gristly meat and pulled candy"
+ },
+ "ax31": {
+  "status": "word",
+  "words": [
+   "por:pegajoso",
+   "por:grudento",
+   "por:peganhento",
+   "por:visguento"
+  ],
+  "note": "grudento Brazil, peganhento Portugal; no favourable word for glutinous stickiness"
+ },
+ "ax31.s0": {
+  "status": "word",
+  "words": [
+   "por:pegajoso",
+   "por:grudento",
+   "por:puxa-puxa"
+  ],
+  "note": "clumped rice, caramel, brigadeiro"
+ },
+ "ax32": {
+  "status": "word",
+  "words": [
+   "por:espesso",
+   "por:grosso",
+   "por:ralo",
+   "por:viscoso",
+   "por:caldoso",
+   "por:malandrinho",
+   "por:aguado"
+  ],
+  "note": "aguado is in part A"
+ },
+ "ax32.s0": {
+  "status": "word",
+  "words": [
+   "por:espesso",
+   "por:grosso",
+   "por:ralo",
+   "por:aguado"
+  ],
+  "note": "same words"
+ },
+ "ax33": {
+  "status": "word",
+  "words": [
+   "por:gelatinoso"
+  ],
+  "note": "only general word"
+ },
+ "ax33.s0": {
+  "status": "word",
+  "words": [
+   "por:gelatinoso"
+  ],
+  "note": "trotters, cold stock, cow heel"
+ },
+ "ax34": {
+  "status": "word",
+  "words": [
+   "por:fibroso"
+  ],
+  "note": "plain descriptive word"
+ },
+ "ax34.s0": {
+  "status": "word",
+  "words": [
+   "por:fibroso",
+   "por:fiapo",
+   "por:bagaço"
+  ],
+  "note": "cassava core, mango threads, chewed cane"
+ },
+ "ax35": {
+  "status": "word",
+  "words": [
+   "por:granuloso",
+   "por:arenoso",
+   "por:encaroçado"
+  ],
+  "note": "graded by particle size"
+ },
+ "ax35.s0": {
+  "status": "word",
+  "words": [
+   "por:granuloso",
+   "por:arenoso"
+  ],
+  "note": "pears, crystallised milk caramel, unpurged clams"
+ },
+ "ax36": {
+  "status": "word",
+  "words": [
+   "por:farinhento"
+  ],
+  "note": "neutral for potato, a fault in apple"
+ },
+ "ax36.s0": {
+  "status": "word",
+  "words": [
+   "por:farinhento"
+  ],
+  "note": "potato, chestnut, squash, mealy apple"
+ },
+ "ax37": {
+  "status": "word",
+  "words": [
+   "por:fofo",
+   "por:esponjoso",
+   "por:aerado"
+  ],
+  "note": "fofo is the everyday praise; solado and abatumado name its failure"
+ },
+ "ax37.s0": {
+  "status": "word",
+  "words": [
+   "por:fofo",
+   "por:esponjoso",
+   "por:aerado"
+  ],
+  "note": "sponge cake, bread, bubbly chocolate"
+ },
+ "ax38": {
+  "status": "word",
+  "words": [
+   "por:liso",
+   "por:cremoso",
+   "por:aveludado",
+   "por:sedoso"
+  ],
+  "note": "liso only promises no lumps"
+ },
+ "ax38.s0": {
+  "status": "word",
+  "words": [
+   "por:aveludado",
+   "por:cremoso",
+   "por:liso"
+  ],
+  "note": "velouté soups, white sauce"
+ },
+ "ax39": {
+  "status": "word",
+  "words": [
+   "por:derreter na boca",
+   "por:desmanchar na boca",
+   "por:amanteigado"
+  ],
+  "note": "phrases; desfazer-se na boca in Portugal"
+ },
+ "ax39.s0": {
+  "status": "word",
+  "words": [
+   "por:derreter na boca"
+  ],
+  "note": "chocolate, foie gras, long-cooked meat"
+ },
+ "ax40": {
+  "status": "word",
+  "words": [
+   "por:derreter na boca"
+  ],
+  "note": "same phrase as melting; no separate everyday word"
+ },
+ "ax40.s0": {
+  "status": "word",
+  "words": [
+   "por:derreter na boca"
+  ],
+  "note": "candyfloss is said to melt"
+ },
+ "ax41": {
+  "status": "word",
+  "words": [
+   "por:estourar na boca"
+  ],
+  "note": "verb phrase, rebentar in Portugal; no adjective"
+ },
+ "ax41.s0": {
+  "status": "word",
+  "words": [
+   "por:estourar na boca"
+  ],
+  "note": "jabuticaba, cherry tomato, roe"
+ },
+ "ax42": {
+  "status": "word",
+  "words": [
+   "por:fazer fio",
+   "por:puxa-puxa",
+   "por:ponto de fio"
+  ],
+  "note": "phrases and a sugar-boiling term"
+ },
+ "ax42.s0": {
+  "status": "word",
+  "words": [
+   "por:ponto de fio",
+   "por:fazer fio",
+   "por:puxa-puxa"
+  ],
+  "note": "sugar syrup for convent sweets, melted cheese, pulled candy"
+ },
+ "ax43": {
+  "status": "unsure",
+  "words": [
+   "por:untuoso",
+   "por:gorduroso"
+  ],
+  "note": "the film is implied; persistente and final de boca speak of flavour; no settled word for the residue confirmed"
+ },
+ "ax43.s0": {
+  "status": "unsure",
+  "words": [],
+  "note": "deixa uma película na boca is a free description"
+ },
+ "ax44": {
+  "status": "word",
+  "words": [
+   "por:cítrico"
+  ],
+  "note": "citrino as well in Portuguese wine writing"
+ },
+ "ax44.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de laranja, tangerina, casca de laranja"
+ },
+ "ax44.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de limão; no adjective in common use"
+ },
+ "ax44.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro de limão; in Brazil limão by itself is normally the green lime, so lime and lemon are not cleanly parted"
+ },
+ "ax44.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "toranja, bergamota; note that bergamota is a mandarin in southern Brazil"
+ },
+ "ax44.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de plus the product"
+ },
+ "ax45": {
+  "status": "source_only",
+  "words": [
+   "por:frutado"
+  ],
+  "note": "frutos vermelhos, frutos pretos as tasting groups; frutado covers fruit in general"
+ },
+ "ax45.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "frutos vermelhos (PT), frutas vermelhas (BR), morango, framboesa"
+ },
+ "ax45.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "frutos pretos, amora, mirtilo, cassis"
+ },
+ "ax45.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de plus the berry"
+ },
+ "ax45.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de uva; gosto de uva for the American grapes of southern Brazil"
+ },
+ "ax45.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "fruta em compota, geleia"
+ },
+ "ax46": {
+  "status": "source_only",
+  "words": [
+   "por:frutado"
+  ],
+  "note": "frutos tropicais, frutas tropicais as a tasting group"
+ },
+ "ax46.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "maracujá, abacaxi or ananás, manga, goiaba"
+ },
+ "ax46.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de coco"
+ },
+ "ax46.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de banana"
+ },
+ "ax46.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "melão, melancia"
+ },
+ "ax46.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de plus the product"
+ },
+ "ax47": {
+  "status": "source_only",
+  "words": [
+   "por:frutado"
+  ],
+  "note": "fruta de caroço, fruta branca; no adjective for one fruit"
+ },
+ "ax47.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "pêssego, damasco or alperce, ameixa, cereja"
+ },
+ "ax47.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "maçã, pera, marmelo"
+ },
+ "ax47.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "compota or geleia plus the fruit"
+ },
+ "ax48": {
+  "status": "source_only",
+  "words": [],
+  "note": "frutos secos (PT, nuts and dried fruit together), fruta passa, frutas secas"
+ },
+ "ax48.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "passa, figo seco; passificado not confirmed in an opened source"
+ },
+ "ax48.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de tâmara"
+ },
+ "ax48.s2": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; ameixa seca is prune, not salted plum"
+ },
+ "ax48.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "bolo-rei, compota, passas de uva in wine and pastry talk"
+ },
+ "ax49": {
+  "status": "word",
+  "words": [
+   "por:floral",
+   "por:perfume"
+  ],
+  "note": "floral is trade language; perfume is freer and poetic"
+ },
+ "ax49.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "flor de laranjeira, jasmim; flor de laranjeira is the best established"
+ },
+ "ax49.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de rosa"
+ },
+ "ax49.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "violeta, alfazema or lavanda"
+ },
+ "ax49.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "camomila, tília, giesta"
+ },
+ "ax49.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de cravo, gerânio; cravo is both carnation and clove"
+ },
+ "ax49.s5": {
+  "status": "source_only",
+  "words": [
+   "por:perfume"
+  ],
+  "note": "cheiro a or de sabonete, talco, perfume"
+ },
+ "ax49.s6": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50": {
+  "status": "word",
+  "words": [
+   "por:herbáceo"
+  ],
+  "note": "vegetal is a second tasting term"
+ },
+ "ax50.s0": {
+  "status": "word",
+  "words": [
+   "por:herbáceo"
+  ],
+  "note": "erva cortada (PT), grama cortada (BR) name the cut grass itself"
+ },
+ "ax50.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "folha de tomateiro, folha verde"
+ },
+ "ax50.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "verde, fruta verde"
+ },
+ "ax50.s3": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax50.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de plus the plant"
+ },
+ "ax51": {
+  "status": "word",
+  "words": [
+   "por:aromático"
+  ],
+  "note": "ervas aromáticas is the kitchen term in Portugal; no word for the herbal smell alone"
+ },
+ "ax51.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "manjericão, alecrim, orégãos, tomilho"
+ },
+ "ax51.s1": {
+  "status": "word",
+  "words": [
+   "por:mentolado"
+  ],
+  "note": "part A; everyday menta or hortelã"
+ },
+ "ax51.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "capim-limão, capim-santo, erva-cidreira for lemongrass in Brazil; little else is known"
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "por:balsâmico"
+  ],
+  "note": "wine term; everyday cheiro a or de eucalipto, de remédio"
+ },
+ "ax51.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de plus the product"
+ },
+ "ax52": {
+  "status": "source_only",
+  "words": [],
+  "note": "vegetal as a tasting term, otherwise the vegetable named"
+ },
+ "ax52.s0": {
+  "status": "word",
+  "words": [
+   "por:acebolado"
+  ],
+  "note": "onion only, and mainly Brazil; garlic is cheiro a or de alho"
+ },
+ "ax52.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de couve cozida"
+ },
+ "ax52.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de cenoura, mandioca, batata"
+ },
+ "ax52.s3": {
+  "status": "source_only",
+  "words": [
+   "por:herbáceo"
+  ],
+  "note": "pimento verde, pimentão verde for the green pepper note"
+ },
+ "ax52.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de agrião, aipo"
+ },
+ "ax52.s5": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de azeitona, espargos"
+ },
+ "ax53": {
+  "status": "word",
+  "words": [
+   "por:terroso",
+   "por:bafio",
+   "por:mofo"
+  ],
+  "note": "earth and damp are kept apart"
+ },
+ "ax53.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de cogumelo"
+ },
+ "ax53.s1": {
+  "status": "word",
+  "words": [
+   "por:terroso",
+   "por:cheiro de terra molhada"
+  ],
+  "note": "the rain smell is a fixed phrase"
+ },
+ "ax53.s2": {
+  "status": "word",
+  "words": [
+   "por:terroso"
+  ],
+  "note": "beetroot"
+ },
+ "ax53.s3": {
+  "status": "word",
+  "words": [
+   "por:bafio",
+   "por:mofo",
+   "por:rolha"
+  ],
+  "note": "bafio mainly Portugal, mofo first choice in Brazil"
+ },
+ "ax53.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de gruta, adega, estrume"
+ },
+ "ax54": {
+  "status": "word",
+  "words": [
+   "por:amadeirado",
+   "por:resinoso"
+  ],
+  "note": "madeira and barrica as nouns in wine talk"
+ },
+ "ax54.s0": {
+  "status": "word",
+  "words": [
+   "por:resinoso"
+  ],
+  "note": "pinho, caruma as sources"
+ },
+ "ax54.s1": {
+  "status": "word",
+  "words": [
+   "por:amadeirado",
+   "por:tostado"
+  ],
+  "note": "new oak and char"
+ },
+ "ax54.s2": {
+  "status": "source_only",
+  "words": [
+   "por:amadeirado"
+  ],
+  "note": "perfumery term plus sândalo, vetiver"
+ },
+ "ax54.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "couro, papelão"
+ },
+ "ax54.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de mato, floresta"
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "por:especiado"
+  ],
+  "note": "Brazil more often says condimentado of food"
+ },
+ "ax55.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "cravo, canela, noz-moscada"
+ },
+ "ax55.s1": {
+  "status": "word",
+  "words": [
+   "por:anisado"
+  ],
+  "note": "erva-doce is the everyday source"
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "por:abaunilhado"
+  ],
+  "note": "baunilhado also written"
+ },
+ "ax55.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro de quentão, de pão de mel, de especiarias"
+ },
+ "ax55.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de canela and the sweet"
+ },
+ "ax56": {
+  "status": "word",
+  "words": [
+   "por:especiado"
+  ],
+  "note": "black pepper side; heat words are in part A"
+ },
+ "ax56.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de pimento, pimentão, colorau"
+ },
+ "ax56.s1": {
+  "status": "word",
+  "words": [
+   "por:especiado"
+  ],
+  "note": "pimenta-preta, pimenta-do-reino as sources"
+ },
+ "ax56.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de gengibre"
+ },
+ "ax56.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "cominho, coentro em grão, caril or curry"
+ },
+ "ax56.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de amoníaco, mostarda; pungente and penetrante exist but were not carded"
+ },
+ "ax57": {
+  "status": "word",
+  "words": [
+   "por:amendoado",
+   "por:torrado"
+  ],
+  "note": "no word for nuts as a group"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "por:amendoado"
+  ],
+  "note": "almond only; avelã, noz, castanha are named as sources"
+ },
+ "ax57.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de amendoim"
+ },
+ "ax57.s2": {
+  "status": "word",
+  "words": [
+   "por:frutado"
+  ],
+  "note": "olive oil only; sesame and other oils by source"
+ },
+ "ax57.s3": {
+  "status": "word",
+  "words": [
+   "por:ranço",
+   "por:torrado"
+  ],
+  "note": "stale nuts and roasted nuts"
+ },
+ "ax58": {
+  "status": "word",
+  "words": [
+   "por:torrado",
+   "por:tostado",
+   "por:cheirinho"
+  ],
+  "note": "torrado darker, tostado lighter"
+ },
+ "ax58.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheirinho a pão quente, cheiro de pão assado"
+ },
+ "ax58.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de arroz, milho, pipoca"
+ },
+ "ax58.s2": {
+  "status": "word",
+  "words": [
+   "por:torrado",
+   "por:achocolatado"
+  ],
+  "note": "coffee trade"
+ },
+ "ax58.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de fritos, fritura"
+ },
+ "ax58.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de bolo, biscoito"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "por:caramelado"
+  ],
+  "note": "also acaramelado, caramelizado"
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "por:caramelado"
+  ],
+  "note": "burnt sugar is açúcar queimado"
+ },
+ "ax59.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "melaço, rapadura, melado"
+ },
+ "ax59.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de mel"
+ },
+ "ax59.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "bala (BR), rebuçado (PT)"
+ },
+ "ax59.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "caramelizado plus the food"
+ },
+ "ax59.s5": {
+  "status": "none",
+  "words": [],
+  "note": "only chemical names used by specialists"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "por:lácteo"
+  ],
+  "note": "mostly a trade and nutrition word"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "por:lácteo",
+   "por:amanteigado"
+  ],
+  "note": "leite, nata, manteiga as sources"
+ },
+ "ax60.s1": {
+  "status": "source_only",
+  "words": [
+   "por:chulé"
+  ],
+  "note": "cheiro a or de queijo; chulé as a joke about washed rinds"
+ },
+ "ax60.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "láctico, iogurte, coalhada"
+ },
+ "ax60.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "doce de leite, leite condensado, pudim"
+ },
+ "ax60.s4": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de soja"
+ },
+ "ax61": {
+  "status": "word",
+  "words": [
+   "por:buquê",
+   "por:avinhado",
+   "por:tulha"
+  ],
+  "note": "rich in wine and olive oil"
+ },
+ "ax61.s0": {
+  "status": "word",
+  "words": [
+   "por:buquê",
+   "por:avinhado"
+  ],
+  "note": "avinhado is a fault in olive oil"
+ },
+ "ax61.s1": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; rice spirits are outside the traditional diet"
+ },
+ "ax61.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de aguardente, cachaça, álcool"
+ },
+ "ax61.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de fermento, cerveja"
+ },
+ "ax61.s4": {
+  "status": "word",
+  "words": [
+   "por:avinagrado"
+  ],
+  "note": "part A"
+ },
+ "ax61.s5": {
+  "status": "none",
+  "words": [],
+  "note": "no settled expression; shoyu smell only by naming the sauce"
+ },
+ "ax61.s6": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de chá, de mate"
+ },
+ "ax61.s7": {
+  "status": "source_only",
+  "words": [
+   "por:podre"
+  ],
+  "note": "cheiro a or de ovos podres, acetona, cola; reduzido not confirmed in an opened source"
+ },
+ "ax61.s8": {
+  "status": "word",
+  "words": [
+   "por:podre",
+   "por:fedor",
+   "por:tulha",
+   "por:passado",
+   "por:choco"
+  ],
+  "note": "choco is in part A"
+ },
+ "ax62": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de carne assada, churrasco; no adjective"
+ },
+ "ax62.s0": {
+  "status": "word",
+  "words": [
+   "por:bodum"
+  ],
+  "note": "goat and mutton only"
+ },
+ "ax62.s1": {
+  "status": "word",
+  "words": [
+   "por:pitiú"
+  ],
+  "note": "Amazonian word for raw egg and chicken smell; elsewhere cheiro de ovo"
+ },
+ "ax62.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de sangue, miúdos"
+ },
+ "ax62.s3": {
+  "status": "word",
+  "words": [
+   "por:fumeiro"
+  ],
+  "note": "smoked pork of northern Portugal; roast meat only by source"
+ },
+ "ax62.s4": {
+  "status": "word",
+  "words": [
+   "por:catinga",
+   "por:morrinha",
+   "por:bodum",
+   "por:almiscarado"
+  ],
+  "note": "several colloquial words, offensive if used of people"
+ },
+ "ax62.s5": {
+  "status": "word",
+  "words": [
+   "por:catinga",
+   "por:inhaca",
+   "por:chulé",
+   "por:cecê",
+   "por:morrinha"
+  ],
+  "note": "a crowded field; offensive if used of people"
+ },
+ "ax63": {
+  "status": "word",
+  "words": [
+   "por:defumado",
+   "por:fumado",
+   "por:queimado",
+   "por:esturro",
+   "por:chamuscado",
+   "por:pixé"
+  ],
+  "note": "chosen smoke, burning and singeing kept apart"
+ },
+ "ax63.s0": {
+  "status": "word",
+  "words": [
+   "por:queimado",
+   "por:esturro",
+   "por:chamuscado",
+   "por:pixé"
+  ],
+  "note": "esturro mainly Portugal, pixé northern Brazil"
+ },
+ "ax63.s1": {
+  "status": "word",
+  "words": [
+   "por:defumado",
+   "por:fumado",
+   "por:fumeiro"
+  ],
+  "note": "defumado Brazil, fumado Portugal"
+ },
+ "ax63.s2": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a tabaco (PT), cheiro de cigarro, de fumo (BR)"
+ },
+ "ax63.s3": {
+  "status": "source_only",
+  "words": [],
+  "note": "cheiro a or de incenso, vela, pólvora"
+ },
+ "ax63.s4": {
+  "status": "source_only",
+  "words": [
+   "por:chamuscado"
+  ],
+  "note": "cheiro a or de borracha queimada, plástico queimado"
+ },
+ "ax64": {
+  "status": "word",
+  "words": [
+   "por:maresia",
+   "por:mineral"
+  ],
+  "note": "maresia is everyday, mineral is wine talk"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "por:maresia",
+   "por:iodado"
+  ],
+  "note": "one everyday noun for the smell of the sea"
+ },
+ "ax64.s1": {
+  "status": "word",
+  "words": [
+   "por:pitiú"
+  ],
+  "note": "Amazonian; standard Portuguese has only cheiro a or de peixe"
+ },
+ "ax64.s2": {
+  "status": "source_only",
+  "words": [
+   "por:iodado"
+  ],
+  "note": "cheiro a or de marisco"
+ },
+ "ax64.s3": {
+  "status": "word",
+  "words": [
+   "por:mineral"
+  ],
+  "note": "pedra molhada, giz, pederneira as sources"
+ },
+ "ax64.s4": {
+  "status": "word",
+  "words": [
+   "por:bebida rio"
+  ],
+  "note": "coffee fault in part A; otherwise cheiro a or de gasolina, remédio"
+ },
+ "ax72": {
+  "status": "none",
+  "words": [],
+  "note": "no word for a clean, brisk bite; crocante and fresco come nearest and miss it"
+ },
+ "ax73": {
+  "status": "word",
+  "words": [
+   "por:tenro",
+   "por:macio",
+   "por:duro",
+   "por:rijo",
+   "por:sola de sapato",
+   "por:encruado",
+   "por:passado",
+   "por:al dente"
+  ],
+  "note": "also mal passado, bem passado for steak"
+ },
+ "ax74": {
+  "status": "word",
+  "words": [
+   "por:soltinho",
+   "por:massudo",
+   "por:solado",
+   "por:abatumado",
+   "por:firme",
+   "por:malandrinho"
+  ],
+  "note": "failed cake and separate rice are the everyday reference points"
+ },
+ "ax75": {
+  "status": "word",
+  "words": [
+   "por:húmido"
+  ],
+  "note": "úmido in Brazil; also molhadinho"
+ },
+ "ax76": {
+  "status": "word",
+  "words": [
+   "por:murcho",
+   "por:mole"
+  ],
+  "note": "shared with wilting and softness; no word for damp-softened alone"
+ },
+ "ax77": {
+  "status": "word",
+  "words": [
+   "por:fiapo",
+   "por:bagaço",
+   "por:fibroso",
+   "por:muxibento"
+  ],
+  "note": "nouns for what is left, no praise for leaving none"
+ },
+ "ax78": {
+  "status": "word",
+  "words": [
+   "por:entalar",
+   "por:descer redondo"
+  ],
+  "note": "the bad end is a verb; for the good end part A has a phrase used of drinks, and desce bem is free"
+ },
+ "ax79": {
+  "status": "word",
+  "words": [
+   "por:crocante por fora e macio por dentro"
+  ],
+  "note": "phrase only; Portugal swaps in estaladiço"
+ },
+ "ax80": {
+  "status": "word",
+  "words": [
+   "por:estalar",
+   "por:trincar",
+   "por:ranger"
+  ],
+  "note": "verbs, not sound words used as adjectives"
+ }
+}

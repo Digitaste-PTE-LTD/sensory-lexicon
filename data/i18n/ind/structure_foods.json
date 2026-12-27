@@ -1,0 +1,172 @@
+{
+"food": {
+"n": "Makanan sehari-hari",
+"desc": "Hidangan, makanan pokok, penganan manis, minuman, dan saus sehari-hari, masing-masing dihubungkan dengan rasa, tekstur, dan aromanya."
+},
+"ax44": {
+"n": "Buah sitrus"
+},
+"ax45": {
+"n": "Buah beri"
+},
+"ax46": {
+"n": "Buah tropis"
+},
+"ax47": {
+"n": "Buah berbiji keras dan apel"
+},
+"ax48": {
+"n": "Buah kering"
+},
+"ax49": {
+"n": "Bunga"
+},
+"ax50": {
+"n": "Rumput dan daun hijau"
+},
+"ax51": {
+"n": "Herba"
+},
+"ax52": {
+"n": "Sayuran"
+},
+"ax53": {
+"n": "Jamur dan tanah"
+},
+"ax54": {
+"n": "Kayu dan damar"
+},
+"ax55": {
+"n": "Rempah manis"
+},
+"ax56": {
+"n": "Rempah pedas"
+},
+"ax57": {
+"n": "Kacang dan biji"
+},
+"ax58": {
+"n": "Serealia dan panggangan"
+},
+"ax59": {
+"n": "Gula dan karamel"
+},
+"ax60": {
+"n": "Susu dan olahannya"
+},
+"ax61": {
+"n": "Makanan fermentasi dan alkohol"
+},
+"ax62": {
+"n": "Daging, telur, dan hewan"
+},
+"ax63": {
+"n": "Asap dan makanan asap"
+},
+"ax64": {
+"n": "Laut dan mineral"
+},
+"ax95": {
+"n": "Makanan pokok",
+"desc": "Nasi, mi, pangsit, roti, dan bubur: yang dimakan kebanyakan orang setiap hari."
+},
+"ax96": {
+"n": "Sup dan semur",
+"desc": "Sup, semur yang dimasak lama, dan hidangan satu panci."
+},
+"ax97": {
+"n": "Lauk-pauk",
+"desc": "Lauk sehari-hari yang ditumis, digoreng, dipanggang, dikukus, atau disajikan dingin."
+},
+"ax98": {
+"n": "Jajanan dan makanan cepat saji",
+"desc": "Jajanan kaki lima, makanan cepat saji, dan camilan kemasan."
+},
+"ax99": {
+"n": "Hidangan penutup dan permen",
+"desc": "Kue, es krim dan hidangan beku, puding, serta permen."
+},
+"ax100": {
+"n": "Minuman",
+"desc": "Air, teh, kopi, jus, dan minuman beralkohol."
+},
+"ax101": {
+"n": "Saus dan bumbu",
+"desc": "Saus, saus salad, minyak, cuka, dan campuran bumbu."
+},
+"ax95.s0": {
+"n": "Hidangan nasi"
+},
+"ax95.s1": {
+"n": "Mi dan pasta"
+},
+"ax95.s2": {
+"n": "Pangsit dan bakpao"
+},
+"ax95.s3": {
+"n": "Roti, roti pipih, dan sandwich"
+},
+"ax95.s4": {
+"n": "Bubur"
+},
+"ax96.s0": {
+"n": "Sup"
+},
+"ax96.s1": {
+"n": "Semur dan masakan rebus"
+},
+"ax96.s2": {
+"n": "Hot pot"
+},
+"ax96.s3": {
+"n": "Kari dan gulai"
+},
+"ax97.s0": {
+"n": "Lauk daging"
+},
+"ax97.s1": {
+"n": "Lauk ikan dan makanan laut"
+},
+"ax97.s2": {
+"n": "Lauk telur dan tahu"
+},
+"ax97.s3": {
+"n": "Masakan sayur dan salad"
+},
+"ax98.s0": {
+"n": "Jajanan kaki lima"
+},
+"ax98.s1": {
+"n": "Makanan cepat saji"
+},
+"ax98.s2": {
+"n": "Camilan kemasan"
+},
+"ax99.s0": {
+"n": "Kue dan pastri"
+},
+"ax99.s1": {
+"n": "Puding dan hidangan beku"
+},
+"ax99.s2": {
+"n": "Permen dan cokelat"
+},
+"ax100.s0": {
+"n": "Air dan minuman ringan"
+},
+"ax100.s1": {
+"n": "Minuman teh"
+},
+"ax100.s2": {
+"n": "Minuman kopi"
+},
+"ax100.s3": {
+"n": "Minuman beralkohol"
+},
+"ax101.s0": {
+"n": "Saus"
+},
+"ax101.s1": {
+"n": "Bumbu dan bahan masakan"
+}
+}

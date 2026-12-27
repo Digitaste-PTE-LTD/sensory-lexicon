@@ -1,0 +1,116 @@
+{
+ "duden": {
+  "cite": "Dudenredaktion. Duden online.",
+  "url": "https://www.duden.de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dwds": {
+  "cite": "Berlin-Brandenburgische Akademie der Wissenschaften. DWDS, Digitales Wörterbuch der deutschen Sprache.",
+  "url": "https://www.dwds.de/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wiktde": {
+  "cite": "Wiktionary, das freie Wörterbuch (German-language Wiktionary).",
+  "url": "https://de.wiktionary.org/",
+  "type": "dictionary",
+  "licence": "CC BY-SA 4.0"
+ },
+ "dlg_brot": {
+  "cite": "DLG e.V. Sensorik in Spezifikationen: Die stille Kraft hinter dem Produkt. Teil 2: Praxis im Fokus, Sensorische Produktbeschreibungen am Beispiel von Weizenmischbrot. DLG-Expertenwissen 2/2026.",
+  "url": "https://www.dlg.org/fileadmin/downloads/Expertenwissen/lebensmittelsensorik/2026_2_EW_SensorikSpezifikationen_Teil2.pdf",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "brotsprache_at": {
+  "cite": "Bundesinnung der Lebensmittelgewerbe, WKO. Die Umsetzung der Österreichischen Brot(an)sprache in der Bäckerei (attribute lists for smell, taste and texture).",
+  "url": "https://www.wko.at/gewerbe-handwerk/lebensmittelgewerbe/baecker/die-umsetzung-der-brotansprache-in-der-baeckerei",
+  "type": "trade document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "heumilch": {
+  "cite": "ARGE Heumilch. Käsesprache: Käseverkostung leicht gemacht, Schulungsunterlage (with glossary).",
+  "url": "https://www.heumilch.com/wp-content/uploads/2021/07/kaesesprache-kaeseschulung-schulungsunterlagen.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "dwi_sem": {
+  "cite": "Deutsches Weininstitut. Deutsche Weine: Seminarhandbuch (grape descriptions, tasting vocabulary, glossary).",
+  "url": "https://deutscheWeine.de/fileadmin/DWI/Seminare-KD/pdf/Seminarhandbuch.pdf",
+  "type": "trade teaching document",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yumda_ws": {
+  "cite": "Yumda Lexikon. Weinsprache (alphabetical list of German wine terms).",
+  "url": "https://www.yumda.com/de/lexikon/Weinsprache.html",
+  "type": "encyclopedia article",
+  "licence": "cited as reference only"
+ },
+ "yumda_wf": {
+  "cite": "Yumda Lexikon. Weinfehler.",
+  "url": "https://www.yumda.com/de/lexikon/Weinfehler.html",
+  "type": "encyclopedia article",
+  "licence": "cited as reference only"
+ },
+ "vinum": {
+  "cite": "Vinum. How to know: Weinfehler, Infografik, 4/2025.",
+  "url": "https://www.vinum.eu/fileadmin/user_upload/Infografiken/2025/2504/2504_MAGA_Infografik_CH.pdf",
+  "type": "magazine infographic",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lgl_oel": {
+  "cite": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit. Untersuchungen von Olivenöl: Sensorikpanel (positive attributes and defects).",
+  "url": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_13_fette_oele/et_oliven_sensorikpanel.htm",
+  "type": "public authority page",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "doemens": {
+  "cite": "Doemens. Doemens Flavours Bier, data sheet, June 2022.",
+  "url": "https://doemens.org//uploads/2022/06/datasheet_doemens-flavours_bier_06-2022_de.pdf",
+  "type": "trade teaching sheet",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "madlener2019": {
+  "cite": "Madlener K., Weder M., Dettwiler S. Tüen Sie au gern apéröle, käffele oder kungfule? Die Produktivität des denominalen Wortbildungsmusters der -(e)le-Verben zwischen Morphologie und Syntax. Linguistik online 98, 5/19, 2019.",
+  "url": "https://doi.org/10.13092/lo.98.5932",
+  "type": "journal article",
+  "licence": "CC BY 3.0"
+ },
+ "falter": {
+  "cite": "Dusl A. M. Fäun, beckln, miachtln. Falter 34/2006, 23 August 2006.",
+  "url": "https://www.falter.at/zeitung/20060823/faeun-beckln-miachtln",
+  "type": "newspaper column",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "breuninger": {
+  "cite": "Breuninger. Duftguide (fragrance families).",
+  "url": "https://www.breuninger.com/de/editorial/duftguide/",
+  "type": "trade guide",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tonline_whisky": {
+  "cite": "Lansky F. Whisky-Tipps: Rauchiger und torfiger Islay. t-online.",
+  "url": "https://www.t-online.de/leben/id_65078990/whisky-tipps-rauchiger-und-torfiger-islay.html",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "leinetal_salat": {
+  "cite": "Leinetal24. Schwäbischer Kartoffelsalat: Das beste Rezept ohne Mayo.",
+  "url": "https://www.leinetal24.de/verbraucher/schwaebischer-kartoffelsalat-das-beste-rezept-ohne-mayo-zr-94552810.html",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bkurier_salat": {
+  "cite": "Berliner Kurier. Rezept für echten schwäbischen Kartoffelsalat.",
+  "url": "https://www.berliner-kurier.de/rezepte/rezept-fuer-echten-schwaebischen-kartoffelsalat-einfach-der-beste-li.2170190",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_deu": {
+  "cite": "Compiler's judgement from general current German usage (menus, food media, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

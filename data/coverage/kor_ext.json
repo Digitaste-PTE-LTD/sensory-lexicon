@@ -1,0 +1,16 @@
+{
+ "ax00.s0": {"status": "word", "words": ["kor:꿀맛", "kor:당도"], "note": "꿀맛 names the sweetness of honey (and praises any good taste); 당도 is the everyday market word for sugar level. Other sugars stay source + 단맛."},
+ "ax03.s0": {"status": "word", "words": ["kor:소금기", "kor:염도"], "note": "소금기 is the presence of salt itself, 염도 its measured level. Kinds of salt still have no taste word of their own."},
+ "ax07": {"status": "word", "words": ["kor:밥맛"], "note": "Dictionary noun for the taste of cooked rice (also appetite). Starchiness as an abstract quality remains unnamed."},
+ "ax07.s0": {"status": "word", "words": ["kor:밥맛"], "note": "Rice only."},
+ "ax20.s0": {"status": "word", "words": ["kor:타닌"], "note": "Trade word of wine and tea, used as the name of the sensation as well as the substance."},
+ "ax42": {"status": "word", "words": ["kor:쭉쭉 늘어나다"], "note": "Set phrase said of melted cheese, no dedicated term; conf medium. Reverse to source_only or none if phrases should not count."},
+ "ax42.s0": {"status": "word", "words": ["kor:쭉쭉 늘어나다"], "note": "As above."},
+ "ax49.s5": {"status": "word", "words": ["kor:분내"], "note": "Dictionary noun for the smell of face powder."},
+ "ax51.s3": {"status": "word", "words": ["kor:약내"], "note": "Dictionary noun for the smell of (mostly herbal) medicine."},
+ "ax56.s0": {"status": "word", "words": ["kor:매운내"], "note": "The stinging fumes of fried chilli or smoke. The aroma of chilli itself is still X hyang."},
+ "ax61.s6": {"status": "word", "words": ["kor:다향"], "note": "Dictionary noun for the fragrance of tea; bookish."},
+ "ax61.s7": {"status": "word", "words": ["kor:일광취", "kor:가열취"], "note": "Technical dictionary terms for light-struck beer and for the cooked note of overheated meat and milk. Solvent smells remain source_only."},
+ "ax82": {"status": "word", "words": ["kor:드라이하다"], "note": "Borrowed trade word for drinks only."},
+ "ax83": {"status": "word", "words": ["kor:물맛"], "note": "Dictionary noun; water is said to have good or bad 물맛. Calcium (ax08) stays none."}
+}

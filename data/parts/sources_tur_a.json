@@ -1,0 +1,110 @@
+{
+ "tdk": {
+  "cite": "Türk Dil Kurumu. Güncel Türkçe Sözlük, çevrim içi sürüm.",
+  "url": "https://sozluk.gov.tr/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "folklor": {
+  "cite": "Özdemir, S. S.; Kahraman, A. G. Olguların ağız tadıyla ifadesi: Türk halk kültüründe acı, tatlı, ekşi ve tuzlu. Millî Folklor 17(134), 160-172, 2022.",
+  "url": "https://dergipark.org.tr/en/download/article-file/1835897",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "corumagzi": {
+  "cite": "Gösterir, İ. Örnekli-tanıklı Çorum ağzı sözlüğü, genişletilmiş gözden geçirilmiş üçüncü baskı. Çorum, 2015.",
+  "url": "https://www.corum.bel.tr/public/uploads/2023/05/orum-agzi-sozlugu-ucuncu-baski.pdf",
+  "type": "dialect dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "vankuresin": {
+  "cite": "Akman, H. Van Küresinli ağzından Derleme Sözlüğü'ne katkılar. Çukurova Üniversitesi Sosyal Bilimler Enstitüsü Dergisi. doi:10.35379/cusosbil.1644046.",
+  "url": "https://dergipark.org.tr/tr/download/article-file/4628224",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yagteblig": {
+  "cite": "Türk Gıda Kodeksi Zeytinyağı ve Pirina Yağı Analiz Metotları Tebliği (Tebliğ No: 2014/53). Resmî Gazete, sayı 29181, 20 Kasım 2014.",
+  "url": "https://faolex.fao.org/docs/pdf/tur151847.pdf",
+  "type": "regulation",
+  "licence": "official publication"
+ },
+ "okuzgozu": {
+  "cite": "Darıcı, M.; Özonur, A.; Cabaroğlu, T. Öküzgözü şaraplarının CATA (Check-All-That-Apply) yöntemi ile tüketici duyusal karakterizasyonu ve tüketici beğenisinin belirlenmesi. Bahçe 52 (Özel Sayı 1), 286-299, 2023.",
+  "url": "https://dergipark.org.tr/en/download/article-file/2979974",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "adusut": {
+  "cite": "Yaralı, E.; Çetiner, Ş. Süt ve ürünlerinde duyusal analizler, ders sunusu. Aydın Adnan Menderes Üniversitesi, Çine Meslek Yüksekokulu, 2022.",
+  "url": "https://myo.adu.edu.tr/cine//webfolders/files/20220112150903-9IQE236XGE3WJDPJ8KIC-EYARALI-767865041.pdf",
+  "type": "teaching material",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kahvetadim": {
+  "cite": "Yemek.com. Kahve tadımının (cupping) temel prensipleri.",
+  "url": "https://yemek.com/kahve-tadiminin-temel-prensipleri/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kahveolcu": {
+  "cite": "Yemek.com. Sade, az şekerli, orta ve şekerli Türk kahvesi nasıl yapılır?",
+  "url": "https://yemek.com/turk-kahvesi-olculeri/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "caykural": {
+  "cite": "Yemek.com. Yalnızca harbi çay tiryakilerinin bildiği 14 demli kural.",
+  "url": "https://yemek.com/cay-kurallari/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hurriyetsarap": {
+  "cite": "Hürriyet. Türkiye'nin en iyi 10 şarabı.",
+  "url": "https://www.hurriyet.com.tr/turkiye-nin-en-iyi-10-sarabi-173477",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "milliyetmilor": {
+  "cite": "Milor, V. Türkiye'nin ödüllü kırmızı şaraplarının değerlendirilmesi. Milliyet.",
+  "url": "https://www.milliyet.com.tr/yazarlar/vedat-milor/turkiye-nin-odullu-kirmizi-saraplarinin-degerlendirilmesi-1570117",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aylintan": {
+  "cite": "Tan, A. Ö. Lezzet merkezi Urfa. Milliyet.",
+  "url": "https://www.milliyet.com.tr/yazarlar/aylin-oney-tan/lezzet-merkezi-urfa-7087440",
+  "type": "newspaper article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yoresel60": {
+  "cite": "Yemek.com. Kültürel mirasımızda yer edinmiş 60 yöresel yemek.",
+  "url": "https://yemek.com/yoresel-yemekler/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mardinyemek": {
+  "cite": "Yemek.com. Mardin yemekleri.",
+  "url": "https://yemek.com/mardin-yemekleri/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hkutez": {
+  "cite": "Çelik Gençoğlu, H. U. Gaziantep ve Hatay ili yöresel yemeklerinin besin ögesi örüntü profillerinin farklı yöntemlerle değerlendirilmesi, doktora tezi. Hasan Kalyoncu Üniversitesi, Gaziantep, 2022.",
+  "url": "https://openaccess.hku.edu.tr/bitstreams/0f3f758e-6912-48fc-9290-d1e95344e4ce/download",
+  "type": "thesis",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_tur": {
+  "cite": "Compiler's knowledge of current Turkish usage; no single published source consulted. Cards that rest on this key alone are marked conf medium.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ },
+ "compiler_tur": {
+  "cite": "Compiler's synthesis (cuisines of Türkiye): written from general knowledge of Turkish food culture; no single published source consulted. Cards that rest on this key alone are marked conf medium.",
+  "url": "",
+  "type": "editorial",
+  "licence": "this dataset"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "ax04.s0": {
+  "status": "word",
+  "words": [
+   "deu:Geschmacksverstärker"
+  ],
+  "note": "everyday noun and ISO term for glutamate and its relatives; names the additive, single compounds keep chemical names; was none"
+ },
+ "ax08": {
+  "status": "word",
+  "words": [
+   "deu:kalkig"
+  ],
+  "note": "said of hard tap water as well as of chalky feel; was unsure"
+ },
+ "ax08.s0": {
+  "status": "word",
+  "words": [
+   "deu:kalkig"
+  ],
+  "note": "adjective for water rich in lime; was source_only"
+ },
+ "ax24": {
+  "status": "word",
+  "words": [
+   "deu:wachsig"
+  ],
+  "note": "own sector on the Swiss bread wheel, attribute in cheese, oil and spirits lists; was source_only"
+ },
+ "ax24.s0": {
+  "status": "word",
+  "words": [
+   "deu:wachsig"
+  ],
+  "note": "as above; was source_only"
+ },
+ "ax45.s4": {
+  "status": "word",
+  "words": [
+   "deu:marmeladig"
+  ],
+  "note": "settled wine word for jammy fruit; was source_only"
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "deu:exotisch"
+  ],
+  "note": "group word for tropical fruit in cheese, beer and wine lists; single fruits still by name; was source_only"
+ },
+ "ax47.s1": {
+  "status": "word",
+  "words": [
+   "deu:mostig"
+  ],
+  "note": "Austrian bread vocabulary and wine: like apple or pear must; the fruits themselves still by name; was source_only"
+ },
+ "ax51.s0": {
+  "status": "word",
+  "words": [
+   "deu:mediterran"
+  ],
+  "note": "names the herb group by its region; single herbs still by name; was source_only"
+ },
+ "ax55.s3": {
+  "status": "word",
+  "words": [
+   "deu:weihnachtlich"
+  ],
+  "note": "names the warm spice group by the feast; listed by speakers in Zurbuchen and Vainik 2024; was source_only"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "deu:haselnussig",
+   "deu:bittermandelartig"
+  ],
+  "note": "trade words for two nuts; others by phrase; was source_only"
+ },
+ "ax57.s1": {
+  "status": "word",
+  "words": [
+   "deu:erdnussig"
+  ],
+  "note": "bread and coffee trade word; was source_only"
+ },
+ "ax59.s4": {
+  "status": "word",
+  "words": [
+   "deu:karamellisiert"
+  ],
+  "note": "everyday participle, also an attribute of overheated honey; was source_only"
+ },
+ "ax60.s2": {
+  "status": "word",
+  "words": [
+   "deu:laktisch",
+   "deu:milchsauer"
+  ],
+  "note": "specialist adjectives for cultured milk; yoghurt and buttermilk themselves by name; was source_only"
+ },
+ "ax90": {
+  "status": "word",
+  "words": [
+   "deu:betäubend",
+   "deu:verhalten",
+   "deu:flüchtig",
+   "deu:aufdringlich",
+   "deu:durchdringend"
+  ],
+  "note": "words for how a smell spreads or fades; axis had no German entry before"
+ }
+}

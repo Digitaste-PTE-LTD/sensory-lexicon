@@ -1,0 +1,140 @@
+{
+ "tdk": {
+  "cite": "Türk Dil Kurumu. Güncel Türkçe Sözlük (online edition). Consulted through its public look-up service, December 2026.",
+  "url": "https://sozluk.gov.tr/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "ozkankurt2022": {
+  "cite": "Özkan Kurt, F. (2022). Türkiye Türkçesinde Koku Alanını İfade Etme Biçimleri: Eylemler. Akademik Dil ve Edebiyat Dergisi, 6(4), 1416-1441.",
+  "url": "https://doi.org/10.34083/akaded.1204093",
+  "type": "journal article",
+  "licence": "CC BY 4.0"
+ },
+ "guldemir2022": {
+  "cite": "Güldemir, O. and Özdemir, S. S. (2022). Günümüz Mutfak Kültüründe Türkçe Terim ve Teknikler. folklor/edebiyat, 28(1), no. 109.",
+  "url": "https://doi.org/10.22559/folklor.1786",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "unlusayin2008": {
+  "cite": "Ünlüsayın, M. and Erdilal, R. (2008). Taze Su Ürünleri İçin Tekstür Profil Analizi. e-Journal of New World Sciences Academy, 3(3), A0083, 424-435.",
+  "url": "https://dergipark.org.tr/en/download/article-file/185352",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "yarali2022": {
+  "cite": "Yaralı, E. (2022). Süt ve Ürünlerinde Duyusal Analizler (lecture notes). Aydın Adnan Menderes Üniversitesi, Çine Meslek Yüksekokulu.",
+  "url": "https://myo.adu.edu.tr/cine//webfolders/files/20220112150903-9IQE236XGE3WJDPJ8KIC-EYARALI-767865041.pdf",
+  "type": "teaching material",
+  "licence": "cited as reference only"
+ },
+ "tebkod2014": {
+  "cite": "Türk Gıda Kodeksi Zeytinyağı ve Pirina Yağı Analiz Metotları Tebliği (Tebliğ No: 2014/53). Resmî Gazete 29181, 20 November 2014.",
+  "url": "https://faolex.fao.org/docs/pdf/tur151847.pdf",
+  "type": "regulation",
+  "licence": "official text, cited as reference only"
+ },
+ "corum2015": {
+  "cite": "Gösterir, İ. (2015). Örnekli, Tanıklı Çorum Ağzı Sözlüğü, 3rd ed. Çorum.",
+  "url": "https://www.corum.bel.tr/public/uploads/2023/05/orum-agzi-sozlugu-ucuncu-baski.pdf",
+  "type": "dialect dictionary",
+  "licence": "cited as reference only"
+ },
+ "caykur2025": {
+  "cite": "ÇAYKUR, İşletme ve Üretim Dairesi Başkanlığı (2025). Çay ve Üretim Prosesleri Eğitim Notları.",
+  "url": "https://www.caykur.gov.tr/uploads/5.isletmeveuretim_ders_notlari.pdf",
+  "type": "trade training notes",
+  "licence": "cited as reference only"
+ },
+ "elmaci2024": {
+  "cite": "Elmacı, Y. (2024). Kahve lezzeti: Bileşim, işleme ve duyusal özelliklerin etkisi. Journal of Food Nutrition and Gastronomy, 3(2).",
+  "url": "https://dergipark.org.tr/en/download/article-file/3915003",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "yemekcom": {
+  "cite": "Yemek.com. Turkish recipe and cookery pages (rice pilaf, white beans, börek, buns, künefe, okra, sponge cake, roast lamb and others), read December 2026 for attestation of usage.",
+  "url": "https://yemek.com/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "yemekcom_tursu": {
+  "cite": "Yemek.com. Yumuşayan Turşu Nasıl Sertleşir? Yumuşayan Turşuyu Kurtarma Yolları.",
+  "url": "https://yemek.com/yumusayan-tursu-nasil-sertlesir/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "yemekcom_baklava": {
+  "cite": "Yemek.com. Gaziantep'te En İyi Baklava Nerede Yenir? 2026.",
+  "url": "https://yemek.com/gaziantepte-en-iyi-baklava-nerede-yenir/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "yemekcom_hamsi": {
+  "cite": "Yemek.com. Hamsi Kokusu Nasıl Çıkar?",
+  "url": "https://yemek.com/hamsi-kokusu-nasil-cikar/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "yemekcom_yumurta": {
+  "cite": "Yemek.com. Yumurta Tatlıların ve Yemeklerin İçinde Neden Kokar, Kokusu Nasıl Azaltılır?",
+  "url": "https://yemek.com/yumurta-neden-kokar-kokusu-nasil-azaltilir/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "yemekcom_kahve": {
+  "cite": "Yemek.com. Duyduğunuz Ama Anlamını Bilmediğiniz Kahve Terimleri Sözlüğü.",
+  "url": "https://yemek.com/kahve-terimleri-sozlugu/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "yemekcom_cerkes": {
+  "cite": "Yemek.com. Çerkes (Çerkez) Peyniri Nedir? Nasıl Kullanılır?",
+  "url": "https://yemek.com/cerkes-cerkez-peyniri/",
+  "type": "food media, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "milliyet_tursu": {
+  "cite": "Milliyet. Kütür kütür turşu için 1 kaşık ekleyin, yıl boyunca erimeden taş gibi kalıyor.",
+  "url": "https://milliyet.com.tr/galeri/kutur-kutur-tursu-icin-1-kasik-ekleyin-yil-boyunca-erimeden-tas-gibi-kaliyor-7271193",
+  "type": "newspaper, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "posta_pilav": {
+  "cite": "Posta. Pilavın içine 1 parça ekleyin! Asla lapalaşmıyor ve tane tane oluyor. 31 July 2026.",
+  "url": "https://www.posta.com.tr/galeri/pilavin-icine-1-parca-ekleyin-asla-lapalasmiyor-ve-tane-tane-oluyor-3021146",
+  "type": "newspaper, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "cumhuriyet_fasulye": {
+  "cite": "Cumhuriyet. Helva gibi pişen etli kuru fasulye tarifi. 2026.",
+  "url": "https://www.cumhuriyet.com.tr/gurme/turk-mutfaginin-tartismasiz-basyapiti-helva-gibi-pisen-etli-kuru-fasulye-tarifi-2526208",
+  "type": "newspaper, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "cnnturk_baklava": {
+  "cite": "CNN Türk. İyi baklava nasıl anlaşılır? Çıtırdama sesinden mi, renginden mi, kokusundan mı?",
+  "url": "https://www.cnnturk.com/yasam/galeri/iyi-baklava-nasil-anlasilir-citirdama-sesinden-mi-renginden-mi-kokusundan-mi-boyle-gorunuyorsa-aman-dikkat-2338156",
+  "type": "news site, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "kureansiklopedi": {
+  "cite": "KÜRE Ansiklopedi. Maraş Dondurması.",
+  "url": "https://kureansiklopedi.com/tr/detay/maras-dondurmasi-76b7d",
+  "type": "encyclopaedia",
+  "licence": "cited as reference only"
+ },
+ "karar_yagmur": {
+  "cite": "Karar. Yağmur sonrası gelen o büyüleyici kokunun gizemi çözüldü.",
+  "url": "https://www.karar.com/hayat-haberleri/yagmur-sonrasi-gelen-o-buyuleyici-kokunun-gizemi-cozuldu-aslinda-2035390",
+  "type": "newspaper, usage evidence",
+  "licence": "cited as reference only"
+ },
+ "usage_tur": {
+  "cite": "Compiler's judgement from general current Turkish usage (menus, recipes, everyday speech), December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

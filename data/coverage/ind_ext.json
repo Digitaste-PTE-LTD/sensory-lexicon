@@ -1,0 +1,117 @@
+{
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "ind:aroma laut"
+  ],
+  "note": "dictionary and kitchen term for the clean sea smell of fresh fish; the sea itself is still bau laut"
+ },
+ "ax60": {
+  "status": "word",
+  "words": [
+   "ind:aroma susu"
+  ],
+  "note": "fixed dictionary entry; butter and cheese stay with the pattern aroma plus source"
+ },
+ "ax60.s0": {
+  "status": "word",
+  "words": [
+   "ind:aroma susu"
+  ],
+  "note": "fixed dictionary entry for the smell and taste of milk"
+ },
+ "ax52.s3": {
+  "status": "word",
+  "words": [
+   "ind:pering"
+  ],
+  "note": "stink of petai and jengkol beans, with the older card pengar; mainly a dictionary word"
+ },
+ "ax56.s0": {
+  "status": "word",
+  "words": [
+   "ind:kohong"
+  ],
+  "note": "fumes of frying chilli or pepper; mainly a dictionary word, nyegrak names the sensation"
+ },
+ "ax63.s4": {
+  "status": "word",
+  "words": [
+   "ind:nyamu"
+  ],
+  "note": "Javanese, scorched cloth only; rubber and exhaust go by source"
+ },
+ "ax50.s4": {
+  "status": "word",
+  "words": [
+   "ind:wangur"
+  ],
+  "note": "Javanese, unpleasant odour of a flower or plant"
+ },
+ "ax63.s2": {
+  "status": "word",
+  "words": [
+   "ind:bengu"
+  ],
+  "note": "Betawi, stale smell whose standard example is long-stored tobacco; fresh tobacco goes by source"
+ },
+ "ax55": {
+  "status": "word",
+  "words": [
+   "ind:berempah",
+   "ind:aromatik"
+  ],
+  "note": "spiced in general and aromatic; single spices go by source"
+ },
+ "ax55.s2": {
+  "status": "word",
+  "words": [
+   "ind:vanila"
+  ],
+  "note": "the dictionary has it as an adjective for vanilla flavour"
+ },
+ "ax46.s1": {
+  "status": "word",
+  "words": [
+   "ind:kokopandan"
+  ],
+  "note": "settled flavour name joining coconut and pandan; plain coconut goes by source"
+ },
+ "ax56.s2": {
+  "status": "word",
+  "words": [
+   "ind:hangul"
+  ],
+  "note": "Riau Malay, too much turmeric; other rhizomes by source"
+ },
+ "ax61.s7": {
+  "status": "word",
+  "words": [
+   "ind:tembelang",
+   "ind:pering"
+  ],
+  "note": "sulphurous rotten egg and stink bean; solvents go by source"
+ },
+ "ax25": {
+  "status": "word",
+  "words": [
+   "ind:bertepung"
+  ],
+  "note": "floury in the mouth; covers mealy fruit as well, no word for chalk itself"
+ },
+ "ax87": {
+  "status": "word",
+  "words": [
+   "ind:tekstur"
+  ],
+  "note": "general word for mouthfeel, not judged before"
+ },
+ "ax88": {
+  "status": "word",
+  "words": [
+   "ind:aron",
+   "ind:akas"
+  ],
+  "note": "not judged before; the older cards pulen, pera, lembek and benyek touch the same ground"
+ }
+}

@@ -1,0 +1,21 @@
+card	cmn:丛韵	def	单株采制的茶，或树龄很大的老丛茶，各有自己的香味和深沉的汤感，常让人想到苔藓、木头。岩韵讲土地，丛韵讲那棵树。	first sentence was not grammatical
+card	cmn:动物香	def	调香用语：麝香、灵猫香、海狸香、龙涎香一类温热、带体味的香气。浓时近于臊臭，冲淡以后让花香变得有肉感。膻和臊带嫌弃，动物香是中性的行话。	膻 and 臊 are negative words, not swear words
+card	cmn:合口	def	正合某个人的口味，说咸淡、软硬都对。可口偏食物好，合口偏对上了人，所以常说“合他的口味”。	合他的口 is not idiomatic
+card	cmn:岩韵	def	武夷岩茶特有的地域风味，是香气和滋味的综合感受：香气沉在汤里，滋味厚重，回甘持久，还有一种被比作岩石、矿物的感觉，常与“岩骨花香”连着说。只用于武夷山岩区所产的茶。	clumsy clause; 岩骨花香 is a set phrase, not another name, as its own card explains
+card	cmn:寡	ex	这汤太寡了，一点油水都没有。	example showed 清汤寡水, not the word used by itself
+card	cmn:挺爽	def	酒入口有筋骨，利落往上走，却不粗暴，常与“甘润”连用来评凤香型白酒。绵柔是软的好，挺爽是硬朗的好。	the standard wording for this baijiu type is 甘润挺爽
+card	cmn:柔和	def	味道或刺激温和，不冲不烈，入口没有攻击性，如低度酒、奶茶、清炖的汤。它只说刺激小，不要求有厚度；白酒品评把“柔和度”当作衡量入口刺激大小的一个维度。	蒸出来的甜 makes no sense here
+card	cmn:水了吧唧	gloss	水多味淡，不够浓	不地道 means not authentic, which the word does not say
+card	cmn:海苔香	def	蒸青绿茶、抹茶里像烤海苔、紫菜的香，鲜而微咸，带一点海风气。它是蒸汽杀青和遮阴栽培的标志，炒青绿茶里少见，和鱼虾的海腥不同。	broken list; 遮阴 is the standard form
+card	cmn:润	def	有适度的水分或油分，不干，也不湿腻，入口柔和顺滑：说食物是不干（肉润、糕润），说茶汤、酒是入口不涩不燥、喉咙感到被滋润。干的反面是润而不是湿；滑说摩擦小，润说有水油滋养。	broken negation
+card	cmn:灼热感	gloss	喉咙像被火烧的发烫感	old gloss was a clause saying the throat is being burnt by alcohol; the word is a noun and also covers chilli
+card	cmn:糊辣	def	干辣椒在热油里炝到将焦未焦时的味道：辣味不烈，带一股焦香，常配花椒。川菜的一种味型，也写作煳辣，宫保鸡丁、炝炒莲白是代表；辣椒炸过了头，就只剩焦苦。	common variant spelling, used on the card 煳香
+card	cmn:甘冽	def	形容泉水和白酒入口甘甜、清澈，带一点凉爽利落的感觉，也写作甘洌。与绵甜相比，甘冽不强调柔软而强调清和爽，品评里两个词常连用。	甘洌 is the dictionary form for spring water
+card	cmn:醋溜	def	北方菜的做法和味型，规范写法是醋熘：主料快炒或炸后，烹入以醋为主的芡汁，汁薄而亮，酸香扑鼻，酸中带咸甜，口感脆嫩。	dictionary form is 醋熘
+card	cmn:筋	ex	和面时搁点盐，擀出来的面条才筋。	擀出来的面筋 reads as the noun gluten
+card	cmn:糊口	def	浓厚黏腻的东西糊在舌面、上腭和牙齿上，化不开也咽不干净：太厚的奶油、芝士蛋糕、花生酱、冲得太稠的糊、淀粉多的馅。多是嫌弃，“细腻不糊口”才是夸奖；也说“糊嘴”。这个词更常见的意思是勉强维持生活。	the main meaning of 糊口 was not mentioned
+card	cmn:肥糯	def	肥肉和皮炖透了，油走掉一部分，剩下软、黏、滑，嘴唇发黏：红烧肉、扣肉、蹄髈、大肠。肥嫩重在嫩，肥糯重在胶质的黏。	adjective is 黏
+card	cmn:隔夜味	def	饭菜隔夜重热以后那种闷闷的、不新鲜的味道，肉和绿叶菜最明显。研究里对应的是脂肪氧化造成的过熟味。	same term as on the card 过熟味
+card	cmn:隽永	gloss	滋味细长，越品越有味	phrase was cut off
+card	cmn:香辣	ex	干辣椒过一遍热油，炒出来的鸡丁香辣下饭。	香辣才正 is not idiomatic
+card	cmn:骨架	def	撑住一支酒的硬东西，红酒主要是单宁，白葡萄酒主要是酸。有骨架的酒立得住、放得久；没有骨架就软塌。人的骨骼、建筑的框架是本义。	白酒样的 is a slip; 白酒 is baijiu

@@ -1,0 +1,112 @@
+{
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "deu:zuckrig"
+  ],
+  "note": "dictionary adjective: coated with sugar or tasting of it; was source_only"
+ },
+ "ax02.s0": {
+  "status": "word",
+  "words": [
+   "deu:Bitterstoff"
+  ],
+  "note": "everyday and trade noun for any bitter compound; single compounds still only have their chemical names; was none"
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "deu:Hopfenbittere"
+  ],
+  "note": "brewing term for the bitterness that comes from hops; coffee, tea and other sources still by phrase; was source_only"
+ },
+ "ax03.s1": {
+  "status": "word",
+  "words": [
+   "deu:gesalzen",
+   "deu:ungesalzen"
+  ],
+  "note": "salted and unsalted, dictionary adjectives; was source_only"
+ },
+ "ax20.s0": {
+  "status": "word",
+  "words": [
+   "deu:Gerbstoff"
+  ],
+  "note": "native everyday word for tannin; was source_only"
+ },
+ "ax48.s3": {
+  "status": "word",
+  "words": [
+   "deu:Edelfäule"
+  ],
+  "note": "noble rot, settled wine term for botrytis character; dried fruit in baking still by phrase; was source_only"
+ },
+ "ax49.s2": {
+  "status": "word",
+  "words": [
+   "deu:Fliederduft",
+   "deu:Veilchenduft"
+  ],
+  "note": "compounds with their own DWDS headword, though without a definition there; Lavendelduft has none; was source_only"
+ },
+ "ax49.s4": {
+  "status": "word",
+  "words": [
+   "deu:Geranienton"
+  ],
+  "note": "wine fault term only; elderflower, carnation and the rest still by phrase; was source_only"
+ },
+ "ax51.s3": {
+  "status": "word",
+  "words": [
+   "deu:medizinisch",
+   "deu:ätherisch"
+  ],
+  "note": "medizinisch is in the German WSET spirits list and in the Vienna attribute tables; was source_only"
+ },
+ "ax58.s0": {
+  "status": "word",
+  "words": [
+   "deu:toastig"
+  ],
+  "note": "wine and spirits term for toasted bread; plain bread smell still by phrase (Brotduft); was source_only"
+ },
+ "ax59": {
+  "status": "word",
+  "words": [
+   "deu:karamellig",
+   "deu:malzig"
+  ],
+  "note": "karamellig is not in Duden or DWDS but frequent in DWDS corpora (about 2,000 hits); was source_only"
+ },
+ "ax59.s0": {
+  "status": "word",
+  "words": [
+   "deu:karamellig"
+  ],
+  "note": "see ax59; settled by use, not by a dictionary; was source_only"
+ },
+ "ax62.s1": {
+  "status": "source_only",
+  "words": [
+   "deu:nach faulen Eiern stinken"
+  ],
+  "note": "fixed phrase for hydrogen sulphide, built on the source; no word for poultry or fresh egg; was none"
+ },
+ "ax63.s2": {
+  "status": "word",
+  "words": [
+   "deu:verraucht",
+   "deu:nach kaltem Rauch riechen"
+  ],
+  "note": "verraucht for rooms and clothes, cold smoke as fixed phrase for stale tobacco; was source_only"
+ },
+ "ax64.s0": {
+  "status": "word",
+  "words": [
+   "deu:Seeluft"
+  ],
+  "note": "dictionary noun for sea air; jodig still without an entry; was source_only"
+ }
+}

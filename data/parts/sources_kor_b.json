@@ -1,0 +1,116 @@
+{
+ "opendict": {
+  "cite": "국립국어원. 우리말샘 (Urimalsaem, open Korean dictionary of the National Institute of Korean Language, which includes the entries of 표준국어대사전). Consulted 2026-12-24; used to check that headwords, senses and dialect labels are attested.",
+  "url": "https://opendict.korean.go.kr",
+  "type": "dictionary",
+  "licence": "CC BY-SA 2.0 KR"
+ },
+ "lee2013adj": {
+  "cite": "이준환, 정성환, 노정옥, 박근호. 한국어 맛 평가 형용사에 관한 연구. 감성과학 16(4): 493-502, 2013.",
+  "url": "https://doi.org/10.14695/KJSOS.2013.16.4.493",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "rho2014": {
+  "cite": "노정옥, 이준환, 왕혜민. 관능평가에 의한 전통 밥류, 죽류, 면류 및 떡류의 미각 형용사 분석. Journal of the East Asian Society of Dietary Life 24(1): 1-11, 2014.",
+  "url": "https://www.koreascience.or.kr/article/JAKO201410438896860.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "yang2014mak": {
+  "cite": "양정은, 최준봉, 정라나. 막걸리의 교차문화적 관능 특성 연구. Journal of the East Asian Society of Dietary Life 24(5): 529-543, 2014.",
+  "url": "https://koreascience.kr/article/JAKO201434441683601.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "stdict": {
+  "cite": "국립국어원. 표준국어대사전 [National Institute of Korean Language, Standard Korean Language Dictionary, online]. Consulted 2026-12-24 to check headwords and senses.",
+  "url": "https://stdict.korean.go.kr/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "lee1982": {
+  "cite": "이철호, 박상희. 한국인의 조직감 표현용어에 관한 연구. 한국식품과학회지 14(1): 21-29, 1982. [Lee, C.-H., & Park, S.-H. Studies on the texture describing terms of Korean.] Abstract consulted.",
+  "url": "https://koreascience.kr/article/JAKO198203041879775.page",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kwon2019": {
+  "cite": "권우진, 전은진. 한국어 식감 어휘장 연구. 사회언어학 27(4): 1-35, 2019. Abstract consulted.",
+  "url": "https://doi.org/10.14353/sjk.2019.27.4.01",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "song2009": {
+  "cite": "송정근. 감각표현의 형태론적 절차와 그 의미기능. 정신문화연구 32(3): 109-132, 2009. Used for the meaning of bright and dark vowel alternation.",
+  "url": "https://www.accesson.kr/ksq/assets/pdf/40701/journal-32-3-109.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "nuruk2010": {
+  "cite": "이승주, 안병학. 누룩원료를 달리하여 제조한 쌀약주의 관능적 특성. 한국식품과학회지 42(1): 119-123, 2010. [Lee, S.-J., & Ahn, B.-H. Sensory profiling of rice wines made with nuruks using different ingredients.]",
+  "url": "https://koreascience.kr/article/JAKO201021147395051.pdf",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "newsis2026": {
+  "cite": "김상윤. 식품업계 뒤덮은 ‘식감’ 트렌드, 먹는 ‘경험’으로 소비자 사로잡는다. 뉴시스, 2026-03-25.",
+  "url": "https://www.newsis.com/view/NISX20260325_0003562792",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "herald2026": {
+  "cite": "육성연. “쫄깃해야 뜬다”, 두쫀쿠부터 꿀떡까지 ‘K-쫄깃’ [식탐]. 헤럴드경제, 2026-02-10.",
+  "url": "https://www.heraldk.com/article/2026021023500019427",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wikitree2026": {
+  "cite": "오아나. “쫀득, 꾸덕, 바삭, 이게 다 다른 뜻이라고?” 외국인이 놀란 한국의 식감 언어. 위키트리, 2026-06-16.",
+  "url": "https://www.wikitree.co.kr/articles/1141714",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wikitree2026b": {
+  "cite": "양주영. 누군가는 없어서 못 먹는다, 호불호 극명한 수산물 3가지. 위키트리, 2026-07-11.",
+  "url": "https://www.wikitree.co.kr/articles/1145922",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gq2026": {
+  "cite": "유해강. 청어 과메기가 더 고소하다! 제철 과메기 맛있게 먹는 현지인 꿀팁 6. GQ Korea, 2026-11-22.",
+  "url": "https://gqkorea.co.kr/2026/11/22/%ec%b2%ad%ec%96%b4-%ea%b3%bc%eb%a9%94%ea%b8%b0%ea%b0%80-%eb%8d%94-%ea%b3%a0%ec%86%8c%ed%95%98%eb%8b%a4-%ec%a0%9c%ec%b2%a0-%ea%b3%bc%eb%a9%94%ea%b8%b0-%eb%a7%9b%ec%9e%88%ea%b2%8c-%eb%a8%b9%eb%8a%94/",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gq2016": {
+  "cite": "손기은. 모두의 와인 용어 사전. GQ Korea, 2016-05-09.",
+  "url": "https://www.gqkorea.co.kr/2016/05/09/%EB%AA%A8%EB%91%90%EC%9D%98-%EC%99%80%EC%9D%B8-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "michelin2019": {
+  "cite": "Yerica Park. 와인의 맛을 표현하는 테이스팅 용어 101. MICHELIN Guide Korea, 2019-06-14.",
+  "url": "https://guide.michelin.com/kr/ko/article/features/%EC%99%80%EC%9D%B8%EC%9D%98-%EB%A7%9B%EC%9D%84-%ED%91%9C%ED%98%84%ED%95%98%EB%8A%94-%EC%9A%A9%EC%96%B4-101",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "the_edit2021": {
+  "cite": "심재범. 커피 맛을 표현하는 방법. 디에디트, 2021-08-04.",
+  "url": "https://the-edit.co.kr/39918",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "khan2021": {
+  "cite": "박주연. 김치, 오랫동안 맛있게 먹으려면. 주간경향, 2021-12-03.",
+  "url": "https://weekly.khan.co.kr/article/202112031513441",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "segye2023": {
+  "cite": "김동기. 구수한 청국장 향기, 아련한 추억을 한 숟갈 뜨다 [김동기 셰프의 한그릇]. 세계일보, 2023-05-27.",
+  "url": "https://www.segye.com/view/20230524528068",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

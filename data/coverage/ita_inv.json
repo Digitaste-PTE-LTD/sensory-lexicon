@@ -1,0 +1,72 @@
+{
+ "ax00.s1": {
+  "status": "word",
+  "words": [
+   "ita:edulcorato"
+  ],
+  "note": "label and laboratory word for added sweetener; still no word for the taste of one sweetener"
+ },
+ "ax46": {
+  "status": "word",
+  "words": [
+   "ita:frutta esotica"
+  ],
+  "note": "was source_only: fixed tasting group, on the sommelier table; no adjective"
+ },
+ "ax46.s0": {
+  "status": "word",
+  "words": [
+   "ita:frutta esotica"
+  ],
+  "note": "fixed tasting group; single fruits stay nouns"
+ },
+ "ax47": {
+  "status": "word",
+  "words": [
+   "ita:frutta a polpa bianca"
+  ],
+  "note": "fixed tasting group, apple, pear and white peach"
+ },
+ "ax47.s1": {
+  "status": "word",
+  "words": [
+   "ita:frutta a polpa bianca"
+  ],
+  "note": "as above"
+ },
+ "ax49.s6": {
+  "status": "word",
+  "words": [
+   "ita:terpenico"
+  ],
+  "note": "oenology word for the linalool and geraniol family; no everyday word"
+ },
+ "ax52.s5": {
+  "status": "word",
+  "words": [
+   "ita:verdura lessa"
+  ],
+  "note": "panel descriptor for a cheese and milk fault"
+ },
+ "ax57.s0": {
+  "status": "word",
+  "words": [
+   "ita:frutta secca"
+  ],
+  "note": "fixed group name for nuts in wine, cheese and coffee tasting"
+ },
+ "ax61.s2": {
+  "status": "word",
+  "words": [
+   "ita:liquoroso"
+  ],
+  "note": "dictionary word, like a liqueur; also the class of fortified wine"
+ },
+ "ax62.s2": {
+  "status": "word",
+  "words": [
+   "ita:brodo di carne"
+  ],
+  "note": "descriptor for long-aged cheese"
+ }
+}

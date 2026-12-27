@@ -1,0 +1,34 @@
+card	kor:녹진하다	note: 사전에는 눅눅하고 무르며 끈끈하다는 뜻만 있고	사전의 ‘녹진하다’ 풀이는 ‘눅눅하다’가 아니라 ‘녹녹하고 끈끈하다’ 쪽이 아닌가요?	yes: 눅눅하다 belongs to the pair word 눅진하다; write 녹녹하고 끈끈하다는 뜻만 있고
+card	kor:부케	note: 사전에도 그 뜻만 올라 있다	국어사전의 ‘부케’에 와인 향이라는 뜻은 정말 없나요?	probably true of the standard dictionary, uncertain for 우리말샘; safer to delete the clause
+card	kor:꾸덕하다	note: 우리말샘에는 이 짧은 꼴이 북한어로만 올라 있고	우리말샘에 ‘꾸덕하다’가 지금도 북한어로만 실려 있나요?	check the current entry; user-added senses may exist
+card	kor:꾸덕꾸덕하다	note: ‘꼬독꼬독’은 가까운 작은말로	‘꾸덕꾸덕’의 작은말은 ‘꼬독꼬독’인가요, ‘꼬덕꼬덕’인가요?	꼬덕꼬덕 is the regular pair; 꼬독꼬독 pairs with 꾸둑꾸둑
+card	kor:와삭	note: ‘와사삭’이 더 갖추어진 꼴이다	‘와사삭’을 ‘와삭’의 더 갖추어진 꼴이라고 말할 수 있나요?	no, it is simply a longer sound word; the note could go
+card	kor:달짝지근하다	note: ‘달착지근하다’도 말맛이 조금 더 거칠다	‘달착지근하다’가 ‘달짝지근하다’보다 거칠게 들리나요?	roughly yes, by the aspirated ㅊ, but many hear no difference
+card	kor:타박하다	타박하다 (밤처럼 포근하게 부서지다)	고구마를 두고 ‘타박하다’라고 하나요, 아니면 ‘타박타박하다’라고만 하나요?	both are heard; 타박타박하다 is the better attested form
+card	kor:뽀득뽀득하다	note: 사전에는 ‘뽀드득’만 올라 있다	‘뽀득뽀득’은 정말 국어사전에 없나요?	uncertain; soften the claim to the sausage sense only
+card	kor:게미	headword 게미	표제어는 ‘게미’와 ‘개미’ 가운데 어느 쪽이 더 흔한 표기인가요?	게미 is common in food writing, 개미 in dialect dictionaries; keep
+card	kor:왜글왜글하다	왜글왜글하다 (된밥 알갱이가 흩어지다)	이 말을 실제로 쓰거나 들어 본 적이 있나요?	dictionary word, almost unknown today; keep as literary
+card	kor:뻐득뻐득하다	뻐득뻐득하다 (떫어서 입안이 뻣뻣하다)	땡감을 먹었을 때 ‘뻐득뻐득하다’라고 하나요?	dictionary sense, rare; keep
+card	kor:미네랄감	미네랄감	와인 이야기에서 ‘미네랄감’과 ‘미네랄리티’ 가운데 무엇을 더 많이 쓰나요?	미네랄리티 is at least as common; could be mentioned in the note
+card	kor:쌉싸름하다	ex: 쑥떡에서 쌉싸름한 봄 냄새가 난다	‘쌉싸름한 봄 냄새’라는 말이 자연스러운가요?	acceptable but poetic; an example about taste would be clearer
+card	kor:간간하다	note: 정반대의 뜻이다	‘건건하다’를 ‘간간하다’의 정반대라고 해도 되나요?	too strong; 달갑지 않은 쪽의 뜻 would be safer
+food	fd0023	콩밥	중남미의 쌀과 콩 요리를 ‘콩밥’이라고 불러도 될까요?	콩밥 means Korean rice boiled with beans; if the Latin dish is meant use 라이스 앤드 빈스(쌀과 콩 요리)
+food	fd0387	배추찜	서양식 stewed cabbage라면 ‘양배추찜’이라고 해야 하지 않을까요?	양배추찜 if ordinary cabbage is meant, 배추찜 if napa
+food	it0388	식용 라이스페이퍼	과자나 약을 싸는 얇은 식용 종이는 ‘오블라투’라고 해야 알아듣나요?	오블라투 (녹말로 만든 얇은 식용 종이); 라이스페이퍼 suggests the wrapper of 월남쌈
+food	it1499	잡아당긴 설탕 공예	제과에서 늘여 만드는 설탕 공예를 뭐라고 부르나요?	설탕 공예, or 당긴 설탕
+food	it0088	간장 짠맛	‘간장 짠맛’과 ‘간장의 짠맛’ 가운데 어느 쪽이 자연스러운가요?	간장의 짠맛
+food	fd1909	마차(유대교 무교병)	matzo를 한글로 ‘마차’라고 적으면 말이 끄는 ‘마차’로 오해하지 않을까요?	무교병(유대교 마초) or 맛초
+food	fd2694	우럭바리(그루퍼)	grouper를 통틀어 ‘우럭바리’라고 하나요, ‘바리’나 ‘능성어’라고 하나요?	바리(그루퍼); 우럭바리 is probably one species only
+food	it1655	줄기콩 절임	중국의 긴 콩 절임은 ‘줄기콩’과 ‘갓끈동부’ 가운데 어느 이름이 맞나요?	갓끈동부 절임, as in fd0780; the same applies to fd0808
+food	fd0399	통옥수수구이	구운 것이라고 밝히지 않은 corn on the cob은 ‘통옥수수’라고만 해야 할까요?	통옥수수, unless the street food version is meant
+food	fd0558	제로 콜라	‘다이어트 콜라’와 ‘제로 콜라’를 같은 것으로 보아도 되나요?	제로 콜라 is the everyday name now; 다이어트 콜라 is more exact
+food	fd1233	굴 국수(대만식 어아몐셴)	蚵仔麵線을 한국에서는 어떻게 부르나요?	굴 국수 is clear; the transliteration is a mix, 오아미쏸 is nearer the Taiwanese
+food	it1548	세척 외피 치즈	washed-rind 치즈를 ‘세척 외피 치즈’라고 하나요, ‘워시드 린드 치즈’라고 하나요?	both occur; 워시드 린드 치즈 is likely commoner among cheese shops
+food	it1725	돼지고기 플로스	肉鬆을 ‘돼지고기 플로스’라고 하면 알아듣나요?	러우쑹(돼지고기 플로스); the same applies to fd0325, fd2183 and fd2429
+food	fd2999	둥베이 기름 줄기콩	油豆角을 옮긴 ‘기름 줄기콩’이라는 말이 통하나요?	a literal translation; 둥베이 넓적 줄기콩 may be clearer
+food	fd3056	해선고 버섯	이 버섯을 한국 시장에서는 무슨 이름으로 파나요?	probably sold as a white 만가닥버섯; 해선고 is only the Chinese name read in Korean
+food	fd2917	송이 느슨한 콜리플라워	송이가 벌어진 이 콜리플라워에 한국어 이름이 있나요?	descriptive name only; 송이가 성긴 콜리플라워 reads better
+food	it0487	산자나무 열매	‘산자나무 열매’와 ‘비타민나무 열매’ 가운데 어느 쪽이 더 익숙한가요?	비타민나무 열매 is common in shops; if chosen, change fd1589 as well
+food	it0435	카피르라임 잎	‘카피르’가 비하하는 말로 여겨지는데 ‘마크루트 라임’이라고 바꾸는 편이 좋을까요?	카피르라임 is still the usual name in Korea
+food	it1281	쿠민	‘쿠민’과 ‘커민’ 가운데 어느 표기가 더 익숙한가요?	both are common; the two entries now agree on 쿠민
+food	it0341	모찌	외래어 표기법에 따라 ‘모치’로 적는 편이 좋을까요?	모찌 is what people write; but fd1505 and fd1963 have 모치

@@ -1,0 +1,10 @@
+{
+ "ax18.s1": {"status": "word", "words": ["arb:وغير"], "note": "Classical and obsolete: milk or water heated with hot stones. No living word was found; modern speech uses free phrases."},
+ "ax23": {"status": "word", "words": ["arb:مزفلط", "arb:زلق"], "note": "zaliq is the general standard word for slippery. Its use for mouthfeel rests on our judgement, no food study lists it."},
+ "ax48.s1": {"status": "word", "words": ["arb:رطب#2", "arb:خلال", "arb:قسب", "arb:حميت", "arb:ثعد", "arb:جمسة", "arb:دمال"], "note": "Classical words for very sweet, soft-ripe, firm-ripe and rotten dates, all obsolete. None names the plain smell of dates, which is still said through the source."},
+ "ax50": {"status": "word", "words": ["arb:عشبي", "arb:أخضر"], "note": "akhḍar, green, is a descriptor of its own in the Arabic olive oil method for protected origin."},
+ "ax50.s2": {"status": "word", "words": ["arb:فج", "arb:عجر", "arb:أخضر", "arb:فاكهي أخضر"], "note": "The two olive oil terms name the smell, which fijj and ʿajr left open."},
+ "ax56.s1": {"status": "word", "words": ["arb:فلفلي"], "note": "filfilī, peppery, stands in the Arabic tasting guide of the olive council."},
+ "ax62.s1": {"status": "word", "words": ["arb:زفارة", "arb:زنخ", "arb:زهك"], "note": "zahik, smelling of raw egg, is classical and obsolete."},
+ "ax64.s1": {"status": "word", "words": ["arb:زفر", "arb:زفارة", "arb:سهك", "arb:صمر"], "note": "ṣamar, fish smell on the hands, is classical and obsolete."}
+}

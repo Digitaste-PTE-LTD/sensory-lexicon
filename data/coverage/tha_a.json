@@ -1,0 +1,537 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "tha:หวาน",
+   "tha:หวานมัน",
+   "tha:เปรี้ยวหวาน",
+   "tha:ติดหวาน",
+   "tha:หวานน้อย"
+  ],
+  "note": "Core adjective plus settled blends and a menu grade."
+ },
+ "ax00.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "รส + noun or หวาน + source: รสน้ำผึ้ง honey, หวานน้ำตาลปี๊บ palm sugar. No separate words for kinds of sugar taste."
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [
+   "tha:หวานแหลม"
+  ],
+  "note": "รสขัณฑสกร, รสน้ำตาลเทียม. หวานแหลม, piercing, is said of sweeteners but also of white sugar."
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "tha:หวานเจี๊ยบ",
+   "tha:หวานจ๋อย",
+   "tha:หวานแหลม",
+   "tha:หวานตัดขา",
+   "tha:หวานปะแล่ม",
+   "tha:เอียน",
+   "tha:หวานอมขม"
+  ],
+  "note": "Strongly graded by fixed intensifiers. Sweetness returning after bitterness is only described, or approached through ชุ่มคอ (part B)."
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "tha:เปรี้ยว",
+   "tha:ส้ม"
+  ],
+  "note": "Core adjective; ส้ม in Northern Thai and Isan."
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "รสเปรี้ยวของกรดมะนาว and the like; single acids are technical names only."
+ },
+ "ax01.s1": {
+  "status": "source_only",
+  "words": [
+   "tha:เปรี้ยว",
+   "tha:ส้ม"
+  ],
+  "note": "เปรี้ยว + source: เปรี้ยวมะนาว lime, เปรี้ยวมะขาม tamarind. Soured by spoilage is บูด and เหม็นเปรี้ยว, both in part B."
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "tha:เข็ดฟัน",
+   "tha:เปรี้ยวจี๊ด",
+   "tha:กัดลิ้น"
+  ],
+  "note": "Teeth on edge has its own verb."
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "tha:เปรี้ยวจี๊ด",
+   "tha:เปรี้ยวหวาน",
+   "tha:เปรี้ยวอมหวาน",
+   "tha:สามรส"
+  ],
+  "note": "Sharp end and blends are named; no settled word for a soft acidity."
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "tha:ขม"
+  ],
+  "note": "Core adjective."
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "Compound names only; no taste expression for them."
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [
+   "tha:เมาเบื่อ"
+  ],
+  "note": "ขมเหมือนบอระเพ็ด, ขมกาแฟ, ขมไหม้. เมาเบื่อ is a pharmacy class of drug taste rather than a kind of bitterness."
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "tha:ขมปี๋",
+   "tha:ขื่น",
+   "tha:เฝื่อน",
+   "tha:หวานอมขม"
+  ],
+  "note": "Harsh and astringent bitterness have dedicated words; no word for a clean, pleasant bitterness beyond ขมดี, bitter and good."
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "tha:เค็ม"
+  ],
+  "note": "Core adjective."
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "รสเกลือ, รสเกลือทะเล; salts are told apart by name, not by taste word."
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [
+   "tha:เค็ม"
+  ],
+  "note": "เค็มน้ำปลา, เค็มกะปิ and so on. Fish sauce and shrimp paste are the reference, not salt."
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "tha:เค็มปี๋",
+   "tha:เค็มปะแล่ม",
+   "tha:เค็มมัน",
+   "tha:กร่อย",
+   "tha:อ่อนเค็ม"
+  ],
+  "note": "Graded from short to excessive; กร่อย is for water."
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "tha:อูมามิ",
+   "tha:หวาน#2",
+   "tha:นัว"
+  ],
+  "note": "No old single word. A Japanese loan, an Isan word gone national and the word for sweet share the job."
+ },
+ "ax04.s0": {
+  "status": "word",
+  "words": [
+   "tha:ชูรส"
+  ],
+  "note": "ผงชูรส, MSG, is literally flavour-lifting powder; รสผงชูรส is the taste of it."
+ },
+ "ax04.s1": {
+  "status": "word",
+  "words": [
+   "tha:หวาน#2"
+  ],
+  "note": "Broth and seafood savour is called sweetness, with the source named after it: หวานกระดูก, หวานผัก."
+ },
+ "ax04.s2": {
+  "status": "word",
+  "words": [
+   "tha:นัว",
+   "tha:กลมกล่อม"
+  ],
+  "note": "Fullness of savour."
+ },
+ "ax05": {
+  "status": "source_only",
+  "words": [
+   "tha:เข้มข้น",
+   "tha:นัว",
+   "tha:ค้างปี"
+  ],
+  "note": "No term for kokumi; เข้มข้น and นัว overlap but name concentration and savour."
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "No settled expression for these stimuli as a group."
+ },
+ "ax06": {
+  "status": "source_only",
+  "words": [],
+  "note": "รสเหล็ก iron, รสสนิม rust, รสเลือด blood. No dedicated adjective."
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "As above: รส + noun."
+ },
+ "ax07": {
+  "status": "source_only",
+  "words": [],
+  "note": "รสแป้ง, taste of flour. มัน is said of taro and sweet potato but names their richness. แป้ง ๆ in part B is texture."
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [
+   "tha:มัน"
+  ],
+  "note": "As above."
+ },
+ "ax08": {
+  "status": "unsure",
+  "words": [
+   "tha:เฝื่อน",
+   "tha:กร่อย"
+  ],
+  "note": "Hard water is น้ำกระด้าง, a technical term for its behaviour with soap. Off-tasting water is called เฝื่อน or กร่อย, but we could not confirm that either is tied to calcium."
+ },
+ "ax08.s0": {
+  "status": "unsure",
+  "words": [
+   "tha:เฝื่อน"
+  ],
+  "note": "As above."
+ },
+ "ax09": {
+  "status": "source_only",
+  "words": [],
+  "note": "รสด่าง lye, รสสบู่ soap, รสโซดา. We found no dedicated taste adjective."
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "As above: รส + noun, or the smell of ammonia for century eggs."
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "tha:เผ็ด",
+   "tha:เผ็ดร้อน",
+   "tha:ซี้ด",
+   "tha:แซ่บ",
+   "tha:จัดจ้าน"
+  ],
+  "note": "One core adjective for chilli, pepper, ginger and garlic."
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "tha:เผ็ดร้อน",
+   "tha:แรง"
+  ],
+  "note": "เผ็ดร้อน leans to pepper and dried spice, แรง to spirits. Otherwise เผ็ด + source: เผ็ดพริกไทย, เผ็ดขิง."
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "tha:เผ็ดน้อย",
+   "tha:เผ็ดจี๋",
+   "tha:เผ็ดหูดับ"
+  ],
+  "note": "Menu grades น้อย, กลาง, มาก; papaya salad is graded by number of chillies."
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "tha:แสบ",
+   "tha:บาดคอ",
+   "tha:คันคอ",
+   "tha:ซี้ด"
+  ],
+  "note": "แสบ takes the body part: ปาก, ลิ้น, คอ."
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "tha:ขึ้นจมูก",
+   "tha:ฮึน",
+   "tha:จี๊ดขึ้นสมอง"
+  ],
+  "note": "Isan has a dedicated adjective; standard Thai uses a set phrase. ฉุน (part B) covers pungent smells."
+ },
+ "ax11.s0": {
+  "status": "word",
+  "words": [
+   "tha:ขึ้นจมูก",
+   "tha:ฮึน"
+  ],
+  "note": "Wasabi and mustard in the standard language, wild mustard greens in Isan."
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "tha:ชาลิ้น",
+   "tha:เผ็ดชา",
+   "tha:หม่าล่า"
+  ],
+  "note": "The numbing word ชา was extended, and the Mandarin term borrowed, although Thailand has native prickly ashes."
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "tha:หม่าล่า",
+   "tha:เผ็ดชา",
+   "tha:ชาลิ้น"
+  ],
+  "note": "Sichuan pepper through the loan; native มะแขว่น through ชาลิ้น."
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "tha:ชาลิ้น",
+   "tha:ซ่า"
+  ],
+  "note": "Tongue is named; other parts by the free pattern ชา + body part, as in ปากชา."
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "tha:ชา"
+  ],
+  "note": "Dedicated adjective."
+ },
+ "ax13.s0": {
+  "status": "word",
+  "words": [
+   "tha:ชา"
+  ],
+  "note": "Said of clove and dental anaesthetic alike."
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "tha:เย็นวาบ",
+   "tha:เย็นซ่า"
+  ],
+  "note": "Built on เย็น, cold: there is no separate adjective for menthol cool."
+ },
+ "ax14.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "รสมินต์, เย็นเมนทอล, เย็นพิมเสน."
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "tha:เย็นวาบ",
+   "tha:โล่งคอ",
+   "tha:เย็นซ่า"
+  ],
+  "note": "Flash of cool, and the clearing of throat or nose."
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "tha:ร้อนวูบวาบ",
+   "tha:เผ็ดร้อน"
+  ],
+  "note": "Waves of warmth from spirits and ginger."
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "tha:ร้อนวูบวาบ",
+   "tha:เผ็ดร้อน"
+  ],
+  "note": "As above."
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "tha:ซ่า",
+   "tha:ซาบซ่า",
+   "tha:เย็นซ่า",
+   "tha:หายซ่า"
+  ],
+  "note": "ซ่า is the everyday word for fizz."
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "tha:ซ่า"
+  ],
+  "note": "One word for soda, beer and popping candy."
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "tha:ซ่า",
+   "tha:ซาบซ่า",
+   "tha:หายซ่า"
+  ],
+  "note": "Prickle and going flat are named. Fine and coarse bubbles only as ฟองละเอียด, ฟองหยาบ."
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "tha:เย็น",
+   "tha:เย็นเจี๊ยบ",
+   "tha:เย็นชืด",
+   "tha:ชื่นใจ"
+  ],
+  "note": "Pleasant and unpleasant cold are told apart."
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "tha:เย็นเจี๊ยบ",
+   "tha:ไม่เย็น",
+   "tha:เสียวฟัน",
+   "tha:จี๊ดขึ้นสมอง"
+  ],
+  "note": "Degrees, plus the pang in teeth and head."
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [
+   "tha:เป็นวุ้น"
+  ],
+  "note": "Dish and drink names (น้ำแข็งไส, ไอติม, น้ำแข็งปั่น). Beer chilled to slush is เบียร์วุ้น; the part B card for เป็นวุ้น is about gel."
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "tha:ร้อน",
+   "tha:ร้อน ๆ",
+   "tha:ร้อนจี๋",
+   "tha:อุ่น"
+  ],
+  "note": "Temperature only; chilli heat is a different word."
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "tha:อุ่น",
+   "tha:ร้อนจี๋",
+   "tha:ลวกปาก",
+   "tha:ควันฉุย"
+  ],
+  "note": "Finely graded."
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "tha:ร้อน ๆ",
+   "tha:ซด",
+   "tha:ควันฉุย"
+  ],
+  "note": "Doubling marks freshly made and inviting; a verb is reserved for hot liquids."
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "tha:จืด",
+   "tha:จืด#2",
+   "tha:จืด#3",
+   "tha:ชืด",
+   "tha:จืดชืด",
+   "tha:จาง",
+   "tha:เข้ม",
+   "tha:รสจัด",
+   "tha:จัดจ้าน",
+   "tha:แรง",
+   "tha:เข้มข้น"
+  ],
+  "note": "Both ends are well supplied; the weak end splits tasteless, under-seasoned and watered down."
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "tha:กลมกล่อม",
+   "tha:ถึงเครื่อง",
+   "tha:เข้มข้น",
+   "tha:นวล",
+   "tha:บอดี้",
+   "tha:นัว"
+  ],
+  "note": "Roundness has a dedicated word; body as such is an English loan."
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "tha:กลมกล่อม",
+   "tha:ปร่า",
+   "tha:แปร่ง",
+   "tha:โดด",
+   "tha:ครบรส",
+   "tha:สามรส"
+  ],
+  "note": "Failure to blend has its own word, ปร่า. Unfolding in layers is only described (มีหลายมิติ)."
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "tha:ติดปลายลิ้น"
+  ],
+  "note": "A phrase, not a noun. Baristas borrow อาฟเตอร์เทสต์. Compare ชุ่มคอ in part B."
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "tha:เจริญอาหาร",
+   "tha:น้ำลายสอ",
+   "tha:เปรี้ยวปาก",
+   "tha:ตัดเลี่ยน",
+   "tha:เลี่ยน",
+   "tha:ล้างปาก",
+   "tha:เข้าเนื้อ",
+   "tha:โล่งคอ",
+   "tha:ชื่นใจ",
+   "tha:ติดใจ",
+   "tha:กลืนไม่ลง",
+   "tha:แก้ร้อนใน",
+   "tha:ยัน"
+  ],
+  "note": "Very rich. Includes effects on the body: clearing the throat, relieving internal heat, betel giddiness."
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "tha:รส",
+   "tha:รสชาติ",
+   "tha:อร่อย",
+   "tha:อร่อยเหาะ",
+   "tha:แซ่บ",
+   "tha:ลำ",
+   "tha:หรอย",
+   "tha:เด็ด",
+   "tha:ฟิน",
+   "tha:โอชะ",
+   "tha:ถูกปาก",
+   "tha:รสมือ"
+  ],
+  "note": "Each region has its own word for delicious; bad taste has none and is said by negation."
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "tha:ค้างปี",
+   "tha:ได้ที่"
+  ],
+  "note": "Aged liquor and fermented fish. Staleness is หืน, อับ in part B."
+ }
+}

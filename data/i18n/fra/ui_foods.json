@@ -1,0 +1,15 @@
+{
+ "vWords": "Aliments",
+ "sub": "L’aliment est la base. Voyez comment chaque langue met ses saveurs en mots, et où un mot manque.",
+ "totFood": "aliments, plus {n} autres sources et composés",
+ "kFood": "Aliment",
+ "hFeel": "Ses goûts, ses textures et ses arômes",
+ "hWith": "Aliments qui ont cette qualité",
+ "vAll": "Vue d’ensemble",
+ "hMade": "Ingrédients principaux",
+ "hUsed": "Préparé avec cet aliment",
+ "hKind": "Une sorte de",
+ "hKinds": "Ses variétés",
+ "mad": "Ingrédients",
+ "madD": "Chaque plat relié à ses ingrédients principaux, chaque variété à l’aliment dont elle est une sorte."
+}

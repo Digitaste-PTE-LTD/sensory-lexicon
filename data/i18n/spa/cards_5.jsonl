@@ -1,0 +1,75 @@
+{"id": "spa:floral", "gloss": "con aroma de flores"}
+{"id": "spa:fluido", "gloss": "que corre con facilidad"}
+{"id": "spa:flácido", "gloss": "caído, sin tensión"}
+{"id": "spa:fo", "gloss": "¡qué mal huele!", "region": "Panamá, Cuba, República Dominicana, Puerto Rico, Colombia y Venezuela"}
+{"id": "spa:fofo", "gloss": "blando y sin consistencia", "note": "En El Salvador y Nicaragua existe la variante «bofo»: esponjoso en el primero, hueco en el segundo."}
+{"id": "spa:fogoso", "gloss": "vino joven e impetuoso"}
+{"id": "spa:forrado", "gloss": "vino suavizado por la glicerina"}
+{"id": "spa:fracturabilidad", "gloss": "facilidad para romperse al morder"}
+{"id": "spa:fragancia", "gloss": "olor suave, a flor o perfume", "note": "En la cata de café se reserva para el olor del café molido en seco; al añadir el agua se habla ya de aroma."}
+{"id": "spa:fragante", "gloss": "que huele de maravilla"}
+{"id": "spa:franco", "gloss": "vino sin defectos ni engaño", "lit": "sincero, que no engaña"}
+{"id": "spa:frapé", "gloss": "servido con hielo picado", "region": "México y buena parte de América"}
+{"id": "spa:fresco", "gloss": "algo frío; recién hecho", "note": "En México, un «agua fresca» es una bebida dulce de frutas, semillas o flores."}
+{"id": "spa:frescor", "gloss": "frío suave y agradable"}
+{"id": "spa:friable", "gloss": "queso que se rompe en trocitos"}
+{"id": "spa:fruncirse", "gloss": "encogerse la boca", "region": "Colombia y Venezuela"}
+{"id": "spa:fruta marrón", "gloss": "pasa, dátil, ciruela en el cacao"}
+{"id": "spa:frutado", "gloss": "aceite con olor a aceituna fresca", "note": "En España se aplica casi solo al aceite de oliva y para el vino se dice «afrutado»; en Argentina sirve para los dos."}
+{"id": "spa:frutado maduro", "gloss": "aceite de cosecha tardía"}
+{"id": "spa:frutado verde", "gloss": "aceite de cosecha temprana"}
+{"id": "spa:frutas del bosque", "gloss": "aroma de moras y arándanos"}
+{"id": "spa:frutos rojos", "gloss": "aroma de fresa y cereza"}
+{"id": "spa:frutos secos", "gloss": "aroma de avellana y nuez"}
+{"id": "spa:frágil", "gloss": "que se rompe con nada"}
+{"id": "spa:frío", "gloss": "de baja temperatura"}
+{"id": "spa:frío químico", "gloss": "frío sin bajada de temperatura"}
+{"id": "spa:fuerte", "gloss": "de sabor o alcohol muy marcado", "note": "En España también se dice de una comida pesada; en México, el «plato fuerte» es el principal."}
+{"id": "spa:fundente", "gloss": "que se derrite en la boca"}
+{"id": "spa:fétido", "gloss": "que huele a podrido"}
+{"id": "spa:gaseoso", "gloss": "con gas disuelto"}
+{"id": "spa:gelatinoso", "gloss": "blando y tembloroso", "note": "En una encuesta la mencionó el 18 % de los participantes en España, frente al 4 % en Argentina."}
+{"id": "spa:generoso", "gloss": "vino añejo y de alta graduación"}
+{"id": "spa:geranio", "gloss": "defecto del vino: hoja de geranio"}
+{"id": "spa:glutinoso", "gloss": "espeso y pegajoso como cola"}
+{"id": "spa:goloso", "gloss": "dulce, maduro y tentador", "note": "La misma palabra une a la persona que se pierde por el dulce y al sabor que la tienta."}
+{"id": "spa:gomoso", "gloss": "que cede sin deshacerse", "note": "El término técnico «gomosidad» es otra cosa: el esfuerzo de trabajar en la boca un alimento blando y cohesivo, como unas gachas, hasta poder tragarlo. En Puerto Rico el adjetivo puede significar también pegajoso."}
+{"id": "spa:grajo", "gloss": "olor a sudor de axila", "note": "En Venezuela se dice «violín» y en la Colombia andina «chucha», del nombre quechua de un animal maloliente.", "lit": "el nombre de un ave negra parecida al cuervo", "region": "Cuba, Panamá, Colombia, Perú y otros países"}
+{"id": "spa:graneado", "gloss": "arroz de granos sueltos", "lit": "grano a grano", "region": "Perú, Chile y Bolivia"}
+{"id": "spa:granulado", "gloss": "en granos sueltos y parejos"}
+{"id": "spa:granuloso", "gloss": "con granitos que nota la lengua"}
+{"id": "spa:grasiento", "gloss": "que deja grasa en los dedos"}
+{"id": "spa:graso", "gloss": "que contiene bastante grasa"}
+{"id": "spa:grasoso", "gloss": "con mucha grasa", "note": "En una encuesta la mencionó el 8 % de los participantes en Uruguay y el 5 % en Argentina, pero solo el 1 % en España.", "region": "Sobre todo América"}
+{"id": "spa:grueso", "gloss": "de grano o corte ancho"}
+{"id": "spa:grumoso", "gloss": "con bolitas sin deshacer", "note": "Cada bolita es un grumo, y las recetas repiten que hay que remover hasta que no quede ninguno."}
+{"id": "spa:guardado", "gloss": "pasado por llevar tiempo almacenado", "region": "Ecuador, Perú y Bolivia"}
+{"id": "spa:gusano", "gloss": "defecto del aceite: aceituna picada", "lit": "la larva de la mosca del olivo"}
+{"id": "spa:gusto", "gloss": "sentido del sabor; placer", "note": "La fresa de España y México es «frutilla» en el Río de la Plata."}
+{"id": "spa:gustoso", "gloss": "rico, de buen sabor"}
+{"id": "spa:guácala", "gloss": "¡qué asco!", "region": "México, Centroamérica, el Caribe y Chile («huácala»)"}
+{"id": "spa:gélido", "gloss": "frío como el hielo"}
+{"id": "spa:hacer hebra", "gloss": "estirarse en hilos el queso fundido", "note": "El queso Oaxaca se llama también «queso de hebra».", "lit": "estirarse como el hilo de coser", "region": "Sobre todo México; en España se prefiere «hacer hilos»"}
+{"id": "spa:hacerse bola", "gloss": "no poder tragar la carne masticada", "lit": "la comida que se apelotona", "region": "España"}
+{"id": "spa:hacerse la boca agua", "gloss": "salivar de ganas", "lit": "tanta saliva que parece agua"}
+{"id": "spa:halitosis", "gloss": "mal aliento"}
+{"id": "spa:harinoso", "gloss": "seco y deshecho como harina"}
+{"id": "spa:hecho un engrudo", "gloss": "arroz o pasta pasados y pegados"}
+{"id": "spa:hedentina", "gloss": "peste intensa, o el sitio que apesta"}
+{"id": "spa:hediondo", "gloss": "que apesta", "note": "De Honduras y Cuba a Colombia y Chile, la antigua hache sigue sonando en el habla y se escribe «jediondo»."}
+{"id": "spa:hedor", "gloss": "olor de lo descompuesto", "note": "Es de la familia de «heder» y «hediondo», todos del verbo latino que significa oler mal."}
+{"id": "spa:helado", "gloss": "frío hasta congelarse", "note": "En España, «agua helada» suena a demasiado fría para disfrutarla; en Perú o en México es simplemente agua de nevera."}
+{"id": "spa:heno-madera", "gloss": "defecto: aceite de aceituna seca"}
+{"id": "spa:herbal", "gloss": "con olor a hierbas aromáticas"}
+{"id": "spa:herbáceo", "gloss": "con olor a hierba y tallo verde"}
+{"id": "spa:herrumbre", "gloss": "sabor a hierro oxidado"}
+{"id": "spa:heterogéneo", "gloss": "de textura desigual"}
+{"id": "spa:hirviendo", "gloss": "tan caliente que abrasa"}
+{"id": "spa:hojaldrado", "gloss": "en láminas finas y crujientes", "note": "Viene de «hojaldre», palabra emparentada con «hoja».", "lit": "hecho hoja sobre hoja"}
+{"id": "spa:homogéneo", "gloss": "igual en todas sus partes"}
+{"id": "spa:hormigueo", "gloss": "cosquilleo como de hormigas", "note": "A diario se dice de la pierna o la mano dormidas. La cocina tradicional no conocía esta sensación, y por eso no nació para ella una palabra propia del gusto.", "lit": "como si anduvieran hormigas"}
+{"id": "spa:hostigoso", "gloss": "que cansa por dulce o graso", "note": "Viene de «hostigar», azotar o acosar: el dulzor que no deja en paz. El verbo se usa también en Andalucía para la comida que empalaga.", "region": "Chile, Perú, Bolivia, Ecuador, Colombia y otros países"}
+{"id": "spa:humeante", "gloss": "tan caliente que echa vapor"}
+{"id": "spa:husmo", "gloss": "olor de carne que se pasa", "note": "Es de la familia de «husmear», seguir un rastro con el olfato o curiosear."}
+{"id": "spa:húmedo", "gloss": "nada seco, con su agua"}
+{"id": "spa:incisivo", "gloss": "vino de acidez cortante"}

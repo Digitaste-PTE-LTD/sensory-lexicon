@@ -1,0 +1,67 @@
+{
+ "cui:por:acoriana": {
+  "group": "Cozinhas regionais de Portugal",
+  "region": "Açores, no meio do Atlântico",
+  "desc": "Nove ilhas vulcânicas, metade pasto, metade mar. Nas Furnas, o cozido passa horas enterrado no chão quente do vulcão; na Terceira, a alcatra estufa devagar em vinho, no alguidar de barro. O queijo São Jorge ganha com a cura um picante próprio. A morcela vem com ananás, cuja acidez corta a gordura, as lapas chiam na chapa e a massa de pimentão é feita com pimentos da terra."
+ },
+ "cui:por:alentejana": {
+  "group": "Cozinhas regionais de Portugal",
+  "region": "Planícies do sul de Portugal",
+  "desc": "Cozinha de pobre, feita de pão, azeite, alho e ervas, e mesmo assim de um perfume notável. Na açorda, o caldo a ferver cai sobre o pão com alho e coentros pisados; nas migas, o pão duro vai à frigideira até formar uma massa macia, que acompanha o porco. Poejo e coentros estão em toda a parte. O queijo de ovelha curado pica na garganta e os tintos são maduros e quentes."
+ },
+ "cui:por:algarvia": {
+  "group": "Cozinhas regionais de Portugal",
+  "region": "Costa sul de Portugal",
+  "desc": "Terra de marisco e de petiscos que pedem cerveja. As amêijoas abrem tapadas na cataplana de cobre, e do molho não sobra gota. O verão é tempo de caracóis em caldo salgado com orégãos, e a Guia tem fama pelo frango com piripíri. Os doces de amêndoa, figo e gema de ovo não poupam no açúcar."
+ },
+ "cui:por:angolana": {
+  "group": "Cozinhas da África lusófona",
+  "region": "Angola",
+  "desc": "Um monte de funge, farinha de mandioca ou de milho cozida até ficar espessa, à espera de um prato com molho. A muamba guisa a galinha na polpa alaranjada do dendém, com quiabos; o mufete junta peixe grelhado, feijão com óleo de palma, banana-pão e batata-doce; o calulu alterna camadas de peixe seco e fresco. O jindungo, malagueta pequena, está sempre à mão."
+ },
+ "cui:por:baiana": {
+  "group": "Cozinhas regionais do Brasil",
+  "region": "Litoral da Bahia, no Nordeste do Brasil",
+  "desc": "A cozinha brasileira mais próxima da África, afinada pelo azeite de dendê, o leite de coco, o camarão seco e a pimenta. O acarajé, bolinho frito de feijão-fradinho, é aberto e recheado na rua, e a baiana pergunta se você quer quente, isto é, com pimenta. A moqueca cozinha o peixe sem água, só com leite de coco e dendê. Tudo é intenso na cor, no cheiro e no peso."
+ },
+ "cui:por:cabo-verdiana": {
+  "group": "Cozinhas da África lusófona",
+  "region": "Cabo Verde",
+  "desc": "Milho e feijão em ilhas secas. O prato nacional, a cachupa, junta milho pilado, feijão, mandioca, batata-doce e carne ou peixe, horas a fio na mesma panela; na manhã seguinte, o que sobra vai à frigideira e come-se com um ovo, e há muito quem a prefira assim. O queijo de cabra com doce de papaia fecha a refeição. O grogue, aguardente de cana, queima; adoçado com mel de cana, torna-se pontche."
+ },
+ "cui:por:gaucha": {
+  "group": "Cozinhas regionais do Brasil",
+  "region": "Rio Grande do Sul, no extremo sul do Brasil",
+  "desc": "Comida de estância e de imigrante. A costela inteira assa devagar no espeto, sobre a brasa, só com sal grosso, e o arroz de carreteiro, comida de quem conduzia as tropas, faz render o charque. O chimarrão passa de mão em mão o dia todo, sem açúcar. Na serra, os imigrantes italianos trouxeram o vinho, o galeto no espeto e o sagu de vinho tinto."
+ },
+ "cui:por:mineira": {
+  "group": "Cozinhas regionais do Brasil",
+  "region": "Minas Gerais, no Sudeste do Brasil",
+  "desc": "Comida caseira de fogão a lenha, à base de porco, milho, mandioca, feijão e leite. O feijão-tropeiro, com farinha de mandioca, era comida de tropeiros e ainda hoje sustenta. O frango com quiabo vem com angu sem sal, e o jiló, amargo, acompanha a bebida. O queijo se come em todas as idades, do fresco ao meia-cura, o pão de queijo, saído do forno, e a cachaça tem de descer redondo."
+ },
+ "cui:por:minhota": {
+  "group": "Cozinhas regionais de Portugal",
+  "region": "Noroeste de Portugal",
+  "desc": "O canto verde e chuvoso do país. O caldo verde, de couve cortada em fios num caldo de batata, vem à mesa quase todos os dias com broa de milho. O porco dá rojões e arroz de sarrabulho, escuro do sangue, e a primavera traz o arroz de lampreia. Para tanto peso há o vinho verde, ácido e com uma ponta de agulha."
+ },
+ "cui:por:mocambicana": {
+  "group": "Cozinhas da África lusófona",
+  "region": "Moçambique",
+  "desc": "Virada para o Índico, junta hábitos africanos, portugueses e indianos. O frango é esfregado com leite de coco, alho e malagueta e grelhado na brasa; as folhas de mandioca, piladas, cozem com amendoim e coco e dão a matapa; os caris assentam no amendoim ou no coco e apuram devagar. O piripíri vem em prato à parte, para cada um se servir à sua medida."
+ },
+ "cui:por:paraense": {
+  "group": "Cozinhas regionais do Brasil",
+  "region": "Pará, na foz do Amazonas, Norte do Brasil",
+  "desc": "A cozinha brasileira de raiz indígena mais forte, fundada na mandioca. O sumo da mandioca-brava, fermentado e fervido, vira tucupi, amarelo, ácido e cheio de umami. Com o jambu, a erva que faz a boca tremer, entra no tacacá, com camarão, e no pato no tucupi. As folhas da mandioca fervem durante dias para a maniçoba. O açaí se toma sem açúcar, com peixe e farinha, e é refeição."
+ },
+ "cui:por:sertaneja": {
+  "group": "Cozinhas regionais do Brasil",
+  "region": "Interior semiárido do Nordeste do Brasil",
+  "desc": "Comida que se guarda em terra seca: carne de sol, salgada e curada ao vento, rapadura, farinha de mandioca, feijão-de-corda. Arroz e feijão cozinham juntos no baião de dois, com queijo coalho assado misturado, e o cuscuz de milho no vapor é o café da manhã. Do bode nada se perde, e o umbu, fruta do mato, é azedo e mata a sede. O que conta é a sustança."
+ },
+ "cui:por:transmontana": {
+  "group": "Cozinhas regionais de Portugal",
+  "region": "Montanhas do nordeste de Portugal",
+  "desc": "Os invernos longos e frios fizeram desta uma terra de fumeiros. Os emblemas são a alheira, enchido de aves, pão e alho, e o enchido ácido chamado simplesmente azedo; o butelo, cheio de ossos, coze com casulas, as vagens secas do feijão. A posta mirandesa grelha-se alta, na brasa, só com sal grosso. O azeite amarga e pica, os tintos são encorpados."
+ }
+}

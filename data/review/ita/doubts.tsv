@@ -1,0 +1,26 @@
+card	ita:salso	salso	«Salso» detto di acqua o cibo è regionale, letterario o solo raro?	literary or rare rather than regional
+card	ita:corto	corto	Si dice davvero «brodo corto» per un brodo concentrato, o solo «brodo ristretto»?	keep corto for coffee only; brodo ristretto
+card	ita:umami	umami	I dizionari italiani di oggi contano ancora quattro gusti fondamentali, senza l'umami?	outdated; recent dictionaries list umami, the note could go
+card	ita:mappazzone	mappazzone	È vero che la forma «mappazza» è stata resa popolare da Nino Frassica?	not verified; remove the sentence if no source
+card	ita:gnecco	gnecco	A Roma una pizza non più croccante si dice «gnecca»?	yes, Roman; other regions do not know it
+card	ita:dolce di sale	dolce di sale	«Dolce di sale» si usa ancora in tutta Italia o solo in alcune regioni?	understood widely, used mostly in some regions and by older speakers
+card	ita:lezzo	lezzo	Fuori dalla Toscana «lezzo» si usa nel parlare di ogni giorno?	outside Tuscany it is rather literary
+card	ita:ascuante	ascuante	«Ascuante» si dice anche del peperoncino o solo della ricotta forte?	mostly of ricotta forte
+card	ita:panoso	panoso	Direste «panoso» di una pizza che ricorda il pane?	yes, colloquial, often a criticism
+card	ita:patinoso	patinoso	«Patinoso» si usa davvero per la pasta che lascia un velo di amido?	tasters' word, rare
+food	it0314	Preparato in polvere per caffè	Come chiamate la polvere vegetale che si mette nel caffè al posto del latte?	Crema vegetale in polvere per caffè
+food	it1466	Zucchero bruno	Dite «zucchero bruno» o «zucchero di canna»?	Zucchero di canna; the file uses both for brown sugar
+food	it0595	Prugna	Per il frutto fresco dite «prugna» o «susina»?	Susina for the fresh fruit; the file uses prugna for the common plums and susina for the named varieties
+food	it0996	Zucca d’inverno cinese	Al mercato si dice «zucca d'inverno cinese», «melone d'inverno» o «zucca cerosa»?	Melone d’inverno
+food	it0486	Caprifoglio blu	Questo frutto si vende come «caprifoglio blu» o come «mirtillo siberiano»?	Mirtillo siberiano
+food	fd0727	Pomo cannella	«Pomo cannella» indica l'annona reticolata o l'annona squamosa?	Annona reticolata; pomo cannella may be the sugar apple
+food	it0406	Mandarino zuccherino	«Mandarino zuccherino» suona come il nome di un frutto?	Mandarino dolce cinese
+food	it1531	Pellicola del latte	Dite «pellicola», «pellicina» o «pelle» del latte bollito?	Pellicina del latte
+food	fd2710	Merluzzo nero (black cod)	Al ristorante dite «black cod», «merluzzo nero» o «carbonaro dell'Alaska»?	Black cod (carbonaro dell’Alaska)
+food	fd1852	Miglio dito (ragi)	«Miglio dito» si usa, o si dice solo «ragi» o «eleusine»?	Ragi (eleusine)
+food	fd2382	Formaggio adighè	L'aggettivo giusto è «adighè», «adigheo» o «circasso»?	Formaggio circasso (adyghe)
+food	fd2914	Cavolo collard	Come chiamate i «collard greens» in italiano?	Cavolo da foglia (collard)
+food	fd0514	Ghiaccio tritato alla frutta	Per la bibita ghiacciata del bar dite «granita» o «ghiaccio tritato alla frutta»?	Granita alla frutta
+food	it0916	Bitter aromatico	Le gocce tipo Angostura si chiamano «bitter aromatico» o «bitter per cocktail»?	Bitter aromatico, perhaps with (Angostura)
+food	it1498	Mela candita	Alla fiera chiedete una «mela candita» o una «mela caramellata»?	Mela caramellata
+food	it1924	Molluschi con conchiglia	Per cozze, vongole e simili dite «molluschi con conchiglia» o «frutti di mare»?	Frutti di mare

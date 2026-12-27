@@ -1,0 +1,67 @@
+{
+ "cui:deu:bairisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Ober- und Niederbayern, Oberpfalz",
+  "desc": "Essen wie im Biergarten. Die Haxe braucht eine resche Kruste und Fleisch, das sich vom Knochen zupfen lässt, der Knödel saugt die Dunkelbiersoße auf. Milde Weißwürste taucht man in süßen Senf, dazu gibt es eine Breze. Obatzda bekommt durch Paprika und Zwiebel Pfiff, und der Radi wird dünn geschnitten und gesalzen, bis er weint. Das Helle ist malzig und kaum bitter, getrunken wird es maßweise."
+ },
+ "cui:deu:berlinerisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Berlin und Brandenburg",
+  "desc": "Kost aus Eckkneipe und Imbissbude: reichlich, preiswert und ohne Schnörkel. Auf die Currywurst kommen süßsaure Tomatensoße und Currypulver, zum Eisbein gehört Erbspüree, und die helle Soße der Klopse wird mit Kapern und Zitrone gesäuert. Die Berliner Weisse ist unverblümt sauer, deshalb trinken viele sie mit einem Schuss Sirup."
+ },
+ "cui:deu:buendnerisch": {
+  "group": "Küchen der Deutschschweiz",
+  "region": "Das Bergland der Südostschweiz",
+  "desc": "Vorräte für lange Winter in den Bergen. Bündnerfleisch wird so dünn gehobelt, dass man hindurchsieht, salzig und dicht im Geschmack. Die Gerstensuppe mit Rauchfleisch und Wurzelgemüse ist eine ganze Mahlzeit. Für Capuns wickelt man Spätzleteig und Trockenfleisch in Mangoldblätter, für Maluns rührt man Kartoffeln und Mehl in Butter, bis lockere Krümel entstehen. Die Nusstorte ist süß und schwer."
+ },
+ "cui:deu:deutschschweizerisch": {
+  "group": "Küchen der Deutschschweiz",
+  "region": "Zürich, Bern, Appenzell und Umgebung",
+  "desc": "Milch und Kartoffeln tragen diese Küche, währschaft soll sie sein. Rösti ist außen knusprig und innen weich, daneben liegt Kalbfleisch in Pilzrahmsoße. In den Älplermagronen kommen Kartoffeln, Käse und Rahm zusammen, Apfelmus macht sie leichter. An der Käsetheke wählt man zwischen mild, rezent und räss."
+ },
+ "cui:deu:fraenkisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Nordbayern",
+  "desc": "Der Braten behält Schwarte und Fett, und die Kruste muss krachen. Die kleinen Nürnberger Bratwürste mit Majoran kommen auf den Rost oder als Blaue Zipfel in einen Sud aus Essig und Zwiebeln. Bamberg braut Bier aus geräuchertem Malz, der Silvaner vom Main ist trocken und erdig, und der Winter duftet nach Lebkuchen."
+ },
+ "cui:deu:nordisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Schleswig-Holstein, Hamburg, Bremen und die niedersächsische Küste",
+  "desc": "Eine Küche des Meeres und des Pökelfleischs. Typisch ist, dass Süßes, Saures und Salziges auf einem Teller liegen: Birnen mit Bohnen und Speck oder Labskaus mit Gewürzgurke und Spiegelei. Im Winter gibt es Grünkohl mit geräucherter Wurst, fett und sättigend. Den Matjes isst man im Brötchen gleich am Kai, das Pils ist herb und der Tee stark."
+ },
+ "cui:deu:pfaelzisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Das Weinland im Süden von Rheinland-Pfalz",
+  "desc": "Winzerkost, handfest, aber mit Wein dazu, der sie leichter macht. Saumagen wird in Scheiben gebraten, Flammkuchen ist dünn und knusprig am Rand. Im Herbst trifft der Zwiebelkuchen auf neuen Wein, der noch gärt und zugleich prickelt, süßt und säuert. Riesling trinkt man meist trocken, und als Schorle aus dem großen Glas ist er keine Schande."
+ },
+ "cui:deu:rheinisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Köln, Düsseldorf und der Niederrhein",
+  "desc": "Obst gehört hier gern zu Fleisch und Wurst. Himmel un Ääd, Himmel und Erde, besteht aus Äpfeln, Kartoffeln und gebratener Blutwurst. Im Rheinischen Sauerbraten stecken Rosinen, er schmeckt deutlich süßsauer. Reibekuchen sind am Rand kross und werden mit Apfelkraut bestrichen. Kölsch ist leicht und süffig, das Düsseldorfer Alt herber."
+ },
+ "cui:deu:saechsisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Sachsen und Thüringen",
+  "desc": "Ein Land der Klöße, der Soßen und des Kuchens. Die Klöße aus rohen und gekochten Kartoffeln sind dazu da, Soße aufzunehmen, die Rostbratwurst schmeckt nach Majoran und Kümmel. Sauerbratensoße wird oft mit Lebkuchen gebunden und ist sauer mit süßem Hintergrund. Am Nachmittag gibt es Kaffee und Kuchen, und über dünnen Kaffee wird gespottet."
+ },
+ "cui:deu:schwaebisch": {
+  "group": "Regionalküchen Deutschlands",
+  "region": "Württemberg und das westliche Bayern",
+  "desc": "Eine Küche der Teigwaren und Soßen, hervorgegangen aus der Kost armer Leute. Handgeschabte Spätzle warten auf Soße, Linsen werden mit Essig abgeschmeckt und mit Saitenwürsten aufgetragen. In den Kartoffelsalat kommt keine Mayonnaise, sondern warme Brühe und Essig. Man rührt, bis er feucht und geschmeidig ist, und lobt ihn dann als schlotzig."
+ },
+ "cui:deu:steirisch": {
+  "group": "Regionalküchen Österreichs",
+  "region": "Südösterreich",
+  "desc": "Die Steiermark erkennt man an einer Flasche: dunkelgrünes Kürbiskernöl, das nach gerösteten Nüssen schmeckt, auf Salat und Suppe. Den Käferbohnensalat macht man mit Apfelessig und roher Zwiebel an, der Schilcher hat eine zupackende Säure. In den Kärntner Kasnudeln stecken Topfen und Minze, ein kühler Ton im salzigen Teig. Heidensterz mit klarer Suppe ist die alte, schlichte Mahlzeit."
+ },
+ "cui:deu:tirolerisch": {
+  "group": "Regionalküchen Österreichs",
+  "region": "Tirol",
+  "desc": "Essen für Leute, die am Hang gearbeitet haben. Den geräucherten Speck schneidet man dick auf oder hackt ihn in die Knödel. Graukäse ist fast fettfrei, sauer und streng, dazu kommen Essig, Öl und rohe Zwiebel. Fleischreste und Kartoffeln werden zum Gröstl knusprig gebraten, mit einem Spiegelei darauf. Zum Schluss gibt es Enzianschnaps, bitter und erdig."
+ },
+ "cui:deu:wienerisch": {
+  "group": "Regionalküchen Österreichs",
+  "region": "Wien",
+  "desc": "Hier trafen sich die Speisen des alten Reichs: Gulasch aus Ungarn, Knödel und Mehlspeisen aus Böhmen. Zum gekochten Rindfleisch gehört frisch geriebener Kren, der die Nase frei macht. Das Schnitzel ist dünn, die Panier luftig und trocken. Eine Mehlspeise darf auch Hauptgericht sein. Semmeln müssen resch sein, eine letscherte geht zurück."
+ }
+}

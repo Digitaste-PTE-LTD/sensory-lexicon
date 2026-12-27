@@ -1,0 +1,101 @@
+{
+ "thermal-nature": {
+  "domain": "whole",
+  "zh": "食物的寒热之性",
+  "en": "Heating or cooling nature",
+  "desc": {
+   "zh": "食物吃进身体后使人发热还是降温，与入口时的温度、辣度都无关。黄瓜、茴香籽性凉，蒜、粗糖、鸡蛋性热。",
+   "en": "Whether a food heats or cools the body after it is eaten, whatever its serving temperature or chilli heat: cucumber and fennel are cold, garlic, jaggery and eggs are hot."
+  },
+  "words": [
+   "hin:ठंडा#2",
+   "hin:गरम#2",
+   "hin:तासीर"
+  ],
+  "why": "ax14, ax15 cover sensations felt in the mouth and ax17, ax18 real temperature. Hindi assigns nearly every food a nature with its own noun, and the same idea exists in Chinese, Persian and Arabic food talk."
+ },
+ "tangy-spiced": {
+  "domain": "whole",
+  "zh": "酸辣咸香齐来",
+  "en": "Tangy, hot and salty at once",
+  "desc": {
+   "zh": "酸、辣、咸、香料同时冲上来，让人咂嘴、还想再吃。不是单一味道，而是街头小吃的整体味型。",
+   "en": "Sour, hot, salty and spiced arriving together, so that one smacks the lips and wants more: a whole flavour type, not one taste."
+  },
+  "words": [
+   "hin:चटपटा",
+   "hin:चटख़ारा"
+  ],
+  "why": "ax01.s3 has only sweet-sour or bracing sour, ax10 only heat, ax55.s3 only spice. Chatpata is the central word of north Indian street food and is lost when split among them."
+ },
+ "salt-level": {
+  "domain": "taste",
+  "zh": "咸淡是否到位",
+  "en": "Salt level (short, right, over)",
+  "desc": {
+   "zh": "以“正好”为中心判断盐放得够不够。",
+   "en": "Whether the salt in a dish falls short of, meets or passes the right point. Same key and concept as the Spanish proposal."
+  },
+  "words": [
+   "hin:अलोना",
+   "hin:फीका",
+   "hin:नमक तेज़ होना",
+   "hin:स्वादानुसार"
+  ],
+  "why": "Hindi has a word for no salt, one for too little, and a fixed phrase for too much; the salty anchors describe only salt that is present."
+ },
+ "not-sweet": {
+  "domain": "taste",
+  "zh": "不甜",
+  "en": "Not sweet",
+  "desc": {
+   "zh": "以“没加糖、没有甜味”为内容的说法。",
+   "en": "Absence of sweetness as a quality in its own right. Same key and concept as the English proposal."
+  },
+  "words": [
+   "hin:फीका#2"
+  ],
+  "why": "Unsweetened tea or milk is phīkā, a plain option when ordering, not a complaint about blandness."
+ },
+ "acrid-egumi": {
+  "domain": "chem",
+  "zh": "戟喉的涩麻",
+  "en": "Acrid throat-catch",
+  "desc": {
+   "zh": "没处理好的芋头、象腿薯、芋叶带来的又痒又扎的喉咙刺激，与草酸钙针晶有关。",
+   "en": "The itch and prick that undertreated taro, elephant-foot yam or taro leaf leaves in mouth and throat. Same key and concept as the Japanese proposal."
+  },
+  "words": [
+   "hin:कनकनाना",
+   "hin:गला काटना"
+  ],
+  "why": "ax10.s2 throat burn belongs to chilli and ax20 to drying. Hindi has a dedicated verb and a fixed phrase, and a kitchen rule (add something sour) to prevent it."
+ },
+ "room-temperature": {
+  "domain": "temp",
+  "zh": "常温",
+  "en": "Room temperature",
+  "desc": {
+   "zh": "饮用水既不冰也不加热，点单时与“冰的”并列的选项。",
+   "en": "Water neither chilled nor heated, a choice in its own right beside cold. Same key and concept as the Spanish proposal."
+  },
+  "words": [
+   "hin:नॉर्मल"
+  ],
+  "why": "Every north Indian waiter asks cold or normal; the temperature anchors have no unchilled state."
+ },
+ "water-taste": {
+  "domain": "taste",
+  "zh": "水的味道",
+  "en": "Taste of water",
+  "desc": {
+   "zh": "水本身好不好喝：从不带盐碱的“甜水”到咸涩的井水。",
+   "en": "How water itself tastes, from salt-free sweet water to brackish. Same key and concept as the Arabic proposal."
+  },
+  "words": [
+   "hin:मीठा पानी",
+   "hin:खारा"
+  ],
+  "why": "Sweet water contains no sugar and khārā is said of water, not of salty food, so neither fits the sweet or salty anchors."
+ }
+}

@@ -1,0 +1,82 @@
+card	jpn:くしゃくしゃ	ex	最中の皮をかむと、くしゃくしゃとつぶれて、あんが広がる。	old example showed くしゃっと, not the headword
+card	jpn:にゅるにゅる	ex	天突きで押すと、ところてんがにゅるにゅると出てくる。	old example showed にゅるっと, not the headword
+card	jpn:凝縮感	ex	小粒だが、甘みに凝縮感がある。	old example used the verb 凝縮される, not the headword
+card	jpn:溶剤臭	ex	新しい弁当箱のふたから、少し溶剤臭がする。	old example used an adjective form 溶剤臭い, a different word
+card	jpn:硫黄臭	ex	ゆですぎた卵の黄身のまわりから、かすかに硫黄臭がする。	old example used 硫黄臭い, not the noun
+card	jpn:石油臭	ex	灯油の缶と一緒に置いたら、米に石油臭が移った。	old example used 石油臭い, not the noun
+card	jpn:粕臭	ex	奈良漬けの粕臭が苦手で、どうしても食べられない。	old example used 粕臭い, not the noun
+card	jpn:コチコチ	ex	冷凍庫の奥にあったアイスがコチコチで、スプーンが入らない。	old example was the same sentence as the one for カチカチ
+card	jpn:ヤニ臭い	ex	たばこを吸う人の車は、窓を開けてもヤニ臭い。	shows the main everyday meaning; the old shochu example was obscure and its claim unsupported
+card	jpn:クリーム状	def	固形のものが練られて、なめらかでやわらかくなった状態。	old sentence was clumsy: the change of state was not expressed
+card	jpn:苦渋味	note	「苦渋」は、ふだんは苦しみ悩むことをいう。もとの意味は、文字どおり苦くて渋いことである。	old note was false: 苦渋 (くじゅう) does have the sense of bitter and astringent
+card	jpn:馥郁	note	漢語で、中国語でも同じ形、同じ意味で使う。	漢語から入った語 is wrong wording: the word is itself a 漢語
+card	jpn:スモーキー	note	英語から入った語。鰹節は何度もいぶしながら乾かしてつくるのに、その香りをほめていう一般的な和語の形容詞はない。	old note said no native adjective exists, but 煙臭い and 煙たい do; only a word of praise is missing
+card	jpn:サクサク	note	2005年に発表された食感の言葉の調査では、回答者116人のうち79人が自分からこの語を書き、最も多かった。清濁の規則をよく示す例でもあり、清音は軽く小さく細かい感じ、濁音は重く大きく粗い感じに傾く。「サクサク」と「ザクザク」の違いがそれである。	old note opened with a survey never introduced; year taken from the もちもち card, same 116 respondents
+food	it0137	name	ブリキ缶	缶詰 is tinned food, not the can
+food	it0287	name	未熟な柿	渋柿 is an astringent variety, and is already the name of fd astringent persimmon
+food	it0619	name	バートレット（洋梨）	洋梨 is any European pear; same style as ボスク（洋梨）
+food	it0639	name	カランツ	usual trade name for the small dried grape; ドライカラント is hardly used
+food	it0828	name	スプラウト	若芽 is also read わかめ and means buds, not sprouts
+food	it0829	name	小麦若葉の青汁	青汁 alone is usually kale or young barley
+food	it0923	name	ジェノベーゼソース	ペスト reads as the plague; this is the usual name
+food	it1480	name	グレーズ	照りだれ is a savoury soy glaze; here it is the sugar glaze beside アイシング
+food	it1484	name	巣蜜	蜂の巣 is the nest (and ハチノス is tripe); 巣蜜 is the food
+food	it1715	name	ローストポーク	焼き豚 is char siu, listed separately; matches ローストビーフ and ローストチキン
+food	it1901	name	茹でた魚	煮魚 is fish simmered in soy, listed separately
+food	it1916	name	魚団子	same word as in the four other fish ball entries
+food	it1922	name	かにの内子	かにみそ is the tomalley, not the roe
+food	fd0789	name	黒いんげん豆	stands between kidney and white beans; 黒豆 is the black soybean
+food	fd3247	name	黒いんげん豆のスープ	黒豆 is the black soybean; this is the Latin American bean soup
+food	fd1029	name	やぎ肉のカレー	same spelling as やぎ肉 (goat meat)
+food	fd0384	name	茹でた菜心	same word as 菜心 (yu choy)
+food	fd2794	name	魚の煮付け	nitsuke is 煮付け
+food	fd3172	name	てんぐさ	天草 is read あまくさ by most readers; the other seaweeds are in hiragana
+food	fd3448	name	アイスクリームフロート	introductions, 27 Dec 2026
+food	fd1126	name	ハニカムトフィー	introductions, 27 Dec 2026
+food	it0337	name	QQグミ	introductions, 27 Dec 2026
+food	it1109	name	松材	introductions, 27 Dec 2026
+food	it1532	name	乳酸	introductions, 27 Dec 2026
+food	it1967	name	油性ペン	introductions, 27 Dec 2026
+food	fd4820	name	シータミン（ミャンマーのターメリックおこわ）	introductions, 27 Dec 2026
+food	fd1271	name	にらの焼きまんじゅう	introductions, 27 Dec 2026
+food	fd1273	name	塩卵カスタードまん	introductions, 27 Dec 2026
+food	fd4060	name	香港風牛肉パン	introductions, 27 Dec 2026
+food	fd0171	name	中国風すいとん	introductions, 27 Dec 2026
+food	it0257	name	温かい酒	introductions, 27 Dec 2026
+food	fd1560	name	パインベリー	introductions, 27 Dec 2026
+food	it0944	name	葉にんにく	introductions, 27 Dec 2026
+food	it0960	name	パクチョイ	introductions, 27 Dec 2026
+food	fd0792	name	麦レタス	introductions, 27 Dec 2026
+food	fd2987	name	アルメニアきゅうり	introductions, 27 Dec 2026
+food	fd3096	name	アオイの葉	introductions, 27 Dec 2026
+food	fd0401	name	あん入り揚げ餅	introductions, 27 Dec 2026
+food	fd0480	name	緑豆糕	introductions, 27 Dec 2026
+food	fd0484	name	中国風蒸しケーキ	introductions, 27 Dec 2026
+food	fd0485	name	甘い年糕	introductions, 27 Dec 2026
+food	fd0523	name	湯円	introductions, 27 Dec 2026
+food	fd0525	name	中国風お汁粉	introductions, 27 Dec 2026
+food	fd1114	name	涼糕	introductions, 27 Dec 2026
+food	it1450	name	焼きメレンゲ	introductions, 27 Dec 2026
+food	it0321	name	プディング	introductions, 27 Dec 2026
+food	fd0331	name	中華風蒸し卵	introductions, 27 Dec 2026
+food	fd0349	name	豆花	introductions, 27 Dec 2026
+food	fd0356	name	魚香茄子	introductions, 27 Dec 2026
+food	fd1451	name	白菜の酢炒め	introductions, 27 Dec 2026
+food	fd0254	name	鶏の串焼き	introductions, 27 Dec 2026
+food	fd4938	name	フィリピン風チキンパステル	introductions, 27 Dec 2026
+food	it1275	name	マスタード	introductions
+food	it1474	name	甘蔗糖	introductions
+food	it1711	name	ラム肉	introductions
+food	fd0841	name	雑穀（あわ・きび）	introductions
+food	fd0828	name	中国のかやの実	introductions
+food	it1342	name	タヒニ	introductions
+food	fd2765	name	ノコギリガザミ	introductions
+food	fd0315	name	魚の練り物	introductions
+food	fd2262	name	胸腺肉	introductions
+food	fd0345	name	揚げ豆腐	introductions
+food	fd0261	name	牛の胃	introductions
+food	fd0697	name	バニラエクストラクト	introductions
+food	fd0023	name	豆入りご飯	introductions
+food	fd0016	name	蒸しもち米	introductions
+food	fd0799	name	さつまいもの葉の炒め物	introductions
+food	it1395	name	穀物	introductions

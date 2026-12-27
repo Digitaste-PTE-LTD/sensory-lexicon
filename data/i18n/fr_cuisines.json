@@ -1,0 +1,2422 @@
+{
+"cui:arb:filastini": {
+"n": "Cuisine palestinienne",
+"group": "Le Levant",
+"region": "Cisjordanie, Gaza et Galilée",
+"desc": "Les goûts diffèrent selon les lieux. La Cisjordanie et la Galilée misent sur l’huile d’olive, le sumac, l’oignon et le pain plat ; Gaza, au bord de la mer, aime le piment vert, la graine d’aneth et l’ail, et c’est le coin le plus piquant du Levant. Le café amer est la politesse due à tout invité, aux mariages comme aux condoléances.",
+"dishes": [
+"Musakhan, poulet au sumac sur pain plat",
+"Maqluba, riz renversé",
+"Zibdiyit gambari, crevettes de Gaza en cassolette d’argile",
+"Salade pimentée de Gaza"
+]
+},
+"cui:arb:hijazi": {
+"n": "Cuisine du Hedjaz",
+"group": "La péninsule Arabique",
+"region": "La Mecque, Médine, Djeddah et Taëf",
+"desc": "Les routes du pèlerinage ont apporté le riz de Boukhara, les crêpes pliées et les épices d’Asie centrale et d’Inde ; les saveurs y sont donc plus mêlées qu’à l’intérieur des terres. Le riz cuit au lait est doux et compte sur le condiment de tomate pimentée servi à côté. Pendant le ramadan, on vend dans les rues une boisson sucrée légèrement fermentée, et le petit déjeuner peut être du pain écrasé avec de la banane et du miel.",
+"dishes": [
+"Saleeq, riz au lait et au bouillon",
+"Riz de Boukhara",
+"Mutabbaq, crêpe farcie et pliée",
+"Masoub, pain à la banane et au miel",
+"Sobia, boisson d’orge légèrement fermentée"
+]
+},
+"cui:arb:iraqi": {
+"n": "Cuisine irakienne",
+"group": "La Mésopotamie",
+"region": "Irak",
+"desc": "L’acidité se décline en plusieurs sortes : tamarin, citron vert séché, sumac et grenade ont chacun leur rôle, souvent dans une même marmite avec de la viande et une touche de sucre. Le riz est au centre, nappé de ragoûts. Le poisson de rivière rôtit lentement au bord du feu et se mange avec des légumes marinés et un condiment de mangue. Le thé, fort et sucré, se boit dans de petits verres.",
+"dishes": [
+"Dolma, légumes farcis",
+"Kubba hamuth, boulettes en ragoût acide",
+"Masgouf, carpe rôtie au feu",
+"Riz au qeema",
+"Thé irakien"
+]
+},
+"cui:arb:jazairi": {
+"n": "Cuisine algérienne",
+"group": "Le Maghreb",
+"region": "Algérie",
+"desc": "Le couscous est le plat national, sous une sauce rouge au paprika et à la tomate ou une sauce blanche à la cannelle, aux pois chiches et à l’oignon. On a la main lourde sur l’ail, et le piquant se situe entre celui des voisins de l’est et de l’ouest. Le ramadan s’ouvre sur une soupe de blé vert et d’agneau, souvent accompagnée d’agneau sucré aux fruits secs.",
+"dishes": [
+"Couscous",
+"Chorba frik, soupe de blé vert",
+"Chakhchoukha, galette émiettée en sauce rouge",
+"Lham lahlou, agneau sucré aux fruits secs",
+"Mtewem, boulettes de viande à l’ail"
+]
+},
+"cui:arb:khaliji": {
+"n": "Cuisine du Golfe (khaliji)",
+"group": "La péninsule Arabique",
+"region": "Koweït, Bahreïn, Qatar, Émirats et est de l’Arabie saoudite",
+"desc": "Le riz épicé est au centre, cuit avec la viande ou le poisson et parfumé à la cardamome, à la cannelle, au clou de girofle, au safran et au citron vert séché, un héritage du commerce maritime avec l’Inde et la Perse. Les poissons séchés et fermentés apportent sel et profondeur. Les douceurs au sirop de dattes répondent au café à la cardamome sans sucre.",
+"dishes": [
+"Machboos, riz épicé",
+"Harees, bouillie de blé et de viande",
+"Luqaimat, beignets au sirop de dattes",
+"Mahyawa, sauce de poisson fermenté",
+"Café arabe"
+]
+},
+"cui:arb:lubnani": {
+"n": "Cuisine libanaise",
+"group": "Le Levant",
+"region": "Liban",
+"desc": "Sa façade est la table de petits plats froids et chauds, et sa saveur est vive : citron, ail, huile d’olive, persil et menthe. L’acidité mène, la viande est modeste et fraîche, et les légumes et légumineuses font l’essentiel du travail. Légumes marinés et feuilles crues sont de toutes les tables, et l’arak se sirote allongé d’eau.",
+"dishes": [
+"Taboulé",
+"Fattouche",
+"Houmous au tahini",
+"Chich taouk à la sauce à l’ail"
+]
+},
+"cui:arb:maghribi": {
+"n": "Cuisine marocaine",
+"group": "Le Maghreb",
+"region": "Maroc",
+"desc": "La grande maîtresse du sucré-salé : pruneaux, miel, amandes et cannelle avec l’agneau et le pigeon. Citron confit, olives et beurre vieilli ouvrent une seconde voie, salée et acide. Les épices sont nombreuses mais douces, et un seul mélange peut en compter plus de vingt. Le repas s’achève sur un thé à la menthe sucré, versé de haut.",
+"dishes": [
+"Pastilla, tourte sucrée-salée",
+"Tajine d’agneau aux pruneaux",
+"Poulet au citron confit et aux olives",
+"Harira",
+"Thé à la menthe"
+]
+},
+"cui:arb:masri": {
+"n": "Cuisine égyptienne",
+"group": "La vallée du Nil",
+"region": "Égypte",
+"desc": "Populaire et nourrissante, elle repose sur les fèves, le riz, le pain et les légumes. Le cumin, la graine de coriandre et l’ail frit donnent la note de fond, et l’on juge un ragoût à la tomate à la richesse de sa réduction. La cuisine de rue arrive avec du vinaigre à l’ail et du piment, que chacun dose à son goût. Le café se commande selon le degré de sucre, et le thé est fort et sucré.",
+"dishes": [
+"Koshari, riz, lentilles et pâtes",
+"Ragoût de gombos à la viande",
+"Fesikh, mulet salé fermenté",
+"Saucisse d’Alexandrie",
+"Café aux épices"
+]
+},
+"cui:arb:sudani": {
+"n": "Cuisine soudanaise",
+"group": "La vallée du Nil",
+"region": "Soudan",
+"desc": "Les aliments de base sont une fine galette de sorgho fermentée et une pâte molle, mangées avec d’épais ragoûts que lie le gombo séché. Pâte d’arachide, piment en poudre et oignon sont partout, et des feuilles fermentées donnent à certains ragoûts une odeur puissante. Les boissons tirent vers l’acide ou le gingembre, comme l’infusion d’hibiscus et le café au gingembre.",
+"dishes": [
+"Kisra et ragoût",
+"Dakwa, salade à l’arachide",
+"Ragoût au kawal",
+"Karkadé, infusion d’hibiscus",
+"Jabana, café au gingembre"
+]
+},
+"cui:arb:suri": {
+"n": "Cuisine syrienne et alépine",
+"group": "Le Levant",
+"region": "Syrie, surtout Alep et Damas",
+"desc": "Les Syriens aiment l’acide et le sucré à côté de la viande : mélasse de grenade, griottes, sumac et tamarin entrent tous dans la marmite. Alep est connue pour sa pâte de piment rouge et ses longues listes de kebbés et de kebabs, au piquant doux et fruité. Damas penche davantage vers le yaourt, l’huile d’olive et les herbes. Les épices chaudes sont employées avec retenue, et les légumes marinés sont toujours sur la table.",
+"dishes": [
+"Muhammara, purée de poivron rouge et de noix",
+"Kebab aux griottes",
+"Kebbé au yaourt",
+"Makdous, aubergines farcies conservées dans l’huile"
+]
+},
+"cui:arb:tunisi": {
+"n": "Cuisine tunisienne",
+"group": "Le Maghreb",
+"region": "Tunisie",
+"desc": "La table la plus piquante d’Afrique du Nord. La harissa, piment, ail et carvi pilés, est à la fois assaisonnement et sauce, et paraît à presque tous les repas. Tomate, huile d’olive, thon et câpres apportent sel et acidité, avec du citron pressé à volonté. Les douceurs se tournent, elles, vers l’eau de rose et l’eau de fleur d’oranger.",
+"dishes": [
+"Harissa",
+"Lablabi, soupe de pois chiches à l’ail",
+"Ojja, œufs à la tomate pimentée",
+"Couscous en sauce piquante",
+"Brik, feuilleté frit à l’œuf"
+]
+},
+"cui:arb:yamani": {
+"n": "Cuisine yéménite",
+"group": "La péninsule Arabique",
+"region": "Yémen",
+"desc": "Le plat arrive encore bouillonnant dans sa marmite de pierre, chaleur et piment ensemble. Deux sauces la signalent : tomate fraîche et piment vert, et fenugrec battu en mousse, la première vive et piquante, la seconde légèrement amère. Les mélanges d’épices reposent sur le poivre noir, le cumin et le curcuma, et l’agneau cuit en fosse ou au four d’argile jusqu’à se défaire. Le miel et le beurre clarifié ferment le repas.",
+"dishes": [
+"Saltah, ragoût au fenugrec battu",
+"Sahawiq, sauce au piment frais",
+"Haneeth, agneau rôti lentement",
+"Bint al-sahn, pain feuilleté au miel",
+"Thé au lait d’Aden"
+]
+},
+"cui:cmn:chaoshan": {
+"n": "Cuisine de Chaoshan (teochew)",
+"group": "Cuisines régionales",
+"region": "Chaozhou, Shantou et Jieyang, dans l’est du Guangdong",
+"desc": "Les fruits de mer et le goût naturel font sa force : l’assaisonnement est léger, et la variété vient de la sauce propre à chaque plat. Le bouillon à braiser, le shacha, la sauce de poisson et la pâte de soja de Puning sont ses assaisonnements emblématiques, tandis que l’on demande aux boulettes de bœuf d’être élastiques et aux gâteaux de riz d’être tendres et collants. La mer est toute proche ; on cuit peu et juste, pour la douceur du frais.",
+"dishes": [
+"Oie à tête de lion braisée au bouillon épicé",
+"Fondue de bœuf de Chaoshan",
+"Boulettes de bœuf battues à la main",
+"« Riz de poisson » (poisson poché au sel, servi froid)",
+"Omelette aux huîtres"
+]
+},
+"cui:cmn:chuan": {
+"n": "Cuisine du Sichuan",
+"group": "Les huit grandes cuisines",
+"region": "Sichuan et Chongqing",
+"motto": "À chaque plat son style, à cent plats cent saveurs",
+"desc": "Célèbre pour l’engourdissant, le piquant, l’umami et le parfumé, elle se distingue en réalité par le nombre de ses types de saveur : une même table peut réunir le piquant engourdissant, le « parfum de poisson », la « saveur étrange », le salé-umami et l’aigre-doux. Le bassin a un climat humide, et l’on y aime le piment, le poivre du Sichuan et les condiments fermentés comme les légumes marinés et la pâte de fèves. Les cuissons rapides à feu vif, petits sautés, sautés à sec et braisés à sec, gardent les plats parfumés et tendres.",
+"dishes": [
+"Mapo tofu",
+"Lamelles de porc au parfum de poisson",
+"Poulet kung pao",
+"Porc cuit deux fois",
+"Porc en tranches, sauce à l’ail"
+]
+},
+"cui:cmn:dian": {
+"n": "Cuisine du Yunnan",
+"group": "Cuisines régionales",
+"region": "Yunnan",
+"desc": "Avec son relief accidenté et ses nombreux peuples, le Yunnan a des goûts variés, dans l’ensemble acides et piquants, frais et parfumés, et tire bon parti des champignons sauvages, des fleurs, des herbes et des sauces à tremper. Au sud, la cuisine dai est acide, pimentée et herbacée ; le nord-ouest a du jambon et des laitages ; la région de Kunming est connue pour la douceur nette de ses nouilles de riz et de son poulet à la vapeur en marmite. L’arôme et l’umami des champignons des hauts plateaux sont sa marque la plus singulière.",
+"dishes": [
+"Nouilles de riz « qui traversent le pont »",
+"Poulet à la vapeur en marmite",
+"Fondue aux champignons sauvages",
+"Gâteau aux fleurs",
+"Poisson à la mode dai aux pousses de bambou aigres"
+]
+},
+"cui:cmn:dongbei": {
+"n": "Cuisine du Nord-Est",
+"group": "Cuisines régionales",
+"region": "Liaoning, Jilin et Heilongjiang",
+"desc": "Les hivers sont longs et rudes ; les portions sont donc copieuses, l’assaisonnement plutôt salé, et les ragoûts dominent : on veut manger brûlant, fondant et bien imprégné. Le chou aigre et la pâte de soja sont les deux bases fermentées. L’influence des migrants du Shandong est profonde, et l’on trouve aussi des plats croustillants aigres-doux comme le guo bao rou.",
+"dishes": [
+"Guo bao rou (porc croustillant aigre-doux)",
+"Chou aigre à la poitrine de porc",
+"Poulet mijoté aux champignons",
+"Di san xian (pomme de terre, aubergine et poivron frits)",
+"Porc mijoté aux vermicelles"
+]
+},
+"cui:cmn:e": {
+"n": "Cuisine du Hubei",
+"group": "Cuisines régionales",
+"region": "Hubei",
+"desc": "Le Hubei est un pays de poisson et de riz : le poisson d’eau douce en est la base ; la vapeur, le mijotage lent et le braisage sont ses points forts, et le goût est salé-umami, légèrement piquant, avec des sauces épaisses et pleines. Le farineux de la racine de lotus dans la soupe de travers de porc, la chair fine de la brème de Wuchang à la vapeur et l’arôme de sésame des nouilles chaudes sèches sont ses trois sensations les plus parlantes.",
+"dishes": [
+"Brème de Wuchang à la vapeur",
+"Soupe de travers de porc à la racine de lotus",
+"Nouilles chaudes sèches",
+"Les trois plats à la vapeur de Mianyang"
+]
+},
+"cui:cmn:gan": {
+"n": "Cuisine du Jiangxi",
+"group": "Cuisines régionales",
+"region": "Jiangxi",
+"desc": "La cuisine du Jiangxi a le goût fort, salé-umami et franchement piquant, généreuse en huile sans être écœurante, et fidèle à ses ingrédients. Soupes mijotées en jarre d’argile, plats à la vapeur à la semoule de riz et toutes sortes de nouilles de riz assaisonnées ou sautées font l’ordinaire, et le poulet aux trois tasses est né ici. Les poissons du lac Poyang, les salaisons et les pousses de bambou séchées des montagnes sont les ingrédients habituels.",
+"dishes": [
+"Soupe mijotée en jarre d’argile",
+"Tiges d’armoise sautées au porc salé",
+"Poulet aux trois tasses de Ningdu",
+"Nouilles de riz assaisonnées de Nanchang",
+"Porc à la vapeur à la semoule de riz"
+]
+},
+"cui:cmn:hu": {
+"n": "Cuisine de Shanghai (benbang)",
+"group": "Cuisines régionales",
+"region": "Shanghai",
+"motto": "Huile généreuse, sauce soja foncée",
+"desc": "La cuisine propre à Shanghai est issue de la cuisine paysanne du Jiangnan et excelle dans le braisage à la sauce soja, le sauté vif à sec et la macération dans la lie de vin : beaucoup d’huile, de sauce soja et de sucre donnent une couleur rouge brillante, un goût salé teinté de sucré et une sauce épaisse qui enrobe. L’été amène des plats frais macérés dans la lie de vin et d’autres assaisonnés à l’huile de ciboule. Poissons et crevettes de rivière, porc, pousses de bambou et légumes de saison sont les ingrédients courants.",
+"dishes": [
+"Porc braisé à la sauce soja de Shanghai",
+"Crevettes de rivière saisies à l’huile",
+"Nouilles à l’huile de ciboule",
+"Edamame macérés à la lie de vin",
+"Soupe de porc salé et de porc frais aux pousses de bambou"
+]
+},
+"cui:cmn:hui": {
+"n": "Cuisine de l’Anhui (Huizhou)",
+"group": "Les huit grandes cuisines",
+"region": "Anhui (Huizhou au sud, régions du Yangtsé et de la Huai)",
+"motto": "Beaucoup d’huile, beaucoup de couleur, beaucoup de feu",
+"desc": "Née dans les montagnes de Huizhou, au sud de l’Anhui, elle cuisine produits de montagne, poissons de rivière, jambon et pousses de bambou avec beaucoup d’huile, une couleur profonde et une longue cuisson attentive, surtout mijotée ou braisée, pour un goût moelleux et fidèle aux ingrédients. En montagne, on conservait les aliments par le sel et la fermentation ; de là viennent des plats comme le poisson-mandarin puant et le tofu poilu, qui sentent mauvais et ont un goût plein d’umami.",
+"dishes": [
+"Poisson-mandarin puant",
+"Tofu poilu",
+"Pousses de bambou du mont Wenzheng",
+"Tortue à carapace molle mijotée au jambon"
+]
+},
+"cui:cmn:jing": {
+"n": "Cuisine de Pékin",
+"group": "Cuisines régionales",
+"region": "Pékin",
+"desc": "La cuisine de Pékin unit une base du Shandong au raffinement des cuisines de la cour et des mandarins, et aux façons musulmanes de préparer le bœuf et le mouton. Elle est salée-umami, avec un arôme marqué de pâtes fermentées : pâte de blé sucrée, pâte de soja jaune et pâte de sésame. Le parfum de bois fruitier du canard laqué, la tendreté de la fondue de mouton et toutes sortes de mets à base de blé composent son visage quotidien.",
+"dishes": [
+"Canard laqué de Pékin",
+"Lamelles de porc à la pâte de blé sucrée",
+"Fondue de mouton",
+"Nouilles à la pâte de soja frite",
+"Porc sauté aux œufs et au vinaigre"
+]
+},
+"cui:cmn:kejia": {
+"n": "Cuisine hakka",
+"group": "Cuisines régionales",
+"region": "Est du Guangdong (Meizhou, Heyuan, Huizhou), ouest du Fujian et sud du Jiangxi",
+"desc": "Les Hakka ont longtemps vécu et peiné en montagne ; leur cuisine est plutôt salée, grasse et parfumée, généreuse et fidèle au goût des produits. Elle use volontiers de la moutarde séchée et d’autres légumes conservés, ainsi que du tofu ; farcir, braiser à l’étouffée et cuire en croûte de sel sont les méthodes habituelles, et les textures vont du fondant au tendre et lisse.",
+"dishes": [
+"Poulet en croûte de sel",
+"Poitrine de porc à la vapeur à la moutarde séchée",
+"Tofu farci",
+"Poulet au vin de riz hakka"
+]
+},
+"cui:cmn:lu": {
+"n": "Cuisine du Shandong",
+"group": "Les huit grandes cuisines",
+"region": "Shandong (Jinan, péninsule de Jiaodong, résidence des Confucius)",
+"desc": "Salée-umami avant tout, elle met en avant les arômes de la ciboule, du gingembre et de l’ail, et se sert de bouillons clairs ou laiteux pour renforcer l’umami. La maîtrise du feu est essentielle ; sauté éclair, sauté, braisage lent et glaçage sont ses points forts, pour des plats croquants et tendres, au goût plein. La cuisine de Jiaodong, riche en fruits de mer, est plus légère ; celles de Pékin, de Tianjin et du Nord-Est lui doivent beaucoup.",
+"dishes": [
+"Concombre de mer braisé à la ciboule",
+"Tripes et gésiers sautés à feu vif",
+"Carpe aigre-douce",
+"Tripes braisées « aux neuf tours »",
+"Poulet braisé de Dezhou"
+]
+},
+"cui:cmn:min": {
+"n": "Cuisine du Fujian",
+"group": "Les huit grandes cuisines",
+"region": "Fujian (Fuzhou, sud du Fujian, ouest du Fujian)",
+"motto": "Une soupe, dix variantes ; cent soupes, cent saveurs",
+"desc": "Connue pour être légère, moelleuse et jamais grasse, elle place la soupe au-dessus de tout et emploie ensemble fruits de mer et produits de montagne. La cuisine de Fuzhou aime la lie de vin rouge et la sauce de crevettes et penche vers l’aigre-doux ; le sud du Fujian aime le shacha, l’ail et les nombreuses sauces à tremper ; la cuisine hakka de l’ouest est plus salée et plus corsée.",
+"dishes": [
+"Bouddha saute par-dessus le mur",
+"Poulet à la lie de vin rouge",
+"Porc « litchi »",
+"Nouilles au shacha",
+"Palourdes au bouillon de poulet"
+]
+},
+"cui:cmn:qian": {
+"n": "Cuisine du Guizhou",
+"group": "Cuisines régionales",
+"region": "Guizhou",
+"motto": "Trois jours sans acide, et l’on titube en marchant",
+"desc": "La cuisine du Guizhou repose sur l’acide et le piquant. L’acide vient de la soupe aigre fermentée et des légumes marinés ; le piquant prend bien des formes, piment haché fermenté, piment brûlé, pâte de piment pilé, piment croustillant à l’huile, auxquelles s’ajoutent les parfums singuliers du litsea et du houttuynia. Le sel a longtemps manqué dans les montagnes, et l’on a mis de l’acide et du piment à sa place ; de là un goût vif qui ouvre l’appétit.",
+"dishes": [
+"Poisson à la soupe aigre",
+"Poulet au piment du Guizhou",
+"Siwawa (rouleaux de légumes)",
+"Poisson croustillant au piment fermenté",
+"Houttuynia sauté au porc salé"
+]
+},
+"cui:cmn:su": {
+"n": "Cuisine du Jiangsu (Huaiyang)",
+"group": "Les huit grandes cuisines",
+"region": "Jiangsu (Huaiyang, Nankin, Suzhou et Wuxi, Xuzhou)",
+"desc": "Légère, fraîche et mesurée, ni trop salée ni trop sucrée, elle soigne la découpe et la maîtrise du feu, et tient au bouillon et au goût propre des ingrédients ; les plats longuement cuits se détachent de l’os tout en gardant leur forme. La cuisine de Huaiyang est la plus légère et la plus fine, Suzhou et Wuxi penchent vers le sucré, Nankin est connue pour son canard, et la région de Xuzhou a le goût plus fort. Dans ce pays de canaux et de lacs, poissons, crevettes, crabes et légumes de saison tiennent les premiers rôles.",
+"dishes": [
+"Boulettes « tête de lion » mijotées au crabe",
+"Poisson-mandarin en forme d’écureuil",
+"Lamelles de tofu séché mijotées",
+"Canard salé de Nankin",
+"Travers de porc braisés de Wuxi"
+]
+},
+"cui:cmn:tai": {
+"n": "Cuisine taïwanaise",
+"group": "Cuisines régionales",
+"region": "Taïwan",
+"desc": "Sur une base de cuisine du sud du Fujian, elle mêle la cuisine hakka, la cuisine japonaise et celles des provinces arrivées à partir du milieu du XXe siècle ; elle est légère et plutôt sucrée, avec beaucoup de soupes et de fruits de mer. Échalotes frites, sauce soja épaisse, basilic et vin de riz sont les assaisonnements courants ; les plats aux trois tasses et les aliments braisés à la sauce soja sont les plus typiques. Les en-cas de rue tiennent par-dessus tout au rebond élastique et au « goût d’autrefois ».",
+"dishes": [
+"Riz au porc braisé",
+"Poulet aux trois tasses",
+"Soupe de nouilles au bœuf taïwanaise",
+"Omelette aux huîtres",
+"Thé aux perles"
+]
+},
+"cui:cmn:xiang": {
+"n": "Cuisine du Hunan",
+"group": "Les huit grandes cuisines",
+"region": "Hunan (vallée de la Xiang, région du lac Dongting, ouest du Hunan)",
+"desc": "Le piquant est la couleur de fond, mais en nuances variées : piquant frais, piquant parfumé, piquant acide, à quoi s’ajoutent les arômes profonds du piment haché salé, des salaisons, des haricots noirs fermentés et de la fumée. Dans un climat chaud et humide, on compte sur le piment, la saumure, le fumage et le séchage pour ouvrir l’appétit et conserver les aliments. Les plats sont huileux, foncés, directs, et font merveilleusement passer le riz.",
+"dishes": [
+"Tête de poisson à la vapeur au piment haché",
+"Porc sauté aux piments",
+"Salaisons assorties à la vapeur",
+"Porc braisé à la sauce soja à la Mao",
+"Tofu puant de Changsha"
+]
+},
+"cui:cmn:xibei": {
+"n": "Cuisine du Nord-Ouest",
+"group": "Cuisines régionales",
+"region": "Shaanxi, Gansu, Ningxia et Qinghai",
+"desc": "Des mets de blé, du bœuf et du mouton, au goût acide, piquant, salé et parfumé, impensables sans piment arrosé d’huile bouillante, vinaigre et ail. Dans ce climat sec, nouilles et pains de blé existent en d’innombrables formes et valent par leur mâche ferme ; le mouton est simplement mijoté, mangé avec les doigts ou servi en soupe avec du pain, le bouillon rond et la viande fondante. Le cumin, le poivre du Sichuan et d’autres épices sont employés largement.",
+"dishes": [
+"Nouilles arrosées d’huile bouillante",
+"Pain plat dans la soupe de mouton",
+"Roujiamo (porc braisé dans un pain plat)",
+"Nouilles au bœuf de Lanzhou",
+"Liangpi, nouilles froides"
+]
+},
+"cui:cmn:xinjiang": {
+"n": "Cuisine du Xinjiang",
+"group": "Cuisines régionales",
+"region": "Xinjiang",
+"desc": "Mouton, bœuf et mets de blé, grillés, mijotés ou en pilaf, assaisonnés de cumin, de piment moulu, d’oignon et de tomate. Le climat sec des oasis et la tradition pastorale donnent le grillé du charbon de bois, l’onctuosité de la graisse de mouton et l’odeur de blé du naan ; les nouilles étirées à la main sont fermes sous la dent, et fruits et laitages sont souvent sur la table.",
+"dishes": [
+"Brochettes d’agneau",
+"Polo (pilaf d’agneau aux carottes)",
+"Poulet « grand plat »",
+"Laghman (nouilles étirées à la main)",
+"Samsa (petits pains farcis à l’agneau, cuits au four)"
+]
+},
+"cui:cmn:yue": {
+"n": "Cuisine cantonaise",
+"group": "Les huit grandes cuisines",
+"region": "Guangdong (Canton, Shunde et alentours), Hong Kong et Macao",
+"motto": "Léger, frais, croquant, tendre, lisse",
+"desc": "Elle repose sur des ingrédients frais et leur goût propre : légère sans être fade, savoureuse sans vulgarité, tendre sans être crue, riche sans être grasse, comme le veut la vieille formule, et tendre, lisse et croquante en bouche. Le climat subtropical et l’abondance de fruits de mer et de volailles font de la vapeur, du blanchi et du poché les méthodes ordinaires, tandis que le sauté à feu violent apporte le « souffle du wok ». Viandes rôties, dim sum et soupes longuement mijotées en sont les trois autres piliers.",
+"dishes": [
+"Poulet blanc poché",
+"Poisson à la vapeur",
+"Nouilles de riz sautées à sec au bœuf",
+"Char siu laqué au miel",
+"Crevettes blanchies"
+]
+},
+"cui:cmn:zhe": {
+"n": "Cuisine du Zhejiang",
+"group": "Les huit grandes cuisines",
+"region": "Zhejiang (Hangzhou, Ningbo, Shaoxing, Wenzhou)",
+"desc": "Légère, fraîche, fine et croquante, exécutée avec soin, elle met en valeur le goût naturel des poissons, des crevettes, des légumes de saison et des pousses de bambou. La cuisine de Hangzhou est élégante ; celle de Ningbo est salée-umami, avec beaucoup de produits de la mer et de salaisons ; les plats de Shaoxing portent souvent le parfum du vin de riz et de la moutarde séchée fermentée ; Wenzhou excelle dans les fruits de mer, avec légèreté et peu d’huile.",
+"dishes": [
+"Poisson du lac de l’Ouest au vinaigre",
+"Porc Dongpo",
+"Crevettes au thé Longjing",
+"Poulet du mendiant"
+]
+},
+"cui:deu:bairisch": {
+"n": "Cuisine de la Vieille-Bavière",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Haute-Bavière, Basse-Bavière et Haut-Palatinat",
+"desc": "La cuisine des jardins à bière. Le jarret doit avoir la couenne croustillante et la chair qui se détache, la quenelle boit la sauce à la bière brune. Les saucisses blanches, douces, se trempent dans la moutarde sucrée à côté d’un bretzel ; l’Obatzda est un fromage relevé de paprika et d’oignon ; le radis blanc, tranché et salé, attend de rendre son eau. La Helles, maltée et peu amère, se boit au litre.",
+"dishes": [
+"Jarret de porc rôti",
+"Saucisse blanche à la moutarde sucrée",
+"Obatzda et bretzel",
+"Radis blanc salé"
+]
+},
+"cui:deu:berlinerisch": {
+"n": "Cuisine berlinoise",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Berlin et Brandebourg",
+"desc": "La cuisine des bistrots de quartier et des stands de rue : copieuse, bon marché, sans apprêt. La currywurst arrive sous une sauce tomate aigre-douce et du curry en poudre, le jarret de porc bouilli avec une purée de pois, les boulettes dans une sauce blanche relevée de câpres et de citron. La Berliner Weisse est franchement acide, et beaucoup la prennent avec un trait de sirop.",
+"dishes": [
+"Currywurst",
+"Jarret de porc bouilli et purée de pois",
+"Boulettes en sauce aux câpres",
+"Berliner Weisse au sirop"
+]
+},
+"cui:deu:buendnerisch": {
+"n": "Cuisine des Grisons",
+"group": "Cuisines de Suisse alémanique",
+"region": "Les montagnes du sud-est de la Suisse",
+"desc": "Des provisions pour les longs hivers. Le bœuf séché à l’air se tranche si fin qu’on voit à travers, salé et concentré. La soupe d’orge à la viande fumée et aux racines fait un repas à elle seule. Les capuns sont des feuilles de bette autour d’une pâte à spätzle et de viande séchée, cuites dans du lait et du bouillon ; les maluns sont des pommes de terre et de la farine remuées au beurre jusqu’à former des miettes ; la tarte aux noix est sucrée et dense.",
+"dishes": [
+"Bœuf séché à l’air",
+"Soupe d’orge des Grisons",
+"Maluns",
+"Tarte aux noix de l’Engadine"
+]
+},
+"cui:deu:deutschschweizerisch": {
+"n": "Cuisine suisse alémanique",
+"group": "Cuisines de Suisse alémanique",
+"region": "Zurich, Berne, Appenzell et environs",
+"desc": "Le lait et la pomme de terre portent cette cuisine, dont l’idéal est la franche solidité. Le rösti est croustillant dehors et moelleux dedans, à côté du veau à la crème et aux champignons. Les macaronis d’alpage réunissent pomme de terre, fromage et crème, avec une compote de pommes pour les alléger. Au comptoir des fromages, on choisit entre doux, rezent et räss.",
+"dishes": [
+"Émincé de veau à la zurichoise et rösti",
+"Macaronis d’alpage et compote de pommes",
+"Fromage d’Appenzell",
+"Fondue au fromage"
+]
+},
+"cui:deu:fraenkisch": {
+"n": "Cuisine franconienne",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Nord de la Bavière",
+"desc": "Les rôtis gardent leur couenne et leur gras, et la croûte doit craquer. Les petites saucisses de Nuremberg à la marjolaine vont sur le gril, ou dans un bouillon de vinaigre et d’oignons sous le nom de Blaue Zipfel. Bamberg brasse une bière au malt fumé, le silvaner du Main est sec et terreux, et l’hiver sent le pain d’épices.",
+"dishes": [
+"Épaule de porc rôtie",
+"Saucisses de Nuremberg",
+"Saucisses au bouillon de vinaigre",
+"Bière fumée de Bamberg"
+]
+},
+"cui:deu:nordisch": {
+"n": "Cuisine du nord de l’Allemagne",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Schleswig-Holstein, Hambourg, Brême et côte de la Basse-Saxe",
+"desc": "Une cuisine de la mer et du porc salé. Sa signature est le sucré, l’acide et le salé dans un même plat : poires, haricots et lard, ou Labskaus avec cornichon et œuf. L’hiver apporte le chou frisé et la saucisse fumée. Le hareng salé se mange dans un petit pain, sur le quai ; la pils est sèche et le thé fort.",
+"dishes": [
+"Poires, haricots et lard",
+"Labskaus",
+"Chou frisé et saucisse au gruau",
+"Petit pain au hareng salé"
+]
+},
+"cui:deu:pfaelzisch": {
+"n": "Cuisine du Palatinat",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Le vignoble du sud de la Rhénanie-Palatinat",
+"desc": "Une cuisine de vignerons, solide mais avec le vin pour l’alléger. La panse de porc farcie se tranche et se poêle, la Flammkuchen est fine et croustillante, et à l’automne la tarte à l’oignon rencontre le vin nouveau encore en fermentation, qui picote, sucré et acide à la fois. Le riesling est le plus souvent sec, et le boire coupé d’eau gazeuse n’a rien de honteux.",
+"dishes": [
+"Panse de porc farcie",
+"Flammkuchen",
+"Tarte à l’oignon et vin nouveau",
+"Riesling à l’eau gazeuse"
+]
+},
+"cui:deu:rheinisch": {
+"n": "Cuisine rhénane",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Cologne, Düsseldorf et Rhin inférieur",
+"desc": "Elle aime le fruit avec la viande : Himmel un Ääd, ciel et terre, c’est de la pomme, de la pomme de terre et du boudin noir poêlé. Le Sauerbraten rhénan contient des raisins secs et est nettement aigre-doux. Les galettes de pommes de terre, croustillantes au bord, se tartinent de sirop de pomme. La Kölsch est légère, l’Altbier de Düsseldorf plus amère.",
+"dishes": [
+"Sauerbraten rhénan",
+"Ciel et terre : pomme, pomme de terre et boudin noir",
+"Galettes de pommes de terre au sirop de pomme"
+]
+},
+"cui:deu:saechsisch": {
+"n": "Cuisine de Saxe et de Thuringe",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Saxe et Thuringe",
+"desc": "Quenelles, sauce et gâteau. Les quenelles, faites de pommes de terre crues et cuites, existent pour boire la sauce ; la saucisse grillée sent la marjolaine et le carvi. La sauce du Sauerbraten est souvent liée au pain d’épices, acide avec du sucré derrière. L’après-midi veut dire gâteau et café, et l’on se moque du café trop léger.",
+"dishes": [
+"Saucisse grillée de Thuringe",
+"Quenelles de pommes de terre de Thuringe",
+"Sauerbraten saxon",
+"Stollen de Dresde"
+]
+},
+"cui:deu:schwaebisch": {
+"n": "Cuisine souabe",
+"group": "Cuisines régionales d’Allemagne",
+"region": "Wurtemberg et ouest de la Bavière",
+"desc": "Une cuisine de pâtes et de sauce, issue de la table des pauvres. Les spätzle raclés à la main attendent la sauce, les lentilles se finissent au vinaigre et se servent avec de fines saucisses. La salade de pommes de terre ne contient pas de mayonnaise, mais du bouillon chaud et du vinaigre, remués jusqu’à ce qu’elle soit humide et glissante ; l’éloge local pour cela est schlotzig.",
+"dishes": [
+"Lentilles aux spätzle",
+"Salade de pommes de terre souabe",
+"Maultaschen en bouillon",
+"Spätzle au fromage"
+]
+},
+"cui:deu:steirisch": {
+"n": "Cuisine de Styrie et de Carinthie",
+"group": "Cuisines régionales d’Autriche",
+"region": "Sud de l’Autriche",
+"desc": "On reconnaît la Styrie à une bouteille : l’huile de pépins de courge, vert foncé, au goût de noix grillées, sur les salades et les soupes. La salade de haricots se prépare au vinaigre de cidre et à l’oignon cru, et le rosé Schilcher est d’une acidité vive. Les Kasnudeln de Carinthie cachent du fromage caillé et de la menthe, une note fraîche dans un ravioli salé. Le Sterz de sarrasin au bouillon est le vieux repas simple.",
+"dishes": [
+"Salade de haricots d’Espagne à l’huile de pépins de courge",
+"Poulet frit de Styrie",
+"Raviolis au fromage de Carinthie",
+"Sterz de sarrasin"
+]
+},
+"cui:deu:tirolerisch": {
+"n": "Cuisine tyrolienne",
+"group": "Cuisines régionales d’Autriche",
+"region": "Tyrol",
+"desc": "La cuisine de ceux qui ont travaillé sur la pente. Le Speck fumé se coupe épais ou se hache dans les quenelles de pain. Le Graukäse, presque sans matière grasse, est acide et fort, et se sert avec du vinaigre, de l’huile et de l’oignon cru. Les restes de viande et les pommes de terre se poêlent jusqu’au croustillant, un œuf dessus, et un schnaps de gentiane, amer et terreux, ferme le repas.",
+"dishes": [
+"Quenelles au Speck en bouillon",
+"Graukäse au vinaigre et à l’oignon",
+"Poêlée tyrolienne de pommes de terre et de viande",
+"Raviolis aux épinards et au fromage caillé"
+]
+},
+"cui:deu:wienerisch": {
+"n": "Cuisine viennoise",
+"group": "Cuisines régionales d’Autriche",
+"region": "Vienne",
+"desc": "Le lieu où se sont rencontrés les plats de l’ancien empire : le goulasch de Hongrie, les quenelles et les pâtisseries de Bohême. Le bœuf bouilli arrive avec du raifort fraîchement râpé qui dégage le nez. L’escalope panée est fine, aérée et sèche en surface. Un plat sucré peut faire le repas. Les petits pains doivent être resch ; mous, ils font scandale.",
+"dishes": [
+"Bœuf bouilli au raifort et à la pomme",
+"Wiener Schnitzel",
+"Goulasch viennois",
+"Kaiserschmarrn"
+]
+},
+"cui:eng:australian": {
+"n": "Cuisine australienne",
+"group": "Océanie",
+"region": "Australie",
+"desc": "Une base britannique recouverte du savoir-faire des migrants méditerranéens et asiatiques, qui aime les bons produits, les grillades et les fruits de mer. Les chefs sont revenus aux ingrédients autochtones : le citron caviar acide qui éclate comme des œufs de poisson, l’arroche salée, la prune de Davidson à l’acidité féroce et la graine d’acacia au parfum de café. La Vegemite fournit la note sombre et salée du petit déjeuner.",
+"dishes": [
+"Toast à la Vegemite",
+"Huîtres au citron caviar",
+"Kangourou grillé à l’arroche",
+"Crevettes au barbecue"
+]
+},
+"cui:eng:barbecue": {
+"n": "Barbecue américain",
+"group": "États-Unis",
+"region": "Carolines, Tennessee, Kansas City, Texas et au-delà",
+"desc": "De gros morceaux de porc ou de bœuf fument lentement au bois jusqu’à se défaire. La querelle porte sur la sauce : vinaigre poivré en Caroline du Nord, moutarde en Caroline du Sud, tomate épaisse et sucrée à Kansas City, et souvent rien du tout au Texas. Le hickory et le mesquite donnent une fumée lourde, les bois fruitiers une fumée plus légère et plus douce.",
+"dishes": [
+"Porc effiloché",
+"Poitrine de bœuf à la texane",
+"Travers de porc de Kansas City",
+"Poulet à la sauce blanche de l’Alabama"
+]
+},
+"cui:eng:british": {
+"n": "Cuisine britannique",
+"group": "Grande-Bretagne et Irlande",
+"region": "Surtout l’Angleterre et le pays de Galles, et dans tout le Royaume-Uni",
+"desc": "Elle repose sur les rôtis, les tourtes, le fish and chips et les puddings. La cuisine elle-même est retenue, et le relief vient de la table : moutarde, raifort, vinaigre de malt, sauce brune et pickles. Le sucré et le salé sont tenus bien à part, même si le thé de l’après-midi demande les deux. Le curry venu d’Asie du Sud est depuis longtemps un plat de tous les jours.",
+"dishes": [
+"Fish and chips",
+"Rosbif et Yorkshire pudding",
+"Tourte au bœuf et à l’ale",
+"Trifle au xérès",
+"Ploughman’s lunch"
+]
+},
+"cui:eng:cajun-creole": {
+"n": "Cuisine cajun et créole",
+"group": "États-Unis",
+"region": "Louisiane",
+"desc": "Toutes deux partent de l’oignon, du céleri et du poivron vert. La cuisine cajun vient des colons acadiens des campagnes et aime le roux à l’huile, la saucisse fumée et la marmite unique ; la cuisine créole vient de La Nouvelle-Orléans, emploie la tomate et le beurre, et a plus d’étages. Le piment de Cayenne est mis avec assurance, pour la saveur et non pour la parade.",
+"dishes": [
+"Gumbo",
+"Jambalaya",
+"Étouffée de crevettes",
+"Poisson-chat noirci aux épices"
+]
+},
+"cui:eng:californian": {
+"n": "Cuisine californienne",
+"group": "États-Unis",
+"region": "Californie",
+"desc": "Lancée dans les années 1970 par des restaurants comme Chez Panisse, à Berkeley : regarder d’abord ce qui est local et de saison, puis y toucher le moins possible. Huile d’olive, agrumes, herbes et gril sont les outils habituels, avec des emprunts à la France, à l’Italie, au Mexique et à l’Asie. Ses mots préférés sont « frais » et « lumineux ».",
+"dishes": [
+"Salade au fromage de chèvre",
+"Pizza californienne",
+"Tacos au poisson",
+"Toast à l’avocat"
+]
+},
+"cui:eng:irish": {
+"n": "Cuisine irlandaise",
+"group": "Grande-Bretagne et Irlande",
+"region": "Île d’Irlande",
+"desc": "Pommes de terre, beurre, lait, avoine, agneau et bacon forment la base, avec huîtres, moules et saumon sur la côte. Les saveurs sont douces et portées par le lait et le beurre, et le soda bread ajoute la légère acidité du babeurre. Ragoûts et soupes sont faits pour réchauffer et rassasier.",
+"dishes": [
+"Irish stew",
+"Colcannon",
+"Soda bread",
+"Huîtres et stout"
+]
+},
+"cui:eng:jamaican": {
+"n": "Cuisine jamaïcaine",
+"group": "Caraïbes",
+"region": "Jamaïque",
+"desc": "Piment Scotch bonnet, piment de la Jamaïque, thym, cive et gingembre composent le parfum emblématique. Le jerk remonte aux Marrons, qui s’étaient enfuis dans les montagnes et ont uni des méthodes africaines et taïnos ; il est brûlant, parfumé et fumé. La morue salée, le poisson frit au vinaigre et le riz cuit au lait de coco apportent le sel, l’acide et la rondeur crémeuse.",
+"dishes": [
+"Poulet jerk",
+"Aki et morue salée",
+"Poisson escovitch",
+"Chausson au bœuf"
+]
+},
+"cui:eng:new-england": {
+"n": "Cuisine de la Nouvelle-Angleterre",
+"group": "États-Unis",
+"region": "Les six États du nord-est des États-Unis",
+"desc": "Homard, palourdes et cabillaud sur la côte, haricots, maïs et courge à l’intérieur, avec partout de la crème et du beurre. L’assaisonnement se limite surtout au sel et au poivre noir, et cette simplicité voulue laisse paraître la douceur des fruits de mer. Le sirop d’érable et la mélasse apportent le sucre, les canneberges l’acide.",
+"dishes": [
+"Chowder de palourdes",
+"Lobster roll",
+"Haricots au four de Boston",
+"Sauce aux canneberges"
+]
+},
+"cui:eng:new-zealand": {
+"n": "Cuisine néo-zélandaise",
+"group": "Océanie",
+"region": "Nouvelle-Zélande",
+"desc": "Elle est surtout connue pour l’agneau, les moules vertes, les laitages et le kiwi. Le four de terre maori cuit à l’étouffée viande et kūmara sur des pierres chaudes et leur donne un goût de terre et de fumée. Les tourtes et le fish and chips viennent de Grande-Bretagne. Les desserts aiment opposer la crème et le croquant : la pavlova, et la glace à la vanille aux éclats de caramel alvéolé.",
+"dishes": [
+"Hāngī",
+"Pavlova",
+"Glace hokey pokey",
+"Moules vertes à la vapeur"
+]
+},
+"cui:eng:scottish": {
+"n": "Cuisine écossaise",
+"group": "Grande-Bretagne et Irlande",
+"region": "Écosse",
+"desc": "Avoine, agneau, poisson fumé, légumes-racines et baies portent la table, et le poivre est généreux. Le haggis et les Scotch pies sont poivrés et savoureux, le haddock fumé entre dans une soupe épaisse, le shortbread et le tablet sont sucrés et riches. Le scots prête à l’anglais deux mots utiles : wersh pour ce qui manque de sel, et nippy pour ce qui mord la langue.",
+"dishes": [
+"Haggis, navets et pommes de terre",
+"Cullen skink",
+"Cranachan",
+"Shortbread",
+"Porridge salé"
+]
+},
+"cui:eng:singapore-hawker": {
+"n": "Cuisine des hawkers de Singapour",
+"group": "Asie du Sud-Est",
+"region": "Singapour",
+"desc": "Les plats de rue chinois, malais et indiens partagent un même toit, et on les commande et les juge en grande partie en anglais de Singapour. La sauce au piment est sur presque toutes les tables, tandis que lait de coco, pâte de crevettes et sauce soja servent de base à tour de rôle. L’anglais parlé ici y a gagné deux emprunts : shiok pour l’ivresse de bien manger, et mala pour le piquant qui engourdit.",
+"dishes": [
+"Crabe au piment",
+"Laksa",
+"Riz au poulet hainanais",
+"Toast au kaya"
+]
+},
+"cui:eng:south-african": {
+"n": "Cuisine sud-africaine",
+"group": "Afrique australe",
+"region": "Afrique du Sud",
+"desc": "La viande sur un feu de bois est le grand repas de fête, la grosse saucisse est parfumée à la graine de coriandre, et la viande séchée récompense une longue mastication. La cuisine malaise du Cap apporte des currys qui mêlent sucré et salé, comme le hachis épicé sous une crème aux œufs prise au four ; les currys indiens de Durban sont plus piquants et se servent dans un pain évidé. Le chutney de fruits accompagne presque tout.",
+"dishes": [
+"Braai et boerewors",
+"Biltong",
+"Bobotie",
+"Bunny chow",
+"Koeksisters"
+]
+},
+"cui:eng:southern": {
+"n": "Cuisine du sud des États-Unis",
+"group": "États-Unis",
+"region": "Sud-est des États-Unis",
+"desc": "Les cuisines ouest-africaine, européenne et autochtone se rencontrent ici dans le maïs, le porc, le gombo, les légumes verts et le babeurre. Les fritures sont croustillantes, les légumes verts cuisent longtemps et sont bien assaisonnés, et un trait de vinaigre pimenté les réveille. Le sucré ne s’excuse de rien, du thé glacé à la tarte aux noix de pécan.",
+"dishes": [
+"Poulet frit au babeurre",
+"Chou cavalier au jarret de porc",
+"Biscuits and gravy",
+"Thé glacé sucré",
+"Tarte aux noix de pécan"
+]
+},
+"cui:eng:tex-mex": {
+"n": "Tex-mex",
+"group": "États-Unis",
+"region": "Texas et sud-ouest des États-Unis",
+"desc": "Née de la cuisine familiale des Texans d’origine mexicaine, elle se vendait sur les places de San Antonio dès les années 1880. Bœuf, tortillas, fromage jaune fondu et chili en poudre en sont le cœur, et le cumin y parle bien plus fort que dans la plupart des cuisines mexicaines. Le plaisir est dans le brûlant, le fromage qui file et le croquant.",
+"dishes": [
+"Chili con carne",
+"Nachos",
+"Fajitas",
+"Chile con queso"
+]
+},
+"cui:fra:alsacienne": {
+"n": "Cuisine alsacienne",
+"group": "Cuisines régionales de France",
+"region": "Est de la France, le long du Rhin",
+"desc": "La cuisine solide d’une région frontalière de l’Allemagne. Le chou fermente, puis mijote dans le vin blanc sous le porc salé et fumé et les saucisses. La sauce au raifort allège le bœuf bouilli. La flammekueche est fine et brûlée au bord, avec crème, oignon et lardons. Un riesling sec et vif l’accompagne.",
+"dishes": [
+"Choucroute garnie",
+"Flammekueche",
+"Baeckeoffe",
+"Munster"
+]
+},
+"cui:fra:antillaise": {
+"n": "Cuisine des Antilles françaises",
+"group": "Cuisines de la France d’outre-mer",
+"region": "Martinique et Guadeloupe",
+"desc": "Une cuisine créole de citron vert, de cive, d’ail et de piment antillais. Le poisson macère dans le citron vert et le piment, puis se poche rapidement en blaff ; le colombo est le mélange de curry local ; la sauce pimentée est souvent servie à part, pour que chacun décide. Avant le repas vient le ti-punch, rhum, citron vert et sucre de canne, à la fois sucré, acide et fort.",
+"dishes": [
+"Colombo de cabri",
+"Accras de morue",
+"Blaff de poisson",
+"Ti-punch"
+]
+},
+"cui:fra:belge": {
+"n": "Cuisine belge",
+"group": "Europe occidentale francophone",
+"region": "Belgique",
+"desc": "Le bœuf mijote dans la bière plutôt que dans le vin, sous du pain tartiné de moutarde qui lie la sauce, aigre-douce avec une pointe d’amertume. Le chicon cache son amertume sous le jambon et la sauce au fromage. Les frites cuisent deux fois et se trempent dans la mayonnaise, les moules se cuisent au céleri. L’hôte demande : ça vous goûte ?",
+"dishes": [
+"Carbonade flamande",
+"Gratin de chicons au jambon",
+"Moules-frites",
+"Waterzooi"
+]
+},
+"cui:fra:bourguignonne": {
+"n": "Cuisine bourguignonne",
+"group": "Cuisines régionales de France",
+"region": "Bourgogne, centre-est de la France",
+"desc": "On cuisine avec le rouge du pays : bœuf, coq et même œufs mijotent dans le vin jusqu’à ce que la sauce soit sombre et brillante, meilleure encore réchauffée le lendemain. Les escargots arrivent brûlants dans leur beurre d’ail et de persil. La moutarde de Dijon monte au nez, l’époisses emplit la pièce, et toute conversation sur le vin revient au terroir.",
+"dishes": [
+"Bœuf bourguignon",
+"Escargots de Bourgogne",
+"Œufs en meurette",
+"Époisses"
+]
+},
+"cui:fra:bretonne": {
+"n": "Cuisine bretonne",
+"group": "Cuisines régionales de France",
+"region": "Bretagne, ouest de la France",
+"desc": "La mer et le beurre demi-sel. Huîtres et crabes arrivent à table avec le goût de l’eau de mer ; la pâte de sarrasin devient une galette aux bords de dentelle ; le même beurre entre dans le caramel, les gâteaux et le kouign-amann, si bien que le sucré porte toujours un peu de sel. On boit du cidre, brut avec les galettes, doux avec les crêpes.",
+"dishes": [
+"Galette complète",
+"Kouign-amann",
+"Plateau de fruits de mer",
+"Caramel au beurre salé"
+]
+},
+"cui:fra:ivoirienne": {
+"n": "Cuisine ivoirienne",
+"group": "Afrique francophone",
+"region": "Côte d’Ivoire",
+"desc": "Un féculent et une sauce riche. L’attiéké est du manioc fermenté, cuit à la vapeur en fins grains, légèrement acide ; le placali est une pâte lisse et collante de la même racine fermentée. Les sauces se construisent sur la graine de palme, l’arachide ou le gombo, avec poisson fumé et piment, et sont en général pimentées. Dans la rue, l’attiéké se mange avec du poisson frit, de l’oignon cru et de la tomate.",
+"dishes": [
+"Attiéké poisson frit",
+"Sauce gombo",
+"Sauce graine",
+"Alloco"
+]
+},
+"cui:fra:lyonnaise": {
+"n": "Cuisine lyonnaise",
+"group": "Cuisines régionales de France",
+"region": "Lyon, France",
+"desc": "La cuisine d’abats et de porc des petits restaurants appelés bouchons : tripes panées et poêlées, saucisson chaud et pommes de terre tièdes, rien du cochon ne se perd. Les portions sont riches et copieuses ; vinaigre, moutarde et échalote sont donc partout pour les réveiller, avec un pot de beaujolais facile à boire.",
+"dishes": [
+"Tablier de sapeur",
+"Saucisson chaud pommes à l’huile",
+"Cervelle de canut",
+"Quenelles de brochet"
+]
+},
+"cui:fra:normande": {
+"n": "Cuisine normande",
+"group": "Cuisines régionales de France",
+"region": "Nord-ouest de la France",
+"desc": "Pays de lait et de pommes. Les sauces reposent sur la crème et le beurre, et la viande ou le poisson cuits au cidre y prennent juste assez d’acidité pour s’alléger. On juge un fromage à pâte molle à son degré de maturité du jour. Au milieu du repas, un petit calvados, le trou normand, est censé faire de la place.",
+"dishes": [
+"Camembert",
+"Moules au cidre et à la crème",
+"Tripes à la mode de Caen",
+"Tarte normande"
+]
+},
+"cui:fra:provencale": {
+"n": "Cuisine provençale",
+"group": "Cuisines régionales de France",
+"region": "Sud-est de la France, au bord de la Méditerranée",
+"desc": "Huile d’olive, ail, tomates et herbes sauvages, sans beurre. L’huile au fruité vert apporte une légère amertume et une accroche dans la gorge ; l’aïoli est épais et féroce ; la bouillabaisse sent la mer, le safran et le fenouil. Par temps chaud, on boit du rosé frais ou du pastis allongé d’eau.",
+"dishes": [
+"Bouillabaisse",
+"Grand aïoli",
+"Ratatouille",
+"Tapenade"
+]
+},
+"cui:fra:quebecoise": {
+"n": "Cuisine québécoise",
+"group": "Amérique du Nord francophone",
+"region": "Québec, Canada",
+"desc": "Une cuisine faite pour les longs hivers : porc, haricots et pommes de terre en portions qui tiennent au corps. Le sirop d’érable coule sur le jambon, les fèves et les œufs aussi volontiers que dans les desserts, si bien que sucré et salé ne sont jamais loin. Les tourtières sentent la cannelle et le clou de girofle. La poutine se mange chaude, tant que le fromage en grains fait encore couic.",
+"dishes": [
+"Poutine",
+"Fèves au lard",
+"Tourtière",
+"Tarte au sucre"
+]
+},
+"cui:fra:reunionnaise": {
+"n": "Cuisine réunionnaise",
+"group": "Cuisines de la France d’outre-mer",
+"region": "La Réunion, océan Indien",
+"desc": "Riz, grains, cari et rougail piquant partagent la même assiette. Le cari part de l’oignon, de l’ail, de la tomate et du curcuma et n’est pas pimenté en lui-même : le feu est dans le rougail cru servi à côté, et chacun en prend autant qu’il ose. L’Inde, Madagascar, la Chine et la France y ont toutes laissé leur marque.",
+"dishes": [
+"Cari poulet",
+"Rougail saucisses",
+"Achards de légumes",
+"Bonbons piments"
+]
+},
+"cui:fra:savoyarde": {
+"n": "Cuisine savoyarde",
+"group": "Cuisines régionales de France",
+"region": "Alpes françaises",
+"desc": "Une cuisine de montagne pour l’hiver, bâtie sur le fromage fondu : fondue, raclette, tartiflette, mangées chaudes avant que tout ne fige. Les fromages gagnent en cave une profondeur salée aux notes de noix ; cornichons et jambon cru coupent le gras. Le blanc du pays est léger et vif, parfois avec un léger perlant.",
+"dishes": [
+"Fondue savoyarde",
+"Tartiflette",
+"Raclette",
+"Diots au vin blanc"
+]
+},
+"cui:fra:sud-ouest": {
+"n": "Cuisine gasconne et du Sud-Ouest",
+"group": "Cuisines régionales de France",
+"region": "Sud-ouest de la France",
+"desc": "On cuisine à la graisse de canard et d’oie. Le confit est croustillant dehors et se défait dedans ; le foie gras se sert avec un vin liquoreux ; haricots et viandes se fondent dans le cassoulet. Les rouges ont la charpente tannique qu’il faut pour tenir tête à tout cela, et l’armagnac réchauffe la fin du repas.",
+"dishes": [
+"Confit de canard",
+"Cassoulet",
+"Foie gras mi-cuit",
+"Garbure"
+]
+},
+"cui:hin:awadhi": {
+"n": "Cuisine awadhi",
+"group": "Cuisines de cour",
+"region": "Lucknow et centre de l’Uttar Pradesh",
+"desc": "La table des nababs d’Awadh. On y emploie les épices sans jamais les montrer : réduites en poudre, nouées dans un linge, filtrées, et la marmite scellée à la pâte sur un feu lent. Les kebabs se passent de dents, et le biryani est léger et parfumé. Ses mots d’éloge ne sont pas « piquant » ou « fort », mais « raffiné » et « profondément imprégné ».",
+"dishes": [
+"Kebab galauti",
+"Biryani de Lucknow",
+"Nihari",
+"Sheermal"
+]
+},
+"cui:hin:banarasi": {
+"n": "Cuisine de Bénarès",
+"group": "Cuisine de rue et de ville",
+"region": "Varanasi, Uttar Pradesh",
+"desc": "La ville sainte mange dans la rue. Le matin apporte des kachori farcis aux lentilles avec un curry de pois chiches relevé, puis un gros jalebi ; l’hiver apporte le मलइयो, une mousse de lait qui disparaît dès qu’elle touche la langue ; le chaat à la tomate ne se trouve nulle part ailleurs. La journée finit par un paan, tandis que les temples cuisinent sans oignon ni ail.",
+"dishes": [
+"Malaiyo",
+"Chaat à la tomate",
+"Kachori sabzi",
+"Paan de Bénarès"
+]
+},
+"cui:hin:bihari": {
+"n": "Cuisine du Bihar",
+"group": "L’Est",
+"region": "Bihar, Jharkhand et est de l’Uttar Pradesh",
+"desc": "La farine de pois chiches grillés mène, enfermée dans une pâte et cuite à la braise, avec une purée d’aubergine et de pommes de terre rôties au feu sous un filet d’huile de moutarde crue. Les saveurs sont directes : le mordant de l’huile, l’ail cru et le piment vert, la fumée. L’igname pied d’éléphant a besoin d’acide, sinon elle prend à la gorge. Ici, piquant se dit तीता et झाल.",
+"dishes": [
+"Litti chokha",
+"Chutney d’igname",
+"Boisson au sattu",
+"Thekua"
+]
+},
+"cui:hin:braj": {
+"n": "Cuisine du Braj",
+"group": "Le Centre",
+"region": "Mathura, Vrindavan et région d’Agra, Uttar Pradesh",
+"desc": "Le pays du dieu vacher, où le lait est la base de tout : douceurs de lait doré appelées पेड़ा, crème épaisse, beurre blanc, babeurre dense. La nourriture offerte au dieu ne contient ni oignon ni ail et ne se goûte pas avant. Le petit déjeuner est une autre affaire : pain frit et curry de pommes de terre pimenté, puis lassi froid.",
+"dishes": [
+"Pera de Mathura",
+"Beurre au sucre candi",
+"Bedai et curry de pommes de terre",
+"Lassi"
+]
+},
+"cui:hin:bundelkhandi": {
+"n": "Cuisine du Bundelkhand",
+"group": "Le Centre",
+"region": "Nord du Madhya Pradesh et sud de l’Uttar Pradesh",
+"desc": "Une cuisine de terre sèche, bâtie sur la farine de pois chiches, les millets et le babeurre. Le grain grossier mijote dans le babeurre jusqu’à former une bouillie douce et acide ; les beignets de haricot urd trempent dans le babeurre ; l’amla séché entre dans des boulettes de farine de pois chiches. Le feu de bois et les pots d’argile y ajoutent leur odeur de terre cuite. Elle emploie peu et ne cherche pas l’effet.",
+"dishes": [
+"Maheri",
+"Bara",
+"Thopa",
+"Besan ke aloo"
+]
+},
+"cui:hin:dilli-chaat": {
+"n": "Cuisine de rue de Delhi",
+"group": "Cuisine de rue et de ville",
+"region": "Vieux Delhi et les rues de toute la ville",
+"desc": "Chaque bouchée doit être acide, sucrée, piquante, salée, froide et croustillante. Le vendeur superpose sirop de tamarin, sauce à la menthe et au piment, yaourt et poudre d’épices, et le client claque des lèvres, aspire l’air et en redemande. C’est la patrie du mot चटपटा.",
+"dishes": [
+"Golgappa",
+"Aloo chaat",
+"Dahi bhalla",
+"Chole bhature"
+]
+},
+"cui:hin:halwai": {
+"n": "Confiserie de l’Inde du Nord",
+"group": "Confiserie",
+"region": "Dans toute l’aire hindiphone",
+"desc": "L’art du halwai : du lait réduit jusqu’à devenir solide, ou de la pâte frite noyée de sirop. Aucun événement heureux ne se passe de lui, et l’on invite les hôtes à s’adoucir la bouche. On juge le degré du sirop, le grain et l’odeur du ghee. La même boutique vend des en-cas salés pour couper le sucre.",
+"dishes": [
+"Jalebi",
+"Gulab jamun",
+"Besan laddu",
+"Kaju katli"
+]
+},
+"cui:hin:haryanvi": {
+"n": "Cuisine de l’Haryana",
+"group": "L’Ouest",
+"region": "Haryana et villages autour de Delhi",
+"desc": "Une table de paysans : galette de millet perle, beurre blanc et grand verre de babeurre, peu de variété et de larges portions. L’hiver, c’est le lait chaud, le sucre de canne brut et les miettes sucrées au ghee ; l’été, le babeurre qui rafraîchit le corps. Le chutney de काचरी, un petit melon sauvage, est acide et âpre. Les anciens appellent encore le lait chaud तत्ता.",
+"dishes": [
+"Khichdi au millet perle",
+"Chutney de kachri",
+"Churma",
+"Babeurre"
+]
+},
+"cui:hin:malwi": {
+"n": "Cuisine du Malwa",
+"group": "Le Centre",
+"region": "Ouest du Madhya Pradesh : Indore et Ujjain",
+"desc": "Entre le Rajasthan, le Gujarat et le Maharashtra, elle veut le sucré et le piquant ensemble. Au petit déjeuner, des flocons de riz légèrement sucrés sous des vermicelles de pois chiches frits et une poudre acide et épicée, avec un jalebi à côté ; les vermicelles à l’ail et au piment se disent « चरका ». La nuit, le marché des bijoutiers devient une rue de restauration. Les boules de blé sont bouillies avant d’être cuites au feu, et donc plus tendres.",
+"dishes": [
+"Poha d’Indore et jalebi",
+"Bhutte ka kees",
+"Dal bafla",
+"Garadu"
+]
+},
+"cui:hin:mughlai": {
+"n": "Cuisine moghole",
+"group": "Cuisines de cour",
+"region": "Delhi, Agra et restaurants de toute l’Inde du Nord",
+"desc": "La cuisine de cour persane et centrasiatique a rencontré les épices indiennes. Les sauces reposent sur le yaourt, l’oignon, les fruits à coque et la crème, épaisses et lisses ; le piquant va du très doux à l’assez fort, et le parfum vient des épices entières, du safran et des eaux de fleurs. Elle est plus riche et plus grasse que la cuisine de Lucknow.",
+"dishes": [
+"Shahi korma",
+"Murgh musallam",
+"Sheer khurma",
+"Shahi tukda"
+]
+},
+"cui:hin:pahari": {
+"n": "Cuisine pahari du Kumaon et du Garhwal",
+"group": "Les contreforts de l’Himalaya",
+"region": "Les montagnes de l’Uttarakhand",
+"desc": "Une vie de montagne froide et escarpée, à base de soja noir, de pois de cheval, de millets et d’herbes sauvages, longuement cuits dans le fer jusqu’à épaissir. L’hiver, les familles s’assoient au soleil autour d’agrumes acides mêlés de sel vert aux herbes. Le timur fait picoter la langue, le chutney de graines de chanvre a un goût de noix. La nature chaude ou froide des aliments compte beaucoup : le pois de cheval réchauffe, il est donc pour l’hiver.",
+"dishes": [
+"Chutney de graines de chanvre",
+"Bhatt ki churkani",
+"Dal de pois de cheval",
+"Agrumes de montagne assaisonnés"
+]
+},
+"cui:hin:rajasthani": {
+"n": "Cuisine du Rajasthan",
+"group": "L’Ouest",
+"region": "Rajasthan",
+"desc": "Pays sec : la cuisine s’appuie sur le babeurre, les légumineuses, les gousses séchées du désert et beaucoup de ghee, et elle est faite pour se conserver. Le piment rouge y est mis sans compter, le babeurre et la mangue séchée donnent l’acide, les miettes sucrées du churma le sucré ; piquant et sucré se font face dans une même assiette. L’eau de puits est saumâtre, et la bonne eau se dit मीठा.",
+"dishes": [
+"Dal baati churma",
+"Laal maas",
+"Ker sangri",
+"Papad ki sabzi"
+]
+},
+"cui:ind:aceh": {
+"n": "Cuisine d’Aceh",
+"group": "Sumatra",
+"region": "Aceh, pointe nord de Sumatra",
+"desc": "Très épicée, avec la feuille de curry et le cumin qui rappellent le commerce avec l’Inde et l’Arabie. L’acidité a sa propre source, l’asam sunti, du bilimbi salé et séché. Le pliek u, résidu fermenté de la noix de coco pressée pour son huile, entre dans un curry de légumes mélangés, à la fois acide, salé et parfumé.",
+"dishes": [
+"Nouilles d’Aceh",
+"Asam keueung, poisson acide et piquant",
+"Kuah pliek u, curry de légumes à la noix de coco fermentée"
+]
+},
+"cui:ind:bali": {
+"n": "Cuisine balinaise",
+"group": "Bali et petites îles de la Sonde",
+"region": "Bali",
+"desc": "Presque tout commence par le basa genep, la pâte « complète » de gingembre, galanga, curcuma, kencur, piment, pâte de crevettes et autres aromates. Le résultat est direct, piquant et vif. La coutume hindoue préfère le porc au bœuf. Le sambal matah se tranche, sans se piler, et sent le citron vert et la citronnelle.",
+"dishes": [
+"Babi guling, cochon rôti à la broche",
+"Lawar, viande hachée et légumes",
+"Sambal matah, condiment d’échalotes crues",
+"Ayam betutu, poulet longuement cuit aux épices"
+]
+},
+"cui:ind:banjar": {
+"n": "Cuisine banjar",
+"group": "Kalimantan",
+"region": "Kalimantan du Sud",
+"desc": "Une cuisine de rivières : poissons d’eau douce, lait de coco et épices douces. Le soto banjar, soupe de poulet, est parfumé à la cannelle, au clou de girofle et à la badiane, chaleureux mais non piquant, et les gâteaux de riz baignent dans un bouillon de coco au poisson tête-de-serpent. Le piment attend d’ordinaire à côté.",
+"dishes": [
+"Soto banjar",
+"Ketupat kandangan, gâteau de riz au poisson tête-de-serpent et au coco",
+"Bingka, gâteau de crème de coco au four"
+]
+},
+"cui:ind:batak": {
+"n": "Cuisine batak",
+"group": "Sumatra",
+"region": "Région du lac Toba, Sumatra du Nord",
+"desc": "Sa marque est l’andaliman, un poivre sauvage au parfum d’agrume, légèrement amer, qui fait vibrer la langue ; c’est l’une des rares cuisines d’Indonésie à aimer le picotement. Avec la rose de porcelaine et des fruits acides, il assaisonne la carpe, le porc et les plats finis au sang.",
+"dishes": [
+"Arsik, carpe braisée aux épices",
+"Sambal à l’andaliman",
+"Saksang, viande épicée au sang"
+]
+},
+"cui:ind:betawi": {
+"n": "Cuisine betawi (Jakarta)",
+"group": "Java",
+"region": "Jakarta et ses environs",
+"desc": "Le palais mêlé d’une ville portuaire : riz au lait de coco, soupe de bœuf au lait ou au coco, légumes à la sauce cacahuète. Tout doit être gurih, et la sauce cacahuète medok, chargée d’épices. La soupe de légumes acide, avec du poisson salé, coupe le gras.",
+"dishes": [
+"Nasi uduk, riz au coco",
+"Gado-gado",
+"Soto betawi",
+"Sayur asem, soupe de légumes au tamarin"
+]
+},
+"cui:ind:jawa-tengah": {
+"n": "Cuisine du centre de Java et de Yogyakarta",
+"group": "Java",
+"region": "Java central et Yogyakarta",
+"desc": "Le sucre de palme et le lait de coco posent une base douce et sucrée, où l’assaisonnement pénètre lentement en mijotant. Le gudeg de jeune jaque et le bacem de tofu et de tempeh sont à la fois sucrés et salés. Le thé doit être chaud, sucré et fort. Le contrepoids est l’oseng mercon, un sauté si brûlant qu’il porte le nom d’un pétard.",
+"dishes": [
+"Gudeg, jeune jaque au sucre de palme",
+"Tofu et tempeh braisés sucrés",
+"Oseng mercon",
+"Sayur lodeh"
+]
+},
+"cui:ind:jawa-timur": {
+"n": "Cuisine de l’est de Java",
+"group": "Java",
+"region": "Java oriental et Madura",
+"desc": "Moins sucrée et plus pimentée que celle de Java central, avec davantage de pâte de crevettes et de mélasse de crevettes, et un goût plus salé, plus dense. Les noix de keluak rendent la soupe de bœuf rawon noire et profonde. On attend du poivre et du piment qu’ils prennent à la gorge.",
+"dishes": [
+"Rawon, soupe noire de bœuf",
+"Rujak cingur, salade au museau de bœuf et au petis",
+"Soto lamongan",
+"Satay de Madura"
+]
+},
+"cui:ind:lombok": {
+"n": "Cuisine sasak de Lombok",
+"group": "Bali et petites îles de la Sonde",
+"region": "Lombok",
+"desc": "Le piment fait la première impression : poulet grillé et liseron d’eau sont nappés d’un condiment cru de tomate, de piment et de la pâte de crevettes locale, souvent avec un trait de citron vert pour rafraîchir le feu.",
+"dishes": [
+"Ayam taliwang, poulet grillé au piment",
+"Plecing kangkung, liseron d’eau au sambal cru",
+"Beberuk, condiment d’aubergine crue"
+]
+},
+"cui:ind:makassar": {
+"n": "Cuisine bugis et makassar",
+"group": "Célèbes",
+"region": "Célèbes du Sud",
+"desc": "Le coto, soupe de bœuf et d’abats épaissie aux cacahuètes pilées, est dense et savoureux, et reçoit du citron vert à table. Les travers konro arrivent dans un bouillon sombre de keluak et d’épices douces. Sur la côte, le poisson grillé se mange avec un condiment de mangue verte ou de citron vert, et les desserts marient banane, coco et glace.",
+"dishes": [
+"Coto makassar",
+"Konro, travers de bœuf épicés",
+"Pallumara, soupe de poisson acide",
+"Es pisang ijo, banane en pâte verte sur glace"
+]
+},
+"cui:ind:maluku-papua": {
+"n": "Cuisine des Moluques et de Papouasie",
+"group": "Moluques et Papouasie",
+"region": "Archipel des Moluques et Papouasie",
+"desc": "L’aliment de base est la papeda, un amidon de sagou remué en une pâte claire et glissante, presque sans goût, qui laisse parler le bouillon de poisson au curcuma, acide et umami. L’assaisonnement est sobre : citron vert, curcuma, piment. Le poisson est grillé et fumé. Ce sont les îles aux épices, et pourtant le clou de girofle et la muscade, cultivés surtout pour le commerce, paraissent peu dans la cuisine quotidienne.",
+"dishes": [
+"Papeda à la soupe de poisson jaune",
+"Ikan asar, bonite fumée",
+"Colo-colo, sauce au citron vert et au piment"
+]
+},
+"cui:ind:minahasa": {
+"n": "Cuisine minahasa (Manado)",
+"group": "Célèbes",
+"region": "Célèbes du Nord",
+"desc": "L’une des cuisines les plus piquantes d’Indonésie, où rica veut dire piment. Le piment frais rencontre gingembre, citronnelle, basilic citron et calamansi ; le feu est direct, mais vert et vif comme un agrume. Le poisson de mer domine, et la bonite se fume ; le tinutuan, une bouillie de légumes, est l’exception douce.",
+"dishes": [
+"Poulet rica-rica",
+"Poisson woku, aux herbes et au piment",
+"Dabu-dabu, condiment de tomate crue et de piment",
+"Tinutuan, bouillie de légumes de Manado"
+]
+},
+"cui:ind:minang": {
+"n": "Cuisine minangkabau (padang)",
+"group": "Sumatra",
+"region": "Sumatra occidental",
+"desc": "Lait de coco, piment rouge et poignées d’épices mijotent jusqu’à ce que la sauce enrobe la viande. L’éloge local est lamak, riche et bon. À côté viennent des plats sans lait de coco, comme l’asam padeh, un ragoût de poisson vif et acide. Les restaurants posent une dizaine d’assiettes ou plus sur la table et ne comptent que celles que l’on a mangées.",
+"dishes": [
+"Rendang",
+"Asam padeh, ragoût de poisson acide et piquant",
+"Aubergine balado",
+"Gulai de jaque"
+]
+},
+"cui:ind:palembang": {
+"n": "Cuisine de Palembang",
+"group": "Sumatra",
+"region": "Sumatra du Sud",
+"desc": "Le poisson de rivière et la fécule de sagou ou de manioc deviennent le pempek, trempé dans le cuko, une sauce sombre de sucre de palme, de vinaigre et de piment. La soupe de poisson pindang est claire et acide, au tamarin et à l’ananas, et le durian fermenté, le tempoyak, ajoute une acidité bien à lui.",
+"dishes": [
+"Pempek au cuko",
+"Pindang, soupe acide de poisson-chat",
+"Poisson au durian fermenté"
+]
+},
+"cui:ind:sunda": {
+"n": "Cuisine soundanaise",
+"group": "Java",
+"region": "Java occidental",
+"desc": "La fraîcheur d’abord : feuilles crues, poisson grillé et soupe claire et acide, avec un sambal pilé à la demande. Le kencur est reconnaissable entre tous. Le sucre reste à l’arrière-plan, et face à la douceur de Java central, les gens d’ici peuvent dire giung, écœurant.",
+"dishes": [
+"Karedok, légumes crus à la cacahuète et au kencur",
+"Feuilles crues au sambal",
+"Bandrek, boisson au gingembre épicée",
+"Poisson à la vapeur en feuille de bananier"
+]
+},
+"cui:ita:calabrese": {
+"n": "Cuisine calabraise",
+"group": "Cuisines régionales d’Italie",
+"region": "Calabre",
+"desc": "La cuisine la plus piquante d’Italie. Le piment entre dans la saucisse, le fromage et même la confiture, et sèche suspendu à la fenêtre. La ’nduja à tartiner fond en huile rouge dès qu’elle touche une poêle chaude. Les oignons rouges de Tropea, au contraire, sont doux et se mangent crus. Petits poissons conservés, pecorino affiné et tomates séchées au soleil donnent la profondeur.",
+"dishes": [
+"’Nduja sur du pain",
+"Salade d’oignons de Tropea",
+"Fileja à la ’nduja",
+"Alevins de poisson au piment"
+]
+},
+"cui:ita:emiliano-romagnola": {
+"n": "Cuisine d’Émilie-Romagne",
+"group": "Cuisines régionales d’Italie",
+"region": "Émilie-Romagne",
+"desc": "La table la plus riche d’Italie. Le parmigiano et le jambon sont l’œuvre du temps, le ragù celle du feu doux, et les pâtes fraîches aux œufs ou les petits tortellini farcis à la viande vont dans un bouillon clair. Pour couper le gras, on boit du lambrusco, un rouge légèrement pétillant. Le vinaigre balsamique traditionnel de Modène est acide et sucré, et s’emploie à la goutte.",
+"dishes": [
+"Tortellini en bouillon",
+"Tagliatelles au ragù",
+"Parmigiano affiné 36 mois",
+"Lasagnes au four"
+]
+},
+"cui:ita:ligure": {
+"n": "Cuisine ligure",
+"group": "Cuisines régionales d’Italie",
+"region": "Gênes et Ligurie",
+"desc": "Beaucoup d’herbes et la main légère sur le gras. Basilic, pignons, fromage et ail se pilent crus en pesto, qui ne doit pas cuire. L’huile d’olive locale est douce, sans accroche dans la gorge, et laisse parler poissons et légumes. La fine galette de pois chiches et le pain plat moelleux imbibé d’huile et de sel se mangent dans la rue. Des herbes sauvages légèrement amères farcissent les raviolis.",
+"dishes": [
+"Trofie au pesto",
+"Focaccia génoise",
+"Farinata de pois chiches",
+"Raviolis aux herbes, sauce aux noix"
+]
+},
+"cui:ita:lombarda": {
+"n": "Cuisine lombarde",
+"group": "Cuisines régionales d’Italie",
+"region": "Milan et Lombardie",
+"desc": "Pays de beurre, de riz et de fromage, avec peu d’huile d’olive. Le risotto au safran est souple et crémeux, à côté du jarret de veau braisé. Le gorgonzola est doux ou piquant, et le marchand demandera lequel. Les fruits à la moutarde de Crémone sont brillants et sucrés, puis piquent le nez ; on les mange avec les viandes bouillies pour couper le gras.",
+"dishes": [
+"Risotto au safran",
+"Osso buco",
+"Viandes bouillies aux fruits à la moutarde",
+"Côtelette de veau panée"
+]
+},
+"cui:ita:napoletana": {
+"n": "Cuisine napolitaine",
+"group": "Cuisines régionales d’Italie",
+"region": "Naples et Campanie",
+"desc": "Tomate, basilic et mozzarella font la moitié du travail. La pizza a la base fine et le bord souple, cuit en quelques instants et se mange aussitôt. Le ragù du dimanche cuit presque toute la journée, et l’on en sauce le reste avec du pain. Les fritures de rue se mangent par plaisir autant que par faim. Les friarielli, légèrement amers, accompagnent la saucisse, et le café est court, fort et brûlant.",
+"dishes": [
+"Pizza margherita",
+"Ragù napolitain",
+"Saucisse aux friarielli",
+"Cornet de petites fritures"
+]
+},
+"cui:ita:piemontese": {
+"n": "Cuisine piémontaise",
+"group": "Cuisines régionales d’Italie",
+"region": "Piémont",
+"desc": "Une cuisine d’automne et d’hiver, profonde et consistante. La truffe blanche se râpe crue sur des pâtes aux œufs. Anchois et ail fondent en une sauce chaude où l’on trempe des légumes crus légèrement amers. Le bœuf se braise au barolo. Les rouges sont les plus commentés du pays : le nebbiolo avec ses tanins et sa longue finale, la barbera acide et vive. Le chocolat à la noisette est né ici.",
+"dishes": [
+"Bagna cauda",
+"Bœuf braisé au barolo",
+"Tajarin à la truffe blanche",
+"Chocolat à la noisette"
+]
+},
+"cui:ita:pugliese": {
+"n": "Cuisine des Pouilles",
+"group": "Cuisines régionales d’Italie",
+"region": "Pouilles",
+"desc": "La première région oléicole du pays, avec des huiles amères qui accrochent la gorge. Les légumes mènent : fanes de navet amères avec les orecchiette, purée de fèves sèches et chicorée sauvage bouillie. La ricotta fermentée pendant des mois brûle la bouche sans une trace de piment ; on la dit « ascuante ». Les fruits de mer se mangent souvent crus, et du pain avec de la tomate fait un repas.",
+"dishes": [
+"Orecchiette aux fanes de navet",
+"Purée de fèves à la chicorée",
+"Orecchiette à la ricotta forte",
+"Pain cuit deux fois à la tomate"
+]
+},
+"cui:ita:romana": {
+"n": "Cuisine romaine",
+"group": "Cuisines régionales d’Italie",
+"region": "Rome et Latium",
+"desc": "Salée, directe et généreuse en gras. Pecorino, joue de porc séchée et poivre noir portent les pâtes célèbres, et la sauce tomate au piment se dit « en colère ». Les légumes verts tirent vers l’amer : puntarelle à l’anchois et à l’ail, artichauts frits ou braisés. Les côtelettes d’agneau se mangent à s’en brûler les doigts, au sortir du gril. Quand le sel manque, un Romain dit « sciapo ».",
+"dishes": [
+"Pâtes au pecorino et au poivre noir",
+"Penne au piment et à la tomate",
+"Côtelettes d’agneau grillées",
+"Puntarelle aux anchois",
+"Artichauts frits à la juive"
+]
+},
+"cui:ita:sarda": {
+"n": "Cuisine sarde",
+"group": "Cuisines régionales d’Italie",
+"region": "Sardaigne",
+"desc": "Une île de bergers. Le pecorino va du frais au vieux, et le vieux est salé et fort. Le cochon de lait rôtit jusqu’à ce que la peau craque, sur des branches de myrte. Un pain croustillant, fin comme du papier, se garde des mois. Les œufs de mulet séchés se râpent sur les pâtes, salés, marins et un peu amers. Des chaussons au fromage frits se nappent de miel d’arbousier amer : le sucré et l’amer s’y rencontrent.",
+"dishes": [
+"Spaghettis à la poutargue",
+"Cochon de lait rôti",
+"Chaussons au fromage frits au miel",
+"Pain croustillant en feuilles"
+]
+},
+"cui:ita:siciliana": {
+"n": "Cuisine sicilienne",
+"group": "Cuisines régionales d’Italie",
+"region": "Sicile",
+"desc": "La patrie de l’aigre-doux : sucre et vinaigre dans la caponata d’aubergines, raisins secs et pignons dans les pâtes aux sardines, trace des siècles arabes. Anchois, câpres et sel de mer donnent le salé, et les boulettes de riz frites sont croustillantes dehors et moelleuses dedans. Les douceurs sont très sucrées, à base de ricotta et d’amande, et le petit déjeuner d’été peut être un granité au citron ou au café.",
+"dishes": [
+"Caponata aigre-douce",
+"Pâtes aux sardines et au fenouil sauvage",
+"Granité au citron",
+"Cannoli",
+"Arancini"
+]
+},
+"cui:ita:toscana": {
+"n": "Cuisine toscane",
+"group": "Cuisines régionales d’Italie",
+"region": "Toscane",
+"desc": "Le pain se fait sans sel, « sciocco » dans le parler local, et met en valeur le jambon salé et les sauces corsées. Les vieux pains deviennent soupe de tomate au pain et épaisse soupe de légumes. L’huile d’olive nouvelle, amère et qui prend à la gorge, se verse crue. Les grandes pièces de bœuf se grillent et restent rouges à cœur. Le vin est le chianti, à la belle acidité et aux tanins fermes.",
+"dishes": [
+"Pain toscan sans sel",
+"Soupe de tomate au pain",
+"Bistecca à la florentine",
+"Pain grillé à l’huile nouvelle"
+]
+},
+"cui:ita:veneta": {
+"n": "Cuisine vénitienne",
+"group": "Cuisines régionales d’Italie",
+"region": "Venise et Vénétie",
+"desc": "Les produits de la lagune ont le goût de l’eau saumâtre. Les sardines sont frites, puis laissées dans l’oignon, le vinaigre et les raisins secs jusqu’à devenir aigres-douces. L’hiver, la chicorée rouge de Trévise, légèrement amère, se grille ou entre dans le risotto, qui doit être assez fluide pour onduler. Le soir, on se tient au comptoir avec un prosecco et de petites bouchées appelées cicchetti.",
+"dishes": [
+"Sardines à l’oignon aigre-doux",
+"Risotto à la chicorée rouge",
+"Morue montée en crème",
+"Foie aux oignons à la vénitienne"
+]
+},
+"cui:jpn:edomae": {
+"n": "Cuisine d’Edo",
+"group": "Cuisines régionales",
+"region": "Tokyo, l’ancienne Edo",
+"desc": "Les sushis, les tempuras, les soba et l’anguille du vieil Edo, pour beaucoup d’abord une cuisine de rue. Le sushi suppose ici un travail sur le poisson : le mariner au vinaigre, le tremper dans la sauce soja, le mijoter, le presser entre des feuilles de kombu, sur un riz au vinaigre rouge ; les tempuras sont frits dans l’huile de sésame jusqu’au doré. La sauce soja foncée, avec du sucre ou du mirin, donne la base sucrée-salée, la bonite mène le bouillon, et la sauce des soba est forte mais nette.",
+"dishes": [
+"Sushi edomae",
+"Tempura",
+"Soba froides et leur sauce",
+"Anguille grillée laquée"
+]
+},
+"cui:jpn:hokkaido": {
+"n": "Cuisine de Hokkaido",
+"group": "Cuisines régionales",
+"region": "Hokkaido",
+"desc": "Saumon, cabillaud, crabe, oursin et kombu des mers froides, avec pommes de terre, maïs doux et laitages, souvent préparés si simplement que l’on goûte l’ingrédient sans détour. Les fondues prennent du miso et du beurre, épaisses et chaudes contre l’hiver ; l’agneau grillé est un plat ordinaire, et le riz rouge se fait avec des haricots confits, légèrement sucré.",
+"dishes": [
+"Fondue de saumon au miso d’Ishikari",
+"Agneau grillé jingisukan",
+"Galettes de pommes de terre",
+"Matsumae-zuke, calmar et kombu marinés"
+]
+},
+"cui:jpn:kaga": {
+"n": "Cuisine de Kaga et de Noto",
+"group": "Cuisines régionales",
+"region": "Ishikawa, dans le Hokuriku",
+"desc": "Kanazawa, siège du riche domaine de Kaga, tient au cérémonial et à la vaisselle, tandis que la péninsule de Noto a les goûts fermentés des villages de pêcheurs : l’いしる, sauce de sardines ou d’entrailles de calmar vieillie plus d’un an. L’hiver apporte le navet garni de sériole et fermenté au malt de riz. Les sauces soja du Hokuriku sont salées, mais fortes aussi en umami et en douceur.",
+"dishes": [
+"Jibuni, ragoût de canard",
+"Kaburazushi, navet et sériole",
+"Fondue à la sauce de poisson ishiru"
+]
+},
+"cui:jpn:kaiseki": {
+"n": "Kaiseki, le repas de la cérémonie du thé",
+"group": "Styles de cuisine",
+"region": "Tout le Japon, avec Kyoto pour centre",
+"desc": "Le repas servi avant le thé épais lors d’une réunion de thé, bâti sur du riz, une soupe et trois mets : d’abord le riz, la soupe et un petit plat cru, puis le bol mijoté, la grillade et le plat mijoté. La saison, le goût propre des ingrédients et l’attention à l’hôte en sont le but, et rien ne doit éclipser le thé à venir. Le bouillon clair en est le cœur ; on le juge au parfum qui s’échappe quand on soulève le couvercle et à la première gorgée. L’homophone 会席 est autre chose, un banquet construit autour du saké.",
+"dishes": [
+"Wan-mori, le bol mijoté",
+"Mukōzuke de poisson mariné au kombu",
+"Hashi-arai, minuscule soupe qui rince les baguettes",
+"Thé matcha épais"
+]
+},
+"cui:jpn:kyo": {
+"n": "Cuisine de Kyoto",
+"group": "Cuisines régionales",
+"region": "Kyoto",
+"desc": "L’ancienne capitale, loin de la mer, cuisine avec du bouillon de kombu, des légumes locaux, du tofu, du gluten de blé et des produits séchés. Les couleurs restent pâles et l’assaisonnement léger, avec la sauce soja usukuchi qui préserve l’aspect des légumes, mais le bouillon doit tout porter. Le miso blanc de l’hiver est moelleux et légèrement sucré ; les petits plats de tous les jours s’appellent おばんざい.",
+"dishes": [
+"Soupe du Nouvel An au miso blanc",
+"Tofu mijoté",
+"Pousses de bambou au miso de feuilles de sanshō",
+"Soba au hareng mijoté sucré"
+]
+},
+"cui:jpn:kyushu": {
+"n": "Cuisine de Kyushu",
+"group": "Cuisines régionales",
+"region": "Les préfectures de Kyushu",
+"desc": "La route de Nagasaki fut autrefois celle du sucre, la canne poussait à Amami, et l’habitude d’honorer l’invité par le sucré demeure : la sauce soja elle-même est sucrée. Les ramen à l’os de porc sont épais, le mizutaki de poulet a un bouillon blanc et plein, et Nagasaki braise la poitrine de porc en sucré-salé. Le poivre de yuzu, pâte de piment vert et de zeste de yuzu, ajoute un piquant parfumé aux fondues.",
+"dishes": [
+"Ramen tonkotsu à l’os de porc",
+"Mizutaki, fondue de poulet",
+"Poitrine de porc braisée",
+"Gameni, poulet et légumes-racines"
+]
+},
+"cui:jpn:nagoya": {
+"n": "Cuisine de Nagoya",
+"group": "Cuisines régionales",
+"region": "Aichi, autour de Nagoya",
+"desc": "La base est le mame miso, fermenté un à trois ans à partir de soja et de sel seulement, et le tamari, une sauce soja faite presque entièrement de soja : sombres, très umami, avec un peu d’astringence et d’acidité, et capables de supporter une longue ébullition. Le porc pané au miso, les udon mijotés au miso et les abats en ragoût reposent sur eux. Une seconde veine est celle du poivre et du piment, dans les ailes de poulet et les ramen dits de Taïwan.",
+"dishes": [
+"Udon mijotés au miso",
+"Porc pané à la sauce miso",
+"Hitsumabushi, anguille mangée de trois façons",
+"Ailes de poulet frites au poivre"
+]
+},
+"cui:jpn:okinawa": {
+"n": "Cuisine des Ryukyu et d’Okinawa",
+"group": "Cuisines régionales",
+"region": "Okinawa",
+"desc": "Deux racines, la cour du royaume des Ryukyu et la cuisine populaire. Les bouillons de bonite et de porc s’unissent pour former la base, et le porc s’emploie en entier, de la poitrine aux abats et aux pieds ; le kombu se mange comme un légume plus qu’il ne sert au bouillon. On aime la margose pour son amertume, et le こーれーぐす, piment des îles macéré dans l’awamori, apporte une bouffée de chaleur. On parle de la nourriture comme d’un « 命の薬 », un remède pour la vie.",
+"dishes": [
+"Chanpurū à la margose",
+"Rafutē, poitrine de porc braisée",
+"Soba d’Okinawa",
+"Concombre rouge braisé"
+]
+},
+"cui:jpn:osaka": {
+"n": "Cuisine d’Osaka et plats de farine",
+"group": "Cuisines régionales",
+"region": "Osaka",
+"motto": "Kyoto se ruine en vêtements, Osaka en nourriture",
+"desc": "À l’époque d’Edo, le kombu venait de Hokkaido par la route maritime de l’ouest, et Osaka en a tiré un bouillon plein, de ma-kombu et de bonite. Il entre dans les udon, et même dans la pâte des takoyaki et des okonomiyaki. La cuisine est directe et ne gaspille rien, comme la soupe semba faite d’arêtes et de têtes de poisson ; la cuisine de rue se mange brûlante, croustillante dehors et moelleuse dedans, sous une sauce brune sucrée et épicée.",
+"dishes": [
+"Takoyaki, boulettes au poulpe",
+"Okonomiyaki",
+"Udon au tofu frit sucré",
+"Semba-jiru, soupe de maquereau et de radis blanc"
+]
+},
+"cui:jpn:shikoku": {
+"n": "Cuisine de Shikoku : Sanuki et Tosa",
+"group": "Cuisines régionales",
+"region": "Shikoku, surtout Kagawa et Kōchi",
+"desc": "Kagawa, l’ancienne Sanuki, a peu de pluie, du bon blé, du sel, de la sauce soja et des petites sardines séchées, et tout cela réuni donne les udon : des nouilles élastiques dans un bouillon de sardine. Kōchi, l’ancienne Tosa, cuisine avec audace : la bonite est saisie à la flamme de paille, puis salée ou nappée de sauce et couverte d’ail, de ciboule et de gingembre, et de grands plats entassent sashimis, sushis, mets mijotés et douceurs. Le parfum acide du sudachi et du yuzu traverse toute l’île.",
+"dishes": [
+"Udon de Sanuki",
+"Bonite saisie à la flamme de paille",
+"Fèves à la sauce soja"
+]
+},
+"cui:jpn:shojin": {
+"n": "Shōjin, cuisine des temples bouddhiques",
+"group": "Styles de cuisine",
+"region": "Temples de tout le Japon, notamment Kyoto, Eiheiji et Kōyasan",
+"desc": "La cuisine végétale des temples zen, sans poisson, ni viande, ni alliacées fortes. Le Tenzo kyōkun, instructions au cuisinier du temple, demande six saveurs : amer, acide, sucré, salé, piquant et 淡, une sobriété qui laisse paraître les ingrédients ; et trois vertus : léger et tendre, propre, fait selon la règle. Le bouillon vient du kombu et du shiitaké ; le tofu de sésame, la peau de tofu et les herbes sauvages de saison tiennent les premiers rôles.",
+"dishes": [
+"Tofu de sésame",
+"Kenchin-jiru, soupe de légumes-racines",
+"Bourgeons de pétasite assaisonnés"
+]
+},
+"cui:jpn:tohoku": {
+"n": "Cuisine rurale du Tōhoku",
+"group": "Cuisines régionales",
+"region": "Les six préfectures du Tōhoku",
+"desc": "Les longues neiges ont fait du salage, de la fermentation et du fumage le moyen de passer l’hiver ; le goût est donc salé, et l’on choisit des sauces soja parmi les plus salées. Akita assaisonne ses fondues au しょっつる, une sauce de poisson, et fume ses radis avant de les mariner en いぶりがっこ. Il y a aussi un versant sucré : dans le sud d’Akita, même les plats mijotés et les gelées d’agar se font sucrés.",
+"dishes": [
+"Fondue aux bâtonnets de riz kiritanpo",
+"Fondue à la sauce de poisson shottsuru",
+"Iburigakko, radis fumé mariné",
+"Imoni, fondue de taro et de bœuf"
+]
+},
+"cui:kor:chungcheong": {
+"n": "Cuisine du Chungcheong",
+"group": "Cuisines régionales",
+"region": "Chungcheong du Nord et du Sud",
+"desc": "Le pays du riz de l’ancien Baekje : pas d’effets, peu d’assaisonnement, un goût doux et égal qui laisse les ingrédients tels qu’ils sont. Le bouillon vient du poulet et de petites palourdes en été, des huîtres en hiver. Le vieux potiron cuit en bouillie et les ragoûts de cheonggukjang ont le goût de la maison, et le sogokju de Hansan est son vin de riz doux bien connu.",
+"dishes": [
+"Ragoût de cheonggukjang",
+"Soupe froide aux huîtres",
+"Bouillie de potiron et de céréales",
+"Sogokju de Hansan, vin de riz"
+]
+},
+"cui:kor:gangwon": {
+"n": "Cuisine du Gangwon",
+"group": "Cuisines régionales",
+"region": "Province du Gangwon",
+"desc": "Entre les monts Taebaek et la mer de l’Est, il y a peu de riz ; pommes de terre, maïs, sarrasin et glands ont donc nourri les gens, et les vivres de disette d’hier sont les spécialités d’aujourd’hui. Les plats de l’intérieur sont sans viande, un ingrédient, un goût ; sur la côte, anchois et coquillages apportent l’umami, avec le calmar et les poissons plats. Simple et sans apprêt.",
+"dishes": [
+"Makguksu, nouilles de sarrasin",
+"Soupe aux boulettes de pommes de terre",
+"Gelée de glands",
+"Herbes chwi assaisonnées"
+]
+},
+"cui:kor:gyeonggi": {
+"n": "Cuisine du Gyeonggi et de Gaeseong",
+"group": "Cuisines régionales",
+"region": "Province du Gyeonggi et Gaeseong",
+"desc": "La plaine, la montagne et la mer de l’ouest autour de Séoul donnent un peu de tout, cuisiné simplement et moyennement salé, avec des nouilles bouillies dans leur propre bouillon épaissi au goût de grain. Gaeseong, l’ancienne capitale de Goryeo, est l’exception raffinée : gâteaux de riz en forme de calebasse, raviolis en forme de chapeau, kimchi enveloppé de feuilles entières, une douceur légère et la main soignée.",
+"dishes": [
+"Soupe aux gâteaux de riz joraengi",
+"Nouilles de sarrasin en bouillon épais",
+"Bossam-kimchi, enveloppé de feuilles",
+"Juak de Gaeseong, pâte de riz frite"
+]
+},
+"cui:kor:gyeongsang": {
+"n": "Cuisine du Gyeongsang",
+"group": "Cuisines régionales",
+"region": "Gyeongsang du Nord et du Sud, Busan et Daegu",
+"desc": "Des étés chauds et un palais à l’avenant, salé et, de l’avis commun, plus pimenté que celui du Jeolla, sans souci de présentation. Sur la côte, on appelle simplement le poisson « viande » ; on le mange cru de préférence ou on le jette frais dans la soupe, et la sauce et le bouillon d’anchois sont partout. À l’intérieur, Andong garde les tables de ses vieux clans, avec des nouilles roulées de blé et de farine de soja cru et un sikhye rouge et piquant.",
+"dishes": [
+"Yukgaejang de Daegu",
+"Soupe de palourdes jaecheop",
+"Nouilles d’Andong à la farine de soja",
+"Mulhoe de Pohang, soupe froide de poisson cru",
+"Sikhye d’Andong au piment et au gingembre"
+]
+},
+"cui:kor:hamgyong": {
+"n": "Cuisine du Hamgyong",
+"group": "Provinces du Nord",
+"region": "Hamgyong du Nord et du Sud",
+"desc": "De hautes montagnes du Nord et une mer de l’Est froide. Le sel est léger, mais ni l’ail ni le piment ne le sont, et 다대기, le mot qui désigne la pâte de piment, viendrait d’ici. L’amidon de pomme de terre est pressé en nouilles très résistantes, mêlées à du poisson cru pimenté pour les naengmyeon de Hamhung ; le poisson plat fermente avec du millet et du piment en un sikhae acide, umami et piquant. Plus on va au nord, plus la cuisine est sobre.",
+"dishes": [
+"Naengmyeon de Hamhung au poisson cru",
+"Poisson plat fermenté au millet",
+"Abai sundae, saucisse",
+"Myeongnan-jeot, œufs de colin salés"
+]
+},
+"cui:kor:hwanghae": {
+"n": "Cuisine du Hwanghae",
+"group": "Provinces du Nord",
+"region": "Hwanghae du Nord et du Sud",
+"desc": "La plaine de Yeonbaek était le grenier du Nord, avec un gros millet parfumé et des poulets gras que l’on retrouve dans tous les plats. Le sel n’est ni fort ni faible, proche du Chungcheong ; les raviolis sont gros et sans coquetterie. Le kimchi est clair et plein de jus, et le repas de fin de soirée consiste à plonger du riz froid ou des nouilles dans le bouillon de dongchimi.",
+"dishes": [
+"Riz ou nouilles au bouillon de dongchimi",
+"Soupe de raviolis du Hwanghae",
+"Bibimbap de Haeju au porc"
+]
+},
+"cui:kor:jeju": {
+"n": "Cuisine de Jeju",
+"group": "Cuisines régionales",
+"region": "Île de Jeju",
+"desc": "Une île volcanique pauvre en eau et en riz, qui vit d’orge, de millet et de sarrasin avec des soupes à la pâte de soja, des algues et du poisson. Les méthodes sont simples et l’assaisonnement rare ; la pâte de soja crue va droit dans la soupe froide. Le bouillon du porc bouilli devient momguk, avec des sargasses et de la farine de sarrasin, ou gogi-guksu, avec des nouilles, et les insulaires nomment cette saveur dense « 베지근하다 ».",
+"dishes": [
+"Momguk, soupe de sargasses et de porc",
+"Gogi-guksu, nouilles au porc",
+"Mulhoe de poisson-demoiselle",
+"Soupe de poisson-sabre et de potiron"
+]
+},
+"cui:kor:jeolla": {
+"n": "Cuisine du Jeolla",
+"group": "Cuisines régionales",
+"region": "Jeolla du Nord et du Sud et Gwangju",
+"desc": "Le riz de la plaine de Honam, le poisson de deux mers et des générations de lettrés soucieux de bien manger ont fait de cette province celle dont tout le pays reconnaît la cuisine, avec des petits plats qu’on ne compte plus. La chaleur du climat veut des jeotgal très salés et des kimchis chargés de piment et pauvres en jus. Les gens d’ici se demandent si un plat a du « 게미 », la saveur que la maturation y met et que la mastication fait sortir ; la raie fermentée mène cette voie jusqu’au bout.",
+"dishes": [
+"Raie fermentée au porc et au kimchi",
+"Kimchi de feuilles de moutarde",
+"Bibimbap de Jeonju",
+"Soupe de germes de soja au riz",
+"Gulbi, corvine jaune séchée"
+]
+},
+"cui:kor:pyongan": {
+"n": "Cuisine du Pyongan",
+"group": "Provinces du Nord",
+"region": "Pyongan du Nord et du Sud, avec Pyongyang",
+"desc": "Des hivers longs, des portions généreuses, la main légère sur le sel et le piment : on veut ici manger d’une seule chose à satiété. Les nouilles d’abord : froides, mangées l’hiver sur un sol chauffé, dans un jus de dongchimi mêlé de bouillon de faisan ou de bœuf, glacé, acide et légèrement pétillant, « 쩡하다 » ; l’été, on se réunit au contraire autour d’un plateau de laiton brûlant. Le « 슴슴하다 » que Séoul a appris à aimer vient d’ici.",
+"dishes": [
+"Naengmyeon de Pyongyang",
+"Dongchimi, kimchi de radis à l’eau",
+"Eobok-jaengban, fondue sur plateau de laiton",
+"Onban de Pyongyang, riz au bouillon de poulet"
+]
+},
+"cui:kor:royal": {
+"n": "Cuisine royale de la cour de Joseon",
+"group": "Cour et temple",
+"region": "La cour de Joseon à Hanyang, aujourd’hui Séoul",
+"desc": "La nourriture du palais de Joseon, faite de produits de tribut par des cuisiniers formés qui se transmettaient le métier. L’Encyclopédie de la culture coréenne retient une différence avec la cuisine commune : elle n’est ni salée ni piquante, le piment n’étant libre que dans deux kimchis coupés en morceaux. Cinq couleurs dans l’assiette, la mesure sur la langue.",
+"dishes": [
+"Sinseollo, marmite de laiton",
+"Gujeolpan, plateau à neuf cases",
+"Tarakjuk, bouillie de riz au lait",
+"Tteokbokki de cour à la sauce soja"
+]
+},
+"cui:kor:seoul": {
+"n": "Cuisine de Séoul",
+"group": "Cuisines régionales",
+"region": "Séoul",
+"desc": "Capitale depuis six siècles, avec peu de produits à elle et le meilleur de ceux des autres. Les habitudes de la cour y ont laissé le goût de la belle présentation, des plats nombreux et des petites portions, où ingrédients et assaisonnements se combinent en saveurs étagées. Le versant quotidien est le seolleongtang, des os de bœuf bouillis pendant des heures, que chacun sale à table.",
+"dishes": [
+"Seolleongtang, soupe d’os de bœuf",
+"Neobiani, bœuf grillé",
+"Janggukbap, soupe de bœuf au riz",
+"Tteokguk, soupe aux gâteaux de riz"
+]
+},
+"cui:kor:temple": {
+"n": "Cuisine des temples coréens",
+"group": "Cour et temple",
+"region": "Temples bouddhiques de tout le pays",
+"desc": "Ni viande ni poisson, et aucune des cinq alliacées fortes ; l’umami vient de la laminaire, du shiitaké, des graines de périlla, de la farine de soja cru et des pâtes fermentées, avec peu de sel et de piment. La table suit les saisons de la montagne : herbes légèrement amères, tofu, champignons. Quand on demande aux Coréens ce que veut dire « 담백하다 », c’est souvent elle qu’ils citent.",
+"dishes": [
+"Riz à la vapeur en feuille de lotus",
+"Soupe de champignons aux graines de périlla",
+"Herbes de montagne assaisonnées",
+"Tofu poêlé"
+]
+},
+"cui:por:acoriana": {
+"n": "Cuisine des Açores",
+"group": "Cuisines régionales du Portugal",
+"region": "Les Açores, au milieu de l’Atlantique",
+"desc": "Neuf îles volcaniques, moitié pâturage, moitié mer. À Furnas, une marmite de viandes et de légumes s’enterre pendant des heures dans le sol volcanique chaud, et Terceira braise son alcatra dans l’argile avec du vin. Le fromage de São Jorge prend du mordant en vieillissant. Le boudin se sert avec de l’ananas acidulé pour couper le gras, les patelles grésillent sur le fer, et la pâte de piment rouge est faite avec les piments du pays.",
+"dishes": [
+"Cozido volcanique de Furnas",
+"Bœuf braisé en pot de Terceira",
+"Boudin à l’ananas",
+"Fromage de São Jorge"
+]
+},
+"cui:por:alentejana": {
+"n": "Cuisine de l’Alentejo",
+"group": "Cuisines régionales du Portugal",
+"region": "Les plaines du sud du Portugal",
+"desc": "Une cuisine de pauvres, faite de pain, d’huile d’olive, d’ail et d’herbes, et pourtant remarquablement parfumée. L’açorda verse un bouillon chaud sur du pain, avec de l’ail et de la coriandre pilés ; les migas font frire du vieux pain en une masse souple qui accompagne le porc. La menthe pouliot et la coriandre sont partout. Le fromage de brebis prend du mordant en vieillissant, et les rouges sont mûrs et chaleureux.",
+"dishes": [
+"Soupe de pain à l’ail et à la coriandre",
+"Pain frit au porc",
+"Ragoût d’agneau sur du pain",
+"Fromage de Serpa"
+]
+},
+"cui:por:algarvia": {
+"n": "Cuisine de l’Algarve",
+"group": "Cuisines régionales du Portugal",
+"region": "La côte sud du Portugal",
+"desc": "Une côte de fruits de mer et de petites assiettes qui appellent à boire. Les palourdes cuisent enfermées dans la cataplana de cuivre, et personne n’en laisse le jus. L’été, ce sont les escargots au bouillon salé à l’origan, et Guia est connue pour son poulet pimenté. Les douceurs d’amande, de figue et de jaune d’œuf ne se retiennent en rien.",
+"dishes": [
+"Palourdes en cataplana",
+"Escargots au bouillon d’origan",
+"Poulet pimenté de Guia",
+"Douceur aux amandes et aux fils d’œuf"
+]
+},
+"cui:por:angolana": {
+"n": "Cuisine angolaise",
+"group": "Cuisines d’Afrique lusophone",
+"region": "Angola",
+"desc": "Un dôme de funge, farine de manioc ou de maïs cuite ferme, attend un plat en sauce. Le muamba fait mijoter le poulet dans la pulpe orange du fruit du palmier, avec du gombo ; le mufete est un poisson grillé avec haricots à l’huile de palme, banane plantain et patate douce ; le calulu superpose poisson séché et poisson frais. Le jindungo, le petit piment, est toujours à portée de main.",
+"dishes": [
+"Poulet à la sauce de fruit de palme",
+"Funge, pâte de farine de manioc",
+"Poisson grillé aux haricots à l’huile de palme",
+"Ragoût de poisson séché et frais"
+]
+},
+"cui:por:baiana": {
+"n": "Cuisine de Bahia",
+"group": "Cuisines régionales du Brésil",
+"region": "La côte de Bahia, Brésil",
+"desc": "La cuisine brésilienne la plus proche de l’Afrique, accordée sur l’huile de palme rouge, le lait de coco, la crevette séchée et le piment. L’acarajé, un beignet de doliques à œil noir, est ouvert et garni dans la rue, et l’on vous demande si vous le voulez « chaud », c’est-à-dire pimenté. La moqueca cuit le poisson sans eau, dans le lait de coco et l’huile. Tout y est profond en couleur, en parfum et en poids.",
+"dishes": [
+"Acarajé, beignet de doliques à œil noir",
+"Moqueca de Bahia",
+"Crème de crevettes, de noix et de coco",
+"Bonbon à la noix de coco"
+]
+},
+"cui:por:cabo-verdiana": {
+"n": "Cuisine cap-verdienne",
+"group": "Cuisines d’Afrique lusophone",
+"region": "Cap-Vert",
+"desc": "Maïs et haricots sur des îles sèches. La marmite nationale, la cachupa, fait mijoter pendant des heures maïs, haricots, manioc, patate douce et viande ou poisson ; le lendemain matin, on fait revenir ce qui reste avec un œuf, et beaucoup la préfèrent ainsi. Du fromage de chèvre et de la confiture de papaye ferment le repas. Le grogue, eau-de-vie de canne brute, brûle ; adouci à la mélasse, il devient pontche.",
+"dishes": [
+"Cachupa riche",
+"Restes de cachupa poêlés",
+"Fromage de chèvre à la confiture de papaye",
+"Eau-de-vie de canne"
+]
+},
+"cui:por:gaucha": {
+"n": "Cuisine gaúcha",
+"group": "Cuisines régionales du Brésil",
+"region": "Rio Grande do Sul, sud du Brésil",
+"desc": "Une cuisine de ranch et de colons. Des côtes entières rôtissent lentement à la broche au-dessus des braises, avec du gros sel et rien d’autre, et le riz carreteiro fait durer le charque, le bœuf salé et séché du pays. Le maté circule toute la journée sans sucre. Dans les collines, les immigrés italiens ont ajouté le vin, le coquelet rôti à la broche et les perles de tapioca au vin rouge.",
+"dishes": [
+"Churrasco gaúcho",
+"Riz du charretier au charque",
+"Maté sans sucre",
+"Perles de tapioca au vin rouge"
+]
+},
+"cui:por:mineira": {
+"n": "Cuisine du Minas Gerais",
+"group": "Cuisines régionales du Brésil",
+"region": "Minas Gerais, sud-est du Brésil",
+"desc": "Une cuisine familiale de fourneau à bois, bâtie sur le porc, le maïs, le manioc, les haricots et le lait. Le feijão-tropeiro, haricots à la farine de manioc, était la nourriture des muletiers et tient encore au corps. Le poulet au gombo s’accompagne d’une polenta sans sel, et le jiló amer va avec un verre. Le fromage se mange à tous les âges, les petits pains au fromage au sortir du four, et la cachaça doit descendre en rondeur.",
+"dishes": [
+"Petits pains au fromage",
+"Haricots à la farine de manioc",
+"Poulet au gombo et polenta",
+"Fromage de Minas demi-affiné",
+"Confiture de lait"
+]
+},
+"cui:por:minhota": {
+"n": "Cuisine du Minho",
+"group": "Cuisines régionales du Portugal",
+"region": "Nord-ouest du Portugal",
+"desc": "Le coin vert et humide du pays. Le caldo verde, chou finement émincé dans un bouillon de pommes de terre, arrive presque chaque jour avec du pain de maïs. Le porc devient rojões frits et riz sombre au sang, et le printemps apporte le riz à la lamproie. Contre tout ce poids se dresse le vinho verde, acide et légèrement perlant.",
+"dishes": [
+"Soupe de chou et de pommes de terre",
+"Porc frit du Minho",
+"Riz à la lamproie",
+"Vinho verde blanc"
+]
+},
+"cui:por:mocambicana": {
+"n": "Cuisine mozambicaine",
+"group": "Cuisines d’Afrique lusophone",
+"region": "Mozambique",
+"desc": "Tournée vers l’océan Indien, elle réunit des habitudes africaines, portugaises et indiennes. Le poulet est frotté de lait de coco et d’ail puis grillé sur la braise ; les feuilles de manioc pilées mijotent avec cacahuète et coco pour donner la matapa ; les currys reposent sur la cacahuète ou le coco et réduisent lentement. Le piripíri reste dans sa propre coupelle, à chacun d’en juger.",
+"dishes": [
+"Poulet du Zambèze au lait de coco",
+"Feuilles de manioc à la cacahuète et au coco",
+"Curry à la cacahuète",
+"Curry de crabe au coco et au tamarin"
+]
+},
+"cui:por:paraense": {
+"n": "Cuisine du Pará",
+"group": "Cuisines régionales du Brésil",
+"region": "Pará, à l’embouchure de l’Amazone, Brésil",
+"desc": "La cuisine brésilienne où la lignée autochtone est la plus forte, fondée sur le manioc. Le jus de la racine sauvage, fermenté et bouilli, devient le tucupi, jaune, acide et umami. Avec le jambu, l’herbe qui fait frémir la bouche, il donne le tacacá et le canard au tucupi. Les feuilles de manioc bouillent des jours durant pour la maniçoba. L’açaí se mange sans sucre, avec du poisson et de la farine, comme un repas.",
+"dishes": [
+"Bouillon de tucupi, jambu et crevettes",
+"Canard au tucupi",
+"Ragoût de feuilles de manioc et de porc",
+"Açaí, poisson et farine de manioc"
+]
+},
+"cui:por:sertaneja": {
+"n": "Cuisine du Sertão",
+"group": "Cuisines régionales du Brésil",
+"region": "L’intérieur semi-aride du Nordeste brésilien",
+"desc": "Des aliments qui se gardent en pays sec : carne de sol salée et séchée au vent, blocs de sucre brut, farine de manioc, doliques. Riz et haricots cuisent ensemble en baião de dois, avec du fromage à griller mêlé dedans, et le couscous de maïs à la vapeur est le petit déjeuner. Rien de la chèvre ne se perd, et le fruit sauvage de l’umbu est acide et désaltérant. Ce qui compte, c’est de tenir au corps.",
+"dishes": [
+"Bœuf salé au fromage grillé",
+"Riz et doliques au fromage",
+"Panse de chèvre farcie",
+"Umbu au lait et au sucre"
+]
+},
+"cui:por:transmontana": {
+"n": "Cuisine de Trás-os-Montes",
+"group": "Cuisines régionales du Portugal",
+"region": "Les montagnes du nord-est du Portugal",
+"desc": "Les hivers longs et froids en ont fait un pays de fumoirs. Ses emblèmes sont l’alheira, saucisse de volaille, de pain et d’ail, et la saucisse acide appelée tout simplement azedo ; le butelo, plein d’os, se fait bouillir avec des cosses de haricots séchées. Le bœuf de Miranda se grille en tranche épaisse au seul gros sel. L’huile est amère et poivrée, les rouges sont puissants.",
+"dishes": [
+"Alheira de Mirandela",
+"Pavé de bœuf de Miranda",
+"Saucisse à l’os aux cosses de haricots séchées",
+"Saucisse acide"
+]
+},
+"cui:rus:buryatskaya": {
+"n": "Cuisine bouriate",
+"group": "Cuisines des peuples de Russie",
+"region": "Bouriatie, autour du lac Baïkal",
+"desc": "Une nourriture d’éleveurs : moutons, bœufs et chevaux, et toute une gamme de laitages. Les буузы cuisent à la vapeur dans une pâte sans levain, avec du bouillon à l’intérieur que l’on aspire à la première bouchée. Viande et caillé se sèchent pour durer un an. Le саламат est de la crème aigre cuite avec de la farine jusqu’à ce que le gras s’en sépare. Le thé prend du lait et du sel, et les douceurs se font avec du merisier à grappes moulu.",
+"dishes": [
+"Bouzy, raviolis à la vapeur",
+"Salamat, crème aigre et farine",
+"Thé au lait salé",
+"Arsa, lait fermenté"
+]
+},
+"cui:rus:dagestanskaya": {
+"n": "Cuisine daghestanaise",
+"group": "Cuisines des peuples de Russie",
+"region": "Daghestan, Caucase du Nord",
+"desc": "Une cuisine de montagne : mouton, viande séchée à l’air, pâte et ail. Le хинкал, morceaux de pâte bouillis dans un bouillon de viande, change de forme avec chaque peuple et se sert avec la viande, le bouillon et une sauce de crème aigre et d’ail. Les чуду sont de fines galettes farcies, badigeonnées de beurre et mangées chaudes. Le fromage de brebis est salé et fort. L’урбеч est une pâte épaisse de graines de lin ou d’amandes d’abricot broyées à la meule.",
+"dishes": [
+"Khinkal à la viande, sauce à l’ail",
+"Tchoudou, fines galettes farcies",
+"Saucisse séchée à l’air",
+"Ourbetch, pâte de graines broyées à la meule"
+]
+},
+"cui:rus:donskaya": {
+"n": "Cuisine des cosaques du Don",
+"group": "Cuisine russe régionale et historique",
+"region": "Région de Rostov, bassin du Don",
+"desc": "Le poisson de rivière d’abord : la щерба, soupe de plusieurs poissons, parfois commencée sur un bouillon de coq et servie avec le тузлук, une saumure à l’ail. Le bortsch s’aiguise à la tomate et à la prune-cerise et doit être assez épais pour que la cuillère y tienne debout. Concombres, tomates et pastèques vont dans le tonneau de saumure, et la marmite de campagne est le кулеш, millet au gras de porc.",
+"dishes": [
+"Chtcherba, soupe de poisson du Don",
+"Bortsch à la prune-cerise",
+"Koulech, millet au gras de porc",
+"Pastèque en saumure"
+]
+},
+"cui:rus:karelskaya": {
+"n": "Cuisine carélienne",
+"group": "Cuisines des peuples de Russie",
+"region": "République de Carélie",
+"desc": "Poisson de lac, seigle et lait aigri. Le poisson est fortement salé, pressé en tonneau et mis à fermenter des mois pour donner la кевяткала, dont l’odeur divise. La soupe de poisson peut être filtrée au charbon de bouleau pour lui ôter l’amertume et lui donner de la fumée ; la лохикейтто s’enrichit de crème. Les калитки, petites tartes de seigle ouvertes, se pétrissent au lait aigri et se pincent au bord.",
+"dishes": [
+"Kalitki, petites tartes de seigle ouvertes",
+"Keviatkala, poisson fermenté en tonneau",
+"Kalarouoka, soupe de poisson filtrée au charbon",
+"Lohikeitto, soupe de saumon à la crème"
+]
+},
+"cui:rus:koryosaram": {
+"n": "Cuisine des Koryo-saram",
+"group": "Cuisines des peuples de l’ex-Union soviétique",
+"region": "Asie centrale, Extrême-Orient russe et grandes villes",
+"desc": "Les Coréens déportés en Asie centrale en 1937 ont reconstruit leur cuisine avec ce qu’ils avaient sous la main. Sans chou chinois, ils ont râpé des carottes et les ont assaisonnées de vinaigre, d’huile chaude, de piment, de graine de coriandre et d’ail : ce sont les « carottes à la coréenne » de tous les marchés de l’ancienne Union, presque inconnues en Corée. La soupe de nouilles froides кукси et le хе, poisson cru mariné au vinaigre, sont de la même table.",
+"dishes": [
+"Morkovtcha, carottes à la coréenne",
+"Kouksi, soupe de nouilles froides",
+"Khe, poisson cru au vinaigre et au piment",
+"Tchimtchi, kimchi des Koryo-saram"
+]
+},
+"cui:rus:osetinskaya": {
+"n": "Cuisine ossète",
+"group": "Cuisines des peuples de Russie",
+"region": "Ossétie du Nord, Caucase central",
+"desc": "Les tourtes rondes en sont l’emblème : croûte fine, garniture généreuse, badigeonnées de beurre fondu et servies par trois aux repas rituels, pour le soleil, la terre et l’eau. On les farcit de fromage frais, de feuilles de betterave, de pommes de terre ou de bœuf. La bière locale est presque noire, peu alcoolisée, presque sans mousse, et accompagne les fêtes. La viande bouillie vient avec des feuilles de piment marinées à la crème aigre, mais les tourtes elles-mêmes ne sont guère épicées.",
+"dishes": [
+"Oualibakh, tourte au fromage",
+"Fydjyn, tourte au bœuf",
+"Tsakharadjyn, tourte aux feuilles de betterave et au fromage",
+"Bière ossète"
+]
+},
+"cui:rus:pechnaya": {
+"n": "Vieille cuisine russe au poêle",
+"group": "Cuisine russe régionale et historique",
+"region": "Russie centrale",
+"desc": "Tout tourne autour du grand poêle de maçonnerie : soupes, bouillies et lait sont laissés dans sa chaleur déclinante et ne bouillent jamais fort, si bien que les saveurs se fondent. La plus grande partie de l’année, le chou était fermenté, ce qui fait de l’acidité la note de fond, et la soupe au chou passait pour meilleure le lendemain. Le kvas est à la fois la boisson et la base des soupes froides.",
+"dishes": [
+"Soupe au chou de la veille",
+"Sarrasin cuit au poêle",
+"Okrochka au kvas",
+"Pommes trempées"
+]
+},
+"cui:rus:pomorskaya": {
+"n": "Cuisine pomore de la mer Blanche",
+"group": "Cuisine russe régionale et historique",
+"region": "Région d’Arkhangelsk, côte de la mer Blanche",
+"desc": "Une cuisine de cabillaud, de flétan, de hareng et de saumon, cuits lentement au four avec du lait dans un plat creux en terre, ou bouillis en une soupe de poisson finie au lait. Les калитки de seigle et les шаньги garnies tiennent lieu de pain. Plaquebières et airelles rouges se conservent dans l’eau ou deviennent des boissons. L’assaisonnement est parcimonieux.",
+"dishes": [
+"Cabillaud au lait en plat de terre",
+"Soupe de poisson pomore au lait",
+"Changui, petits pains garnis",
+"Plaquebières trempées"
+]
+},
+"cui:rus:postnaya": {
+"n": "Cuisine de carême des monastères",
+"group": "Cuisine russe régionale et historique",
+"region": "Monastères de toute la Russie",
+"desc": "Le calendrier orthodoxe garde une grande partie de l’année sans viande, œufs ni lait ; la cuisine du monastère vit donc de chou, de betterave, de champignons, de légumineuses, de seigle et d’huile végétale. La saveur vient de la saumure, du trempage, du raifort, de l’oignon et des champignons séchés : sobre, mais pas terne. Les mêmes plats remplissent aujourd’hui les menus de carême des restaurants de ville.",
+"dishes": [
+"Soupe au chou maigre aux champignons",
+"Galettes de betterave",
+"Lactaires en saumure",
+"Sarrasin à l’eau et à l’oignon"
+]
+},
+"cui:rus:sibirskaya": {
+"n": "Cuisine sibérienne",
+"group": "Cuisine russe régionale et historique",
+"region": "Sibérie",
+"desc": "Le froid est un outil de cuisine. Les pelmeni se font par centaines et gèlent dehors ; le poisson cru est congelé dur, taillé en copeaux et mangé aussitôt avec du sel et du poivre. La taïga ajoute pignons de cèdre, ail des ours et airelles rouges. Le merisier à grappes séché et moulu donne un gâteau presque noir, légèrement astringent, au parfum d’amande.",
+"dishes": [
+"Pelmeni",
+"Stroganina, copeaux de poisson gelé",
+"Gâteau au merisier à grappes",
+"Airelles rouges aux pignons de cèdre et au miel"
+]
+},
+"cui:rus:sovetskaya": {
+"n": "Cuisine des cantines soviétiques",
+"group": "Cuisine commune de l’époque soviétique",
+"region": "Dans toute l’ex-Union soviétique",
+"desc": "Un ensemble de recettes normalisées à partir des années 1920 pour nourrir vite les foules : boulettes, purée, sarrasin, déjeuner à trois plats et boisson de fruits cuits. Sa mauvaise réputation survit dans la langue, avec la soupe claire, le thé faible et les plats tièdes. L’autre visage est la table de fête à la maison, avec salades à la mayonnaise, hareng sous la betterave et aspic au raifort, que l’on mange encore au Nouvel An.",
+"dishes": [
+"Boulette et purée",
+"Vinegret, salade de betterave",
+"Hareng sous un manteau de fourrure",
+"Aspic au raifort",
+"Compote à boire de fruits secs"
+]
+},
+"cui:rus:tatarskaya": {
+"n": "Cuisine tatare",
+"group": "Cuisines des peuples de Russie",
+"region": "Tatarstan, moyenne Volga",
+"desc": "Un pays de pâtes et de tourtes, plus souvent salées que sucrées : l’эчпочмак triangulaire, farci de viande crue, de pomme de terre et d’oignon et mangé avec du bouillon, et le перемяч frit, plein de jus. La saucisse de cheval se tranche finement pour les invités. Le катык et l’айран, laits fermentés, coupent le gras ; un thé fort au lait et le чак-чак au miel ferment le repas.",
+"dishes": [
+"Etchpotchmak, chausson triangulaire à la viande",
+"Kystyby, galette repliée sur de la purée",
+"Tchak-tchak, pâte frite au miel",
+"Kazy, saucisse de cheval",
+"Aïran"
+]
+},
+"cui:rus:udmurtskaya": {
+"n": "Cuisine oudmourte",
+"group": "Cuisines des peuples de Russie",
+"region": "Oudmourtie, à l’ouest de l’Oural",
+"desc": "Seigle, orge et sarrasin, avec ce que donne la forêt. Le mot local pour les raviolis, « oreille de pâte », passe en général pour l’origine du russe пельмени. L’emblème est la перепечи : de petites coupes de pâte de seigle sans levain, garnies de viande, de champignons ou de légumes, couvertes d’œuf et de lait, cuites devant un feu ouvert et mangées chaudes. L’apiculture est très répandue.",
+"dishes": [
+"Perepetchi, tartelettes de seigle ouvertes",
+"Pelnian, raviolis oudmourtes",
+"Tabani, crêpes de pâte aigrie en sauce"
+]
+},
+"cui:rus:yakutskaya": {
+"n": "Cuisine iakoute",
+"group": "Cuisines des peuples de Russie",
+"region": "Sakha (Iakoutie)",
+"desc": "Poisson, cheval et lait sur le pergélisol. Les corégones sont tirés de sous la glace, gèlent aussitôt et se taillent en copeaux enroulés, mangés avec du sel et du poivre avant d’avoir pu dégeler. Le poulain est simplement bouilli, pour laisser parler son goût. Le lait devient суорат épais, кумыс acide et légèrement pétillant, et кёрчях, crème fouettée aux baies. Les épices n’y figurent guère.",
+"dishes": [
+"Stroganina de corégone",
+"Poulain bouilli",
+"Kiortchiakh, crème fouettée aux baies",
+"Koumis"
+]
+},
+"cui:spa:andaluza": {
+"n": "Cuisine andalouse",
+"group": "Cuisines régionales d’Espagne",
+"region": "Sud de l’Espagne",
+"desc": "La chaleur a produit une famille de soupes froides : le gazpacho de tomate et le salmorejo, plus épais, portés par l’huile d’olive, le vinaigre et l’ail. La côte est connue pour son poisson frit dans une croûte fine et sèche. Le pays du xérès donne le fino et la manzanilla, salins, à boire avec du jambon et des amandes. L’huile d’olive court sous tout cela, prisée quand elle est amère et un peu piquante.",
+"dishes": [
+"Gaspacho",
+"Salmorejo de Cordoue",
+"Poisson frit à l’andalouse",
+"Soupe froide à l’amande et à l’ail"
+]
+},
+"cui:spa:canaria": {
+"n": "Cuisine des Canaries",
+"group": "Cuisines régionales d’Espagne",
+"region": "Îles Canaries, Espagne",
+"desc": "La table tourne autour des mojos : le rouge, au piment et au cumin, qui brûle, et le vert, à la coriandre, qui rafraîchit. De petites pommes de terre cuisent avec leur peau dans une eau très salée jusqu’à se rider, puis on les trempe. Le gofio, farine de céréales grillées, se mêle au bouillon, au lait ou au miel. Le goût penche vers le Portugal et les Caraïbes.",
+"dishes": [
+"Pommes de terre ridées au mojo",
+"Mojo vert",
+"Gofio cuit au bouillon"
+]
+},
+"cui:spa:caribena": {
+"n": "Cuisine des Caraïbes hispaniques",
+"group": "Cuisines des Caraïbes",
+"region": "Cuba, République dominicaine et Porto Rico",
+"desc": "Contrairement à ce qu’on attend, la cuisine n’est pas piquante. La saveur vient du sofrito, ail, oignon, poivron doux et herbes revenus lentement, et des marinades à l’orange amère. La banane plantain est un féculent croustillant quand elle est verte et un accompagnement sucré quand elle est mûre ; sel et sucre partagent donc l’assiette. Le porc rôti doit avoir la peau qui craque. On prise le rhum pour son âge, et la bière pour son manteau de givre.",
+"dishes": [
+"Cochon entier rôti",
+"Banane plantain verte frite deux fois",
+"Bœuf effiloché en sauce",
+"Banane plantain mûre frite"
+]
+},
+"cui:spa:castellana": {
+"n": "Cuisine castillane",
+"group": "Cuisines régionales d’Espagne",
+"region": "Le plateau central de l’Espagne",
+"desc": "Les hivers sont rudes, et la cuisine appartient au four à bois et à la marmite. Cochon de lait et agneau de lait rôtissent avec guère plus que du sel et de l’eau, jusqu’à ce que la peau éclate et que la chair cède. Le cocido apporte à tour de rôle la soupe, les pois chiches et les viandes. Le fromage se classe selon son affinage, et le manchego de brebis se corse avec le temps. La soupe à l’ail doit arriver brûlante.",
+"dishes": [
+"Cochon de lait rôti",
+"Cocido madrilène",
+"Soupe à l’ail",
+"Manchego"
+]
+},
+"cui:spa:chilena": {
+"n": "Cuisine chilienne",
+"group": "Cuisines d’Amérique du Sud",
+"region": "Chili",
+"desc": "Une longue côte fournit oursins, ormeaux et palourdes, souvent mangés crus au citron. À l’intérieur, le maïs frais se moud pour des plats à la fois sucrés et salés. Le pebre, condiment de tomate, d’oignon, de coriandre et de piment, est acide et un peu piquant, et le merkén, le piment fumé des Mapuches, vient du sud. Les desserts s’appuient sur le manjar et lassent vite.",
+"dishes": [
+"Tourte au maïs et au bœuf",
+"Pebre",
+"Cazuela",
+"Gâteau mille-feuille au manjar"
+]
+},
+"cui:spa:colombiana": {
+"n": "Cuisine colombienne",
+"group": "Cuisines d’Amérique du Sud",
+"region": "Colombie",
+"desc": "Douce dans l’ensemble, avec la sauce ají posée sur la table pour qui en veut. Les hautes terres mangent des soupes épaisses et d’énormes assiettes de haricots et de riz ; la côte cuit le riz et le poisson au lait de coco. Le hogao, tomate et ciboule revenues lentement, est la base. Les fruits sont partout, y compris la mangue verte au sel et au citron vert. Le café est doux et suave, et les haricots et le riz de la veille se réchauffent à la poêle au petit déjeuner.",
+"dishes": [
+"Soupe de Bogota au poulet et aux pommes de terre",
+"Bandeja paisa",
+"Arequipe au fromage",
+"Mangue verte au sel et au citron vert"
+]
+},
+"cui:spa:gallega": {
+"n": "Cuisine galicienne",
+"group": "Cuisines régionales d’Espagne",
+"region": "Nord-ouest de l’Espagne",
+"motto": "Les piments de Padrón : les uns piquent, les autres non",
+"desc": "Coquillages et poissons de l’Atlantique sont à peine assaisonnés : bouillis à l’eau salée et mangés pour le goût de la mer. Le poulpe cuit jusqu’à être tendre, puis reçoit gros sel, huile d’olive et paprika, doux ou fort. À l’intérieur, on trouve un bouillon de fanes de navet, de pommes de terre et de porc salé, avec la pointe amère des feuilles. Des piments de Padrón, on dit que les uns piquent et les autres non.",
+"dishes": [
+"Poulpe à la galicienne",
+"Bouillon galicien",
+"Pouces-pieds bouillis",
+"Piments de Padrón"
+]
+},
+"cui:spa:mexicana": {
+"n": "Cuisine mexicaine",
+"group": "Cuisines du Mexique",
+"region": "Le Mexique dans son ensemble ; Oaxaca et le Yucatán ont leurs propres fiches",
+"motto": "Petit, mais piquant",
+"desc": "Maïs, haricots et piment soutiennent tous les repas. Le piquant est de plusieurs sortes, vert et vif avec les piments frais, fruité et fumé avec les secs, et la salsa s’ajoute à table ; la première question est donc de savoir si cela pique. Citron vert et sel viennent en dernier. Même les bonbons se font à la fois sucrés, acides et piquants.",
+"dishes": [
+"Tacos al pastor",
+"Pozole rouge",
+"Crevettes crues au citron vert et au piment",
+"Piments farcis, sauce aux noix"
+]
+},
+"cui:spa:oaxaquena": {
+"n": "Cuisine d’Oaxaca",
+"group": "Cuisines du Mexique",
+"region": "Oaxaca, sud du Mexique",
+"desc": "Connue pour ses moles, au nombre de sept selon la tradition. Le mole negro prend des piments séchés grillés presque jusqu’au noir et bâtit dessus avec du chocolat, des épices et des fruits à coque ; sucré, amer, fumé et piquant s’y superposent. Le chocolat se prépare à l’eau et se bat en une mousse épaisse. Le mezcal est fumé, et beaucoup de connaisseurs le boivent sans aucun passage en bois.",
+"dishes": [
+"Mole negro",
+"Tlayuda",
+"Chocolat chaud à l’eau",
+"Mole jaune"
+]
+},
+"cui:spa:peruana": {
+"n": "Cuisine péruvienne",
+"group": "Cuisines d’Amérique du Sud",
+"region": "Pérou",
+"desc": "Sur la côte, le ceviche raffermit le poisson cru dans le jus de citron vert, avec du piment et de l’oignon rouge, et le jus qui reste, le « lait de tigre », se boit pour ouvrir l’appétit. Les Andes apportent pommes de terre, maïs et feuille de coca. L’ají amarillo, fruité et modérément piquant, est à la base de la plupart des sauces. Les immigrés chinois et japonais ont ajouté le wok et l’art du couteau.",
+"dishes": [
+"Ceviche",
+"Bœuf sauté aux frites",
+"Poulet effiloché à la crème de piment jaune",
+"Dessert de Lima au caramel et à la meringue"
+]
+},
+"cui:spa:rioplatense": {
+"n": "Cuisine du Río de la Plata",
+"group": "Cuisines d’Amérique du Sud",
+"region": "Argentine et Uruguay",
+"desc": "Au centre, le bœuf sur la braise, assaisonné du seul gros sel et jugé à la cuisson et au jus ; le chimichurri qui l’accompagne est acide et herbacé, peu piquant. Le maté est l’autre fil : amer, jamais préparé à l’eau bouillante, jeté dès que les feuilles n’ont plus de goût. Les immigrés italiens ont laissé les pâtes et les apéritifs amers, et la confiture de lait tient le versant sucré.",
+"dishes": [
+"Asado",
+"Empanadas",
+"Maté",
+"Alfajores"
+]
+},
+"cui:spa:valenciana": {
+"n": "Cuisine valencienne",
+"group": "Cuisines régionales d’Espagne",
+"region": "Est de l’Espagne",
+"desc": "Pays du riz. Le grain est fade par lui-même et se juge à la quantité de bouillon qu’il a bue ; on se dispute la croûte grillée du fond, le socarrat. Les plats de riz se classent selon leur humidité : secs, moelleux et en soupe. L’été, on boit l’horchata de souchet glacée, et le turrón aux amandes vient aussi de cette région.",
+"dishes": [
+"Paella valencienne",
+"Riz cuit au bouillon de poisson",
+"Riz en soupe",
+"Horchata de souchet"
+]
+},
+"cui:spa:vasca": {
+"n": "Cuisine basque",
+"group": "Cuisines régionales d’Espagne",
+"region": "Pays basque, nord de l’Espagne",
+"desc": "Les ingrédients passent d’abord, l’assaisonnement est retenu, et la cuisson est tout. La morue se secoue dans l’huile jusqu’à ce que sa propre gélatine donne la sauce blanche pil-pil ; l’épaisse côte de bœuf se grille vite sur la braise et reste rouge à cœur. Dans les bars, les pintxos d’une bouchée, au piment mariné, à l’anchois et à l’olive, ouvrent l’appétit, avec le txakoli acide et légèrement perlant.",
+"dishes": [
+"Morue au pil-pil",
+"Côte de bœuf grillée",
+"Gilda, brochette d’anchois, d’olive et de piment mariné",
+"Ragoût de thon et de pommes de terre"
+]
+},
+"cui:spa:yucateca": {
+"n": "Cuisine du Yucatán",
+"group": "Cuisines du Mexique",
+"region": "Péninsule du Yucatán, Mexique",
+"desc": "La base est le recado, une pâte de rocou, d’épices ou même de piment brûlé, détendue au jus d’orange amère. La viande s’enveloppe dans une feuille de bananier et cuit lentement jusqu’à devenir tendre et doucement acide. Les plats eux-mêmes sont souvent doux ; le feu attend à côté, dans une coupelle de salsa au habanero, et il est féroce. L’oignon rouge mariné aiguise chaque bouchée.",
+"dishes": [
+"Cochinita pibil",
+"Dinde au recado noir",
+"Papadzules",
+"Soupe au citron vert"
+]
+},
+"cui:tha:central": {
+"n": "Cuisine du centre de la Thaïlande",
+"group": "Les quatre cuisines régionales",
+"region": "Bangkok et la plaine du Chao Phraya",
+"desc": "L’essentiel de ce que le monde appelle cuisine thaïe vient d’ici. Crème de coco, sucre de palme, sauce de poisson et citron vert partagent l’assiette et doivent s’accorder ; l’éloge porte donc sur un goût rond et complet. Elle est plus sucrée que les autres : le sucré est le goût que les locuteurs de Bangkok ont nommé le plus souvent. Quatre condiments sont sur la table pour que chacun achève le travail.",
+"dishes": [
+"Tom yam kung",
+"Curry vert",
+"Pad thaï",
+"Miang kham, bouchées en feuille"
+]
+},
+"cui:tha:chinese": {
+"n": "Cuisine sino-thaïe",
+"group": "Cuisines des communautés",
+"region": "Yaowarat, à Bangkok, et villes de tout le pays",
+"desc": "Les migrants teochew ont apporté le wok, les nouilles, le bouillon à braiser et la bouillie de riz nature, et tout cela fait aujourd’hui partie du quotidien thaï. La base est douce et umami, bâtie sur la douceur du bouillon d’os, le souffle du wok et le poivre blanc ; le piment s’ajoute à table. Jarret de porc et viandes braisées viennent avec de l’ail et du piment au vinaigre pour couper le gras. C’est d’ici que viennent aussi l’idée d’« échauffement » interne et les tisanes rafraîchissantes, et les brochettes mala en sont le dernier chapitre.",
+"dishes": [
+"Jarret de porc braisé sur riz",
+"Nouilles en bouillon clair",
+"Œufs braisés aux cinq-épices",
+"Nouilles sautées à la sauce soja"
+]
+},
+"cui:tha:east": {
+"n": "Cuisine de l’est de la Thaïlande",
+"group": "Au-delà des quatre régions",
+"region": "Chanthaburi, Trat et Rayong, côte et collines",
+"desc": "Une cuisine entre celles du Centre et du Sud : moins ronde que la première, moins salée et moins brûlante que la seconde. Les collines donnent cardamome et poivre, le rivage crevettes, crabes et sel de mer, et les vergers sont partout ; le porc mijote donc avec des feuilles acides, et le durian entre dans le curry. Le sucre non raffiné rend la douceur ample plutôt que pointue.",
+"dishes": [
+"Porc mijoté aux feuilles de chamuang",
+"Soupe aux pousses de cardamome",
+"Riz au sel pimenté et aux fruits de mer",
+"Massaman de poulet au durian"
+]
+},
+"cui:tha:isan": {
+"n": "Cuisine de l’Isan",
+"group": "Les quatre cuisines régionales",
+"region": "Nord-est de la Thaïlande",
+"desc": "Du riz gluant avec des mets pilés, assaisonnés et grillés, et presque pas de coco. L’acide, le piquant et le salé arrivent de front, et le poisson fermenté ปลาร้า les pétrit en cette saveur profonde appelée นัว ; le frisson de l’ensemble est แซ่บ. Feuilles sauvages, fourmis rouges et champignons ajoutent des notes acides, amères, astringentes et qui montent au nez, et avec elles des mots du goût dont les autres régions se passent.",
+"dishes": [
+"Salade de papaye au poisson fermenté",
+"Larb de canard",
+"Soupe de pousses de bambou",
+"Soupe acide et piquante aux cartilages"
+]
+},
+"cui:tha:khanom": {
+"n": "Douceurs thaïes",
+"group": "Cour et confiserie",
+"region": "Tout le pays, surtout la plaine centrale",
+"desc": "Crème de coco, sucre de palme, farine de riz et jaune d’œuf, changés en cent formes. L’idéal est หวานมัน, sucré et riche en coco à la fois, avec une pincée de sel qui le laisse เค็มปะแล่ม et l’empêche d’écœurer. Le parfum se travaille à part, avec le pandan, l’eau de jasmin et les bougies parfumées. Les douceurs dorées aux œufs, d’origine portugaise, sont franchement sucrées, faites pour de petites bouchées.",
+"dishes": [
+"Riz gluant à la mangue",
+"Fils d’or aux œufs",
+"Gâteau de pandan en couches",
+"Potiron au lait de coco sucré"
+]
+},
+"cui:tha:lanna": {
+"n": "Cuisine du nord de la Thaïlande (Lanna)",
+"group": "Les quatre cuisines régionales",
+"region": "Chiang Mai, Chiang Rai et le Nord",
+"desc": "Plus fraîche, plus montagneuse et moins sucrée, avec peu de coco et davantage d’épices sèches, de feuilles sauvages et de gras de porc. Le poivre local มะแขว่น engourdit la langue dans un larb rendu amer par la bile, et l’acidité vient du porc fermenté et des jeunes feuilles acides. L’acide est le goût que les locuteurs de Chiang Mai ont nommé le plus souvent, et ils divisent finement la gamme de l’amer et de l’astringent. Ce qui est bon se dit ลำ, un mot plus doux que le saep de l’Isan.",
+"dishes": [
+"Larb du Nord aux épices sèches",
+"Khao soi",
+"Jin som, porc fermenté acide",
+"Pu ong, crème de crabe grillée en carapace"
+]
+},
+"cui:tha:mon": {
+"n": "Cuisine môn de Thaïlande",
+"group": "Cuisines des communautés",
+"region": "Ko Kret, à Nonthaburi, Pathum Thani et autres districts riverains",
+"desc": "Un peuple du fleuve, dont la cuisine suit la berge et ses lisières sauvages : feuilles de roselle, pomme-éléphant et autres feuilles acides donnent une acidité douce ; tiges de taro, jeunes pousses de gingembre et banane verte entrent dans des currys sur fond de poisson fermenté. L’acide porte souvent un peu de sucré, et le coco l’arrondit. Le riz à l’eau glacée parfumée de la saison chaude était leur offrande de Songkran avant que le palais ne l’adopte.",
+"dishes": [
+"Curry acide à la roselle",
+"Curry de pomme-éléphant",
+"Curry de tiges de taro",
+"Khao chae"
+]
+},
+"cui:tha:muslim-south": {
+"n": "Cuisine musulmane du sud de la Thaïlande",
+"group": "Cuisines des communautés",
+"region": "Pattani, Yala, Narathiwat et autres provinces du Sud",
+"desc": "Les épices des marchands du Moyen-Orient et d’Inde y rencontrent le lait de coco malais : cannelle, cardamome, clou de girofle et cumin en quantité, et le piment en retrait. Riz jaune à la chèvre ou au poulet, curry et pain plat, satay à la sauce cacahuète sont tous riches, et tous viennent avec un condiment de concombre aigre-doux pour les alléger.",
+"dishes": [
+"Biryani de chèvre",
+"Satay à la sauce cacahuète",
+"Mataba, pain plat farci",
+"Nasi dagae, riz au coco et curry de poisson"
+]
+},
+"cui:tha:phuket": {
+"n": "Cuisine baba (peranakan) de Phuket",
+"group": "Cuisines des communautés",
+"region": "Phuket et la côte d’Andaman",
+"desc": "La cuisine de familles issues de mineurs d’étain hokkien et de femmes du pays. La poitrine de porc mijote lentement dans la sauce soja, le sucre noir et le poivre jusqu’à être tendre et assaisonnée à cœur, tandis que le curry de crabe sur nouilles de riz garde le feu du Sud. Elle est plus sucrée et plus douce que le reste du Sud, avec un faible pour les en-cas tendres et collants.",
+"dishes": [
+"Mu hong, poitrine de porc braisée à la sauce soja",
+"Nouilles hokkien",
+"O-tao, galette d’huîtres et de taro",
+"Curry de crabe aux feuilles de bétel sauvage"
+]
+},
+"cui:tha:royal": {
+"n": "Cuisine royale thaïe",
+"group": "Cour et confiserie",
+"region": "Les palais et les grandes maisons de Bangkok",
+"desc": "On la dit souvent sucrée, mais qui étudie son histoire n’est pas de cet avis : ce qui compte, c’est que chaque goût soit modéré et en accord avec les autres. Un même repas réunit acide, sucré, riche, salé et piquant, et à côté de ce qui pique il y a toujours quelque chose de doux ou de sucré. Le parfum compte aussi : eau de fleurs et bougies parfumées atteignent le nez avant que le mets n’atteigne la bouche.",
+"dishes": [
+"Khao chae, riz à l’eau glacée parfumée",
+"Mu wan, porc sucré",
+"Soupe claire et douce",
+"Curry massaman"
+]
+},
+"cui:tha:south": {
+"n": "Cuisine du sud de la Thaïlande",
+"group": "Les quatre cuisines régionales",
+"region": "La péninsule du Sud",
+"desc": "La plus piquante des quatre : piment frais, poivre et curcuma construisent une chaleur qui gagne le corps, soutenue par le sel de la pâte de crevettes et des entrailles de poisson fermentées et par l’acidité du garcinia. Le piquant est le goût que les locuteurs de Nakhon Si Thammarat ont nommé le plus souvent. Des plateaux de feuilles crues et des plats doux au coco sont là pour l’apaiser, et les enseignes annoncent หรอยแรง.",
+"dishes": [
+"Kaeng tai pla",
+"Khua kling",
+"Curry jaune acide du Sud",
+"Feuilles de liang au lait de coco"
+]
+},
+"cui:tur:adana": {
+"n": "Cuisine d’Adana et de la Çukurova",
+"group": "Cuisines régionales de Turquie",
+"region": "Sud de la Turquie : Adana, Mersin",
+"desc": "Une plaine de braise et de piment. L’agneau haché au couteau se mêle de piment, se presse sur de larges brochettes et grille tandis que son gras de queue goutte sur les braises ; on le mange avec des oignons au sumac. La boisson est le şalgam, la saumure violette des carottes fermentées, salée et acide, avec du piquant si l’on veut. Dans les étés féroces, la rue vend de la glace râpée.",
+"dishes": [
+"Kebab d’Adana",
+"Şalgam, jus de carottes fermentées",
+"Bici bici, gelée d’amidon à la glace râpée",
+"Tantuni roulé"
+]
+},
+"cui:tur:antep": {
+"n": "Cuisine de Gaziantep",
+"group": "Cuisines régionales de Turquie",
+"region": "Gaziantep, sud-est de la Turquie",
+"desc": "L’une des cuisines de ville les plus exigeantes du pays. Les cuisiniers distinguent l’acidité de la mélasse de grenade, du sumac et du raisin vert. La pâte de piment rouge et le piment séché donnent un piquant parfumé, et de minuscules boulettes mijotent dans le yaourt. La pistache est l’or vert : le baklava doit être fin et croustillant, avec un sirop dosé pour ne jamais écœurer.",
+"dishes": [
+"Baklava d’Antep",
+"Yuvalama, petites boulettes de riz au yaourt",
+"Beyran, soupe épicée d’agneau et de riz",
+"Katmer à la pistache et à la crème kaymak"
+]
+},
+"cui:tur:doguanadolu": {
+"n": "Cuisine d’Anatolie orientale",
+"group": "Cuisines régionales de Turquie",
+"region": "Erzurum, Kars, Van",
+"desc": "Une nourriture de pasteurs pour un long hiver : beurre, fromage, mouton et oie, chaleur et énergie d’abord. Le cağ kebab tourne sur une broche horizontale et se sert à la brochette. Le petit déjeuner de Van couvre la table de fromages, celui aux herbes salé et aillé. Kars fait de grandes meules de fromage à pâte dure, et du miel. Le thé se boit du matin au soir, un morceau de sucre gardé dans la bouche.",
+"dishes": [
+"Cağ kebab",
+"Fromage aux herbes de Van",
+"Gruyère de Kars",
+"Thé bu avec un morceau de sucre en bouche"
+]
+},
+"cui:tur:ege": {
+"n": "Cuisine égéenne",
+"group": "Cuisines régionales de Turquie",
+"region": "Ouest de la Turquie : İzmir, Aydın, Muğla",
+"desc": "Une cuisine d’huile d’olive et d’herbes sauvages. Au printemps, les collines donnent chicorée, orties et salicorne, blanchies puis assaisonnées d’huile et de citron : légèrement amères, salées et fraîches. L’huile de récolte précoce doit mordre et accrocher la gorge. Les figues mûrissent jusqu’au miel, et du fromage blanc turc avec de la tomate fait un repas. Il y a peu de viande et encore moins de piment.",
+"dishes": [
+"Salade de salicorne",
+"Chardon béni à l’agneau",
+"Fleurs de courgette farcies",
+"Fromage kopanisti"
+]
+},
+"cui:tur:hatay": {
+"n": "Cuisine de Hatay",
+"group": "Cuisines régionales de Turquie",
+"region": "Antakya, à l’extrême sud",
+"desc": "Une province à la frontière syrienne, dont la table a un air de Levant : houmous, aubergine fumée, salade de thym sauvage, yaourt salé. Les mezze arrivent par douzaines, sous la loi de l’acide, du piment et de l’huile d’olive. La pâte de piment s’étale sur une galette que l’on envoie au four du boulanger. Le künefe doit se manger chaud, fromage sans sel dedans et sirop dehors.",
+"dishes": [
+"Künefe",
+"Galette à la pâte de piment",
+"Salade de thym sauvage",
+"Soupe au yaourt salé"
+]
+},
+"cui:tur:icanadolu": {
+"n": "Cuisine d’Anatolie centrale",
+"group": "Cuisines régionales de Turquie",
+"region": "Konya, Kayseri, Ankara, Çorum",
+"desc": "La nourriture du plateau à blé : galettes, petits raviolis, boulgour, pain trempé de bouillon, le tout soutenu par le beurre et le mouton et fait pour rassasier. Le tarhana, ferment séché de céréales et de yaourt, donne une soupe acide qui réchauffe. La pastırma de Kayseri porte une croûte d’ail et de fenugrec, salée et forte. Le pain est le repas ; le reste l’accompagne.",
+"dishes": [
+"Mantı de Kayseri au yaourt",
+"Pastırma",
+"Tirit de Konya",
+"Soupe de tarhana"
+]
+},
+"cui:tur:istanbul": {
+"n": "Cuisine d’Istanbul",
+"group": "Cuisines régionales de Turquie",
+"region": "Istanbul",
+"desc": "Les poissons du Bosphore, les mezze de taverne, les légumes à l’huile d’olive, et des cuisiniers de toutes les provinces. Dans un meyhane, les petites assiettes arrivent lentement à côté du rakı troublé d’eau. Les plats à l’huile d’olive se servent à température ambiante, avec un soupçon de sucré. Une commande de café n’est complète qu’avec son degré de sucre. Le goût est doux et prise la mesure.",
+"dishes": [
+"Artichauts à l’huile d’olive",
+"Lakerda, bonite salée",
+"Moules farcies",
+"Café turc"
+]
+},
+"cui:tur:karadeniz": {
+"n": "Cuisine de la mer Noire",
+"group": "Cuisines régionales de Turquie",
+"region": "Côte nord : Trabzon, Rize, Ordu",
+"desc": "Farine de maïs, anchois, chou frisé et beurre. Maïs et fromage fondent ensemble dans le beurre en quelque chose de filant, de salé et de très nourrissant. Les légumes marinés se cuisinent autant qu’ils se mangent froids, les haricots surtout. Rize est plantée de thé, qui doit couler d’un rouge limpide. Au poisson, on demande seulement d’être frais, et les épices ne servent presque pas.",
+"dishes": [
+"Kuymak, farine de maïs au beurre et au fromage",
+"Haricots marinés poêlés",
+"Anchois poêlés",
+"Soupe de chou frisé"
+]
+},
+"cui:tur:mardin": {
+"n": "Cuisine de Mardin",
+"group": "Cuisines régionales de Turquie",
+"region": "Mardin et Midyat, sud-est de la Turquie",
+"desc": "Une cuisine partagée par les Arabes, les Kurdes, les chrétiens syriaques et les Turcs. Piment de la Jamaïque, cardamome, mahaleb et cannelle comptent plus que le piment, et prunes ou grenade donnent à la viande son aigre-doux. Les familles syriaques font un vin sec et tannique. Les dragées aux amandes marquent les mariages, et le mırra amer marque le deuil comme l’accueil.",
+"dishes": [
+"Côtes d’agneau farcies",
+"İkbebet, coques de boulgour farcies et bouillies",
+"Alluciye, agneau aux prunes",
+"Vin syriaque"
+]
+},
+"cui:tur:saray": {
+"n": "Cuisine de palais ottomane",
+"group": "Cuisine historique de Turquie",
+"region": "Istanbul",
+"desc": "Les cuisines du palais ont laissé un style où la viande rencontre le fruit et où le sucré s’appuie sur l’acide, avec amandes, raisins secs et cannelle des deux côtés de la ligne. Les desserts se partagent entre pâtisseries au sirop et crèmes de lait ; on buvait les sorbets glacés entre les plats, et le café fermait le repas. Les restaurants font revivre aujourd’hui les vieilles recettes : douces, plus sucrées que la cuisine de maison et presque jamais piquantes.",
+"dishes": [
+"Mutancana, agneau aux abricots secs et aux raisins",
+"Melon farci",
+"Sorbet au tamarin",
+"Güllaç, feuilles d’amidon au lait à la rose"
+]
+},
+"cui:tur:sokak": {
+"n": "Cuisine de rue",
+"group": "L’alimentation quotidienne en Turquie",
+"region": "Tout le pays, surtout Istanbul et İzmir",
+"desc": "Ce qui se mange debout : un anneau au sésame le matin, un döner roulé à midi et, tard dans la nuit, des intestins d’agneau grillés, des moules farcies ou une soupe de tripes. À chaque commande vient la question « piquant ou non ? », puis citron et flocons de piment. Les légumes marinés apportent l’acide et l’ayran désaltère. Il faut que ce soit chaud, rapide et fort en goût.",
+"dishes": [
+"Simit, anneau de pain au sésame",
+"Kokoreç, intestins d’agneau grillés",
+"Döner roulé",
+"Jus de légumes marinés"
+]
+},
+"cui:tur:trakya": {
+"n": "Cuisine de Thrace",
+"group": "Cuisines régionales de Turquie",
+"region": "Turquie d’Europe : Edirne, Tekirdağ, Kırklareli",
+"desc": "Une plaine de vaches, de moutons, de tournesols et de vignes, cuisinée avec l’accent des Balkans. Le fromage blanc turc mûrit en saumure jusqu’à devenir salé et légèrement acide. Le foie se tranche fin et se frit croustillant, avec des piments séchés frits. Le fromage frais sans sel se change, encore chaud, en dessert. Une grande région viticole se trouve aussi ici.",
+"dishes": [
+"Foie frit d’Edirne",
+"Fromage blanc d’Edirne",
+"Dessert au fromage de Hayrabolu",
+"Halva au fromage"
+]
+},
+"cui:tur:urfa": {
+"n": "Cuisine de Şanlıurfa",
+"group": "Cuisines régionales de Turquie",
+"region": "Şanlıurfa, sud-est de la Turquie",
+"desc": "La patrie de l’isot, dont le piquant vient lentement, avec quelque chose de fumé et de raisin sec. Le çiğ köfte se fait en pétrissant et au piment, et son acidité vient de la mélasse de grenade épaissie au soleil, qui doit être sucrée et acide sans goût de brûlé. Le kebab grillé, curieusement, est le plus doux. Une visite s’achève par une gorgée de mırra, un café bouilli jusqu’à l’amertume extrême.",
+"dishes": [
+"Çiğ köfte",
+"Kebab d’Urfa",
+"Mélasse de grenade",
+"Mırra"
+]
+}
+}

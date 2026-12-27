@@ -1,0 +1,14 @@
+{
+ "ax09": {"status": "word", "words": ["jpn:かんすい臭"], "note": "Trade noun for the ammonia-like smell of alkaline salts in Chinese-style noodles. Names the smell; there is still no everyday word for an alkaline taste."},
+ "ax09.s0": {"status": "word", "words": ["jpn:かんすい臭"], "note": "As above, tied to noodles made with alkaline salts. Soapy is only described by comparison."},
+ "ax17.s1": {"status": "word", "words": ["jpn:シャーベット状"], "note": "Settled term for the half-frozen, slushy state, one of the 66 core texture words of the 2004 consumer survey. Other cold dishes are still only named as dishes."},
+ "ax44": {"status": "word", "words": ["jpn:柑橘系"], "note": "Dictionary headword for the citrus family of scents. Single fruits are still named by source (X no kaori)."},
+ "ax54.s3": {"status": "word", "words": ["jpn:紙臭"], "note": "Paper only: a class of the official awamori term system. Leather is still named by source."},
+ "ax55": {"status": "word", "words": ["jpn:スパイシー"], "note": "Loanword for spice aroma in general, leaning to heat as well. Single sweet spices are named by source."},
+ "ax58.s1": {"status": "word", "words": ["jpn:糠臭", "jpn:古米臭", "jpn:保温臭"], "note": "Only the faults of rice have words (bran, old crop, kept warm too long). The good smell of fresh rice is named by source."},
+ "ax58.s2": {"status": "word", "words": ["jpn:焙煎香"], "note": "Trade noun for roast aroma, chiefly coffee. Cocoa is named by source."},
+ "ax61.s0": {"status": "word", "words": ["jpn:ブーケ"], "note": "Loanword for the scent of mature wine. Other wine smells are named by source."},
+ "ax62.s0": {"status": "word", "words": ["jpn:肉肉しい"], "note": "Recent colloquial adjective for being emphatically meaty in chew and flavour. Roast and raw beef smells are named by source."},
+ "ax63.s3": {"status": "word", "words": ["jpn:薫香", "jpn:抹香臭い"], "note": "Incense has a literary noun and a dictionary adjective; the adjective is mostly figurative. Candle and match smells are named by source."},
+ "ax64.s3": {"status": "word", "words": ["jpn:金臭い", "jpn:硫黄臭"], "note": "Dictionary adjective for the smell and taste of metal, and a noun for sulphur springs. Wet stone and flint are named by source or by mineraru-kan."}
+}

@@ -1,0 +1,172 @@
+{
+ "food": {
+  "n": "Alimentos do dia a dia",
+  "desc": "Os pratos, alimentos de base, doces, bebidas e molhos de todos os dias, cada um ligado aos seus gostos, texturas e aromas."
+ },
+ "ax44": {
+  "n": "Citrinos (cítricos)"
+ },
+ "ax45": {
+  "n": "Bagas"
+ },
+ "ax46": {
+  "n": "Frutas tropicais"
+ },
+ "ax47": {
+  "n": "Frutas de caroço e de pevide"
+ },
+ "ax48": {
+  "n": "Frutas secas"
+ },
+ "ax49": {
+  "n": "Flores"
+ },
+ "ax50": {
+  "n": "Erva (grama) e folhas verdes"
+ },
+ "ax51": {
+  "n": "Ervas aromáticas"
+ },
+ "ax52": {
+  "n": "Legumes e verduras"
+ },
+ "ax53": {
+  "n": "Cogumelos e terra"
+ },
+ "ax54": {
+  "n": "Madeira e resina"
+ },
+ "ax55": {
+  "n": "Especiarias doces"
+ },
+ "ax56": {
+  "n": "Especiarias picantes"
+ },
+ "ax57": {
+  "n": "Frutos de casca rija (nozes) e sementes"
+ },
+ "ax58": {
+  "n": "Cereais e panificação"
+ },
+ "ax59": {
+  "n": "Açúcar e caramelo"
+ },
+ "ax60": {
+  "n": "Leite e laticínios"
+ },
+ "ax61": {
+  "n": "Fermentados e álcool"
+ },
+ "ax62": {
+  "n": "Carne, ovos e animais"
+ },
+ "ax63": {
+  "n": "Fumo (fumaça) e defumados"
+ },
+ "ax64": {
+  "n": "Mar e minerais"
+ },
+ "ax95": {
+  "n": "Alimentos de base",
+  "desc": "Arroz, massas, pastéis recheados, pães e papas: o que a maioria das pessoas come todos os dias."
+ },
+ "ax96": {
+  "n": "Sopas e guisados (ensopados)",
+  "desc": "Sopas, guisados (ensopados) lentos e refeições de uma só panela."
+ },
+ "ax97": {
+  "n": "Pratos",
+  "desc": "Pratos caseiros salteados, fritos, assados, ao vapor ou frios."
+ },
+ "ax98": {
+  "n": "Petiscos e fast food",
+  "desc": "Comida de rua, fast food e snacks (salgadinhos) de pacote."
+ },
+ "ax99": {
+  "n": "Sobremesas e doces",
+  "desc": "Bolos, sobremesas geladas, pudins e guloseimas."
+ },
+ "ax100": {
+  "n": "Bebidas",
+  "desc": "Água, chá, café, sumos (sucos) e álcool."
+ },
+ "ax101": {
+  "n": "Molhos e temperos",
+  "desc": "Molhos, azeites e óleos, vinagres e misturas de temperos."
+ },
+ "ax95.s0": {
+  "n": "Pratos de arroz"
+ },
+ "ax95.s1": {
+  "n": "Massas e macarrão"
+ },
+ "ax95.s2": {
+  "n": "Pastéis e pãezinhos recheados"
+ },
+ "ax95.s3": {
+  "n": "Pães, wraps e sandes (sanduíches)"
+ },
+ "ax95.s4": {
+  "n": "Papas (mingaus)"
+ },
+ "ax96.s0": {
+  "n": "Sopas"
+ },
+ "ax96.s1": {
+  "n": "Guisados (ensopados)"
+ },
+ "ax96.s2": {
+  "n": "Hotpot"
+ },
+ "ax96.s3": {
+  "n": "Caris (curries)"
+ },
+ "ax97.s0": {
+  "n": "Pratos de carne"
+ },
+ "ax97.s1": {
+  "n": "Pratos de peixe e marisco (frutos do mar)"
+ },
+ "ax97.s2": {
+  "n": "Pratos de ovos e tofu"
+ },
+ "ax97.s3": {
+  "n": "Pratos de legumes e saladas"
+ },
+ "ax98.s0": {
+  "n": "Comida de rua"
+ },
+ "ax98.s1": {
+  "n": "Fast food"
+ },
+ "ax98.s2": {
+  "n": "Snacks (salgadinhos) de pacote"
+ },
+ "ax99.s0": {
+  "n": "Bolos e pastelaria (confeitaria)"
+ },
+ "ax99.s1": {
+  "n": "Pudins e sobremesas geladas"
+ },
+ "ax99.s2": {
+  "n": "Guloseimas e chocolate"
+ },
+ "ax100.s0": {
+  "n": "Água e refrescos"
+ },
+ "ax100.s1": {
+  "n": "Bebidas de chá"
+ },
+ "ax100.s2": {
+  "n": "Bebidas de café"
+ },
+ "ax100.s3": {
+  "n": "Bebidas alcoólicas"
+ },
+ "ax101.s0": {
+  "n": "Molhos"
+ },
+ "ax101.s1": {
+  "n": "Temperos e ingredientes"
+ }
+}

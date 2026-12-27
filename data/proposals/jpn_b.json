@@ -1,0 +1,47 @@
+{
+ "texture-general": {
+  "domain": "texture",
+  "zh": "口感统称与感知部位",
+  "en": "General texture terms by mouth part",
+  "desc": {
+   "zh": "统称口感的词，以及按牙齿、舌头、口腔分工的名词，如「歯ごたえ」「舌触り」「口当たり」。它们不说具体是哪种口感，只说从哪里感到、好还是不好。",
+   "en": "Cover terms for texture and nouns that divide it by teeth, tongue and mouth. They name where the feel is sensed and whether it is good, not which texture it is."
+  },
+  "words": [
+   "jpn:食感",
+   "jpn:歯ごたえ",
+   "jpn:舌触り",
+   "jpn:口当たり"
+  ],
+  "why": "ax70 holds cover terms for taste and smell only; every texture axis names one particular texture."
+ },
+ "waterlogged": {
+  "domain": "texture",
+  "zh": "泡胀发软",
+  "en": "Swollen soft in liquid",
+  "desc": {
+   "zh": "面条、麦片、面衣等淀粉食物在汤水里放久，吸水胀大、失去劲道的变化。",
+   "en": "What happens to noodles, cereal or batter left standing in liquid: they take up water, swell and lose their bite."
+  },
+  "words": [
+   "jpn:のびる",
+   "jpn:ふやける"
+  ],
+  "why": "ax76 is about something crisp going leathery in damp air; noodles were never crisp and here the loss is of springiness. Mandarin 坨 and 泡发 would also fit."
+ },
+ "aroma-route": {
+  "domain": "aroma",
+  "zh": "香气的感知途径",
+  "en": "Nose or mouth: route of the aroma",
+  "desc": {
+   "zh": "香气是入口前从杯面闻到，还是含在口中后返到鼻腔。清酒、烧酒、葡萄酒品评分开打分。",
+   "en": "Whether an aroma is met over the glass before drinking or rises to the nose from the mouth. Sake, shōchū and wine tasters judge the two separately."
+  },
+  "words": [
+   "jpn:上立ち香",
+   "jpn:含み香",
+   "jpn:鼻に抜ける"
+  ],
+  "why": "All aroma anchors are sources and ax68 covers time in general; none separates orthonasal from retronasal smell."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "water-taste": {
+  "domain": "taste",
+  "zh": "水的味道",
+  "en": "Taste of water",
+  "desc": {
+   "zh": "水本身好不好喝：从甘甜、清冽、不含盐的淡水，到微咸、发硬、咸得发苦的水。",
+   "en": "How water itself tastes: from fresh, clean and salt-free at one end, through hard and brackish, to brine so salty that it turns bitter."
+  },
+  "words": [
+   "arb:عذب",
+   "arb:زلال",
+   "arb:أجاج",
+   "arb:هماج",
+   "arb:مج",
+   "arb:ماسط"
+  ],
+  "why": "Salty, bitter, calcium and mineral each catch one ingredient, but these words grade drinking water as a whole, and the positive end (sweet water with no sugar in it) has no anchor at all. The scale matters in a dry region where wells were known by taste."
+ }
+}

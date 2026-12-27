@@ -1,0 +1,1177 @@
+{
+ "taste": {
+  "n": "Geschmack",
+  "desc": "Grundgeschmacksarten und Kandidaten dafür, von Rezeptoren auf der Zunge wahrgenommen."
+ },
+ "chem": {
+  "n": "Chemästhesie",
+  "desc": "Schärfe, Kribbeln, Kühle und Prickeln, vom Trigeminusnerv weitergeleitet."
+ },
+ "temp": {
+  "n": "Temperatur",
+  "desc": "Die Kälte und Wärme der Speisen im Mund."
+ },
+ "texture": {
+  "n": "Textur und Mundgefühl",
+  "desc": "Mechanische Eindrücke, Oberflächen und Phasenwechsel beim Beißen, Kauen und Schlucken."
+ },
+ "aroma": {
+  "n": "Aroma",
+  "desc": "Einundzwanzig Geruchsfamilien, orthonasal und retronasal wahrgenommen."
+ },
+ "whole": {
+  "n": "Gesamtflavour",
+  "desc": "Kein einzelner Geschmack, Geruch und keine einzelne Textur, sondern Stärke, Aufbau, Verlauf und Wirkung eines Flavours als Ganzes."
+ },
+ "ax00": {
+  "n": "Süß",
+  "desc": "Das Signal für Zucker und Energie, die erste Vorliebe, die die Zunge lernt. Neugeborene lächeln darüber; kein Geschmack muss weniger gelernt werden.",
+  "group": "Rezeptorgestützte Geschmacksarten"
+ },
+ "ax01": {
+  "n": "Sauer",
+  "desc": "Der Stich der Säure, ein Hinweis auf Unreifes, Vergorenes oder Frisches. Er kann erfrischen oder warnen, je nach Konzentration und Begleitung.",
+  "group": "Rezeptorgestützte Geschmacksarten"
+ },
+ "ax02": {
+  "n": "Bitter",
+  "desc": "Bei der Geburt gefürchtet, später erlernt, der Grundton von Kaffee und Tee. Die meisten Menschen lernen ihn erst als Erwachsene zu genießen, und jeder einen anderen.",
+  "group": "Rezeptorgestützte Geschmacksarten"
+ },
+ "ax03": {
+  "n": "Salzig",
+  "desc": "Der Geschmack von Mineralien und Elektrolyten, der alle anderen nach vorn schiebt. Zu wenig wirkt flach, zu viel deckt alles zu; der richtige Punkt ist schmal.",
+  "group": "Rezeptorgestützte Geschmacksarten"
+ },
+ "ax04": {
+  "n": "Umami",
+  "desc": "Die Fülle von Glutamat und Nukleotiden, der Geschmack von Brühe und Reifung. Er macht Lust auf den nächsten Bissen, der letzte Anstoß vor der Sättigung.",
+  "group": "Rezeptorgestützte Geschmacksarten"
+ },
+ "ax05": {
+  "n": "Kokumi",
+  "desc": "Kein eigener Geschmack, sondern der Eindruck, der andere Geschmacksarten dichter, länger und runder macht. Japanische Brauer gaben ihm zuerst einen Namen; er beschreibt Dichte, nicht Geschmack.",
+  "group": "Mögliche Geschmacksarten"
+ },
+ "ax06": {
+  "n": "Metallisch",
+  "desc": "Die blecherne, blutige Note von Eisen- und Kupferionen. Die meisten mögen sie nicht, bei Blutwurst und manchen Rotweinen gilt sie als Stil.",
+  "group": "Mögliche Geschmacksarten"
+ },
+ "ax07": {
+  "n": "Stärkeartig",
+  "desc": "Die Maltooligosaccharide, die die Speichelamylase freisetzt, der Geschmack von Reis und Brotkrume. Die westliche Geschmackstheorie hat ihn lange übersehen, an asiatischen Tischen kannte man ihn schon immer.",
+  "group": "Mögliche Geschmacksarten"
+ },
+ "ax08": {
+  "n": "Kalzium",
+  "desc": "Das Kalzium in hartem Wasser und dunklem Blattgemüse, leicht bitter und leicht zusammenziehend. Ob es als Geschmack zählt, ist umstritten, doch die Zunge unterscheidet hartes Wasser deutlich von weichem.",
+  "group": "Mögliche Geschmacksarten"
+ },
+ "ax09": {
+  "n": "Alkalisch",
+  "desc": "Das glatte, seifige Gefühl eines hohen pH-Werts: alkalische Nudeln und Tausendjähriges Ei. Es wirkt eher wie eine Warnung des Tastsinns, dass Essen diesen pH-Wert nicht haben sollte.",
+  "group": "Mögliche Geschmacksarten"
+ },
+ "ax10": {
+  "n": "Schärfe",
+  "desc": "Das Brennen des Capsaicins, weitergeleitet von Schmerzrezeptoren statt vom Geschmackssinn. Es ist Schmerz, und der Mensch hat gelernt, ihn zu suchen.",
+  "group": "Chemästhesie"
+ },
+ "ax11": {
+  "n": "Stechend",
+  "desc": "Der Reiz, der in die Nase schießt: Senf, Wasabi und rohe Zwiebel. Er fährt vom Mund in die Nase und ist nach Sekunden verflogen.",
+  "group": "Chemästhesie"
+ },
+ "ax12": {
+  "n": "Kribbelnd",
+  "desc": "Das Schwirren von Szechuanpfeffer, eine Tastillusion bei etwa 50 Hertz. Die Lippen fühlen sich an, als stünden sie leicht unter Strom.",
+  "group": "Chemästhesie"
+ },
+ "ax13": {
+  "n": "Betäubend",
+  "desc": "Die Empfindung stumpft ab: Nelke und Menthol in hoher Dosis. Zahnärzte und Nelke nutzen es, um das Gefühl für eine Weile von der Bühne zu schicken.",
+  "group": "Chemästhesie"
+ },
+ "ax14": {
+  "n": "Kühlend",
+  "desc": "Menthol überlistet den Kälterezeptor; die Temperatur bleibt, die Kühle kommt. Eine der häufigsten Illusionen im Mund.",
+  "group": "Chemästhesie"
+ },
+ "ax15": {
+  "n": "Wärmend",
+  "desc": "Wärme ohne Brennen: Zimt, Ingwer und Alkohol in niedriger Dosis. Der gemeinsame Unterton von Alkohol und Wintergewürzen.",
+  "group": "Chemästhesie"
+ },
+ "ax16": {
+  "n": "Kohlensäure",
+  "desc": "Kohlendioxid, das auf der Zunge sticht, eine Säure, die man eher fühlt als schmeckt. Ein dreifacher Reiz aus Berührung, Säure und Klang.",
+  "group": "Chemästhesie"
+ },
+ "ax17": {
+  "n": "Eiskalt",
+  "desc": "Die niedrige Temperatur selbst; sie strafft das Aroma und bremst die Süße. Sie dämpft Süßes und Bitteres, deshalb enthalten Eisgetränke oft mehr Zucker.",
+  "group": "Temperatur"
+ },
+ "ax18": {
+  "n": "Heiß",
+  "desc": "Die hohe Temperatur selbst; sie treibt flüchtige Stoffe aus und verstärkt das Aroma. Sie macht Aromen lauter und Schärfe schärfer.",
+  "group": "Temperatur"
+ },
+ "ax19": {
+  "n": "Fettig",
+  "desc": "Das Umhüllende und Anhaltende des Fetts, neuerdings als sechster Geschmack vorgeschlagen. Ohne Fett bleibt von vielen Speisen nur das Gerippe.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax20": {
+  "n": "Adstringierend",
+  "desc": "Das Trockene und Zupackende, wenn Tannin sich an Speichelproteine bindet. Kein Geschmack, sondern ein plötzlicher Anstieg der Reibung im Mund.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax21": {
+  "n": "Austrocknend",
+  "desc": "Trockenheit, die den Speichel aufsaugt: Mehl und trockenes Brot. Sie lässt zum Wasserglas und zur Suppenschüssel greifen.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax22": {
+  "n": "Saftig",
+  "desc": "Flüssigkeit beim ersten Biss: Wassermelone und Honigpfirsich. Der unmittelbarste Beweis für Frische.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax23": {
+  "n": "Schlüpfrig",
+  "desc": "Das Gleiten von Schleimstoffen: Okra, Natto und Auster. Manche Kulturen schätzen es, andere schrecken davor zurück.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax24": {
+  "n": "Wachsig",
+  "desc": "Ein Fettfilm, der nicht schmilzt: Kakaobutter mit Fettreif und wachsige Schalen. Er wird oft als alt oder billig missdeutet.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax25": {
+  "n": "Kreidig",
+  "desc": "Unlösliches Pulver, das den Mund verklebt: Kalziumtablette und Matcha. Flüssiges wirkt dadurch schlecht verrührt, Festes nicht durchgegart.",
+  "group": "Oberfläche und Schmierung"
+ },
+ "ax26": {
+  "n": "Härte",
+  "desc": "Von Tofu bis Bonbon: wie viel Kraft der Biss braucht. Das erste Urteil beim Zubeißen; es entscheidet, wie weitergekaut wird.",
+  "group": "Mechanik"
+ },
+ "ax27": {
+  "n": "Knusprig",
+  "desc": "Bricht mit einem Geräusch: Chips und roher Apfel. Der Klang ist die halbe Sache; mit Kopfhörern sind Chips nicht mehr knusprig.",
+  "group": "Mechanik"
+ },
+ "ax28": {
+  "n": "Mürbe und blättrig",
+  "desc": "Schichten und Krümel, die bei der kleinsten Berührung zerfallen: Blätterteig und Mürbegebäck. Fett und Mehl in getrennten Lagen, die beim ersten Biss einstürzen.",
+  "group": "Mechanik"
+ },
+ "ax29": {
+  "n": "Federnd",
+  "desc": "Gibt nach und federt zurück: Fischbällchen und Reiskuchen. Ein Kernwort der ostasiatischen Texturästhetik; genau das meint Q.",
+  "group": "Mechanik"
+ },
+ "ax30": {
+  "n": "Zäh und kaufest",
+  "desc": "Will lange gekaut werden: Trockenfleisch und Mochi. Das zieht das Essen in die Länge und mit ihm die Freisetzung des Flavours.",
+  "group": "Mechanik"
+ },
+ "ax31": {
+  "n": "Klebrig",
+  "desc": "Klebt an Zähnen und Gaumen: Erdnussbutter und Toffee. Je länger man kaut, desto deutlicher wird es; die Textur, die man am schwersten loswird.",
+  "group": "Mechanik"
+ },
+ "ax32": {
+  "n": "Zähflüssig",
+  "desc": "Von Wasser bis Tahini: wie langsam es fließt. Es bremst das Tempo, mit dem der Flavour die Zunge erreicht.",
+  "group": "Mechanik"
+ },
+ "ax33": {
+  "n": "Gelartig",
+  "desc": "Fest gewordenes Wasser: Wackelpudding und Konjak. Es gibt dem Wasser eine Form und fast keinen Geschmack.",
+  "group": "Mechanik"
+ },
+ "ax34": {
+  "n": "Faserig",
+  "desc": "Fasern, die sich herauskauen lassen: Sellerie und Rinderbrust. Eine Erinnerung daran, dass dies einmal gelebt hat.",
+  "group": "Mechanik"
+ },
+ "ax35": {
+  "n": "Körnig",
+  "desc": "Sandige Teilchen: Steinzellen der Birne und sandige Bohnenpaste. In Maßen ist es Stil, im Übermaß Grobheit.",
+  "group": "Mechanik"
+ },
+ "ax36": {
+  "n": "Mehlig",
+  "desc": "Weich und bröselig: mehlige Kartoffel und gegarte Marone. Das Wasser ist gegangen, die Stärke geblieben.",
+  "group": "Mechanik"
+ },
+ "ax37": {
+  "n": "Luftig",
+  "desc": "Voller Luft: Biskuit und Soufflé. Luft ist die Hauptzutat und der Grund für die Leichtigkeit.",
+  "group": "Mechanik"
+ },
+ "ax38": {
+  "n": "Glatt",
+  "desc": "Kein Teilchen zu spüren: Velouté und seidige Schokolade. Die französische Küche sieht darin den Beweis für gutes Handwerk.",
+  "group": "Mechanik"
+ },
+ "ax39": {
+  "n": "Schmelzend",
+  "desc": "Wird im Mund von fest zu flüssig: Schokolade und Foie gras. Kakaobutter schmilzt knapp unter Körpertemperatur, und das ist kein Zufall.",
+  "group": "Phasenwechsel und Dynamik"
+ },
+ "ax40": {
+  "n": "Sich auflösend",
+  "desc": "Löst sich im Speichel auf: Zuckerwatte und Instantpulver. Die Süße kommt dadurch schnell und geht früh.",
+  "group": "Phasenwechsel und Dynamik"
+ },
+ "ax41": {
+  "n": "Platzend",
+  "desc": "Man beißt durch eine Haut, und die Flüssigkeit schießt heraus. Überraschung, eingebaut in die Struktur des Essens.",
+  "group": "Phasenwechsel und Dynamik"
+ },
+ "ax42": {
+  "n": "Fäden ziehend",
+  "desc": "Zieht lange Fäden: Mozzarella und karamellisierte Süßkartoffel. Es ist eine Vorstellung, der man zusieht, bevor man isst.",
+  "group": "Phasenwechsel und Dynamik"
+ },
+ "ax43": {
+  "n": "Nachhaltend",
+  "desc": "Der Film, der nach dem Schlucken bleibt. Er entscheidet, ob der nächste Bissen Verlangen oder Überdruss ist.",
+  "group": "Phasenwechsel und Dynamik"
+ },
+ "ax44": {
+  "n": "Zitrus",
+  "desc": "Schale und Saft von Orange, Zitrone und Pomelo, hell und schnell verflogen. Limonen ist das Rückgrat; fast jeder Eindruck von Frische beginnt hier."
+ },
+ "ax45": {
+  "n": "Beeren",
+  "desc": "Kleine Früchte von der Erdbeere bis zur Schwarzen Johannisbeere, süß mit saurer Kante. Die Brücke zwischen Frucht und Blüte, oft mit einem grünen Rand und etwas Säure."
+ },
+ "ax46": {
+  "n": "Tropische Früchte",
+  "desc": "Ananas, Mango und Kokosnuss: die Süße der Ester, die Weichheit von Sahne. Schwefelverbindungen und Lactone machen sie reifer und schwerer als Früchte gemäßigter Breiten."
+ },
+ "ax47": {
+  "n": "Stein- und Kernobst",
+  "desc": "Pfirsich, Aprikose, Apfel und Birne: der Samt der Lactone. Von unreif bis überreif in wenigen Tagen; keine Aromagruppe ist der Zeit so ausgeliefert."
+ },
+ "ax48": {
+  "n": "Trockenfrüchte",
+  "desc": "Frucht, konzentriert, nachdem das Wasser gegangen ist: Rosine, Dattel und Salzpflaume. Zeit und Oxidation schreiben frische Frucht um in Noten von Honig, Tee und Holz."
+ },
+ "ax49": {
+  "n": "Blumig",
+  "desc": "Von Jasmin über Rose bis Lavendel: die Sprache, in der Blüten ihre Bestäuber locken. Dieselbe Blüte kann in einer Konzentration süß sein und in einer anderen schwindlig machen."
+ },
+ "ax50": {
+  "n": "Grün",
+  "desc": "Gemähtes Gras und zerriebene Blätter: die herbe Frische der Aldehyde mit sechs Kohlenstoffatomen. Moleküle, die eine Pflanze bei Verletzung freisetzt und die der Mensch als Frische liest."
+ },
+ "ax51": {
+  "n": "Kräuterig",
+  "desc": "Basilikum, Minze und Kamille: die klare Bitterkeit von Küchen- und Heilkräutern. Das Regal zwischen Küche und Apotheke."
+ },
+ "ax52": {
+  "n": "Gemüse",
+  "desc": "Zwiebelgewächse, Kohl, Tomate und Wurzeln: der Grundton gekochter Speisen. Roh scharf und schwefelig, gegart süß und herzhaft."
+ },
+ "ax53": {
+  "n": "Pilzig und erdig",
+  "desc": "Pilze, nasse Erde und Moder; Geosmin, das an Regen erinnert. Seine Wahrnehmungsschwelle ist äußerst niedrig, ein paar Moleküle genügen, um einen Regenguss heraufzubeschwören."
+ },
+ "ax54": {
+  "n": "Holzig",
+  "desc": "Kiefernharz, Eichenfass und Leder, trocken und lang anhaltend. Der Geruch von Harz und Tannin; Reifung und Fass borgen beide davon."
+ },
+ "ax55": {
+  "n": "Süße Gewürze",
+  "desc": "Zimt, Nelke, Vanille und Anis, die warmen Gewürze. Süß sind sie selbst nicht, sie haben nur zu lange neben dem Zucker gesessen."
+ },
+ "ax56": {
+  "n": "Scharfe Gewürze",
+  "desc": "Chili, Pfeffer, Ingwer und Kreuzkümmel, die Gewürze mit Biss. Neben dem Duft bringen sie Berührung mit; Nase und Trigeminusnerv arbeiten zusammen."
+ },
+ "ax57": {
+  "n": "Nussig",
+  "desc": "Mandel, Erdnuss und Sesam: die Pyrazinnote des Röstens. Roh sind sie blass; erst das Rösten und seine Pyrazine geben ihnen Charakter."
+ },
+ "ax58": {
+  "n": "Gebacken und geröstet",
+  "desc": "Brot, Reis, Kaffee und Frittiertes: was die Maillard-Reaktion hervorbringt. Zucker trifft in der Hitze auf Aminosäuren; eines der ersten Aromen, die der Mensch gezähmt hat."
+ },
+ "ax59": {
+  "n": "Karamell",
+  "desc": "Das braune Aroma erhitzten Zuckers: Honig, Ahorn und Toffee. Es braucht nur Zucker und Feuer, das einfachste und am weitesten verbreitete süße Aroma."
+ },
+ "ax60": {
+  "n": "Milchig",
+  "desc": "Milch, Sahne und Käse: der Geruch von Fett und Milchsäure. Von frisch über gesäuert bis gereift, ein Rohstoff, der drei Welten umspannt."
+ },
+ "ax61": {
+  "n": "Fermentiert",
+  "desc": "Wein, Essig, Sojasauce und Tee: von Mikroben umgeschriebene Aromen. Verfall, zum Flavour gezähmt."
+ },
+ "ax62": {
+  "n": "Fleischig",
+  "desc": "Braten, Brühe und Tier: vom Appetit bis zum Körpergeruch. Fett, Blut und Maillard-Reaktion zusammen; zugleich die Gruppe, die am leichtesten in Ekel umschlägt."
+ },
+ "ax63": {
+  "n": "Rauchig",
+  "desc": "Holzrauch, Tabak, Räucherwerk und Angebranntes: was das Verbrennen hinterlässt. Der Geruch von Phenolen, Konservierung und Erinnerung zugleich."
+ },
+ "ax64": {
+  "n": "Maritim und mineralisch",
+  "desc": "Meeresbrise, Fisch, Feuerstein und Petrol: das Salzige und das Mineralische. Bromphenole und Dimethylsulfid erinnern an die Küste, Mineralisches und Petrol kommen aus Gestein und Alterung."
+ },
+ "ax65": {
+  "n": "Intensität",
+  "desc": "Wie stark ein Geschmack oder Aroma ist, von fade bis intensiv. Viele Sprachen belassen es bei schwach und stark; das Hochchinesische hat an beiden Enden eine fein abgestufte Reihe von Wörtern."
+ },
+ "ax66": {
+  "n": "Körper und Rundung",
+  "desc": "Gewicht und Kanten eines Flavours im Mund: voll, nicht dünn; rund, nicht rau. Nah an Kokumi, aber auf das Gesamtgefühl bezogen, vor allem bei Tee, Spirituosen und Brühen."
+ },
+ "ax67": {
+  "n": "Balance und Vielschichtigkeit",
+  "desc": "Ob die Geschmackseindrücke einer Speise zueinander passen und ob sie sich in Schichten entfalten."
+ },
+ "ax68": {
+  "n": "Zeitlicher Verlauf",
+  "desc": "Wie sich ein Flavour mit der Zeit verändert: beim ersten Kontakt im Mund, nach dem Schlucken und in dem, was in Mund und Rachen bleibt. Wörter wie huigan und houyun benennen diese Strecke."
+ },
+ "ax69": {
+  "n": "Wirkung auf das Essen",
+  "desc": "Was ein Flavour mit dem Essen selbst macht: Er regt den Appetit an, trägt den Reis, nimmt Schwere, zieht ein. Benannt wird das Ergebnis, nicht die Empfindung."
+ },
+ "ax70": {
+  "n": "Oberbegriffe und Gefallen",
+  "desc": "Sammelbegriffe für Geschmack und Geruch sowie Wörter, die nur angenehm von unangenehm trennen, ohne auf eine Quelle zu verweisen, etwa xiang und chou."
+ },
+ "ax71": {
+  "n": "Reifung und Alterung",
+  "desc": "Der Flavour, den Lagerung und Reifung bringen, willkommen als Reifearoma oder unwillkommen als Altton."
+ },
+ "ax72": {
+  "n": "Sauberer, frischer Biss",
+  "desc": "Ein Biss, der sauber und zügig ist, ohne zu kleben oder zu bremsen. Weder knackig noch schlüpfrig, sondern die Frische, die beide teilen können; das Englische hat kein Wort dafür.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax73": {
+  "n": "Zartheit und Garpunkt",
+  "desc": "Die Linie von zart bis zäh, bestimmt von Feuchtigkeit, Fasern und Gargrad; mehr als nur Härte.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax74": {
+  "n": "Dichte und Zusammenhalt",
+  "desc": "Wie fest ein Lebensmittel zusammenhält: kompakt und dicht am einen Ende, locker oder verklumpt am anderen.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax75": {
+  "n": "Feuchte",
+  "desc": "Die angenehme Saftigkeit von Speisen, die weder trocken sind noch Saft verlieren.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax76": {
+  "n": "Verlorene Knusprigkeit",
+  "desc": "Was geschieht, wenn einst Knuspriges Feuchtigkeit zieht oder zu lange liegt und ledrig oder lasch wird.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax77": {
+  "n": "Kaurückstand",
+  "desc": "Ob am Ende des Kauens Fasern und Stückchen im Mund bleiben. Bleibt nichts, ist das ein Lob, bleibt viel, ein Mangel.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax78": {
+  "n": "Schluckbarkeit",
+  "desc": "Ob Essen leicht hinuntergeht oder im Hals stecken bleibt.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax79": {
+  "n": "Kontrast in einem Bissen",
+  "desc": "Außen und innen von gegensätzlicher Textur, in einem Bissen zugleich gespürt. Das Hochchinesische benennt das mit Ausdrücken aus vier Schriftzeichen.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax80": {
+  "n": "Bissgeräusch",
+  "desc": "Das Geräusch beim Beißen und Kauen; das Hochchinesische verwendet die Lautwörter selbst als Texturwörter.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax81": {
+  "n": "Salzgrad",
+  "desc": "Ob das Salz fehlt, stimmt oder zu viel ist, samt der beliebten Abstufungen zu beiden Seiten. Beurteilt wird das Abschmecken, nicht eine Art von Salzigkeit.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax82": {
+  "n": "Nicht süß",
+  "desc": "Fehlende Süße als eigene Qualität: ein Wein mit wenig Restzucker, ungesüßter Kaffee, eine herzhafte Pastete.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax83": {
+  "n": "Geschmack des Wassers",
+  "desc": "Wie Wasser selbst schmeckt, von frisch und klar über hart und brackig bis zu Salzlauge, die ins Bittere kippt.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax84": {
+  "n": "Zimmertemperatur",
+  "desc": "Weder gekühlt noch erwärmt. Beim Bestellen von Wasser oder Wein eine eigene Wahl neben kalt.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax85": {
+  "n": "Kratzige Herbheit",
+  "desc": "Die Herbheit von unzureichend vorbehandelten Bambussprossen, Taro oder Wildgemüse: bitter und zusammenziehend, mit einem Prickeln auf der Zunge und einem Kratzen im Hals.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax86": {
+  "n": "In Flüssigkeit aufgequollen",
+  "desc": "Was mit Nudeln, Brot oder Teig geschieht, die in Flüssigkeit liegen bleiben: Sie quellen, erschlaffen und verlieren ihren Biss.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax87": {
+  "n": "Allgemeine Texturbegriffe",
+  "desc": "Sammelbegriffe für Textur, manche nach Zähnen, Zunge und Mund unterteilt. Welche Textur gemeint ist, sagen sie nicht.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax88": {
+  "n": "Feuchte von Reis und Teig",
+  "desc": "Wie viel Wasser in gekochtem Reis oder Teig steckt: zu trocken und fest, genau richtig oder nass und pappig.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax89": {
+  "n": "Roher Tiergeruch",
+  "desc": "Der gemeinsame Geruch von rohem Fisch, Geflügel, Fleisch, Ei und Blut, den man beim Kochen zu beseitigen sucht. Die Grundlage trennt ihn nach Quelle, diese Sprachen behandeln ihn als einen.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax90": {
+  "n": "Ausbreitung und Verweilen eines Dufts",
+  "desc": "Wie ein Geruch kommt, sich ausbreitet und verweilt: ein Hauch im Wind, ein Schwall ins Gesicht, ein ganzer Raum erfüllt.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax91": {
+  "n": "Klar oder schwer",
+  "desc": "Ob ein Essen den Mund sauber und leicht zurücklässt oder ob Fett, Zucker und Würze länger bleiben als erwünscht. Es geht weder um Intensität noch einfach um die Fettmenge.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax92": {
+  "n": "Sauer, scharf und salzig zugleich",
+  "desc": "Saures, Scharfes, Salziges und Gewürze kommen gemeinsam an, sodass man mit den Lippen schmatzt und mehr will. Ein ganzer Flavourtyp, nicht ein einzelner Geschmack.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax93": {
+  "n": "Wohltat im Körper",
+  "desc": "Die Entspannung in Brust und Magen, die ein Essen, meist eine heiße Brühe, nach dem Schlucken bringt. Es ist die Antwort des Körpers.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax94": {
+  "n": "Wärmende oder kühlende Natur",
+  "desc": "Ob ein Lebensmittel nach örtlicher Auffassung den Körper nach dem Essen erhitzt oder kühlt, unabhängig von Temperatur und Schärfe. Eine Ernährungsvorstellung, kein Messwert.",
+  "group": "Von den Sprachen ergänzt"
+ },
+ "ax00.s0": {
+  "n": "Zucker",
+  "desc": "Saccharose, Fructose und Glucose: die Süße selbst."
+ },
+ "ax00.s1": {
+  "n": "Zuckeralkohole und Süßstoffe",
+  "desc": "Moleküle, die den Süßrezeptor auslösen, ohne Zucker zu sein."
+ },
+ "ax00.s2": {
+  "n": "Arten der Süße",
+  "desc": "Von klar bis pappsüß: die Wege, die Süße nehmen kann."
+ },
+ "ax01.s0": {
+  "n": "Organische Säuren",
+  "desc": "Zitronen-, Äpfel- und Milchsäure: die Moleküle des Sauren."
+ },
+ "ax01.s1": {
+  "n": "Quellen der Säure",
+  "desc": "Frucht, Essig und Gärung: woher die Säure kommt."
+ },
+ "ax01.s2": {
+  "n": "Zusammenziehend sauer",
+  "desc": "Viel Säure strafft die Schleimhaut; anders als bei der Adstringenz steigt die Reibung nicht."
+ },
+ "ax01.s3": {
+  "n": "Arten der Säure",
+  "desc": "Spitz, weich, nachklingend: der Umriss einer Säure."
+ },
+ "ax02.s0": {
+  "n": "Bitterstoffe",
+  "desc": "Chinin, Koffein und Tannin: die Moleküle des Bitteren."
+ },
+ "ax02.s1": {
+  "n": "Quellen des Bitteren",
+  "desc": "Kaffee, Tee, dunkle Schokolade und Bittermelone."
+ },
+ "ax02.s2": {
+  "n": "Arten der Bitterkeit",
+  "desc": "Klar, ins Süße drehend, nachklingend: wohin die Bitterkeit geht."
+ },
+ "ax03.s0": {
+  "n": "Salze",
+  "desc": "Natriumchlorid, Kaliumchlorid, Meersalz und Fleur de Sel."
+ },
+ "ax03.s1": {
+  "n": "Quellen des Salzigen",
+  "desc": "Salzlake, Pökelfleisch und Käse."
+ },
+ "ax03.s2": {
+  "n": "Arten der Salzigkeit",
+  "desc": "Von leicht gesalzen bis versalzen; salzig mit Umami, salzig mit süß."
+ },
+ "ax04.s0": {
+  "n": "Umami-Stoffe",
+  "desc": "Mononatriumglutamat, Inosinat und Guanylat: die Moleküle des Umami."
+ },
+ "ax04.s1": {
+  "n": "Quellen des Umami",
+  "desc": "Kombu, Tomate, Parmesan, Fischsauce und Reifung."
+ },
+ "ax04.s2": {
+  "n": "Arten des Umami",
+  "desc": "Voll, speicheltreibend, lang im Abgang."
+ },
+ "ax05.s0": {
+  "n": "Typische Reize",
+  "desc": "Gamma-Glutamylpeptide und Glutathion; gereifter Käse, Jakobsmuschel und lange gesiedeter Fond."
+ },
+ "ax06.s0": {
+  "n": "Typische Reize",
+  "desc": "Eisensulfat, Kupfersulfat, Blut, Konservendose und Nachgeschmack von Süßstoff."
+ },
+ "ax07.s0": {
+  "n": "Typische Reize",
+  "desc": "Maltodextrin, gekochter Reis, Brotkrume und Kartoffel."
+ },
+ "ax08.s0": {
+  "n": "Typische Reize",
+  "desc": "Kalziumlactat, Kalziumchlorid, hartes Wasser, Grünkohl und Spinat."
+ },
+ "ax09.s0": {
+  "n": "Typische Reize",
+  "desc": "Natron, alkalische Nudeln, Tausendjähriges Ei und Seifigkeit."
+ },
+ "ax10.s0": {
+  "n": "Quellen der Schärfe",
+  "desc": "Capsaicin, Piperin, Gingerol, Allicin und starker Alkohol."
+ },
+ "ax10.s1": {
+  "n": "Schärfegrade",
+  "desc": "Von mild bis feurig."
+ },
+ "ax10.s2": {
+  "n": "Wo es brennt",
+  "desc": "Vorn, langsam aufbauend, im Hals, an den Lippen."
+ },
+ "ax11.s0": {
+  "n": "Typische Reize",
+  "desc": "Allylisothiocyanat, Zimtaldehyd, Acrolein und Zwiebelsulfide."
+ },
+ "ax12.s0": {
+  "n": "Quellen des Kribbelns",
+  "desc": "Szechuanpfeffer, Parakresse und Sanshool."
+ },
+ "ax12.s1": {
+  "n": "Arten des Kribbelns",
+  "desc": "Lippen, Zunge, elektrisch."
+ },
+ "ax13.s0": {
+  "n": "Typische Reize",
+  "desc": "Eugenol, Benzocain und hoch dosiertes Menthol."
+ },
+ "ax14.s0": {
+  "n": "Kühlstoffe",
+  "desc": "Menthol, Eucalyptol, WS-3, WS-23 und Borneol."
+ },
+ "ax14.s1": {
+  "n": "Arten der Kühle",
+  "desc": "Kühle Zunge, kühler Hals, erst kühl, dann süß."
+ },
+ "ax15.s0": {
+  "n": "Typische Reize",
+  "desc": "Vanillylbutylether, milder Zimt, mäßiger Alkohol und milder Ingwer."
+ },
+ "ax16.s0": {
+  "n": "Quellen des Prickelns",
+  "desc": "Kohlensäurehaltige Getränke, Schaumwein, Bier und Knisterbrause."
+ },
+ "ax16.s1": {
+  "n": "Arten des Prickelns",
+  "desc": "Fein, grob, stechend, cremig."
+ },
+ "ax17.s0": {
+  "n": "Kältegrade",
+  "desc": "Eiskalt, gekühlt, kühl."
+ },
+ "ax17.s1": {
+  "n": "Formen der Kälte",
+  "desc": "Eiswürfel, geschabtes Eis, kalte Getränke und kalte Nudeln."
+ },
+ "ax18.s0": {
+  "n": "Wärmegrade",
+  "desc": "Warm, heiß, brühend heiß."
+ },
+ "ax18.s1": {
+  "n": "Formen der Wärme",
+  "desc": "Heiße Suppe, heißer Tee, warme Milch, Feuertopf."
+ },
+ "ax19.s0": {
+  "n": "Quellen des Fetts",
+  "desc": "Butter, Schmalz, Olivenöl, Schweinebauch und Avocado."
+ },
+ "ax19.s1": {
+  "n": "Oleogustus",
+  "desc": "Der Geschmack freier Fettsäuren selbst: Ölsäure, Linolsäure und oxidiertes Fett."
+ },
+ "ax19.s2": {
+  "n": "Cremig",
+  "desc": "Fett, Viskosität und eine feine Emulsion zusammen."
+ },
+ "ax19.s3": {
+  "n": "Arten des Fetten",
+  "desc": "Ölig, umhüllend, anhaltend, fettig."
+ },
+ "ax20.s0": {
+  "n": "Quellen der Adstringenz",
+  "desc": "Rotweintannin, Teecatechine, unreife Kaki, Alaun und Walnusshaut."
+ },
+ "ax20.s1": {
+  "n": "Arten der Adstringenz",
+  "desc": "Kreidig, zusammenziehend, seidiges Tannin."
+ },
+ "ax21.s0": {
+  "n": "Typische Reize",
+  "desc": "Mehl, trockenes Brot, Kakaopulver und Proteinpulver."
+ },
+ "ax22.s0": {
+  "n": "Typische Reize",
+  "desc": "Wassermelone, Orange, saftiges Steak, Honigpfirsich und Tomate."
+ },
+ "ax23.s0": {
+  "n": "Typische Reize",
+  "desc": "Okra, Natto, geriebene Yamswurzel, Auster, Kelp und Schwalbennest."
+ },
+ "ax24.s0": {
+  "n": "Typische Reize",
+  "desc": "Fettreif der Kakaobutter, wachsige Apfelschale, Kaffeeweißer und Lippenstiftgefühl."
+ },
+ "ax25.s0": {
+  "n": "Typische Reize",
+  "desc": "Kalziumtablette, Proteinpulver, rohe Stärke und Matchapulver."
+ },
+ "ax26.s0": {
+  "n": "Typische Reize",
+  "desc": "Weich: Tofu und Pudding; hart: Bonbons und Nüsse."
+ },
+ "ax27.s0": {
+  "n": "Typische Reize",
+  "desc": "Kartoffelchips, Cracker, roher Apfel, frittierte Hähnchenhaut und Gurke."
+ },
+ "ax28.s0": {
+  "n": "Typische Reize",
+  "desc": "Blätterteig, chinesisches Mürbegebäck, Keks und Croissant."
+ },
+ "ax29.s0": {
+  "n": "Typische Reize",
+  "desc": "Fischbällchen, Rindersehnenbällchen, Reiskuchen, Fruchtgummi und Udon."
+ },
+ "ax30.s0": {
+  "n": "Typische Reize",
+  "desc": "Rindertrockenfleisch, Kalmar, Mochi, Bagel und Nougat."
+ },
+ "ax31.s0": {
+  "n": "Typische Reize",
+  "desc": "Klebreis, Erdnussbutter, Toffee und Honig."
+ },
+ "ax32.s0": {
+  "n": "Typische Reize",
+  "desc": "Wasser, Milch, Sirup, Kondensmilch und Tahini."
+ },
+ "ax33.s0": {
+  "n": "Typische Reize",
+  "desc": "Wackelpudding, Konjak, Grasgelee, Guilinggao und Agar."
+ },
+ "ax34.s0": {
+  "n": "Typische Reize",
+  "desc": "Sellerie, Rinderbrust, Ananas, Zuckerrohr und Mangokern."
+ },
+ "ax35.s0": {
+  "n": "Typische Reize",
+  "desc": "Steinzellen der Birne, grober Zucker, Sesampaste und sandige Bohnenpaste."
+ },
+ "ax36.s0": {
+  "n": "Typische Reize",
+  "desc": "Mehlige Kartoffel, gegarte Marone, mehliger Apfel und gekochte Bohnen."
+ },
+ "ax37.s0": {
+  "n": "Typische Reize",
+  "desc": "Biskuit, Mousse, Soufflé und Baiser."
+ },
+ "ax38.s0": {
+  "n": "Typische Reize",
+  "desc": "Velouté, Frischkäse, Mayonnaise und seidige Schokolade."
+ },
+ "ax39.s0": {
+  "n": "Typische Reize",
+  "desc": "Schokolade, fettes Schweinefleisch und Foie gras."
+ },
+ "ax40.s0": {
+  "n": "Typische Reize",
+  "desc": "Zuckerwatte, Würfelzucker, Instantpulver und essbares Reispapier."
+ },
+ "ax41.s0": {
+  "n": "Typische Reize",
+  "desc": "Platzende Boba-Perlen, Rogen, Suppenteigtasche, Weintraube und flüssiger Käse."
+ },
+ "ax42.s0": {
+  "n": "Typische Reize",
+  "desc": "Mozzarella, karamellisierte Süßkartoffel, Maltosesirup und Reiskuchen."
+ },
+ "ax43.s0": {
+  "n": "Typische Reize",
+  "desc": "Sirupfilm, Ölfilm, Tannin im Nachgeschmack und Belag von Suppe."
+ },
+ "ax44.s0": {
+  "n": "Süßorange",
+  "desc": "Das Fruchtfleisch von Orange und Mandarine, eher süß als sauer."
+ },
+ "ax44.s1": {
+  "n": "Zitrone",
+  "desc": "Die scharfe, saure Helligkeit von Zitronenschale und Zitronensaft."
+ },
+ "ax44.s2": {
+  "n": "Limette",
+  "desc": "Grüner und bitterer als Zitrone."
+ },
+ "ax44.s3": {
+  "n": "Grapefruit und Pomelo",
+  "desc": "Grapefruit und Pomelo, die großen Zitrusfrüchte mit bitterem Einschlag."
+ },
+ "ax44.s4": {
+  "n": "Rund um Zitrus",
+  "desc": "Limonen und Produkte, die nach Zitrus riechen sollen."
+ },
+ "ax45.s0": {
+  "n": "Rote Beeren",
+  "desc": "Erdbeere, Himbeere und Kirsche: die rote Süße."
+ },
+ "ax45.s1": {
+  "n": "Schwarze Beeren",
+  "desc": "Brombeere, Schwarze Johannisbeere und Heidelbeere: tiefer und dunkler."
+ },
+ "ax45.s2": {
+  "n": "Wild- und andere Beeren",
+  "desc": "Sanddorn, Goji und Preiselbeere: die selteneren wilden Beeren."
+ },
+ "ax45.s3": {
+  "n": "Trauben",
+  "desc": "Von der hellen Traube bis zum Muskateller."
+ },
+ "ax45.s4": {
+  "n": "Verarbeitete Beeren",
+  "desc": "Beeren als Likör, Konfitüre und Getränk."
+ },
+ "ax46.s0": {
+  "n": "Tropische Früchte",
+  "desc": "Ananas, Mango und Passionsfrucht: eine von Estern geprägte Süße."
+ },
+ "ax46.s1": {
+  "n": "Kokosnuss",
+  "desc": "Die sahnige Lactonnote von Kokosfleisch und Kokosmilch."
+ },
+ "ax46.s2": {
+  "n": "Banane",
+  "desc": "Die Bananennote von Isoamylacetat, grün und reif."
+ },
+ "ax46.s3": {
+  "n": "Melonen",
+  "desc": "Cantaloupe und Wassermelone: wässrige, leichte Süße."
+ },
+ "ax46.s4": {
+  "n": "Tropisches verarbeitet und Aromastoffe",
+  "desc": "Getrocknete Tropenfrüchte, Desserts und die Moleküle, die sie nachahmen."
+ },
+ "ax47.s0": {
+  "n": "Steinobst",
+  "desc": "Pfirsich, Aprikose, Pflaume und Kirsche: die samtigen Früchte mit Stein."
+ },
+ "ax47.s1": {
+  "n": "Kernobst",
+  "desc": "Apfel, Birne und Quitte: die knackigen Früchte mit Kernen."
+ },
+ "ax47.s2": {
+  "n": "Verarbeitetes Steinobst",
+  "desc": "Obstkuchen, Konfitüren und der Geruch eines Obstgartens."
+ },
+ "ax48.s0": {
+  "n": "Rosinen und Trockenfrüchte",
+  "desc": "Trauben, Feigen und Aprikosen, durch Trocknen konzentriert."
+ },
+ "ax48.s1": {
+  "n": "Datteln und Jujuben",
+  "desc": "Die honigartige Süße von Jujube, Dattel und getrockneter Longan."
+ },
+ "ax48.s2": {
+  "n": "Saure Trockenfrüchte",
+  "desc": "Salzpflaume, Räucherpflaume und Weißdorn: die salzig-sauren Trockenfrüchte."
+ },
+ "ax48.s3": {
+  "n": "Trockenfrüchte in Gebäck und Wein",
+  "desc": "Früchtekuchen, Sherry und das Aroma gereifter Frucht."
+ },
+ "ax49.s0": {
+  "n": "Weiße Blüten",
+  "desc": "Jasmin, Gardenie und Orangenblüte: die berauschenden weißen Blütendüfte."
+ },
+ "ax49.s1": {
+  "n": "Rose und rosa Blüten",
+  "desc": "Die Rose und ihr Wasser, ihr Öl und ihre Süßigkeiten."
+ },
+ "ax49.s2": {
+  "n": "Violette und blaue Blüten",
+  "desc": "Lavendel, Veilchen und Iris: die kühlen, pudrigen Blütendüfte."
+ },
+ "ax49.s3": {
+  "n": "Gelbe und honigartige Blüten",
+  "desc": "Osmanthus, Linde und Mimose: Blütendüfte mit Honig darin."
+ },
+ "ax49.s4": {
+  "n": "Würzige Blüten",
+  "desc": "Nelke, Geranie und Chrysantheme: Blütendüfte mit würziger Kante."
+ },
+ "ax49.s5": {
+  "n": "Blumige Produkte",
+  "desc": "Die Blüten in Parfüm, Seife und Puder."
+ },
+ "ax49.s6": {
+  "n": "Blumige Aromastoffe",
+  "desc": "Linalool, Geraniol und die anderen Moleküle, aus denen eine Blütennote entsteht."
+ },
+ "ax50.s0": {
+  "n": "Frisches Gras",
+  "desc": "Frisch gemähtes Gras und Heu."
+ },
+ "ax50.s1": {
+  "n": "Grüne Blätter",
+  "desc": "Das Grün zerriebener Blätter und Stängel."
+ },
+ "ax50.s2": {
+  "n": "Grün und unreif",
+  "desc": "Gurke, grüne Tomate und unreifes Obst."
+ },
+ "ax50.s3": {
+  "n": "Grüne Aromastoffe",
+  "desc": "cis-3-Hexenol und Hexanal: die Moleküle des Grünen."
+ },
+ "ax50.s4": {
+  "n": "Weiteres Grün",
+  "desc": "Hecke, Aloe und Sukkulenten: andere Pflanzendüfte."
+ },
+ "ax51.s0": {
+  "n": "Mediterrane Kräuter",
+  "desc": "Basilikum, Thymian und Rosmarin: die Küchenkräuter."
+ },
+ "ax51.s1": {
+  "n": "Minzen",
+  "desc": "Minze und die Kühle des Menthols."
+ },
+ "ax51.s2": {
+  "n": "Asiatische Kräuter",
+  "desc": "Shiso, Zitronengras und Pandan: die Kräuter asiatischer Küchen."
+ },
+ "ax51.s3": {
+  "n": "Heilkräuter und Kräutertees",
+  "desc": "Süßholzwurzel, Ginseng und der Geruch einer Kräuterapotheke."
+ },
+ "ax51.s4": {
+  "n": "Kräuterprodukte",
+  "desc": "Pesto, Kräuterbutter und Kräuterlikör."
+ },
+ "ax52.s0": {
+  "n": "Zwiebelgewächse",
+  "desc": "Zwiebel, Knoblauch und Schnittlauch: die schwefelige Schärfe."
+ },
+ "ax52.s1": {
+  "n": "Kohlgewächse",
+  "desc": "Weißkohl, Brokkoli und Blattsenf: der Schwefel der Kreuzblütler."
+ },
+ "ax52.s2": {
+  "n": "Wurzeln und Knollen",
+  "desc": "Karotte, Kartoffel und Süßkartoffel: die unter der Erde gewachsene Süße."
+ },
+ "ax52.s3": {
+  "n": "Fruchtgemüse und Hülsenfrüchte",
+  "desc": "Tomate, Aubergine, Paprika und Bohnen."
+ },
+ "ax52.s4": {
+  "n": "Blattgemüse",
+  "desc": "Spinat, Salat und Sellerie: grüne Blätter."
+ },
+ "ax52.s5": {
+  "n": "Weiteres Gemüse",
+  "desc": "Spargel, Olive, Tofu und Gemüsebrühe."
+ },
+ "ax53.s0": {
+  "n": "Pilze",
+  "desc": "Vom frischen Champignon bis zu getrocknetem Steinpilz und Trüffel."
+ },
+ "ax53.s1": {
+  "n": "Erde und Boden",
+  "desc": "Nasse Erde, Humus und das Geosmin des Regens."
+ },
+ "ax53.s2": {
+  "n": "Erdige Wurzeln",
+  "desc": "Rote Bete, Patschuli und Vetiver: die Erde in den Wurzeln."
+ },
+ "ax53.s3": {
+  "n": "Muffig und alt",
+  "desc": "Moder, Korkfehler und Keller."
+ },
+ "ax53.s4": {
+  "n": "Weiteres Erdiges",
+  "desc": "Höhle, Regenwald und Kompost."
+ },
+ "ax54.s0": {
+  "n": "Nadelholz und Harz",
+  "desc": "Kiefernnadel, Harz und Zypresse: der Duft der Nadelbäume."
+ },
+ "ax54.s1": {
+  "n": "Holz",
+  "desc": "Frisch gesägtes Holz, Eichenfass und Zeder."
+ },
+ "ax54.s2": {
+  "n": "Holznoten",
+  "desc": "Guajak, Eichenmoos und Santalol: die Hölzer der Parfümeure."
+ },
+ "ax54.s3": {
+  "n": "Leder und Materialien",
+  "desc": "Leder, Sattel und Zigarrenkiste."
+ },
+ "ax54.s4": {
+  "n": "Weiteres Holziges",
+  "desc": "Wald, Holzstapel und Sägewerk."
+ },
+ "ax55.s0": {
+  "n": "Zimt und Nelke",
+  "desc": "Die Wärme von Zimtaldehyd und Eugenol."
+ },
+ "ax55.s1": {
+  "n": "Anisfamilie",
+  "desc": "Sternanis, Fenchelsamen und Lakritz: süß und würzig."
+ },
+ "ax55.s2": {
+  "n": "Vanille",
+  "desc": "Vanilleschote, Tonkabohne und Safran."
+ },
+ "ax55.s3": {
+  "n": "Gewürzmischungen",
+  "desc": "Mischungen für Lebkuchen, Fünf Gewürze und Glühwein."
+ },
+ "ax55.s4": {
+  "n": "Produkte mit süßen Gewürzen",
+  "desc": "Apfel mit Zimt, Gewürztee und Gewürzkekse."
+ },
+ "ax56.s0": {
+  "n": "Chili",
+  "desc": "Von frischer Chili bis zu geräuchertem Paprika."
+ },
+ "ax56.s1": {
+  "n": "Pfeffer",
+  "desc": "Schwarzer und weißer Pfeffer und das Schwirren von Szechuanpfeffer."
+ },
+ "ax56.s2": {
+  "n": "Ingwer und Rhizome",
+  "desc": "Ingwer, Galgant und Kurkuma."
+ },
+ "ax56.s3": {
+  "n": "Samengewürze",
+  "desc": "Kreuzkümmel, Bockshornklee und Currypulver."
+ },
+ "ax56.s4": {
+  "n": "Scharf und stechend",
+  "desc": "Ammoniak, Meerrettich und die Schärfe, die in die Nase fährt."
+ },
+ "ax57.s0": {
+  "n": "Baumnüsse",
+  "desc": "Mandel, Walnuss, Haselnuss und Pistazie."
+ },
+ "ax57.s1": {
+  "n": "Erdnüsse und Hülsenfrüchte",
+  "desc": "Erdnuss, Erdnussbutter und Sojabohne."
+ },
+ "ax57.s2": {
+  "n": "Samen und Öle",
+  "desc": "Sesam, Sonnenblumenkerne und die daraus gepressten Öle."
+ },
+ "ax57.s3": {
+  "n": "Zustände der Nuss",
+  "desc": "Roh, geröstet, ranzig: die Zustände einer Nuss."
+ },
+ "ax58.s0": {
+  "n": "Brot und Getreide",
+  "desc": "Brotkruste, Toast und gedämpftes Brötchen."
+ },
+ "ax58.s1": {
+  "n": "Reis und Zerealien",
+  "desc": "Gekochter Reis, Reiskruste, Popcorn und Hafer."
+ },
+ "ax58.s2": {
+  "n": "Kaffee und Kakao",
+  "desc": "Röstkaffee, Espresso und Kakao."
+ },
+ "ax58.s3": {
+  "n": "Frittiert und gebraten",
+  "desc": "Pommes frites, Frittiertes und Pizza."
+ },
+ "ax58.s4": {
+  "n": "Feingebäck",
+  "desc": "Mondkuchen, Scone, Butterkeks und Lebkuchen."
+ },
+ "ax59.s0": {
+  "n": "Karamell",
+  "desc": "Karamell von hell bis dunkel, Toffee und Butterscotch."
+ },
+ "ax59.s1": {
+  "n": "Zucker und Sirup",
+  "desc": "Brauner Zucker, Ahornsirup und Melasse."
+ },
+ "ax59.s2": {
+  "n": "Honig",
+  "desc": "Honig, Honigwabe und Met."
+ },
+ "ax59.s3": {
+  "n": "Süßwaren",
+  "desc": "Bonbons, Marshmallow und Fruchtgummi."
+ },
+ "ax59.s4": {
+  "n": "Karamellisierte Speisen",
+  "desc": "Karamellisierte Zwiebel, gegrillte Ananas und karamellisierte Süßkartoffel."
+ },
+ "ax59.s5": {
+  "n": "Karamellige Aromastoffe",
+  "desc": "Maltol und Furaneol: die Moleküle des Karamells."
+ },
+ "ax60.s0": {
+  "n": "Milch und Sahne",
+  "desc": "Milch, Milchpulver, Kondensmilch und Sahne."
+ },
+ "ax60.s1": {
+  "n": "Käse",
+  "desc": "Von Frischkäse bis zu Blauschimmel und gereiftem Hartkäse."
+ },
+ "ax60.s2": {
+  "n": "Joghurt und Sauermilch",
+  "desc": "Joghurt, Kefir und Buttermilch: die Milchsäurenote."
+ },
+ "ax60.s3": {
+  "n": "Milchdesserts und Milchgetränke",
+  "desc": "Eiscreme, Milchtee, Latte und Vanillecreme."
+ },
+ "ax60.s4": {
+  "n": "Pflanzendrinks",
+  "desc": "Sojadrink, Haferdrink und Cashewdrink."
+ },
+ "ax61.s0": {
+  "n": "Wein und vergorene Früchte",
+  "desc": "Rot- und Weißwein, Champagner und Hefesatz."
+ },
+ "ax61.s1": {
+  "n": "Reiswein und Baijiu",
+  "desc": "Shaoxing-Wein, Sake und die Aromatypen des Baijiu."
+ },
+ "ax61.s2": {
+  "n": "Spirituosen",
+  "desc": "Whisky, Rum, Weinbrand und Gin."
+ },
+ "ax61.s3": {
+  "n": "Bier und Hefe",
+  "desc": "Lager, IPA, Stout und Hefe."
+ },
+ "ax61.s4": {
+  "n": "Essig und Eingelegtes",
+  "desc": "Essige, Kimchi und saure Gurken."
+ },
+ "ax61.s5": {
+  "n": "Fermentiertes aus Soja und Bohnen",
+  "desc": "Sojasauce, Miso, fermentierte schwarze Bohnen und fermentierter Tofu."
+ },
+ "ax61.s6": {
+  "n": "Tee",
+  "desc": "Grüner Tee, Oolong, schwarzer Tee und Dunkeltee."
+ },
+ "ax61.s7": {
+  "n": "Lösungsmittel und Reduktion",
+  "desc": "Ethylacetat, Aceton und Schwefelwasserstoff: Gärung auf Abwegen."
+ },
+ "ax61.s8": {
+  "n": "Verdorben",
+  "desc": "Sauer verdorben, faulend und Buttersäure."
+ },
+ "ax62.s0": {
+  "n": "Rotes Fleisch",
+  "desc": "Rind, Lamm und Schwein, von roh bis gebraten."
+ },
+ "ax62.s1": {
+  "n": "Geflügel und Eier",
+  "desc": "Huhn, Ente und Ei."
+ },
+ "ax62.s2": {
+  "n": "Innereien und Knochen",
+  "desc": "Leber, Blut, Knochenbrühe und Bratensauce."
+ },
+ "ax62.s3": {
+  "n": "Gegartes Fleisch",
+  "desc": "In Würzsud geschmort, rot geschmort, gekocht und gegrillt."
+ },
+ "ax62.s4": {
+  "n": "Animalisch",
+  "desc": "Hund, Katze, Pferd und Stall: das Animalische."
+ },
+ "ax62.s5": {
+  "n": "Körper",
+  "desc": "Schweiß, Haut, Haar und Atem."
+ },
+ "ax63.s0": {
+  "n": "Rauch und Feuer",
+  "desc": "Holzrauch, Lagerfeuer und Asche."
+ },
+ "ax63.s1": {
+  "n": "Geräuchertes",
+  "desc": "Geräuchertes Schweinefleisch, Räucherfisch und Lapsang Souchong."
+ },
+ "ax63.s2": {
+  "n": "Tabak",
+  "desc": "Zigarre, Pfeife und Zigarette."
+ },
+ "ax63.s3": {
+  "n": "Räucherwerk und Kerzen",
+  "desc": "Räucherstäbchen, Tempel und eine ausgeblasene Kerze."
+ },
+ "ax63.s4": {
+  "n": "Industrierauch",
+  "desc": "Schweißen, verbranntes Gummi und brennender Kunststoff."
+ },
+ "ax64.s0": {
+  "n": "Meer",
+  "desc": "Meeresbrise, Meerwasser, Algen und Ebbe."
+ },
+ "ax64.s1": {
+  "n": "Fisch",
+  "desc": "Roher Fisch, Fischigkeit und die Fische selbst."
+ },
+ "ax64.s2": {
+  "n": "Krebs- und Schalentiere",
+  "desc": "Garnele, Krabbe, Auster und Garnelenpaste."
+ },
+ "ax64.s3": {
+  "n": "Mineralisch",
+  "desc": "Feuerstein, nasser Stein und Kreide."
+ },
+ "ax64.s4": {
+  "n": "Petrol und Chemie",
+  "desc": "Benzin, Kerosin und die Petrolnote von TDN."
+ }
+}

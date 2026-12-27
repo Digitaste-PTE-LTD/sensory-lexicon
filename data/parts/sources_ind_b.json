@@ -1,0 +1,158 @@
+{
+ "kbbi": {
+  "cite": "Badan Pengembangan dan Pembinaan Bahasa. Kamus Besar Bahasa Indonesia (KBBI VI Daring), Kementerian Pendidikan Dasar dan Menengah.",
+  "url": "https://kbbi.kemendikdasmen.go.id/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kbbi4": {
+  "cite": "Pusat Bahasa. Kamus Besar Bahasa Indonesia, edisi keempat, consulted through the online mirror kbbi.web.id and a public data export of the same edition.",
+  "url": "https://kbbi.web.id/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_ind": {
+  "cite": "Compiler's judgement (Indonesian, part B): general usage in recipes, menus, food media and everyday speech, December 2026. Used where a word or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ },
+ "mojok_bau": {
+  "cite": "Maulina, W. 8 istilah bau dalam bahasa Jawa, dari prengus sampai badheg. Terminal Mojok.",
+  "url": "https://mojok.co/terminal/8-istilah-bau-dalam-bahasa-jawa/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "padi_volatil": {
+  "cite": "Indrasari, S. D., Ardhiyanti, S. D., Handoko, D. D. and Kusbiantoro, B. Komponen volatil beras Mentikwangi dan Rojolele dan karakteristik mutunya. Kementerian Pertanian repository.",
+  "url": "https://repository.pertanian.go.id/bitstreams/264389f5-2110-41fd-b793-5ac5bc63e662/download",
+  "type": "research paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kopi_iflah": {
+  "cite": "Iflah, T. and Rokhmah, D. N. Faktor yang memengaruhi mutu dan citarasa kopi. SIRINOV 7(1), 15-21, 2019.",
+  "url": "https://repository.pertanian.go.id/bitstreams/ca60ebc6-4634-4449-8187-8962a427b77f/download",
+  "type": "research paper",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kkp_ikan": {
+  "cite": "Kementerian Kelautan dan Perikanan. Materi 2: Proses kemunduran mutu ikan (training material on fish spoilage and sensory assessment).",
+  "url": "https://ppid.kkp.go.id/media/uploads/document_information_public/MATERI_2_PROSES_KEMUNDURAN_MUTU_IKAN..pdf",
+  "type": "training material",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gnfi_badarai": {
+  "cite": "Good News From Indonesia. Mengapa orang Minang lebih menyukai nasi badarai daripada nasi pulen.",
+  "url": "https://www.goodnewsfromindonesia.id/berita/umum/mengapa-orang-minang-lebih-menyukai-nasi-badarai-daripada-nasi-pulen",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "gnfi_tempe": {
+  "cite": "Good News From Indonesia. Tempe bosok, 13 August 2026.",
+  "url": "https://www.goodnewsfromindonesia.id/2026/08/13/tempe-bosok",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cnn_prengus": {
+  "cite": "CNN Indonesia. Serba-serbi masak daging kambing: bebas alot dan tak prengus, 30 July 2020.",
+  "url": "https://www.cnnindonesia.com/gaya-hidup/20200730201903-262-530855/serba-serbi-masak-daging-kambing-bebas-alot-dan-tak-prengus",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cnn_kriuk": {
+  "cite": "CNN Indonesia. Kerupuk berikan kepuasan sensorik tambahan saat makan, 7 November 2024.",
+  "url": "https://cnnindonesia.com/gaya-hidup/20241107154325-262-1164090/kerupuk-berikan-kepuasan-sensorik-tambahan-saat-makan",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "cnn_melati": {
+  "cite": "Priherdityo, E. Misteri wangi melati yang mistis. CNN Indonesia, 31 October 2016.",
+  "url": "https://www.cnnindonesia.com/gaya-hidup/20161031185939-277-169204/misteri-wangi-melati-yang-mistis",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "bola_pandan": {
+  "cite": "Bola.com. 6 mitos mencium bau pandan, pertanda kehadiran makhluk halus.",
+  "url": "https://www.bola.com/ragam/read/5678766/6-mitos-mencium-bau-pandan-pertanda-kehadiran-makhluk-halus",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "detik_brownies": {
+  "cite": "detikJogja. Perbedaan brownies fudgy dan chewy, mana yang lebih enak?",
+  "url": "https://www.detik.com/jogja/kuliner/d-8163605/perbedaan-brownies-fudgy-dan-chewy-mana-yang-lebih-enak",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idn_brownies": {
+  "cite": "IDN Times. Fudgy, cakey, atau chewy? Ini 3 jenis brownies dari bahannya.",
+  "url": "https://www.idntimes.com/food/dining-guide/fudgy-cakey-chewy-c1c2-01-dw2kg-6nk4g1",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jawapos_brownies": {
+  "cite": "Jawa Pos. Brownies lumer cokelat: dessert moist dengan saus cokelat pekat yang bikin nagih.",
+  "url": "https://www.jawapos.com/kuliner/2604060016/brownies-lumer-cokelat-dessert-moist-dengan-saus-cokelat-pekat-yang-bikin-nagih",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "jawapos_krecek": {
+  "cite": "Jawa Pos. Kenyal tidak mudah hancur! Resep sambal krecek ala Devina Hermawan.",
+  "url": "https://www.jawapos.com/kuliner/2601270045/kenyal-tidak-mudah-hancur-resep-sambal-krecek-ala-devina-hermawan-makanan-favorit-keluarga-dengan-rasa-gurih-pedas-yang-nendang",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idn_nastar": {
+  "cite": "IDN Times. Resep nastar lumer dan fluffy ala Chef Yongki, 27 February 2024.",
+  "url": "https://www.idntimes.com/food/recipe/nastar-lumer-dan-fluffy-chef-yongki-c1c2-01-b83wn-4nmjcp",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idn_gemblong": {
+  "cite": "IDN Times. Tips membuat adonan kue gemblong.",
+  "url": "https://www.idntimes.com/food/recipe/tips-membuat-adonan-kue-gemblong-c1c2-01-5ltmv-gg1x7q",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "idn_ketiak": {
+  "cite": "IDN Times. 7 makanan yang sering disebut mirip bau ketiak, 23 August 2024.",
+  "url": "https://www.idntimes.com/food/dining-guide/makanan-ini-sering-disebut-mirip-bau-ketiak-00-z5hk4-t0bkv7",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "fimela_ngeprul": {
+  "cite": "Wijayanti, E. Resep kue nastar 1 kg yang ngeprul dan lembut. Fimela.",
+  "url": "https://www.fimela.com/food/read/5946927/resep-kue-nastar-1-kg-yang-ngeprul-dan-lembut",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "fimela_krenyes": {
+  "cite": "Nahdiat, B. N. Resep cireng kerupuk, krenyes tapi empuk. Fimela.",
+  "url": "https://www.fimela.com/food/read/4732394/resep-cireng-kerupuk-krenyes-tapi-empuk",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "fimela_bika": {
+  "cite": "Febriyanti, N. Cara membuat bika ambon yang bersarang dan anti bantat. Fimela, 6 February 2026.",
+  "url": "https://www.fimela.com/food/read/6272677/cara-membuat-bika-ambon-yang-bersarang-dan-anti-bantat",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "suara_bika": {
+  "cite": "Suara.com. Resep bika ambon ala Larizo, teksturnya lembut dan bersarang, 4 August 2023.",
+  "url": "https://www.suara.com/lifestyle/2023/08/04/161500/resep-bika-ambon-ala-larizo-teksturnya-lembut-dan-bersarang",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "hellosehat_matahari": {
+  "cite": "Hello Sehat. Panas-panasan bikin badan 'bau matahari'. Apa sebenarnya bau matahari?",
+  "url": "https://hellosehat.com/hidup-sehat/fakta-unik/penyebab-bau-matahari/",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "halodoc_kopi": {
+  "cite": "Halodoc. Kenali beragam rasa kopi, ada manis, asam, pahit.",
+  "url": "https://www.halodoc.com/artikel/kenali-beragam-rasa-kopi-ada-manis-asam-pahit",
+  "type": "web article",
+  "licence": "copyrighted, cited as reference only"
+ }
+}

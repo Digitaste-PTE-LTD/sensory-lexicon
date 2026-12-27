@@ -1,0 +1,316 @@
+{"id": "cmn:Q", "items": [{"id": "it0334", "rel": "said_of"}, {"id": "it1478", "rel": "said_of"}, {"id": "it0341", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it0337", "rel": "said_of"}]}
+{"id": "cmn:Q弹", "items": [{"id": "it0334", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it0341", "rel": "said_of"}]}
+{"id": "cmn:三杯", "items": [{"id": "it1341", "rel": "names"}, {"id": "it1661", "rel": "names"}, {"id": "it1602", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1930", "rel": "said_of"}]}
+{"id": "cmn:上头", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1611", "rel": "said_of"}, {"id": "it0177", "rel": "said_of"}]}
+{"id": "cmn:下饭", "items": [{"id": "it1656", "rel": "said_of"}, {"id": "it1657", "rel": "said_of"}, {"id": "it1752", "rel": "said_of"}, {"id": "it1665", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "cmn:丝滑", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0380", "rel": "said_of"}, {"id": "it0321", "rel": "said_of"}, {"id": "it1567", "rel": "said_of"}, {"id": "it0373", "rel": "said_of"}]}
+{"id": "cmn:中辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0166", "rel": "names"}, {"id": "it0258", "rel": "said_of"}, {"id": "it1291", "rel": "said_of"}, {"id": "it1900", "rel": "said_of"}]}
+{"id": "cmn:五味", "items": [{"id": "it0493", "rel": "said_of"}]}
+{"id": "cmn:余味", "items": [{"id": "it0127", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}]}
+{"id": "cmn:倒牙", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0046", "rel": "names"}, {"id": "it0045", "rel": "said_of"}, {"id": "it0598", "rel": "said_of"}, {"id": "it0623", "rel": "said_of"}, {"id": "it0042", "rel": "said_of"}]}
+{"id": "cmn:入口即化", "items": [{"id": "it0384", "rel": "names"}, {"id": "it0381", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}, {"id": "it0383", "rel": "said_of"}, {"id": "it1752", "rel": "said_of"}]}
+{"id": "cmn:入味", "items": [{"id": "it1683", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}, {"id": "it1750", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "cmn:冰", "items": [{"id": "it0237", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}, {"id": "it0243", "rel": "said_of"}]}
+{"id": "cmn:冰凉", "items": [{"id": "it0240", "rel": "said_of"}, {"id": "it0243", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "cmn:冰爽", "items": [{"id": "it0243", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}, {"id": "it0432", "rel": "said_of"}, {"id": "it0239", "rel": "said_of"}]}
+{"id": "cmn:冰镇", "items": [{"id": "it0232", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0661", "rel": "said_of"}]}
+{"id": "cmn:冲", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0159", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0177", "rel": "said_of"}, {"id": "it0178", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it0938", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}]}
+{"id": "cmn:冷", "items": [{"id": "it0243", "rel": "said_of"}, {"id": "it0244", "rel": "said_of"}, {"id": "it0245", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}]}
+{"id": "cmn:净爽", "items": [{"id": "it1610", "rel": "said_of"}, {"id": "it1609", "rel": "said_of"}]}
+{"id": "cmn:凉", "items": [{"id": "it0234", "rel": "names"}, {"id": "it0244", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}, {"id": "it0245", "rel": "said_of"}]}
+{"id": "cmn:凉丝丝", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0357", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0873", "rel": "said_of"}]}
+{"id": "cmn:利口", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}, {"id": "it1651", "rel": "said_of"}]}
+{"id": "cmn:剁椒", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it1255", "rel": "names"}, {"id": "it1891", "rel": "said_of"}, {"id": "it0979", "rel": "said_of"}, {"id": "it0151", "rel": "said_of"}]}
+{"id": "cmn:劲道", "items": [{"id": "new:gluten", "rel": "cause"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "cmn:化渣", "items": [{"id": "it0405", "rel": "said_of"}, {"id": "it1821", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}]}
+{"id": "cmn:协调", "items": [{"id": "it1607", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "cmn:单薄", "items": [{"id": "it1418", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "cmn:厚", "items": [{"id": "it0128", "rel": "cause"}, {"id": "it0129", "rel": "cause"}, {"id": "it0124", "rel": "names"}, {"id": "it0133", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}, {"id": "it1603", "rel": "said_of"}]}
+{"id": "cmn:厚重", "items": [{"id": "it1608", "rel": "said_of"}, {"id": "it1629", "rel": "said_of"}, {"id": "it1752", "rel": "said_of"}]}
+{"id": "cmn:原汁原味", "items": [{"id": "it1731", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}]}
+{"id": "cmn:变态辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it1730", "rel": "said_of"}, {"id": "it0258", "rel": "said_of"}]}
+{"id": "cmn:口味", "items": []}
+{"id": "cmn:口感", "items": []}
+{"id": "cmn:古早味", "items": [{"id": "it1377", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "cmn:后劲", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0171", "rel": "names"}, {"id": "it1602", "rel": "said_of"}, {"id": "it1603", "rel": "said_of"}, {"id": "it1251", "rel": "said_of"}]}
+{"id": "cmn:后味", "items": [{"id": "it0127", "rel": "names"}, {"id": "it0138", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "cmn:呛", "items": [{"id": "it0181", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0177", "rel": "said_of"}, {"id": "it1280", "rel": "said_of"}, {"id": "it1244", "rel": "said_of"}, {"id": "it1436", "rel": "said_of"}]}
+{"id": "cmn:味同嚼蜡", "items": [{"id": "it1978", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}]}
+{"id": "cmn:味型", "items": []}
+{"id": "cmn:咔嚓", "items": [{"id": "it0327", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}]}
+{"id": "cmn:咯吱", "items": [{"id": "it0324", "rel": "said_of"}, {"id": "it1051", "rel": "said_of"}]}
+{"id": "cmn:咸", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0085", "rel": "said_of"}, {"id": "it0088", "rel": "said_of"}, {"id": "it0091", "rel": "said_of"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "cmn:咸甜", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0101", "rel": "names"}, {"id": "it1752", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}]}
+{"id": "cmn:咸香", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0103", "rel": "names"}, {"id": "it0097", "rel": "said_of"}, {"id": "it1821", "rel": "said_of"}, {"id": "it1455", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "cmn:咸鲜", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0100", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "cmn:喉韵", "items": [{"id": "it1677", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}, {"id": "it1675", "rel": "said_of"}]}
+{"id": "cmn:嘎吱", "items": [{"id": "it0324", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}]}
+{"id": "cmn:嘎嘣", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0005", "rel": "said_of"}, {"id": "it1331", "rel": "said_of"}]}
+{"id": "cmn:嘎嘣脆", "items": [{"id": "it1331", "rel": "said_of"}, {"id": "it0322", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}]}
+{"id": "cmn:噎", "items": [{"id": "it1740", "rel": "said_of"}, {"id": "it0974", "rel": "said_of"}, {"id": "it0369", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}]}
+{"id": "cmn:嚼劲", "items": [{"id": "it0336", "rel": "said_of"}, {"id": "it0342", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}, {"id": "it0339", "rel": "said_of"}]}
+{"id": "cmn:回味", "items": [{"id": "it0122", "rel": "names"}, {"id": "it1024", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}, {"id": "it0074", "rel": "said_of"}]}
+{"id": "cmn:回甘", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it0019", "rel": "names"}, {"id": "it0076", "rel": "names"}, {"id": "it1086", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}, {"id": "it1675", "rel": "said_of"}, {"id": "it1673", "rel": "said_of"}]}
+{"id": "cmn:回甜", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1605", "rel": "said_of"}]}
+{"id": "cmn:回软", "items": [{"id": "it1438", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "cmn:圆润", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}, {"id": "it0293", "rel": "said_of"}]}
+{"id": "cmn:坨", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it1404", "rel": "said_of"}]}
+{"id": "cmn:塞牙", "items": [{"id": "it0360", "rel": "said_of"}, {"id": "it0359", "rel": "said_of"}, {"id": "it1050", "rel": "said_of"}, {"id": "it0362", "rel": "said_of"}]}
+{"id": "cmn:外焦里嫩", "items": [{"id": "it1757", "rel": "said_of"}, {"id": "it1707", "rel": "said_of"}, {"id": "it1713", "rel": "said_of"}]}
+{"id": "cmn:外酥里嫩", "items": [{"id": "it1733", "rel": "said_of"}, {"id": "it1735", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "cmn:多汁", "items": [{"id": "it0301", "rel": "said_of"}, {"id": "it0304", "rel": "said_of"}, {"id": "it0302", "rel": "said_of"}, {"id": "it0303", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}]}
+{"id": "cmn:够味", "items": [{"id": "it1668", "rel": "said_of"}, {"id": "it1291", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}]}
+{"id": "cmn:夹生", "items": [{"id": "it0140", "rel": "said_of"}, {"id": "it0142", "rel": "said_of"}, {"id": "it0371", "rel": "said_of"}]}
+{"id": "cmn:姜汁", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it1267", "rel": "names"}, {"id": "it1007", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "cmn:嫩", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0827", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it0800", "rel": "said_of"}]}
+{"id": "cmn:嫩滑", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0321", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:家常味", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it1665", "rel": "names"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:寡", "items": [{"id": "it1028", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "cmn:寡淡", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "cmn:尖酸", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0047", "rel": "names"}, {"id": "it1416", "rel": "said_of"}, {"id": "it0595", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "cmn:层次", "items": [{"id": "it1677", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1287", "rel": "said_of"}]}
+{"id": "cmn:干", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it0326", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "cmn:干巴", "items": [{"id": "it0143", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}]}
+{"id": "cmn:干巴巴", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1900", "rel": "said_of"}]}
+{"id": "cmn:干硬", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}]}
+{"id": "cmn:平淡", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1584", "rel": "said_of"}]}
+{"id": "cmn:平衡", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "cmn:开胃", "items": [{"id": "it1651", "rel": "said_of"}, {"id": "it0661", "rel": "said_of"}, {"id": "it0623", "rel": "said_of"}, {"id": "it1051", "rel": "said_of"}]}
+{"id": "cmn:弹", "items": [{"id": "it0334", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}]}
+{"id": "cmn:弹牙", "items": [{"id": "it0335", "rel": "said_of"}, {"id": "it0334", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}]}
+{"id": "cmn:微甜", "items": [{"id": "it0023", "rel": "names"}, {"id": "it0143", "rel": "said_of"}, {"id": "it1580", "rel": "said_of"}, {"id": "it1052", "rel": "said_of"}]}
+{"id": "cmn:微苦", "items": [{"id": "new:sesquiterpene-lactones", "rel": "cause"}, {"id": "it0058", "rel": "cause"}, {"id": "it0064", "rel": "cause"}, {"id": "it0079", "rel": "names"}, {"id": "it1015", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}]}
+{"id": "cmn:微辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0165", "rel": "names"}, {"id": "it0258", "rel": "said_of"}]}
+{"id": "cmn:怪味", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1324", "rel": "said_of"}, {"id": "it1006", "rel": "said_of"}]}
+{"id": "cmn:扎实", "items": [{"id": "it0342", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "cmn:拉丝", "items": [{"id": "it0394", "rel": "said_of"}, {"id": "it0395", "rel": "said_of"}, {"id": "it0393", "rel": "said_of"}, {"id": "it0397", "rel": "said_of"}]}
+{"id": "cmn:挂壁", "items": [{"id": "it0401", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1567", "rel": "said_of"}]}
+{"id": "cmn:提鲜", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it1719", "rel": "said_of"}, {"id": "it1928", "rel": "said_of"}, {"id": "it1919", "rel": "said_of"}, {"id": "it0117", "rel": "said_of"}, {"id": "it0111", "rel": "said_of"}]}
+{"id": "cmn:收敛性", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "new:flavonol-glycosides", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}, {"id": "it0286", "rel": "said_of"}]}
+{"id": "cmn:暄", "items": [{"id": "it0143", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}]}
+{"id": "cmn:暄软", "items": [{"id": "it0143", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}]}
+{"id": "cmn:暖", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it0158", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it1270", "rel": "said_of"}, {"id": "it1603", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "cmn:有嚼头", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}]}
+{"id": "cmn:有滋有味", "items": []}
+{"id": "cmn:木", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0196", "rel": "cause"}, {"id": "it1262", "rel": "said_of"}, {"id": "it0197", "rel": "said_of"}, {"id": "it0237", "rel": "said_of"}]}
+{"id": "cmn:本味", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}]}
+{"id": "cmn:本帮味", "items": [{"id": "it1661", "rel": "names"}, {"id": "it1752", "rel": "said_of"}, {"id": "it1899", "rel": "said_of"}]}
+{"id": "cmn:杀口", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0228", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it0220", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}]}
+{"id": "cmn:松", "items": [{"id": "it1725", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}]}
+{"id": "cmn:松散", "items": [{"id": "it0140", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}]}
+{"id": "cmn:松脆", "items": [{"id": "it1440", "rel": "said_of"}, {"id": "it1441", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}]}
+{"id": "cmn:松软", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "cmn:果酸", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it0034", "rel": "names"}, {"id": "it1416", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it0524", "rel": "said_of"}]}
+{"id": "cmn:柔和", "items": [{"id": "it1602", "rel": "said_of"}, {"id": "it1567", "rel": "said_of"}, {"id": "it0321", "rel": "said_of"}]}
+{"id": "cmn:柔滑", "items": [{"id": "it0373", "rel": "said_of"}, {"id": "it0378", "rel": "said_of"}, {"id": "it0377", "rel": "said_of"}]}
+{"id": "cmn:柴", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it0359", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}]}
+{"id": "cmn:椒盐", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it1295", "rel": "names"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "cmn:椒麻", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it1262", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "cmn:水味", "items": [{"id": "it0349", "rel": "names"}, {"id": "it1417", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "cmn:水嫩", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0304", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}]}
+{"id": "cmn:水灵", "items": [{"id": "it0965", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0600", "rel": "said_of"}]}
+{"id": "cmn:沁凉", "items": [{"id": "it0240", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0661", "rel": "said_of"}]}
+{"id": "cmn:沙", "items": [{"id": "it0367", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0097", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}]}
+{"id": "cmn:沙沙", "items": [{"id": "it0367", "rel": "names"}, {"id": "it0097", "rel": "said_of"}, {"id": "it0242", "rel": "said_of"}, {"id": "it0975", "rel": "said_of"}]}
+{"id": "cmn:沙茶", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it1326", "rel": "names"}, {"id": "it1919", "rel": "names"}, {"id": "it1703", "rel": "said_of"}, {"id": "it0258", "rel": "said_of"}]}
+{"id": "cmn:油汪汪", "items": [{"id": "it1752", "rel": "said_of"}, {"id": "it1254", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:油润", "items": [{"id": "it0278", "rel": "names"}, {"id": "it1821", "rel": "said_of"}, {"id": "it1438", "rel": "said_of"}, {"id": "it0097", "rel": "said_of"}]}
+{"id": "cmn:油腻", "items": [{"id": "it0281", "rel": "names"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}]}
+{"id": "cmn:泡椒", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1653", "rel": "names"}, {"id": "it1302", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "cmn:流心", "items": [{"id": "it1738", "rel": "said_of"}, {"id": "it1438", "rel": "said_of"}, {"id": "it1378", "rel": "said_of"}]}
+{"id": "cmn:浓", "items": [{"id": "it1414", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}, {"id": "it0286", "rel": "said_of"}]}
+{"id": "cmn:浓厚", "items": [{"id": "it0128", "rel": "cause"}, {"id": "it0129", "rel": "cause"}, {"id": "it0124", "rel": "names"}, {"id": "it1747", "rel": "said_of"}, {"id": "it0353", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}]}
+{"id": "cmn:浓强", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "new:flavonol-glycosides", "rel": "cause"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "cmn:浓油赤酱", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it1663", "rel": "names"}, {"id": "it1752", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:浓稠", "items": [{"id": "it0377", "rel": "said_of"}, {"id": "it0401", "rel": "said_of"}, {"id": "it0353", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}]}
+{"id": "cmn:浓郁", "items": [{"id": "it1287", "rel": "said_of"}, {"id": "it1567", "rel": "said_of"}, {"id": "it0739", "rel": "said_of"}]}
+{"id": "cmn:润", "items": [{"id": "it0282", "rel": "names"}, {"id": "it1486", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0621", "rel": "said_of"}]}
+{"id": "cmn:涩", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0288", "rel": "cause"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0286", "rel": "said_of"}, {"id": "it0290", "rel": "said_of"}, {"id": "it0289", "rel": "said_of"}]}
+{"id": "cmn:涩口", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0286", "rel": "said_of"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0289", "rel": "said_of"}]}
+{"id": "cmn:淡", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}]}
+{"id": "cmn:清凉", "items": [{"id": "it0201", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it0205", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it0847", "rel": "said_of"}, {"id": "it0911", "rel": "said_of"}, {"id": "it0892", "rel": "said_of"}]}
+{"id": "cmn:清淡", "items": [{"id": "it1891", "rel": "said_of"}, {"id": "it0962", "rel": "said_of"}, {"id": "it1029", "rel": "said_of"}]}
+{"id": "cmn:清爽", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it0996", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}]}
+{"id": "cmn:清甜", "items": [{"id": "it0002", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0017", "rel": "names"}, {"id": "it0620", "rel": "said_of"}, {"id": "it0553", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}]}
+{"id": "cmn:清脆", "items": [{"id": "it0327", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "cmn:清苦", "items": [{"id": "new:sesquiterpene-lactones", "rel": "cause"}, {"id": "it0075", "rel": "names"}, {"id": "it0815", "rel": "said_of"}, {"id": "it0752", "rel": "said_of"}, {"id": "it0997", "rel": "said_of"}]}
+{"id": "cmn:清鲜", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "cmn:渣", "items": [{"id": "it0362", "rel": "said_of"}, {"id": "it0981", "rel": "said_of"}, {"id": "it0405", "rel": "said_of"}]}
+{"id": "cmn:温", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it0257", "rel": "said_of"}]}
+{"id": "cmn:温热", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0257", "rel": "said_of"}, {"id": "it1580", "rel": "said_of"}, {"id": "it0255", "rel": "said_of"}]}
+{"id": "cmn:滋味", "items": []}
+{"id": "cmn:滋润", "items": [{"id": "it1703", "rel": "said_of"}, {"id": "it1486", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "cmn:滑", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0311", "rel": "said_of"}, {"id": "it0310", "rel": "said_of"}]}
+{"id": "cmn:滑嫩", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it0309", "rel": "said_of"}]}
+{"id": "cmn:滑溜", "items": [{"id": "it0310", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}, {"id": "it0356", "rel": "said_of"}]}
+{"id": "cmn:滑溜溜", "items": [{"id": "it0310", "rel": "said_of"}, {"id": "it0306", "rel": "said_of"}, {"id": "it0311", "rel": "said_of"}]}
+{"id": "cmn:滚烫", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0258", "rel": "said_of"}, {"id": "it0254", "rel": "said_of"}]}
+{"id": "cmn:火候", "items": []}
+{"id": "cmn:火辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it1252", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1243", "rel": "said_of"}]}
+{"id": "cmn:烂", "items": [{"id": "it0360", "rel": "said_of"}, {"id": "it0371", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "cmn:烫", "items": [{"id": "it0248", "rel": "names"}, {"id": "it0258", "rel": "said_of"}, {"id": "it0391", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "cmn:烫嘴", "items": [{"id": "it0251", "rel": "names"}, {"id": "it0391", "rel": "said_of"}, {"id": "it0975", "rel": "said_of"}, {"id": "it0259", "rel": "said_of"}]}
+{"id": "cmn:热", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it0254", "rel": "said_of"}]}
+{"id": "cmn:热乎", "items": [{"id": "it0143", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0254", "rel": "said_of"}]}
+{"id": "cmn:热腾腾", "items": [{"id": "it0250", "rel": "names"}, {"id": "it0143", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}, {"id": "it0254", "rel": "said_of"}]}
+{"id": "cmn:焦脆", "items": [{"id": "it1389", "rel": "said_of"}, {"id": "it1453", "rel": "said_of"}, {"id": "it1364", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}]}
+{"id": "cmn:焦苦", "items": [{"id": "new:phenylindanes", "rel": "cause"}, {"id": "it0071", "rel": "names"}, {"id": "it1415", "rel": "said_of"}, {"id": "it1866", "rel": "said_of"}, {"id": "it1458", "rel": "said_of"}, {"id": "it1867", "rel": "said_of"}]}
+{"id": "cmn:爆汁", "items": [{"id": "it0391", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}, {"id": "it0392", "rel": "said_of"}, {"id": "it0389", "rel": "said_of"}]}
+{"id": "cmn:爆浆", "items": [{"id": "it0393", "rel": "said_of"}, {"id": "it0389", "rel": "said_of"}, {"id": "it0390", "rel": "said_of"}]}
+{"id": "cmn:爆辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0168", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1251", "rel": "said_of"}]}
+{"id": "cmn:爽", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}]}
+{"id": "cmn:爽利", "items": [{"id": "it1036", "rel": "said_of"}, {"id": "it1651", "rel": "said_of"}, {"id": "it0244", "rel": "said_of"}]}
+{"id": "cmn:爽口", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1036", "rel": "said_of"}, {"id": "it0964", "rel": "said_of"}]}
+{"id": "cmn:爽滑", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it0356", "rel": "said_of"}, {"id": "it0358", "rel": "said_of"}]}
+{"id": "cmn:爽脆", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it1015", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}]}
+{"id": "cmn:牙碜", "items": [{"id": "it1927", "rel": "said_of"}, {"id": "it1010", "rel": "said_of"}]}
+{"id": "cmn:特辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0167", "rel": "names"}, {"id": "it1255", "rel": "said_of"}, {"id": "it1252", "rel": "said_of"}]}
+{"id": "cmn:瓷实", "items": [{"id": "it0143", "rel": "said_of"}, {"id": "it0342", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}]}
+{"id": "cmn:甘", "items": [{"id": "it0016", "rel": "cause"}, {"id": "it0895", "rel": "said_of"}, {"id": "it0667", "rel": "said_of"}, {"id": "it1953", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "cmn:甘冽", "items": [{"id": "it1953", "rel": "said_of"}, {"id": "it1609", "rel": "said_of"}]}
+{"id": "cmn:甘甜", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it1953", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0362", "rel": "said_of"}]}
+{"id": "cmn:甜", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0006", "rel": "said_of"}, {"id": "it0005", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it1489", "rel": "said_of"}]}
+{"id": "cmn:甜丝丝", "items": [{"id": "it0023", "rel": "names"}, {"id": "it1001", "rel": "said_of"}, {"id": "it0362", "rel": "said_of"}, {"id": "it1602", "rel": "said_of"}]}
+{"id": "cmn:甜津津", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0304", "rel": "said_of"}, {"id": "it0005", "rel": "said_of"}, {"id": "it0362", "rel": "said_of"}]}
+{"id": "cmn:甜腻", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0018", "rel": "names"}, {"id": "it1571", "rel": "said_of"}, {"id": "it1438", "rel": "said_of"}, {"id": "it1451", "rel": "said_of"}]}
+{"id": "cmn:生津", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0123", "rel": "names"}, {"id": "it0660", "rel": "said_of"}, {"id": "it0659", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}]}
+{"id": "cmn:生涩", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0287", "rel": "said_of"}, {"id": "it0290", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}, {"id": "it0822", "rel": "said_of"}]}
+{"id": "cmn:白灼", "items": [{"id": "it1917", "rel": "said_of"}, {"id": "it0962", "rel": "said_of"}, {"id": "it0963", "rel": "said_of"}]}
+{"id": "cmn:皮", "items": [{"id": "it1324", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}, {"id": "it1387", "rel": "said_of"}, {"id": "it1343", "rel": "said_of"}]}
+{"id": "cmn:皮脆肉嫩", "items": [{"id": "it1735", "rel": "said_of"}, {"id": "it1715", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}]}
+{"id": "cmn:矿物感", "items": [{"id": "new:benzyl-mercaptan", "rel": "cause"}, {"id": "it0102", "rel": "names"}, {"id": "it1940", "rel": "names"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1677", "rel": "said_of"}, {"id": "it1953", "rel": "said_of"}]}
+{"id": "cmn:硬", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it0323", "rel": "said_of"}, {"id": "it0140", "rel": "said_of"}]}
+{"id": "cmn:硬邦邦", "items": [{"id": "it1365", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it0322", "rel": "said_of"}]}
+{"id": "cmn:碱味", "items": [{"id": "new:sodium-carbonate", "rel": "cause"}, {"id": "it0153", "rel": "names"}, {"id": "it0150", "rel": "said_of"}, {"id": "it0149", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it0152", "rel": "said_of"}]}
+{"id": "cmn:稀", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it1582", "rel": "said_of"}, {"id": "it0350", "rel": "said_of"}]}
+{"id": "cmn:稀烂", "items": [{"id": "it0371", "rel": "said_of"}, {"id": "it0624", "rel": "said_of"}]}
+{"id": "cmn:稠", "items": [{"id": "it1556", "rel": "said_of"}, {"id": "it0352", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}]}
+{"id": "cmn:筋道", "items": [{"id": "new:gluten", "rel": "cause"}, {"id": "it0338", "rel": "said_of"}, {"id": "it1385", "rel": "said_of"}]}
+{"id": "cmn:粉", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it0369", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it0979", "rel": "said_of"}]}
+{"id": "cmn:粉感", "items": [{"id": "it0317", "rel": "said_of"}, {"id": "it0319", "rel": "said_of"}, {"id": "it0318", "rel": "said_of"}, {"id": "it0316", "rel": "said_of"}]}
+{"id": "cmn:粉糯", "items": [{"id": "it0979", "rel": "said_of"}, {"id": "it0369", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}]}
+{"id": "cmn:粗", "items": [{"id": "it1384", "rel": "said_of"}, {"id": "it1366", "rel": "said_of"}, {"id": "it1397", "rel": "said_of"}]}
+{"id": "cmn:粗糙", "items": [{"id": "it1366", "rel": "said_of"}, {"id": "it1397", "rel": "said_of"}]}
+{"id": "cmn:粘牙", "items": [{"id": "it0343", "rel": "said_of"}, {"id": "it0396", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}, {"id": "it0645", "rel": "said_of"}, {"id": "it0346", "rel": "said_of"}]}
+{"id": "cmn:糊", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it0366", "rel": "said_of"}, {"id": "it0318", "rel": "said_of"}]}
+{"id": "cmn:糊口", "items": [{"id": "it0345", "rel": "said_of"}, {"id": "it1553", "rel": "said_of"}, {"id": "it0273", "rel": "said_of"}]}
+{"id": "cmn:糊辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1244", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it0953", "rel": "said_of"}, {"id": "it0970", "rel": "said_of"}]}
+{"id": "cmn:糖色", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1511", "rel": "cause"}, {"id": "it1456", "rel": "names"}, {"id": "it1752", "rel": "said_of"}, {"id": "it1751", "rel": "said_of"}, {"id": "it1750", "rel": "said_of"}]}
+{"id": "cmn:糖醋", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0052", "rel": "names"}, {"id": "it1642", "rel": "names"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:糟辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1653", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "cmn:糠", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it0969", "rel": "said_of"}]}
+{"id": "cmn:糯", "items": [{"id": "new:amylopectin", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0348", "rel": "said_of"}, {"id": "it0336", "rel": "said_of"}, {"id": "it1000", "rel": "said_of"}]}
+{"id": "cmn:紧实", "items": [{"id": "it1917", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}]}
+{"id": "cmn:红油", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it1254", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "cmn:细嫩", "items": [{"id": "it0320", "rel": "said_of"}, {"id": "it1913", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}]}
+{"id": "cmn:细腻", "items": [{"id": "it1336", "rel": "said_of"}, {"id": "it0381", "rel": "said_of"}, {"id": "it0366", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}]}
+{"id": "cmn:绵", "items": [{"id": "it0979", "rel": "said_of"}, {"id": "it1336", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}]}
+{"id": "cmn:绵密", "items": [{"id": "it0229", "rel": "names"}, {"id": "it0223", "rel": "said_of"}, {"id": "it0979", "rel": "said_of"}, {"id": "it1553", "rel": "said_of"}]}
+{"id": "cmn:绵柔", "items": [{"id": "it1607", "rel": "said_of"}, {"id": "it1603", "rel": "said_of"}, {"id": "it1602", "rel": "said_of"}]}
+{"id": "cmn:绵甜", "items": [{"id": "it1609", "rel": "said_of"}, {"id": "it1610", "rel": "said_of"}]}
+{"id": "cmn:绵软", "items": [{"id": "it0385", "rel": "said_of"}, {"id": "it0143", "rel": "said_of"}, {"id": "it0624", "rel": "said_of"}]}
+{"id": "cmn:老", "items": [{"id": "it0981", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}]}
+{"id": "cmn:耐嚼", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}, {"id": "it0343", "rel": "said_of"}]}
+{"id": "cmn:肥", "items": [{"id": "it0382", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}, {"id": "it0383", "rel": "said_of"}]}
+{"id": "cmn:肥嫩", "items": [{"id": "it0383", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1735", "rel": "said_of"}]}
+{"id": "cmn:肥美", "items": [{"id": "it0283", "rel": "names"}, {"id": "it1921", "rel": "said_of"}, {"id": "it0309", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "cmn:肥而不腻", "items": [{"id": "it1752", "rel": "said_of"}, {"id": "it1735", "rel": "said_of"}, {"id": "it0264", "rel": "said_of"}]}
+{"id": "cmn:胶质", "items": [{"id": "new:gelatin", "rel": "cause"}, {"id": "it1934", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}]}
+{"id": "cmn:脆", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it0327", "rel": "said_of"}, {"id": "it0324", "rel": "said_of"}]}
+{"id": "cmn:脆嫩", "items": [{"id": "it0981", "rel": "said_of"}, {"id": "it1015", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "cmn:脆爽", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it1051", "rel": "said_of"}, {"id": "it1655", "rel": "said_of"}]}
+{"id": "cmn:脆生", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0652", "rel": "said_of"}]}
+{"id": "cmn:脆生生", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it0610", "rel": "said_of"}]}
+{"id": "cmn:脱骨", "items": [{"id": "it1730", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "cmn:腻", "items": [{"id": "it0281", "rel": "names"}, {"id": "it0018", "rel": "names"}, {"id": "it0382", "rel": "said_of"}, {"id": "it0273", "rel": "said_of"}, {"id": "it1438", "rel": "said_of"}]}
+{"id": "cmn:艮", "items": [{"id": "it0964", "rel": "said_of"}, {"id": "it1324", "rel": "said_of"}]}
+{"id": "cmn:色香味", "items": []}
+{"id": "cmn:芥末味", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it0177", "rel": "names"}, {"id": "it1275", "rel": "names"}, {"id": "it1734", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "cmn:苦", "items": [{"id": "new:cucurbitane-glycosides", "rel": "cause"}, {"id": "new:berberine", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it0068", "rel": "said_of"}, {"id": "it0066", "rel": "said_of"}, {"id": "it0065", "rel": "said_of"}, {"id": "it0072", "rel": "said_of"}]}
+{"id": "cmn:苦水", "items": [{"id": "new:magnesium-sulfate", "rel": "cause"}, {"id": "it0145", "rel": "cause"}, {"id": "it0146", "rel": "said_of"}]}
+{"id": "cmn:苦涩", "items": [{"id": "it0061", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0059", "rel": "cause"}, {"id": "it0080", "rel": "names"}, {"id": "it0286", "rel": "said_of"}, {"id": "it0444", "rel": "said_of"}, {"id": "it1024", "rel": "said_of"}]}
+{"id": "cmn:茄汁", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0985", "rel": "names"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "cmn:荔枝味", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0526", "rel": "names"}, {"id": "it0052", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1389", "rel": "said_of"}]}
+{"id": "cmn:葱烧", "items": [{"id": "it0182", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0947", "rel": "names"}, {"id": "it1934", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "cmn:蒜泥", "items": [{"id": "it0159", "rel": "cause"}, {"id": "it0951", "rel": "cause"}, {"id": "it0941", "rel": "names"}, {"id": "it1714", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "cmn:蓬松", "items": [{"id": "it0376", "rel": "names"}, {"id": "it0374", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}, {"id": "it0375", "rel": "said_of"}, {"id": "it1725", "rel": "said_of"}]}
+{"id": "cmn:薄", "items": [{"id": "it1602", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "cmn:藤椒味", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0774", "rel": "cause"}, {"id": "it1263", "rel": "names"}, {"id": "it0187", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:蚝油味", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it1926", "rel": "names"}, {"id": "it0096", "rel": "names"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}, {"id": "it1042", "rel": "said_of"}]}
+{"id": "cmn:蜜汁", "items": [{"id": "it0002", "rel": "cause"}, {"id": "it0001", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it1480", "rel": "names"}, {"id": "it1481", "rel": "names"}, {"id": "it1715", "rel": "said_of"}, {"id": "it1720", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}]}
+{"id": "cmn:解腻", "items": [{"id": "it1675", "rel": "said_of"}, {"id": "it0661", "rel": "said_of"}, {"id": "it1651", "rel": "said_of"}]}
+{"id": "cmn:调和", "items": []}
+{"id": "cmn:豆瓣味", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it1665", "rel": "names"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "cmn:豉汁", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it1666", "rel": "names"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "cmn:起沙", "items": [{"id": "it0367", "rel": "names"}, {"id": "it0097", "rel": "said_of"}, {"id": "it0847", "rel": "said_of"}, {"id": "it1336", "rel": "said_of"}]}
+{"id": "cmn:跑气", "items": [{"id": "it0231", "rel": "names"}, {"id": "it0220", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}]}
+{"id": "cmn:软", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1494", "rel": "said_of"}, {"id": "it0624", "rel": "said_of"}, {"id": "it0372", "rel": "said_of"}]}
+{"id": "cmn:软塌塌", "items": [{"id": "it1430", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "cmn:软嫩", "items": [{"id": "it1891", "rel": "said_of"}, {"id": "it0320", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}]}
+{"id": "cmn:软烂", "items": [{"id": "it1753", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1006", "rel": "said_of"}]}
+{"id": "cmn:软糯", "items": [{"id": "new:amylopectin", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0995", "rel": "said_of"}, {"id": "it0980", "rel": "said_of"}, {"id": "it0348", "rel": "said_of"}]}
+{"id": "cmn:软绵绵", "items": [{"id": "it0372", "rel": "said_of"}, {"id": "it0385", "rel": "said_of"}, {"id": "it0373", "rel": "said_of"}]}
+{"id": "cmn:辛", "items": [{"id": "it0159", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it1267", "rel": "said_of"}, {"id": "it0947", "rel": "said_of"}, {"id": "it1262", "rel": "said_of"}]}
+{"id": "cmn:辛辣", "items": [{"id": "it0159", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0183", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}, {"id": "it0177", "rel": "said_of"}]}
+{"id": "cmn:辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0155", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0161", "rel": "names"}, {"id": "it1243", "rel": "said_of"}, {"id": "it0258", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}]}
+{"id": "cmn:辣乎乎", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1258", "rel": "said_of"}, {"id": "it1651", "rel": "said_of"}, {"id": "it0252", "rel": "said_of"}]}
+{"id": "cmn:辣嗓子", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0157", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1245", "rel": "said_of"}, {"id": "it1270", "rel": "said_of"}]}
+{"id": "cmn:透心凉", "items": [{"id": "it0243", "rel": "said_of"}, {"id": "it0301", "rel": "said_of"}, {"id": "it0239", "rel": "said_of"}, {"id": "it0240", "rel": "said_of"}]}
+{"id": "cmn:酥", "items": [{"id": "it0331", "rel": "said_of"}, {"id": "it0330", "rel": "said_of"}, {"id": "it0332", "rel": "said_of"}]}
+{"id": "cmn:酥松", "items": [{"id": "it0331", "rel": "said_of"}, {"id": "it1357", "rel": "said_of"}, {"id": "it0332", "rel": "said_of"}]}
+{"id": "cmn:酥烂", "items": [{"id": "it1752", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "cmn:酥脆", "items": [{"id": "it0328", "rel": "said_of"}, {"id": "it1389", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}]}
+{"id": "cmn:酥软", "items": [{"id": "it1752", "rel": "said_of"}, {"id": "it0330", "rel": "said_of"}]}
+{"id": "cmn:酥麻", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0195", "rel": "names"}, {"id": "it1263", "rel": "said_of"}, {"id": "it0187", "rel": "said_of"}, {"id": "it0258", "rel": "said_of"}]}
+{"id": "cmn:酱爆", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it1671", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}]}
+{"id": "cmn:酸", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0043", "rel": "said_of"}, {"id": "it0042", "rel": "said_of"}, {"id": "it1650", "rel": "said_of"}]}
+{"id": "cmn:酸汤", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0041", "rel": "names"}, {"id": "it1659", "rel": "names"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it0258", "rel": "said_of"}]}
+{"id": "cmn:酸涩", "items": [{"id": "it0027", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0051", "rel": "names"}, {"id": "it0045", "rel": "said_of"}, {"id": "it0593", "rel": "said_of"}, {"id": "it0500", "rel": "said_of"}]}
+{"id": "cmn:酸溜溜", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0623", "rel": "said_of"}, {"id": "it0661", "rel": "said_of"}, {"id": "it0494", "rel": "said_of"}]}
+{"id": "cmn:酸爽", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0026", "rel": "cause"}, {"id": "it0050", "rel": "names"}, {"id": "it1650", "rel": "said_of"}, {"id": "it0041", "rel": "said_of"}, {"id": "it0432", "rel": "said_of"}]}
+{"id": "cmn:酸甜", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0052", "rel": "names"}, {"id": "it0458", "rel": "said_of"}, {"id": "it0623", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}]}
+{"id": "cmn:酸菜味", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it1650", "rel": "names"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:酸辣", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1653", "rel": "said_of"}, {"id": "it1659", "rel": "said_of"}, {"id": "it1651", "rel": "said_of"}]}
+{"id": "cmn:醇", "items": [{"id": "it1603", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}, {"id": "it1748", "rel": "said_of"}]}
+{"id": "cmn:醇厚", "items": [{"id": "new:theabrownin", "rel": "cause"}, {"id": "it1086", "rel": "said_of"}, {"id": "it1607", "rel": "said_of"}, {"id": "it1747", "rel": "said_of"}, {"id": "it0133", "rel": "said_of"}]}
+{"id": "cmn:醇和", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1609", "rel": "said_of"}, {"id": "it1603", "rel": "said_of"}]}
+{"id": "cmn:醇滑", "items": [{"id": "it1086", "rel": "said_of"}, {"id": "it1603", "rel": "said_of"}, {"id": "it0350", "rel": "said_of"}]}
+{"id": "cmn:醋溜", "items": [{"id": "it0030", "rel": "cause"}, {"id": "it1642", "rel": "names"}, {"id": "it0959", "rel": "said_of"}, {"id": "it0970", "rel": "said_of"}]}
+{"id": "cmn:重口味", "items": [{"id": "it1668", "rel": "said_of"}, {"id": "it1291", "rel": "said_of"}, {"id": "it1743", "rel": "said_of"}]}
+{"id": "cmn:金属味", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0135", "rel": "cause"}, {"id": "new:saccharin", "rel": "cause"}, {"id": "new:acesulfame-k", "rel": "cause"}, {"id": "it0137", "rel": "said_of"}, {"id": "it1744", "rel": "said_of"}, {"id": "it0138", "rel": "said_of"}]}
+{"id": "cmn:铁锈味", "items": [{"id": "new:1-octen-3-one", "rel": "cause"}, {"id": "it0134", "rel": "cause"}, {"id": "it1950", "rel": "names"}, {"id": "it0136", "rel": "said_of"}, {"id": "it1744", "rel": "said_of"}]}
+{"id": "cmn:陈皮味", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0417", "rel": "names"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "cmn:面#2", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it0369", "rel": "said_of"}, {"id": "it0974", "rel": "said_of"}, {"id": "it0370", "rel": "said_of"}]}
+{"id": "cmn:韧", "items": [{"id": "it0339", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}, {"id": "it0335", "rel": "said_of"}]}
+{"id": "cmn:顺", "items": [{"id": "it1607", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}]}
+{"id": "cmn:顺滑", "items": [{"id": "it0380", "rel": "said_of"}, {"id": "it1556", "rel": "said_of"}, {"id": "it1567", "rel": "said_of"}, {"id": "it0377", "rel": "said_of"}]}
+{"id": "cmn:颗粒感", "items": [{"id": "it0345", "rel": "said_of"}, {"id": "it0366", "rel": "said_of"}, {"id": "it0365", "rel": "said_of"}, {"id": "it0364", "rel": "said_of"}]}
+{"id": "cmn:风味", "items": []}
+{"id": "cmn:饱满", "items": [{"id": "it0121", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it1731", "rel": "said_of"}]}
+{"id": "cmn:香甜", "items": [{"id": "it1513", "rel": "cause"}, {"id": "it0004", "rel": "cause"}, {"id": "it0975", "rel": "said_of"}, {"id": "it0568", "rel": "said_of"}, {"id": "it0739", "rel": "said_of"}]}
+{"id": "cmn:香糟", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1639", "rel": "names"}, {"id": "it1729", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:香脆", "items": [{"id": "it1325", "rel": "said_of"}, {"id": "it0325", "rel": "said_of"}, {"id": "it1386", "rel": "said_of"}]}
+{"id": "cmn:香辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1254", "rel": "names"}, {"id": "it1921", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "cmn:香酥", "items": [{"id": "it1734", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:骨酥肉烂", "items": [{"id": "it1730", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1753", "rel": "said_of"}]}
+{"id": "cmn:鱼香", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0030", "rel": "cause"}, {"id": "it0000", "rel": "cause"}, {"id": "it0159", "rel": "cause"}, {"id": "it1714", "rel": "said_of"}, {"id": "it0988", "rel": "said_of"}, {"id": "it1653", "rel": "said_of"}]}
+{"id": "cmn:鲜", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0033", "rel": "cause"}, {"id": "it1731", "rel": "said_of"}, {"id": "it1927", "rel": "said_of"}, {"id": "it1042", "rel": "said_of"}, {"id": "it0111", "rel": "said_of"}]}
+{"id": "cmn:鲜嫩", "items": [{"id": "it0827", "rel": "said_of"}, {"id": "it0981", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1018", "rel": "said_of"}]}
+{"id": "cmn:鲜掉眉毛", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0981", "rel": "said_of"}, {"id": "it1922", "rel": "said_of"}, {"id": "it1058", "rel": "said_of"}, {"id": "it1719", "rel": "said_of"}]}
+{"id": "cmn:鲜爽", "items": [{"id": "new:theanine", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it1673", "rel": "said_of"}, {"id": "it1678", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "cmn:鲜甜", "items": [{"id": "new:glycine", "rel": "cause"}, {"id": "new:alanine", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0125", "rel": "names"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1928", "rel": "said_of"}, {"id": "it1001", "rel": "said_of"}]}
+{"id": "cmn:鲜美", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it1921", "rel": "said_of"}, {"id": "it0981", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}]}
+{"id": "cmn:鲜辣", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0105", "rel": "cause"}, {"id": "it1252", "rel": "said_of"}, {"id": "it1253", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1891", "rel": "said_of"}]}
+{"id": "cmn:鲜香", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it1058", "rel": "said_of"}, {"id": "it0116", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "cmn:麻", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0186", "rel": "names"}, {"id": "it1262", "rel": "said_of"}, {"id": "it1263", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}]}
+{"id": "cmn:麻嘴", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0191", "rel": "names"}, {"id": "it1262", "rel": "said_of"}, {"id": "it0979", "rel": "said_of"}, {"id": "it0355", "rel": "said_of"}]}
+{"id": "cmn:麻辣", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0154", "rel": "cause"}, {"id": "it0190", "rel": "names"}, {"id": "it0258", "rel": "said_of"}, {"id": "it1291", "rel": "said_of"}, {"id": "it1027", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}]}
+{"id": "cmn:麻酥酥", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0194", "rel": "names"}, {"id": "it1262", "rel": "said_of"}, {"id": "it1263", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "cmn:麻酱", "items": [{"id": "it1342", "rel": "names"}, {"id": "it0353", "rel": "names"}, {"id": "it0244", "rel": "said_of"}, {"id": "it1011", "rel": "said_of"}]}
+{"id": "cmn:黏", "items": [{"id": "new:amylopectin", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it0347", "rel": "said_of"}, {"id": "it0348", "rel": "said_of"}, {"id": "it0396", "rel": "said_of"}]}
+{"id": "cmn:黏滑", "items": [{"id": "it0306", "rel": "said_of"}, {"id": "it0308", "rel": "said_of"}, {"id": "it0307", "rel": "said_of"}]}
+{"id": "cmn:黏稠", "items": [{"id": "it0347", "rel": "said_of"}, {"id": "it0351", "rel": "said_of"}, {"id": "it0396", "rel": "said_of"}]}
+{"id": "cmn:黏糊糊", "items": [{"id": "it0344", "rel": "said_of"}, {"id": "it0345", "rel": "said_of"}, {"id": "it0338", "rel": "said_of"}]}
+{"id": "cmn:齁", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0082", "rel": "cause"}, {"id": "it0024", "rel": "names"}, {"id": "it0099", "rel": "names"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0651", "rel": "said_of"}, {"id": "it0091", "rel": "said_of"}]}
+{"id": "cmn:齁咸", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it1905", "rel": "said_of"}, {"id": "it1658", "rel": "said_of"}, {"id": "it0091", "rel": "said_of"}]}
+{"id": "cmn:齁甜", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0004", "rel": "cause"}, {"id": "it0024", "rel": "names"}, {"id": "it1567", "rel": "said_of"}, {"id": "it0396", "rel": "said_of"}, {"id": "it0651", "rel": "said_of"}]}

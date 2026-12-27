@@ -1,0 +1,509 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "fra:sucré",
+   "fra:doux",
+   "fra:sucrosité"
+  ],
+  "note": "plain word, older wider word and technical noun"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "fra:sucré",
+   "fra:miellé"
+  ],
+  "note": "from sugar and, in tasting, honey; other sugars only as goût de caramel, de sirop d'érable"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût d'édulcorant, de sucrette, de réglisse; no taste word for sweetener character"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "fra:douceâtre",
+   "fra:écœurant",
+   "fra:moelleux#2",
+   "fra:liquoreux",
+   "fra:demi-sec"
+  ],
+  "note": "sec and brut belong to the proposal not-sweet; excess and wine grades well named; no word for sweetness returning after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "fra:acide",
+   "fra:acidité",
+   "fra:aigre"
+  ],
+  "note": "neutral acide against critical aigre"
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "acidité citrique, malique, tartrique, lactique, in tasting notes; built on the acid"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "fra:aigre",
+   "fra:sur",
+   "fra:tourné",
+   "fra:piqué",
+   "fra:vert",
+   "fra:aigrelet"
+  ],
+  "note": "vinegar, spoilage and unripeness each have a word; vinaigré was looked at and left out as a plain derivative of vinaigre"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "fra:agacer les dents"
+  ],
+  "note": "fixed verb phrase"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "fra:acidulé",
+   "fra:aigrelet",
+   "fra:aigre-doux",
+   "fra:vif",
+   "fra:mou#2"
+  ],
+  "note": "mou marks a wine with too little acidity"
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "fra:amer"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; quinine and caféine are only names of the compounds"
+ },
+ "ax02.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "amertume du café, de l'endive, du houblon"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "fra:amer comme chicotin",
+   "fra:âpre"
+  ],
+  "note": "no settled word for a pleasant bitterness or one that turns sweet; un bel amer is a free phrase"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "fra:salé"
+  ],
+  "note": ""
+ },
+ "ax03.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "kinds of salt are named (gros sel, fleur de sel) and give no taste word"
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût de mer, de saumure, d'anchois; iodé, in part B, is about sea aroma"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "fra:demi-sel",
+   "fra:saumâtre",
+   "fra:salin",
+   "fra:sucré-salé"
+  ],
+  "note": "no single adjective for undersalted or oversalted food: fade and trop salé serve"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "fra:umami"
+  ],
+  "note": "loanword; everyday savoureux and goûteux are much wider"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "glutamate is only the additive's name"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût de bouillon, de viande, de champignon"
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "checked; sapide, savoureux and goûteux touch it but are not limited to umami"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; corps and corsé are the nearest and belong to body"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "fra:métallique"
+  ],
+  "note": ""
+ },
+ "ax06.s0": {
+  "status": "word",
+  "words": [
+   "fra:ferrugineux"
+  ],
+  "note": "iron-bearing water; otherwise goût de fer, de sang, de boîte"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "no taste word; farineux, in part B, is about texture"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût de farine, d'amidon, said of undercooked flour"
+ },
+ "ax08": {
+  "status": "unsure",
+  "words": [],
+  "note": "eau dure and eau calcaire are fixed terms for hard water; whether speakers use them for its taste was not established"
+ },
+ "ax08.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût de calcaire, said of tap water"
+ },
+ "ax09": {
+  "status": "word",
+  "words": [
+   "fra:savonneux"
+  ],
+  "note": "by resemblance to soap; the technical term is alcalin"
+ },
+ "ax09.s0": {
+  "status": "word",
+  "words": [
+   "fra:savonneux"
+  ],
+  "note": "otherwise goût de bicarbonate"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "fra:piquant",
+   "fra:piquer",
+   "fra:pimenté"
+  ],
+  "note": "one family of words, piquer, covers chilli, mustard and bubbles"
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "fra:pimenté",
+   "fra:poivré"
+  ],
+  "note": "chilli and pepper; ginger and garlic heat only as piquant du gingembre, de l'ail"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "fra:doux",
+   "fra:relevé",
+   "fra:fort"
+  ],
+  "note": "doux, relevé, fort make a rough scale; finer grades use adverbs"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "fra:emporter la bouche",
+   "fra:arracher la gueule",
+   "fra:ardence",
+   "fra:âcre",
+   "fra:tord-boyaux"
+  ],
+  "note": "whole mouth and throat; no word for lips or tongue tip"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "fra:monter au nez"
+  ],
+  "note": "a phrase; piquant alone does not separate mustard from chilli"
+ },
+ "ax11.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "goût de moutarde, de raifort; moutarde forte names the product"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "fra:picotement"
+  ],
+  "note": "borrowed from skin and throat; no native taste word for the buzz of Sichuan pepper"
+ },
+ "ax12.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; the plants that cause it are not traditional in these kitchens"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "fra:picotement",
+   "fra:engourdir"
+  ],
+  "note": ""
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "fra:engourdir"
+  ],
+  "note": "a verb; anesthésier is a common jocular alternative"
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word tied to a stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "fra:mentholé",
+   "fra:rafraîchissant"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "fra:mentholé"
+  ],
+  "note": ""
+ },
+ "ax14.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "fraîcheur mentholée, fraîcheur en gorge"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "fra:réchauffer",
+   "fra:chaleureux"
+  ],
+  "note": "a verb for food and drink, an adjective for wine"
+ },
+ "ax15.s0": {
+  "status": "word",
+  "words": [
+   "fra:réchauffer",
+   "fra:capiteux"
+  ],
+  "note": ""
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "fra:pétillant",
+   "fra:gazeux"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "fra:pétillant",
+   "fra:gazeux",
+   "fra:brut"
+  ],
+  "note": "mousseux and effervescent also exist as wine classes"
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "fra:perlant",
+   "fra:plat#2",
+   "fra:éventé",
+   "fra:picotement"
+  ],
+  "note": "fine bubbles are praised as bulles fines, a free phrase"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "fra:froid",
+   "fra:glacé",
+   "fra:frette"
+  ],
+  "note": ""
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "fra:froid",
+   "fra:frais",
+   "fra:glacé",
+   "fra:frappé",
+   "fra:frette"
+  ],
+  "note": ""
+ },
+ "ax17.s1": {
+  "status": "word",
+  "words": [
+   "fra:frappé",
+   "fra:chaud-froid"
+  ],
+  "note": "other forms are product names: sorbet, granité, glace pilée"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "fra:chaud"
+  ],
+  "note": "one word where English has warm and hot"
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "fra:tiède",
+   "fra:chaud",
+   "fra:brûlant",
+   "fra:fumant",
+   "fra:chambré",
+   "fra:à température ambiante"
+  ],
+  "note": "bouillant for liquids at the boil; the last two belong to the proposal room-temperature"
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "fra:fumant",
+   "fra:réchauffé",
+   "fra:chaud-froid"
+  ],
+  "note": "fresh from the oven is the free phrase sorti du four"
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "fra:fade",
+   "fra:insipide",
+   "fra:fort",
+   "fra:léger",
+   "fra:corsé",
+   "fra:prononcé",
+   "fra:serré",
+   "fra:tassé",
+   "fra:lavasse",
+   "fra:jus de chaussette",
+   "fra:sapide",
+   "fra:goûteux",
+   "fra:doux"
+  ],
+  "note": "both ends well filled; three words belong to coffee alone or nearly so"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "fra:corps",
+   "fra:corsé",
+   "fra:rond",
+   "fra:charpenté",
+   "fra:gouleyant"
+  ],
+  "note": "rich, almost all from wine"
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "fra:équilibré",
+   "fra:complexe",
+   "fra:plat",
+   "fra:assaisonné"
+  ],
+  "note": "terroir and typicité belong to the proposal sense-of-place"
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "fra:attaque",
+   "fra:finale",
+   "fra:long",
+   "fra:caudalie",
+   "fra:arrière-goût",
+   "fra:queue de paon"
+  ],
+  "note": "even a unit of measurement"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "fra:ouvrir l'appétit",
+   "fra:appétissant",
+   "fra:lourd",
+   "fra:digeste",
+   "fra:tenir au corps",
+   "fra:goût de revenez-y",
+   "fra:se laisser boire",
+   "fra:écœurant",
+   "fra:bourratif"
+  ],
+  "note": "no word for food that carries bread, nor for the easing of greasiness"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "fra:goût",
+   "fra:saveur",
+   "fra:flaveur",
+   "fra:goûter",
+   "fra:goûter#2",
+   "fra:bon",
+   "fra:délicieux",
+   "fra:savoureux",
+   "fra:goûté",
+   "fra:infect",
+   "fra:dégueulasse",
+   "fra:écœurant#2"
+  ],
+  "note": ""
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "fra:affiné",
+   "fra:fait",
+   "fra:passé",
+   "fra:éventé",
+   "fra:réchauffé",
+   "fra:rassis",
+   "fra:rancio"
+  ],
+  "note": "cheese and wine each have their own set"
+ }
+}

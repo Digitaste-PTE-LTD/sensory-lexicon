@@ -1,0 +1,260 @@
+{"id": "rus:аль денте", "items": [{"id": "it0338", "rel": "said_of"}, {"id": "it1578", "rel": "said_of"}]}
+{"id": "rus:амбре", "items": [{"id": "it1789", "rel": "said_of"}, {"id": "it1790", "rel": "said_of"}, {"id": "it1912", "rel": "said_of"}]}
+{"id": "rus:аптечный", "items": [{"id": "it1880", "rel": "cause"}, {"id": "it1818", "rel": "cause"}, {"id": "it0900", "rel": "names"}, {"id": "it1972", "rel": "names"}, {"id": "it1826", "rel": "said_of"}, {"id": "it0927", "rel": "said_of"}, {"id": "it0894", "rel": "said_of"}]}
+{"id": "rus:аромат", "items": []}
+{"id": "rus:ароматный", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1731", "rel": "said_of"}, {"id": "it0572", "rel": "said_of"}]}
+{"id": "rus:банный", "items": [{"id": "it1146", "rel": "names"}, {"id": "it1165", "rel": "said_of"}, {"id": "it1136", "rel": "said_of"}]}
+{"id": "rus:бархатистый", "items": [{"id": "it0277", "rel": "names"}, {"id": "it0377", "rel": "said_of"}, {"id": "it1426", "rel": "said_of"}, {"id": "it0285", "rel": "said_of"}]}
+{"id": "rus:безвкусный", "items": [{"id": "it0349", "rel": "said_of"}, {"id": "it0824", "rel": "said_of"}]}
+{"id": "rus:благоухание", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0776", "rel": "cause"}, {"id": "it0735", "rel": "said_of"}, {"id": "it0742", "rel": "said_of"}, {"id": "it0711", "rel": "said_of"}]}
+{"id": "rus:брют", "items": [{"id": "it1587", "rel": "names"}, {"id": "it1588", "rel": "said_of"}, {"id": "it0221", "rel": "said_of"}]}
+{"id": "rus:букет", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}]}
+{"id": "rus:бурда", "items": [{"id": "it1418", "rel": "said_of"}, {"id": "it1659", "rel": "said_of"}]}
+{"id": "rus:в мешочек", "items": [{"id": "it1738", "rel": "said_of"}, {"id": "it1740", "rel": "said_of"}]}
+{"id": "rus:ватный", "items": [{"id": "it0370", "rel": "said_of"}, {"id": "it0586", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}]}
+{"id": "rus:вкрутую", "items": [{"id": "it1738", "rel": "names"}]}
+{"id": "rus:вкус", "items": []}
+{"id": "rus:вкусный", "items": []}
+{"id": "rus:вкуснятина", "items": []}
+{"id": "rus:влажный", "items": [{"id": "it1445", "rel": "said_of"}, {"id": "it1376", "rel": "said_of"}]}
+{"id": "rus:водянистый", "items": [{"id": "it0460", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it0571", "rel": "said_of"}]}
+{"id": "rus:воздушный", "items": [{"id": "it0372", "rel": "names"}, {"id": "it0373", "rel": "said_of"}, {"id": "it0374", "rel": "said_of"}, {"id": "it1450", "rel": "said_of"}]}
+{"id": "rus:волокнистый", "items": [{"id": "it0359", "rel": "said_of"}, {"id": "it0363", "rel": "said_of"}, {"id": "it0360", "rel": "said_of"}, {"id": "it1267", "rel": "said_of"}]}
+{"id": "rus:вонь", "items": [{"id": "it1689", "rel": "cause"}, {"id": "it1910", "rel": "cause"}, {"id": "it1696", "rel": "said_of"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1549", "rel": "said_of"}]}
+{"id": "rus:вонять", "items": [{"id": "it1689", "rel": "cause"}, {"id": "it1910", "rel": "cause"}, {"id": "it1696", "rel": "said_of"}, {"id": "it1912", "rel": "said_of"}, {"id": "it1840", "rel": "said_of"}]}
+{"id": "rus:всмятку", "items": [{"id": "it1738", "rel": "names"}, {"id": "it1740", "rel": "said_of"}]}
+{"id": "rus:всухомятку", "items": [{"id": "it0297", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "rus:въедливый", "items": [{"id": "it0951", "rel": "cause"}, {"id": "it1435", "rel": "said_of"}, {"id": "it1837", "rel": "said_of"}, {"id": "it0941", "rel": "said_of"}]}
+{"id": "rus:выдержанный", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1539", "rel": "said_of"}, {"id": "it1617", "rel": "said_of"}]}
+{"id": "rus:выдохнуться", "items": [{"id": "it0231", "rel": "names"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1413", "rel": "said_of"}]}
+{"id": "rus:вырви глаз", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0042", "rel": "said_of"}, {"id": "it0625", "rel": "said_of"}, {"id": "it0046", "rel": "said_of"}]}
+{"id": "rus:вяжущий", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0287", "rel": "said_of"}]}
+{"id": "rus:вязать", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0292", "rel": "names"}, {"id": "it0287", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "rus:вязкий", "items": [{"id": "it1326", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it0353", "rel": "said_of"}]}
+{"id": "rus:вялый", "items": [{"id": "it1011", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}, {"id": "it0860", "rel": "said_of"}]}
+{"id": "rus:газированный", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0220", "rel": "names"}, {"id": "it1954", "rel": "said_of"}, {"id": "it0416", "rel": "said_of"}]}
+{"id": "rus:гармоничный", "items": [{"id": "it1590", "rel": "said_of"}, {"id": "it1617", "rel": "said_of"}]}
+{"id": "rus:гарь", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1807", "rel": "names"}, {"id": "it1814", "rel": "said_of"}, {"id": "it1867", "rel": "said_of"}, {"id": "it1518", "rel": "said_of"}]}
+{"id": "rus:горлодёр", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it1294", "rel": "names"}, {"id": "it0172", "rel": "names"}]}
+{"id": "rus:горчинка", "items": [{"id": "it0059", "rel": "cause"}, {"id": "it0079", "rel": "names"}, {"id": "it0439", "rel": "said_of"}, {"id": "it1304", "rel": "said_of"}]}
+{"id": "rus:горчить", "items": [{"id": "it1402", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1343", "rel": "said_of"}]}
+{"id": "rus:горький", "items": [{"id": "it0054", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it0901", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}]}
+{"id": "rus:горький как полынь", "items": [{"id": "it0901", "rel": "names"}]}
+{"id": "rus:горьковатый", "items": [{"id": "it0079", "rel": "names"}, {"id": "it1013", "rel": "said_of"}, {"id": "it0968", "rel": "said_of"}, {"id": "it1626", "rel": "said_of"}]}
+{"id": "rus:горячий", "items": [{"id": "it0247", "rel": "names"}, {"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}]}
+{"id": "rus:грибной", "items": [{"id": "it1060", "rel": "cause"}, {"id": "it1039", "rel": "names"}, {"id": "it1044", "rel": "names"}, {"id": "it1058", "rel": "said_of"}]}
+{"id": "rus:густой", "items": [{"id": "it1524", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0353", "rel": "said_of"}]}
+{"id": "rus:дегтярный", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1809", "rel": "names"}, {"id": "it1825", "rel": "said_of"}, {"id": "it1173", "rel": "said_of"}]}
+{"id": "rus:деревянистый", "items": [{"id": "it0965", "rel": "said_of"}, {"id": "it1022", "rel": "said_of"}]}
+{"id": "rus:древесный", "items": [{"id": "it1170", "rel": "cause"}, {"id": "itx039", "rel": "cause"}, {"id": "it1135", "rel": "names"}, {"id": "it1119", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "rus:дряблый", "items": [{"id": "it0969", "rel": "said_of"}, {"id": "it0609", "rel": "said_of"}]}
+{"id": "rus:дух", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it1638", "rel": "said_of"}, {"id": "it0792", "rel": "said_of"}]}
+{"id": "rus:духмяный", "items": [{"id": "it1219", "rel": "cause"}, {"id": "it0792", "rel": "names"}, {"id": "it1367", "rel": "said_of"}, {"id": "it0910", "rel": "said_of"}]}
+{"id": "rus:душистый", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0792", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0459", "rel": "said_of"}, {"id": "it0742", "rel": "said_of"}]}
+{"id": "rus:душок", "items": [{"id": "it1910", "rel": "cause"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1728", "rel": "said_of"}, {"id": "it1911", "rel": "said_of"}]}
+{"id": "rus:дымный", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1798", "rel": "names"}, {"id": "it1826", "rel": "said_of"}, {"id": "it1825", "rel": "said_of"}]}
+{"id": "rus:едкий", "items": [{"id": "it0181", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "it1798", "rel": "said_of"}, {"id": "it0183", "rel": "said_of"}]}
+{"id": "rus:жгучий", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it1252", "rel": "said_of"}, {"id": "it1274", "rel": "said_of"}]}
+{"id": "rus:железистый", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it1947", "rel": "names"}, {"id": "it1951", "rel": "said_of"}, {"id": "it1950", "rel": "said_of"}]}
+{"id": "rus:жидкий", "items": [{"id": "it1394", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "rus:жидкий#2", "items": [{"id": "it1659", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "rus:жилистый", "items": [{"id": "it0360", "rel": "said_of"}, {"id": "it1703", "rel": "said_of"}, {"id": "it1728", "rel": "said_of"}]}
+{"id": "rus:жирный", "items": [{"id": "it0281", "rel": "names"}, {"id": "it0264", "rel": "said_of"}, {"id": "it1524", "rel": "said_of"}, {"id": "it0382", "rel": "said_of"}]}
+{"id": "rus:жёсткая вода", "items": [{"id": "it0145", "rel": "cause"}, {"id": "it0146", "rel": "names"}]}
+{"id": "rus:жёсткий", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it0340", "rel": "said_of"}]}
+{"id": "rus:забористый", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0176", "rel": "cause"}, {"id": "it0160", "rel": "names"}, {"id": "it1294", "rel": "said_of"}]}
+{"id": "rus:заветренный", "items": [{"id": "it1536", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "rus:закал", "items": [{"id": "it0141", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}]}
+{"id": "rus:запах", "items": []}
+{"id": "rus:затхлый", "items": [{"id": "it1091", "rel": "cause"}, {"id": "it1064", "rel": "cause"}, {"id": "it1087", "rel": "names"}, {"id": "it1099", "rel": "said_of"}, {"id": "it1092", "rel": "said_of"}]}
+{"id": "rus:землистый", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1061", "rel": "names"}, {"id": "it1081", "rel": "said_of"}, {"id": "it1086", "rel": "said_of"}]}
+{"id": "rus:зернистый", "items": [{"id": "it1907", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}, {"id": "it1275", "rel": "said_of"}]}
+{"id": "rus:зловоние", "items": [{"id": "it1689", "rel": "cause"}, {"id": "it1783", "rel": "cause"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1696", "rel": "said_of"}]}
+{"id": "rus:злой", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it1275", "rel": "said_of"}, {"id": "it1274", "rel": "said_of"}]}
+{"id": "rus:зубы ломит", "items": [{"id": "it0235", "rel": "names"}, {"id": "it0240", "rel": "said_of"}, {"id": "it0238", "rel": "said_of"}]}
+{"id": "rus:игристый", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0221", "rel": "names"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1595", "rel": "said_of"}, {"id": "it1485", "rel": "said_of"}]}
+{"id": "rus:как подошва", "items": [{"id": "it1706", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "rus:квашеный", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0036", "rel": "names"}, {"id": "it1650", "rel": "names"}, {"id": "it1081", "rel": "said_of"}]}
+{"id": "rus:кипяток", "items": [{"id": "it0253", "rel": "said_of"}, {"id": "it0248", "rel": "said_of"}]}
+{"id": "rus:кисленький", "items": [{"id": "it0468", "rel": "said_of"}, {"id": "it0455", "rel": "said_of"}]}
+{"id": "rus:кислинка", "items": [{"id": "it0053", "rel": "names"}, {"id": "it0610", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}]}
+{"id": "rus:кислить", "items": [{"id": "it0985", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1640", "rel": "said_of"}]}
+{"id": "rus:кисло-сладкий", "items": [{"id": "it0052", "rel": "names"}, {"id": "it0491", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}]}
+{"id": "rus:кисловатый", "items": [{"id": "it0053", "rel": "names"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1524", "rel": "said_of"}]}
+{"id": "rus:кислотность", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0028", "rel": "cause"}, {"id": "it1586", "rel": "said_of"}, {"id": "it1416", "rel": "said_of"}]}
+{"id": "rus:кислый", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0027", "rel": "cause"}, {"id": "it0029", "rel": "cause"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0469", "rel": "said_of"}, {"id": "it1650", "rel": "said_of"}]}
+{"id": "rus:кислятина", "items": [{"id": "it0822", "rel": "said_of"}, {"id": "it0598", "rel": "said_of"}, {"id": "it0046", "rel": "said_of"}]}
+{"id": "rus:клейкий", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it0344", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "rus:клёклый", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "rus:комковатый", "items": [{"id": "it0973", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "rus:комнатной температуры", "items": [{"id": "it1525", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}, {"id": "it1737", "rel": "said_of"}]}
+{"id": "rus:консистенция", "items": []}
+{"id": "rus:копчёный", "items": [{"id": "it1818", "rel": "cause"}, {"id": "itx042", "rel": "cause"}, {"id": "it1820", "rel": "names"}, {"id": "it1822", "rel": "names"}, {"id": "it1824", "rel": "said_of"}]}
+{"id": "rus:костлявый", "items": [{"id": "it1913", "rel": "said_of"}, {"id": "it1914", "rel": "said_of"}]}
+{"id": "rus:кремовый", "items": [{"id": "it0276", "rel": "names"}, {"id": "it1537", "rel": "said_of"}, {"id": "it0265", "rel": "said_of"}, {"id": "it1574", "rel": "said_of"}]}
+{"id": "rus:крепкий", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0055", "rel": "cause"}, {"id": "it1674", "rel": "said_of"}, {"id": "it1619", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "rus:крепкий#2", "items": [{"id": "it1044", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}]}
+{"id": "rus:крошливый", "items": [{"id": "it1525", "rel": "said_of"}, {"id": "it1538", "rel": "said_of"}]}
+{"id": "rus:крутой", "items": [{"id": "it1370", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it1738", "rel": "said_of"}]}
+{"id": "rus:ладан", "items": [{"id": "it1128", "rel": "names"}, {"id": "it1843", "rel": "said_of"}, {"id": "it1846", "rel": "said_of"}]}
+{"id": "rus:ледяной", "items": [{"id": "it0232", "rel": "names"}, {"id": "it0240", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}, {"id": "it1619", "rel": "said_of"}]}
+{"id": "rus:лежалый", "items": [{"id": "it1402", "rel": "said_of"}, {"id": "it1352", "rel": "said_of"}, {"id": "it1489", "rel": "said_of"}]}
+{"id": "rus:липкий", "items": [{"id": "it0351", "rel": "said_of"}, {"id": "it0346", "rel": "said_of"}]}
+{"id": "rus:лёгкий", "items": [{"id": "it1901", "rel": "said_of"}, {"id": "it1028", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "rus:малосольный", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0098", "rel": "names"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1823", "rel": "said_of"}]}
+{"id": "rus:маслянистый", "items": [{"id": "it0278", "rel": "names"}, {"id": "it0265", "rel": "said_of"}, {"id": "it1313", "rel": "said_of"}]}
+{"id": "rus:медовый", "items": [{"id": "itx028", "rel": "cause"}, {"id": "it1481", "rel": "names"}, {"id": "it1486", "rel": "said_of"}, {"id": "it0572", "rel": "said_of"}, {"id": "it0742", "rel": "said_of"}]}
+{"id": "rus:ментоловый", "items": [{"id": "it0876", "rel": "cause"}, {"id": "it0878", "rel": "said_of"}, {"id": "it1837", "rel": "said_of"}]}
+{"id": "rus:металлический", "items": [{"id": "it0134", "rel": "cause"}, {"id": "it0135", "rel": "cause"}, {"id": "itx057", "rel": "cause"}, {"id": "it0137", "rel": "names"}, {"id": "it0138", "rel": "said_of"}]}
+{"id": "rus:мочёный", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it0609", "rel": "said_of"}, {"id": "it0490", "rel": "said_of"}, {"id": "it0491", "rel": "said_of"}]}
+{"id": "rus:мучнистый", "items": [{"id": "it0296", "rel": "names"}, {"id": "it1319", "rel": "said_of"}, {"id": "it0370", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "rus:мыльный", "items": [{"id": "it0152", "rel": "names"}, {"id": "it1970", "rel": "names"}, {"id": "it0863", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "rus:мягкий", "items": [{"id": "it1362", "rel": "said_of"}, {"id": "it0584", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}]}
+{"id": "rus:мягкий#2", "items": [{"id": "it1619", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}]}
+{"id": "rus:мясистый", "items": [{"id": "it0983", "rel": "said_of"}, {"id": "it0991", "rel": "said_of"}, {"id": "it0595", "rel": "said_of"}]}
+{"id": "rus:мятный", "items": [{"id": "it0876", "rel": "cause"}, {"id": "it0873", "rel": "names"}, {"id": "it0879", "rel": "said_of"}, {"id": "it1444", "rel": "said_of"}]}
+{"id": "rus:наваристый", "items": [{"id": "it0115", "rel": "names"}, {"id": "it1747", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}, {"id": "it1708", "rel": "said_of"}]}
+{"id": "rus:насыщенный", "items": [{"id": "it1708", "rel": "said_of"}, {"id": "it1414", "rel": "said_of"}, {"id": "it0985", "rel": "said_of"}]}
+{"id": "rus:недосоленный", "items": [{"id": "it1394", "rel": "said_of"}, {"id": "it1739", "rel": "said_of"}, {"id": "it0972", "rel": "said_of"}]}
+{"id": "rus:нежный", "items": [{"id": "it1004", "rel": "said_of"}, {"id": "it1523", "rel": "said_of"}, {"id": "it1901", "rel": "said_of"}]}
+{"id": "rus:неметь", "items": [{"id": "it0184", "rel": "cause"}, {"id": "it0196", "rel": "cause"}, {"id": "it0198", "rel": "cause"}, {"id": "it1200", "rel": "said_of"}, {"id": "it1262", "rel": "said_of"}]}
+{"id": "rus:несладкий", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "rus:ноздреватый", "items": [{"id": "it1367", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}, {"id": "it1547", "rel": "said_of"}]}
+{"id": "rus:обволакивающий", "items": [{"id": "it0279", "rel": "names"}, {"id": "it1574", "rel": "said_of"}, {"id": "it1421", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "rus:обжигающий", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0248", "rel": "names"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "rus:однородный", "items": [{"id": "it1546", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}]}
+{"id": "rus:округлый", "items": [{"id": "it1617", "rel": "said_of"}, {"id": "it1590", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}]}
+{"id": "rus:ореховый", "items": [{"id": "itx037", "rel": "cause"}, {"id": "it1354", "rel": "cause"}, {"id": "it1310", "rel": "names"}, {"id": "it1547", "rel": "said_of"}, {"id": "it1403", "rel": "said_of"}]}
+{"id": "rus:освежающий", "items": [{"id": "it1640", "rel": "said_of"}, {"id": "it0470", "rel": "said_of"}]}
+{"id": "rus:оскомина", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0046", "rel": "names"}, {"id": "it0469", "rel": "said_of"}, {"id": "it0822", "rel": "said_of"}]}
+{"id": "rus:острый", "items": [{"id": "it0154", "rel": "cause"}, {"id": "it0156", "rel": "cause"}, {"id": "it1243", "rel": "said_of"}, {"id": "it1255", "rel": "said_of"}]}
+{"id": "rus:остыть", "items": [{"id": "it0252", "rel": "said_of"}, {"id": "it0253", "rel": "said_of"}, {"id": "it1375", "rel": "said_of"}]}
+{"id": "rus:отдавать", "items": [{"id": "it1914", "rel": "said_of"}, {"id": "it1090", "rel": "said_of"}]}
+{"id": "rus:отсыревший", "items": [{"id": "it0326", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}, {"id": "it1431", "rel": "said_of"}]}
+{"id": "rus:отходить от кости", "items": [{"id": "it1753", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "rus:пальчики оближешь", "items": [{"id": "it1730", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "rus:палёный", "items": [{"id": "it1860", "rel": "names"}, {"id": "it1775", "rel": "said_of"}, {"id": "it1732", "rel": "said_of"}]}
+{"id": "rus:парной", "items": [{"id": "it0255", "rel": "names"}, {"id": "it1516", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "rus:пахнуть", "items": []}
+{"id": "rus:пахучий", "items": [{"id": "it0871", "rel": "said_of"}, {"id": "it1549", "rel": "said_of"}, {"id": "it1905", "rel": "said_of"}]}
+{"id": "rus:перегар", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1688", "rel": "cause"}, {"id": "it1789", "rel": "names"}]}
+{"id": "rus:пересоленный", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0099", "rel": "names"}, {"id": "it1902", "rel": "said_of"}, {"id": "it1749", "rel": "said_of"}]}
+{"id": "rus:пересушенный", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}]}
+{"id": "rus:перчёный", "items": [{"id": "it0156", "rel": "cause"}, {"id": "it1257", "rel": "names"}, {"id": "it1716", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}]}
+{"id": "rus:першить", "items": [{"id": "new:oleocanthal", "rel": "cause"}, {"id": "it0172", "rel": "names"}, {"id": "it1257", "rel": "said_of"}, {"id": "it0831", "rel": "said_of"}]}
+{"id": "rus:песочный", "items": [{"id": "it1443", "rel": "said_of"}, {"id": "it1380", "rel": "said_of"}]}
+{"id": "rus:песчанистый", "items": [{"id": "it0364", "rel": "names"}, {"id": "it1520", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "rus:пикантный", "items": [{"id": "it1255", "rel": "said_of"}, {"id": "it1542", "rel": "said_of"}]}
+{"id": "rus:плотный", "items": [{"id": "it0953", "rel": "said_of"}, {"id": "it1367", "rel": "said_of"}, {"id": "it1536", "rel": "said_of"}]}
+{"id": "rus:по вкусу", "items": [{"id": "it1946", "rel": "said_of"}, {"id": "it1257", "rel": "said_of"}, {"id": "it0860", "rel": "said_of"}]}
+{"id": "rus:поджаристый", "items": [{"id": "it1354", "rel": "cause"}, {"id": "it1730", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}]}
+{"id": "rus:покалывание", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0184", "rel": "cause"}, {"id": "it0230", "rel": "names"}, {"id": "it1587", "rel": "said_of"}, {"id": "it1954", "rel": "said_of"}]}
+{"id": "rus:полнотелый", "items": [{"id": "it0121", "rel": "names"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1415", "rel": "said_of"}]}
+{"id": "rus:полусладкий", "items": [{"id": "it1585", "rel": "said_of"}, {"id": "it1587", "rel": "said_of"}]}
+{"id": "rus:полынный", "items": [{"id": "it0901", "rel": "names"}, {"id": "it1594", "rel": "said_of"}, {"id": "it0927", "rel": "said_of"}]}
+{"id": "rus:пористый", "items": [{"id": "it1375", "rel": "said_of"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "rus:послевкусие", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1411", "rel": "said_of"}, {"id": "it1424", "rel": "said_of"}]}
+{"id": "rus:постный", "items": [{"id": "it1058", "rel": "said_of"}, {"id": "it1714", "rel": "said_of"}]}
+{"id": "rus:прелый", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1066", "rel": "names"}, {"id": "it1067", "rel": "names"}, {"id": "it0792", "rel": "said_of"}, {"id": "it1099", "rel": "said_of"}]}
+{"id": "rus:пресная вода", "items": [{"id": "it0349", "rel": "names"}, {"id": "it1886", "rel": "said_of"}]}
+{"id": "rus:пресный", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "rus:пресный#2", "items": [{"id": "it1385", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "rus:привкус", "items": [{"id": "it1518", "rel": "said_of"}, {"id": "it1824", "rel": "said_of"}]}
+{"id": "rus:приесться", "items": [{"id": "it1403", "rel": "said_of"}, {"id": "it1729", "rel": "said_of"}]}
+{"id": "rus:приторный", "items": [{"id": "it0018", "rel": "names"}, {"id": "it1571", "rel": "said_of"}, {"id": "it1520", "rel": "said_of"}, {"id": "it1621", "rel": "said_of"}]}
+{"id": "rus:прогорклый", "items": [{"id": "it1699", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0272", "rel": "names"}, {"id": "it1350", "rel": "said_of"}, {"id": "it1525", "rel": "said_of"}, {"id": "it1309", "rel": "said_of"}]}
+{"id": "rus:прокиснуть", "items": [{"id": "it0029", "rel": "cause"}, {"id": "it1562", "rel": "said_of"}, {"id": "it1694", "rel": "said_of"}]}
+{"id": "rus:прохладный", "items": [{"id": "it0234", "rel": "names"}, {"id": "it1640", "rel": "said_of"}]}
+{"id": "rus:пряный", "items": [{"id": "it1201", "rel": "cause"}, {"id": "it1199", "rel": "cause"}, {"id": "it1225", "rel": "said_of"}, {"id": "it1444", "rel": "said_of"}]}
+{"id": "rus:псина", "items": [{"id": "it1765", "rel": "names"}, {"id": "it1764", "rel": "names"}]}
+{"id": "rus:пустой", "items": [{"id": "it1659", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "rus:пышный", "items": [{"id": "it0376", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}]}
+{"id": "rus:разваренный", "items": [{"id": "it1578", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}, {"id": "it0848", "rel": "said_of"}]}
+{"id": "rus:разваристый", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it1388", "rel": "said_of"}]}
+{"id": "rus:разить", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it0951", "rel": "cause"}, {"id": "it0941", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "rus:разлаженный", "items": [{"id": "it1584", "rel": "said_of"}, {"id": "it1592", "rel": "said_of"}]}
+{"id": "rus:размазня", "items": [{"id": "it1403", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}]}
+{"id": "rus:размокший", "items": [{"id": "it1364", "rel": "said_of"}, {"id": "it1395", "rel": "said_of"}]}
+{"id": "rus:рассыпчатый", "items": [{"id": "it0368", "rel": "said_of"}, {"id": "it1403", "rel": "said_of"}, {"id": "it1443", "rel": "said_of"}]}
+{"id": "rus:резиновый", "items": [{"id": "it0340", "rel": "said_of"}, {"id": "it1706", "rel": "said_of"}, {"id": "it1538", "rel": "said_of"}]}
+{"id": "rus:резкий", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1649", "rel": "cause"}, {"id": "it1619", "rel": "said_of"}, {"id": "it1642", "rel": "said_of"}]}
+{"id": "rus:рыхлый", "items": [{"id": "it1376", "rel": "said_of"}, {"id": "it1754", "rel": "said_of"}]}
+{"id": "rus:с дымком", "items": [{"id": "it1818", "rel": "cause"}, {"id": "it1798", "rel": "names"}, {"id": "it1757", "rel": "said_of"}, {"id": "it1902", "rel": "said_of"}]}
+{"id": "rus:с пылу с жару", "items": [{"id": "it0254", "rel": "names"}, {"id": "it1375", "rel": "said_of"}, {"id": "it1433", "rel": "said_of"}]}
+{"id": "rus:салистый", "items": [{"id": "it0268", "rel": "cause"}, {"id": "it1709", "rel": "names"}, {"id": "it1525", "rel": "said_of"}, {"id": "it1519", "rel": "said_of"}]}
+{"id": "rus:сальный", "items": [{"id": "it1709", "rel": "said_of"}, {"id": "it1716", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "rus:сахарный", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0570", "rel": "said_of"}, {"id": "it0572", "rel": "said_of"}]}
+{"id": "rus:сдобный", "items": [{"id": "it0671", "rel": "said_of"}, {"id": "it1382", "rel": "said_of"}]}
+{"id": "rus:сивушный", "items": [{"id": "new:isoamyl-alcohol", "rel": "cause"}, {"id": "it1702", "rel": "said_of"}, {"id": "it1619", "rel": "said_of"}, {"id": "it1622", "rel": "said_of"}]}
+{"id": "rus:склизкий", "items": [{"id": "it0306", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}, {"id": "it1039", "rel": "said_of"}]}
+{"id": "rus:скользкий", "items": [{"id": "it0309", "rel": "said_of"}, {"id": "it1391", "rel": "said_of"}]}
+{"id": "rus:скрипеть на зубах", "items": [{"id": "it1010", "rel": "said_of"}, {"id": "it1537", "rel": "said_of"}]}
+{"id": "rus:скулы сводит", "items": [{"id": "it0026", "rel": "cause"}, {"id": "it0419", "rel": "said_of"}, {"id": "it0487", "rel": "said_of"}, {"id": "it0469", "rel": "said_of"}]}
+{"id": "rus:сладкий", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0002", "rel": "cause"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "rus:сладковатый", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it0023", "rel": "names"}, {"id": "it0977", "rel": "said_of"}, {"id": "it0970", "rel": "said_of"}, {"id": "it0969", "rel": "said_of"}]}
+{"id": "rus:слащавый", "items": [{"id": "it0000", "rel": "cause"}, {"id": "it1592", "rel": "said_of"}, {"id": "it1616", "rel": "said_of"}]}
+{"id": "rus:сливочный", "items": [{"id": "it1529", "rel": "cause"}, {"id": "itx030", "rel": "cause"}, {"id": "it1522", "rel": "names"}, {"id": "it1525", "rel": "names"}, {"id": "it1565", "rel": "said_of"}]}
+{"id": "rus:слипшийся", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it1388", "rel": "said_of"}, {"id": "it1578", "rel": "said_of"}]}
+{"id": "rus:слоёный", "items": [{"id": "it0330", "rel": "names"}, {"id": "it0333", "rel": "said_of"}]}
+{"id": "rus:слюнки текут", "items": [{"id": "it0123", "rel": "names"}, {"id": "it1757", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "rus:смачный", "items": [{"id": "it1757", "rel": "said_of"}, {"id": "it1430", "rel": "said_of"}]}
+{"id": "rus:смолистый", "items": [{"id": "it1172", "rel": "cause"}, {"id": "it1112", "rel": "names"}, {"id": "it1126", "rel": "names"}, {"id": "it1315", "rel": "said_of"}, {"id": "it1632", "rel": "said_of"}]}
+{"id": "rus:смрад", "items": [{"id": "itx017", "rel": "cause"}, {"id": "it1783", "rel": "cause"}, {"id": "it1759", "rel": "said_of"}, {"id": "it1072", "rel": "said_of"}]}
+{"id": "rus:согревающий", "items": [{"id": "it0157", "rel": "cause"}, {"id": "it1601", "rel": "cause"}, {"id": "it0218", "rel": "names"}, {"id": "it1270", "rel": "said_of"}, {"id": "it1621", "rel": "said_of"}]}
+{"id": "rus:солодовый", "items": [{"id": "itx020", "rel": "cause"}, {"id": "it1398", "rel": "names"}, {"id": "it1629", "rel": "said_of"}, {"id": "it1640", "rel": "said_of"}]}
+{"id": "rus:солоноватый", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0098", "rel": "names"}, {"id": "it1953", "rel": "said_of"}, {"id": "it1544", "rel": "said_of"}]}
+{"id": "rus:солёненький", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1904", "rel": "said_of"}, {"id": "it1373", "rel": "said_of"}]}
+{"id": "rus:солёный", "items": [{"id": "it0082", "rel": "cause"}, {"id": "it0091", "rel": "names"}, {"id": "it1652", "rel": "said_of"}, {"id": "it1905", "rel": "said_of"}, {"id": "it1870", "rel": "said_of"}]}
+{"id": "rus:сочный", "items": [{"id": "it0304", "rel": "said_of"}, {"id": "it0305", "rel": "said_of"}, {"id": "it1757", "rel": "said_of"}]}
+{"id": "rus:спитой", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it1419", "rel": "said_of"}]}
+{"id": "rus:спёртый", "items": [{"id": "it1095", "rel": "said_of"}, {"id": "it1976", "rel": "said_of"}, {"id": "it1786", "rel": "said_of"}]}
+{"id": "rus:студенистый", "items": [{"id": "itx062", "rel": "cause"}, {"id": "it0354", "rel": "names"}]}
+{"id": "rus:студёный", "items": [{"id": "it0240", "rel": "names"}, {"id": "it1516", "rel": "said_of"}]}
+{"id": "rus:суточный", "items": [{"id": "it1650", "rel": "said_of"}, {"id": "it1659", "rel": "said_of"}]}
+{"id": "rus:сухой", "items": [{"id": "it1729", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it1740", "rel": "said_of"}]}
+{"id": "rus:сухой#2", "items": [{"id": "it1586", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1591", "rel": "said_of"}]}
+{"id": "rus:сырость", "items": [{"id": "it1064", "rel": "cause"}, {"id": "it1092", "rel": "names"}, {"id": "it1093", "rel": "said_of"}, {"id": "it1098", "rel": "said_of"}, {"id": "it1881", "rel": "said_of"}]}
+{"id": "rus:сытный", "items": [{"id": "it1403", "rel": "said_of"}, {"id": "it0848", "rel": "said_of"}]}
+{"id": "rus:таять во рту", "items": [{"id": "it0384", "rel": "names"}, {"id": "it1423", "rel": "said_of"}]}
+{"id": "rus:твёрдый", "items": [{"id": "it0322", "rel": "said_of"}, {"id": "it1538", "rel": "said_of"}, {"id": "it0618", "rel": "said_of"}]}
+{"id": "rus:текстура", "items": []}
+{"id": "rus:тепловатый", "items": [{"id": "it1674", "rel": "said_of"}, {"id": "it0349", "rel": "said_of"}]}
+{"id": "rus:терпкий", "items": [{"id": "it0284", "rel": "cause"}, {"id": "it0061", "rel": "cause"}, {"id": "it1585", "rel": "said_of"}, {"id": "it1674", "rel": "said_of"}, {"id": "it0622", "rel": "said_of"}]}
+{"id": "rus:тина", "items": [{"id": "it1064", "rel": "cause"}, {"id": "itx005", "rel": "cause"}, {"id": "it1074", "rel": "names"}, {"id": "it1887", "rel": "names"}, {"id": "it1914", "rel": "said_of"}]}
+{"id": "rus:томлёный", "items": [{"id": "it1753", "rel": "said_of"}, {"id": "it1394", "rel": "said_of"}, {"id": "it0954", "rel": "said_of"}]}
+{"id": "rus:топлёный", "items": [{"id": "it1518", "rel": "names"}, {"id": "it1528", "rel": "said_of"}, {"id": "it1371", "rel": "said_of"}]}
+{"id": "rus:травянистый", "items": [{"id": "it0833", "rel": "cause"}, {"id": "it0834", "rel": "cause"}, {"id": "it0787", "rel": "names"}, {"id": "it1673", "rel": "said_of"}, {"id": "it0831", "rel": "said_of"}, {"id": "it1586", "rel": "said_of"}]}
+{"id": "rus:тугой", "items": [{"id": "it0600", "rel": "said_of"}, {"id": "it0983", "rel": "said_of"}, {"id": "it1370", "rel": "said_of"}]}
+{"id": "rus:тухлый", "items": [{"id": "it1689", "rel": "cause"}, {"id": "itx015", "rel": "cause"}, {"id": "it1690", "rel": "names"}, {"id": "it1759", "rel": "names"}, {"id": "it1912", "rel": "names"}]}
+{"id": "rus:тягучий", "items": [{"id": "it0394", "rel": "said_of"}, {"id": "it1551", "rel": "said_of"}, {"id": "it1461", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}]}
+{"id": "rus:тяжёлый", "items": [{"id": "it1433", "rel": "said_of"}, {"id": "it1711", "rel": "said_of"}]}
+{"id": "rus:тянуть", "items": [{"id": "it1802", "rel": "said_of"}, {"id": "it0939", "rel": "said_of"}, {"id": "it1887", "rel": "said_of"}]}
+{"id": "rus:тёплый", "items": [{"id": "it0246", "rel": "names"}, {"id": "it0255", "rel": "said_of"}, {"id": "it1362", "rel": "said_of"}]}
+{"id": "rus:умами", "items": [{"id": "it0105", "rel": "cause"}, {"id": "it0107", "rel": "cause"}, {"id": "it0108", "rel": "cause"}, {"id": "it0113", "rel": "said_of"}, {"id": "it1661", "rel": "said_of"}, {"id": "it1043", "rel": "said_of"}]}
+{"id": "rus:упругий", "items": [{"id": "itx065", "rel": "cause"}, {"id": "it1891", "rel": "said_of"}, {"id": "it1917", "rel": "said_of"}, {"id": "it1722", "rel": "said_of"}]}
+{"id": "rus:фруктовый", "items": [{"id": "itx001", "rel": "cause"}, {"id": "it0607", "rel": "cause"}, {"id": "it1584", "rel": "said_of"}, {"id": "it0668", "rel": "said_of"}]}
+{"id": "rus:хвойный", "items": [{"id": "it1172", "rel": "cause"}, {"id": "it1110", "rel": "names"}, {"id": "it1125", "rel": "names"}, {"id": "it1116", "rel": "names"}]}
+{"id": "rus:хлебный", "items": [{"id": "it1400", "rel": "cause"}, {"id": "it1362", "rel": "names"}, {"id": "it1367", "rel": "names"}, {"id": "it1640", "rel": "said_of"}, {"id": "it1625", "rel": "said_of"}]}
+{"id": "rus:хмельной", "items": [{"id": "it1601", "rel": "cause"}, {"id": "it1485", "rel": "said_of"}, {"id": "it1640", "rel": "said_of"}]}
+{"id": "rus:холодный", "items": [{"id": "it0233", "rel": "names"}, {"id": "it0245", "rel": "said_of"}, {"id": "it1619", "rel": "said_of"}]}
+{"id": "rus:холодок", "items": [{"id": "it0876", "rel": "cause"}, {"id": "it0202", "rel": "cause"}, {"id": "it0207", "rel": "names"}, {"id": "it0878", "rel": "said_of"}, {"id": "it1494", "rel": "said_of"}]}
+{"id": "rus:хрумкий", "items": [{"id": "it0327", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}, {"id": "it0969", "rel": "said_of"}]}
+{"id": "rus:хрупкий", "items": [{"id": "it1450", "rel": "said_of"}, {"id": "it1441", "rel": "said_of"}]}
+{"id": "rus:хруст", "items": [{"id": "it0329", "rel": "said_of"}, {"id": "it0327", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "rus:хрусткий", "items": [{"id": "it0965", "rel": "said_of"}, {"id": "it0953", "rel": "said_of"}, {"id": "it0329", "rel": "said_of"}]}
+{"id": "rus:хрустящая корочка", "items": [{"id": "it1363", "rel": "said_of"}, {"id": "it0328", "rel": "said_of"}, {"id": "it1730", "rel": "said_of"}]}
+{"id": "rus:хрустящий", "items": [{"id": "it0325", "rel": "said_of"}, {"id": "it1363", "rel": "said_of"}, {"id": "it1733", "rel": "said_of"}, {"id": "it1652", "rel": "said_of"}]}
+{"id": "rus:цветочный", "items": [{"id": "it0774", "rel": "cause"}, {"id": "it0775", "rel": "cause"}, {"id": "it0773", "rel": "names"}, {"id": "it1675", "rel": "said_of"}, {"id": "it1481", "rel": "said_of"}, {"id": "it0759", "rel": "said_of"}]}
+{"id": "rus:цитрусовый", "items": [{"id": "it0450", "rel": "cause"}, {"id": "it0427", "rel": "cause"}, {"id": "it0402", "rel": "names"}, {"id": "it0419", "rel": "names"}, {"id": "it0405", "rel": "names"}, {"id": "it1680", "rel": "said_of"}]}
+{"id": "rus:чад", "items": [{"id": "it0181", "rel": "cause"}, {"id": "it1435", "rel": "names"}, {"id": "it1436", "rel": "names"}, {"id": "it1813", "rel": "said_of"}]}
+{"id": "rus:чифирь", "items": [{"id": "it0055", "rel": "cause"}, {"id": "it0284", "rel": "cause"}, {"id": "it0066", "rel": "names"}, {"id": "it1674", "rel": "said_of"}]}
+{"id": "rus:чёрствый", "items": [{"id": "itx061", "rel": "cause"}, {"id": "it1367", "rel": "said_of"}, {"id": "it0297", "rel": "said_of"}, {"id": "it1444", "rel": "said_of"}]}
+{"id": "rus:шибать в нос", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it1275", "rel": "said_of"}, {"id": "it1274", "rel": "said_of"}, {"id": "it1640", "rel": "said_of"}]}
+{"id": "rus:шипучий", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0222", "rel": "names"}, {"id": "it1640", "rel": "said_of"}, {"id": "it0429", "rel": "said_of"}]}
+{"id": "rus:шлейф", "items": [{"id": "it0759", "rel": "said_of"}, {"id": "it1778", "rel": "said_of"}]}
+{"id": "rus:щелочной", "items": [{"id": "it0149", "rel": "names"}, {"id": "it0153", "rel": "names"}, {"id": "it1953", "rel": "said_of"}]}
+{"id": "rus:щипать", "items": [{"id": "it0219", "rel": "cause"}, {"id": "it0182", "rel": "cause"}, {"id": "itx067", "rel": "cause"}, {"id": "it1954", "rel": "said_of"}, {"id": "it0361", "rel": "said_of"}, {"id": "it0938", "rel": "said_of"}]}
+{"id": "rus:эластичный", "items": [{"id": "itx060", "rel": "cause"}, {"id": "it1370", "rel": "said_of"}, {"id": "it1545", "rel": "said_of"}]}
+{"id": "rus:ягодный", "items": [{"id": "it0467", "rel": "cause"}, {"id": "it0473", "rel": "names"}, {"id": "it0470", "rel": "said_of"}, {"id": "it1585", "rel": "said_of"}, {"id": "it0672", "rel": "said_of"}]}
+{"id": "rus:ядрёный", "items": [{"id": "it0176", "rel": "cause"}, {"id": "it1274", "rel": "names"}, {"id": "it1640", "rel": "said_of"}, {"id": "it0938", "rel": "said_of"}]}
+{"id": "rus:ядрёный#2", "items": [{"id": "it0953", "rel": "said_of"}, {"id": "it0965", "rel": "said_of"}, {"id": "it0609", "rel": "said_of"}]}

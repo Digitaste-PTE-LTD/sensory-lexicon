@@ -1,0 +1,110 @@
+{
+ "rid": {
+  "cite": "สำนักงานราชบัณฑิตยสภา. พจนานุกรม ฉบับราชบัณฑิตยสถาน พ.ศ. ๒๕๕๔ (Dictionary of the Royal Institute, 2011 edition), online version.",
+  "url": "https://dictionary.orst.go.th/",
+  "type": "dictionary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "wnuk2020": {
+  "cite": "Wnuk E., Laophairoj R., Majid A. Smell terms are not rara: a semantic investigation of odor vocabulary in Thai. Linguistics 58(4), 937-966, 2020.",
+  "url": "https://doi.org/10.1515/ling-2020-0009",
+  "type": "journal article",
+  "licence": "open access"
+ },
+ "sarawut2020": {
+  "cite": "ศราวุธ สุดงูเหลือม, วัฒนชัย หมั่นยิ่ง. ศึกษาวิเคราะห์คำศัพท์ที่ใช้ในครัว (An analytical study of vocabulary used in the kitchen). วารสารอักษราพิบูล 1(1), 2563 [2020].",
+  "url": "https://so02.tci-thaijo.org/index.php/APBJ/article/view/249158",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "wongnai_rev": {
+  "cite": "Wongnai. Wongnai reviews: 46,203 Thai restaurant reviews released as an open corpus (train and test splits), searched for each headword, December 2026.",
+  "url": "https://huggingface.co/datasets/Wongnai/wongnai_reviews",
+  "type": "corpus",
+  "licence": "LGPL-3.0; used for attestation only, no review text reproduced"
+ },
+ "orst_food": {
+  "cite": "มาลิทัต พรหมทัตตเวที. ศัพท์ที่ว่าด้วยอาหารการกิน (Vocabulary concerning food). The Journal of the Royal Institute of Thailand 37(4), 2012.",
+  "url": "https://www.orst.go.th/FILEROOM/CABROYINWEB/DRAWER004/GENERAL/DATA0000/00000624.FLP/html/166/",
+  "type": "journal article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tianop_study": {
+  "cite": "อรทัย ชุมเย็น, กิติภูมิ นิลจันทร์, รายวดี ผดุงกาญจน์. ผลของปริมาณพาราฟินที่มีต่อคุณภาพของเทียนอบขนม (Effect of amount of paraffin wax on quality of dessert scented candles). RMUTK Journal of Liberal Arts 5(2), 81-92, 2023.",
+  "url": "https://so02.tci-thaijo.org/index.php/larts-journal/article/view/263562",
+  "type": "journal article",
+  "licence": "cited as reference only"
+ },
+ "tianop_atlas": {
+  "cite": "Atlas Obscura. The magic of Thailand’s culinary candle.",
+  "url": "https://atlasobscura.com/articles/thai-dessert-candle",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "silpa_nommaew": {
+  "cite": "ปดิวลดา บวรศักดิ์. “กลิ่นนมแมว” ใส่ขนมไทย ทำมาจากอะไร ใช่นมแมวจริงไหม? ศิลปวัฒนธรรม, 2569 [2026].",
+  "url": "https://www.silpa-mag.com/culture/article_133642",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "aalua_wongnai": {
+  "cite": "Wongnai Cooking. สูตรอาลัว (a-lua recipe using jasmine-steeped water).",
+  "url": "https://www.wongnai.com/recipes/aa-lua",
+  "type": "recipe",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kratha_wongnai": {
+  "cite": "Wongnai. ร้านอาหารหอมกลิ่นกระทะ (listing of restaurants known for wok aroma).",
+  "url": "https://www.wongnai.com/listings/famous-restaurants-with-roasted-aroma",
+  "type": "food media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "fishsmell_wongnai": {
+  "cite": "Wongnai Cooking. เคล็ดลับวิธีดับกลิ่นคาวปลาสำหรับมือใหม่.",
+  "url": "https://www.wongnai.com/food-tips/how-to-relieve-fish-smell",
+  "type": "food media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "isan_wongnai": {
+  "cite": "Wongnai. ภาษาอีสาน (glossary of Isan words with standard Thai equivalents).",
+  "url": "https://www.wongnai.com/articles/isaan-language",
+  "type": "glossary",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "mybest_balls": {
+  "cite": "mybest Thailand. แนะนำลูกชิ้นเอ็นหมู (buying guide to pork tendon balls).",
+  "url": "https://th.my-best.com/51297",
+  "type": "food media",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "tatler_crunch": {
+  "cite": "Tatler Asia. รวมเมนูกรอบปะทะนุ่ม ความอร่อยแห่ง “เนื้อสัมผัส” ของอาหารเอเชีย.",
+  "url": "https://www.tatlerasia.com/dining/food/a-celebration-of-crunch-meets-tenderness-the-texture-pleasures-of-asian-cuisine-th",
+  "type": "magazine article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "kmitl_noodle": {
+  "cite": "นฤมล กรีโรจนีย์, มนัสวี มิ่งมงคล. การพัฒนาผลิตภัณฑ์เส้นก๋วยเตี๋ยวแช่แข็ง (Development of rice noodle for frozen menu). ปัญหาพิเศษ, สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง, 2562 [2019].",
+  "url": "https://opacimages.lib.kmitl.ac.th/medias/pdf/09029062.pdf",
+  "type": "thesis or project report",
+  "licence": "cited as reference only"
+ },
+ "sanook_melon": {
+  "cite": "Sanook. 5 เคล็ดลับเลือกซื้อแตงโมจากพ่อค้ามือโปร หวานฉ่ำ แดงสด ไม่จืดชืด.",
+  "url": "https://www.sanook.com/women/270045/",
+  "type": "news article",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "blockdit_rain": {
+  "cite": "Wasabi. กลิ่นดินหลังฝนตก. Blockdit, 24 June 2021.",
+  "url": "https://www.blockdit.com/posts/60d4119126611004bb4ad6d8",
+  "type": "blog post",
+  "licence": "copyrighted, cited as reference only"
+ },
+ "usage_tha": {
+  "cite": "Compiler’s judgement from general current Thai usage (menus, recipes, everyday speech), December 2026. Used where a sense or nuance was not confirmed in an opened reference.",
+  "url": "",
+  "type": "usage evidence",
+  "licence": "not applicable"
+ }
+}

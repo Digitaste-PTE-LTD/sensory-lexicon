@@ -1,0 +1,48 @@
+{
+ "tempering": {
+  "domain": "aroma",
+  "zh": "热油炝香",
+  "en": "Tempered spice in hot fat",
+  "desc": {
+   "zh": "香料下到滚热的油或酥油里，刺啦一声爆开，再浇进菜里的那股香。阿魏、孜然、芥菜籽、干辣椒、蒜合成一种气味，来自“热油遇香料”这个动作。",
+   "en": "The burst of aroma when whole spices hit very hot oil or ghee and are tipped over a dish. Asafoetida, cumin, mustard seed, dried chilli and garlic merge into one smell that comes from the act itself."
+  },
+  "words": [
+   "hin:छौंक",
+   "hin:तड़का",
+   "hin:बघार",
+   "hin:धाँस"
+  ],
+  "why": "The base names the spices one by one (ax56.s3), hot oil (ax58.s3) and garlic (ax52.s0), but not the smell they make together. Hindi has three everyday nouns for it and it opens most dals. Mandarin 炝 and 爆香 would fit as well."
+ },
+ "raw-animal-odour": {
+  "domain": "aroma",
+  "zh": "生腥膻臊",
+  "en": "Raw animal odour",
+  "desc": {
+   "zh": "生鱼、生肉、鸡蛋以及羊奶羊肉的那股动物气，烹饪时要设法去掉。",
+   "en": "The smell of uncooked animal matter shared by fish, meat and egg, with the rank note of goat beside it, which the cook works to remove."
+  },
+  "words": [
+   "hin:बिसायँध",
+   "hin:हीक"
+  ],
+  "why": "Same key as the Arabic part B proposal, which it supports. Fish (ax64.s1), red meat (ax62.s0) and egg (ax62.s1) are separate in the base, while bisāyam̐dh covers all three."
+ },
+ "scent-diffusion": {
+  "domain": "aroma",
+  "zh": "香气的扩散与留驻",
+  "en": "Diffusion and staying of scent",
+  "desc": {
+   "zh": "气味怎样来、怎样留：一阵飘来、一股冲出、弥漫满屋、渗进衣物不散。",
+   "en": "How a scent arrives and stays: a waft, a sudden blast, filling the air, or soaking into cloth and food."
+  },
+  "words": [
+   "hin:लपट",
+   "hin:भभका",
+   "hin:महमहाना",
+   "hin:बसना"
+  ],
+  "why": "Same key as the Arabic part B proposal, which it supports. Aroma anchors name sources and ax65 names strength; these four words name neither."
+ }
+}

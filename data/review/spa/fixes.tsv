@@ -1,0 +1,64 @@
+card	spa:arder	def	Dicho de la boca o la garganta: dar una sensación de calor intenso y doloroso por algo picante, alcohólico o muy caliente.	the mouth is what "arde"; "sentir" gave the verb the wrong subject
+card	spa:ardiente	ex	La salsa de habanero deja una sensación ardiente en toda la boca.	gloss is the burn of chilli and the related ISO note keeps "ardiente" for chilli, but the example showed spirit burn
+card	spa:ahogadizo	gloss	fruta tan áspera que cuesta tragarla	old gloss reads as "fruit that is no more than rough"
+card	spa:arrebatado	ex	El fuego estaba muy alto y el pollo quedó arrebatado: negro por fuera y crudo por dentro.	example had the verb, not the adjective
+card	spa:brut	ex	Para el aperitivo abrimos un cava brut bien frío.	example was about brut nature with no sugar, which is another card and contradicts this definition
+card	spa:cortado	ex	Esta leche está cortada, mira los grumos.	example had the verb "se ha cortado", not the adjective
+card	spa:corto	reg	professional	wine-tasting term; its counterpart "largo" is professional
+card	spa:empalagar	ex	El chocolate blanco me empalaga enseguida.	definition has the food as subject, example used the reflexive "me empalago"
+card	spa:maderizado	ex	Lo guardaron junto al horno y ahora está maderizado.	example had the verb, not the adjective
+card	spa:zapatero	ex	Nos pusieron unas patatas zapateras que no había quien se comiera.	"que ya no había quien comiera" is not idiomatic, the reflexive is needed
+food	it0088	name	Sal de salsa de soja	it is a salt; "salado" is not a noun for it
+food	it0396	name	Sirope de maltosa	sirope de malta is malt syrup, another product
+food	it0406	name	Mandarina Shatang	"azucarada" means coated with sugar; this is a cultivar, named like the other cultivars in the list
+food	it0478	name	Concentrado de grosella negra	a cordial is a syrup to dilute, not a soft drink; matches "Concentrado de lima" for lime cordial
+food	it1359	name	Pastelito de nuez	"pasta de nuez" is read as walnut paste, as in "pasta de azuki"
+food	it1666	name	Soja negra fermentada	these are black soybeans; the dishes in the list already say "soja negra"
+food	fd0282	name	Salchicha de Fráncfort	mixed spelling; the list writes Fráncfort elsewhere
+food	fd2083	name	Salsa ranch	"salsa ranchera" is a Mexican cooked tomato and chilli sauce
+food	fd2623	name	Oreshki (galletas rellenas en forma de nuez)	they are walnut-shaped biscuits, not stuffed walnuts
+food	fd2415	name	Huevos rellenos a la mostaza	introductions
+food	fd1023	name	Guiso japonés en salsa blanca	introductions
+food	fd4963	name	Jamón asado navideño	introductions
+food	it1463	name	Nougat (turrón blando)	introductions
+food	it1532	name	Ácido láctico	introductions
+food	it1035	name	Mercado de productos frescos	introductions
+food	fd3439	name	Espresso macchiato	introductions
+food	it0337	name	Gominola QQ	introductions
+food	fd3436	name	Caramelos en forma de judía	introductions
+food	it1105	name	Pozo de mina	introductions
+food	fd0110	name	Bocadillo francés de baguette	introductions
+food	it1385	name	Pan plano chino en capas	introductions
+food	it1454	name	Samsa uigur	introductions
+food	it1384	name	Tortilla de maíz o de trigo	introductions
+food	fd1017	name	Sopa de calabaza blanca	introductions
+food	it0257	name	Vino o licor de arroz caliente	introductions
+food	it0299	name	Proteína en polvo para batidos	introductions
+food	it0360	name	Pecho de ternera	introductions
+food	it0492	name	Serba de cazador	introductions
+food	fd0727	name	Anona corazón de buey	introductions
+food	fd0792	name	Lechuga china de hoja larga	introductions
+food	it1450	name	Merengues horneados	introductions
+food	fd0799	name	Hojas de batata salteadas	introductions
+food	it1039	name	Seta	introductions
+food	fd1793	name	Nuez de hicoria china	introductions
+food	fd1798	name	Nuez de kemiri	introductions
+food	it1480	name	Glaseado	introductions
+food	it1393	name	Avena	introductions
+food	fd1865	name	Harina leudante	introductions
+food	fd2332	name	Nata doble	introductions
+food	it1571	name	Tarta de nata	introductions
+food	it1577	name	Leche de doble piel (Shunde)	introductions
+food	it0393	name	Queso derretido	introductions
+food	fd0410	name	Yuca frita	introductions
+food	fd2756	name	Crujientes de pescado indonesios (kerupuk)	introductions
+food	fd3373	name	Bizcochitos de naranja y chocolate	introductions
+food	fd4305	name	Chouriço doce (morcilla portuguesa con miel)	introductions
+food	fd2257	name	Corazón de vacuno	introductions
+food	fd0260	name	Lengua de vacuno	introductions
+food	fd0271	name	Morcillo de vacuno	introductions
+food	fd0272	name	Tendón de vacuno	introductions
+food	fd0297	name	Besugo y otros espáridos	introductions
+food	fd0301	name	Bagre	introductions
+food	fd0927	name	Almejas finas	introductions
+food	fd1092	name	Pipas de girasol peladas y tostadas	introductions

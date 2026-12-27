@@ -1,0 +1,7 @@
+# Names to look at, reported while the introductions were written
+jpn fd3448 クリームソーダ -> コーラフロート / アイスクリームフロート; fd1126 カルメ焼き -> ハニカムトフィー; it0337 グミ -> QQグミ; it0757 ムクゲ (English: hibiscus in general) -> ハイビスカス, text to match; it1109 松 -> 松材; it1532 乳酸の香り (lactic acid hardly smells); it1513 = it1515 furaneol twice; it1967 マーカーペン -> 油性ペン
+jpn fd4820 シータミン 生姜風味 (turmeric and onion, no ginger); fd1271 にらまんじゅう -> ニラの焼きパイ（韮菜盒子）; fd1273 塩卵あんまん -> 塩卵カスタードまん; fd4060 香港風牛肉バーガー -> 香港風牛肉パン; fd0171 すいとん (揪片) -> 中国風すいとん; it0342 = it1447 bagel twice
+jpn it0257 燗酒 -> 温めた酒; it0299 = it0317 プロテインパウダー; fd1560 白いちご -> パインベリー; fd1698 アメリカンチェリー -> ビングチェリー; it0944 にんにくの芽 -> 葉にんにく; it0960 -> パクチョイ・チンゲン菜 (fd2902 チンゲン菜); fd0792 -> 中国ロメインレタス（油麦菜）; fd2987 しろうり -> アルメニアきゅうり; fd3096 冬葵の葉 -> アオイの葉
+jpn fd0401 揚げ餅 -> 炸糕（中国の揚げ餅菓子）; fd0480 緑豆の落雁 -> 緑豆糕; fd0484 蒸しパン -> 発糕（中国の蒸しパン）; fd0485 甘い餅菓子 -> 年糕; fd0523 白玉 -> 湯円; fd0525 お汁粉 -> 紅豆沙（広東風お汁粉）; fd1114 冷たい餅菓子 -> 氷粉/涼糕 check; it0375 = it1450 メレンゲ -> 焼きメレンゲ for the baked one; it0321 プリン -> プディング
+jpn fd0331 茶碗蒸し -> 中華風蒸し卵; fd0349 おぼろ豆腐 -> 豆花; fd0356 麻婆なす -> 魚香茄子; fd1451 -> 白菜の酢炒め; fd0254 焼き鳥 -> 鶏の串焼き; fd4938 -> フィリピン風チキンパステル
+Same English name on two cards (15 pairs, Dec 2026): it0004=it1473, it0009=fd2009, it0010=fd2010, it0030=it1649, it0105=fd0689, it0109=it1636, it0154=it1256, it0180=it1199, it0196=it1201, it0201=it0876, it0255=it1517, it0299=it0317, it0337/it1494, it0342=it1447, it0375/it1450; also fd0725/fd0731 acai, it0319/it0830 matcha, it1513/it1515 furaneol

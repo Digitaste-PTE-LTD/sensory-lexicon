@@ -1,0 +1,4621 @@
+it0005	rock sugar	น้ำตาลกรวด
+it0044	sour candy	ลูกอมเปรี้ยว
+it0072	bitter medicine	ยารสขม
+it0086	rock salt	เกลือหิน
+it0087	fleur de sel	ดอกเกลือ
+it0088	soy sauce salt	เค็มซีอิ๊ว
+it0089	bamboo salt	เกลือไม้ไผ่
+it0109	yeast extract	สารสกัดจากยีสต์
+it0110	hydrolyzed protein	โปรตีนไฮโดรไลซ์
+it0111	kombu	คมบุ
+it0117	bonito flakes	ปลาโอแห้งขูด
+it0118	dry-aged beef	เนื้อดรายเอจ
+it0130	aged cheese	ชีสบ่ม
+it0137	tin can	กระป๋องโลหะ
+it0141	bread crumb	เนื้อในขนมปัง
+it0146	hard water	น้ำกระด้าง
+it0149	baking soda	เบกกิงโซดา
+it0150	alkaline noodles	บะหมี่ด่าง
+it0153	lye water	น้ำด่าง
+it0160	strong alcohol	แอลกอฮอล์แรง
+it0216	moderate alcohol	แอลกอฮอล์ปานกลาง
+it0220	soft drinks	เครื่องดื่มอัดแก๊ส
+it0223	beer foam	ฟองเบียร์
+it0225	popping candy	ลูกอมเป๊าะแป๊ะ
+it0237	ice cube	ก้อนน้ำแข็ง
+it0239	shaved ice	น้ำแข็งไส
+it0240	ice water	น้ำเย็นใส่น้ำแข็ง
+it0241	crushed ice	น้ำแข็งบด
+it0243	chilled drink	เครื่องดื่มเย็น
+it0244	cold noodles	บะหมี่เย็น
+it0245	cold soup	ซุปเย็น
+it0252	hot soup	ซุปร้อน
+it0253	hot tea	ชาร้อน
+it0255	warm milk	นมอุ่น
+it0257	warm wine	เหล้าอุ่น
+it0258	hot pot	หม้อไฟ
+it0271	oxidized fat	ไขมันออกซิไดซ์
+it0275	whole milk	นมเต็มมันเนย
+it0285	red wine tannin	แทนนินไวน์แดง
+it0287	unripe persimmon	ลูกพลับดิบ
+it0289	walnut skin	เยื่อหุ้มวอลนัต
+it0297	dry bread	ขนมปังแห้ง
+it0298	cocoa powder	ผงโกโก้
+it0299	protein powder	ผงโปรตีน
+it0302	orange	ส้ม
+it0303	juicy steak	สเต๊กฉ่ำ
+it0308	grated yam	มันภูเขาขูด
+it0311	bird’s nest	รังนก
+it0312	cocoa butter bloom	ฝ้าเนยโกโก้
+it0314	non-dairy creamer	ครีมเทียม
+it0316	calcium tablet	เม็ดแคลเซียม
+it0317	protein powder	ผงโปรตีน
+it0318	raw starch	แป้งดิบ
+it0319	matcha powder	ผงมัทฉะ
+it0321	pudding	พุดดิ้ง
+it0323	nuts	ถั่วเปลือกแข็ง
+it0324	cartilage	กระดูกอ่อน
+it0327	raw apple	แอปเปิลสด
+it0328	fried chicken skin	หนังไก่ทอด
+it0330	puff pastry	แป้งพายชั้น
+it0335	beef tendon ball	ลูกชิ้นเอ็นวัว
+it0336	rice cake	ขนมแป้งข้าวเหนียวจีน
+it0337	gummy candy	เยลลี่กัมมี่
+it0338	udon	อุด้ง
+it0341	mochi	โมจิ
+it0342	bagel	เบเกิล
+it0348	ciba	ข้าวเหนียวตำแบบจีน
+it0349	water	น้ำ
+it0354	jelly	เจลลี่
+it0355	konjac	บุก
+it0356	grass jelly	เฉาก๊วย
+it0357	guilinggao	กุยหลิงเกา
+it0358	agar	วุ้น
+it0360	brisket	เนื้อเสือร้องไห้
+it0365	coarse sugar	น้ำตาลเม็ดหยาบ
+it0368	floury potato	มันฝรั่งเนื้อร่วน
+it0369	cooked chestnut	เกาลัดสุก
+it0371	boiled beans	ถั่วต้ม
+it0373	mousse	มูส
+it0374	soufflé	ซูเฟล่
+it0375	meringue	เมอแรงก์
+it0377	velouté	ซุปเวอลูเต
+it0379	mayonnaise	มายองเนส
+it0380	silky chocolate	ช็อกโกแลตเนียนดุจไหม
+it0382	fatty pork	มันหมู
+it0386	sugar cube	น้ำตาลก้อน
+it0387	instant powder	ผงสำเร็จรูป
+it0388	edible rice paper	แผ่นแป้งข้าวกินได้
+it0389	popping boba	ไข่มุกป๊อป
+it0391	soup dumpling	เสี่ยวหลงเปา
+it0393	molten cheese	ชีสลาวา
+it0396	maltose syrup	แบะแซ
+it0402	sweet orange	ส้มหวาน
+it0403	blood orange	ส้มสีเลือด
+it0404	navel orange	ส้มเนเวล
+it0405	mandarin	ส้มเปลือกล่อน
+it0406	sugar tangerine	ส้มจีนลูกเล็กหวาน
+it0407	satsuma	ส้มซัตสึมะ
+it0408	clementine	ส้มเคลเมนไทน์
+it0409	green mandarin	ส้มเขียวหวานดิบ
+it0410	orange peel	เปลือกส้ม
+it0411	citrus pith	เยื่อขาวเปลือกส้ม
+it0412	orange juice	น้ำส้มคั้น
+it0414	candied orange peel	เปลือกส้มเชื่อม
+it0415	orange gummy	กัมมี่รสส้ม
+it0416	orange soda	น้ำอัดลมรสส้ม
+it0417	aged tangerine peel	เปลือกส้มแห้งบ่ม
+it0418	mandarin pith	ใยขาวส้มเปลือกล่อน
+it0419	lemon	เลมอน
+it0420	lemon peel	เปลือกเลมอน
+it0421	lemon juice	น้ำเลมอน
+it0422	citron	ซิตรอน
+it0423	finger lime	ฟิงเกอร์ไลม์
+it0424	Meyer lemon	เลมอนเมเยอร์
+it0425	lemon sorbet	เชอร์เบตเลมอน
+it0426	lemon drop candy	ลูกอมเลมอน
+it0429	lemon-lime soda	น้ำอัดลมเลมอนไลม์
+it0430	lemon cake	เค้กเลมอน
+it0431	lemon curd	เลมอนเคิร์ด
+it0432	lemon tea	ชาเลมอน
+it0433	lime	มะนาว
+it0434	lime zest	ผิวมะนาว
+it0435	kaffir lime leaf	ใบมะกรูด
+it0436	lime juice	น้ำมะนาว
+it0437	kumquat	ส้มจี๊ด
+it0438	mojito	โมฮีโต
+it0439	grapefruit	เกรปฟรุต
+it0440	pink grapefruit	เกรปฟรุตสีชมพู
+it0441	grapefruit peel	เปลือกเกรปฟรุต
+it0442	grapefruit juice	น้ำเกรปฟรุต
+it0443	pomelo	ส้มโอ
+it0444	pomelo peel	เปลือกส้มโอ
+it0445	yuzu	ส้มยูซุ
+it0446	yuzu tea	ชายูซุ
+it0447	bitter orange	ส้มขม
+it0448	bergamot	เบอร์กามอต
+it0449	hyuganatsu	ส้มฮิวกะนัตสึ
+it0453	citrus vinegar	น้ำส้มสายชูผลไม้ตระกูลส้ม
+it0455	citrus hard candy	ลูกอมแข็งรสส้ม
+it0456	citrus slush	สเลอชีรสส้ม
+it0457	lemongrass candy	ลูกอมตะไคร้
+it0458	strawberry	สตรอว์เบอร์รี
+it0459	wild strawberry	สตรอว์เบอร์รีป่า
+it0460	green strawberry	สตรอว์เบอร์รีดิบ
+it0461	overripe strawberry	สตรอว์เบอร์รีงอม
+it0462	strawberry jam	แยมสตรอว์เบอร์รี
+it0463	strawberry candy	ลูกอมสตรอว์เบอร์รี
+it0464	strawberry milkshake	มิลก์เชกสตรอว์เบอร์รี
+it0465	raspberry	ราสป์เบอร์รี
+it0466	raspberry jam	แยมราสป์เบอร์รี
+it0468	redcurrant	เรดเคอร์แรนต์
+it0469	cranberry	แครนเบอร์รี
+it0470	cranberry juice	น้ำแครนเบอร์รี
+it0471	red fruit candy	ลูกอมผลไม้แดง
+it0472	red berry jelly	เจลลี่เบอร์รีแดง
+it0473	mixed berry compote	คอมโพตเบอร์รีรวม
+it0474	blackberry	แบล็กเบอร์รี
+it0475	blackberry jam	แยมแบล็กเบอร์รี
+it0476	blackcurrant	แบล็กเคอร์แรนต์
+it0477	blackcurrant bud	ตาแบล็กเคอร์แรนต์
+it0478	blackcurrant cordial	น้ำแบล็กเคอร์แรนต์
+it0479	cassis liqueur	เหล้าหวานแคสซิส
+it0480	blueberry	บลูเบอร์รี
+it0481	blueberry jam	แยมบลูเบอร์รี
+it0482	mulberry	ลูกหม่อน
+it0483	elderberry	เอลเดอร์เบอร์รี
+it0484	boysenberry	บอยเซนเบอร์รี
+it0485	loganberry	โลแกนเบอร์รี
+it0486	haskap	ฮาสแคป
+it0487	sea buckthorn	ซีบักธอร์น
+it0488	goji berry	โกจิเบอร์รี
+it0489	gooseberry	กูสเบอร์รี
+it0490	cloudberry	คลาวด์เบอร์รี
+it0491	lingonberry	ลิงงอนเบอร์รี
+it0492	rowan berry	โรวันเบอร์รี
+it0493	schisandra	อู่เว่ยจื่อ
+it0494	yangmei	หยางเหมย
+it0495	pomegranate	ทับทิม
+it0496	grenadine	น้ำเชื่อมเกรนาดีน
+it0497	grape	องุ่น
+it0498	Kyoho grape	องุ่นเคียวโฮ
+it0499	Muscat grape	องุ่นมัสแคต
+it0500	green grape	องุ่นเขียว
+it0501	grape skin	เปลือกองุ่น
+it0502	grape juice	น้ำองุ่น
+it0503	grape candy	ลูกอมองุ่น
+it0504	grape seed	เมล็ดองุ่น
+it0505	berry liqueur	เหล้าหวานเบอร์รี
+it0506	berry smoothie	สมูทตี้เบอร์รี
+it0507	berry yogurt	โยเกิร์ตเบอร์รี
+it0508	berry tea	ชาเบอร์รี
+it0509	freeze-dried berries	เบอร์รีฟรีซดราย
+it0510	candied raspberry	ราสป์เบอร์รีเชื่อม
+it0511	pineapple	สับปะรด
+it0512	ripe pineapple	สับปะรดสุก
+it0513	canned pineapple	สับปะรดกระป๋อง
+it0514	pineapple juice	น้ำสับปะรด
+it0515	mango	มะม่วง
+it0516	green mango	มะม่วงดิบ
+it0517	mango juice	น้ำมะม่วง
+it0518	mango smoothie	สมูทตี้มะม่วง
+it0519	papaya	มะละกอ
+it0520	papaya seed	เมล็ดมะละกอ
+it0521	guava	ฝรั่ง
+it0522	pink guava	ฝรั่งไส้แดง
+it0523	guava paste	ฝรั่งกวน
+it0524	passion fruit	เสาวรส
+it0525	passion fruit syrup	น้ำเชื่อมเสาวรส
+it0526	lychee	ลิ้นจี่
+it0527	lychee soda	โซดาลิ้นจี่
+it0528	longan	ลำไย
+it0529	rambutan	เงาะ
+it0530	mangosteen	มังคุด
+it0531	durian	ทุเรียน
+it0532	jackfruit	ขนุน
+it0533	starfruit	มะเฟือง
+it0534	dragon fruit	แก้วมังกร
+it0535	sugar apple	น้อยหน่า
+it0536	soursop	ทุเรียนเทศ
+it0537	salak	สละ
+it0538	wax apple	ชมพู่
+it0539	sapodilla	ละมุด
+it0540	wampee	มะไฟจีน
+it0541	canistel	เซียนท้อ
+it0542	kiwi	กีวี
+it0543	golden kiwi	กีวีสีทอง
+it0544	fresh fig	มะเดื่อสด
+it0545	prickly pear	ผลกระบองเพชร
+it0546	tamarind	มะขาม
+it0547	noni	ลูกยอ
+it0548	feijoa	เฟย์โจอา
+it0549	breadfruit	สาเก (ผลไม้)
+it0550	avocado	อะโวคาโด
+it0551	plantain	กล้าย
+it0552	coconut	มะพร้าว
+it0553	coconut water	น้ำมะพร้าว
+it0554	coconut milk	กะทิ
+it0555	toasted coconut	มะพร้าวคั่ว
+it0556	desiccated coconut	มะพร้าวอบแห้งขูด
+it0557	coconut oil	น้ำมันมะพร้าว
+it0558	piña colada	พีนาโคลาดา
+it0560	banana	กล้วยหอม
+it0561	overripe banana	กล้วยงอม
+it0562	green banana	กล้วยดิบ
+it0563	banana candy	ลูกอมกล้วย
+it0565	banana chips	กล้วยฉาบ
+it0566	banana bread	เค้กกล้วยหอม
+it0568	cantaloupe	แคนตาลูป
+it0569	honeydew melon	เมลอนฮันนีดิว
+it0570	watermelon	แตงโม
+it0572	muskmelon	มัสก์เมลอน
+it0573	oriental melon	แตงเกาหลี
+it0575	tropical fruit punch	พันช์ผลไม้เมืองร้อน
+it0576	tropical fruit candy	ลูกอมผลไม้เมืองร้อน
+it0577	dried pineapple	สับปะรดอบแห้ง
+it0578	dried mango	มะม่วงอบแห้ง
+it0579	mango pudding	พุดดิ้งมะม่วง
+it0580	coconut sago	สาคูกะทิ
+it0584	peach	ลูกพีช
+it0585	white peach	พีชขาว
+it0586	yellow peach	พีชเหลือง
+it0587	honey peach	ลูกพีชฉ่ำ
+it0588	peach skin	เปลือกพีช
+it0589	canned peach	พีชกระป๋อง
+it0590	peach soda	โซดาพีช
+it0591	peach yogurt	โยเกิร์ตพีช
+it0592	nectarine	เนกทารีน
+it0593	apricot	แอปริคอต
+it0594	apricot jam	แยมแอปริคอต
+it0595	plum	พลัม
+it0596	black plum	พลัมดำ
+it0597	red plum	พลัมแดง
+it0598	green plum	บ๊วยเขียว
+it0599	ume	บ๊วย
+it0600	cherry	เชอร์รี
+it0601	black cherry	เชอร์รีดำ
+it0602	sour cherry	เชอร์รีเปรี้ยว
+it0603	kirsch	เหล้าเคียร์ช
+it0604	cherry candy	ลูกอมเชอร์รี
+it0605	cherry pit	เมล็ดเชอร์รี
+it0606	loquat	ปี่แป้
+it0609	apple	แอปเปิล
+it0610	green apple	แอปเปิลเขียว
+it0611	red apple	แอปเปิลแดง
+it0612	ripe apple	แอปเปิลสุก
+it0613	apple skin	เปลือกแอปเปิล
+it0614	apple juice	น้ำแอปเปิล
+it0615	apple sauce	ซอสแอปเปิล
+it0616	baked apple	แอปเปิลอบ
+it0617	apple core	แกนแอปเปิล
+it0618	pear	ลูกแพร์
+it0619	Bartlett pear	แพร์บาร์ตเลตต์
+it0620	snow pear	สาลี่หิมะ
+it0621	pear juice	น้ำลูกแพร์
+it0622	quince	ควินซ์
+it0623	hawthorn	เซียงจา
+it0624	persimmon	ลูกพลับ
+it0625	crabapple	แครบแอปเปิล
+it0627	apple candy	ลูกอมแอปเปิล
+it0628	peach cobbler	คอบเบลอร์พีช
+it0629	apricot almond jam	แยมแอปริคอตอัลมอนด์
+it0630	plum sauce	ซอสพลัม
+it0631	cherry pie	พายเชอร์รี
+it0632	plum candy	ลูกอมบ๊วย
+it0635	ripe pulp	เนื้อผลไม้สุกงอม
+it0637	raisin	ลูกเกด
+it0638	golden raisin	ลูกเกดทอง
+it0639	dried currant	เคอร์แรนต์แห้ง
+it0640	prune	ลูกพรุน
+it0641	dried fig	มะเดื่อแห้ง
+it0642	dried apricot	แอปริคอตแห้ง
+it0643	dried cranberry	แครนเบอร์รีแห้ง
+it0644	dried apple	แอปเปิลแห้ง
+it0645	dried persimmon	ลูกพลับแห้ง
+it0646	dried mulberry	ลูกหม่อนแห้ง
+it0647	dried blueberry	บลูเบอร์รีแห้ง
+it0648	dried cherry	เชอร์รีแห้ง
+it0649	glacé cherry	เชอร์รีเชื่อม
+it0650	mixed dried fruit	ผลไม้แห้งรวม
+it0651	candied fruit	ผลไม้เชื่อม
+it0652	red date	พุทราจีนแดง
+it0653	black date	พุทราจีนดำ
+it0654	candied date	พุทราจีนเชื่อม
+it0655	medjool date	อินทผลัมเมดจูล
+it0656	date syrup	น้ำเชื่อมอินทผลัม
+it0657	date paste	พุทราจีนกวน
+it0658	dried longan	ลำไยแห้ง
+it0659	salted dried plum	บ๊วยเค็มแห้ง
+it0660	smoked dark plum	บ๊วยดำรมควัน
+it0661	sour plum drink	น้ำบ๊วย
+it0662	sour plum powder	ผงบ๊วย
+it0663	hawthorn flakes	เซียงจาแผ่น
+it0664	hawthorn cake	เซียงจากวนก้อน
+it0665	hawthorn roll	เซียงจาม้วน
+it0666	dried rosehip	โรสฮิปแห้ง
+it0667	monk fruit	หล่อฮังก๊วย
+it0668	dried fruit tea	ชาผลไม้แห้ง
+it0669	Christmas pudding	พุดดิ้งคริสต์มาส
+it0670	fruitcake	เค้กผลไม้
+it0671	raisin bread	ขนมปังลูกเกด
+it0672	jam	แยม
+it0674	pomace	กากผลไม้
+it0676	late-harvest grape	องุ่นเก็บเกี่ยวช้า
+it0677	botrytis	องุ่นราบอไทรทิส
+it0678	raisin wine	ไวน์ลูกเกด
+it0679	toasted dried fruit	ผลไม้แห้งอบ
+it0680	trail mix	ถั่วและผลไม้แห้งรวม
+it0681	dried apple rings	แอปเปิลแห้งแบบวง
+it0682	candied ginger	ขิงเชื่อม
+it0683	candied peel	เปลือกผลไม้เชื่อม
+it0684	dried ume	บ๊วยแห้ง
+it0685	aged fruit chutney	ชัตนีย์ผลไม้บ่ม
+it0686	jam tart	ทาร์ตแยม
+it0703	jasmine tea	ชามะลิ
+it0713	rose water	น้ำกุหลาบ
+it0716	rose candy	ลูกอมกุหลาบ
+it0717	rose jam	แยมกุหลาบ
+it0731	violet candy	ลูกอมไวโอเลต
+it0739	osmanthus	หอมหมื่นลี้
+it0740	osmanthus syrup	น้ำเชื่อมหอมหมื่นลี้
+it0741	mimosa	มิโมซา
+it0742	linden blossom	ดอกลินเดน
+it0743	calendula	ดาวเรืองฝรั่ง
+it0744	sunflower	ทานตะวัน
+it0745	rapeseed blossom	ดอกเรพซีด
+it0746	wintersweet	วินเทอร์สวีต
+it0747	beeswax	ไขผึ้ง
+it0748	nectar	น้ำหวานดอกไม้
+it0749	pollen	เกสรดอกไม้
+it0752	chrysanthemum	เบญจมาศ
+it0754	chrysanthemum tea	น้ำเก๊กฮวย
+it0755	elderflower	ดอกเอลเดอร์
+it0758	roselle	กระเจี๊ยบแดง
+it0799	green leaf	ใบเขียว
+it0800	young leaves	ใบอ่อน
+it0804	tomato leaf	ใบมะเขือเทศ
+it0806	fig leaf	ใบมะเดื่อ
+it0807	vine leaf	ใบองุ่น
+it0810	lotus leaf	ใบบัว
+it0811	banana leaf	ใบตอง
+it0812	bamboo wrapper leaf	ใบไผ่ห่อบ๊ะจ่าง
+it0813	fern	เฟิร์น
+it0814	nettle	เนตเทิล
+it0815	dandelion greens	ใบแดนดิไลออน
+it0817	green walnut husk	เปลือกเขียววอลนัต
+it0818	corn silk	ไหมข้าวโพด
+it0819	corn husk	เปลือกข้าวโพด
+it0820	sugarcane	อ้อย
+it0822	unripe fruit	ผลไม้ดิบ
+it0823	green tomato	มะเขือเทศเขียว
+it0824	cucumber	แตงกวา
+it0825	cucumber peel	เปลือกแตงกวา
+it0826	green pea pod	ฝักถั่วลันเตาเขียว
+it0827	pea shoots	โต้วเหมี่ยว
+it0828	sprouts	ต้นอ่อน
+it0829	wheatgrass juice	น้ำต้นอ่อนข้าวสาลี
+it0830	matcha	มัทฉะ
+it0831	grassy olive oil	น้ำมันมะกอกกลิ่นหญ้า
+it0832	raw soybeans	ถั่วเหลืองดิบ
+it0842	aloe vera	ว่านหางจระเข้
+it0847	mung bean soup	ถั่วเขียวต้มน้ำตาล
+it0848	pea soup	ซุปถั่วลันเตา
+it0850	basil	โหระพาฝรั่ง
+it0851	Thai basil	โหระพาไทย
+it0852	thyme	ไทม์
+it0853	lemon thyme	เลมอนไทม์
+it0854	rosemary	โรสแมรี
+it0855	oregano	ออริกาโน
+it0856	marjoram	มาร์จอรัม
+it0857	sage	เสจ
+it0858	bay leaf	ใบกระวาน
+it0859	tarragon	ทาร์รากอน
+it0860	dill	ผักชีลาว
+it0861	parsley	พาร์สลีย์
+it0862	chervil	เชอร์วิล
+it0863	cilantro	ผักชี
+it0864	fennel fronds	ใบเฟนเนล
+it0865	fennel	เฟนเนล
+it0866	hyssop	ฮิสซอป
+it0867	savory	เซเวอรี
+it0868	rue	รู (สมุนไพร)
+it0869	borage	โบราจ
+it0870	herbes de Provence	สมุนไพรโพรวองซ์
+it0871	dried herbs	สมุนไพรแห้ง
+it0873	mint	มินต์
+it0874	spearmint	สเปียร์มินต์
+it0875	peppermint	เปปเปอร์มินต์
+it0877	wintergreen	วินเทอร์กรีน
+it0878	mint candy	ลูกอมมินต์
+it0879	mint tea	ชามินต์
+it0882	lemon balm	เลมอนบาล์ม
+it0883	shiso	ชิโสะ
+it0884	lemongrass	ตะไคร้
+it0885	culantro	ผักชีฝรั่ง
+it0886	laksa leaf	ผักแพว
+it0887	curry leaf	ใบกะหรี่
+it0888	pandan	ใบเตย
+it0889	mugwort	โกฐจุฬาลำพา
+it0890	houttuynia	พลูคาว
+it0891	Korean mint	มินต์เกาหลี
+it0894	chamomile	คาโมมายล์
+it0895	licorice root	รากชะเอม
+it0896	ginseng	โสม
+it0897	dang gui	ตังกุย
+it0898	astragalus	อึ้งคี้
+it0899	Chinese herbal medicine	ยาจีน
+it0901	wormwood	เวิร์มวูด
+it0902	verbena	เวอร์บีนา
+it0903	lemon verbena	เลมอนเวอร์บีนา
+it0904	yarrow	ยาร์โรว์
+it0906	eucalyptus	ยูคาลิปตัส
+it0910	herbal tea	ชาสมุนไพร
+it0911	cooling herbal tea	จับเลี้ยง
+it0912	bitter herbs	สมุนไพรขม
+it0913	gentian	เจนเชียน
+it0914	cinchona	เปลือกซิงโคนา
+it0915	tonic water	โทนิกวอเตอร์
+it0916	bitters	บิตเตอร์
+it0917	juniper berry	จูนิเปอร์เบอร์รี
+it0918	dandelion root	รากแดนดิไลออน
+it0919	goji leaf	ใบเก๋ากี้
+it0920	ginkgo leaf	ใบแปะก๊วย
+it0921	schizonepeta	เกงไก่
+it0922	herb butter	เนยสมุนไพร
+it0923	pesto	เพสโต
+it0924	herb bread	ขนมปังสมุนไพร
+it0925	rosemary potatoes	มันฝรั่งโรสแมรี
+it0926	herb salt	เกลือสมุนไพร
+it0927	herbal liqueur	เหล้าหวานสมุนไพร
+it0928	Chartreuse	เหล้าชาร์เทรอส
+it0931	mint chocolate	ช็อกโกแลตมินต์
+it0932	herbal syrup	น้ำเชื่อมสมุนไพร
+it0933	loquat syrup	ยาน้ำเชื่อมปี่แป้
+it0934	thyme honey	น้ำผึ้งไทม์
+it0935	thyme tea	ชาไทม์
+it0937	onion	หัวหอม
+it0938	raw onion	หัวหอมดิบ
+it0939	sautéed onion	หัวหอมผัด
+it0940	garlic	กระเทียม
+it0941	raw garlic	กระเทียมดิบ
+it0942	roasted garlic	กระเทียมอบ
+it0943	garlic oil	น้ำมันกระเทียม
+it0944	garlic sprouts	ต้นกระเทียม
+it0945	Chinese chives	กุยช่าย
+it0946	chives	ไชฟ์
+it0947	scallion	ต้นหอม
+it0948	shallot	หอมแดง
+it0949	yellow chives	กุยช่ายขาว
+it0952	onion soup	ซุปหัวหอม
+it0953	cabbage	กะหล่ำปลี
+it0954	boiled cabbage	กะหล่ำปลีต้ม
+it0955	broccoli	บรอกโคลี
+it0956	cauliflower	กะหล่ำดอก
+it0957	Brussels sprouts	กะหล่ำดาว
+it0958	kale	เคล
+it0959	napa cabbage	ผักกาดขาว
+it0960	bok choy	กวางตุ้งฮ่องเต้
+it0961	mustard greens	ผักกาดเขียว
+it0962	Chinese broccoli	คะน้า
+it0963	yu choy	กวางตุ้งดอก
+it0964	daikon	หัวไชเท้า
+it0965	radish	แรดิช
+it0966	turnip	เทอร์นิป
+it0967	watercress	วอเตอร์เครส
+it0968	arugula	ร็อกเกต
+it0969	carrot	แคร์รอต
+it0970	potato	มันฝรั่ง
+it0971	raw potato	มันฝรั่งดิบ
+it0972	boiled potato	มันฝรั่งต้ม
+it0973	mashed potato	มันฝรั่งบด
+it0974	sweet potato	มันเทศ
+it0975	roasted sweet potato	มันเผา
+it0976	celeriac	เซเลอแรก
+it0977	parsnip	พาร์สนิป
+it0978	yam	มันภูเขา
+it0979	taro	เผือก
+it0980	lotus root	รากบัว
+it0981	bamboo shoot	หน่อไม้
+it0982	rhubarb	รูบาร์บ
+it0983	tomato	มะเขือเทศ
+it0984	ripe tomato	มะเขือเทศสุก
+it0985	tomato sauce	ซอสมะเขือเทศ
+it0986	tomato paste	มะเขือเทศเข้มข้น
+it0987	sun-dried tomato	มะเขือเทศตากแห้ง
+it0988	eggplant	มะเขือยาว
+it0989	roasted eggplant	มะเขือเผา
+it0990	green bell pepper	พริกหวานเขียว
+it0991	red bell pepper	พริกหวานแดง
+it0992	roasted bell pepper	พริกหวานย่าง
+it0994	zucchini	ซูกินี
+it0995	pumpkin	ฟักทอง
+it0996	winter melon	ฟักเขียว
+it0997	bitter melon	มะระ
+it0998	luffa	บวบ
+it0999	okra	กระเจี๊ยบเขียว
+it1000	corn	ข้าวโพด
+it1001	sweet corn	ข้าวโพดหวาน
+it1002	boiled corn	ข้าวโพดต้ม
+it1003	canned corn	ข้าวโพดกระป๋อง
+it1004	green peas	ถั่วลันเตา
+it1005	canned peas	ถั่วลันเตากระป๋อง
+it1006	fava bean	ถั่วปากอ้า
+it1007	green beans	ถั่วแขก
+it1008	edamame	ถั่วแระญี่ปุ่น
+it1009	bean sprouts	ถั่วงอก
+it1010	spinach	ปวยเล้ง
+it1011	lettuce	ผักกาดหอม
+it1012	endive	เอนไดฟ์
+it1013	chicory	ชิกโครี
+it1014	celery	ขึ้นฉ่าย
+it1015	celtuce	ผักกาดก้าน
+it1016	water spinach	ผักบุ้ง
+it1017	chrysanthemum greens	ตั้งโอ๋
+it1018	toon shoots	ยอดเซียงชุน
+it1019	shepherd's purse	ผักจี้ไช่
+it1020	purslane	ผักเบี้ยใหญ่
+it1021	amaranth greens	ผักโขม
+it1022	asparagus	หน่อไม้ฝรั่ง
+it1023	artichoke	อาร์ติโชก
+it1024	green olive	มะกอกเขียว
+it1025	black olive	มะกอกดำ
+it1026	caper	เคเปอร์
+it1027	tofu	เต้าหู้
+it1028	vegetable broth	น้ำซุปผัก
+it1029	boiled vegetables	ผักต้ม
+it1030	vegetable juice	น้ำผัก
+it1031	canned vegetables	ผักกระป๋อง
+it1032	roasted vegetables	ผักอบ
+it1033	vegetable stew	สตูผัก
+it1036	cold dressed vegetables	ยำผักเย็น
+it1037	garden salad	สลัดผัก
+it1038	stir-fried greens	ผัดผักใบเขียว
+it1039	mushroom	เห็ด
+it1040	raw mushroom	เห็ดดิบ
+it1041	sautéed mushroom	เห็ดผัด
+it1042	shiitake	เห็ดหอม
+it1043	dried shiitake	เห็ดหอมแห้ง
+it1044	porcini	เห็ดพอร์ชินี
+it1045	dried porcini	เห็ดพอร์ชินีแห้ง
+it1046	matsutake	เห็ดมัตสึทาเกะ
+it1047	chanterelle	เห็ดชานเทอเรล
+it1048	morel	เห็ดมอเรล
+it1049	oyster mushroom	เห็ดนางรม
+it1050	enoki	เห็ดเข็มทอง
+it1051	wood ear	เห็ดหูหนู
+it1052	snow fungus	เห็ดหูหนูขาว
+it1053	bamboo fungus	เยื่อไผ่
+it1054	truffle	ทรัฟเฟิล
+it1055	black truffle	ทรัฟเฟิลดำ
+it1056	white truffle	ทรัฟเฟิลขาว
+it1057	truffle oil	น้ำมันทรัฟเฟิล
+it1058	mushroom soup	ซุปเห็ด
+it1059	mycelium	เส้นใยเห็ด
+it1081	beetroot	บีตรูต
+it1082	burdock root	โกโบ
+it1083	potato skin	เปลือกมันฝรั่ง
+it1086	pu-erh	ชาผูเอ่อร์
+it1195	cinnamon	อบเชย
+it1196	cassia	อบเชยจีน
+it1197	Ceylon cinnamon	อบเชยศรีลังกา
+it1198	cinnamon sugar	น้ำตาลอบเชย
+it1200	clove	กานพลู
+it1202	nutmeg	ลูกจันทน์เทศ
+it1203	mace	ดอกจันทน์เทศ
+it1204	allspice	ออลสไปซ์
+it1205	cardamom	กระวานเทศ
+it1206	black cardamom	กระวานดำ
+it1207	star anise	โป๊ยกั๊ก
+it1208	aniseed	เทียนสัตตบุษย์
+it1209	fennel seed	เทียนข้าวเปลือก
+it1210	licorice candy	ลูกอมชะเอม
+it1211	anise liqueur	เหล้าเทียนสัตตบุษย์
+it1212	caraway	คาราเวย์
+it1213	dill seed	เมล็ดผักชีลาว
+it1214	coriander seed	เมล็ดผักชี
+it1215	vanilla	วานิลลา
+it1216	vanilla bean	ฝักวานิลลา
+it1218	tonka bean	ถั่วทองกา
+it1220	saffron	หญ้าฝรั่น
+it1221	gingerbread spice	เครื่องเทศขนมปังขิง
+it1222	pumpkin spice	เครื่องเทศพายฟักทอง
+it1223	five-spice	ผงห้าเครื่องเทศ
+it1224	chai spice	เครื่องเทศชาอินเดีย
+it1225	mulled wine spice	เครื่องเทศไวน์ร้อน
+it1226	Christmas spices	เครื่องเทศคริสต์มาส
+it1227	garam masala	การัมมาซาลา
+it1228	ras el hanout	ราสเอลฮานูต
+it1229	baharat	บาฮารัต
+it1232	cinnamon apple	แอปเปิลอบเชย
+it1233	spiced honey	น้ำผึ้งเครื่องเทศ
+it1234	spiced tea	ชาเครื่องเทศ
+it1235	spiced rum	รัมเครื่องเทศ
+it1236	spice cookies	คุกกี้เครื่องเทศ
+it1237	clove-studded orange	ส้มปักกานพลู
+it1238	cinnamon tea	ชาอบเชย
+it1239	cardamom coffee	กาแฟกระวาน
+it1240	vanilla milkshake	มิลก์เชกวานิลลา
+it1241	vanilla latte	ลาเต้วานิลลา
+it1242	cinnamon toast	ขนมปังปิ้งอบเชย
+it1243	chili pepper	พริก
+it1244	dried chili	พริกแห้ง
+it1245	chili powder	พริกป่น
+it1246	red pepper flakes	พริกแดงป่นหยาบ
+it1247	chipotle	พริกชิโปเต
+it1248	smoked paprika	ปาปริการมควัน
+it1249	paprika	ปาปริกา
+it1250	cayenne	พริกคาเยน
+it1251	habanero	พริกฮาบาเนโร
+it1252	bird's eye chili	พริกขี้หนู
+it1253	green chili	พริกเขียว
+it1254	chili oil	น้ำมันพริก
+it1255	hot sauce	ซอสพริก
+it1257	black pepper	พริกไทยดำ
+it1258	white pepper	พริกไทยขาว
+it1259	green peppercorn	พริกไทยอ่อน
+it1260	pink peppercorn	พริกไทยชมพู
+it1261	long pepper	ดีปลี
+it1262	Sichuan pepper	ฮวาเจียว
+it1263	green Sichuan pepper	ฮวาเจียวเขียว
+it1264	sansho	ซันโช
+it1265	cubeb	พริกหาง
+it1267	ginger	ขิง
+it1268	dried ginger	ขิงแห้ง
+it1269	ginger candy	ลูกอมขิง
+it1270	ginger tea	น้ำขิง
+it1271	galangal	ข่า
+it1272	turmeric	ขมิ้น
+it1273	sand ginger	เปราะหอม
+it1274	horseradish	ฮอร์สแรดิช
+it1275	mustard	มัสตาร์ด
+it1276	yellow mustard	มัสตาร์ดเหลือง
+it1277	Dijon mustard	มัสตาร์ดดิฌง
+it1278	mustard seed	เมล็ดมัสตาร์ด
+it1279	wasabi	วาซาบิ
+it1280	mustard oil	น้ำมันมัสตาร์ด
+it1281	cumin	ยี่หร่า
+it1282	nigella	เทียนดำ
+it1283	fenugreek	ลูกซัด
+it1284	celery seed	เมล็ดขึ้นฉ่าย
+it1285	asafoetida	มหาหิงคุ์
+it1286	curry powder	ผงกะหรี่
+it1287	curry	แกงกะหรี่
+it1288	red curry paste	พริกแกงเผ็ด
+it1289	green curry paste	พริกแกงเขียวหวาน
+it1290	mala	หมาล่า
+it1291	hotpot base	ซุปเข้มข้นหม้อไฟ
+it1292	thirteen-spice	ผงสิบสามเครื่องเทศ
+it1294	horseradish sauce	ซอสฮอร์สแรดิช
+it1295	salt and pepper	พริกเกลือ
+it1296	harissa	ฮาริสซา
+it1297	gochugaru	พริกป่นเกาหลี
+it1298	spicy peanuts	ถั่วลิสงรสเผ็ด
+it1299	chili candy	ลูกอมพริก
+it1300	chili chocolate	ช็อกโกแลตพริก
+it1301	chili threads	พริกแห้งซอยเส้น
+it1302	pickled chili chicken feet	ตีนไก่ดองพริก
+it1303	almond	อัลมอนด์
+it1304	toasted almond	อัลมอนด์อบ
+it1305	bitter almond	อัลมอนด์ขม
+it1307	marzipan	มาร์ซิแพน
+it1308	almond milk	นมอัลมอนด์
+it1309	walnut	วอลนัต
+it1310	hazelnut	เฮเซลนัต
+it1311	roasted hazelnut	เฮเซลนัตอบ
+it1312	hazelnut spread	เฮเซลนัตทาขนมปัง
+it1313	cashew	เม็ดมะม่วงหิมพานต์
+it1314	pistachio	พิสตาชิโอ
+it1315	pine nut	เมล็ดสน
+it1316	macadamia	แมคาเดเมีย
+it1317	pecan	พีแคน
+it1318	Brazil nut	บราซิลนัต
+it1319	chestnut	เกาลัด
+it1320	roasted chestnut	เกาลัดเผา
+it1321	sugar-roasted chestnut	เกาลัดคั่วน้ำตาล
+it1322	chestnut purée	เกาลัดบด
+it1323	ginkgo nut	แปะก๊วย
+it1324	peanut	ถั่วลิสง
+it1325	roasted peanut	ถั่วลิสงคั่ว
+it1326	peanut butter	เนยถั่ว
+it1328	peanut brittle	ถั่วตัด
+it1329	peanut oil	น้ำมันถั่วลิสง
+it1330	soybean	ถั่วเหลือง
+it1331	roasted soybean	ถั่วเหลืองคั่ว
+it1332	kinako	ผงคินาโกะ
+it1333	chickpea	ถั่วลูกไก่
+it1334	lentil	ถั่วเลนทิล
+it1335	red bean	ถั่วแดงเมล็ดเล็ก
+it1336	red bean paste	ถั่วแดงกวน
+it1337	mung bean	ถั่วเขียว
+it1338	sesame	งา
+it1339	toasted sesame	งาคั่ว
+it1340	black sesame	งาดำ
+it1341	sesame oil	น้ำมันงา
+it1342	tahini	ทาฮีนี
+it1343	sunflower seeds	เมล็ดทานตะวัน
+it1344	pumpkin seeds	เมล็ดฟักทอง
+it1345	poppy seed	เมล็ดฝิ่น
+it1346	flaxseed	เมล็ดแฟลกซ์
+it1347	walnut oil	น้ำมันวอลนัต
+it1348	rapeseed oil	น้ำมันเรพซีด
+it1349	olive oil	น้ำมันมะกอก
+it1350	sunflower oil	น้ำมันทานตะวัน
+it1351	raw nuts	ถั่วเปลือกแข็งดิบ
+it1352	rancid nuts	ถั่วหืน
+it1353	nut skin	เยื่อหุ้มถั่ว
+it1355	nut cake	เค้กถั่ว
+it1356	nut chocolate	ช็อกโกแลตถั่ว
+it1357	almond biscotti	บิสกอตติอัลมอนด์
+it1358	peanut soup	ซุปถั่วลิสงหวาน
+it1359	walnut pastry	ขนมวอลนัตกรอบร่วน
+it1360	black sesame paste	งาดำบดเปียก
+it1361	nutty granola	กราโนลาถั่ว
+it1362	bread	ขนมปัง
+it1363	bread crust	เปลือกขนมปัง
+it1364	toast	ขนมปังปิ้ง
+it1365	baguette	บาแกตต์
+it1366	whole wheat bread	ขนมปังโฮลวีต
+it1367	rye bread	ขนมปังไรย์
+it1368	steamed bun	หมั่นโถว
+it1370	dough	แป้งโด
+it1371	biscuit	บิสกิต
+it1372	cookie	คุกกี้
+it1373	cracker	แครกเกอร์
+it1374	waffle	วาฟเฟิล
+it1375	pancake	แพนเค้ก
+it1376	cake	เค้ก
+it1377	sponge cake	สปันจ์เค้ก
+it1378	egg tart	ทาร์ตไข่
+it1379	croissant	ครัวซองต์
+it1380	pie crust	แป้งพาย
+it1381	apple pie	พายแอปเปิล
+it1382	cinnamon roll	ซินนามอนโรล
+it1383	blueberry muffin	มัฟฟินบลูเบอร์รี
+it1384	tortilla	ตอร์ติยา
+it1385	flatbread	แผ่นแป้งย่าง
+it1386	sesame flatbread	แผ่นแป้งอบโรยงา
+it1387	youtiao	ปาท่องโก๋
+it1388	cooked rice	ข้าวสวย
+it1389	scorched rice	ข้าวตัง
+it1390	jasmine rice	ข้าวหอมมะลิ
+it1391	glutinous rice	ข้าวเหนียว
+it1392	popcorn	ป๊อปคอร์น
+it1393	oatmeal	ข้าวโอ๊ตบด
+it1394	porridge	โจ๊กข้าวโอ๊ต
+it1395	cereal	ซีเรียล
+it1396	cornflakes	คอร์นเฟลก
+it1397	rice bran	รำข้าว
+it1398	malt	มอลต์
+it1399	toasted malt	มอลต์คั่ว
+it1401	wheat	ข้าวสาลี
+it1402	flour	แป้งสาลี
+it1403	buckwheat	บักวีต
+it1404	soba	โซบะ
+it1405	roasted buckwheat tea	ชาบักวีตคั่ว
+it1406	genmaicha	เกนไมฉะ
+it1407	roasted barley tea	ชาข้าวบาร์เลย์
+it1408	toasted oats	ข้าวโอ๊ตอบ
+it1409	roasted corn	ข้าวโพดย่าง
+it1410	hojicha	โฮจิฉะ
+it1411	coffee	กาแฟ
+it1412	roasted coffee beans	เมล็ดกาแฟคั่ว
+it1413	freshly ground coffee	กาแฟบดใหม่
+it1414	espresso	เอสเปรสโซ
+it1415	dark roast coffee	กาแฟคั่วเข้ม
+it1416	light roast coffee	กาแฟคั่วอ่อน
+it1417	cold brew	กาแฟสกัดเย็น
+it1418	instant coffee	กาแฟสำเร็จรูป
+it1419	coffee grounds	กากกาแฟ
+it1421	cocoa	โกโก้
+it1422	cocoa bean	เมล็ดโกโก้
+it1423	chocolate	ช็อกโกแลต
+it1424	dark chocolate	ดาร์กช็อกโกแลต
+it1425	milk chocolate	ช็อกโกแลตนม
+it1426	hot chocolate	ช็อกโกแลตร้อน
+it1427	cacao nibs	คาเคานิบส์
+it1428	pizza	พิซซา
+it1429	baked potato	มันฝรั่งอบ
+it1430	french fries	เฟรนช์ฟรายส์
+it1431	potato chips	มันฝรั่งทอดแผ่น
+it1432	fried food	ของทอด
+it1433	fried dough	แป้งทอด
+it1434	doughnut	โดนัท
+it1435	frying oil	น้ำมันทอด
+it1438	mooncake	ขนมไหว้พระจันทร์
+it1439	Chinese shortbread	คุกกี้ร่วนแบบจีน
+it1440	egg roll wafer	ทองม้วนจีน
+it1441	wafer	เวเฟอร์
+it1442	scone	สโคน
+it1443	butter cookie	คุกกี้เนย
+it1444	gingerbread	ขนมปังขิง
+it1445	brownie	บราวนี
+it1446	pretzel	เพรตเซล
+it1447	bagel	เบเกิล
+it1448	English muffin	อิงลิชมัฟฟิน
+it1449	crumpet	ครัมเพต
+it1450	meringue	เมอแรงก์
+it1451	macaron	มาการอง
+it1452	sesame ball	ขนมงาทอด
+it1453	fried dumpling	เกี๊ยวซ่า
+it1454	baked bun	ซาลาเปาอบ
+it1455	scallion pancake	แป้งทอดต้นหอม
+it1456	caramel	คาราเมล
+it1457	light caramel	คาราเมลอ่อน
+it1458	dark caramel	คาราเมลเข้ม
+it1459	caramelized sugar	น้ำตาลเคี่ยวเป็นคาราเมล
+it1460	caramel sauce	ซอสคาราเมล
+it1461	toffee	ทอฟฟี่
+it1462	butterscotch	บัตเตอร์สกอตช์
+it1463	nougat	นูกัต
+it1464	crème brûlée	แครมบรูเล
+it1465	burnt sugar	น้ำตาลไหม้
+it1466	brown sugar	น้ำตาลทรายแดง
+it1467	muscovado	น้ำตาลมัสโควาโด
+it1468	maple syrup	น้ำเชื่อมเมเปิล
+it1469	maple sugar	น้ำตาลเมเปิล
+it1470	molasses	กากน้ำตาล
+it1471	syrup	น้ำเชื่อม
+it1472	golden syrup	โกลเดนไซรัป
+it1473	maltose	น้ำตาลมอลต์
+it1474	cane sugar	น้ำตาลอ้อย
+it1475	sugarcane juice	น้ำอ้อย
+it1476	palm sugar	น้ำตาลปี๊บ
+it1478	brown sugar boba	ไข่มุกบราวน์ชูการ์
+it1479	icing	ไอซิง
+it1480	glaze	ซอสเคลือบหวาน
+it1481	honey	น้ำผึ้ง
+it1482	buckwheat honey	น้ำผึ้งบักวีต
+it1483	acacia honey	น้ำผึ้งอะคาเซีย
+it1484	honeycomb	รวงผึ้ง
+it1485	mead	เหล้าน้ำผึ้ง
+it1486	honey cake	เค้กน้ำผึ้ง
+it1487	longan honey	น้ำผึ้งลำไย
+it1488	manuka honey	น้ำผึ้งมานูกา
+it1489	candy	ลูกกวาด
+it1490	hard candy	ลูกอมแข็ง
+it1491	cotton candy	สายไหม
+it1492	marshmallow	มาร์ชเมลโลว์
+it1493	toasted marshmallow	มาร์ชเมลโลว์ย่าง
+it1494	gummy candy	เยลลี่กัมมี่
+it1495	milk candy	ลูกอมนม
+it1496	candied hawthorn	ถังหูลู่
+it1497	candied nuts	ถั่วเคลือบน้ำตาล
+it1498	toffee apple	แอปเปิลเคลือบทอฟฟี่
+it1499	pulled sugar	น้ำตาลดึง
+it1500	dragon beard candy	ขนมหนวดมังกร
+it1501	caramel popcorn	ป๊อปคอร์นคาราเมล
+it1502	caramelized onion	หัวหอมผัดจนหวาน
+it1503	caramelized banana	กล้วยเคลือบคาราเมล
+it1504	grilled pineapple	สับปะรดย่าง
+it1505	caramel apple	แอปเปิลคาราเมล
+it1506	candied sweet potato	มันเทศเคลือบน้ำตาลแบบจีน
+it1507	roasted carrot	แคร์รอตอบ
+it1508	roasted pumpkin	ฟักทองอบ
+it1509	caramel milk tea	ชานมคาราเมล
+it1510	caramel macchiato	คาราเมลมัคคิอาโต
+it1516	milk	นม
+it1517	warm milk	นมอุ่น
+it1518	scalded milk	นมต้มเดือด
+it1519	milk powder	นมผง
+it1520	condensed milk	นมข้นหวาน
+it1521	evaporated milk	นมข้นจืด
+it1522	cream	ครีม
+it1523	whipped cream	วิปครีม
+it1524	sour cream	ซาวร์ครีม
+it1525	butter	เนย
+it1526	melted butter	เนยละลาย
+it1527	brown butter	บราวน์บัตเตอร์
+it1528	ghee	กี
+it1530	milk fat	ไขมันนม
+it1531	milk skin	ฝ้านม
+it1533	goat milk	นมแพะ
+it1534	breast milk	นมแม่
+it1535	infant formula	นมผงทารก
+it1536	cheese	ชีส
+it1537	fresh cheese	ชีสสด
+it1538	cheddar	เชดดาร์
+it1539	Parmesan	พาร์เมซาน
+it1540	Brie	บรี
+it1541	Camembert	กามองแบร์
+it1542	blue cheese	บลูชีส
+it1543	goat cheese	ชีสนมแพะ
+it1544	sheep cheese	ชีสนมแกะ
+it1545	mozzarella	มอสซาเรลลา
+it1546	cream cheese	ครีมชีส
+it1547	Swiss cheese	สวิสชีส
+it1548	washed-rind cheese	ชีสล้างเปลือก
+it1549	stinky cheese	ชีสกลิ่นแรง
+it1550	cheese rind	เปลือกชีส
+it1551	melted cheese	ชีสละลาย
+it1552	baked cheese	ชีสอบ
+it1553	cheesecake	ชีสเค้ก
+it1554	fondue	ฟองดูชีส
+it1555	dried milk curd	นมจับก้อนตากแห้ง
+it1556	yogurt	โยเกิร์ต
+it1557	fruit yogurt	โยเกิร์ตผลไม้
+it1558	kefir	คีเฟอร์
+it1559	buttermilk	บัตเตอร์มิลก์
+it1560	whey	เวย์
+it1561	kumis	คูมิส (นมม้าหมัก)
+it1562	sour milk	นมเปรี้ยวบูด
+it1563	spoiled milk	นมเสีย
+it1564	milkshake	มิลก์เชก
+it1565	ice cream	ไอศกรีม
+it1566	vanilla ice cream	ไอศกรีมวานิลลา
+it1567	milk tea	ชานม
+it1568	latte	ลาเต้
+it1569	custard	คัสตาร์ด
+it1570	custard pudding	พุดดิ้งคัสตาร์ด
+it1571	cream cake	เค้กครีม
+it1572	cream puff	ชูครีม
+it1573	vanilla cream	ครีมวานิลลา
+it1574	cream soup	ซุปครีม
+it1575	béchamel	ซอสเบชาเมล
+it1576	butter tea	ชาเนย
+it1577	milk pudding	พุดดิ้งนมกวางตุ้ง
+it1578	creamy pasta	พาสต้าครีม
+it1580	soy milk	นมถั่วเหลือง
+it1581	oat milk	นมข้าวโอ๊ต
+it1582	rice milk	นมข้าว
+it1583	cashew milk	นมมะม่วงหิมพานต์
+it1584	wine	ไวน์
+it1585	red wine	ไวน์แดง
+it1586	white wine	ไวน์ขาว
+it1587	sparkling wine	สปาร์กลิงไวน์
+it1588	champagne	แชมเปญ
+it1589	lees	ตะกอนยีสต์
+it1590	aged wine	ไวน์บ่ม
+it1591	sherry	ไวน์เชอร์รี (สเปน)
+it1592	port	พอร์ตไวน์
+it1593	Madeira	มาเดรา
+it1594	vermouth	เวอร์มุต
+it1595	cider	ไซเดอร์
+it1596	perry	เพอร์รี (ไวน์แพร์)
+it1597	umeshu	เหล้าบ๊วย
+it1598	fruit wine	ไวน์ผลไม้
+it1599	Brettanomyces	เบรตทาโนไมซีส
+it1600	volatile acidity	กรดระเหย
+it1602	rice wine	เหล้าข้าว
+it1603	Shaoxing wine	เหล้าเส้าซิง
+it1604	sake	สาเก
+it1605	sweet fermented rice	ข้าวหมาก
+it1606	makgeolli	มักกอลลี
+it1607	baijiu	ไป๋จิ่ว
+it1608	sauce-aroma baijiu	ไป๋จิ่วกลิ่นซอส
+it1609	strong-aroma baijiu	ไป๋จิ่วกลิ่นเข้ม
+it1610	light-aroma baijiu	ไป๋จิ่วกลิ่นอ่อน
+it1611	sorghum spirit	เหล้าข้าวฟ่าง
+it1612	shochu	โชจู
+it1613	whisky	วิสกี้
+it1614	bourbon	เบอร์เบิน
+it1615	rum	รัม
+it1616	brandy	บรั่นดี
+it1617	cognac	คอนญัก
+it1618	gin	จิน
+it1619	vodka	วอดก้า
+it1620	tequila	เตกีลา
+it1621	liqueur	เหล้าหวาน
+it1625	beer	เบียร์
+it1626	lager	ลาเกอร์
+it1627	ale	เอล
+it1628	IPA	IPA
+it1629	stout	สเตาต์
+it1630	wheat beer	เบียร์วีต
+it1631	sour beer	เบียร์เปรี้ยว
+it1632	hops	ฮอปส์
+it1633	yeast	ยีสต์
+it1634	baker's yeast	ยีสต์ขนมปัง
+it1635	brewer's yeast	ยีสต์เบียร์
+it1636	yeast extract	สารสกัดจากยีสต์
+it1637	sourdough	ซาวร์โดว์
+it1638	rising dough	แป้งโดกำลังขึ้น
+it1639	spent grain	กากมอลต์
+it1640	kvass	ควาส
+it1642	vinegar	น้ำส้มสายชู
+it1643	white vinegar	น้ำส้มสายชูกลั่น
+it1644	rice vinegar	น้ำส้มสายชูข้าว
+it1645	aged black vinegar	จิ๊กโฉ่วบ่ม
+it1646	balsamic vinegar	น้ำส้มบัลซามิก
+it1647	apple cider vinegar	น้ำส้มสายชูแอปเปิล
+it1648	red wine vinegar	น้ำส้มสายชูไวน์แดง
+it1650	sauerkraut	ซาวร์เคราต์
+it1651	kimchi	กิมจิ
+it1652	pickles	แตงกวาดอง
+it1653	pickled chili	พริกดอง
+it1654	fermented bamboo shoot	หน่อไม้ดอง
+it1655	pickled long beans	ถั่วฝักยาวดอง
+it1656	preserved mustard greens	ผักกาดดองแห้ง
+it1657	zha cai	จ้าไฉ่
+it1658	dried radish pickle	ไชโป๊
+it1659	sour broth	ซุปเปรี้ยว
+it1660	kombucha	คอมบูชา
+it1661	soy sauce	ซีอิ๊ว
+it1662	light soy sauce	ซีอิ๊วขาว
+it1663	dark soy sauce	ซีอิ๊วดำ
+it1664	miso	มิโสะ
+it1665	doubanjiang	โต้วป้านเจี้ยง
+it1666	fermented black beans	เต้าซี่
+it1667	fermented tofu	เต้าหู้ยี้
+it1668	stinky tofu	เต้าหู้เหม็น
+it1669	natto	นัตโต
+it1670	tempeh	เทมเป้
+it1671	sweet bean paste	เต้าเจี้ยวหวานจีน
+it1672	yellow soybean paste	เต้าเจี้ยว
+it1673	green tea	ชาเขียว
+it1674	black tea	ชาดำ
+it1675	oolong	ชาอู่หลง
+it1676	Tieguanyin	ชาทิกวนอิม
+it1677	rock oolong	ชาอู่หลงผา
+it1678	white tea	ชาขาว
+it1679	dark tea	ชาหมัก (เฮยฉา)
+it1680	Earl Grey	เอิร์ลเกรย์
+it1681	yerba mate	ชามาเต
+it1682	aged tea	ชาเก่าเก็บ
+it1683	tea egg	ไข่ต้มใบชา
+it1701	fermented batter	แป้งเหลวหมัก
+it1702	mash	ส่าเหล้า
+it1703	beef	เนื้อวัว
+it1704	raw beef	เนื้อวัวดิบ
+it1705	roast beef	เนื้ออบ
+it1706	steak	สเต๊ก
+it1707	seared steak	สเต๊กจี่
+it1708	beef broth	น้ำซุปเนื้อ
+it1709	beef tallow	ไขมันวัว
+it1710	beef jerky	เนื้อแดดเดียว
+it1711	lamb	เนื้อแกะ
+it1713	grilled lamb	แกะย่าง
+it1714	pork	เนื้อหมู
+it1715	roast pork	หมูอบ
+it1716	lard	น้ำมันหมู
+it1717	pork belly	หมูสามชั้น
+it1718	bacon	เบคอน
+it1719	ham	แฮม
+it1720	Jinhua ham	แฮมจินหัว
+it1721	jamón ibérico	แฮมอิเบริโก
+it1722	sausage	ไส้กรอก
+it1723	Chinese sausage	กุนเชียง
+it1724	salami	ซาลามี
+it1725	pork floss	หมูหยอง
+it1726	dried meat slices	หมูแผ่น
+it1727	venison	เนื้อกวาง
+it1728	game	เนื้อสัตว์ป่า
+it1729	chicken	เนื้อไก่
+it1730	roast chicken	ไก่อบ
+it1731	chicken soup	ซุปไก่
+it1732	chicken skin	หนังไก่
+it1733	fried chicken	ไก่ทอด
+it1734	duck	เนื้อเป็ด
+it1735	roast duck	เป็ดย่าง
+it1736	foie gras	ฟัวกราส์
+it1737	egg	ไข่
+it1738	boiled egg	ไข่ต้ม
+it1739	fried egg	ไข่ดาว
+it1740	egg yolk	ไข่แดง
+it1741	salted egg	ไข่เค็ม
+it1742	century egg	ไข่เยี่ยวม้า
+it1743	offal	เครื่องใน
+it1744	liver	ตับ
+it1745	blood	เลือด
+it1746	bone	กระดูก
+it1747	bone broth	น้ำซุปกระดูก
+it1748	stock	น้ำสต๊อก
+it1749	gravy	เกรวี
+it1750	braising liquid	น้ำพะโล้
+it1751	braised pork	หมูพะโล้
+it1752	red-braised pork	หมูน้ำแดง
+it1753	stewed meat	เนื้อตุ๋น
+it1754	minced meat	เนื้อสับ
+it1755	hamburger	แฮมเบอร์เกอร์
+it1756	barbecue	บาร์บีคิว
+it1757	kebab	เคบับ
+it1758	raw meat	เนื้อดิบ
+it1760	animal fat	ไขมันสัตว์
+it1762	chicken bouillon	ผงปรุงรสไก่
+it1819	liquid smoke	น้ำควัน
+it1820	smoked meat	เนื้อรมควัน
+it1821	smoked cured pork	หมูรมควันแบบจีน
+it1822	smoked fish	ปลารมควัน
+it1823	smoked salmon	แซลมอนรมควัน
+it1824	smoked cheese	ชีสรมควัน
+it1825	lapsang souchong	ชาแลปซังซูชง
+it1826	peaty whisky	วิสกี้กลิ่นพีต
+it1827	peat smoke	ควันพีต
+it1828	mezcal	เมซคัล
+it1829	smoked salt	เกลือรมควัน
+it1830	tea-smoked duck	เป็ดรมควันใบชา
+it1831	smoked almonds	อัลมอนด์รมควัน
+it1832	smoked maple	เมเปิลรมควัน
+it1833	smoked olive oil	น้ำมันมะกอกรมควัน
+it1871	sea salt	เกลือทะเล
+it1874	seaweed	สาหร่ายทะเล
+it1875	nori	โนริ
+it1876	kelp	สาหร่ายเคลป์
+it1877	wakame	วากาเมะ
+it1885	ice	น้ำแข็ง
+it1891	fish	ปลา
+it1892	raw fish	ปลาดิบ
+it1894	salmon	แซลมอน
+it1895	tuna	ทูน่า
+it1896	sardine	ซาร์ดีน
+it1897	anchovy	แอนโชวี
+it1898	mackerel	แมกเคอเรล
+it1899	eel	ปลาไหล
+it1900	grilled fish	ปลาย่าง
+it1901	poached fish	ปลาต้ม
+it1902	fish soup	ซุปปลา
+it1903	fish sauce	น้ำปลา
+it1904	dried fish	ปลาแห้ง
+it1905	salted fish	ปลาเค็ม
+it1906	fish roe	ไข่ปลา
+it1907	caviar	คาเวียร์
+it1908	mentaiko	เมนไทโกะ
+it1909	fish oil	น้ำมันปลา
+it1911	fermented fish	ปลาหมัก
+it1912	rotten fish	ปลาเน่า
+it1913	freshwater fish	ปลาน้ำจืด
+it1915	sushi	ซูชิ
+it1916	fish ball	ลูกชิ้นปลา
+it1917	shrimp	กุ้ง
+it1918	grilled shrimp	กุ้งย่าง
+it1919	dried shrimp	กุ้งแห้ง
+it1920	shrimp paste	กะปิ
+it1921	crab	ปู
+it1922	crab roe	ไข่ปู
+it1923	lobster	ล็อบสเตอร์
+it1924	shellfish	หอย
+it1925	oyster	หอยนางรม
+it1926	oyster sauce	ซอสหอยนางรม
+it1927	clam	หอยลาย
+it1928	scallop	หอยเชลล์
+it1929	mussel	หอยแมลงภู่
+it1930	squid	ปลาหมึก
+it1931	grilled squid	ปลาหมึกย่าง
+it1932	octopus	หมึกยักษ์
+it1933	sea urchin	หอยเม่น
+it1934	sea cucumber	ปลิงทะเล
+it1937	seafood bisque	ซุปข้นอาหารทะเล
+it1946	salt	เกลือ
+it1953	mineral water	น้ำแร่
+it1954	sparkling water	น้ำโซดา
+fd0001	brown rice	ข้าวกล้อง
+fd0002	fried rice	ข้าวผัด
+fd0003	egg fried rice	ข้าวผัดไข่
+fd0004	sushi rice	ข้าวซูชิ
+fd0005	rice ball	ข้าวปั้น
+fd0006	rice bowl with topping	ข้าวหน้าต่าง ๆ
+fd0007	curry rice	ข้าวแกงกะหรี่
+fd0008	bibimbap	บิบิมบับ
+fd0009	claypot rice	ข้าวอบหม้อดิน
+fd0010	Hainanese chicken rice	ข้าวมันไก่
+fd0011	coconut rice (nasi lemak)	นาซีเลอมัก
+fd0012	biryani	ข้าวหมก
+fd0013	pilaf	ข้าวพิลาฟ
+fd0014	paella	ปาเอยา
+fd0015	risotto	ริซอตโต
+fd0016	sticky rice	ข้าวเหนียวนึ่ง
+fd0017	eight-treasure rice	ข้าวเหนียวแปดสมบัติ
+fd0018	zongzi	บ๊ะจ่าง
+fd0019	black rice	ข้าวเหนียวดำ
+fd0020	mixed-grain rice	ข้าวผสมธัญพืช
+fd0021	turmeric rice	ข้าวขมิ้น
+fd0022	saffron rice	ข้าวหญ้าฝรั่น
+fd0023	rice and beans	ข้าวกับถั่ว
+fd0024	tomato rice (jollof)	ข้าวโจลอฟ (ข้าวมะเขือเทศ)
+fd0025	rice with tea (ochazuke)	ข้าวราดน้ำชาญี่ปุ่น
+fd0026	day-old rice	ข้าวค้างคืน
+fd0027	sliced rice cake	แป้งข้าวแท่งหั่นแผ่น
+fd0028	stuffed vine leaves	ข้าวห่อใบองุ่น
+fd0029	rice in a leaf parcel	ข้าวห่อใบตอง
+fd0030	wheat noodles	บะหมี่
+fd0031	ramen	ราเม็ง
+fd0032	hand-pulled beef noodles	บะหมี่เนื้อหลานโจว
+fd0033	beef noodle soup	ก๋วยเตี๋ยวเนื้อ
+fd0034	knife-cut noodles	บะหมี่เฉือนมีด
+fd0035	noodles with soybean paste	บะหมี่ราดเต้าเจี้ยวหมูสับ
+fd0036	dandan noodles	บะหมี่ตันตัน
+fd0037	hot dry noodles	บะหมี่แห้งอู่ฮั่น
+fd0038	Korean cold noodles	บะหมี่เย็นเกาหลี
+fd0039	fried noodles	ผัดหมี่
+fd0040	instant noodles	บะหมี่กึ่งสำเร็จรูป
+fd0041	rice noodles	เส้นก๋วยเตี๋ยว
+fd0042	rice vermicelli	เส้นหมี่
+fd0043	flat rice noodles	เส้นใหญ่
+fd0044	pho	เฝอ
+fd0045	pad thai	ผัดไทย
+fd0046	laksa	ลักซา
+fd0047	glass noodles	วุ้นเส้น
+fd0048	somen noodles	โซเม็ง
+fd0049	cold soba	โซบะเย็น
+fd0050	hot and sour noodles	เส้นมันเทศเปรี้ยวเผ็ด
+fd0051	river snail noodles	ก๋วยเตี๋ยวหอยขมหลิ่วโจว
+fd0052	spaghetti	สปาเกตตี
+fd0053	macaroni	มักกะโรนี
+fd0054	lasagne	ลาซานญา
+fd0055	pasta with tomato sauce	พาสต้าซอสมะเขือเทศ
+fd0056	spaghetti bolognese	สปาเกตตีโบโลเนส
+fd0057	carbonara	คาร์โบนารา
+fd0058	pasta with pesto	พาสต้าเพสโต
+fd0059	garlic and oil pasta	พาสต้ากระเทียมน้ำมันมะกอก
+fd0060	macaroni cheese	มักกะโรนีชีส
+fd0061	tortellini	ตอร์เตลลินี
+fd0062	ravioli	ราวิโอลี
+fd0063	gnocchi	ญอกกี
+fd0064	couscous	คูสคูส
+fd0065	egg noodles	บะหมี่ไข่
+fd0066	spätzle	ชเปตซ์เลอ
+fd0067	dumplings	เกี๊ยวจีน
+fd0069	steamed dumplings	เกี๊ยวนึ่ง
+fd0070	wonton	เกี๊ยวน้ำ
+fd0071	pan-fried pork buns	ซาลาเปาทอดเซี่ยงไฮ้
+fd0072	steamed stuffed buns	ซาลาเปา
+fd0073	barbecue pork buns	ซาลาเปาหมูแดง
+fd0074	red bean buns	ซาลาเปาไส้ถั่วแดง
+fd0075	steamed twisted rolls	หมั่นโถวเกลียว
+fd0076	shumai	ขนมจีบ
+fd0077	prawn dumplings	ฮะเก๋า
+fd0078	rice noodle rolls	ก๋วยเตี๋ยวหลอด
+fd0079	pelmeni	เพลเมนี (เกี๊ยวรัสเซีย)
+fd0080	pierogi	ปิเอโรกี (เกี๊ยวโปแลนด์)
+fd0081	khinkali	คินคาลี (เกี๊ยวจอร์เจีย)
+fd0082	manti	มันตี (เกี๊ยวตุรกี)
+fd0083	momo	โมโม (เกี๊ยวเนปาล)
+fd0084	samosa	ซาโมซา
+fd0085	empanada	เอมปานาดา
+fd0086	tamales	ทามาเลส
+fd0087	spring rolls	ปอเปี๊ยะทอด
+fd0088	fresh summer rolls	ปอเปี๊ยะสดเวียดนาม
+fd0089	piroshki	ปิรอชกี (ขนมปังไส้รัสเซีย)
+fd0090	white bread	ขนมปังขาว
+fd0092	sourdough bread	ขนมปังซาวร์โดว์
+fd0093	brioche	บริยอช
+fd0094	ciabatta	เชียบัตตา
+fd0095	focaccia	โฟกัชชา
+fd0096	pita	ขนมปังพิตา
+fd0097	naan	แป้งนาน
+fd0098	chapati	จาปาตี
+fd0099	roti canai	โรตีจาไน
+fd0100	dosa	โดซา
+fd0101	tacos	ทาโก้
+fd0102	burrito	เบอร์ริโต
+fd0103	quesadilla	เกซาดิยา
+fd0104	jianbing	เจียนปิ่ง (เครปจีน)
+fd0105	flaky scallion pancake	แป้งทอดต้นหอมแบบฉีก
+fd0106	roujiamo	โร่วเจียหมัว (เบอร์เกอร์จีน)
+fd0107	sandwich	แซนด์วิช
+fd0108	ham sandwich	แซนด์วิชแฮม
+fd0109	grilled cheese sandwich	แซนด์วิชชีสย่าง
+fd0110	baguette sandwich	แซนด์วิชบาแกตต์
+fd0111	banh mi	บั๋นหมี่
+fd0112	club sandwich	คลับแซนด์วิช
+fd0113	avocado toast	ขนมปังปิ้งหน้าอะโวคาโด
+fd0114	garlic bread	ขนมปังกระเทียม
+fd0115	cornbread	ขนมปังข้าวโพด
+fd0116	rusks	ขนมปังอบกรอบ
+fd0117	breadcrumbs	เกล็ดขนมปัง
+fd0118	croutons	ขนมปังกรอบลูกเต๋า
+fd0119	leavened flatbread	แผ่นแป้งฟูแบบจีน
+fd0120	savoury egg crepe	เครปไข่ของคาว
+fd0121	crepes	เครป
+fd0122	French toast	เฟรนช์โทสต์
+fd0123	tea sandwiches	แซนด์วิชน้ำชา
+fd0124	calzone	คัลโซเน (พิซซาพับ)
+fd0125	pide	ปิเด (พิซซาตุรกี)
+fd0126	simit	ซิมิต (ขนมปังวงตุรกี)
+fd0127	plain rice porridge	โจ๊กเปล่า
+fd0128	century egg and pork congee	โจ๊กหมูไข่เยี่ยวม้า
+fd0129	millet porridge	โจ๊กข้าวฟ่าง
+fd0130	eight-treasure porridge	โจ๊กธัญพืชแปดอย่าง
+fd0131	mung bean porridge	โจ๊กถั่วเขียว
+fd0132	maize porridge	โจ๊กข้าวโพด
+fd0133	polenta	โพเลนตา
+fd0134	semolina porridge	โจ๊กเซโมลินา
+fd0135	buckwheat kasha	โจ๊กบักวีต
+fd0136	ground rice gruel	ข้าวบดต้มเหลว
+fd0137	oatmeal with milk	ข้าวโอ๊ตใส่นม
+fd0138	overnight oats	โอเวอร์ไนต์โอ๊ต
+fd0139	muesli	มูสลี
+fd0140	granola	กราโนลา
+fd0141	breakfast cereal	ซีเรียลอาหารเช้า
+fd0142	tsampa	ซัมปา (แป้งบาร์เลย์คั่วทิเบต)
+fd0143	clear broth	น้ำซุปใส
+fd0144	tomato and egg soup	ซุปมะเขือเทศใส่ไข่
+fd0145	seaweed egg soup	แกงจืดสาหร่ายใส่ไข่
+fd0146	hot and sour soup	ซุปเสฉวนเปรี้ยวเผ็ด
+fd0147	miso soup	ซุปมิโสะ
+fd0148	sweetcorn soup	ซุปข้าวโพด
+fd0149	pumpkin soup	ซุปฟักทอง
+fd0150	cream of mushroom soup	ซุปครีมเห็ด
+fd0151	tomato soup	ซุปมะเขือเทศ
+fd0152	potato soup	ซุปมันฝรั่ง
+fd0153	gazpacho	กัสปาโช
+fd0154	borscht	บอร์ชต์ (ซุปบีตรูต)
+fd0155	clam chowder	แคลมเชาเดอร์
+fd0156	bisque	ซุปบิสก์
+fd0157	bouillabaisse	บุยยาเบส
+fd0158	tom yum	ต้มยำ
+fd0159	coconut chicken soup	ต้มข่าไก่
+fd0160	minestrone	มิเนสโตรเน
+fd0161	lentil soup	ซุปถั่วเลนทิล
+fd0162	bean soup	ซุปถั่ว
+fd0163	pork rib soup	ซุปซี่โครงหมู
+fd0164	oxtail soup	ซุปหางวัว
+fd0165	ginseng chicken soup	ไก่ตุ๋นโสม
+fd0166	tripe soup	ต้มเครื่องในวัว
+fd0167	mutton soup	ซุปเนื้อแกะ
+fd0168	fish head soup	ซุปหัวปลา
+fd0169	harira	ฮาริรา (ซุปโมร็อกโก)
+fd0170	yoghurt soup	ซุปโยเกิร์ต
+fd0171	soup with dough pieces	ซุปแผ่นแป้ง
+fd0172	French onion soup with cheese	ซุปหัวหอมฝรั่งเศส
+fd0173	beef stew	สตูเนื้อ
+fd0174	beef bourguignon	เนื้อตุ๋นไวน์แดง
+fd0175	goulash	กูลาช
+fd0176	braised beef brisket	เนื้อเปื่อยน้ำแดง
+fd0177	beef and potato stew	เนื้อตุ๋นมันฝรั่ง
+fd0178	chicken and mushroom stew	ไก่ตุ๋นเห็ด
+fd0179	coq au vin	ไก่ตุ๋นไวน์แดง
+fd0180	tagine	ทาจีน
+fd0181	tofu in clay pot	เต้าหู้อบหม้อดิน
+fd0182	doenjang jjigae	ซุปเต้าเจี้ยวเกาหลี
+fd0183	kimchi stew	ซุปกิมจิ
+fd0184	army stew	บูแดจิเก (หม้อไฟทหารเกาหลี)
+fd0185	soft tofu stew	ซุปเต้าหู้อ่อนเกาหลี
+fd0186	sukiyaki	สุกียากี้ญี่ปุ่น
+fd0187	oden	โอเด้ง
+fd0188	cassoulet	กาซูเลต์ (สตูถั่วขาวฝรั่งเศส)
+fd0189	feijoada	เฟจัวดา (สตูถั่วดำบราซิล)
+fd0190	chilli con carne	ชิลีคอนคาร์เน
+fd0191	Irish stew	ไอริชสตู
+fd0192	ratatouille	ราตาตูย
+fd0193	mixed vegetable stew	จับฉ่าย
+fd0194	pork belly with preserved greens	เคาหยก (หมูสามชั้นนึ่งผักดอง)
+fd0195	steamed pork with rice flour	หมูนึ่งข้าวคั่ว
+fd0196	braised pork meatballs	ลูกชิ้นหมูหัวสิงโต
+fd0197	stewed beans	ถั่วตุ๋น
+fd0198	chickpea stew	สตูถั่วลูกไก่
+fd0199	cassava leaf stew	สตูใบมันสำปะหลัง
+fd0200	groundnut stew	สตูถั่วลิสง
+fd0201	casserole	แคสเซอโรล
+fd0202	clear-broth hotpot	หม้อไฟน้ำใส
+fd0203	mala hotpot	หม้อไฟหม่าล่า
+fd0204	malatang	หม่าล่าทั่ง
+fd0205	lamb hotpot	หม้อไฟเนื้อแกะ
+fd0206	shabu-shabu	ชาบูชาบู
+fd0207	maocai	เม่าไช่ (ของลวกราดหม่าล่า)
+fd0208	Japanese curry	แกงกะหรี่ญี่ปุ่น
+fd0209	butter chicken	แกงไก่เนยอินเดีย
+fd0210	chicken tikka masala	ไก่ติกก้ามาซาลา
+fd0211	green curry with chicken	แกงเขียวหวานไก่
+fd0212	red curry with beef	แกงเผ็ดเนื้อ
+fd0213	massaman curry	แกงมัสมั่น
+fd0214	rendang	เนื้อเรินดัง
+fd0215	dal	ดาล (แกงถั่วอินเดีย)
+fd0216	palak paneer	แกงปวยเล้งชีสอินเดีย
+fd0217	chana masala	แกงถั่วลูกไก่อินเดีย
+fd0218	fish curry	แกงปลา
+fd0219	aloo gobi	แกงมันฝรั่งกะหล่ำดอกอินเดีย
+fd0220	sweet and sour ribs	ซี่โครงหมูเปรี้ยวหวาน
+fd0221	sweet and sour pork	หมูเปรี้ยวหวาน
+fd0222	twice-cooked pork	หมูสามชั้นผัดเสฉวน
+fd0223	shredded pork in garlic sauce	หมูเส้นผัดซอสกระเทียมเสฉวน
+fd0224	kung pao chicken	ไก่กงเป่า
+fd0225	chicken with dried chillies	ไก่ทอดผัดพริกแห้ง
+fd0226	three-cup chicken	ไก่สามถ้วย
+fd0227	poached chicken	ไก่ต้ม
+fd0228	salt-baked chicken	ไก่อบเกลือ
+fd0229	chicken in chilli oil	ไก่ต้มราดน้ำมันพริก
+fd0230	char siu	หมูแดง
+fd0231	Peking duck	เป็ดปักกิ่ง
+fd0232	Dongpo pork	หมูสามชั้นตุ๋นตงพัว
+fd0233	pork with green peppers	หมูผัดพริกหยวก
+fd0234	cumin lamb	เนื้อแกะผัดยี่หร่า
+fd0235	beef in chilli broth	เนื้อต้มน้ำมันพริกเสฉวน
+fd0236	sizzling beef	เนื้อกระทะร้อน
+fd0237	tonkatsu	ทงคัตสึ
+fd0238	schnitzel	ชนิทเซล
+fd0239	meatballs	มีตบอล
+fd0240	meat loaf	มีตโลฟ
+fd0241	hamburg steak	สเต๊กแฮมเบิร์ก
+fd0242	teriyaki chicken	ไก่เทริยากิ
+fd0243	fried chicken pieces	ไก่ทอดชิ้น
+fd0244	karaage	คาราอาเกะ
+fd0245	Korean barbecue	ปิ้งย่างเกาหลี
+fd0246	grilled ribs	ซี่โครงย่าง
+fd0247	lamb chops	ซี่โครงแกะย่าง
+fd0248	pork chop	พอร์กช็อป
+fd0249	roast leg of lamb	ขาแกะอบ
+fd0250	roast suckling pig	หมูหัน
+fd0251	roast pork knuckle	ขาหมูเยอรมัน
+fd0252	doner kebab	เดอเนอร์เคบับ
+fd0253	shawarma	ชาวาร์มา
+fd0254	chicken skewers	ไก่เสียบไม้ย่าง
+fd0255	satay	สะเต๊ะ
+fd0256	tandoori chicken	ไก่ทันดูรี
+fd0257	lemon chicken	ไก่ซอสเลมอน
+fd0258	pig's trotters	คากิ
+fd0259	chicken feet	ตีนไก่
+fd0260	beef tongue	ลิ้นวัว
+fd0261	tripe	ผ้าขี้ริ้ว
+fd0262	pig's ears	หูหมู
+fd0263	chicken breast	อกไก่
+fd0264	chicken thigh	สะโพกไก่
+fd0265	chicken wings	ปีกไก่
+fd0266	turkey	ไก่งวง
+fd0267	goose	เนื้อห่าน
+fd0268	rabbit	เนื้อกระต่าย
+fd0269	veal	เนื้อลูกวัว
+fd0270	marbled beef	เนื้อลายหินอ่อน
+fd0271	beef shank	เนื้อน่องลาย
+fd0272	beef tendon	เอ็นวัว
+fd0273	duck breast	อกเป็ด
+fd0274	beef carpaccio	คาร์ปาชโชเนื้อ
+fd0275	steak tartare	สเต๊กทาร์ทาร์
+fd0276	blood sausage	ไส้กรอกเลือด
+fd0277	liver pâté	ตับบด
+fd0278	luncheon meat	หมูแฮมกระป๋อง
+fd0279	prosciutto	โปรชุตโต
+fd0280	mortadella	มอร์ตาเดลลา
+fd0281	chorizo	โชริโซ
+fd0282	frankfurter	ไส้กรอกแฟรงก์เฟิร์ต
+fd0283	Sunday roast	เนื้ออบวันอาทิตย์แบบอังกฤษ
+fd0284	camel meat	เนื้ออูฐ
+fd0285	steamed fish	ปลานึ่ง
+fd0286	braised fish in soy sauce	ปลาน้ำแดง
+fd0287	fish with pickled mustard greens	ปลาต้มผักกาดดอง
+fd0288	fish in chilli oil	ปลาต้มน้ำมันพริกเสฉวน
+fd0289	grilled eel	ปลาไหลย่าง
+fd0290	sashimi	ซาชิมิ
+fd0291	tempura	เทมปุระ
+fd0292	fish and chips	ฟิชแอนด์ชิปส์
+fd0293	ceviche	เซบิเช
+fd0294	pan-fried salmon	แซลมอนจี่กระทะ
+fd0295	cod	ปลาคอด
+fd0296	salt cod	ปลาคอดเค็ม
+fd0297	sea bream	ปลาไท (ซีบรีม)
+fd0298	sea bass	ปลากะพง
+fd0299	sole	ปลาลิ้นหมา
+fd0300	carp	ปลาไน
+fd0301	catfish	ปลาดุก
+fd0302	trout	ปลาเทราต์
+fd0303	herring	ปลาแฮร์ริง
+fd0304	tinned tuna	ทูน่ากระป๋อง
+fd0305	fried prawns	กุ้งทอด
+fd0306	garlic prawns	กุ้งผัดกระเทียม
+fd0307	crayfish	กุ้งเครย์ฟิช
+fd0308	shelled prawns	กุ้งแกะเปลือก
+fd0309	crab meat	เนื้อปู
+fd0310	fried squid rings	ปลาหมึกวงชุบแป้งทอด
+fd0311	cuttlefish	หมึกกระดอง
+fd0312	jellyfish	แมงกะพรุน
+fd0313	abalone	หอยเป๋าฮื้อ
+fd0314	river snails	หอยขม
+fd0315	fish cake	ฮื่อก้วย (ลูกชิ้นปลาแผ่น)
+fd0316	crab sticks	ปูอัด
+fd0317	fish tofu	เต้าหู้ปลา
+fd0318	salmon roe	ไข่ปลาแซลมอน
+fd0319	mussels in cream	หอยแมลงภู่ซอสครีม
+fd0320	clams with garlic	หอยลายผัดกระเทียม
+fd0321	fish fillet	เนื้อปลาแล่
+fd0322	fish fingers	ปลาแท่งชุบแป้งทอด
+fd0323	fish maw	กระเพาะปลา
+fd0324	prawn crackers	ข้าวเกรียบกุ้ง
+fd0325	fish floss	ปลาหยอง
+fd0326	fish skin	หนังปลา
+fd0327	soft-boiled egg	ไข่ต้มยางมะตูม
+fd0329	scrambled eggs	ไข่คน
+fd0330	omelette	ไข่เจียว
+fd0331	steamed egg custard	ไข่ตุ๋น
+fd0332	poached egg	ไข่ดาวน้ำ
+fd0333	tomatoes and scrambled eggs	ไข่ผัดมะเขือเทศ
+fd0334	shakshuka	ชักชูกา
+fd0335	rolled omelette	ไข่ม้วนญี่ปุ่น
+fd0336	eggs Benedict	เอ้กเบเนดิกต์
+fd0337	soy-braised egg	ไข่พะโล้
+fd0338	egg white	ไข่ขาว
+fd0339	quail eggs	ไข่นกกระทา
+fd0340	tortilla española	ไข่เจียวมันฝรั่งสเปน
+fd0341	mapo tofu	เต้าหู้มาโป
+fd0342	home-style fried tofu	เต้าหู้ทอดผัดซอสแบบจีน
+fd0343	silken tofu	เต้าหู้อ่อน
+fd0344	firm tofu	เต้าหู้แข็ง
+fd0345	fried tofu	เต้าหู้ทอด
+fd0346	frozen tofu	เต้าหู้แช่แข็ง
+fd0347	pressed tofu	เต้าหู้อัดแห้ง
+fd0348	dried tofu skin	ฟองเต้าหู้แห้ง
+fd0349	tofu pudding	เต้าฮวยแบบเค็ม
+fd0350	vegetarian chicken	ไก่เจ
+fd0351	braised wheat gluten	หมี่กึงตุ๋น
+fd0352	plant-based meat	เนื้อจากพืช
+fd0353	greens with garlic	ผัดผักใส่กระเทียม
+fd0354	dry-fried green beans	ถั่วแขกผัดแห้ง
+fd0355	fried potato, aubergine and pepper	ผัดมันฝรั่ง มะเขือยาว และพริกหวาน
+fd0356	aubergine in garlic sauce	มะเขือยาวผัดซอสกระเทียมเสฉวน
+fd0357	shredded potato with vinegar	มันฝรั่งเส้นผัดน้ำส้ม
+fd0358	hand-torn cabbage	กะหล่ำปลีฉีกผัด
+fd0359	smashed cucumber salad	ยำแตงกวาทุบ
+fd0360	wood ear salad	ยำเห็ดหูหนู
+fd0361	seaweed salad	ยำสาหร่าย
+fd0362	Caesar salad	ซีซาร์สลัด
+fd0363	Greek salad	สลัดกรีก
+fd0364	potato salad	สลัดมันฝรั่ง
+fd0365	salade niçoise	สลัดนีซัวส์
+fd0366	tabbouleh	ทาบูเลห์
+fd0367	coleslaw	โคลสลอว์
+fd0368	caprese salad	สลัดคาเปรเซ
+fd0369	green papaya salad	ส้มตำ
+fd0370	fruit salad	สลัดผลไม้
+fd0371	roast potatoes	มันฝรั่งอบหั่นชิ้น
+fd0372	hash browns	แฮชบราวน์
+fd0373	croquettes	โครเกต์
+fd0374	gratin	กราแตง
+fd0375	baba ghanoush	บาบากานูช (มะเขือเผาบด)
+fd0376	stuffed peppers	พริกหวานยัดไส้
+fd0377	vegetable fritters	ผักชุบแป้งทอด
+fd0378	stuffed courgettes	ซูกินียัดไส้
+fd0379	blanched greens	ผักลวก
+fd0380	braised bamboo shoots	หน่อไม้ตุ๋นซีอิ๊ว
+fd0381	stir-fried bean sprouts	ผัดถั่วงอก
+fd0382	boiled broccoli	บรอกโคลีต้ม
+fd0383	grilled asparagus	หน่อไม้ฝรั่งย่าง
+fd0384	blanched choy sum	กวางตุ้งลวก
+fd0385	banchan side dishes	เครื่องเคียงเกาหลี
+fd0386	spinach with sesame	ปวยเล้งคลุกงา
+fd0387	stewed cabbage	ผักกาดขาวตุ๋น
+fd0388	braised sauerkraut	ซาวร์เคราต์ตุ๋น
+fd0389	takoyaki	ทาโกะยากิ
+fd0390	okonomiyaki	โอโคโนมิยากิ
+fd0391	taiyaki	ไทยากิ
+fd0392	tteokbokki	ต็อกบกกี
+fd0393	gimbap	คิมบับ
+fd0394	egg waffle	วาฟเฟิลไข่ฮ่องกง
+fd0395	fried stinky tofu	เต้าหู้เหม็นทอด
+fd0396	cold skin noodles	เหลียงผี (เส้นแป้งเย็น)
+fd0397	mutton soup with bread	ซุปแกะใส่ขนมปังซีอาน
+fd0398	meat skewers	เนื้อเสียบไม้ย่าง
+fd0399	corn on the cob	ข้าวโพดปิ้ง
+fd0400	sugar painting	ขนมน้ำตาลวาดลาย
+fd0401	fried rice cake	ขนมแป้งข้าวเหนียวทอด
+fd0402	rolling donkey rice cake	ขนมข้าวเหนียวม้วนไส้ถั่วแดง
+fd0403	falafel	ฟาลาเฟล
+fd0404	hummus	ฮัมมุส
+fd0405	fried cheese	ชีสทอด
+fd0406	churros	ชูโรส
+fd0407	arancini	อารันชินี (ข้าวปั้นทอดอิตาลี)
+fd0408	cheese bread (pão de queijo)	ขนมปังชีสบราซิล
+fd0409	fried banana	กล้วยทอด
+fd0410	cassava chips	มันสำปะหลังทอดกรอบ
+fd0411	pani puri	ปานิปูรี
+fd0412	onion bhaji	หัวหอมชุบแป้งทอดอินเดีย
+fd0413	spicy snails	หอยขมผัดเผ็ด
+fd0414	nachos	นาโชส์
+fd0415	currywurst	ไส้กรอกราดซอสกะหรี่เยอรมัน
+fd0416	Scotch egg	สกอตช์เอ้ก
+fd0417	roast chestnuts on the street	เกาลัดคั่วข้างทาง
+fd0418	beef burger	เบอร์เกอร์เนื้อ
+fd0419	cheeseburger	ชีสเบอร์เกอร์
+fd0420	hot dog	ฮอตด็อก
+fd0421	chicken nuggets	นักเก็ตไก่
+fd0422	onion rings	หัวหอมวงทอด
+fd0423	fries with cheese	เฟรนช์ฟรายส์ชีส
+fd0424	pepperoni pizza	พิซซาเปปเปอโรนี
+fd0425	margherita pizza	พิซซามาร์เกริตา
+fd0426	fried chicken burger	เบอร์เกอร์ไก่ทอด
+fd0427	corn dog	คอร์นด็อก
+fd0428	frozen pizza	พิซซาแช่แข็ง
+fd0429	bento lunch box	ข้าวกล่องเบนโตะ
+fd0430	airline meal	อาหารบนเครื่องบิน
+fd0431	canteen food	อาหารโรงอาหาร
+fd0432	salted crisps	มันฝรั่งแผ่นรสเกลือ
+fd0433	barbecue crisps	มันฝรั่งแผ่นรสบาร์บีคิว
+fd0434	corn chips	ข้าวโพดแผ่นทอดกรอบ
+fd0435	prawn sticks	ข้าวเกรียบกุ้งแบบแท่ง
+fd0436	puffed snacks	ขนมอบพอง
+fd0437	rice crackers	ขนมข้าวอบกรอบ
+fd0438	puffed rice squares	ข้าวพองตัดชิ้น
+fd0439	seaweed snack	สาหร่ายอบกรอบ
+fd0440	spicy gluten strips	ล่าเถียว (หมี่กึงเส้นรสเผ็ด)
+fd0441	salted crackers	แครกเกอร์รสเค็ม
+fd0442	cheese crackers	แครกเกอร์ชีส
+fd0443	mixed nuts	ถั่วรวม
+fd0444	salted cashews	เม็ดมะม่วงหิมพานต์อบเกลือ
+fd0445	energy bar	เอเนอร์จีบาร์
+fd0446	protein bar	โปรตีนบาร์
+fd0447	crispy rice snack	ขนมข้าวตังกรอบ
+fd0448	salted popcorn	ป๊อปคอร์นรสเค็ม
+fd0449	sweet popcorn	ป๊อปคอร์นรสหวาน
+fd0450	pork crackling	แคบหมู
+fd0451	shredded dried squid	ปลาหมึกเส้น
+fd0452	vegetable crisps	ผักอบกรอบ
+fd0453	sandwich biscuits	บิสกิตแซนด์วิชไส้ครีม
+fd0454	chocolate biscuits	บิสกิตช็อกโกแลต
+fd0455	digestive biscuits	บิสกิตไดเจสทีฟ
+fd0456	oat biscuits	บิสกิตข้าวโอ๊ต
+fd0457	chocolate wafer bar	เวเฟอร์เคลือบช็อกโกแลต
+fd0458	salted plum sweets	ลูกอมบ๊วยเค็ม
+fd0459	chocolate cake	เค้กช็อกโกแลต
+fd0460	chiffon cake	ชิฟฟอนเค้ก
+fd0461	pound cake	พาวนด์เค้ก
+fd0462	carrot cake	เค้กแคร์รอต
+fd0463	red velvet cake	เค้กเรดเวลเวต
+fd0464	tiramisu	ทีรามิสุ
+fd0465	Black Forest cake	เค้กแบล็กฟอเรสต์
+fd0466	strawberry shortcake	สตรอว์เบอร์รีชอร์ตเค้ก
+fd0467	cupcakes	คัปเค้ก
+fd0468	mille-feuille	มิลเฟย
+fd0469	éclairs	เอแคลร์
+fd0470	fruit tart	ทาร์ตผลไม้
+fd0471	lemon tart	ทาร์ตเลมอน
+fd0472	pain au chocolat	ครัวซองต์ไส้ช็อกโกแลต
+fd0473	Danish pastry	เดนิช
+fd0474	apple strudel	แอปเปิลสตรูเดล
+fd0475	madeleines	มาดแลน
+fd0476	financiers	ฟินองซิเย
+fd0477	waffles with cream	วาฟเฟิลวิปครีม
+fd0478	soufflé pancakes	ซูเฟล่แพนเค้ก
+fd0479	dorayaki	โดรายากิ
+fd0480	mung bean cake	ขนมโก๋ถั่วเขียว
+fd0481	pineapple cake	พายสับปะรดไต้หวัน
+fd0482	sweetheart cake	ขนมเปี๊ยะไส้ฟัก
+fd0483	egg yolk pastry	ขนมเปี๊ยะไข่เค็ม
+fd0484	steamed sponge cake	ขนมถ้วยฟู
+fd0485	sweet rice cake	ขนมเข่ง
+fd0486	baklava	บาคลาวา
+fd0487	kunafa	คูนาฟา
+fd0488	halva	ฮัลวา
+fd0489	rum baba	รัมบาบา
+fd0490	panettone	ปาเนตโตเน
+fd0491	stollen	ชตอลเลิน
+fd0492	banana cake	เค้กกล้วย
+fd0493	cheese tart	ทาร์ตชีส
+fd0494	cream bun	ขนมปังไส้ครีม
+fd0495	pineapple bun	ขนมปังสับปะรดฮ่องกง
+fd0496	red bean bread	ขนมปังไส้ถั่วแดง
+fd0497	lemon meringue pie	พายเลมอนเมอแรงก์
+fd0498	pumpkin pie	พายฟักทอง
+fd0499	pecan pie	พายพีแคน
+fd0500	rice pudding	พุดดิ้งข้าว
+fd0501	crème caramel	คาราเมลคัสตาร์ด
+fd0502	panna cotta	พานนาคอตตา
+fd0503	chocolate mousse	มูสช็อกโกแลต
+fd0504	chocolate pudding	พุดดิ้งช็อกโกแลต
+fd0505	bread pudding	พุดดิ้งขนมปัง
+fd0506	eggnog	เอ้กน็อก
+fd0507	sorbet	ซอร์เบต
+fd0508	gelato	เจลาโต
+fd0509	chocolate ice cream	ไอศกรีมช็อกโกแลต
+fd0510	strawberry ice cream	ไอศกรีมสตรอว์เบอร์รี
+fd0511	matcha ice cream	ไอศกรีมมัทฉะ
+fd0512	ice lolly	ไอติมหวานเย็น
+fd0513	ice cream bar	ไอศกรีมแท่ง
+fd0514	slush	สเลอชี
+fd0515	shaved ice with red beans	น้ำแข็งไสถั่วแดง
+fd0516	milk shaved ice	น้ำแข็งไสนมเกล็ดหิมะ
+fd0517	sundae	ซันเด
+fd0518	frozen yoghurt	โฟรเซนโยเกิร์ต
+fd0519	almond jelly	วุ้นอัลมอนด์
+fd0520	coconut jelly	วุ้นกะทิ
+fd0521	mango pomelo sago	สาคูมะม่วงส้มโอ
+fd0522	mango sticky rice	ข้าวเหนียวมะม่วง
+fd0523	glutinous rice balls in syrup	บัวลอยจีน
+fd0524	taro balls	บัวลอยเผือก
+fd0525	red bean soup	ถั่วแดงต้มน้ำตาล
+fd0526	snow fungus soup	เห็ดหูหนูขาวตุ๋นน้ำตาล
+fd0527	sweet tofu pudding	เต้าฮวย
+fd0528	starch jelly	วุ้นแป้งแบบจีน
+fd0529	yokan	โยคัง
+fd0530	gulab jamun	กุหลาบจามุน
+fd0531	rasgulla	ราสกุลลา
+fd0532	fruit in syrup	ผลไม้ลอยแก้ว
+fd0533	white chocolate	ไวต์ช็อกโกแลต
+fd0534	chocolate truffles	ช็อกโกแลตทรัฟเฟิล
+fd0535	filled chocolates	ช็อกโกแลตสอดไส้
+fd0536	chocolate spread	ช็อกโกแลตทาขนมปัง
+fd0537	chewing gum	หมากฝรั่ง
+fd0538	bubble gum	หมากฝรั่งเป่าลูกโป่ง
+fd0539	fruit drops	ลูกอมผลไม้
+fd0540	gummy bears	เยลลี่หมี
+fd0542	milk sweets	ทอฟฟี่นม
+fd0543	salted caramel	คาราเมลเค็ม
+fd0544	sesame brittle	งาตัด
+fd0545	Turkish delight	เตอร์กิชดีไลต์
+fd0546	fudge	ฟัดจ์
+fd0547	sugared almonds	อัลมอนด์เคลือบน้ำตาล
+fd0548	throat lozenges	ยาอมแก้เจ็บคอ
+fd0549	sour gummies	เยลลี่เปรี้ยว
+fd0550	lollipop	อมยิ้ม
+fd0551	jelly sweets	เยลลี่หนึบ
+fd0552	drinking water	น้ำดื่ม
+fd0553	tap water	น้ำประปา
+fd0554	bottled water	น้ำดื่มบรรจุขวด
+fd0555	soda water	โซดา
+fd0556	fizzy drink	น้ำอัดลม
+fd0557	cola	โคล่า
+fd0558	diet cola	โคล่าไม่มีน้ำตาล
+fd0559	ginger ale	จินเจอร์เอล
+fd0560	energy drink	เครื่องดื่มชูกำลัง
+fd0561	sports drink	เครื่องดื่มเกลือแร่
+fd0562	lemonade	เลมอนเนด
+fd0563	fruit juice	น้ำผลไม้
+fd0564	tomato juice	น้ำมะเขือเทศ
+fd0565	carrot juice	น้ำแคร์รอต
+fd0566	green juice	น้ำผักผลไม้สีเขียว
+fd0567	smoothie	สมูทตี้
+fd0568	almond drink	เครื่องดื่มอัลมอนด์
+fd0569	sweetcorn drink	น้ำนมข้าวโพด
+fd0570	coconut milk drink	เครื่องดื่มน้ำกะทิ
+fd0571	yoghurt drink	โยเกิร์ตพร้อมดื่ม
+fd0572	fermented milk drink	นมเปรี้ยว
+fd0573	lassi	ลาสซี
+fd0574	ayran	ไอรัน (โยเกิร์ตดื่มรสเค็ม)
+fd0575	malted milk drink	เครื่องดื่มนมมอลต์
+fd0576	chocolate milk	นมช็อกโกแลต
+fd0577	strawberry milk	นมสตรอว์เบอร์รี
+fd0578	protein shake	โปรตีนเชก
+fd0579	iced herbal drink	น้ำสมุนไพรเย็น
+fd0580	tamarind drink	น้ำมะขาม
+fd0581	hibiscus tea	น้ำกระเจี๊ยบ
+fd0583	sweet fermented rice soup	ข้าวหมากต้มน้ำหวาน
+fd0584	strong tea	ชาแก่
+fd0585	weak tea	ชาอ่อน
+fd0586	iced tea	ชาใส่น้ำแข็ง
+fd0587	sencha	เซนฉะ
+fd0588	gyokuro	เกียวคุโระ
+fd0589	Longjing tea	ชาหลงจิ่ง
+fd0590	Biluochun tea	ชาปี้หลัวชุน
+fd0592	Darjeeling tea	ชาดาร์จีลิง
+fd0593	Assam tea	ชาอัสสัม
+fd0594	Ceylon tea	ชาซีลอน
+fd0595	green tea with milk	ชาเขียวนม
+fd0596	bubble tea	ชานมไข่มุก
+fd0597	Thai iced tea	ชาไทยเย็น
+fd0598	masala chai	ชามาซาลา
+fd0599	English tea with milk	ชาอังกฤษใส่นม
+fd0600	iced lemon tea	ชามะนาว
+fd0601	fruit tea	ชาผลไม้
+fd0602	matcha latte	มัทฉะลาเต้
+fd0603	Moroccan mint tea	ชามินต์โมร็อกโก
+fd0604	honey citron tea	ชาส้มยูซุน้ำผึ้ง
+fd0605	rooibos	ชารอยบอส
+fd0607	black coffee	กาแฟดำ
+fd0608	filter coffee	กาแฟดริป
+fd0609	americano	อเมริกาโน
+fd0610	cappuccino	คาปูชิโน
+fd0611	mocha	มอคค่า
+fd0612	flat white	แฟลตไวต์
+fd0613	iced coffee	กาแฟเย็น
+fd0614	Turkish coffee	กาแฟตุรกี
+fd0615	Vietnamese iced coffee	กาแฟเย็นเวียดนาม
+fd0616	affogato	อัฟโฟกาโต
+fd0617	three-in-one coffee	กาแฟทรีอินวัน
+fd0618	decaf coffee	กาแฟดีแคฟ
+fd0619	rosé wine	ไวน์โรเซ่
+fd0620	dry white wine	ไวน์ขาวดราย
+fd0621	sweet wine	ไวน์หวาน
+fd0622	prosecco	พรอเซกโก
+fd0623	fortified wine	ไวน์เสริมแอลกอฮอล์
+fd0624	mulled wine	ไวน์ร้อน
+fd0625	sangria	ซังเกรีย
+fd0626	cocktail	ค็อกเทล
+fd0627	gin and tonic	จินโทนิก
+fd0628	margarita	มาร์การิตา
+fd0629	Bloody Mary	บลัดดีแมรี
+fd0630	bitter aperitif	เหล้าเรียกน้ำย่อยรสขม
+fd0631	pilsner	พิลส์เนอร์
+fd0632	dark beer	เบียร์ดำ
+fd0633	draught beer	เบียร์สด
+fd0634	alcohol-free beer	เบียร์ไร้แอลกอฮอล์
+fd0635	fruit beer	เบียร์ผลไม้
+fd0636	hard seltzer	ฮาร์ดเซลต์เซอร์
+fd0637	highland barley spirit	เหล้าข้าวบาร์เลย์ทิเบต
+fd0638	raki and ouzo	รากีและอูโซ
+fd0639	cachaça	คาชาซา
+fd0640	pisco	ปิสโก
+fd0641	grappa	กรัปปา
+fd0642	absinthe	แอบซินธ์
+fd0643	Irish cream liqueur	เหล้าครีมไอริช
+fd0644	sparkling cider	ไซเดอร์มีฟอง
+fd0645	ketchup	ซอสมะเขือเทศ
+fd0646	tomato and basil sauce	ซอสมะเขือเทศใส่โหระพาฝรั่ง
+fd0647	meat sauce	ซอสเนื้อสับ
+fd0649	hollandaise	ซอสฮอลแลนเดซ
+fd0650	aioli	ไอโอลี
+fd0651	tartare sauce	ซอสทาร์ทาร์
+fd0652	Thousand Island dressing	น้ำสลัดเทาซันด์ไอแลนด์
+fd0653	Caesar dressing	น้ำสลัดซีซาร์
+fd0654	vinaigrette	น้ำสลัดใส
+fd0655	barbecue sauce	ซอสบาร์บีคิว
+fd0656	teriyaki sauce	ซอสเทริยากิ
+fd0657	Worcestershire sauce	ซอสวูสเตอร์เชอร์
+fd0658	hot pepper vinegar sauce	ซอสพริกหมักน้ำส้มสายชู
+fd0659	sriracha	ซอสพริกศรีราชา
+fd0660	sweet chilli sauce	น้ำจิ้มไก่
+fd0661	gochujang	โคชูจัง
+fd0662	doenjang	เต้าเจี้ยวเกาหลี
+fd0663	chilli crisp	น้ำมันพริกกรอบ
+fd0664	sambal	ซัมบัล
+fd0665	guacamole	กัวคาโมเล
+fd0666	salsa	ซัลซา
+fd0667	chutney	ชัตนีย์
+fd0668	mint sauce	ซอสมินต์
+fd0669	tzatziki	ซาซิกี
+fd0670	sesame dressing	น้ำสลัดงา
+fd0671	peanut sauce	น้ำจิ้มสะเต๊ะ
+fd0672	hoisin sauce	ซอสฮอยซิน
+fd0673	shacha sauce	ซอสซาฉา
+fd0674	XO sauce	ซอส XO
+fd0675	ponzu	ซอสพอนซึ
+fd0676	mentaiko mayonnaise	มายองเนสเมนไทโกะ
+fd0677	cheese sauce	ซอสชีส
+fd0678	cranberry sauce	ซอสแครนเบอร์รี
+fd0679	dulce de leche	ดุลเซเดเลเช
+fd0680	bread and jam	ขนมปังทาแยม
+fd0681	hazelnut chocolate spread	ช็อกโกแลตเฮเซลนัตทาขนมปัง
+fd0682	yeast extract spread	ยีสต์สกัดทาขนมปัง
+fd0683	tapenade	ทาเปอนาดมะกอก
+fd0684	cream cheese dip	ดิปครีมชีส
+fd0685	granulated sugar	น้ำตาลทราย
+fd0686	icing sugar	น้ำตาลไอซิง
+fd0687	table salt	เกลือป่น
+fd0688	coarse sea salt	เกลือเม็ด
+fd0689	monosodium glutamate	ผงชูรส
+fd0690	stock cube	ซุปก้อน
+fd0691	curry roux block	แกงกะหรี่ก้อน
+fd0692	scallion oil	น้ำมันต้นหอม
+fd0693	ginger juice	น้ำขิงคั้น
+fd0694	cooking wine	เหล้าจีนปรุงอาหาร
+fd0695	mirin	มิริน
+fd0696	lemon zest	ผิวเลมอนขูด
+fd0697	vanilla extract	กลิ่นวานิลลา
+fd0698	baking powder	ผงฟู
+fd0699	starch	แป้งมัน
+fd0700	dried yeast	ยีสต์แห้ง
+fd0701	gelatine	เจลาติน
+fd0702	artificial sweetener	น้ำตาลเทียม
+fd0703	shichimi	พริกเจ็ดรสญี่ปุ่น
+fd0704	spiced salt	เกลือเครื่องเทศ
+fd0705	za'atar	ซาทาร์
+fd0706	sumac	ซูแมค
+fd0707	cooking oil	น้ำมันพืช
+fd0708	palm oil	น้ำมันปาล์ม
+fd0709	margarine	มาการีน
+fd0710	vegetable shortening	เนยขาว
+fd0711	chicken fat	น้ำมันไก่
+fd0712	duck fat	น้ำมันเป็ด
+fd0713	pickled ginger	ขิงดอง
+fd0714	pickled onions	หัวหอมดอง
+fd0715	salted pickled vegetables	ผักดองเค็ม
+fd0716	pickled daikon (takuan)	หัวไชเท้าดองเหลืองญี่ปุ่น
+fd0717	taramasalata	ทารามาซาลาตา (ดิปไข่ปลา)
+fd0718	nutritional yeast	ยีสต์เกล็ดปรุงรส
+fd0719	cassava flour	แป้งมันสำปะหลัง
+fd0720	tapioca pearls	เม็ดไข่มุก
+fd0721	dried strawberries	สตรอว์เบอร์รีอบแห้ง
+fd0722	roxburgh rose fruit	ผลกุหลาบร็อกซ์เบิร์ก
+fd0723	physalis	โทงเทงฝรั่ง
+fd0724	jabuticaba	จาบูติกาบา (องุ่นต้น)
+fd0725	açaí	อาซาอิปั่น
+fd0726	maqui berry	มากีเบอร์รี
+fd0727	custard apple	น้อยหน่า
+fd0728	atemoya	น้อยหน่าอะทิโมยา
+fd0729	camu camu	คามูคามู
+fd0730	cashew apple	ผลมะม่วงหิมพานต์
+fd0731	açaí berries	อาซาอิเบอร์รี
+fd0732	langsat	ลางสาด
+fd0733	rambai fruit	มะไฟ
+fd0734	rose apple	ชมพู่มะเหมี่ยว
+fd0735	chilled melon	เมลอนแช่เย็น
+fd0736	seedless watermelon	แตงโมไร้เมล็ด
+fd0737	dekopon	ส้มเดโกปง
+fd0738	blood orange juice	น้ำส้มสีเลือด
+fd0739	orah mandarin	ส้มออราห์
+fd0740	yuzu kosho	ยูซุโคโช
+fd0741	sudachi	ส้มซูดาจิ
+fd0742	bitter pomelo	ส้มโอขม
+fd0743	flat peach	พีชแบน
+fd0744	apricot fruit leather	แอปริคอตกวนแผ่น
+fd0745	Gala apple	แอปเปิลกาล่า
+fd0746	Fuji apple	แอปเปิลฟูจิ
+fd0747	crisp persimmon	ลูกพลับกรอบ
+fd0748	soft persimmon	ลูกพลับนิ่ม
+fd0749	Korla pear	สาลี่หอม
+fd0750	medlar	เมดลาร์
+fd0751	rose petal pastry	ขนมเปี๊ยะไส้กุหลาบ
+fd0752	bee pollen	เกสรผึ้ง
+fd0753	mangetout	ถั่วลันเตาฝักอ่อน
+fd0754	snow peas	ถั่วลันเตาฝักแบน
+fd0755	fresh basil leaves	ใบโหระพาฝรั่งสด
+fd0756	wild garlic	กระเทียมป่า
+fd0757	raw red onion	หอมแขกดิบ
+fd0758	pearl onions	หัวหอมจิ๋ว
+fd0759	chopped spring onion	ต้นหอมซอย
+fd0760	red cabbage	กะหล่ำปลีม่วง
+fd0761	baby napa cabbage	ผักกาดขาวหัวเล็ก
+fd0763	kohlrabi	กะหล่ำปม
+fd0764	potherb mustard	ผักกาดเขียวใบหยัก
+fd0765	broccolini	บรอกโคลินี
+fd0766	romanesco	กะหล่ำดอกโรมาเนสโก
+fd0767	broccoli stem	ก้านบรอกโคลี
+fd0768	purple sweet potato	มันม่วง
+fd0769	new potatoes	มันฝรั่งหัวเล็ก
+fd0770	cassava	มันสำปะหลัง
+fd0771	water chestnut	แห้ว
+fd0772	arrowhead tuber	หัวผักคางไก่
+fd0773	Jerusalem artichoke	แก่นตะวัน
+fd0774	jicama	มันแกว
+fd0775	lily bulb	แปะฮะ (หัวลิลลี่)
+fd0776	konjac noodles	เส้นบุก
+fd0777	cherry tomatoes	มะเขือเทศเชอร์รี
+fd0778	mung bean sprouts	ถั่วงอก
+fd0779	soybean sprouts	ถั่วงอกหัวโต
+fd0780	yard-long beans	ถั่วฝักยาว
+fd0781	fuzzy melon	แฟง
+fd0782	chayote	มะระหวาน
+fd0783	kabocha squash	ฟักทองญี่ปุ่น
+fd0784	butternut squash	ฟักทองบัตเตอร์นัต
+fd0785	baby cucumbers	แตงกวาลูกเล็ก
+fd0786	baby corn	ข้าวโพดอ่อน
+fd0787	courgette flowers	ดอกซูกินี
+fd0788	kidney beans	ถั่วแดงหลวง
+fd0789	black beans	ถั่วดำ
+fd0790	white beans	ถั่วขาว
+fd0791	roasted broad beans	ถั่วปากอ้าอบกรอบ
+fd0792	romaine-type lettuce	ผักกาดหอมใบยาว
+fd0793	sweet potato leaves	ยอดมันเทศ
+fd0794	Malabar spinach	ผักปลัง
+fd0795	sesame leaves (perilla)	ใบงาเกาหลี
+fd0796	kale crisps	เคลอบกรอบ
+fd0797	Swiss chard	สวิสชาร์ด
+fd0798	celery leaves	ใบขึ้นฉ่าย
+fd0799	stir-fried greens with chilli	ผัดผักใบเขียวใส่พริก
+fd0800	iceberg lettuce	ผักกาดแก้ว
+fd0801	mixed salad leaves	ผักสลัดรวม
+fd0802	wild greens	ผักป่า
+fd0803	tofu skin	ฟองเต้าหู้
+fd0804	taro stems	ก้านเผือก
+fd0805	water bamboo	หน่อไม้น้ำ
+fd0806	tinned asparagus	หน่อไม้ฝรั่งกระป๋อง
+fd0807	frozen vegetables	ผักแช่แข็ง
+fd0808	pickled beans with pork	ถั่วฝักยาวดองผัดหมูสับ
+fd0809	marinated olives	มะกอกหมักน้ำมัน
+fd0810	palm hearts	ยอดปาล์ม
+fd0811	nopales	โนปาล (ใบกระบองเพชร)
+fd0812	daylily buds	ดอกไม้จีน
+fd0813	king oyster mushroom	เห็ดออรินจิ
+fd0814	shimeji mushrooms	เห็ดชิเมจิ
+fd0815	button mushrooms	เห็ดแชมปิญอง
+fd0816	maitake	เห็ดไมตาเกะ
+fd0817	lion's mane mushroom	เห็ดหัวลิง
+fd0818	tea tree mushroom	เห็ดโคนญี่ปุ่น
+fd0819	termite mushroom	เห็ดโคน
+fd0820	nameko	เห็ดนาเมโกะ
+fd0821	straw mushroom	เห็ดฟาง
+fd0822	pickled mushrooms	เห็ดดอง
+fd0823	walnut halves	วอลนัตแกะเปลือก
+fd0824	roasted cashews	เม็ดมะม่วงหิมพานต์คั่ว
+fd0825	candied pecans	พีแคนเคลือบน้ำตาล
+fd0826	flaked almonds	อัลมอนด์สไลซ์
+fd0827	toasted coconut flakes	มะพร้าวแผ่นอบกรอบ
+fd0828	torreya nuts	เมล็ดทอร์เรยา
+fd0829	lotus seeds	เม็ดบัว
+fd0830	pistachio paste	พิสตาชิโอบด
+fd0831	boiled peanuts	ถั่วลิสงต้ม
+fd0832	roasted chickpeas	ถั่วลูกไก่อบกรอบ
+fd0833	red lentils	ถั่วเลนทิลแดง
+fd0834	split pea cake	ขนมถั่วลันเตากวนปักกิ่ง
+fd0835	chia seeds	เมล็ดเชีย
+fd0836	quinoa	ควินัว
+fd0837	sesame salt	เกลืองา
+fd0838	grapeseed oil	น้ำมันเมล็ดองุ่น
+fd0839	black sesame filling	ไส้งาดำ
+fd0840	semolina	เซโมลินา
+fd0841	millet	ข้าวฟ่างหางกระรอก
+fd0842	pearl barley	ข้าวบาร์เลย์ขัด
+fd0843	bulgur	บัลเกอร์
+fd0844	black rice grains	เมล็ดข้าวดำ
+fd0845	Job's tears	ลูกเดือย
+fd0846	puffed rice	ข้าวพอง
+fd0848	cornmeal	แป้งข้าวโพดบดหยาบ
+fd0849	basmati rice	ข้าวบาสมาติ
+fd0850	new-crop rice	ข้าวใหม่
+fd0851	date molasses	น้ำเชื่อมอินทผลัมเข้มข้น
+fd0852	pomegranate molasses	น้ำเชื่อมทับทิมเข้มข้น
+fd0853	agave syrup	น้ำเชื่อมอากาเว
+fd0854	brown sugar syrup	น้ำเชื่อมน้ำตาลทรายแดง
+fd0855	wildflower honey	น้ำผึ้งดอกไม้ป่า
+fd0856	crystallised honey	น้ำผึ้งตกผลึก
+fd0857	eucalyptus honey	น้ำผึ้งยูคาลิปตัส
+fd0858	honey water	น้ำผึ้งชงน้ำ
+fd0859	skimmed milk	นมขาดมันเนย
+fd0860	UHT milk	นม UHT
+fd0861	camel milk	นมอูฐ
+fd0862	milk foam	ฟองนม
+fd0863	clotted cream	คลอตเต็ดครีม
+fd0864	cheese foam topping	โฟมชีส
+fd0865	feta	ชีสเฟตา
+fd0866	gouda	ชีสเกาดา
+fd0867	emmental	ชีสเอ็มเมนทัล
+fd0868	gruyère	ชีสกรุยแยร์
+fd0869	ricotta	ชีสริคอตตา
+fd0870	burrata	ชีสบูร์ราตา
+fd0871	mascarpone	มาสคาร์โปเน
+fd0872	halloumi	ชีสฮัลลูมี
+fd0873	cottage cheese	คอตเทจชีส
+fd0874	processed cheese slices	ชีสแผ่น
+fd0875	paneer	ชีสปาเนียร์
+fd0876	Roquefort	ชีสรอกฟอร์
+fd0877	Gorgonzola	ชีสกอร์กอนโซลา
+fd0878	manchego	ชีสมันเชโก
+fd0879	pecorino	ชีสเปโกริโน
+fd0880	string cheese	สตริงชีส
+fd0881	grated cheese powder	ผงชีส
+fd0882	cheese sticks	ชีสแท่ง
+fd0883	milk skin snack	ฝ้านมแห้งมองโกล
+fd0884	Greek yoghurt	กรีกโยเกิร์ต
+fd0885	plain yoghurt	โยเกิร์ตรสธรรมชาติ
+fd0886	strawberry yoghurt	โยเกิร์ตสตรอว์เบอร์รี
+fd0887	skyr	สเกียร์ (โยเกิร์ตไอซ์แลนด์)
+fd0888	labneh	ลับเนห์ (โยเกิร์ตกรองข้น)
+fd0889	dried curd (kurt)	คูร์ต (โยเกิร์ตก้อนตากแห้ง)
+fd0890	pickled snow vegetable	ผักกาดเขียวใบหยักดอง
+fd0891	gherkins	แตงกวาดองลูกเล็ก
+fd0892	pickled radish	หัวไชเท้าดอง
+fd0893	radish kimchi	กิมจิหัวไชเท้า
+fd0894	preserved lemon	เลมอนดองเกลือ
+fd0895	pickled herring	ปลาแฮร์ริงดอง
+fd0896	umeboshi	อุเมโบชิ (บ๊วยดองญี่ปุ่น)
+fd0897	sweet pickled garlic	กระเทียมดองหวาน
+fd0898	cabbage kimchi	กิมจิผักกาดขาว
+fd0899	sliced fatty beef	เนื้อติดมันสไลซ์
+fd0900	rack of lamb	ซี่โครงแกะ
+fd0901	pork loin	สันนอกหมู
+fd0902	smoked sausage	ไส้กรอกรมควัน
+fd0903	biltong	บิลตอง (เนื้อแห้งแอฟริกาใต้)
+fd0904	pork blood curd	เลือดหมูก้อน
+fd0905	bone marrow	ไขกระดูก
+fd0906	lamb offal	เครื่องในแกะ
+fd0907	pig's liver	ตับหมู
+fd0908	chicken liver	ตับไก่
+fd0909	kidneys	เซ่งจี๊ (ไต)
+fd0910	chicken hearts	หัวใจไก่
+fd0911	chicken gizzards	กึ๋นไก่
+fd0912	sea grapes	สาหร่ายพวงองุ่น
+fd0913	sea lettuce	สาหร่ายผักกาดทะเล
+fd0914	hijiki	สาหร่ายฮิจิกิ
+fd0915	roasted seaweed sheets	สาหร่ายแผ่นย่าง
+fd0916	Pacific saury	ปลาซันมะ
+fd0917	flounder	ปลาตาเดียว
+fd0918	ribbonfish	ปลาดาบเงิน
+fd0919	yellow croaker	ปลาจวดเหลือง
+fd0920	tinned anchovies	แอนโชวีกระป๋อง
+fd0921	tinned sardines	ปลาซาร์ดีนกระป๋อง
+fd0922	dried fish slices	ปลาแผ่นแห้ง
+fd0923	kippers	ปลาแฮร์ริงรมควัน
+fd0924	tilapia	ปลานิล
+fd0925	shrimp in the shell	กุ้งทั้งเปลือก
+fd0926	mantis shrimp	กั้ง
+fd0927	carpet shell clams	หอยลาย
+fd0928	razor clams	หอยหลอด
+fd0929	dried squid	ปลาหมึกแห้ง
+fd0930	dried scallops	หอยเชลล์แห้ง
+fd0931	king crab	ปูอลาสกา
+fd0932	hairy crab	ปูขน
+fd0933	escargots	เอสคาร์โก
+fd0934	Sauvignon Blanc	โซวีญงบล็อง
+fd0935	Chardonnay	ชาร์ดอนเนย์
+fd0936	Riesling	รีสลิง
+fd0937	Cabernet Sauvignon	กาแบร์เนโซวีญง
+fd0938	Merlot	แมร์โล
+fd0939	Pinot Noir	ปิโนต์นัวร์
+fd0940	Syrah	ซีราห์
+fd0941	Gewürztraminer	เกเวือร์ซทรามิเนอร์
+fd0942	Chablis	ไวน์ชาบลี
+fd0943	Rioja	ไวน์ริโอฮา
+fd0944	Barolo	ไวน์บาโรโล
+fd0945	Sauternes	ไวน์โซแตร์น
+fd0946	cava	ไวน์คาวา
+fd0947	crémant	ไวน์เครม็อง
+fd0948	Beaujolais	ไวน์โบโฌเล
+fd0949	fruit liqueur	เหล้าหวานผลไม้
+fd0950	craft beer	คราฟต์เบียร์
+fd0951	light lager	ไลต์เบียร์
+fd0952	pale ale	เพลเอล
+fd0953	rice spirit	เหล้าขาว
+fd0954	home-made spirit	เหล้าต้มพื้นบ้าน
+fd0955	advocaat	แอดโวคาต (เหล้าไข่)
+fd0956	single malt whisky	ซิงเกิลมอลต์วิสกี้
+fd0957	daiquiri	ไดคิรี
+fd0958	shandy	แชนดี (เบียร์ผสมเลมอนเนด)
+fd0959	spring water	น้ำพุธรรมชาติ
+fd0960	well water	น้ำบ่อ
+fd0961	boiled water	น้ำต้มสุก
+fd0962	sparkling mineral water	น้ำแร่อัดแก๊ส
+fd0963	fruit soda	น้ำอัดลมรสผลไม้
+fd0964	pomegranate juice	น้ำทับทิม
+fd0965	peach juice	น้ำพีช
+fd0966	watermelon juice	น้ำแตงโม
+fd0967	aloe drink	น้ำว่านหางจระเข้
+fd0968	grass jelly drink	น้ำเฉาก๊วย
+fd0969	banana milk	นมกล้วย
+fd0970	palm toddy	กระแช่
+fd0971	speciality coffee	กาแฟสเปเชียลตี้
+fd0972	natural-process coffee	กาแฟโพรเซสแห้ง
+fd0973	washed coffee	กาแฟโพรเซสเปียก
+fd0974	over-extracted coffee	กาแฟสกัดนานเกินไป
+fd0975	latte macchiato	ลาเต้มัคคิอาโต
+fd0976	French press coffee	กาแฟเฟรนช์เพรส
+fd0977	capsule coffee	กาแฟแคปซูล
+fd0978	robusta coffee	กาแฟโรบัสตา
+fd0979	arabica coffee	กาแฟอาราบิกา
+fd0980	leftover rice	ข้าวเหลือ
+fd0981	rice cooked with mixed ingredients	ข้าวอบรวมเครื่อง
+fd0982	bamboo rice	ข้าวหลาม
+fd0983	lamb with rice	ข้าวเนื้อแกะ
+fd0984	couscous salad	สลัดคูสคูส
+fd0985	rice salad	สลัดข้าว
+fd0986	wide starch noodles	วุ้นเส้นแบบแผ่นกว้าง
+fd0987	noodle soup	ก๋วยเตี๋ยวน้ำ
+fd0988	plain noodles in broth	บะหมี่น้ำใส
+fd0989	chicken noodle soup	ก๋วยเตี๋ยวไก่
+fd0990	fusilli	ฟูซิลลี
+fd0991	penne	เพนเน
+fd0992	pasta salad	สลัดพาสต้า
+fd0993	udon-style thick noodles	เส้นหนาแบบอุด้ง
+fd0995	fried wontons	เกี๊ยวทอด
+fd0996	rice flour dumplings	ขนมแป้งข้าวเหนียวชิราทามะ
+fd0997	bread dumplings	ขนมปังปั้นก้อนต้ม
+fd0998	deep-fried dumplings	เกี๊ยวจีนทอด
+fd0999	varenyky	วาเรนีกี (เกี๊ยวยูเครน)
+fd1000	bread rolls	ขนมปังก้อนเล็ก
+fd1001	breadsticks	ขนมปังแท่งกรอบ
+fd1002	country bread	ขนมปังพื้นบ้านยุโรป
+fd1003	milk bread	ขนมปังนมสด
+fd1004	puri	ปูรี (แป้งทอดพองอินเดีย)
+fd1005	roti	โรตีอินเดีย
+fd1006	lavash	ลาวาช
+fd1007	khachapuri	คาชาปูรี (ขนมปังชีสจอร์เจีย)
+fd1008	meat pie	พายเนื้อ
+fd1009	börek	เบอเรก
+fd1010	quiche	คีช
+fd1011	savoury pancake	แพนเค้กของคาว
+fd1012	potato pancakes	แพนเค้กมันฝรั่ง
+fd1013	vegetable soup	ซุปผัก
+fd1014	cabbage soup	ซุปกะหล่ำปลี
+fd1015	beef consommé	ซุปใสเนื้อวัวแบบฝรั่งเศส
+fd1016	tinned soup	ซุปกระป๋อง
+fd1017	winter melon soup	แกงจืดฟัก
+fd1019	cream of chicken soup	ซุปครีมไก่
+fd1020	bean sprout soup	ซุปถั่วงอก
+fd1021	okra stew	สตูกระเจี๊ยบเขียว
+fd1022	lentil stew	สตูถั่วเลนทิล
+fd1023	cream stew	สตูครีม
+fd1024	braised ox cheek	แก้มวัวตุ๋น
+fd1025	braised lamb shank	น่องแกะตุ๋น
+fd1026	chicken in mole	ไก่ซอสโมเล
+fd1027	braised chicken with potatoes	ไก่ตุ๋นมันฝรั่ง
+fd1028	coconut curry	แกงกะทิ
+fd1029	goat curry	แกงแพะ
+fd1030	korma	แกงกุรุหม่า
+fd1031	fillet steak	สเต๊กสันใน
+fd1032	ribeye steak	สเต๊กริบอาย
+fd1033	pepper steak	สเต๊กพริกไทยดำ
+fd1034	pulled pork	หมูอบฉีก
+fd1035	duck confit	เป็ดกงฟี
+fd1036	roast goose	ห่านย่าง
+fd1037	turkey breast	อกไก่งวง
+fd1038	pork intestines	ไส้หมู
+fd1039	chicken cartilage	เอ็นข้อไก่
+fd1040	wild boar	เนื้อหมูป่า
+fd1041	pheasant	ไก่ฟ้า
+fd1042	hare	กระต่ายป่า
+fd1043	wild duck	เป็ดป่า
+fd1044	aspic	แอสปิก (เนื้อในวุ้นเย็น)
+fd1045	chicken Kiev	ไก่เคียฟ
+fd1046	grilled sausage	ไส้กรอกย่าง
+fd1047	'nduja	เอ็นดูยา (ไส้กรอกเผ็ดเนื้อปาด)
+fd1048	marinated meat	เนื้อหมัก
+fd1049	lean pork	หมูเนื้อแดง
+fd1050	beef tenderloin	เนื้อสันใน
+fd1051	pork neck	สันคอหมู
+fd1052	chicken tenders	สันในไก่ชุบแป้งทอด
+fd1053	pork balls	ลูกชิ้นหมู
+fd1054	fatty tuna	ท้องปลาทูน่า
+fd1055	flying fish roe	ไข่ปลาบิน
+fd1056	poached cod	ปลาคอดต้ม
+fd1057	skate	ปลากระเบน
+fd1058	loach	ปลาโลช
+fd1059	river fish	ปลาแม่น้ำ
+fd1060	salted anchovies	แอนโชวีหมักเกลือ
+fd1061	tuna in oil	ทูน่าในน้ำมัน
+fd1062	salt cod fritters	ปลาคอดเค็มปั้นก้อนทอด
+fd1063	seafood platter	ซีฟู้ดจานรวม
+fd1064	drunken shrimp	กุ้งแช่เหล้า
+fd1065	pan-fried fish	ปลาทอด
+fd1066	salted egg yolk	ไข่แดงเค็ม
+fd1067	raw egg	ไข่ดิบ
+fd1068	soft scrambled eggs	ไข่ข้น
+fd1069	runny egg yolk	ไข่แดงเยิ้ม
+fd1070	soya pulp	กากถั่วเหลือง
+fd1071	cheese omelette	ออมเล็ตชีส
+fd1072	tomato salad	สลัดมะเขือเทศ
+fd1073	Olivier salad	สลัดโอลิเวียร์ (สลัดรัสเซีย)
+fd1074	aligot	อาลิโก (มันบดผสมชีส)
+fd1075	fried aubergine	มะเขือยาวทอด
+fd1076	fried cassava	มันสำปะหลังทอด
+fd1077	cauliflower cheese	กะหล่ำดอกอบชีส
+fd1078	steamed sweet potato	มันเทศนึ่ง
+fd1079	steamed pumpkin	ฟักทองนึ่ง
+fd1080	steamed potato	มันฝรั่งนึ่ง
+fd1081	pickled vegetable plate	ผักดองรวม
+fd1082	potato wedges	มันฝรั่งหั่นเสี้ยวทอด
+fd1083	Padrón peppers	พริกปาดรอน
+fd1084	raita	ไรตา (โยเกิร์ตปรุงรสอินเดีย)
+fd1085	grilled skewered seafood	อาหารทะเลเสียบไม้ย่าง
+fd1086	fried starch sausage	ไส้กรอกแป้งทอด
+fd1087	spicy fried chicken	ไก่ทอดรสเผ็ด
+fd1088	bhel puri	เบลปูรี (ยำข้าวพองอินเดีย)
+fd1089	cheese puffs	ขนมข้าวโพดอบพองรสชีส
+fd1090	salted biscuits	บิสกิตรสเค็ม
+fd1091	betel nut	หมาก
+fd1092	roasted sunflower seeds	เมล็ดทานตะวันคั่ว
+fd1093	sugar-free gum	หมากฝรั่งไม่มีน้ำตาล
+fd1094	chocolate with puffed cereal	ช็อกโกแลตผสมข้าวพอง
+fd1095	Portuguese custard tart	ทาร์ตไข่โปรตุเกส
+fd1096	canelés	คานาเล่
+fd1098	molten chocolate cake	ช็อกโกแลตลาวา
+fd1099	tres leches cake	เค้กสามนม
+fd1100	Japanese cheesecake	ชีสเค้กญี่ปุ่น
+fd1101	yoghurt cake	เค้กโยเกิร์ต
+fd1102	shortbread	ชอร์ตเบรด
+fd1103	soft cookies	คุกกี้นิ่ม
+fd1104	pandan layer cake	ขนมชั้นใบเตย
+fd1105	cassava cake	ขนมมันสำปะหลัง
+fd1106	petits fours	เปอตีฟูร์ (ขนมชิ้นจิ๋ว)
+fd1107	speculaas	สเปคูลูส
+fd1108	buttercream	บัตเตอร์ครีม
+fd1109	fondant icing	ฟองดองต์
+fd1110	chocolate ganache	กานาช
+fd1111	filo pastry	แป้งฟิโล
+fd1112	shortcrust pastry	แป้งพายร่วน
+fd1113	milk biscuits	บิสกิตนม
+fd1114	chilled rice cake	ขนมข้าวแช่เย็นแบบจีน
+fd1115	fruit jelly	เยลลี่ผลไม้
+fd1116	fruit compote	ผลไม้เคี่ยวน้ำตาล
+fd1117	granita	กรานิตา
+fd1118	chia pudding	พุดดิ้งเมล็ดเชีย
+fd1119	banana split	บานาน่าสปลิต
+fd1120	coconut ice cream	ไอศกรีมกะทิ
+fd1121	tapioca pudding	พุดดิ้งสาคู
+fd1122	quince jelly	เยลลี่ควินซ์
+fd1123	agar jelly	วุ้นใส
+fd1124	liqueur chocolates	ช็อกโกแลตสอดไส้เหล้า
+fd1125	rum balls	รัมบอล
+fd1126	cinder toffee	ทอฟฟี่รังผึ้ง
+fd1127	tamarind sweets	มะขามแก้ว
+fd1128	strawberry sweets	ลูกกวาดรสสตรอว์เบอร์รี
+fd1129	filled boiled sweets	ลูกอมแข็งสอดไส้
+fd1130	compound chocolate	ช็อกโกแลตคอมพาวด์
+fd1131	sherbet powder	ผงหวานซ่า
+fd1132	chocolate-coated almonds	อัลมอนด์เคลือบช็อกโกแลต
+fd1133	chilli sauce	ซอสพริก
+fd1134	salad dressing	น้ำสลัด
+fd1135	sweet and sour sauce	ซอสเปรี้ยวหวาน
+fd1136	cream sauce	ซอสครีม
+fd1137	butter sauce	ซอสเนย
+fd1138	ajvar	อัยวาร์ (ซอสพริกหวานย่าง)
+fd1139	chocolate sauce	ซอสช็อกโกแลต
+fd1140	raspberry coulis	ซอสราสป์เบอร์รี
+fd1141	marinade	น้ำหมักเนื้อ
+fd1142	almond butter	เนยอัลมอนด์
+fd1143	curry ketchup	ซอสมะเขือเทศผงกะหรี่
+fd1144	habanero sauce	ซอสพริกฮาบาเนโร
+fd1145	dipping sauce	น้ำจิ้ม
+fd1146	mole sauce	ซอสโมเล
+fd1147	squid ink sauce	ซอสหมึกดำ
+fd1148	garlic powder	กระเทียมผง
+fd1149	onion powder	หัวหอมผง
+fd1150	pickle brine	น้ำแตงกวาดอง
+fd1151	fried shallots	หอมเจียว
+fd1152	fried garlic	กระเทียมเจียว
+fd1153	avocado oil	น้ำมันอะโวคาโด
+fd1154	hazelnut oil	น้ำมันเฮเซลนัต
+fd1155	lamb tail fat	ไขมันหางแกะ
+fd1156	verjuice	น้ำองุ่นดิบคั้น
+fd1157	pickled chilli brine	น้ำดองพริก
+fd1158	Himalayan salt	เกลือหิมาลัย
+fd1159	fine salt	เกลือป่นละเอียด
+fd1161	leeks	ต้นกระเทียมฝรั่ง
+fd1162	garden cress	การ์เดนเครส
+fd1163	bracken shoots	ผักกูดเกี๊ยะ
+fd1164	sorrel	ซอร์เรล
+fd1165	baby artichokes	อาร์ติโชกลูกเล็ก
+fd1166	stink beans	สะตอ
+fd1167	acorn jelly	วุ้นลูกโอ๊ก
+fd1168	astringent persimmon	ลูกพลับฝาด
+fd1169	tart fruit	ผลไม้รสเปรี้ยว
+fd1170	linden tea	ชาดอกลินเดน
+fd1171	chamomile tea	ชาคาโมมายล์
+fd1172	cough syrup	ยาน้ำแก้ไอ
+fd1173	hard cheese	ชีสแข็ง
+fd1174	soft cheese	ชีสนุ่ม
+fd1175	alpine cheese	ชีสเทือกเขาแอลป์
+fd1176	taleggio	ชีสตาเลจโจ
+fd1177	Grana Padano	ชีสกรานาปาดาโน
+fd1178	Havarti	ชีสฮาวาร์ติ
+fd1179	quark	ชีสควาร์ก
+fd1180	Munster	ชีสมึนสเตอร์
+fd1181	kaymak	ไคมัค (ครีมข้นตุรกี)
+fd1187	uncooked rice	ข้าวสาร
+fd1182	spelt	ข้าวสาลีสเปลต์
+fd1183	amaranth grain	เมล็ดอะมารันต์
+fd1184	oat bran	รำข้าวโอ๊ต
+fd1185	royal jelly	นมผึ้ง
+fd1186	seafood salad	สลัดซีฟู้ด
+fd1188	Sichuan pickles	ผักดองเสฉวน
+fd1189	Yangzhou fried rice	ข้าวผัดหยางโจว
+fd1190	rice with cured meats	ข้าวอบกุนเชียงหมูเค็ม
+fd1191	Taiwanese braised pork rice	ข้าวหน้าหมูพะโล้ไต้หวัน
+fd1192	pork knuckle rice	ข้าวขาหมู
+fd1193	roast duck rice	ข้าวหน้าเป็ดย่าง
+fd1194	char siu rice	ข้าวหมูแดง
+fd1195	Shanghai sticky rice roll	ข้าวเหนียวปั้นไส้ปาท่องโก๋เซี่ยงไฮ้
+fd1196	sticky rice with chicken in lotus leaf	ข้าวเหนียวไก่ห่อใบบัว
+fd1197	Hong Kong baked pork chop rice	ข้าวอบหมูทอดซอสมะเขือเทศฮ่องกง
+fd1198	gyudon	ข้าวหน้าเนื้อญี่ปุ่น
+fd1199	oyakodon	ข้าวหน้าไก่กับไข่ (โอยาโกะด้ง)
+fd1200	katsudon	ข้าวหน้าหมูทอด (คัตสึด้ง)
+fd1201	unagi rice	ข้าวหน้าปลาไหล
+fd1202	kaisendon	ข้าวหน้าปลาดิบ (ไคเซ็นด้ง)
+fd1203	omurice	ข้าวห่อไข่
+fd1204	katsu curry	ข้าวแกงกะหรี่หมูทอด
+fd1205	tamago kake gohan	ข้าวคลุกไข่ดิบญี่ปุ่น
+fd1206	inari sushi	อินาริซูชิ
+fd1207	nigiri sushi	นิกิริซูชิ
+fd1208	temaki	เทมากิ (แฮนด์โรล)
+fd1209	dolsot bibimbap	บิบิมบับหม้อหิน
+fd1210	kimchi fried rice	ข้าวผัดกิมจิ
+fd1211	gukbap	กุกบับ (ข้าวในซุปเกาหลี)
+fd1212	com tam	ข้าวหักเวียดนาม
+fd1213	khao pad	ข้าวผัดไทย
+fd1214	pineapple fried rice	ข้าวผัดสับปะรด
+fd1215	nasi goreng	นาซีโกเร็ง
+fd1216	economy rice	ข้าวราดแกง
+fd1217	sinangag	ข้าวผัดกระเทียมฟิลิปปินส์
+fd1218	scallion oil noodles	บะหมี่คลุกน้ำมันต้นหอม
+fd1219	Chongqing spicy noodles	บะหมี่เผ็ดฉงชิ่ง
+fd1220	biangbiang noodles	บะหมี่เปี๊ยงเปี๊ยง
+fd1221	Shaanxi saozi noodles	บะหมี่ซ่าวจื่อส่านซี
+fd1222	Henan stewed noodles	บะหมี่ตุ๋นเหอหนาน
+fd1223	noodles with thick gravy	บะหมี่ราดน้ำข้นแบบจีน
+fd1224	tomato and egg noodles	บะหมี่มะเขือเทศใส่ไข่
+fd1225	noodles with snow vegetable and pork	บะหมี่ผักดองหมูเส้น
+fd1226	wonton noodles	บะหมี่เกี๊ยว
+fd1227	beef brisket noodles	บะหมี่เนื้อเปื่อย
+fd1228	beef chow fun	ก๋วยเตี๋ยวผัดแห้งเนื้อ
+fd1229	Singapore-style fried vermicelli	หมี่ผัดผงกะหรี่สิงคโปร์
+fd1230	crossing-the-bridge noodles	ก๋วยเตี๋ยวข้ามสะพานยูนนาน
+fd1231	Guilin rice noodles	ก๋วยเตี๋ยวกุ้ยหลิน
+fd1232	Hunan rice noodle soup	ก๋วยเตี๋ยวหูหนาน
+fd1233	oyster vermicelli	หมี่ซั่วหอยนางรม
+fd1234	laghman	ลักมัน (บะหมี่ผัดซินเจียง)
+fd1235	braised noodles with green beans	บะหมี่อบถั่วแขก
+fd1236	Hong Kong cart noodles	บะหมี่รถเข็นฮ่องกง
+fd1237	instant noodles with luncheon meat and egg	บะหมี่กึ่งสำเร็จรูปใส่หมูแฮมและไข่
+fd1238	potato starch noodles	เส้นแป้งมันฝรั่ง
+fd1239	yakisoba	ยากิโซบะ
+fd1240	shoyu ramen	โชยุราเม็ง
+fd1241	tonkotsu ramen	ทงคตสึราเม็ง
+fd1242	miso ramen	มิโสะราเม็ง
+fd1243	tsukemen	สึเคเม็ง
+fd1244	curry udon	อุด้งแกงกะหรี่
+fd1245	kitsune udon	คิตสึเนะอุด้ง
+fd1246	hiyashi chuka	บะหมี่เย็นญี่ปุ่น
+fd1247	mentaiko spaghetti	สปาเกตตีเมนไทโกะ
+fd1248	spaghetti Napolitan	สปาเกตตีนโปลิตัน
+fd1249	japchae	จับแช
+fd1250	kalguksu	คัลกุกซู
+fd1251	jajangmyeon	จาจังมยอน
+fd1252	jjamppong	จัมปง
+fd1253	bun cha	บุ๋นจ่า
+fd1254	bun bo Hue	บุ๋นบ่อเว้
+fd1255	bun rieu	บุ๋นเรียว
+fd1256	pad see ew	ผัดซีอิ๊ว
+fd1257	pad kee mao	ผัดขี้เมา
+fd1258	boat noodles	ก๋วยเตี๋ยวเรือ
+fd1259	khao soi	ข้าวซอย
+fd1260	mie goreng	หมี่โกเร็ง
+fd1261	mie ayam	บะหมี่ไก่อินโดนีเซีย
+fd1262	char kway teow	ชาก๋วยเตี๋ยว
+fd1263	prawn noodle soup	บะหมี่กุ้งปีนัง
+fd1264	Singapore Hokkien mee	หมี่ฮกเกี้ยนสิงคโปร์
+fd1265	mee rebus	หมี่เรบุส
+fd1266	assam laksa	อาซัมลักซา
+fd1267	pan mee	ปันหมี่
+fd1268	bak chor mee	บะหมี่หมูสับสิงคโปร์
+fd1269	pancit canton	ปันสิตกันตน (หมี่ผัดฟิลิปปินส์)
+fd1270	wontons in chilli oil	เกี๊ยวน้ำมันพริกเสฉวน
+fd1271	Chinese chive pockets	ขนมกุยช่ายทอดแบบจีนเหนือ
+fd1272	custard buns	ซาลาเปาไส้ครีม
+fd1273	salted egg yolk lava buns	ซาลาเปาไข่เค็มลาวา
+fd1274	vegetable buns	ซาลาเปาไส้ผัก
+fd1275	gua bao	กวาเปา (หมั่นโถวสอดไส้หมูสามชั้น)
+fd1276	fried glutinous rice dumplings	ขนมแป้งข้าวเหนียวทอดไส้หมู
+fd1277	steamed corn buns	หมั่นโถวข้าวโพด
+fd1278	Taiwanese ba-wan	บ้าหวาน (ลูกชิ้นแป้งใสไต้หวัน)
+fd1279	mandu	มันดู (เกี๊ยวเกาหลี)
+fd1280	banh cuon	ข้าวเกรียบปากหม้อญวน
+fd1281	cha gio	ปอเปี๊ยะทอดเวียดนาม
+fd1282	popiah	ปอเปี๊ยะสด
+fd1283	curry puff	กะหรี่ปั๊บ
+fd1284	lumpia	ลุมเปีย (ปอเปี๊ยะทอดฟิลิปปินส์)
+fd1285	guokui	กัวคุย (แป้งอบกรอบจีน)
+fd1286	egg-filled pancake	แป้งทอดสอดไข่แบบจีน
+fd1287	spicy sauce flatbread	แป้งแผ่นทาซอสเผ็ดจีน
+fd1288	pan-fried beef pie	แป้งทอดไส้เนื้อแบบจีน
+fd1289	Taiwanese pepper bun	ซาลาเปาอบพริกไทยไต้หวัน
+fd1290	pineapple bun with butter	ขนมปังสับปะรดสอดเนย
+fd1291	Hong Kong French toast	เฟรนช์โทสต์ฮ่องกง
+fd1292	Macau pork chop bun	เบอร์เกอร์พอร์กช็อปมาเก๊า
+fd1293	yakisoba bread	ขนมปังยากิโซบะ
+fd1294	Japanese curry bread	ขนมปังไส้แกงกะหรี่ญี่ปุ่น
+fd1295	egg sandwich	แซนด์วิชไข่
+fd1296	katsu sandwich	แซนด์วิชหมูทอดทงคัตสึ
+fd1297	kaya toast	ขนมปังปิ้งสังขยา
+fd1298	murtabak	มะตะบะ
+fd1299	pandesal	ปันเดซาล (ขนมปังฟิลิปปินส์)
+fd1300	sliced fish congee	โจ๊กปลา
+fd1301	Chaoshan clay pot congee	ข้าวต้มหม้อดินแต้จิ๋ว
+fd1302	shredded chicken congee	โจ๊กไก่ฉีก
+fd1303	sweet potato congee	ข้าวต้มมันเทศ
+fd1304	pumpkin porridge	โจ๊กฟักทอง
+fd1305	rice in hot broth	ข้าวแช่น้ำซุปร้อน
+fd1306	hobakjuk	โจ๊กฟักทองเกาหลี
+fd1307	abalone porridge	โจ๊กเป๋าฮื้อ
+fd1308	bubur ayam	โจ๊กไก่อินโดนีเซีย
+fd1309	arroz caldo	อาร์โรซกัลโด (ข้าวต้มไก่ขิงฟิลิปปินส์)
+fd1310	Henan peppery soup	ซุปพริกไทยเหอหนาน
+fd1311	dough drop soup	ซุปแป้งก้อนแบบจีน
+fd1312	egg drop soup	ซุปไข่
+fd1313	crucian carp and tofu soup	ซุปปลาจี้ใส่เต้าหู้
+fd1314	sweetcorn and pork rib soup	ซุปซี่โครงหมูข้าวโพด
+fd1315	lotus root and pork rib soup	ซุปซี่โครงหมูรากบัว
+fd1316	winter melon and meatball soup	แกงจืดฟักใส่หมูสับ
+fd1317	salted pork and bamboo shoot soup	ซุปหมูเค็มหน่อไม้
+fd1318	silkie chicken soup	ซุปไก่ดำ
+fd1319	chicken and sweetcorn soup	ซุปข้าวโพดไก่
+fd1320	fish ball soup	แกงจืดลูกชิ้นปลา
+fd1321	duck blood and glass noodle soup	ซุปวุ้นเส้นเลือดเป็ด
+fd1322	lamb offal soup	ซุปเครื่องในแกะ
+fd1323	tonjiru	ทงจิรุ (ซุปมิโสะหมู)
+fd1324	tteokguk	ต็อกกุก (ซุปต็อกเกาหลี)
+fd1325	miyeokguk	มิยอกกุก (ซุปสาหร่ายเกาหลี)
+fd1326	seolleongtang	ซอลลองทัง (ซุปกระดูกวัวเกาหลี)
+fd1327	yukgaejang	ยุกแกจัง (ซุปเนื้อเผ็ดเกาหลี)
+fd1328	canh chua	แกงส้มญวน
+fd1329	soto ayam	โซโตอายัม (ซุปไก่ขมิ้น)
+fd1330	rawon	ราวน (ซุปเนื้อดำอินโดนีเซีย)
+fd1331	bakso	บักโซ (ก๋วยเตี๋ยวลูกชิ้นอินโดนีเซีย)
+fd1332	sayur asem	แกงส้มผักอินโดนีเซีย
+fd1333	bak kut teh	บักกุ๊ดเต๋
+fd1334	sinigang	ซินีกัง (แกงส้มฟิลิปปินส์)
+fd1335	tinola	ติโนลา (แกงไก่ขิงฟิลิปปินส์)
+fd1336	Xinjiang big plate chicken	ไก่จานใหญ่ซินเจียง
+fd1337	braised chicken with shiitake	ไก่ตุ๋นเห็ดหอม
+fd1338	beef brisket with tomato	เนื้อเปื่อยตุ๋นมะเขือเทศ
+fd1339	braised lamb	เนื้อแกะน้ำแดง
+fd1340	duck braised in beer	เป็ดตุ๋นเบียร์
+fd1341	pork stewed with glass noodles	หมูตุ๋นวุ้นเส้น
+fd1342	chicken braised with chestnuts	ไก่ตุ๋นเกาลัด
+fd1343	braised pig's trotters in soy sauce	คากิน้ำแดง
+fd1344	duck blood and tripe in chilli broth	เลือดเป็ดผ้าขี้ริ้วต้มหม่าล่า
+fd1345	aubergine and salted fish in clay pot	มะเขือยาวปลาเค็มอบหม้อดิน
+fd1346	Buddha jumps over the wall	พระกระโดดกำแพง
+fd1347	nikujaga	นิคุจากะ (เนื้อตุ๋นมันฝรั่งญี่ปุ่น)
+fd1348	gamjatang	คัมจาทัง (ซุปกระดูกหมูมันฝรั่งเกาหลี)
+fd1349	galbi-jjim	คัลบีจิม (ซี่โครงวัวตุ๋นเกาหลี)
+fd1350	jjimdak	จิมดัก (ไก่ตุ๋นซีอิ๊วเกาหลี)
+fd1351	bo kho	โบ๊คอ (สตูเนื้อเวียดนาม)
+fd1352	thit kho	หมูพะโล้ไข่เวียดนาม
+fd1353	gudeg	กูเด็ก (แกงขนุนอินโดนีเซีย)
+fd1354	sayur lodeh	ซายูร์โลเดะ (แกงกะทิผักอินโดนีเซีย)
+fd1355	adobo	อโดโบฟิลิปปินส์
+fd1356	kare-kare	คาเรคาเร (หางวัวตุ๋นซอสถั่ว)
+fd1357	mala dry pot	หม่าล่าผัดแห้ง
+fd1358	Chaoshan beef hotpot	หม้อไฟเนื้อแต้จิ๋ว
+fd1359	tomato hotpot	หม้อไฟมะเขือเทศ
+fd1360	coconut water chicken hotpot	หม้อไฟไก่น้ำมะพร้าว
+fd1361	chuanchuan hotpot skewers	หม้อไฟเสียบไม้เสฉวน
+fd1362	Guizhou sour soup fish	ปลาซุปเปรี้ยวกุ้ยโจว
+fd1363	mookata	หมูกระทะ
+fd1364	curry beef brisket	แกงกะหรี่เนื้อเปื่อย
+fd1365	panang curry	แกงพะแนง
+fd1366	Thai yellow curry	แกงกะหรี่ไทย
+fd1367	chicken curry with potatoes	แกงกะหรี่ไก่ใส่มันฝรั่ง
+fd1368	fish head curry	แกงหัวปลา
+fd1369	shredded pork in sweet bean sauce	หมูเส้นผัดเต้าเจี้ยวหวานปักกิ่ง
+fd1370	guobaorou	หมูทอดเปรี้ยวหวานจีนเหนือ
+fd1371	moo shu pork	หมูผัดไข่เห็ดหูหนู
+fd1372	Hunan stir-fried pork with chillies	หมูผัดพริกหูหนาน
+fd1373	crispy fried pork strips	หมูเส้นชุบแป้งทอดกรอบ
+fd1374	sliced pork with garlic sauce	หมูสามชั้นต้มราดซอสกระเทียม
+fd1375	sliced beef and tripe in chilli oil	ยำเนื้อและผ้าขี้ริ้วน้ำมันพริกเสฉวน
+fd1376	soy-braised beef shank	เนื้อน่องพะโล้
+fd1377	lamb stir-fried with scallions	เนื้อแกะผัดต้นหอม
+fd1378	glass noodles with minced pork	วุ้นเส้นผัดหมูสับเสฉวน
+fd1379	pork with celery	หมูผัดขึ้นฉ่าย
+fd1380	beef in oyster sauce	เนื้อผัดน้ำมันหอย
+fd1381	beef strips with black pepper	เนื้อผัดพริกไทยดำ
+fd1382	steamed ribs with black beans	ซี่โครงหมูนึ่งเต้าซี่
+fd1383	cola chicken wings	ปีกไก่ต้มโค้ก
+fd1384	soy sauce chicken	ไก่ซีอิ๊ว
+fd1385	Taiwanese popcorn chicken	ไก่ป๊อปไต้หวัน
+fd1386	Taiwanese fried chicken cutlet	ไก่ทอดแผ่นไต้หวัน
+fd1387	dim sum chicken feet	ตีนไก่นึ่งเต้าซี่
+fd1388	Nanjing salted duck	เป็ดเค็มหนานจิง
+fd1389	crispy roast pork belly	หมูกรอบ
+fd1390	stir-fried pork liver	ตับหมูผัด
+fd1391	soy-braised pork ribs	ซี่โครงหมูน้ำแดง
+fd1392	Chinese salt-cured pork	หมูเค็มจีน
+fd1393	spicy braised duck neck	คอเป็ดหม่าล่า
+fd1394	shogayaki	หมูผัดขิงญี่ปุ่น
+fd1395	bulgogi	พุลโกกิ
+fd1396	samgyeopsal	ซัมกยอบซัล
+fd1397	jeyuk bokkeum	หมูผัดซอสเผ็ดเกาหลี
+fd1398	dakgalbi	ทัคคาลบี
+fd1399	bossam	โพซัม (หมูต้มห่อผักเกาหลี)
+fd1400	yangnyeom chicken	ไก่ทอดซอสเผ็ดหวานเกาหลี
+fd1401	soondae	ซุนแด (ไส้กรอกเลือดเกาหลี)
+fd1402	cha lua	หมูยอเวียดนาม
+fd1403	pad kra pao	ผัดกะเพรา
+fd1404	larb	ลาบ
+fd1405	gai yang	ไก่ย่าง
+fd1406	moo ping	หมูปิ้ง
+fd1407	ayam goreng	ไก่ทอดเครื่องเทศอินโดนีเซีย
+fd1408	ayam geprek	อายัมเกอเปร็ก (ไก่ทอดตำพริก)
+fd1409	sisig	ซิซิก
+fd1410	longganisa	ลองกานิซา (ไส้กรอกหวานฟิลิปปินส์)
+fd1411	fish head with chopped chillies	หัวปลานึ่งพริกสับดอง
+fd1412	squirrel-shaped sweet and sour fish	ปลาทอดซอสเปรี้ยวหวานทรงกระรอก
+fd1413	Chongqing grilled fish in chilli sauce	ปลาย่างซอสหม่าล่าฉงชิ่ง
+fd1414	braised ribbonfish	ปลาดาบเงินน้ำแดง
+fd1415	braised prawns in soy and sugar	กุ้งผัดซีอิ๊วหวาน
+fd1416	plain boiled prawns	กุ้งลวก
+fd1417	salt and pepper prawns	กุ้งคั่วพริกเกลือ
+fd1418	mala crayfish	กุ้งเครย์ฟิชหม่าล่า
+fd1419	steamed scallops with garlic and glass noodles	หอยเชลล์นึ่งกระเทียมวุ้นเส้น
+fd1420	crab with ginger and scallion	ปูผัดขิงต้นหอม
+fd1421	clams stir-fried with chilli	หอยลายผัดพริก
+fd1422	oyster omelette	ออส่วน
+fd1423	tinned dace with black beans	ปลาทอดเต้าซี่กระป๋อง
+fd1424	minced prawn balls for hotpot	กุ้งบดใส่หม้อไฟ
+fd1425	mackerel simmered in miso	ปลาซาบะต้มมิโสะ
+fd1426	Japanese fried oysters	หอยนางรมชุบเกล็ดขนมปังทอด
+fd1427	ojingeo bokkeum	ปลาหมึกผัดเผ็ดเกาหลี
+fd1428	ganjang gejang	ปูดองซีอิ๊วเกาหลี
+fd1429	ca kho to	ปลาต้มเค็มหม้อดินเวียดนาม
+fd1430	tod mun pla	ทอดมันปลา
+fd1431	crab in yellow curry sauce	ปูผัดผงกะหรี่
+fd1432	otak-otak	โอตักโอตัก (ห่อหมกย่าง)
+fd1433	chilli crab	ปูผัดซอสพริกสิงคโปร์
+fd1434	cereal prawns	กุ้งทอดซีเรียล
+fd1435	sambal stingray	ปลากระเบนย่างซัมบัล
+fd1436	eggs with Chinese chives	ไข่ผัดกุยช่าย
+fd1437	bitter melon with eggs	ไข่ผัดมะระ
+fd1438	shrimp with scrambled eggs	ไข่ข้นกุ้ง
+fd1439	steamed egg with minced pork	ไข่ตุ๋นหมูสับ
+fd1440	cold tofu with scallions	เต้าหู้เย็นโรยต้นหอม
+fd1441	cold tofu with century egg	เต้าหู้เย็นไข่เยี่ยวม้า
+fd1442	Hakka stuffed tofu	เต้าหู้ยัดไส้หมูสับแบบแคะ
+fd1443	pressed tofu with green peppers	เต้าหู้แห้งผัดพริกหยวก
+fd1444	chawanmushi	ไข่ตุ๋นญี่ปุ่น
+fd1445	agedashi tofu	อาเกะดาชิโทฟุ
+fd1446	khai jiao	ไข่เจียวไทย
+fd1447	tempe goreng	เทมเป้ทอด
+fd1448	blistered green peppers	พริกหยวกจี่กระทะ
+fd1449	braised aubergine in soy sauce	มะเขือยาวน้ำแดง
+fd1450	grilled aubergine with garlic	มะเขือยาวย่างกระเทียม
+fd1451	napa cabbage with vinegar	ผักกาดขาวผัดน้ำส้ม
+fd1452	dry pot cauliflower	กะหล่ำดอกผัดหม้อแห้ง
+fd1453	lettuce in oyster sauce	ผักกาดหอมราดน้ำมันหอย
+fd1454	baby cabbage in broth	ผักกาดขาวเล็กในน้ำซุป
+fd1455	sweetcorn with pine nuts	ข้าวโพดผัดเมล็ดสน
+fd1456	Buddha's delight	ผัดผักรวมเจแบบหลัวฮั่น
+fd1457	lotus root salad	ยำรากบัว
+fd1458	lotus root stuffed with sticky rice	รากบัวยัดข้าวเหนียวหอมหมื่นลี้
+fd1459	peanuts in black vinegar	ถั่วลิสงในจิ๊กโฉ่ว
+fd1460	houttuynia root salad	ยำรากพลูคาว
+fd1461	fried lotus root sandwiches	รากบัวสอดไส้หมูทอด
+fd1462	kinpira gobo	คินปิระโกโบ
+fd1463	gado-gado	กาโดกาโด (สลัดซอสถั่วอินโดนีเซีย)
+fd1464	rojak	โรจัก (ยำผลไม้มลายู)
+fd1465	water spinach with shrimp paste	ผักบุ้งผัดกะปิ
+fd1466	yum woon sen	ยำวุ้นเส้น
+fd1467	pinakbet	ปินักเบ็ต (ผักตุ๋นกะปิฟิลิปปินส์)
+fd1468	lamb skewers	เนื้อแกะเสียบไม้ย่าง
+fd1469	Dongbei grilled cold noodles	แผ่นบะหมี่เย็นจี่กระทะจีนเหนือ
+fd1470	spicy crinkle-cut fried potatoes	มันฝรั่งทอดหยักคลุกพริก
+fd1471	grilled gluten skewers	หมี่กึงเสียบไม้ย่าง
+fd1472	deep-fried skewers	ของทอดเสียบไม้
+fd1473	grilled oysters with garlic	หอยนางรมย่างกระเทียม
+fd1474	curry fish balls	ลูกชิ้นปลาซอสกะหรี่ฮ่องกง
+fd1475	beef offal with daikon	เครื่องในวัวตุ๋นหัวไชเท้า
+fd1476	turnip cake	ขนมผักกาด
+fd1477	Taiwanese sausage in sticky rice sausage	ไส้กรอกข้าวเหนียวห่อกุนเชียงไต้หวัน
+fd1478	Wuhan doupi	โต้วผีอู่ฮั่น (แป้งถั่วห่อข้าวเหนียว)
+fd1479	Beijing offal stew with bread	เครื่องในหมูตุ๋นใส่แป้งย่างปักกิ่ง
+fd1480	kimchi pancake	แป้งทอดกิมจิ
+fd1481	haemul pajeon	แป้งทอดซีฟู้ดเกาหลี
+fd1482	hotteok	ฮอต็อก (แป้งทอดไส้น้ำตาลเกาหลี)
+fd1483	gyeran-ppang	ขนมปังไข่เกาหลี
+fd1484	banh xeo	ขนมเบื้องญวน
+fd1485	Singapore fried carrot cake	ขนมผักกาดผัดสิงคโปร์
+fd1486	pempek	เปมเปก (ทอดมันปลาอินโดนีเซีย)
+fd1487	turon	ตูรอน (ปอเปี๊ยะกล้วยทอดฟิลิปปินส์)
+fd1488	balut	ไข่ข้าว
+fd1489	fried dough twists	ขนมเกลียวทอดจีน
+fd1490	crunchy coated peanuts	ถั่วลิสงเคลือบแป้งกรอบ
+fd1491	spicy konjac strips	บุกเส้นรสเผ็ด
+fd1492	kaki no tane	คากิโนะทาเนะ (ข้าวอบกรอบเผ็ดญี่ปุ่น)
+fd1493	salted egg fish skin	หนังปลาทอดไข่เค็ม
+fd1494	qingtuan	ชิงถวน (ขนมแป้งข้าวเหนียวเขียวไส้ถั่ว)
+fd1495	sachima	ซาฉีหม่า
+fd1496	Cantonese steamed brown sugar cake	หม่าไหลเกา (เค้กนึ่งน้ำตาลแดง)
+fd1497	osmanthus cake	ขนมหอมหมื่นลี้
+fd1498	fried ciba with brown sugar	ข้าวเหนียวตำทอดราดน้ำตาลแดง
+fd1499	snow skin mochi with cream	โมจิไส้ครีมสด
+fd1500	pork mooncake	ขนมไหว้พระจันทร์ไส้หมู
+fd1501	snow skin mooncake	ขนมไหว้พระจันทร์บัวหิมะ
+fd1502	taro pastry	ขนมเปี๊ยะไส้เผือก
+fd1503	daifuku	ไดฟุกุ
+fd1504	mitarashi dango	มิตาราชิดังโงะ
+fd1505	warabi mochi	วาราบิโมจิ
+fd1506	melon pan	เมลอนปัง
+fd1507	imagawayaki	อิมากาวายากิ
+fd1508	injeolmi	อินจอลมี (ต็อกคลุกผงถั่ว)
+fd1509	yakgwa	ยักกวา (ขนมน้ำผึ้งทอดเกาหลี)
+fd1510	khanom krok	ขนมครก
+fd1511	martabak manis	มาร์ตาบักมานิส (แพนเค้กหนาอินโดนีเซีย)
+fd1512	klepon	เกลอปน (ขนมต้มไส้น้ำตาลมะพร้าว)
+fd1513	kuih lapis	ขนมชั้น
+fd1514	bibingka	บิบิงกา (ขนมข้าวอบฟิลิปปินส์)
+fd1515	ginger milk curd	นมขิงจับตัว
+fd1516	rice balls in sweet fermented rice	บัวลอยข้าวหมาก
+fd1517	Sichuan ice jelly	วุ้นเย็นเสฉวน
+fd1518	sweet taro paste	โอวนี้ (เผือกกวน)
+fd1519	pear stewed with rock sugar	สาลี่ตุ๋นน้ำตาลกรวด
+fd1520	zenzai	เซ็นไซ (ถั่วแดงต้มใส่โมจิ)
+fd1521	che	แจ่ (ขนมหวานน้ำเวียดนาม)
+fd1522	bananas in coconut milk	กล้วยบวชชี
+fd1523	cendol	เชนดอล (ลอดช่องมลายู)
+fd1524	bubur cha cha	บูบูร์ชาชา (รวมมิตรมันเผือกกะทิ)
+fd1525	halo-halo	ฮาโลฮาโล
+fd1526	ube halaya	อูเบฮาลายา (มันเลือดกวน)
+fd1527	Valencia orange	ส้มวาเลนเซีย
+fd1528	Bingtang orange	ส้มปิงถัง
+fd1529	Cara Cara orange	ส้มคาราคารา
+fd1530	Ehime jelly orange	ส้มเยลลี่เอฮิเมะ
+fd1531	ponkan	ส้มพองกัน
+fd1532	Harumi mandarin	ส้มฮารุมิ
+fd1533	Murcott mandarin	ส้มเมอร์คอต
+fd1534	Gonggan mandarin	ส้มก้งกาน
+fd1535	Nanfeng tangerine	ส้มหนานเฟิง
+fd1536	canned mandarin segments	ส้มกระป๋อง
+fd1537	mandarin juice	น้ำส้มเปลือกล่อน
+fd1538	orange squash	น้ำส้มเข้มข้น
+fd1539	marmalade	แยมผิวส้ม
+fd1540	liquorice tangerine peel	เปลือกส้มปรุงรสชะเอม
+fd1541	sweet lime (mosambi)	มะนาวหวาน
+fd1542	Buddha's hand	ส้มมือ
+fd1543	dried lemon slices	เลมอนฝานแห้ง
+fd1544	honey-soaked lemon slices	เลมอนแช่น้ำผึ้ง
+fd1545	lemon and rock sugar syrup	เลมอนเคี่ยวน้ำตาลกรวด
+fd1546	calamansi	ส้มคาลามันซี
+fd1547	shikuwasa	ส้มชิกุวาซา
+fd1548	dried black lime (loomi)	มะนาวดำตากแห้ง
+fd1549	lime cordial	น้ำมะนาวเข้มข้น
+fd1550	nimbu pani	น้ำมะนาวอินเดีย
+fd1551	salted kumquat	ส้มจี๊ดดองเค็ม
+fd1552	candied kumquat	ส้มจี๊ดเชื่อม
+fd1553	lime pickle	มะนาวดองอินเดีย
+fd1554	Shatian pomelo	ส้มโอซาเถียน
+fd1555	red-fleshed pomelo	ส้มโอเนื้อแดง
+fd1556	wendan pomelo	ส้มโอเหวินตั้น
+fd1557	Changshan huyou	ส้มหูโย่ว
+fd1558	kabosu	ส้มคาโบสุ
+fd1559	candied pomelo peel	เปลือกส้มโอเชื่อม
+fd1560	pineberry	ไพน์เบอร์รี (สตรอว์เบอร์รีขาว)
+fd1561	Amaou strawberry	สตรอว์เบอร์รีอามาโอ
+fd1562	Benihoppe strawberry	สตรอว์เบอร์รีเบนิฮปเปะ
+fd1563	golden raspberry	ราสป์เบอร์รีสีทอง
+fd1564	whitecurrant	ไวต์เคอร์แรนต์
+fd1565	strawberry juice	น้ำสตรอว์เบอร์รี
+fd1566	strawberry syrup	น้ำเชื่อมสตรอว์เบอร์รี
+fd1567	raspberry syrup	น้ำเชื่อมราสป์เบอร์รี
+fd1568	redcurrant jelly	เยลลี่เรดเคอร์แรนต์
+fd1569	strawberry tanghulu	ถังหูลู่สตรอว์เบอร์รี
+fd1570	chocolate-dipped strawberries	สตรอว์เบอร์รีจุ่มช็อกโกแลต
+fd1571	bilberry	บิลเบอร์รี
+fd1572	aronia berry	อะโรเนียเบอร์รี
+fd1573	black raspberry	ราสป์เบอร์รีดำ
+fd1574	white mulberry	ลูกหม่อนขาว
+fd1575	black goji berry	โกจิเบอร์รีดำ
+fd1576	blackcurrant jam	แยมแบล็กเคอร์แรนต์
+fd1577	blueberry juice	น้ำบลูเบอร์รี
+fd1578	mulberry juice	น้ำลูกหม่อน
+fd1579	elderberry syrup	น้ำเชื่อมเอลเดอร์เบอร์รี
+fd1580	amla	มะขามป้อม
+fd1581	cornelian cherry	คอร์เนเลียนเชอร์รี
+fd1582	guelder rose berry	เกลเดอร์โรสเบอร์รี
+fd1583	acerola	อะเซโรลาเชอร์รี
+fd1584	pitanga	มะยมฝรั่ง
+fd1585	phalsa berry	ฟัลซาเบอร์รี
+fd1586	oleaster fruit	มะกอกรัสเซีย
+fd1587	raisin tree fruit	ผลเรซินทรี
+fd1588	akebia	อะเคเบีย
+fd1589	sea buckthorn juice	น้ำซีบักธอร์น
+fd1590	roxburgh rose juice	น้ำกุหลาบร็อกซ์เบิร์ก
+fd1591	yangmei juice	น้ำหยางเหมย
+fd1592	omija tea	ชาโอมิจา
+fd1593	amla murabba	มะขามป้อมแช่อิ่มอินเดีย
+fd1594	Shine Muscat grape	องุ่นไชน์มัสแคต
+fd1595	Summer Black grape	องุ่นซัมเมอร์แบล็ก
+fd1596	Red Globe grape	องุ่นเรดโกลบ
+fd1597	Thompson Seedless grape	องุ่นเขียวไร้เมล็ดทอมป์สัน
+fd1598	black finger grape	องุ่นดำนิ้วแม่มด
+fd1599	Concord grape	องุ่นคองคอร์ด
+fd1600	mare's teat grape	องุ่นหม่าหน่าย
+fd1601	grape jelly	เยลลี่องุ่นทาขนมปัง
+fd1602	grape molasses	น้ำเชื่อมองุ่นเข้มข้น
+fd1603	frozen mixed berries	เบอร์รีรวมแช่แข็ง
+fd1604	mors	มอร์ส (น้ำเบอร์รีรัสเซีย)
+fd1605	lingonberry jam	แยมลิงงอนเบอร์รี
+fd1606	cloudberry jam	แยมคลาวด์เบอร์รี
+fd1607	rosehip jam	แยมโรสฮิป
+fd1608	rote Grütze	โรเทอกรึทเซอ (เบอร์รีแดงกวนเยอรมัน)
+fd1609	kissel	คิสเซล (น้ำผลไม้ข้นรัสเซีย)
+fd1610	varenye	วาเรนเย (ผลไม้เชื่อมรัสเซีย)
+fd1611	açaí bowl	อาซาอิโบวล์
+fd1612	Alphonso mango	มะม่วงอัลฟองโซ
+fd1613	Nam Dok Mai mango	มะม่วงน้ำดอกไม้
+fd1614	Tainong mango	มะม่วงไถหนง
+fd1615	Irwin mango	มะม่วงเออร์วิน
+fd1616	Ataulfo mango	มะม่วงอาทาอุลโฟ
+fd1617	golden pineapple	สับปะรดสีทอง
+fd1618	snack pineapple	สับปะรดแกะตากิน
+fd1619	Musang King durian	ทุเรียนมูซังคิง
+fd1620	Monthong durian	ทุเรียนหมอนทอง
+fd1621	cempedak	จำปาดะ
+fd1622	young jackfruit	ขนุนอ่อน
+fd1623	jackfruit seeds	เม็ดขนุน
+fd1624	santol	กระท้อน
+fd1625	star apple	สตาร์แอปเปิล (ลูกน้ำนม)
+fd1626	ambarella	มะกอกฝรั่ง
+fd1627	red dragon fruit	แก้วมังกรเนื้อแดง
+fd1628	yellow dragon fruit	แก้วมังกรเปลือกเหลือง
+fd1629	tamarillo	มะเขือเทศต้น
+fd1630	sweet granadilla	เสาวรสหวาน
+fd1631	lulo (naranjilla)	ลูโล (นารันฮียา)
+fd1632	pepino melon	แตงเปปิโน
+fd1633	mamey sapote	มาเมย์ซาโปเต
+fd1634	cherimoya	เชริโมยา
+fd1635	cupuaçu	กูปัวซู
+fd1636	cajá	กาจา
+fd1637	bael fruit	มะตูม
+fd1638	peach palm fruit (pupunha)	ลูกปาล์มพีช
+fd1639	green papaya	มะละกอดิบ
+fd1640	passion fruit juice	น้ำเสาวรส
+fd1641	guava juice	น้ำฝรั่ง
+fd1642	lychee juice	น้ำลิ้นจี่
+fd1643	soursop juice	น้ำทุเรียนเทศ
+fd1644	papaya milk	นมมะละกอปั่น
+fd1645	avocado shake	อะโวคาโดปั่น
+fd1646	canned lychees	ลิ้นจี่กระป๋อง
+fd1647	canned longans	ลำไยกระป๋อง
+fd1648	mango purée (aamras)	มะม่วงสุกบดอินเดีย
+fd1649	aam panna	อามปันนา (น้ำมะม่วงดิบอินเดีย)
+fd1650	mango lassi	ลาสซีมะม่วง
+fd1651	young coconut	มะพร้าวอ่อน
+fd1652	fresh coconut flesh	เนื้อมะพร้าวสด
+fd1653	coconut milk powder	กะทิผง
+fd1654	nata de coco	วุ้นมะพร้าว
+fd1655	coconut candy	ลูกอมมะพร้าว
+fd1656	kaya jam	สังขยาคายา
+fd1657	toddy palm fruit	ลูกตาล
+fd1658	attap seeds	ลูกจาก
+fd1659	cocada	โกกาดา (ขนมมะพร้าวบราซิล)
+fd1660	lady finger banana	กล้วยเล็บมือนาง
+fd1661	red banana	กล้วยนาก
+fd1662	apple banana	กล้วยแอปเปิล
+fd1663	pisang awak banana	กล้วยน้ำว้า
+fd1664	plantain chips	กล้ายทอดกรอบ
+fd1665	banana blossom	หัวปลี
+fd1666	yellow watermelon	แตงโมเนื้อเหลือง
+fd1667	Bailan melon	เมลอนไป๋หลาน
+fd1668	horn-shaped crisp melon	เมลอนกรอบทรงเขา
+fd1669	Yubari melon	เมลอนยูบาริ
+fd1670	Charentais melon	เมลอนชารองเต
+fd1671	Piel de Sapo melon	เมลอนหนังกบ
+fd1672	kiwano	คิวาโน (แตงหนาม)
+fd1673	melon soda	โซดาเมลอน
+fd1674	pickled watermelon	แตงโมดอง
+fd1675	winter melon tea	น้ำฟักเขียว
+fd1676	durian paste sweet	ทุเรียนกวน
+fd1677	jackfruit chips	ขนุนอบกรอบ
+fd1678	dried papaya	มะละกออบแห้ง
+fd1679	pineapple jam	แยมสับปะรด
+fd1680	mango chutney	ชัตนีย์มะม่วง
+fd1681	mango pickle	มะม่วงดองอินเดีย
+fd1682	mango leather	มะม่วงกวนแผ่น
+fd1683	amchur	ผงมะม่วงดิบ
+fd1684	tamarind paste	มะขามเปียก
+fd1685	agua fresca	อากวาเฟรสกา (น้ำผลไม้เม็กซิโก)
+fd1686	mango with chilli and salt	มะม่วงจิ้มพริกเกลือ
+fd1687	rujak	รูจัก (ยำผลไม้อินโดนีเซีย)
+fd1688	guaraná soda	น้ำอัดลมกัวรานา
+fd1689	eagle-beak peach	พีชจะงอยอินทรี
+fd1690	mirabelle plum	พลัมมิราเบล
+fd1691	greengage	พลัมกรีนเกจ
+fd1692	damson	พลัมแดมสัน
+fd1693	Italian prune plum	พลัมอิตาเลียน
+fd1694	Sanhua plum	พลัมซานหัว
+fd1695	crisp green plum	พลัมเขียวกรอบ
+fd1696	cherry plum	เชอร์รีพลัม
+fd1697	can erik (sour green plums)	พลัมเขียวเปรี้ยวตุรกี
+fd1698	Bing cherry	เชอร์รีบิง
+fd1699	Rainier cherry	เชอร์รีเรนเนียร์
+fd1700	Indian jujube (ber)	พุทรา
+fd1701	peach gum	ยางพีช
+fd1702	Red Delicious apple	แอปเปิลเรดดีลิเชียส
+fd1703	Golden Delicious apple	แอปเปิลโกลเดนดีลิเชียส
+fd1704	Cripps Pink apple	แอปเปิลพิงก์เลดี้
+fd1705	Honeycrisp apple	แอปเปิลฮันนีคริสป์
+fd1706	Ralls Janet apple	แอปเปิลรอลส์แจเนต
+fd1707	Bramley apple	แอปเปิลแบรมลีย์
+fd1708	Cox's Orange Pippin apple	แอปเปิลค็อกซ์
+fd1709	Antonovka apple	แอปเปิลอันโตนอฟกา
+fd1710	Ya pear	สาลี่ยาหลี
+fd1711	Huangguan pear	สาลี่หวงกวน
+fd1712	Nanguo pear	สาลี่หนานกั่ว
+fd1713	nashi pear	สาลี่ญี่ปุ่น
+fd1714	Conference pear	แพร์คอนเฟอเรนซ์
+fd1715	Bosc pear	แพร์บอสก์
+fd1716	frozen black pear	สาลี่แช่แข็ง
+fd1717	frozen persimmon	ลูกพลับแช่แข็ง
+fd1718	tejocote	เตโฆโกเต (เซียงจาเม็กซิโก)
+fd1719	apple spritzer (Apfelschorle)	น้ำแอปเปิลผสมโซดา
+fd1720	hot spiced apple cider	น้ำแอปเปิลร้อนใส่เครื่องเทศ
+fd1721	apple butter	แอปเปิลบัตเตอร์
+fd1722	soaked apples	แอปเปิลดองรัสเซีย
+fd1723	canned pears	ลูกแพร์กระป๋อง
+fd1725	autumn pear syrup	น้ำเชื่อมสาลี่เคี่ยว
+fd1726	quince paste (membrillo)	ควินซ์กวน
+fd1727	canned hawthorn	เซียงจากระป๋อง
+fd1728	hawthorn juice	น้ำเซียงจา
+fd1729	sugar-coated hawthorn balls	เซียงจาเคลือบน้ำตาลขาว
+fd1730	peach jam	แยมพีช
+fd1731	cherry jam	แยมเชอร์รี
+fd1732	plum butter (powidl)	พลัมกวน
+fd1733	sour cherry juice	น้ำเชอร์รีเปรี้ยว
+fd1734	apricot nectar	น้ำแอปริคอต
+fd1735	prune juice	น้ำลูกพรุน
+fd1736	green plum syrup (maesil)	น้ำเชื่อมบ๊วยเขียวเกาหลี
+fd1737	crunchy pickled green plum	บ๊วยเขียวดองกรอบ
+fd1738	maraschino cherries	เชอร์รีมาราสชิโน
+fd1739	canned apricots	แอปริคอตกระป๋อง
+fd1740	kompot	คอมโปต (น้ำผลไม้ต้มรัสเซีย)
+fd1741	green raisin	ลูกเกดเขียว
+fd1742	dried lychee	ลิ้นจี่อบแห้ง
+fd1743	dried peach	พีชอบแห้ง
+fd1744	dried kiwi	กีวีอบแห้ง
+fd1745	dried Hami melon	เมลอนฮามีอบแห้ง
+fd1746	candied cherry tomatoes	มะเขือเทศเชอร์รีแช่อิ่มอบแห้ง
+fd1747	candied winter melon	ฟักเชื่อม
+fd1748	grape leather (pestil)	องุ่นกวนแผ่น
+fd1749	churchkhela	เชิร์ชเคลา (ถั่วเคลือบน้ำองุ่นจอร์เจีย)
+fd1750	fresh jujube	พุทราจีนสด
+fd1751	winter jujube	พุทราจีนฤดูหนาว
+fd1752	Deglet Nour dates	อินทผลัมเดกเลตนูร์
+fd1753	Ajwa dates	อินทผลัมอัจวะห์
+fd1754	fresh Barhi dates	อินทผลัมสดบาร์ฮี
+fd1755	crispy dried jujube	พุทราจีนอบกรอบ
+fd1756	ejiao jujubes	พุทราจีนเคลือบอาเจียว
+fd1757	walnut-stuffed jujube	พุทราจีนสอดไส้วอลนัต
+fd1758	jujube tea	ชาพุทราจีน
+fd1759	date and walnut candy	ขนมพุทราจีนวอลนัต
+fd1760	dried yangmei	หยางเหมยอบแห้ง
+fd1761	jiayingzi preserved plum	พลัมแช่อิ่มเจียอิงจื่อ
+fd1762	tangerine peel plums	บ๊วยเปลือกส้ม
+fd1763	sugar-frosted preserved plum	บ๊วยเคลือบน้ำตาล
+fd1764	Chinese white olive	สมอจีน
+fd1765	chamoy	ชามอย (ซอสบ๊วยเปรี้ยวเผ็ดเม็กซิโก)
+fd1766	fig jam	แยมมะเดื่อ
+fd1767	mincemeat	มินซ์มีต (ไส้ผลไม้แห้งรวม)
+fd1768	pâtes de fruits	ปาตเดอฟรุย (เยลลี่ผลไม้ฝรั่งเศส)
+fd1769	pastila	ปาสติลา (ขนมแอปเปิลฟูรัสเซีย)
+fd1770	qamar al-din drink	น้ำแอปริคอตกวนอาหรับ
+fd1771	Dunhuang dried apricot drink	น้ำแอปริคอตแห้งตุนหวง
+fd1772	dried fruit kompot (uzvar)	น้ำผลไม้แห้งต้ม (อุซวาร์)
+fd1774	orange blossom water	น้ำดอกส้ม
+fd1779	rosebud tea	ชากุหลาบ
+fd1782	cherry blossom tea	ชาซากุระ
+fd1786	butterfly pea tea	น้ำอัญชัน
+fd1787	osmanthus tea	ชาหอมหมื่นลี้
+fd1792	five-flower tea	ชาดอกไม้ห้าชนิด
+fd1793	Chinese hickory nut	ฮิกโครีจีน
+fd1794	black walnut	แบล็กวอลนัต
+fd1795	fresh walnut	วอลนัตสด
+fd1796	green almonds	อัลมอนด์อ่อนสด
+fd1797	sweet apricot kernels	เมล็ดแอปริคอตหวาน
+fd1798	candlenut	แคนเดิลนัต
+fd1799	olive kernels	เนื้อเมล็ดกาน่า
+fd1800	acorn	ลูกโอ๊ก
+fd1801	fox nuts	เมล็ดบัวหนาม
+fd1802	roasted makhana	มะขานา (เมล็ดบัวหนามอบพอง)
+fd1803	water caltrop	กระจับ
+fd1804	carob	ฝักแครอบ
+fd1805	carob molasses	น้ำเชื่อมแครอบเข้มข้น
+fd1806	tiger nuts	ไทเกอร์นัต (แห้วไทย)
+fd1807	salted pistachios	พิสตาชิโออบเกลือ
+fd1808	salted almonds	อัลมอนด์อบเกลือ
+fd1809	honey butter almonds	อัลมอนด์ฮันนีบัตเตอร์
+fd1810	sugar-roasted almonds	อัลมอนด์คั่วน้ำตาล
+fd1811	candied walnuts	วอลนัตเคลือบน้ำตาล
+fd1812	marrons glacés	มาร์รงกลาเซ (เกาลัดเชื่อมฝรั่งเศส)
+fd1813	milk-flavoured macadamias	แมคาเดเมียกลิ่นนม
+fd1814	cashew butter	เนยเม็ดมะม่วงหิมพานต์
+fd1815	praline paste	พราลีนบด
+fd1816	orgeat	น้ำเชื่อมอัลมอนด์ (ออร์ชาต์)
+fd1817	turrón	ตูร์รอน (นูกัตอัลมอนด์สเปน)
+fd1818	gianduja	จันดูยา (ช็อกโกแลตเฮเซลนัต)
+fd1819	fried peanuts	ถั่วลิสงทอด
+fd1820	five-spice peanuts	ถั่วลิสงห้าเครื่องเทศ
+fd1821	garlic peanuts	ถั่วลิสงรสกระเทียม
+fd1822	crunchy peanut butter	เนยถั่วแบบหยาบ
+fd1823	peanut crisp candy	ขนมถั่วลิสงกรอบร่วน
+fd1824	paçoca	ปาโซกา (ขนมถั่วลิสงบราซิล)
+fd1825	mazapán de cacahuate	มาซาปัน (ขนมถั่วลิสงเม็กซิโก)
+fd1826	lupin beans	ถั่วลูพิน
+fd1827	roasted watermelon seeds	เมล็ดแตงโมคั่ว
+fd1828	five-spice sunflower seeds	เมล็ดทานตะวันห้าเครื่องเทศ
+fd1829	hemp seeds	เมล็ดกัญชง
+fd1830	perilla seeds	งาขี้ม้อน
+fd1831	basil seeds	เม็ดแมงลัก
+fd1832	honey locust seeds	เมล็ดเจ้าเจี่ยว
+fd1833	pumpkin seed oil	น้ำมันเมล็ดฟักทอง
+fd1834	sunflower halva	ฮัลวาเมล็ดทานตะวัน
+fd1835	kozinaki	โคซินากิ (เมล็ดทานตะวันตัด)
+fd1836	black sesame balls	งาดำปั้นก้อน
+fd1837	nut bar	ถั่วอัดแท่ง
+fd1838	dukkah	ดุกกาห์ (ถั่วบดเครื่องเทศอียิปต์)
+fd1839	walnut milk	นมวอลนัต
+fd1840	peanut milk	นมถั่วลิสง
+fd1841	horchata de chufa	ออร์ชาตา (นมไทเกอร์นัต)
+fd1842	short-grain japonica rice	ข้าวญี่ปุ่นเมล็ดสั้น
+fd1843	long-grain indica rice	ข้าวเมล็ดยาว
+fd1844	Arborio rice	ข้าวอาร์โบริโอ
+fd1845	red rice	ข้าวแดง
+fd1846	black glutinous rice	เมล็ดข้าวเหนียวดำ
+fd1847	sprouted brown rice	ข้าวกล้องงอก
+fd1848	wild rice	ข้าวป่า (ไวลด์ไรซ์)
+fd1849	flattened rice (poha)	โปฮา (ข้าวเม่าอินเดีย)
+fd1850	sorghum grain	ข้าวฟ่าง
+fd1851	glutinous millet	ข้าวฟ่างเหนียว
+fd1852	finger millet	ข้าวฟ่างสามง่าม
+fd1853	pearl millet	ข้าวฟ่างไข่มุก
+fd1854	highland barley	ข้าวบาร์เลย์ทิเบต
+fd1855	steel-cut oats	ข้าวโอ๊ตตัดเม็ด
+fd1856	wheat berries	ข้าวสาลีเต็มเมล็ด
+fd1857	freekeh	ฟรีเกห์ (ข้าวสาลีเขียวรมควัน)
+fd1858	wheat germ	จมูกข้าวสาลี
+fd1859	wheat bran	รำข้าวสาลี
+fd1860	cracked corn	ข้าวโพดบดหยาบ
+fd1861	hominy	ข้าวโพดโฮมินี
+fd1862	bread flour	แป้งขนมปัง
+fd1863	cake flour	แป้งเค้ก
+fd1864	whole wheat flour	แป้งโฮลวีต
+fd1865	self-raising flour	แป้งสาลีผสมผงฟู
+fd1866	rye flour	แป้งไรย์
+fd1867	buckwheat flour	แป้งบักวีต
+fd1868	oat flour	แป้งข้าวโอ๊ต
+fd1869	naked oat flour	แป้งข้าวโอ๊ตเปลือย
+fd1870	rice flour	แป้งข้าวเจ้า
+fd1871	glutinous rice flour	แป้งข้าวเหนียว
+fd1872	masa harina	แป้งมาซา
+fd1873	cornstarch	แป้งข้าวโพด
+fd1874	potato starch	แป้งมันฝรั่ง
+fd1875	sweet potato starch	แป้งมันเทศ
+fd1876	tapioca starch	แป้งมันสำปะหลัง (สตาร์ช)
+fd1877	wheat starch	แป้งตังหมิ่น
+fd1878	mung bean starch	แป้งถั่วเขียว
+fd1879	kudzu starch	แป้งคุดสุ
+fd1880	lotus root starch	แป้งรากบัว
+fd1881	water chestnut starch	แป้งแห้ว
+fd1882	sago pearls	สาคูเม็ดเล็ก
+fd1883	toasted rice powder	ข้าวคั่ว
+fd1884	pancake mix	แป้งแพนเค้กสำเร็จรูป
+fd1885	tempura flour	แป้งเทมปุระ
+fd1886	toasted flour gruel	แป้งคั่วชงร้อนแบบจีน
+fd1887	misugaru	มิซุตการู (ผงธัญพืชคั่วเกาหลี)
+fd1888	instant cereal drink	ซีเรียลสำเร็จรูปชงดื่ม
+fd1889	bran flakes	แบรนเฟลก
+fd1890	wheat biscuit cereal	ซีเรียลข้าวสาลีอัดก้อน
+fd1891	shredded wheat	ซีเรียลข้าวสาลีเส้นฝอย
+fd1892	frosted corn flakes	คอร์นเฟลกเคลือบน้ำตาล
+fd1893	crisped rice cereal	ซีเรียลข้าวพองกรอบ
+fd1894	honey oat rings	ซีเรียลข้าวโอ๊ตวงรสน้ำผึ้ง
+fd1895	chocolate cereal	ซีเรียลช็อกโกแลต
+fd1896	cinnamon squares cereal	ซีเรียลอบเชย
+fd1897	multigrain bread	ขนมปังมัลติเกรน
+fd1898	pumpernickel	ขนมปังพัมเพอร์นิกเคิล
+fd1899	Borodinsky bread	ขนมปังโบโรดินสกี
+fd1900	Irish soda bread	ไอริชโซดาเบรด
+fd1901	hamburger bun	ขนมปังเบอร์เกอร์
+fd1902	hot dog bun	ขนมปังฮอตด็อก
+fd1903	kaiser roll	ขนมปังไคเซอร์
+fd1904	rye crispbread	ขนมปังไรย์แผ่นกรอบ
+fd1905	pão francês	ขนมปังฝรั่งเศสบราซิล
+fd1906	bolillo	โบลิโย (ขนมปังเม็กซิโก)
+fd1907	concha	คอนชา (ขนมปังหวานลายหอยเม็กซิโก)
+fd1908	challah	ขนมปังฮัลลาห์
+fd1909	matzo	มัตซาห์ (ขนมปังไร้เชื้อ)
+fd1910	taralli	ตารัลลี (ขนมปังวงกรอบอิตาลี)
+fd1911	salt butter roll	ขนมปังเกลือ
+fd1912	cream cheese garlic bread	ขนมปังกระเทียมครีมชีสเกาหลี
+fd1913	coconut bun	ขนมปังมะพร้าว
+fd1914	panko	เกล็ดขนมปังญี่ปุ่น
+fd1915	fried dough strands	แป้งเส้นทอดกรอบจีน
+fd1916	fried dough cake	แป้งแผ่นทอดจีน
+fd1917	griddled cornmeal cake	แป้งข้าวโพดจี่แบบจีน
+fd1918	baiji flatbread bun	ขนมปังไป๋จี๋หมัว
+fd1919	layered flatbread	แป้งแผ่นหลายชั้นแบบจีน
+fd1920	thin spring pancakes	แผ่นแป้งบางแบบจีน
+fd1921	sticky rice roll with youtiao	ข้าวเหนียวปั้นไส้ปาท่องโก๋เซี่ยงไฮ้
+fd1922	paratha	ปาราทา
+fd1923	aloo paratha	ปาราทาไส้มันฝรั่ง
+fd1924	makki roti	โรตีข้าวโพดอินเดีย
+fd1925	idli	อิดลี (ขนมถ้วยฟูข้าวอินเดีย)
+fd1926	uttapam	อุตตะปัม
+fd1927	appam	อัปปัม
+fd1928	dhokla	โธกลา (ขนมนึ่งแป้งถั่วอินเดีย)
+fd1929	papadum	ปาปาดัม
+fd1930	flour tortilla	ตอร์ติยาแป้งสาลี
+fd1931	tostada	โตสตาดา
+fd1932	taco shell	แผ่นทาโก้กรอบ
+fd1933	arepa	อาเรปา
+fd1934	pupusa	ปูปูซา
+fd1935	gordita	กอร์ดิตา
+fd1936	sopaipilla	โซไพปิยา (แป้งฟักทองทอดชิลี)
+fd1937	piadina	เปียดีนา
+fd1938	tarte flambée	ทาร์ตฟล็องเบ (แป้งอบอัลซาส)
+fd1939	galette bretonne	กาแลตต์บักวีต
+fd1940	blini	บลินี
+fd1941	oladyi	โอลาดี (แพนเค้กหนารัสเซีย)
+fd1942	lahmacun	ลาห์มาจุน (พิซซาตุรกีหน้าเนื้อสับ)
+fd1943	gözleme	เกอซเลเม (แป้งจี่สอดไส้ตุรกี)
+fd1944	bazlama	บัซลามา (แป้งจี่ตุรกี)
+fd1945	poğaça	โพอาชา (ขนมปังก้อนตุรกี)
+fd1946	aish baladi	ขนมปังบาลาดีอียิปต์
+fd1947	manakish	มานาคิช (แป้งอบหน้าซาทาร์)
+fd1948	saj bread	ขนมปังซาจ
+fd1949	khobz	ขนมปังโคบซ์โมร็อกโก
+fd1950	msemen	เมสเมน (แป้งจี่ชั้นโมร็อกโก)
+fd1951	pajeon	พาจอน (แป้งทอดต้นหอมเกาหลี)
+fd1952	bindaetteok	บินแดต็อก (แป้งถั่วเขียวทอดเกาหลี)
+fd1953	martabak	มาร์ตาบัก (มะตะบะไข่อินโดนีเซีย)
+fd1954	brown sugar steamed triangles	ซาลาเปาสามเหลี่ยมไส้น้ำตาลแดง
+fd1955	dumpling wrappers	แผ่นแป้งเกี๊ยวซ่า
+fd1956	wonton wrappers	แผ่นเกี๊ยว
+fd1957	spring roll wrappers	แผ่นปอเปี๊ยะ
+fd1958	rice paper wrappers	แผ่นแป้งเวียดนาม
+fd1959	Maultaschen	เมาล์ทาเชน (เกี๊ยวเยอรมัน)
+fd1960	potato dumplings (Knödel)	คเนอเดล (มันฝรั่งปั้นก้อนต้ม)
+fd1961	Schupfnudeln	ชุปฟ์นูเดิล (เส้นมันฝรั่งเยอรมัน)
+fd1962	taro cake	ขนมเผือกกวางตุ้ง
+fd1963	kirimochi	โมจิแห้งแบบก้อนเหลี่ยม
+fd1964	ketupat	ข้าวต้มใบมะพร้าว (เกอตูปัต)
+fd1965	lontong	ลนตง (ข้าวอัดห่อใบตอง)
+fd1966	rice with vermicelli	ข้าวหุงกับเส้นหมี่
+fd1967	koshari	โคชารี (ข้าวถั่วพาสต้าอียิปต์)
+fd1968	khichdi	คิชรี (ข้าวต้มถั่วอินเดีย)
+fd1969	dried wheat noodles	เส้นบะหมี่แห้ง
+fd1970	hand-rolled noodles	บะหมี่นวดมือ
+fd1971	yi mein	หมี่อี๋ฝู
+fd1972	thin salted wheat vermicelli	หมี่ซั่ว
+fd1974	cat's ear noodles	บะหมี่หูแมว
+fd1975	buckwheat pressed noodles	บะหมี่บักวีตกดเส้นแบบจีน
+fd1976	steamed oat noodle rolls	เส้นข้าวโอ๊ตม้วนนึ่ง
+fd1977	sweet potato noodles	วุ้นเส้นมันเทศ
+fd1978	mung bean sheet jelly	วุ้นแผ่นถั่วเขียว
+fd1979	rice pin noodles	เกี้ยมอี๋
+fd1980	jjolmyeon	จลมยอน (หมี่เย็นหนึบเกาหลี)
+fd1981	sujebi	ซูเจบี (ซุปแป้งฉีกเกาหลี)
+fd1982	wholemeal pasta	พาสต้าโฮลวีต
+fd1983	angel hair pasta	พาสต้าแองเจิลแฮร์
+fd1984	linguine	ลิงกวีเน
+fd1985	tagliatelle	ตาญาเตลเล
+fd1986	fettuccine	เฟตตูชีเน
+fd1987	bucatini	บูกาตินี
+fd1988	farfalle	ฟาร์ฟัลเล (พาสต้ารูปโบว์)
+fd1989	conchiglie	คอนกิลเย (พาสต้ารูปหอย)
+fd1990	orecchiette	โอเรกคิเอตเต (พาสต้ารูปหู)
+fd1991	orzo	ออร์โซ (พาสต้ารูปเมล็ดข้าว)
+fd1992	rigatoni	ริกาโตนี
+fd1993	cannelloni	คันเนลโลนี
+fd1994	fideos	ฟิเดโอ (พาสต้าเส้นสั้นสเปน)
+fd1995	alphabet pasta	พาสต้ารูปตัวอักษร
+fd1996	pearl couscous	คูสคูสเม็ดใหญ่
+fd1997	grits	กริตส์ (โจ๊กข้าวโพดบดหยาบ)
+fd1998	pearl barley porridge	โจ๊กข้าวบาร์เลย์
+fd1999	upma	อุปมา (โจ๊กเซโมลินาอินเดีย)
+fd2000	atole	อาโตเล (เครื่องดื่มข้าวโพดข้นเม็กซิโก)
+fd2001	demerara sugar	น้ำตาลเดเมอรารา
+fd2002	panela	น้ำตาลปาเนลา
+fd2003	jaggery	น้ำตาลจากเกอรี
+fd2004	vanilla sugar	น้ำตาลวานิลลา
+fd2005	corn syrup	คอร์นไซรัป
+fd2006	high-fructose corn syrup	ไซรัปฟรักโทสสูง
+fd2007	rice syrup	ไซรัปข้าว
+fd2008	sugar beet syrup	ไซรัปชูการ์บีต
+fd2009	erythritol	น้ำตาลอิริทริทอล
+fd2010	xylitol	น้ำตาลไซลิทอล
+fd2011	stevia sweetener	น้ำตาลหญ้าหวาน
+fd2012	sugar sprinkles	เกล็ดน้ำตาลสีรุ้ง
+fd2013	cookie dough	แป้งโดคุกกี้
+fd2014	pizza dough	แป้งโดพิซซา
+fd2015	custard powder	ผงคัสตาร์ด
+fd2016	cream of tartar	ครีมออฟทาร์ทาร์
+fd2017	almond extract	กลิ่นอัลมอนด์
+fd2018	fresh yeast	ยีสต์สด
+fd2019	gram flour	แป้งถั่วลูกไก่
+fd2020	urad beans	ถั่วเขียวผิวดำ
+fd2021	soybean oil	น้ำมันถั่วเหลือง
+fd2022	almond flour	แป้งอัลมอนด์
+fd2023	corn oil	น้ำมันข้าวโพด
+fd2024	rice bran oil	น้ำมันรำข้าว
+fd2025	safflower oil	น้ำมันดอกคำฝอย
+fd2026	camellia oil	น้ำมันเมล็ดชา
+fd2027	linseed oil	น้ำมันแฟลกซ์
+fd2028	perilla oil	น้ำมันงาขี้ม้อน
+fd2029	tahini sauce	ซอสทาฮีนี
+fd2030	furikake	ผงโรยข้าวญี่ปุ่น
+fd2031	coconut cream	หัวกะทิ
+fd2032	coconut chutney	ชัตนีย์มะพร้าว
+fd2033	Chinkiang vinegar	จิ๊กโฉ่วเจิ้นเจียง
+fd2034	Japanese black vinegar	น้ำส้มสายชูดำญี่ปุ่น
+fd2035	sushi vinegar	น้ำส้มสายชูปรุงข้าวซูชิ
+fd2036	white wine vinegar	น้ำส้มสายชูไวน์ขาว
+fd2037	sherry vinegar	น้ำส้มสายชูไวน์เชอร์รี
+fd2038	malt vinegar	น้ำส้มสายชูมอลต์
+fd2039	chopped salted chillies	พริกสับดองเค็ม
+fd2040	pickled jalapeños	พริกฮาลาเปโญดอง
+fd2041	sweet pickle relish	แตงกวาดองหวานสับ
+fd2042	piccalilli	พิกกาลิลลี (ผักดองมัสตาร์ดอังกฤษ)
+fd2043	tamari	ซีอิ๊วทามาริ
+fd2044	seasoned soy sauce for steamed fish	ซีอิ๊วสำหรับปลานึ่ง
+fd2045	kecap manis	ซีอิ๊วหวานอินโดนีเซีย
+fd2046	thick soy paste	ซีอิ๊วข้นไต้หวัน
+fd2047	Korean soup soy sauce	ซีอิ๊วสำหรับซุปเกาหลี
+fd2048	mentsuyu	เมนสึยุ (น้ำซุปเส้นญี่ปุ่น)
+fd2049	red miso	มิโสะแดง
+fd2050	white miso	มิโสะขาว
+fd2051	ssamjang	ซัมจัง (ซอสห่อผักเกาหลี)
+fd2052	cheonggukjang	ชองกุกจัง (ถั่วหมักเกาหลี)
+fd2053	chu hou paste	ซอสจู้โหว
+fd2054	red fermented bean curd	เต้าหู้ยี้แดง
+fd2055	Thai fermented soybean paste	เต้าเจี้ยวไทย
+fd2056	rice koji	โคจิข้าว
+fd2057	shio koji	ชิโอะโคจิ (โคจิเกลือ)
+fd2058	red yeast rice	อั่งคัก (ข้าวแดงหมัก)
+fd2059	sake lees	กากสาเก
+fd2060	okonomiyaki sauce	ซอสโอโคโนมิยากิ
+fd2061	tonkatsu sauce	ซอสทงคัตสึ
+fd2062	yakiniku sauce	ซอสยากินิกุ
+fd2063	seitan	หมี่กึง
+fd2064	Japanese soy dressing	น้ำสลัดซีอิ๊วญี่ปุ่น
+fd2065	passata	มะเขือเทศบดกรอง
+fd2066	canned chopped tomatoes	มะเขือเทศสับกระป๋อง
+fd2067	pizza sauce	ซอสพิซซา
+fd2068	pico de gallo	ปิโกเดกาโย (ซัลซาสด)
+fd2069	salsa verde	ซัลซาเขียว
+fd2070	sofrito	โซฟริโต
+fd2071	Turkish pepper paste	พริกหวานบดเข้มข้นตุรกี
+fd2072	cocktail sauce	ซอสค็อกเทล
+fd2073	brown sauce	บราวน์ซอส
+fd2074	chimichurri	ชิมิชูร์ริ
+fd2075	green chutney	ชัตนีย์เขียว
+fd2076	ginger scallion sauce	ซอสขิงต้นหอม
+fd2077	Italian seasoning	เครื่องเทศอิตาเลียน
+fd2078	Frankfurt green sauce	ซอสเขียวแฟรงก์เฟิร์ต
+fd2079	rémoulade	ซอสเรมูลาด
+fd2080	chive flower paste	ดอกกุยช่ายบดดอง
+fd2081	dried fenugreek leaves	ใบลูกซัดแห้ง
+fd2082	Italian dressing	น้ำสลัดอิตาเลียน
+fd2083	ranch dressing	น้ำสลัดแรนช์
+fd2084	blue cheese dressing	น้ำสลัดบลูชีส
+fd2085	alfredo sauce	ซอสอัลเฟรโด
+fd2086	béarnaise sauce	ซอสแบร์เนส
+fd2087	demi-glace	ซอสเดมิกลาส
+fd2088	gravy granules	ผงเกรวีสำเร็จรูป
+fd2089	onion gravy	เกรวีหัวหอม
+fd2090	dashi	น้ำสต๊อกดาชิ
+fd2091	dried anchovy broth	น้ำสต๊อกปลากะตักแห้ง
+fd2092	fish stock	น้ำสต๊อกปลา
+fd2093	abalone sauce	ซอสเป๋าฮื้อ
+fd2094	kala namak	เกลือดำอินเดีย
+fd2095	vegetarian oyster sauce	ซอสหอยนางรมเจ
+fd2096	mushroom seasoning powder	ผงปรุงรสเห็ดหอม
+fd2097	ajwain	เทียนเยาวพาณี
+fd2098	tsaoko	เฉากั๋ว
+fd2099	braising spice bag	ห่อเครื่องพะโล้
+fd2100	Aleppo pepper flakes	พริกป่นหยาบอะเลปโป
+fd2101	ancho chilli	พริกอันโช
+fd2102	guajillo chilli	พริกกัวฮิโย
+fd2103	Buffalo sauce	ซอสบัฟฟาโล
+fd2104	piri-piri sauce	ซอสพิริพิริ
+fd2105	garlic chilli sauce	ซอสพริกกระเทียม
+fd2106	nam prik pao	น้ำพริกเผา
+fd2107	enchilada sauce	ซอสเอนชิลาดา
+fd2108	adjika	อัดจิกา (ซอสพริกจอร์เจีย)
+fd2109	Sichuan pepper oil	น้ำมันฮวาเจียว
+fd2110	mountain pepper (litsea)	ตะไคร้ต้น
+fd2111	black pepper sauce	ซอสพริกไทยดำ
+fd2112	lemon pepper	พริกไทยเลมอน
+fd2113	wholegrain mustard	มัสตาร์ดเมล็ดหยาบ
+fd2114	honey mustard	ฮันนีมัสตาร์ด
+fd2115	Bavarian sweet mustard	มัสตาร์ดหวานบาวาเรีย
+fd2116	karashi mustard	มัสตาร์ดญี่ปุ่น (คาราชิ)
+fd2117	mustard powder	ผงมัสตาร์ด
+fd2118	yellow curry paste	พริกแกงกะหรี่
+fd2119	panang curry paste	พริกแกงพะแนง
+fd2120	chaat masala	จาตมาซาลา
+fd2121	sambar powder	ผงซัมบาร์
+fd2122	tandoori masala	ผงทันดูรีมาซาลา
+fd2123	panch phoron	ปานช์โฟรอน (เครื่องเทศห้าเมล็ดเบงกอล)
+fd2124	taco seasoning	ผงปรุงรสทาโก้
+fd2125	Cajun seasoning	ผงปรุงรสเคจัน
+fd2126	barbecue skewer spice	ผงโรยปิ้งย่างจีน
+fd2127	annatto	เมล็ดคำแสด
+fd2128	garlic salt	เกลือกระเทียม
+fd2129	toum	ทูม (ซอสกระเทียมเลบานอน)
+fd2130	tamarind chutney	ชัตนีย์มะขาม
+fd2131	tkemali sauce	ทเคมาลี (ซอสพลัมเปรี้ยวจอร์เจีย)
+fd2132	Japanese mayonnaise	มายองเนสญี่ปุ่น
+fd2133	sirloin steak	สเต๊กเซอร์ลอยน์
+fd2134	T-bone steak	สเต๊กทีโบน
+fd2135	tomahawk steak	สเต๊กโทมาฮอว์ก
+fd2136	rump steak	สเต๊กเนื้อสะโพก
+fd2137	flank steak	สเต๊กแฟลงก์
+fd2138	skirt steak	สเต๊กสเกิร์ต
+fd2139	picanha	ปิกันญา (เนื้อฝาสะโพก)
+fd2140	beef chuck	เนื้อสันคอวัว
+fd2141	beef short ribs	ซี่โครงวัว
+fd2142	oxtail	หางวัว
+fd2143	beef cheek	แก้มวัว
+fd2144	minced beef	เนื้อวัวบด
+fd2145	wagyu	เนื้อวากิว
+fd2146	buffalo meat	เนื้อควาย
+fd2147	yak meat	เนื้อจามรี
+fd2148	horse meat	เนื้อม้า
+fd2149	donkey meat	เนื้อลา
+fd2150	kangaroo meat	เนื้อจิงโจ้
+fd2151	mutton	เนื้อแกะแก่
+fd2152	goat meat	เนื้อแพะ
+fd2153	lamb shoulder	ไหล่แกะ
+fd2154	lamb spine	กระดูกสันหลังแกะ
+fd2155	thin-sliced lamb rolls	เนื้อแกะสไลซ์ม้วน
+fd2156	pork spare ribs	ซี่โครงหมู
+fd2157	pork shoulder	ไหล่หมู
+fd2158	pork hock	ขาหมู
+fd2159	fresh pork leg	สะโพกหมู
+fd2160	pork tenderloin	สันในหมู
+fd2161	pork jowl	เนื้อแก้มหมู
+fd2162	minced pork	หมูสับ
+fd2163	black pig pork	หมูดำ
+fd2164	pork back fat	มันแข็งหมู
+fd2165	cooked ham	แฮมสุก
+fd2166	jamón serrano	แฮมเซร์ราโน
+fd2167	presunto	แฮมเปรซุนโต
+fd2168	Xuanwei ham	แฮมเซวียนเวย
+fd2169	gammon	แกมมอน (ขาหมูหมักเกลืออังกฤษ)
+fd2170	honey-glazed ham	แฮมอบน้ำผึ้ง
+fd2171	turkey ham	แฮมไก่งวง
+fd2172	back bacon	แบ็กเบคอน
+fd2173	turkey bacon	เบคอนไก่งวง
+fd2174	lardons	เบคอนหั่นเต๋า
+fd2175	pancetta	แพนเชตตา
+fd2176	guanciale	กวานชาเล (แก้มหมูบ่ม)
+fd2177	salo	ซาโล (มันหมูหมักเกลือยูเครน)
+fd2178	coppa	คอปปา
+fd2179	bresaola	เบรซาโอลา (เนื้อวัวบ่ม)
+fd2180	pastirma	พาสตีร์มา (เนื้อเค็มเครื่องเทศตุรกี)
+fd2181	carne seca	คาร์นีเซกา (เนื้อเค็มบราซิล)
+fd2182	dendeng	เด็นเด็ง (เนื้อแห้งหวานอินโดนีเซีย)
+fd2183	beef floss	เนื้อวัวหยอง
+fd2184	bratwurst	ไส้กรอกบราทเวิร์สต์
+fd2185	Weisswurst	ไส้กรอกขาวมิวนิก
+fd2186	Mettwurst	ไส้กรอกเมตต์เวิร์สต์
+fd2187	bologna sausage	โบโลญญา
+fd2188	salsiccia	ซัลซิชชา (ไส้กรอกสดอิตาลี)
+fd2189	pepperoni	เปปเปอโรนี
+fd2190	saucisson sec	โซซิซงแซก (ไส้กรอกแห้งฝรั่งเศส)
+fd2191	merguez	ไส้กรอกแมร์เกซ
+fd2192	andouillette	อ็องดุยแย็ต (ไส้กรอกเครื่องในฝรั่งเศส)
+fd2193	boudin blanc	ไส้กรอกขาวฝรั่งเศส
+fd2194	salchichón	ซัลชิชอน (ซาลามีสเปน)
+fd2195	Mexican chorizo	โชริโซเม็กซิโก
+fd2196	chorizo criollo	โชริโซอาร์เจนตินา
+fd2197	linguiça	ลิงกวีซา (ไส้กรอกโปรตุเกส)
+fd2198	doktorskaya sausage	ไส้กรอกหมอรัสเซีย
+fd2199	servelat	ไส้กรอกเซอร์เวลัต
+fd2200	kabanos	คาบาโนส (ไส้กรอกแห้งโปแลนด์)
+fd2201	kielbasa	ไส้กรอกโปแลนด์
+fd2202	sucuk	ซูจุก (ไส้กรอกกระเทียมตุรกี)
+fd2203	makanek	มาคาเน็ก (ไส้กรอกเล็กเลบานอน)
+fd2204	British banger	ไส้กรอกอังกฤษ
+fd2205	breakfast sausage	ไส้กรอกอาหารเช้าอเมริกัน
+fd2206	andouille	ไส้กรอกอองดุย
+fd2207	Harbin red sausage	ไส้กรอกแดงฮาร์บิน
+fd2208	Chinese ham sausage	ไส้กรอกแฮมจีน
+fd2209	starch sausage	ไส้กรอกแป้ง
+fd2210	cocktail sausages	ไส้กรอกค็อกเทล
+fd2211	Taiwanese sausage	กุนเชียงไต้หวัน
+fd2212	Sichuan mala sausage	กุนเชียงหม่าล่าเสฉวน
+fd2213	Cantonese liver sausage	กุนเชียงตับ
+fd2214	sai ua	ไส้อั่ว
+fd2215	naem	แหนม
+fd2216	sai krok Isan	ไส้กรอกอีสาน
+fd2217	mu yo	หมูยอ
+fd2218	chicken sausage	ไส้กรอกไก่
+fd2219	kazy horse sausage	ไส้กรอกเนื้อม้า
+fd2220	chicken drumstick	น่องไก่
+fd2221	chicken drumettes	น่องปีกไก่
+fd2222	minced chicken	ไก่สับ
+fd2223	free-range chicken	ไก่บ้าน
+fd2224	yellow-feathered chicken	ไก่เหลืองจีน
+fd2225	silkie chicken	ไก่ดำ
+fd2226	stewing hen	แม่ไก่แก่
+fd2227	poussin	ไก่กระทง
+fd2228	guinea fowl	ไก่ต๊อก
+fd2229	squab	นกพิราบ
+fd2230	quail	นกกระทา
+fd2231	duck leg	ขาเป็ด
+fd2232	turkey leg	ขาไก่งวง
+fd2233	duck egg	ไข่เป็ด
+fd2234	goose egg	ไข่ห่าน
+fd2235	pigeon egg	ไข่นกพิราบ
+fd2236	free-range egg	ไข่ไก่บ้าน
+fd2237	Korean roasted eggs	ไข่อบซาวน่าเกาหลี
+fd2238	pickled eggs	ไข่ดองน้ำส้มสายชู
+fd2239	carton liquid egg	ไข่เหลวบรรจุกล่อง
+fd2240	Nanjing pressed duck	เป็ดเค็มอัดแผ่นหนานจิง
+fd2241	soy-cured duck	เป็ดหมักซีอิ๊ว
+fd2242	air-cured duck	เป็ดเค็มตากแห้ง
+fd2243	ready-to-eat chicken breast	อกไก่พร้อมทาน
+fd2244	canned chicken	ไก่กระป๋อง
+fd2245	pig's heart	หัวใจหมู
+fd2246	pork stomach	กระเพาะหมู
+fd2247	pig's brain	สมองหมู
+fd2248	pork tongue	ลิ้นหมู
+fd2249	pork skin	หนังหมู
+fd2250	pig's tail	หางหมู
+fd2251	pig's head meat	เนื้อหัวหมู
+fd2252	pork leg bone	กระดูกขาหมู
+fd2253	pork tendons	เอ็นหมู
+fd2254	caul fat	มันเปลวหมู
+fd2255	beef liver	ตับวัว
+fd2256	calf's liver	ตับลูกวัว
+fd2257	beef heart	หัวใจวัว
+fd2258	honeycomb tripe	ผ้าขี้ริ้วรังผึ้ง
+fd2259	beef aorta	หลอดเลือดใหญ่วัว
+fd2260	beef small intestine	ไส้วัว
+fd2261	cow foot	ตีนวัว
+fd2262	sweetbreads	สวีตเบรด (ต่อมไทมัสลูกวัว)
+fd2263	lamb's liver	ตับแกะ
+fd2264	lamb kidneys	ไตแกะ
+fd2265	lamb tripe	ผ้าขี้ริ้วแกะ
+fd2266	lamb brains	สมองแกะ
+fd2267	lamb trotters	ตีนแกะ
+fd2268	lamb blood curd	เลือดแกะก้อน
+fd2269	duck blood curd	เลือดเป็ดก้อน
+fd2270	duck gizzards	กึ๋นเป็ด
+fd2271	duck intestines	ไส้เป็ด
+fd2272	duck tongues	ลิ้นเป็ด
+fd2273	duck feet	ตีนเป็ด
+fd2274	duck head	หัวเป็ด
+fd2275	duck liver	ตับเป็ด
+fd2276	chicken neck	คอไก่
+fd2277	chicken intestines	ไส้ไก่
+fd2278	chicken tail	ตูดไก่
+fd2279	chicken giblets	เครื่องในไก่
+fd2280	goose fat	น้ำมันห่าน
+fd2281	beef suet	มันแข็งวัว
+fd2282	lard scraps	กากหมู
+fd2283	corned beef	คอร์นบีฟ
+fd2284	tinned corned beef	คอร์นบีฟกระป๋อง
+fd2285	tushonka	สตูเนื้อกระป๋องรัสเซีย
+fd2286	tinned braised pork	หมูพะโล้กระป๋อง
+fd2287	rillettes	รีแยต (เนื้อฉีกในไขมัน)
+fd2288	pâté de campagne	ปาเตหมูบ้านทุ่งฝรั่งเศส
+fd2289	head cheese	หัวหมูในวุ้นเย็น
+fd2290	liverwurst	ไส้กรอกตับ
+fd2291	Leberkäse	เลเบอร์เคเซอ (มีตโลฟเยอรมัน)
+fd2292	haggis	แฮกกิส
+fd2293	pork pie	พายหมูอังกฤษ
+fd2294	kavurma	คาวูร์มา (เนื้อผัดในไขมันตุรกี)
+fd2295	khlea	คลี (เนื้อแห้งดองไขมันโมร็อกโก)
+fd2296	kokoreç	โคโคเรช (ไส้แกะย่างตุรกี)
+fd2297	lamb intestines	ไส้แกะ
+fd2298	buzhenina	บูเชนินา (หมูอบเย็นรัสเซีย)
+fd2299	kholodets	โคโลเดตส์ (เนื้อในวุ้นเย็นรัสเซีย)
+fd2301	pig's blood rice cake	ข้าวเหนียวเลือดหมูไต้หวัน
+fd2302	Zhenjiang jellied pork	ขาหมูวุ้นเย็นเจิ้นเจียง
+fd2303	beef balls	ลูกชิ้นเนื้อวัว
+fd2304	chicken meatballs	ลูกชิ้นไก่
+fd2305	burger patty	เนื้อเบอร์เกอร์
+fd2306	chashu	หมูชาชู
+fd2307	cold cuts	โคลด์คัต
+fd2308	basashi	เนื้อม้าดิบแบบญี่ปุ่น
+fd2309	cow skin crackers	หนังวัวทอดกรอบ
+fd2310	cow skin	หนังวัว
+fd2311	pastrami	พาสตรามี
+fd2312	Texas smoked brisket	บริสเกตรมควันเท็กซัส
+fd2313	smoked chicken	ไก่รมควัน
+fd2314	smoked turkey	ไก่งวงรมควัน
+fd2315	smoked ham	แฮมรมควัน
+fd2316	Black Forest ham	แฮมแบล็กฟอเรสต์
+fd2317	speck	แฮมสเปค
+fd2318	Kassler	คัสเซลอร์ (หมูรมควันเยอรมัน)
+fd2319	smoked ham hock	ขาหมูรมควัน
+fd2320	smoked ribs	ซี่โครงรมควัน
+fd2321	cured pork ribs	ซี่โครงหมูเค็มตากแห้ง
+fd2322	smoked eggs	ไข่รมควัน
+fd2323	semi-skimmed milk	นมพร่องมันเนย
+fd2324	raw milk	นมดิบ
+fd2325	lactose-free milk	นมปราศจากแล็กโทส
+fd2326	buffalo milk	นมควาย
+fd2327	sheep's milk	นมแกะ
+fd2328	yak milk	นมจามรี
+fd2329	baked milk	นมอบรัสเซีย
+fd2330	skimmed milk powder	หางนมผง
+fd2331	pressed milk tablets	นมอัดเม็ด
+fd2332	double cream	ดับเบิลครีม
+fd2333	single cream	ซิงเกิลครีม
+fd2334	crème fraîche	แครมเฟรช
+fd2335	crema mexicana	เกรมาเม็กซิกานา (ครีมเปรี้ยวเม็กซิโก)
+fd2336	smetana	สเมทานา (ครีมเปรี้ยวรัสเซีย)
+fd2337	aerosol whipped cream	วิปครีมกระป๋องสเปรย์
+fd2338	salted butter	เนยเค็ม
+fd2339	cultured butter	เนยหมัก
+fd2340	garlic butter	เนยกระเทียม
+fd2341	malai	มาไล (หัวครีมอินเดีย)
+fd2342	khoya	โคยา (นมเคี่ยวแห้งอินเดีย)
+fd2343	buffalo mozzarella	มอสซาเรลลานมควาย
+fd2344	provolone	ชีสโปรโวโลเน
+fd2345	fontina	ชีสฟอนตินา
+fd2346	Asiago	ชีสอาซิอาโก
+fd2347	Comté	ชีสกงเต
+fd2348	Reblochon	ชีสเรอโบลชง
+fd2349	raclette cheese	ชีสราแคลตต์
+fd2350	Mimolette	ชีสมิโมเลต
+fd2351	fromage blanc	ฟรอมาชบล็อง
+fd2352	petit-suisse	เปอติสวิส
+fd2353	garlic and herb cheese	ชีสกระเทียมสมุนไพร
+fd2354	Stilton	ชีสสติลตัน
+fd2355	Red Leicester	ชีสเรดเลสเตอร์
+fd2356	Wensleydale	ชีสเวนสลีย์เดล
+fd2357	Monterey Jack	ชีสมอนเทอเรย์แจ็ก
+fd2358	pepper jack	ชีสเปปเปอร์แจ็ก
+fd2359	cheese curds	ชีสเคิร์ด
+fd2360	cheese spread	ชีสสเปรด
+fd2361	Limburger	ชีสลิมเบอร์เกอร์
+fd2362	Butterkäse	ชีสบุตเทอร์เคเซอ
+fd2363	Edam	ชีสเอดาม
+fd2364	Maasdam	ชีสมาสดัม
+fd2365	brunost	บรูโนสต์ (ชีสน้ำตาลนอร์เวย์)
+fd2366	queso fresco	เกโซเฟรสโก (ชีสสดเม็กซิโก)
+fd2367	cotija	ชีสโกติฮา
+fd2368	Oaxaca cheese	ชีสโออาฮากา
+fd2369	panela cheese	ชีสปาเนลา
+fd2370	Minas cheese	ชีสมีนัส
+fd2371	queijo coalho	เกย์โฌโกอาลโย (ชีสย่างบราซิล)
+fd2372	requeijão	เฮเกย์เฌา (ครีมชีสบราซิล)
+fd2373	beyaz peynir	ชีสขาวตุรกี
+fd2374	kaşar	ชีสกาชาร์
+fd2375	tulum cheese	ชีสตูลุม
+fd2376	lor	ชีสลอร์
+fd2377	Akkawi	ชีสอักกาวี
+fd2378	Nabulsi	ชีสนาบุลซี
+fd2379	Domiati	ชีสโดมิยาตี
+fd2380	Rumi cheese	ชีสรูมี
+fd2381	tvorog	ทโวรอก (ชีสสดรัสเซีย)
+fd2382	Adyghe cheese	ชีสอะดีเก
+fd2383	sulguni	ชีสซุลกูนี
+fd2384	bryndza	ชีสบรินด์ซา
+fd2385	rushan	หรูซ่าน (ชีสแผ่นยูนนาน)
+fd2386	rubing	หรูปิ่ง (ชีสนมแพะยูนนาน)
+fd2387	chhena	เชนา (ชีสสดอินเดีย)
+fd2388	set yoghurt	โยเกิร์ตเนื้อแข็งแบบจีน
+fd2389	vanilla yoghurt	โยเกิร์ตวานิลลา
+fd2390	honey yoghurt	โยเกิร์ตน้ำผึ้ง
+fd2391	yoghurt with granola	โยเกิร์ตกราโนลา
+fd2392	mishti doi	มิชติโดย (โยเกิร์ตหวานเบงกอล)
+fd2393	ryazhenka	เรียเชนกา (นมอบหมักรัสเซีย)
+fd2394	laban	ลาบัน (นมเปรี้ยวอาหรับ)
+fd2395	chaas	ชาส (บัตเตอร์มิลก์เครื่องเทศอินเดีย)
+fd2396	Beijing milk curd	นมข้นตุ๋นชาววังปักกิ่ง
+fd2397	fried milk custard	นมทอด
+fd2398	glazed curd bar	ชีสสดเคลือบช็อกโกแลตแบบแท่ง
+fd2399	shrikhand	ศรีขันท์ (โยเกิร์ตหวานอินเดีย)
+fd2400	rabri	รับรี (นมหวานเคี่ยวข้นอินเดีย)
+fd2401	peda	เปดา (ขนมนมอินเดีย)
+fd2402	pea milk	นมถั่วลันเตา
+fd2403	hazelnut milk	นมเฮเซลนัต
+fd2404	black soya milk	นมถั่วเหลืองดำ
+fd2405	plant-based whipping cream	วิปครีมจากพืช
+fd2406	vegan cheese	ชีสวีแกน
+fd2407	soya yoghurt	โยเกิร์ตนมถั่วเหลือง
+fd2408	coconut yoghurt	โยเกิร์ตมะพร้าว
+fd2409	onsen egg	ไข่ออนเซ็น
+fd2410	tiger-skin eggs	ไข่ต้มทอดหนังเสือ
+fd2411	egg dumplings	เกี๊ยวไข่
+fd2412	egg tofu	เต้าหู้ไข่
+fd2413	gyeran-jjim	ไข่ตุ๋นเกาหลี
+fd2414	ramen egg	ไข่ดองราเม็ง
+fd2415	devilled eggs	เดวิลด์เอ้ก
+fd2416	egg salad	สลัดไข่
+fd2417	frittata	ฟริตตาตา
+fd2418	menemen	เมเนเมน (ไข่คนมะเขือเทศตุรกี)
+fd2419	huevos rancheros	อวยโวสรันเชโรส (ไข่ดาวราดซัลซา)
+fd2420	egg bhurji	ไข่คนเครื่องเทศอินเดีย
+fd2421	son-in-law eggs	ไข่ลูกเขย
+fd2422	telur balado	ไข่ผัดพริกอินโดนีเซีย
+fd2423	egg foo young	ไข่เจียวฟูหยง
+fd2424	plant-based burger patty	เนื้อเบอร์เกอร์จากพืช
+fd2425	vegetarian sausage	ไส้กรอกเจ
+fd2426	vegetarian ham	แฮมเจ
+fd2427	mock duck	เป็ดเจ
+fd2428	plant-based nuggets	นักเก็ตจากพืช
+fd2429	vegetarian floss	หมูหยองเจ
+fd2430	textured soya protein	โปรตีนเกษตร
+fd2431	fried gluten puffs	หมี่กึงทอดพอง
+fd2432	pulled jackfruit	ขนุนอ่อนฉีกแทนเนื้อ
+fd2433	aburaage	อาบุระอาเกะ (เต้าหู้ทอดแผ่นญี่ปุ่น)
+fd2434	smoked tofu	เต้าหู้รมควัน
+fd2435	oncom	อนจม (กากถั่วหมักอินโดนีเซีย)
+fd2436	lemon rice	ข้าวเลมอนอินเดีย
+fd2437	curd rice	ข้าวคลุกโยเกิร์ต
+fd2438	poha	โปฮาผัด (ข้าวเม่าผัดอินเดีย)
+fd2439	mujaddara	มูจัดดารา (ข้าวถั่วเลนทิล)
+fd2440	maqluba	มักลูบา (ข้าวหม้อคว่ำ)
+fd2441	kabsa	ข้าวกับซา
+fd2442	mandi	ข้าวมันดี
+fd2443	mansaf	มันซาฟ (ข้าวแกะซอสโยเกิร์ตจอร์แดน)
+fd2444	tahdig	ตาห์ดิก (ข้าวตังเปอร์เซีย)
+fd2445	sabzi polo	ข้าวสมุนไพรเปอร์เซีย
+fd2446	chickpea pilaf	ข้าวพิลาฟถั่วลูกไก่
+fd2447	thieboudienne	เจบูเจน (ข้าวปลาเซเนกัล)
+fd2448	beshbarmak	เบชบาร์มัก (แผ่นแป้งเนื้อต้มคาซัค)
+fd2449	macarona bechamel	มักกะโรนีอบซอสเบชาเมลอียิปต์
+fd2450	navy-style macaroni	มักกะโรนีเนื้อสับรัสเซีย
+fd2451	chebureki	เชบูเรกี (แป้งทอดไส้เนื้อ)
+fd2452	belyashi	เบลยาชี (แป้งทอดไส้เนื้อหน้าเปิด)
+fd2453	cherry varenyky	วาเรนีกีเชอร์รี
+fd2454	kibbeh	คิบเบห์
+fd2455	spinach fatayer	ฟาตาเยอร์ผักโขม
+fd2456	pastilla	ปาสติยา (พายนกพิราบโมร็อกโก)
+fd2457	kachori	กะโชรี (แป้งทอดไส้ถั่วอินเดีย)
+fd2458	bhatura	บาตูรา (แป้งทอดพองอินเดีย)
+fd2459	garlic naan	แป้งนานกระเทียม
+fd2460	masala dosa	มาซาลาโดซา
+fd2461	besan chilla	แพนเค้กแป้งถั่วลูกไก่อินเดีย
+fd2462	kati roll	กาติโรล
+fd2463	sfiha	สฟีฮา (แป้งอบหน้าเนื้ออาหรับ)
+fd2464	dürüm	ดูรุม (เคบับห่อแป้ง)
+fd2465	balık ekmek	แซนด์วิชปลาตุรกี
+fd2466	Ossetian pie	พายออสเซเตีย
+fd2467	cheese blintzes	บลินต์ซไส้ชีส
+fd2468	banitsa	บานิตซา (พายชีสบัลแกเรีย)
+fd2469	lángos	ลังโกช (แป้งทอดฮังการี)
+fd2470	zapiekanka	ซาเปียกันกา (บาแกตต์หน้าเห็ดชีสโปแลนด์)
+fd2471	bublik	บูบลิก (เบเกิลรัสเซีย)
+fd2472	injera	อินเจรา
+fd2473	Ugandan rolex	โรเล็กซ์ยูกันดา (โรตีม้วนไข่)
+fd2474	bunny chow	บันนีเชา (ขนมปังใส่แกงแอฟริกาใต้)
+fd2475	haleem	ฮาลีม (เนื้อตุ๋นข้าวสาลี)
+fd2476	pumpkin millet porridge	โจ๊กข้าวฟ่างฟักทอง
+fd2477	ugali	อูกาลี (แป้งข้าวโพดกวน)
+fd2478	fufu	ฟูฟู
+fd2479	pounded yam	มันแยมตำ
+fd2480	garri	การี (มันสำปะหลังป่นคั่ว)
+fd2481	attiéké	อัตเชเก (คูสคูสมันสำปะหลัง)
+fd2482	rasam	รสัม (ซุปมะขามพริกไทยอินเดีย)
+fd2483	thukpa	ทุกปา (ก๋วยเตี๋ยวทิเบต)
+fd2484	molokhia	โมโลเคีย (ซุปใบปอกระเจา)
+fd2485	tarhana soup	ซุปทาร์ฮานา
+fd2486	ezogelin soup	ซุปเอโซเกลิน (ซุปเลนทิลแดงตุรกี)
+fd2487	ash reshteh	อัชเรชเตห์ (ซุปเส้นสมุนไพรเปอร์เซีย)
+fd2488	khash	คาช (ซุปตีนวัว)
+fd2489	kharcho	คาร์โช (ซุปเนื้อใส่ข้าวจอร์เจีย)
+fd2490	shurpa	ชูร์ปา (ซุปแกะเอเชียกลาง)
+fd2491	solyanka	โซลยันกา
+fd2492	ukha	อูคา (ซุปปลารัสเซีย)
+fd2493	rassolnik	รัสโซลนิก (ซุปแตงกวาดอง)
+fd2494	okroshka	โอครอชกา (ซุปเย็นควาส)
+fd2495	cold beetroot soup	ซุปบีตรูตเย็น
+fd2496	sorrel soup	ซุปซอร์เรล
+fd2497	sauerkraut soup	ซุปซาวร์เคราต์
+fd2498	żurek	ชูเรก (ซุปไรย์เปรี้ยวโปแลนด์)
+fd2499	meatball soup	ซุปมีตบอล
+fd2500	tarator	ทาราทอร์ (ซุปแตงกวาโยเกิร์ตเย็น)
+fd2501	milk noodle soup	ซุปนมใส่เส้น
+fd2502	egusi soup	ซุปเอกูซี
+fd2503	pepper soup	ซุปพริกไทยแอฟริกาตะวันตก
+fd2504	palm nut soup	ซุปลูกปาล์ม
+fd2505	ful medames	ฟูลเมดาเมส (ถั่วปากอ้าตุ๋นอียิปต์)
+fd2506	fatteh	ฟัตเตห์ (ขนมปังถั่วลูกไก่ราดโยเกิร์ต)
+fd2507	couscous with lamb and vegetables	คูสคูสเนื้อแกะและผัก
+fd2508	kefta tagine	ทาจีนมีตบอล
+fd2509	ghormeh sabzi	กอร์เมห์ซับซี (สตูสมุนไพรเปอร์เซีย)
+fd2510	fesenjan	เฟเซนจาน (สตูไก่วอลนัตทับทิม)
+fd2511	abgoosht	อับกูชต์ (สตูแกะและถั่วเปอร์เซีย)
+fd2512	kuru fasulye	คูรูฟาซุลเย (ถั่วขาวตุ๋นตุรกี)
+fd2513	chakhokhbili	ชาโคคบิลี (ไก่ตุ๋นมะเขือเทศจอร์เจีย)
+fd2514	lobio	โลบิโอ (ถั่วแดงตุ๋นจอร์เจีย)
+fd2515	beef stroganoff	บีฟสโตรกานอฟ
+fd2516	pot-roasted beef with potatoes	เนื้ออบหม้อดินใส่มันฝรั่ง
+fd2517	bigos	บิกอส (สตูกะหล่ำปลีดองโปแลนด์)
+fd2518	chicken paprikash	ไก่ปาปริกาฮังการี
+fd2519	stuffed cabbage rolls	กะหล่ำปลียัดไส้
+fd2520	doro wat	โดโรวัต (สตูไก่เอธิโอเปีย)
+fd2521	shiro wat	ชิโรวัต (ถั่วบดเคี่ยวเอธิโอเปีย)
+fd2522	misir wat	มิซีร์วัต (ถั่วเลนทิลเผ็ดเอธิโอเปีย)
+fd2523	chicken yassa	ไก่ยัสซา (ไก่หัวหอมเลมอน)
+fd2524	efo riro	เอโฟริโร (สตูผักโขมไนจีเรีย)
+fd2525	red red	เรดเรด (ถั่วตุ๋นน้ำมันปาล์มกานา)
+fd2526	chakalaka	ชากาลากา (ผักถั่วรสเผ็ดแอฟริกาใต้)
+fd2527	rogan josh	โรกันจอช (แกงแกะแคชเมียร์)
+fd2528	vindaloo	วินดาลู
+fd2529	dal makhani	ดาลมักขนี (แกงถั่วดำเนย)
+fd2530	rajma	ราชมา (แกงถั่วแดงอินเดีย)
+fd2531	sambar	ซัมบาร์ (แกงถั่วใส่ผัก)
+fd2532	kadhi	กะดี (แกงโยเกิร์ตอินเดีย)
+fd2533	keema	คีมา (แกงเนื้อสับอินเดีย)
+fd2534	nihari	นิฮารี (แกงเนื้อน่องตุ๋น)
+fd2535	egg curry	แกงไข่ต้มอินเดีย
+fd2536	prawn curry	แกงกะหรี่กุ้ง
+fd2537	matar paneer	แกงถั่วลันเตาชีสอินเดีย
+fd2538	paneer butter masala	แกงชีสปาเนียร์เนยมะเขือเทศ
+fd2539	chicken karahi	ไก่คาราฮี
+fd2540	seekh kebab	ซีกเคบับ (เนื้อบดเสียบไม้อินเดีย)
+fd2541	chicken tikka	ไก่ติกก้า
+fd2542	chilli chicken	ไก่ผัดพริกแบบอินเดียจีน
+fd2543	shish tawook	ชิชตาวุก (ไก่หมักโยเกิร์ตเสียบไม้)
+fd2544	joojeh kabab	จูเจห์คาบับ (ไก่หญ้าฝรั่นเสียบไม้)
+fd2545	kabab koobideh	คูบีเดห์ (เนื้อบดเสียบไม้เปอร์เซีย)
+fd2546	Adana kebab	อาดานาเคบับ
+fd2547	İskender kebab	อิสเคนเดร์เคบับ
+fd2548	köfte	เคิฟเต (เนื้อบดปั้นตุรกี)
+fd2549	karnıyarık	คาร์นึยารึก (มะเขือยาวยัดไส้เนื้อสับ)
+fd2550	moussaka	มูซากา
+fd2551	musakhan	มูซาคัน (ไก่อบซูแมคปาเลสไตน์)
+fd2552	kotlety	คอตเลตี (เนื้อบดทอดรัสเซีย)
+fd2553	ćevapi	เชวาปี (ไส้กรอกเนื้อย่างบอลข่าน)
+fd2554	suya	ซูยา (เนื้อเสียบไม้ผงถั่วไนจีเรีย)
+fd2555	piri-piri chicken	ไก่ย่างพิริพิริ
+fd2556	nyama choma	ญามาโชมา (เนื้อย่างเคนยา)
+fd2557	boerewors	บูร์วอร์ส (ไส้กรอกแอฟริกาใต้)
+fd2558	midye dolma	หอยแมลงภู่ยัดไส้ข้าวตุรกี
+fd2559	vobla	วอบลา (ปลาแห้งเค็มรัสเซีย)
+fd2560	smoked sprats in oil	ปลาสแปรตรมควันในน้ำมัน
+fd2561	dressed herring salad	สลัดแฮร์ริงบีตรูตรัสเซีย
+fd2562	stuffed eggs	ไข่ยัดไส้รัสเซีย
+fd2563	baingan bharta	มะเขือเผาบดเครื่องเทศอินเดีย
+fd2564	bhindi masala	กระเจี๊ยบเขียวผัดมาซาลา
+fd2565	jeera aloo	มันฝรั่งผัดยี่หร่า
+fd2566	gobi manchurian	กะหล่ำดอกแมนจูเรียน
+fd2567	fattoush	ฟัตตูช (สลัดขนมปังกรอบเลบานอน)
+fd2568	batata harra	บาตาตาฮาร์รา (มันฝรั่งผัดพริกเลบานอน)
+fd2569	green beans in olive oil	ถั่วแขกตุ๋นน้ำมันมะกอก
+fd2570	imam bayıldı	อิมัมบายึลดึ (มะเขือยาวยัดไส้ผักตุรกี)
+fd2571	shepherd's salad	สลัดคนเลี้ยงแกะตุรกี
+fd2572	çiğ köfte	ชีเคิฟเต (บัลเกอร์ปั้นรสเผ็ดตุรกี)
+fd2573	zaalouk	ซาลูก (มะเขือยาวมะเขือเทศบดโมร็อกโก)
+fd2574	vinegret	วีเนเกรต (สลัดบีตรูตรัสเซีย)
+fd2575	mimosa salad	สลัดมิโมซา
+fd2576	crab stick salad	สลัดปูอัด
+fd2577	Korean-style carrot salad	สลัดแคร์รอตเส้นแบบโครยอ
+fd2578	Shopska salad	สลัดช็อปสกา
+fd2579	eggplant caviar	มะเขือยาวบดปรุงรสรัสเซีย
+fd2580	squash caviar	ซูกินีบดปรุงรสรัสเซีย
+fd2581	sukuma wiki	ซูกูมาวีกี (ผัดคอลลาร์ดเคนยา)
+fd2582	pakora	ปาโกรา (ผักชุบแป้งถั่วทอดอินเดีย)
+fd2583	aloo tikki	อาลูติกกี (มันฝรั่งปั้นทอดอินเดีย)
+fd2584	vada pav	วาดาปาว (เบอร์เกอร์มันฝรั่งอินเดีย)
+fd2585	pav bhaji	ปาวบาจี (ผักบดกับขนมปังอินเดีย)
+fd2586	chole bhature	โชเลบาตูรา (ถั่วลูกไก่กับแป้งทอด)
+fd2587	medu vada	เมดูวาดา (โดนัทถั่วทอดอินเดีย)
+fd2588	dahi vada	ดาฮีวาดา (ถั่วทอดแช่โยเกิร์ต)
+fd2589	papdi chaat	ปัปดีจาต (แผ่นกรอบราดโยเกิร์ต)
+fd2590	paneer tikka	ปาเนียร์ติกก้า
+fd2591	kottu roti	คอตตุโรตี (โรตีสับผัดศรีลังกา)
+fd2592	hawawshi	ฮาวาวชี (ขนมปังอบไส้เนื้ออียิปต์)
+fd2593	kumpir	คุมเปียร์ (มันฝรั่งอบยัดไส้ตุรกี)
+fd2594	baursak	เบาร์ซัก (แป้งทอดคาซัค)
+fd2595	syrniki	ซีร์นิกิ (แพนเค้กชีสสดรัสเซีย)
+fd2596	akara	อาคารา (ถั่วตาดำบดทอด)
+fd2597	moin moin	มอยมอย (ถั่วบดนึ่งไนจีเรีย)
+fd2598	fried sweet plantain	กล้ายสุกทอด
+fd2599	puff-puff	พัฟพัฟ (แป้งทอดแอฟริกาตะวันตก)
+fd2600	mandazi	มันดาซี (โดนัทแอฟริกาตะวันออก)
+fd2601	sev	เซฟ (เส้นแป้งถั่วทอดกรอบอินเดีย)
+fd2602	murukku	มูรุกกู
+fd2603	chivda	จิฟดา (ข้าวเม่าทอดรวมถั่วอินเดีย)
+fd2604	paan	ปาน (หมากพลูอินเดีย)
+fd2605	sushki	ซูชกี (ขนมปังวงกรอบรัสเซีย)
+fd2606	rye croutons	ขนมปังไรย์กรอบรสกระเทียม
+fd2607	chin chin	ชินชิน (แป้งทอดกรอบแอฟริกาตะวันตก)
+fd2608	maamoul	มามูล (คุกกี้ไส้อินทผลัม)
+fd2609	ghraybeh	โกรย์เบห์ (คุกกี้เนยกีอาหรับ)
+fd2610	basbousa	บัสบูซา (เค้กเซโมลินาแช่น้ำเชื่อม)
+fd2611	qatayef	กาตาเยฟ (แพนเค้กสอดไส้รอมฎอน)
+fd2612	chebakia	เชบาเกีย (ขนมงาทอดน้ำผึ้งโมร็อกโก)
+fd2613	jalebi	จาเลบี
+fd2614	lokma	ล็อกมา (แป้งทอดน้ำเชื่อมตุรกี)
+fd2615	chak-chak	ชัคชัค (แป้งทอดคลุกน้ำผึ้งรัสเซีย)
+fd2616	angel wings	แองเจิลวิงส์ (แป้งแผ่นทอดโรยน้ำตาล)
+fd2617	bird's milk cake	เค้กนมนก
+fd2618	kartoshka cake	เค้กคาร์โตชกา
+fd2619	pryanik	ปรียานิก (ขนมปังขิงรัสเซีย)
+fd2620	vatrushka	วาตรุชกา (ขนมปังหน้าชีสสดรัสเซีย)
+fd2621	tvorog zapekanka	ชีสสดอบรัสเซีย
+fd2622	sharlotka	ชาร์ลอตกา (เค้กแอปเปิลรัสเซีย)
+fd2623	oreshki	โอเรชกี (คุกกี้วอลนัตไส้นมข้น)
+fd2624	kulich	คูลิช (ขนมปังอีสเตอร์รัสเซีย)
+fd2625	pączki	ปอนช์กี (โดนัทโปแลนด์)
+fd2626	poppy seed roll	โรลเมล็ดฝิ่น
+fd2627	babka	บาบกา
+fd2628	chimney cake	ชิมนีย์เค้ก
+fd2629	milk tart	ทาร์ตนมแอฟริกาใต้
+fd2630	kulfi	กุลฟี (ไอศกรีมอินเดีย)
+fd2631	ras malai	ราสมาไล
+fd2632	gajar ka halwa	ฮัลวาแคร์รอตอินเดีย
+fd2633	sooji halwa	ฮัลวาเซโมลินาอินเดีย
+fd2634	muhallebi	มูฮัลเลบี (พุดดิ้งนมตะวันออกกลาง)
+fd2635	sütlaç	ซุตลัช (พุดดิ้งข้าวอบตุรกี)
+fd2636	ashure	อาชูเร (พุดดิ้งโนอาห์ตุรกี)
+fd2637	dondurma	ไอศกรีมตุรกี
+fd2638	umm ali	อุมม์อาลี (พุดดิ้งขนมปังอียิปต์)
+fd2639	paskha	ปัสฮา (ขนมชีสอีสเตอร์รัสเซีย)
+fd2640	barfi	บาร์ฟี (ขนมนมกวนอินเดีย)
+fd2641	kaju katli	กาจูกัตลี (ขนมเม็ดมะม่วงหิมพานต์อินเดีย)
+fd2642	besan laddu	ลัดดูแป้งถั่วลูกไก่
+fd2643	soan papdi	โซอันปาปดี (ขนมเส้นไหมอินเดีย)
+fd2644	pişmaniye	พิชมานิเย (สายไหมตุรกี)
+fd2646	zefir	เซฟีร์ (มาร์ชเมลโลว์ผลไม้รัสเซีย)
+fd2647	krówki	ครูฟกี (ทอฟฟี่นมโปแลนด์)
+fd2648	sirene	ชีสขาวบัลแกเรีย
+fd2649	kashkaval	ชีสคัชคาวัล
+fd2650	chechil	เชชิล (ชีสเส้นถักรมควัน)
+fd2652	falooda	ฟาลูดา
+fd2653	turmeric milk	นมขมิ้น
+fd2654	sahlab	ซาห์ลับ (นมร้อนผงรากกล้วยไม้)
+fd2655	noon chai	ชาชมพูแคชเมียร์
+fd2656	Turkish tea	ชาตุรกี
+fd2657	Arabic coffee	กาแฟอาหรับ
+fd2658	South Indian filter coffee	กาแฟกรองอินเดียใต้
+fd2661	lemon mint juice	น้ำเลมอนมินต์
+fd2662	West African ginger drink	น้ำขิงแอฟริกาตะวันตก
+fd2663	sbiten	สบีเทน (น้ำผึ้งเครื่องเทศร้อนรัสเซีย)
+fd2664	fireweed tea	ชาไฟร์วีด
+fd2665	birch sap	น้ำเลี้ยงต้นเบิร์ช
+fd2666	tarragon soda	น้ำอัดลมทาร์รากอน
+fd2667	boza	โบซา (เครื่องดื่มธัญพืชหมัก)
+fd2668	slivovitz	สลิโววิตซ์ (บรั่นดีพลัม)
+fd2669	şalgam	ชัลกัม (น้ำเทอร์นิปดองตุรกี)
+fd2670	pink pickled turnips	เทอร์นิปดองสีชมพู
+fd2671	pickled tomatoes	มะเขือเทศดอง
+fd2673	muhammara	มูฮัมมารา (ดิปพริกหวานวอลนัต)
+fd2674	zhug	ซฮุก (ซอสพริกเขียวเยเมน)
+fd2675	baobab fruit	ผลเบาบับ
+fd2676	berbere	เบอร์เบเร (เครื่องเทศเอธิโอเปีย)
+fd2677	chana dal	ถั่วลูกไก่ผ่าซีก
+fd2678	pigeon peas	ถั่วมะแฮะ
+fd2679	egusi seeds	เมล็ดเอกูซี
+fd2681	teff	เทฟฟ์
+fd2682	vermicelli noodles	เส้นหมี่ข้าวสาลีเส้นเล็ก
+fd2683	drumstick pods	ฝักมะรุม
+fd2684	bottle gourd	น้ำเต้า
+fd2685	jute leaves	ใบปอกระเจา
+fd2686	grass carp	ปลาเฉา
+fd2687	crucian carp	ปลาจี้
+fd2688	bighead carp	ปลาซ่ง
+fd2689	mandarin fish	ปลากุ้ยอวี๋
+fd2690	Wuchang bream	ปลาอู่ชาง
+fd2691	snakehead fish	ปลาช่อน
+fd2692	ricefield eel	ปลาไหลนา
+fd2693	pomfret	ปลาจะละเม็ด
+fd2694	grouper	ปลาเก๋า
+fd2695	turbot	ปลาเทอร์บอต
+fd2696	halibut	ปลาฮาลิบัต
+fd2697	plaice	ปลาเพลซ
+fd2698	tongue sole	ปลายอดม่วง
+fd2699	Spanish mackerel	ปลาอินทรี
+fd2700	horse mackerel	ปลาหางแข็ง
+fd2701	yellowtail	ปลาบุริ
+fd2702	skipjack tuna	ปลาโอแถบ
+fd2703	red snapper	ปลากะพงแดง
+fd2704	grey mullet	ปลากระบอก
+fd2705	swordfish	ปลากระโทงดาบ
+fd2706	monkfish	ปลามังก์ฟิช
+fd2707	haddock	ปลาแฮดด็อก
+fd2708	Alaska pollock	ปลาอะแลสกาพอลล็อก
+fd2709	hake	ปลาเฮก
+fd2710	black cod	ปลาหิมะ
+fd2711	capelin (shishamo)	ปลาไข่
+fd2712	milkfish	ปลานวลจันทร์ทะเล
+fd2713	pangasius	ปลาสวาย
+fd2714	barramundi	ปลากะพงขาว
+fd2715	rohu	ปลายี่สกเทศ
+fd2716	hilsa	ปลาตะลุมพุก
+fd2717	sturgeon	ปลาสเตอร์เจียน
+fd2718	zander	ปลาแซนเดอร์
+fd2719	freshwater perch	ปลาเพิร์ชน้ำจืด
+fd2720	smelt	ปลาสเมลต์
+fd2721	icefish	ปลาข้าวสารจีน
+fd2722	gilt-head bream	ปลาซีบรีมหัวทอง
+fd2723	bluefish	ปลาบลูฟิช
+fd2724	Atlantic bonito	ปลาโบนิโตแอตแลนติก
+fd2725	stingray	ปลากระเบนทะเล
+fd2726	smoked eel	ปลาไหลรมควัน
+fd2727	smoked mackerel	แมกเคอเรลรมควัน
+fd2728	smoked trout	ปลาเทราต์รมควัน
+fd2729	smoked sprats	ปลาสแปรตรมควัน
+fd2730	gravlax	กราฟแลกซ์ (แซลมอนหมักผักชีลาว)
+fd2731	sardines in tomato sauce	ซาร์ดีนในซอสมะเขือเทศ
+fd2732	tinned mackerel	แมกเคอเรลกระป๋อง
+fd2733	tinned salmon	แซลมอนกระป๋อง
+fd2735	tinned cod liver	ตับปลาคอดกระป๋อง
+fd2737	salted cod roe (tarako)	ทาราโกะ (ไข่ปลาคอดเค็ม)
+fd2738	bottarga	บอตตาร์กา (ไข่ปลาแห้ง)
+fd2739	matjes herring	มาทเยส (แฮร์ริงหมักเนื้อนุ่ม)
+fd2740	salted herring	ปลาแฮร์ริงเค็ม
+fd2742	stockfish	สต็อกฟิช (ปลาคอดตากแห้ง)
+fd2743	dried pollock (hwangtae)	ฮวังแท (ปลาพอลล็อกแห้งเกาหลี)
+fd2744	dried anchovies	ปลากะตักแห้ง
+fd2745	conger eel	ปลาไหลทะเล
+fd2746	mud carp	ปลาหลิง
+fd2747	sprat	ปลาสแปรต
+fd2748	anchovies in vinegar (boquerones)	โบเกโรเนส (แอนโชวีดองน้ำส้มสเปน)
+fd2749	pla ra	ปลาร้า
+fd2750	anchovy paste	แอนโชวีบด
+fd2751	chikuwa	จิกุวะ
+fd2752	kamaboko	คามาโบโกะ
+fd2753	fish sausage	ไส้กรอกปลา
+fd2754	Fuzhou stuffed fish balls	ลูกชิ้นปลาสอดไส้ฝูโจว
+fd2755	crispy fried fish skin	หนังปลาทอดกรอบ
+fd2756	fish crackers (kerupuk ikan)	ข้าวเกรียบปลา
+fd2757	tiger prawn	กุ้งกุลาดำ
+fd2758	sweet shrimp (amaebi)	กุ้งหวานญี่ปุ่น
+fd2759	northern prawn	กุ้งน้ำเย็นแอตแลนติก
+fd2760	small river shrimp	กุ้งฝอย
+fd2761	giant river prawn	กุ้งแม่น้ำ
+fd2762	brown shrimp	กุ้งบราวน์ชริมป์
+fd2763	langoustine	กุ้งแลงกูสทีน
+fd2764	swimming crab	ปูม้า
+fd2765	mud crab	ปูทะเล
+fd2766	brown crab	ปูบราวน์แคร็บ
+fd2767	snow crab	ปูหิมะ
+fd2768	soft-shell crab	ปูนิ่ม
+fd2769	blood cockles	หอยแครง
+fd2770	freshwater clams	หอยกาบน้ำจืด
+fd2771	pen shell scallop	หอยจอบ
+fd2772	surf clam	หอยปีกนก
+fd2773	whelk	หอยสังข์
+fd2774	babylon snail	หอยหวาน
+fd2775	baby octopus	หมึกยักษ์ตัวเล็ก
+fd2776	baby squid	หมึกกล้วยตัวเล็ก
+fd2777	tiny dried shrimp	เคยแห้ง
+fd2778	dried cuttlefish	หมึกกระดองแห้ง
+fd2779	salted fermented shrimp (saeujeot)	กุ้งเคยดองเค็มเกาหลี
+fd2780	prawn balls	ลูกชิ้นกุ้ง
+fd2781	cuttlefish balls	ลูกชิ้นปลาหมึก
+fd2783	sweet and sour fish	ปลาเปรี้ยวหวาน
+fd2784	West Lake fish in vinegar sauce	ปลาซอสเปรี้ยวซีหู
+fd2785	fish fillets in tomato broth	เนื้อปลาต้มซุปมะเขือเทศ
+fd2787	steamed hairy crab	ปูขนนึ่ง
+fd2788	drunken crab	ปูดองเหล้า
+fd2789	stir-fried squid	ผัดปลาหมึก
+fd2790	steamed egg with clams	ไข่ตุ๋นหอยลาย
+fd2791	yusheng raw fish salad	ยำปลาดิบตรุษจีน (หยี่ซัง)
+fd2792	salt-grilled fish (shioyaki)	ปลาย่างเกลือ
+fd2793	teriyaki yellowtail	ปลาบุริเทริยากิ
+fd2794	fish simmered in sweet soy (nitsuke)	ปลาต้มซีอิ๊วญี่ปุ่น
+fd2795	breaded fried horse mackerel (aji fry)	ปลาหางแข็งชุบเกล็ดขนมปังทอด
+fd2797	spicy stir-fried octopus (nakji bokkeum)	หมึกยักษ์ผัดเผ็ดเกาหลี
+fd2798	spicy braised ribbonfish (galchi jorim)	ปลาดาบเงินต้มเผ็ดเกาหลี
+fd2799	grilled mackerel	ปลาซาบะย่าง
+fd2800	stir-fried dried anchovies (myeolchi bokkeum)	ปลากะตักแห้งผัดหวานเกาหลี
+fd2801	stir-fried fish cake (eomuk bokkeum)	ผัดออมุก
+fd2803	pulpo a la gallega	หมึกยักษ์กาลิเซีย
+fd2804	fried small fish (pescaíto frito)	ปลาเล็กทอดสเปน
+fd2805	fish escabeche	ปลาทอดหมักน้ำส้มสายชู
+fd2806	aguachile	อากวาชิเล (กุ้งดิบแช่น้ำมะนาวพริก)
+fd2807	Mexican shrimp cocktail	ค็อกเทลกุ้งเม็กซิโก
+fd2808	grilled sardines	ปลาซาร์ดีนย่าง
+fd2809	moules marinières	หอยแมลงภู่อบไวน์ขาว
+fd2810	moules-frites	หอยแมลงภู่กับเฟรนช์ฟรายส์
+fd2811	sole meunière	ปลาลิ้นหมาทอดเนย
+fd2812	brandade	บร็องดาด (ปลาคอดเค็มบด)
+fd2813	fritto misto di mare	ซีฟู้ดรวมทอดอิตาลี
+fd2814	masala fish fry	ปลาทอดมาซาลา
+fd2815	fish tikka	ปลาติกก้า
+fd2816	masgouf	มัสกูฟ (ปลาย่างอิรัก)
+fd2817	ikan bakar	อีกันบาการ์ (ปลาย่างอินโดนีเซีย)
+fd2818	pepes ikan	ปลาย่างเครื่องแกงห่อใบตองอินโดนีเซีย
+fd2819	pecel lele	ปลาดุกทอดซัมบัล
+fd2820	sambal prawns	กุ้งผัดซัมบัล
+fd2821	Thai steamed fish with lime	ปลานึ่งมะนาว
+fd2823	yum talay	ยำทะเล
+fd2824	bacalhau à Brás	ปลาคอดเค็มผัดไข่โปรตุเกส
+fd2825	bacalhau com natas	ปลาคอดเค็มอบครีม
+fd2827	fish in aspic (zalivnaya ryba)	ปลาในวุ้นเย็น
+fd2828	fish cutlets (kotlety)	เนื้อปลาบดทอดรัสเซีย
+fd2829	herring in cream sauce	ปลาแฮร์ริงซอสครีม
+fd2831	fried mussels (midye tava)	หอยแมลงภู่ชุบแป้งทอด
+fd2832	fried anchovies (hamsi tava)	แอนโชวีทอดตุรกี
+fd2833	grilled octopus	หมึกยักษ์ย่าง
+fd2834	salt-baked fish	ปลาอบเกลือ
+fd2835	shrimp casserole (karides güveç)	กุ้งอบหม้อดินตุรกี
+fd2836	fish pie	พายปลา
+fd2837	potato fishcakes	ปลาบดผสมมันฝรั่งทอด
+fd2838	prawn cocktail	ค็อกเทลกุ้ง
+fd2839	crab cakes	แคร็บเค้ก
+fd2840	tuna salad	สลัดทูน่า
+fd2841	seafood boil	ซีฟู้ดต้มเครื่องเทศแบบเคจัน
+fd2842	spicy fish stew (maeuntang)	แมอุนทัง (ซุปปลาเผ็ดเกาหลี)
+fd2843	dried pollock soup (bugeoguk)	พูกอกุก (ซุปปลาพอลล็อกแห้ง)
+fd2844	fish cake soup (eomuk tang)	ซุปออมุก
+fd2845	miso soup with clams	ซุปมิโสะหอยลาย
+fd2846	moqueca	โมเกกา (สตูปลาบราซิล)
+fd2847	caldeirada	กัลเดราดา (สตูปลาโปรตุเกส)
+fd2848	fish tagine with chermoula	ทาจีนปลา
+fd2849	seafood hotpot	หม้อไฟทะเล
+fd2850	Bengali mustard fish curry	แกงปลามัสตาร์ดเบงกอล
+fd2851	asam pedas fish	อาซัมเปอดัส (แกงส้มปลามลายู)
+fd2852	maki rolls	มากิซูชิ
+fd2853	chirashi sushi	ชิราชิซูชิ
+fd2854	California roll	แคลิฟอร์เนียโรล
+fd2855	tempura rice bowl (tendon)	ข้าวหน้าเทมปุระ
+fd2856	tuna mayonnaise rice ball	ข้าวปั้นทูน่ามายองเนส
+fd2857	raw fish bibimbap (hoedeopbap)	ข้าวยำปลาดิบเกาหลี
+fd2858	poke bowl	โปเกโบวล์
+fd2859	prawn fried rice	ข้าวผัดกุ้ง
+fd2860	fried rice with salted fish and chicken	ข้าวผัดปลาเค็มไก่
+fd2861	black rice with squid ink (arroz negro)	ข้าวหมึกดำสเปน
+fd2862	seafood risotto	ริซอตโตซีฟู้ด
+fd2863	arroz de marisco	ข้าวซีฟู้ดโปรตุเกส
+fd2864	sayadieh	ซายาดิเยห์ (ข้าวปลาอาหรับ)
+fd2865	prawn biryani	ข้าวหมกกุ้ง
+fd2866	jambalaya	จัมบาลายา
+fd2867	prawn wonton noodles	บะหมี่เกี๊ยวกุ้ง
+fd2868	fish ball noodles	ก๋วยเตี๋ยวลูกชิ้นปลา
+fd2869	clam glass noodles	วุ้นเส้นหอยลาย
+fd2871	clam knife-cut noodles (bajirak kalguksu)	คัลกุกซูหอยลาย
+fd2872	spaghetti with clams (vongole)	สปาเกตตีหอยลาย
+fd2873	seafood spaghetti	สปาเกตตีซีฟู้ด
+fd2874	tuna pasta bake	พาสต้าทูน่าอบ
+fd2875	fideuà	ฟิเดวา (พาสต้าซีฟู้ดสเปน)
+fd2876	Spanish mackerel dumplings	เกี๊ยวจีนไส้ปลาอินทรี
+fd2877	crab roe soup dumplings	เสี่ยวหลงเปาไข่ปู
+fd2878	tuna sandwich	แซนด์วิชทูน่า
+fd2879	bagel with smoked salmon	เบเกิลแซลมอนรมควัน
+fd2880	lobster roll	ล็อบสเตอร์โรล
+fd2881	herring sandwich (Fischbrötchen)	แซนด์วิชปลาแฮร์ริง
+fd2882	fish tacos	ทาโก้ปลา
+fd2883	tuna empanada	เอมปานาดาทูน่า
+fd2884	rasstegai	ราสเตไก (พายปลารัสเซีย)
+fd2885	blini with caviar	บลินีหน้าคาเวียร์
+fd2886	prawn toast	ขนมปังหน้ากุ้ง
+fd2888	griddled squid skewers	ปลาหมึกเสียบไม้ย่างกระทะร้อน
+fd2889	acarajé	อาการาเฌ (ถั่วทอดไส้กุ้งบราซิล)
+fd2890	fish burger	เบอร์เกอร์ปลา
+fd2891	garlic scapes	ก้านดอกกระเทียม
+fd2892	blanched garlic shoots	ต้นกระเทียมเหลือง
+fd2893	Chinese chive flowers	ดอกกุยช่าย
+fd2894	rakkyo bulbs	หัวรัคเคียว
+fd2895	wild Chinese garlic	กระเทียมป่าจีน
+fd2896	Mongolian chives	กุยช่ายมองโกเลีย
+fd2897	single-clove garlic	กระเทียมโทน
+fd2898	black garlic	กระเทียมดำ
+fd2899	sweet onion	หอมหัวใหญ่หวาน
+fd2900	ramps	แรมป์ (กระเทียมป่าอเมริกาเหนือ)
+fd2901	calçots	กัลซ็อต (ต้นหอมย่างกาตาลัน)
+fd2902	Shanghai bok choy	กวางตุ้งฮ่องเต้
+fd2903	baby pak choi greens	ต้นอ่อนกวางตุ้งฮ่องเต้
+fd2904	tatsoi	กวางตุ้งทัตซอย
+fd2905	purple choy sum	กวางตุ้งม่วง
+fd2906	broccoli rabe	บรอกโคลีราบ
+fd2907	baby mustard buds	ผักกาดหน่อเอ๋อร์ไช่
+fd2908	fresh mustard stem	หัวผักกาดก้านสด
+fd2909	root mustard	หัวผักกาดเขียว
+fd2910	heading mustard	ผักกาดเขียวปลี
+fd2911	pointed cabbage	กะหล่ำปลีหัวแหลม
+fd2912	savoy cabbage	กะหล่ำปลีซาวอย
+fd2913	spring greens	กะหล่ำใบฤดูใบไม้ผลิ
+fd2914	collard greens	ผักคอลลาร์ด
+fd2915	cavolo nero	เคลดำอิตาลี
+fd2916	purple sprouting broccoli	บรอกโคลีม่วงแตกยอด
+fd2917	loose-curd cauliflower	กะหล่ำดอกช่อโปร่ง
+fd2918	mizuna	ผักมิซูนะ
+fd2919	komatsuna	ผักโคมัตสึนะ
+fd2920	radish greens	ใบหัวไชเท้า
+fd2921	green radish	หัวไชเท้าเขียว
+fd2922	watermelon radish	หัวไชเท้าไส้แดง
+fd2923	chonggak radish	หัวไชเท้าชงกักเกาหลี
+fd2924	swede	สวีด (หัวรูตาบากา)
+fd2925	radish sprouts	ต้นอ่อนหัวไชเท้า
+fd2926	broccoli sprouts	ต้นอ่อนบรอกโคลี
+fd2927	wild rocket	ร็อกเกตป่า
+fd2928	frozen broccoli	บรอกโคลีแช่แข็ง
+fd2929	eddoes	เผือกหัวเล็ก
+fd2930	betel-nut taro	เผือกหอม
+fd2931	ube	มันเลือด
+fd2932	honey sweet potato	มันหวานฉ่ำน้ำผึ้ง
+fd2933	white-fleshed sweet potato	มันเทศเนื้อขาว
+fd2934	waxy potato	มันฝรั่งเนื้อเหนียว
+fd2935	purple potato	มันฝรั่งสีม่วง
+fd2936	chuño	ชูโญ (มันฝรั่งแช่แข็งแห้งแอนดีส)
+fd2937	instant mashed potato	มันบดสำเร็จรูป
+fd2938	frozen chips	เฟรนช์ฟรายส์แช่แข็ง
+fd2939	baby carrots	เบบี้แคร์รอต
+fd2940	purple carrot	แคร์รอตม่วง
+fd2941	arrowroot	หัวสาคู
+fd2942	kudzu root	รากคุดสุ
+fd2943	yacon	บัวหิมะ (ยาคอน)
+fd2944	arracacha	อาร์ราคาชา
+fd2945	oca	โอคา
+fd2946	salsify	ซัลซิฟาย
+fd2947	parsley root	รากพาร์สลีย์
+fd2948	lotus rootlets	ไหลบัว
+fd2949	Chinese artichoke	โชโรงิ (อาร์ติโชกจีน)
+fd2950	bellflower root	รากโทราจี
+fd2951	yam bulbils	ลูกมันภูเขา
+fd2952	dried Chinese yam slices	ห่วยซัว
+fd2953	dried shredded daikon	หัวไชเท้าเส้นตากแห้ง
+fd2954	winter bamboo shoots	หน่อไม้ฤดูหนาว
+fd2955	spring bamboo shoots	หน่อไม้ฤดูใบไม้ผลิ
+fd2956	dried bamboo shoots	หน่อไม้แห้ง
+fd2957	tinned bamboo shoots	หน่อไม้กระป๋อง
+fd2958	menma	เมนมะ (หน่อไม้ใส่ราเม็ง)
+fd2959	beefsteak tomato	มะเขือเทศบีฟสเต๊ก
+fd2960	plum tomato	มะเขือเทศโรมา
+fd2961	heirloom tomato	มะเขือเทศพันธุ์พื้นเมือง
+fd2962	tinned tomatoes	มะเขือเทศกระป๋อง
+fd2963	tomatillo	โทมาทิโย
+fd2964	yellow bell pepper	พริกหวานเหลือง
+fd2965	roasted peppers in a jar	พริกหวานย่างบรรจุขวด
+fd2966	piquillo peppers	พริกปิกิโย
+fd2967	long Chinese aubergine	มะเขือยาวจีน
+fd2968	round aubergine	มะเขือม่วงลูกกลม
+fd2969	Thai eggplant	มะเขือเปราะ
+fd2970	pea eggplant	มะเขือพวง
+fd2971	jiló	มะเขือขมจิโล
+fd2972	dried aubergine shells	มะเขือยาวตากแห้ง
+fd2973	ridge gourd	บวบเหลี่ยม
+fd2974	snake gourd	บวบงู
+fd2975	ivy gourd	ลูกตำลึง
+fd2976	pointed gourd	พาร์วัล (บวบแหลมอินเดีย)
+fd2977	tinda	ทินดา (แตงกลมอินเดีย)
+fd2978	white bitter melon	มะระขาว
+fd2979	kanpyo	คัมเปียว (น้ำเต้าแห้งญี่ปุ่น)
+fd2980	pattypan squash	ฟักทองแพตตีแพน
+fd2981	spaghetti squash	ฟักทองสปาเกตตี
+fd2982	red kuri squash	ฟักทองเรดคุริ
+fd2983	tinned pumpkin purée	ฟักทองบดกระป๋อง
+fd2984	English cucumber	แตงกวายาวอังกฤษ
+fd2985	northern Chinese field cucumber	แตงกวาพันธุ์จีนเหนือ
+fd2986	old cucumber	แตงกวาแก่
+fd2987	snake melon	แตงงู
+fd2988	maxixe	มาชีชี (แตงกวาหนามบราซิล)
+fd2989	waxy corn	ข้าวโพดข้าวเหนียว
+fd2990	vacuum-packed corn cob	ข้าวโพดฝักสุกแพ็กสุญญากาศ
+fd2991	frozen sweetcorn	ข้าวโพดหวานแช่แข็ง
+fd2992	tinned hominy	ข้าวโพดโฮมินีกระป๋อง
+fd2993	choclo	โชโกล (ข้าวโพดเมล็ดใหญ่เปรู)
+fd2994	frozen peas	ถั่วลันเตาแช่แข็ง
+fd2995	sugar snap peas	ถั่วลันเตาหวาน
+fd2996	haricots verts	ถั่วแขกฝรั่งเศสฝักเล็ก
+fd2997	wax beans	ถั่วแขกเหลือง
+fd2998	romano beans	ถั่วแขกฝักแบน
+fd2999	northeast Chinese fat beans	ถั่วแขกฝักอวบจีนเหนือ
+fd3000	runner beans	ถั่วรันเนอร์
+fd3001	tinned green beans	ถั่วแขกกระป๋อง
+fd3002	dried long beans	ถั่วฝักยาวตากแห้ง
+fd3003	hyacinth beans	ถั่วแปบ
+fd3004	winged beans	ถั่วพู
+fd3005	romaine lettuce	ผักกาดคอส
+fd3006	butterhead lettuce	ผักสลัดบัตเตอร์เฮด
+fd3007	little gem lettuce	เบบี้คอส
+fd3008	lamb's lettuce	ผักแลมส์เลตทูซ
+fd3009	radicchio	ราดิกคิโอ
+fd3010	Belgian endive	เอนไดฟ์เบลเยียม
+fd3011	escarole	เอสคาโรล
+fd3012	celtuce leaves	ใบผักกาดก้าน
+fd3013	dried celtuce stems	ก้านผักก้งไช่แห้ง
+fd3014	ice plant	ผักไอซ์แพลนต์
+fd3015	baby spinach	เบบี้สปิแนช
+fd3016	frozen spinach	ปวยเล้งแช่แข็ง
+fd3017	beet greens	ใบบีตรูต
+fd3018	red amaranth	ผักโขมแดง
+fd3019	Okinawan spinach	ผักโขมโอกินาวา
+fd3020	katuk	ผักหวานบ้าน
+fd3021	cassava leaves	ใบมันสำปะหลัง
+fd3022	papaya leaves	ใบมะละกอ
+fd3023	taro leaves	ใบเผือก
+fd3024	pumpkin vine tips	ยอดฟักทอง
+fd3025	moringa leaves	ใบมะรุม
+fd3026	fresh fenugreek leaves	ใบลูกซัดสด
+fd3027	gongura	ใบกระเจี๊ยบ
+fd3028	water snowflake stems	สายบัวบา
+fd3029	water shield	ผักฉุนไช่ (บัวเมือก)
+fd3030	cardoon	คาร์ดูน
+fd3031	Chinese celery	ขึ้นฉ่ายจีน
+fd3032	water dropwort	ผักชีล้อม
+fd3033	seleng wormwood stems	ก้านผักหลูเฮา
+fd3034	Nanking chrysanthemum leaves	ใบเบญจมาศหนานจิง
+fd3035	bur clover greens	ผักโคลเวอร์เซี่ยงไฮ้
+fd3036	jambu	ใบผักคราดหัวแหวน
+fd3037	white asparagus	หน่อไม้ฝรั่งขาว
+fd3038	samphire	แซมไฟร์
+fd3039	agretti	อะเกรตตี
+fd3040	cattail shoots	หน่อธูปฤาษี
+fd3041	fennel bulb	หัวเฟนเนล
+fd3042	artichoke hearts in oil	อาร์ติโชกในน้ำมัน
+fd3043	caperberries	ผลเคเปอร์ดอง
+fd3044	black bean sprouts	ถั่วดำงอก
+fd3045	alfalfa sprouts	ต้นอ่อนอัลฟัลฟา
+fd3046	peanut sprouts	ถั่วลิสงงอก
+fd3047	microgreens	ไมโครกรีน
+fd3048	Kalamata olives	มะกอกคาลามาตา
+fd3049	stuffed olives	มะกอกยัดไส้
+fd3050	dried vegetable flakes	ผักอบแห้ง
+fd3051	portobello mushroom	เห็ดพอร์โทเบลโล
+fd3052	chestnut mushroom	เห็ดแชมปิญองสีน้ำตาล
+fd3053	phoenix oyster mushroom	เห็ดนางฟ้า
+fd3054	golden oyster mushroom	เห็ดนางรมทอง
+fd3055	white beech mushroom	เห็ดชิเมจิขาว
+fd3056	seafood mushroom	เห็ดซีฟู้ด
+fd3057	almond mushroom	เห็ดอะกาบิคุส
+fd3058	honey mushroom	เห็ดน้ำผึ้ง
+fd3059	saffron milk cap	เห็ดมันสน
+fd3060	bluing bolete	เห็ดตับเต่าสีฟ้า
+fd3061	ganba fungus	เห็ดกานปายูนนาน
+fd3062	desert truffle	ทรัฟเฟิลทะเลทราย
+fd3063	cordyceps flowers	เห็ดถั่งเช่าสีทอง
+fd3064	golden ear fungus	เห็ดหูหนูทอง
+fd3065	nostoc	เห็ดลาบ
+fd3066	fat choy	สาหร่ายเส้นผม (ฮวกฉ่าย)
+fd3067	tinned mushrooms	เห็ดกระป๋อง
+fd3068	crispy shiitake chips	เห็ดหอมอบกรอบ
+fd3069	lima beans	ถั่วลิมา
+fd3070	cannellini beans	ถั่วขาวแคนเนลลินี
+fd3071	navy beans	ถั่วขาวเมล็ดเล็ก
+fd3072	pinto beans	ถั่วพินโต
+fd3073	carioca beans	ถั่วคาริโอกา
+fd3074	borlotti beans	ถั่วบอร์ล็อตติ
+fd3075	gigantes beans	ถั่วขาวเมล็ดยักษ์กรีก
+fd3076	black-eyed peas	ถั่วตาดำ
+fd3077	green lentils	ถั่วเลนทิลเขียว
+fd3078	Puy lentils	ถั่วเลนทิลปุย
+fd3079	dried peas	ถั่วลันเตาแห้ง
+fd3080	split peas	ถั่วลันเตาผ่าซีก
+fd3081	dried fava beans	ถั่วปากอ้าแห้ง
+fd3082	mushy peas	ถั่วลันเตาบดอังกฤษ
+fd3083	refried beans	ถั่วบดผัดเม็กซิโก
+fd3084	baked beans in tomato sauce	ถั่วอบซอสมะเขือเทศ
+fd3085	tinned chickpeas	ถั่วลูกไก่กระป๋อง
+fd3086	tinned kidney beans	ถั่วแดงหลวงกระป๋อง
+fd3087	tinned mixed beans	ถั่วรวมกระป๋อง
+fd3088	dried mixed beans	ถั่วแห้งรวม
+fd3090	Indian aster greens	ผักหม่าหลาน
+fd3091	lamb's quarters	ผักแลมส์ควอเตอร์
+fd3092	sow thistle	ผักโซว์ทิสเซิล
+fd3093	cudweed	หญ้าชูวี่เฉ่า
+fd3094	elm seeds	เมล็ดเอล์มอ่อน
+fd3096	mallow leaves	ใบมัลโลว์
+fd3097	aralia shoots	ยอดอะราเลีย
+fd3098	fuki stalks	ก้านฟุกิ
+fd3099	ostrich fern fiddleheads	ยอดเฟิร์นออสตริช
+fd3100	vegetable fern	ผักกูด
+fd3101	cha-om	ชะอม
+fd3102	gotu kola	ใบบัวบก
+fd3103	flat-leaf parsley	พาร์สลีย์ใบแบน
+fd3104	curly parsley	พาร์สลีย์ใบหยิก
+fd3105	dried oregano	ออริกาโนแห้ง
+fd3106	dried mint	มินต์แห้ง
+fd3107	huacatay	อัวกาไต (มินต์ดำเปรู)
+fd3108	holy basil	กะเพรา
+fd3109	lemon basil	แมงลัก
+fd3110	rice paddy herb	ผักแขยง
+fd3111	mitsuba	มิตสึบะ
+fd3112	red shiso	ชิโสะแดง
+fd3113	wild betel leaf	ใบชะพลู
+fd3114	betel leaf	ใบพลู
+fd3115	coriander root	รากผักชี
+fd3116	salam leaves	ใบสาลัมอินโดนีเซีย
+fd3117	epazote	เอปาโซเต
+fd3118	hoja santa	โอฮาซานตา
+fd3119	long green pepper	พริกหนุ่ม
+fd3120	twisted green chilli	พริกเขียวเกลียว
+fd3121	Hangzhou pepper	พริกหางโจว
+fd3122	thin long chilli	พริกชี้ฟ้าเส้นยาว
+fd3123	shishito peppers	พริกชิชิโตะ
+fd3124	erjingtiao chilli	พริกเอ้อร์จิงเถียว
+fd3125	jalapeño	พริกฮาลาเปโญ
+fd3126	poblano	พริกโปบลาโน
+fd3127	Scotch bonnet	พริกสกอตช์บอนเน็ต
+fd3128	ají amarillo	พริกอาฮีอามาริโย
+fd3129	pepperoncini	พริกเปปเปอรอนชินี
+fd3130	young ginger	ขิงอ่อน
+fd3131	myoga	เมียวงะ (ขิงญี่ปุ่น)
+fd3132	fingerroot	กระชาย
+fd3133	fresh turmeric	ขมิ้นสด
+fd3134	suan cai	ผักกาดขาวดองเปรี้ยวจีนเหนือ
+fd3135	pickled mustard greens	ผักกาดดอง
+fd3136	preserved root mustard	หัวผักกาดเขียวดองเค็ม
+fd3137	Tianjin preserved cabbage	ตังฉ่าย
+fd3138	Yibin yacai	หยาไช่ (ผักกาดดองเสฉวน)
+fd3139	preserved olive vegetable	กาน่าฉ่าย
+fd3140	soy-pickled cucumber	แตงกวาดองซีอิ๊ว
+fd3141	assorted soy pickles	ผักรวมดองซีอิ๊ว
+fd3142	Sichuan pickled ginger	ขิงดองเสฉวน
+fd3143	pickled rakkyo	รัคเคียวดองหวาน
+fd3144	beni shoga	ขิงแดงดองญี่ปุ่น
+fd3145	fukujinzuke	ฟุคุจินซึเกะ (ผักดองกินกับแกงกะหรี่)
+fd3146	nukazuke	ผักดองรำข้าวญี่ปุ่น
+fd3147	asazuke	ผักดองเร็วแบบญี่ปุ่น
+fd3148	narazuke	นาราซึเกะ (ผักดองกากสาเก)
+fd3149	cucumber kimchi	กิมจิแตงกวา
+fd3150	green onion kimchi	กิมจิต้นหอม
+fd3151	white kimchi	กิมจิขาว
+fd3152	dongchimi	ทงชิมี (กิมจิน้ำหัวไชเท้า)
+fd3153	pickled perilla leaves	กิมจิใบงา
+fd3154	giardiniera	จาร์ดิเนียรา (ผักดองรวมอิตาลี)
+fd3155	bread and butter pickles	แตงกวาดองหวานฝานแผ่น
+fd3156	lightly salted cucumbers	แตงกวาดองเค็มอ่อน
+fd3157	pickled beetroot	บีตรูตดอง
+fd3158	pickled red cabbage	กะหล่ำปลีม่วงดอง
+fd3159	pickled turnips	เทอร์นิปดอง
+fd3160	pickled aubergine	มะเขือยาวดอง
+fd3161	makdous	มักดูส (มะเขือยัดไส้ดองน้ำมัน)
+fd3162	brined vine leaves	ใบองุ่นดอง
+fd3163	curtido	กูร์ตีโด (กะหล่ำปลีดองเอลซัลวาดอร์)
+fd3164	acar	อาจาด
+fd3165	kelp knots	สาหร่ายเคลป์ผูกปม
+fd3166	wakame stems	ก้านวากาเมะ
+fd3167	mekabu	เมคาบุ (โคนวากาเมะ)
+fd3168	mozuku	สาหร่ายโมซุกุ
+fd3169	aonori	สาหร่ายอาโอโนริ
+fd3170	dried green laver	สาหร่ายเขียวเส้นแห้ง
+fd3171	arame	สาหร่ายอาราเมะ
+fd3172	tengusa	สาหร่ายเทนงุสะ
+fd3173	eucheuma	สาหร่ายเขากวาง
+fd3174	dulse	สาหร่ายดัลส์
+fd3175	shio kombu	คมบุปรุงรสเค็ม
+fd3176	nori tsukudani	โนริเคี่ยวซีอิ๊วหวาน
+fd3177	laverbread	สาหร่ายลาเวอร์บดเวลส์
+fd3178	risotto alla milanese	ริซอตโตมิลาน
+fd3179	mushroom risotto	ริซอตโตเห็ด
+fd3180	Mexican red rice	ข้าวแดงเม็กซิโก
+fd3181	arroz con pollo	ข้าวอบไก่แบบละติน
+fd3182	gallo pinto	กาโยปินโต (ข้าวผัดถั่วดำคอสตาริกา)
+fd3183	cacio e pepe	กาโชเอเปเป (พาสต้าชีสพริกไทย)
+fd3184	penne all'arrabbiata	เพนเนอาร์ราเบียตา
+fd3185	amatriciana	อามาตริชานา
+fd3186	fettuccine Alfredo	เฟตตูชีเนอัลเฟรโด
+fd3187	spaghetti and meatballs	สปาเกตตีมีตบอล
+fd3188	pasta alla Norma	พาสต้าอัลลานอร์มา
+fd3189	Käsespätzle	ชเปตซ์เลอชีส
+fd3190	tinned spaghetti	สปาเกตตีกระป๋อง
+fd3191	spaghetti alla puttanesca	สปาเกตตีปุตตาเนสกา
+fd3192	spinach and ricotta ravioli	ราวิโอลีผักโขมริคอตตา
+fd3193	coxinha	คอชิญา (ไก่ปั้นทอดบราซิล)
+fd3194	pastel	ปาสเตล (แป้งทอดสอดไส้บราซิล)
+fd3195	BLT sandwich	แซนด์วิช BLT
+fd3196	egg mayonnaise sandwich	แซนด์วิชไข่มายองเนส
+fd3197	chicken sandwich	แซนด์วิชไก่
+fd3198	turkey sandwich	แซนด์วิชไก่งวง
+fd3199	peanut butter and jelly sandwich	แซนด์วิชเนยถั่วเยลลี่
+fd3200	Reuben sandwich	แซนด์วิชรูเบน
+fd3201	Philly cheesesteak	ฟิลลีชีสสเต๊ก
+fd3202	submarine sandwich	แซนด์วิชซับมารีน
+fd3203	panini	ปานินี
+fd3204	Cuban sandwich	แซนด์วิชคิวบา
+fd3205	croque-monsieur	ครอกเมอซิเออร์
+fd3206	bacon sandwich	แซนด์วิชเบคอน
+fd3207	breakfast muffin sandwich	มัฟฟินแซนด์วิชอาหารเช้า
+fd3208	chicken wrap	แรปไก่
+fd3209	cheese on toast	ขนมปังปิ้งหน้าชีส
+fd3210	beans on toast	ขนมปังปิ้งราดถั่วอบ
+fd3211	bruschetta	บรูสเกตตา
+fd3212	pan con tomate	ขนมปังมะเขือเทศสเปน
+fd3213	smørrebrød	สเมอร์เรอบรอด (แซนด์วิชหน้าเปิดเดนมาร์ก)
+fd3214	bifana	บิฟานา (แซนด์วิชหมูโปรตุเกส)
+fd3215	choripán	โชริปัน (แซนด์วิชไส้กรอกอาร์เจนตินา)
+fd3216	torta	ตอร์ตา (แซนด์วิชเม็กซิโก)
+fd3217	fajitas	ฟาฮิตา
+fd3218	enchiladas	เอนชิลาดา
+fd3219	Brazilian tapioca crepe	เครปแป้งมันสำปะหลังบราซิล
+fd3220	Cornish pasty	คอร์นิชแพสตี
+fd3221	steak and kidney pie	พายสเต๊กและไต
+fd3222	chicken pot pie	พายไก่
+fd3223	sausage roll	ไส้กรอกพันแป้งพาย
+fd3224	Yorkshire pudding	ยอร์กเชอร์พุดดิ้ง
+fd3225	buttermilk biscuits	บิสกิตบัตเตอร์มิลก์อเมริกัน
+fd3226	tuna melt	แซนด์วิชทูน่าเมลต์
+fd3227	pastrami on rye	แซนด์วิชพาสตรามีขนมปังไรย์
+fd3228	French dip sandwich	แซนด์วิชเฟรนช์ดิป
+fd3229	sloppy joe	สลอปปีโจ
+fd3230	po' boy	โพบอย (แซนด์วิชนิวออร์ลีนส์)
+fd3231	croque-madame	ครอกมาดาม
+fd3232	chip butty	แซนด์วิชเฟรนช์ฟรายส์
+fd3233	Welsh rarebit	เวลช์แรร์บิต (ขนมปังราดซอสชีสเวลส์)
+fd3234	taquitos	ตากีโต (ตอร์ติยาม้วนทอด)
+fd3235	breakfast burrito	เบอร์ริโตอาหารเช้า
+fd3236	cachapa	กาชาปา (แพนเค้กข้าวโพดเวเนซุเอลา)
+fd3237	vol-au-vent	โวโลว็อง
+fd3238	oatcakes	แผ่นข้าวโอ๊ตอบสกอตแลนด์
+fd3239	leek and potato soup	ซุปต้นกระเทียมมันฝรั่ง
+fd3240	creamy salmon soup	ซุปครีมแซลมอน
+fd3241	broccoli cheese soup	ซุปบรอกโคลีชีส
+fd3242	carrot soup	ซุปแคร์รอต
+fd3243	caldo verde	กัลโดแวร์ดี (ซุปเคลโปรตุเกส)
+fd3244	salmorejo	ซัลโมเรโฆ (ซุปมะเขือเทศเย็นสเปน)
+fd3245	tortilla soup	ซุปตอร์ติยา
+fd3246	pozole	โปโซเล (ซุปข้าวโพดเม็กซิโก)
+fd3247	black bean soup	ซุปถั่วดำ
+fd3248	Scotch broth	สกอตช์บรอท (ซุปแกะข้าวบาร์เลย์)
+fd3249	cream of asparagus soup	ซุปครีมหน่อไม้ฝรั่ง
+fd3250	cauliflower soup	ซุปกะหล่ำดอก
+fd3251	pasta e fagioli	ปาสตาเอฟาโจลี (ซุปพาสต้าใส่ถั่ว)
+fd3252	tortellini in brodo	ตอร์เตลลินีในน้ำซุปใส
+fd3253	ajiaco	อาเฮียโก (ซุปไก่มันฝรั่งโคลอมเบีย)
+fd3254	beef and ale stew	สตูเนื้อใส่เบียร์
+fd3255	pot roast	เนื้ออบหม้ออเมริกัน
+fd3256	gumbo	กัมโบ
+fd3257	blanquette de veau	บล็องแก็ตเดอโว (สตูเนื้อลูกวัวซอสขาว)
+fd3258	pot-au-feu	โปโตเฟอ (เนื้อต้มผักฝรั่งเศส)
+fd3259	osso buco	ออสโซบูโก
+fd3260	chicken cacciatore	ไก่คัชชาโตเร
+fd3261	sauerbraten	เซาเออร์บราเทิน (เนื้อหมักเปรี้ยวอบเยอรมัน)
+fd3262	beef rouladen	รูลาเดิน (เนื้อม้วนเยอรมัน)
+fd3263	fårikål	ฟอริคอล (แกะตุ๋นกะหล่ำปลีนอร์เวย์)
+fd3264	cocido madrileño	โกซีโด (สตูถั่วลูกไก่มาดริด)
+fd3265	fabada	ฟาบาดา (สตูถั่วขาวสเปน)
+fd3266	birria	บีร์เรีย (เนื้อตุ๋นพริกเม็กซิโก)
+fd3267	ají de gallina	อาฮีเดกายินา (ไก่ซอสพริกครีมเปรู)
+fd3268	Lancashire hotpot	แลงคาเชอร์ฮอตพอต
+fd3269	sausage casserole	ไส้กรอกอบหม้อ
+fd3270	chicken and dumplings	สตูไก่ใส่ก้อนแป้ง
+fd3271	choucroute garnie	ชูครูตการ์นี (ซาวร์เคราต์อบไส้กรอกหมู)
+fd3272	Tafelspitz	ทาเฟลชปิตซ์ (เนื้อต้มเวียนนา)
+fd3273	locro	โลโกร (สตูข้าวโพดฟักทองอาร์เจนตินา)
+fd3274	full English breakfast	อาหารเช้าอังกฤษ
+fd3275	shepherd's pie	เชปเพิร์ดส์พาย
+fd3276	cottage pie	คอตเทจพาย
+fd3277	bangers and mash	ไส้กรอกกับมันบด
+fd3278	toad in the hole	ไส้กรอกอบในแป้งยอร์กเชอร์
+fd3279	beef Wellington	บีฟเวลลิงตัน
+fd3280	bacon and cabbage	เบคอนต้มกะหล่ำปลีไอริช
+fd3281	steak frites	สเต๊กกับเฟรนช์ฟรายส์
+fd3282	cotoletta alla milanese	เนื้อลูกวัวชุบแป้งทอดมิลาน
+fd3283	chicken parmigiana	ไก่พาร์มีจานา
+fd3284	Frikadellen	ฟริคาเดิลเลิน (เนื้อบดทอดเยอรมัน)
+fd3285	Zürcher Geschnetzeltes	เนื้อลูกวัวซอสครีมซูริก
+fd3286	Swedish meatballs	มีตบอลสวีเดน
+fd3287	flæskesteg	หมูอบหนังกรอบเดนมาร์ก
+fd3288	buffalo wings	ปีกไก่บัฟฟาโล
+fd3289	stuffing	สตัฟฟิง (ไส้ขนมปังอบ)
+fd3290	carnitas	คาร์นิตัส (หมูตุ๋นน้ำมันเม็กซิโก)
+fd3291	al pastor	อัลปาสเตอร์ (หมูย่างเม็กซิโก)
+fd3292	carne asada	คาร์เนอาซาดา (เนื้อย่างเม็กซิโก)
+fd3293	asado	อาซาโด (เนื้อย่างอาร์เจนตินา)
+fd3294	lomo saltado	โลโมซัลตาโด (เนื้อผัดเปรู)
+fd3295	pollo a la brasa	ไก่ย่างถ่านเปรู
+fd3296	corned beef hash	คอร์นบีฟผัดมันฝรั่ง
+fd3297	coronation chicken	โคโรเนชันชิกเกน (ไก่คลุกซอสผงกะหรี่)
+fd3298	saltimbocca	ซัลติมบอกกา
+fd3299	Jägerschnitzel	เยเกอร์ชนิทเซล (ชนิทเซลซอสเห็ด)
+fd3300	chicken-fried steak	สเต๊กชุบแป้งทอดอเมริกัน
+fd3301	biscuits and gravy	บิสกิตราดเกรวี
+fd3302	chicken and waffles	ไก่ทอดกับวาฟเฟิล
+fd3303	pigs in blankets	ไส้กรอกพันเบคอน
+fd3304	ropa vieja	โรปาเวียฮา (เนื้อฉีกตุ๋นคิวบา)
+fd3305	cordon bleu	กอร์ดองเบลอ
+fd3306	rollmops	โรลมอปส์ (แฮร์ริงดองม้วน)
+fd3307	bacon and eggs	ไข่ดาวเบคอน
+fd3308	ham and cheese omelette	ออมเล็ตแฮมชีส
+fd3309	chilaquiles	ชิลากิเลส (ตอร์ติยาทอดราดซัลซา)
+fd3310	Cobb salad	สลัดค็อบบ์
+fd3311	Waldorf salad	สลัดวอลดอร์ฟ
+fd3312	chicken salad	สลัดไก่
+fd3313	grated carrot salad	สลัดแคร์รอตขูด
+fd3314	German cucumber salad	สลัดแตงกวาเยอรมัน
+fd3315	colcannon	โคลแคนนอน (มันบดกะหล่ำไอริช)
+fd3316	braised red cabbage	กะหล่ำปลีม่วงตุ๋น
+fd3317	creamed spinach	ผักโขมครีม
+fd3318	crispy fried onions	หัวหอมทอดกรอบ
+fd3319	gratin dauphinois	มันฝรั่งอบครีมโดฟินัวส์
+fd3320	rösti	เริสติ (มันฝรั่งฝอยทอดสวิส)
+fd3321	Bratkartoffeln	มันฝรั่งทอดกระทะเยอรมัน
+fd3322	patatas bravas	ปาตาตัสบราวาส (มันฝรั่งทอดซอสเผ็ดสเปน)
+fd3323	aubergine parmigiana	มะเขือม่วงอบพาร์มีจานา
+fd3324	caponata	คาโปนาตา
+fd3325	tostones	โตสโตเนส (กล้ายดิบทอด)
+fd3326	farofa	ฟาโรฟา (แป้งมันสำปะหลังคั่วบราซิล)
+fd3327	papa a la huancaína	มันฝรั่งซอสชีสพริกเปรู
+fd3328	three-bean salad	สลัดถั่วสามชนิด
+fd3329	celeriac remoulade	สลัดเซเลอรีแอก
+fd3330	panzanella	ปันซาเนลลา (สลัดขนมปังอิตาลี)
+fd3331	bubble and squeak	บับเบิลแอนด์สควีก
+fd3332	creamed corn	ข้าวโพดครีม
+fd3333	green bean casserole	ถั่วแขกอบครีมเห็ด
+fd3334	sweet potato casserole	มันเทศอบหน้ามาร์ชเมลโลว์
+fd3335	stuffed mushrooms	เห็ดยัดไส้
+fd3336	chiles rellenos	ชิเลเรเยโน (พริกยัดไส้เม็กซิโก)
+fd3337	elote	เอโลเต (ข้าวโพดย่างเม็กซิโก)
+fd3338	mozzarella sticks	มอสซาเรลลาแท่งทอด
+fd3339	raclette	ราแคลตต์ (ชีสละลายกับมันฝรั่ง)
+fd3340	esquites	เอสกิเตส (ข้าวโพดถ้วยเม็กซิโก)
+fd3341	tequeños	เตเกโญส (ชีสพันแป้งทอดเวเนซุเอลา)
+fd3342	salchipapas	ซัลชิปาปา (ไส้กรอกกับเฟรนช์ฟรายส์)
+fd3343	poutine	พูทีน (เฟรนช์ฟรายส์ราดเกรวีชีส)
+fd3344	chilli cheese fries	เฟรนช์ฟรายส์ราดชิลีชีส
+fd3345	sweet potato fries	เฟรนช์ฟรายส์มันเทศ
+fd3346	potato tots	เทเทอร์ทอตส์
+fd3347	popcorn chicken	ไก่ป๊อป
+fd3348	veggie burger	เบอร์เกอร์ผัก
+fd3349	Hawaiian pizza	พิซซาฮาวายเอียน
+fd3350	quattro formaggi pizza	พิซซาสี่ชีส
+fd3351	mushroom pizza	พิซซาเห็ด
+fd3352	deep-dish pizza	พิซซาชิคาโกถาดลึก
+fd3353	chilli dog	ฮอตด็อกราดชิลี
+fd3354	salt and vinegar crisps	มันฝรั่งแผ่นรสเกลือและน้ำส้มสายชู
+fd3355	cheese and onion crisps	มันฝรั่งแผ่นรสชีสหัวหอม
+fd3356	sour cream and onion crisps	มันฝรั่งแผ่นรสซาวร์ครีมหัวหอม
+fd3357	pretzel sticks	เพรตเซลแท่ง
+fd3358	peanut puffs	ขนมข้าวโพดอบพองรสถั่วลิสง
+fd3359	buttered popcorn	ป๊อปคอร์นเนย
+fd3360	honey roasted peanuts	ถั่วลิสงอบน้ำผึ้ง
+fd3361	granola bar	กราโนลาบาร์
+fd3362	crispy rice treats	ข้าวพองอัดก้อนมาร์ชเมลโลว์
+fd3363	Victoria sponge	เค้กวิกตอเรียสปันจ์
+fd3364	lemon drizzle cake	เค้กเลมอนดริซเซิล
+fd3365	coffee and walnut cake	เค้กกาแฟวอลนัต
+fd3366	Swiss roll	แยมโรล
+fd3367	jam doughnut	โดนัทไส้แยม
+fd3368	mince pies	มินซ์พาย
+fd3369	hot cross buns	ฮอตครอสบัน
+fd3370	flapjack	แฟลปแจ็ก (ข้าวโอ๊ตอบน้ำเชื่อมอังกฤษ)
+fd3371	apple crumble	แอปเปิลครัมเบิล
+fd3372	banoffee pie	บานอฟฟีพาย
+fd3373	jaffa cakes	จัฟฟาเค้ก
+fd3374	ginger biscuits	บิสกิตขิง
+fd3375	tarte tatin	ทาร์ตตาแต็ง
+fd3376	galette des rois	กาแลตต์เดรัว
+fd3377	yule log	เค้กขอนไม้คริสต์มาส
+fd3378	opera cake	โอเปราเค้ก
+fd3379	clafoutis	คลาฟูตี
+fd3380	palmiers	พายผีเสื้อ
+fd3381	almond croissant	ครัวซองต์อัลมอนด์
+fd3382	Mont Blanc	มงบล็อง
+fd3383	Sachertorte	ซาเคอร์ทอร์ต
+fd3384	Kaiserschmarrn	ไคเซอร์ชมาร์เริน (แพนเค้กฉีกออสเตรีย)
+fd3385	Vanillekipferl	คุกกี้วานิลลาพระจันทร์เสี้ยว
+fd3386	Baumkuchen	เบาม์คูเฮิน
+fd3387	streusel cake	เค้กหน้าครัมเบิลเยอรมัน
+fd3388	lebkuchen	เลบคูเคิน (ขนมปังขิงเยอรมัน)
+fd3389	cannoli	คันโนลี
+fd3390	amaretti	อามาเรตติ (คุกกี้อัลมอนด์อิตาลี)
+fd3391	ladyfingers	เลดีฟิงเกอร์
+fd3392	roscón de reyes	โรสกอนเดเรเยส (ขนมปังวงสามกษัตริย์สเปน)
+fd3393	Basque cheesecake	บาสก์ชีสเค้ก
+fd3394	cardamom buns	คาร์ดามอมบัน
+fd3395	semla	เซมลา (ขนมปังครีมสวีเดน)
+fd3396	chocolate chip cookies	คุกกี้ช็อกโกแลตชิป
+fd3397	oatmeal raisin cookies	คุกกี้ข้าวโอ๊ตลูกเกด
+fd3398	s'mores	สมอร์
+fd3399	graham crackers	เกรแฮมแครกเกอร์
+fd3400	chocolate muffin	มัฟฟินช็อกโกแลต
+fd3401	angel food cake	แองเจิลฟู้ดเค้ก
+fd3402	New York cheesecake	นิวยอร์กชีสเค้ก
+fd3403	key lime pie	คีย์ไลม์พาย
+fd3404	blueberry pie	พายบลูเบอร์รี
+fd3405	butter tarts	บัตเตอร์ทาร์ตแคนาดา
+fd3406	alfajores	อัลฟาโฆเรส
+fd3407	lamington	เค้กแลมิงตัน
+fd3408	pavlova	พาฟโลวา
+fd3409	Anzac biscuits	บิสกิตแอนแซก
+fd3410	Bakewell tart	ทาร์ตเบกเวลล์
+fd3411	treacle tart	ทาร์ตน้ำเชื่อมอังกฤษ
+fd3412	fig rolls	บิสกิตไส้มะเดื่อ
+fd3413	pandoro	ปันโดโร
+fd3414	peanut butter cookies	คุกกี้เนยถั่ว
+fd3415	snickerdoodles	คุกกี้สนิกเกอร์ดูเดิล
+fd3416	pineapple upside-down cake	เค้กสับปะรดกลับหัว
+fd3417	beignets	เบนเย (โดนัทนิวออร์ลีนส์)
+fd3418	pain aux raisins	แปงโอแรแซ็ง (ขนมปังม้วนลูกเกด)
+fd3419	gugelhupf	กูเกิลฮุปฟ์
+fd3420	sticky toffee pudding	สติกกีทอฟฟี่พุดดิ้ง
+fd3421	trifle	ไทรเฟิล
+fd3422	Eton mess	อีตันเมส
+fd3423	crema catalana	เกรมากาตาลานา
+fd3424	passion fruit mousse	มูสเสาวรส
+fd3425	ice cream sandwich	ไอศกรีมแซนด์วิช
+fd3426	mint chocolate chip ice cream	ไอศกรีมมินต์ช็อกโกแลตชิป
+fd3427	rum and raisin ice cream	ไอศกรีมรัมเรซิน
+fd3428	pistachio ice cream	ไอศกรีมพิสตาชิโอ
+fd3429	coffee ice cream	ไอศกรีมกาแฟ
+fd3430	île flottante	อิลฟล็อตต็อง (เมอแรงก์ลอยคัสตาร์ด)
+fd3431	pears in red wine	ลูกแพร์ตุ๋นไวน์แดง
+fd3432	brigadeiro	บริกาเดโร
+fd3433	peanut butter cups	ช็อกโกแลตถ้วยไส้เนยถั่ว
+fd3434	chocolate peppermint creams	ช็อกโกแลตไส้ครีมเปปเปอร์มินต์
+fd3435	candy cane	ลูกกวาดไม้เท้า
+fd3436	jelly beans	เจลลีบีน
+fd3437	salty liquorice	ชะเอมเค็ม
+fd3438	chocolate-coated raisins	ลูกเกดเคลือบช็อกโกแลต
+fd3439	espresso macchiato	เอสเปรสโซมัคคิอาโต
+fd3440	cortado	คอร์ตาโด
+fd3441	café au lait	กาเฟโอแล
+fd3442	iced latte	ลาเต้เย็น
+fd3443	Irish coffee	ไอริชคอฟฟี
+fd3444	moka pot coffee	กาแฟหม้อโมก้า
+fd3445	chicory coffee	กาแฟชิกโครี
+fd3446	pumpkin spice latte	ลาเต้เครื่องเทศฟักทอง
+fd3447	Viennese coffee	กาแฟเวียนนา
+fd3448	ice cream float	ไอศกรีมโฟลต
+fd3449	Mexican horchata	ออร์ชาตาเม็กซิโก (น้ำข้าวอบเชย)
+fd3450	limeade	น้ำมะนาวเย็น
+fd3451	grapefruit soda	โซดาเกรปฟรุต
+fd3452	pink lemonade	เลมอนเนดสีชมพู
+fd3453	cherry cola	โคล่ารสเชอร์รี
+fd3454	cream soda	ครีมโซดา
+fd3455	ginger beer	จินเจอร์เบียร์
+fd3456	root beer	รูตเบียร์
+fd3457	iced peach tea	ชาพีชเย็น
+fd3458	English breakfast tea	ชาอิงลิชเบรกฟาสต์
+fd3459	spritz	สปริตซ์
+fd3460	mimosa cocktail	มิโมซา (แชมเปญผสมน้ำส้ม)
+fd3461	kir	เคียร์ (ไวน์ขาวผสมแคสซิส)
+fd3462	tinto de verano	ตินโตเดเบราโน (ไวน์แดงผสมโซดาเลมอน)
+fd3463	Bellini	เบลลินี
+fd3464	English bitter	เบียร์บิตเทอร์อังกฤษ
+fd3465	porter	เบียร์พอร์เตอร์
+fd3466	Kölsch	เบียร์เคิลช์
+fd3467	michelada	มิเชลาดา (เบียร์รสเผ็ดเม็กซิโก)
+fd3468	Scotch whisky	สกอตช์วิสกี้
+fd3469	Irish whiskey	ไอริชวิสกี้
+fd3470	dark rum	ดาร์กรัม
+fd3471	calvados	กัลวาโดส (บรั่นดีแอปเปิล)
+fd3472	akvavit	อควาวิต
+fd3473	fruit schnapps	ชแนปส์ผลไม้
+fd3474	amaro	อามาโร (เหล้าขมอิตาลี)
+fd3475	limoncello	ลิมอนเชลโล
+fd3476	amaretto	อามาเรตโต
+fd3477	coffee liqueur	เหล้าหวานกาแฟ
+fd3478	triple sec	ทริปเปิลเซก
+fd3479	pastis	ปาสติส
+fd3480	dry martini	ดรายมาร์ตินี
+fd3481	Negroni	เนโกรนี
+fd3482	old fashioned	โอลด์แฟชันด์
+fd3483	Manhattan cocktail	แมนแฮตตัน
+fd3484	whisky sour	วิสกี้ซาวร์
+fd3485	Moscow mule	มอสโกมิวล์
+fd3486	cosmopolitan	คอสโมโพลิแทน
+fd3487	Long Island iced tea	ลองไอส์แลนด์ไอซ์ที
+fd3488	Cuba libre	คิวบาลิเบร
+fd3489	espresso martini	เอสเปรสโซมาร์ตินี
+fd3490	caipirinha	ไคปิรินญา
+fd3491	pisco sour	ปิสโกซาวร์
+fd3492	hot toddy	ฮอตทอดดี
+fd3493	White Russian	ไวต์รัสเซียน

@@ -1,0 +1,104 @@
+@ax64.s1
+江鳕/burbot:fl,fa,sm
+北极红点鲑/Arctic char:fa,fl,um
+尼罗尖吻鲈/Nile perch:fl,sm
+鲂鮄/gurnard:sp,um
+狼鱼/wolffish:sp,sw
+尖尾无须鳕/grenadier:fl,sm
+蓝鳕/blue whiting:fl,sm
+牙鳕/whiting:fl,sm
+拟鲤/roach:fl,earth
+狗鱼/pike:fl,earth
+绿青鳕/saithe:fl,um
+牛眼鲷/bogue:fl,sea
+皇带鱼/oarfish:ge,sea
+虹鳟/rainbow trout:fl,sm
+金线鱼/threadfin bream:sm,sw
+沙丁脂鱼/sardinella:fa,sea
+海鞘/sea squirt:sl,sea,bi
+@ax64.s2
+磷虾/krill:sa,sea
+藤壶/barnacles:sp,sea,sw
+帽贝/limpets:ch,sea
+滨螺/periwinkles:ch,sea
+象拔蚌/geoduck:cr,sw,sea
+@ax62.s1
+山鹑/partridge:um,meat
+@ax62.s3
+蛙肉/frog legs:sp,sm
+鳄鱼肉/crocodile meat:sp,ch
+驯鹿肉/reindeer meat:um,metal,meat
+@ax98.s2
+炸蟋蟀/fried crickets:cr,nut
+炸竹虫/fried bamboo worms:cr,fa,nut
+蚕蛹/silkworm pupae:nut,ju
+@ax59.s2
+蜂胶/propolis:bi,wood
+@ax58.s1
+二粒小麦/emmer:ch,nut
+一粒小麦/einkorn:ch,nut
+霍拉桑小麦/khorasan wheat:ch,nut
+福尼奥米/fonio:gr,nut
+@ax57.s1
+山黧豆/grass peas:st,earth
+蛾豆/moth beans:st,nut
+粉豌豆/marrowfat peas:me,sw
+@ax57.s2
+洋车前子壳/psyllium husk:ge,vi
+@ax50.s1
+明日叶/ashitaba:bi,herb
+长叶车前/ribwort plantain:bi,green
+@ax51.s0
+欧当归/lovage:um,herb
+@ax49.s3
+旋果蚊子草花/meadowsweet:sw,flower
+矢车菊/cornflower:flower
+@ax64.s0
+小球藻/chlorella:sea,bi
+螺旋藻/spirulina:sea,um
+海条藻/thongweed:sa,ch,sea
+@ax53.s0
+硬柄小皮伞/fairy ring mushrooms:um,ch,earth
+@ax51.s4
+波尔多叶/boldo:bi,cool,herb
+@ax100.s1
+蜜树茶/honeybush tea:sw,flower
+@ax56.s0
+埃斯佩莱特辣椒/Espelette pepper:ho,sw,smoke
+@ax55.s4
+蓝胡芦巴/blue fenugreek:bi,herb,nut
+圆叶樱桃籽/mahleb:bi,nut,swsp
+@ax56.s1
+天堂椒/grains of paradise:ho,ci,spice
+@ax48.s3
+糖渍香橼皮/candied citron peel:sw,bi,ci
+@ax60.s1
+利瓦罗奶酪/Livarot:fa,ferm,dairy
+萨莱尔奶酪/Salers:fa,nut,dairy
+蒂尔西特奶酪/Tilsit:fa,ferm,dairy
+科尔比奶酪/Colby:sm,dairy
+斯卡莫扎奶酪/scamorza:str,smoke,dairy
+阿彭策尔奶酪/Appenzeller:nut,ferm,dairy
+多姆奶酪/tomme:earth,nut,dairy
+@ax101.s0
+西班牙酱/espagnole sauce:um,vi,meat=骨汤,番茄,面粉
+若比酱/joppie sauce:sw,sa,spice=蛋黄酱,洋葱
+@ax101.s1
+炒香蔬菜底/mirepoix:sw,veg=洋葱,胡萝卜,芹菜
+@ax96.s2
+烩牛蛙/braised bullfrog:ho,sp,um=蛙肉,辣椒
+@ax61.s2
+拉基亚/rakia:ho,pome=李子
+帕林卡/pálinka:ho,pome=杏
+佩林科瓦茨/pelinkovac:bi,sw,herb=苦艾
+荷兰金酒/jenever:ho,herb,bake=麦芽
+@ax61.s0
+马尔萨拉酒/Marsala wine:sw,cara,nut=葡萄
+新酿葡萄酒/Federweisser:sw,fizz,ferm=葡萄
+北欧热红酒/glögg:sw,swsp,ho=红葡萄酒,肉桂
+@ax61.s3
+龙舌兰发酵酒/pulque:so,vi,ferm=龙舌兰
+玉米发酵酒/chicha:so,ferm=玉米
+芬兰麦酒/sahti:sw,herb,ferm=麦芽
+@ax97.s1
+法式鱼肉丸/quenelles:ai,sm,fa=狗鱼,黄油,蛋

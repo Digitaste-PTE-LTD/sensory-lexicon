@@ -1,0 +1,505 @@
+{
+ "ax00": {
+  "status": "word",
+  "words": [
+   "por:doce",
+   "por:doçura",
+   "por:seco"
+  ],
+  "note": "basic word and its noun; seco for wine without sugar"
+ },
+ "ax00.s0": {
+  "status": "word",
+  "words": [
+   "por:açucarado"
+  ],
+  "note": "from added sugar; other sugars only as sabor a mel, gosto de rapadura"
+ },
+ "ax00.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "gosto de adoçante, sabor a adoçante; no quality word for sweeteners"
+ },
+ "ax00.s2": {
+  "status": "word",
+  "words": [
+   "por:seco",
+   "por:adocicado",
+   "por:meloso",
+   "por:enjoativo",
+   "por:suave#2",
+   "por:adamado",
+   "por:licoroso"
+  ],
+  "note": "rich at the excessive end and in wine labels; no word for a clean light sweetness, nor for sweetness returning after bitterness"
+ },
+ "ax01": {
+  "status": "word",
+  "words": [
+   "por:ácido",
+   "por:acidez",
+   "por:azedo"
+  ],
+  "note": "neutral ácido against azedo, which may mean gone off"
+ },
+ "ax01.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "acidez cítrica, málica, lática (láctica), acética in coffee and wine notes, built on the acid"
+ },
+ "ax01.s1": {
+  "status": "word",
+  "words": [
+   "por:azedo",
+   "por:azedar",
+   "por:avinagrado",
+   "por:verde"
+  ],
+  "note": "souring by fermentation, vinegar or lack of ripeness; azedar is the everyday verb for spoiled cooked food"
+ },
+ "ax01.s2": {
+  "status": "word",
+  "words": [
+   "por:boto"
+  ],
+  "note": "adjective for the tooth itself; popular noun denteira, verb embotar; ageing and regional in use"
+ },
+ "ax01.s3": {
+  "status": "word",
+  "words": [
+   "por:azedinho",
+   "por:agridoce",
+   "por:vivo",
+   "por:pico",
+   "por:frescura",
+   "por:frescor"
+  ],
+  "note": "acidulado also exists in writing"
+ },
+ "ax02": {
+  "status": "word",
+  "words": [
+   "por:amargo",
+   "por:amargor"
+  ],
+  "note": ""
+ },
+ "ax02.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; compound names only (quinino, cafeína)"
+ },
+ "ax02.s1": {
+  "status": "word",
+  "words": [
+   "por:chimarrão"
+  ],
+  "note": "one lexicalised case, unsweetened mate; otherwise amargor do café, do lúpulo"
+ },
+ "ax02.s2": {
+  "status": "word",
+  "words": [
+   "por:amargoso",
+   "por:travo",
+   "por:travoso",
+   "por:acre"
+  ],
+  "note": "travo joins bitter, drying and lingering; no word for bitterness that turns sweet"
+ },
+ "ax03": {
+  "status": "word",
+  "words": [
+   "por:salgado",
+   "por:insosso"
+  ],
+  "note": "insosso names the lack of salt"
+ },
+ "ax03.s0": {
+  "status": "none",
+  "words": [],
+  "note": "kinds of salt are named (sal grosso, flor de sal) without a taste word"
+ },
+ "ax03.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a mar, a maresia, a salmoura"
+ },
+ "ax03.s2": {
+  "status": "word",
+  "words": [
+   "por:salobro",
+   "por:puxavante"
+  ],
+  "note": "salino is wine jargon; too little salt is better served than kinds of saltiness, see insosso and salt-level"
+ },
+ "ax04": {
+  "status": "word",
+  "words": [
+   "por:umami"
+  ],
+  "note": "loanword of cooks and press; everyday praise is saboroso or apurado, neither limited to umami"
+ },
+ "ax04.s0": {
+  "status": "none",
+  "words": [],
+  "note": "glutamato is only the additive's name"
+ },
+ "ax04.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a caldo, gosto de carne; apurado touches it through reduction"
+ },
+ "ax04.s2": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no quality word for umami as such"
+ },
+ "ax05": {
+  "status": "none",
+  "words": [],
+  "note": "checked; encorpado, sustança and apurado are nearest and belong to body or concentration"
+ },
+ "ax05.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked"
+ },
+ "ax06": {
+  "status": "word",
+  "words": [
+   "por:metálico"
+  ],
+  "note": ""
+ },
+ "ax06.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "gosto de ferro, de sangue, sabor a lata"
+ },
+ "ax07": {
+  "status": "none",
+  "words": [],
+  "note": "checked; farinhento concerns texture"
+ },
+ "ax07.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a farinha, gosto de farinha crua"
+ },
+ "ax08": {
+  "status": "unsure",
+  "words": [],
+  "note": "água dura and água leve are said of water, calcário and férrea are technical; whether any is a settled taste word was not established"
+ },
+ "ax08.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a cal, gosto de cal"
+ },
+ "ax09": {
+  "status": "none",
+  "words": [],
+  "note": "alcalino is chemistry; no settled taste word found"
+ },
+ "ax09.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a sabão, gosto de sabão, gosto de bicarbonato"
+ },
+ "ax10": {
+  "status": "word",
+  "words": [
+   "por:picante",
+   "por:ardido",
+   "por:picar",
+   "por:arder"
+  ],
+  "note": "picante everywhere, ardido in Brazil"
+ },
+ "ax10.s0": {
+  "status": "word",
+  "words": [
+   "por:apimentado",
+   "por:ajindungado"
+  ],
+  "note": "apimentado means pepper in Portugal and mostly chilli in Brazil; ajindungado is Angolan"
+ },
+ "ax10.s1": {
+  "status": "word",
+  "words": [
+   "por:picância",
+   "por:suave"
+  ],
+  "note": "degrees by adverb: pouco, bem, muito picante"
+ },
+ "ax10.s2": {
+  "status": "word",
+  "words": [
+   "por:ardência",
+   "por:arder",
+   "por:arranhar",
+   "por:queimar",
+   "por:picante#2"
+  ],
+  "note": "throat is well served; lips and tongue tip have no word"
+ },
+ "ax11": {
+  "status": "word",
+  "words": [
+   "por:subir ao nariz",
+   "por:acre"
+  ],
+  "note": "a phrase and a mostly written adjective; pungente is technical, but no everyday adjective separates mustard from chilli"
+ },
+ "ax11.s0": {
+  "status": "source_only",
+  "words": [],
+  "note": "sabor a mostarda, gosto de raiz-forte"
+ },
+ "ax12": {
+  "status": "word",
+  "words": [
+   "por:tremer",
+   "por:formigamento"
+  ],
+  "note": "a living food word only in the Brazilian Amazon"
+ },
+ "ax12.s0": {
+  "status": "word",
+  "words": [
+   "por:tremer"
+  ],
+  "note": "tied to one plant, jambu"
+ },
+ "ax12.s1": {
+  "status": "word",
+  "words": [
+   "por:tremer",
+   "por:formigamento",
+   "por:dormência"
+  ],
+  "note": ""
+ },
+ "ax13": {
+  "status": "word",
+  "words": [
+   "por:dormência"
+  ],
+  "note": "adjective dormente"
+ },
+ "ax13.s0": {
+  "status": "none",
+  "words": [],
+  "note": "checked; no word tied to a stimulus"
+ },
+ "ax14": {
+  "status": "word",
+  "words": [
+   "por:mentolado",
+   "por:refrescante"
+  ],
+  "note": ""
+ },
+ "ax14.s0": {
+  "status": "word",
+  "words": [
+   "por:mentolado"
+  ],
+  "note": ""
+ },
+ "ax14.s1": {
+  "status": "word",
+  "words": [
+   "por:frescura",
+   "por:frescor"
+  ],
+  "note": "frescura in Portugal, frescor in Brazil; both also mean the freshness of acidity"
+ },
+ "ax15": {
+  "status": "word",
+  "words": [
+   "por:quente#2"
+  ],
+  "note": "said of alcohol"
+ },
+ "ax15.s0": {
+  "status": "none",
+  "words": [],
+  "note": "only phrases such as aquece o peito, dá um calorzinho"
+ },
+ "ax16": {
+  "status": "word",
+  "words": [
+   "por:com gás",
+   "por:espumante"
+  ],
+  "note": ""
+ },
+ "ax16.s0": {
+  "status": "word",
+  "words": [
+   "por:espumante"
+  ],
+  "note": "gaseificado on labels"
+ },
+ "ax16.s1": {
+  "status": "word",
+  "words": [
+   "por:agulha",
+   "por:pico",
+   "por:frisante",
+   "por:choco"
+  ],
+  "note": "graded: agulha, frisante, espumante; choco for lost gas"
+ },
+ "ax17": {
+  "status": "word",
+  "words": [
+   "por:frio",
+   "por:gelado",
+   "por:natural"
+  ],
+  "note": "natural is unchilled, see room-temperature"
+ },
+ "ax17.s0": {
+  "status": "word",
+  "words": [
+   "por:gelado",
+   "por:fresco",
+   "por:estupidamente gelado",
+   "por:trincando",
+   "por:canela de pedreiro"
+  ],
+  "note": "Brazil has a playful run of words beyond ice-cold, all for beer"
+ },
+ "ax17.s1": {
+  "status": "source_only",
+  "words": [],
+  "note": "forms are names of foods: raspadinha, granizado, sorvete, gelado"
+ },
+ "ax18": {
+  "status": "word",
+  "words": [
+   "por:quente"
+  ],
+  "note": ""
+ },
+ "ax18.s0": {
+  "status": "word",
+  "words": [
+   "por:morno",
+   "por:quentinho",
+   "por:escaldante",
+   "por:pelando",
+   "por:queimar"
+  ],
+  "note": ""
+ },
+ "ax18.s1": {
+  "status": "word",
+  "words": [
+   "por:acabado de fazer",
+   "por:requentado",
+   "por:quentinho"
+  ],
+  "note": "Brazil: feito na hora"
+ },
+ "ax65": {
+  "status": "word",
+  "words": [
+   "por:apurado",
+   "por:apurar",
+   "por:insípido",
+   "por:desenxabido",
+   "por:insosso",
+   "por:aguado",
+   "por:chilro",
+   "por:chafé",
+   "por:fraco",
+   "por:forte",
+   "por:suave",
+   "por:chato"
+  ],
+  "note": "weak end far more divided than the strong end"
+ },
+ "ax66": {
+  "status": "word",
+  "words": [
+   "por:bebida mole",
+   "por:apurado",
+   "por:encorpado",
+   "por:redondo",
+   "por:macio#2",
+   "por:substancioso",
+   "por:rascante"
+  ],
+  "note": ""
+ },
+ "ax67": {
+  "status": "word",
+  "words": [
+   "por:equilibrado",
+   "por:complexo",
+   "por:tempero"
+  ],
+  "note": ""
+ },
+ "ax68": {
+  "status": "word",
+  "words": [
+   "por:final de boca",
+   "por:retrogosto",
+   "por:ressaibo",
+   "por:travo"
+  ],
+  "note": "ressaibo is always unpleasant, retrogosto neutral; ataque is used by professionals"
+ },
+ "ax69": {
+  "status": "word",
+  "words": [
+   "por:refrescante",
+   "por:enjoar",
+   "por:desenjoar",
+   "por:abrir o apetite",
+   "por:dar água na boca",
+   "por:saber a pouco",
+   "por:puxavante",
+   "por:sustança",
+   "por:descer redondo",
+   "por:pesado",
+   "por:leve",
+   "por:enjoativo"
+  ],
+  "note": "unusually full: cloying, clearing it, calling for drink and giving strength each have a word; no word for food that carries rice or bread"
+ },
+ "ax70": {
+  "status": "word",
+  "words": [
+   "por:sabor",
+   "por:gosto",
+   "por:saber",
+   "por:gostoso",
+   "por:saboroso",
+   "por:de comer e chorar por mais",
+   "por:ruim",
+   "por:nojento",
+   "por:zurrapa",
+   "por:caseiro",
+   "por:bebida mole",
+   "por:bebida dura",
+   "por:bebida rio",
+   "por:estragado"
+  ],
+  "note": "the three bebida terms are official Brazilian coffee cup grades"
+ },
+ "ax71": {
+  "status": "word",
+  "words": [
+   "por:curado",
+   "por:dormido",
+   "por:requentado",
+   "por:choco"
+  ],
+  "note": "maduro and envelhecido are used of wine and spirits; ranço is left to part B"
+ }
+}
