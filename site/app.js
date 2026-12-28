@@ -60,7 +60,7 @@ const sc = s => String(s || '').split(' ').map((w, i) => i && /^[A-Z][a-z]+$/.te
 const BCP = {cmn: 'zh-Hans', yue: 'zh-Hant', jpn: 'ja', kor: 'ko', eng: 'en', spa: 'es', fra: 'fr', ita: 'it', hin: 'hi', arb: 'ar', ind: 'id', tha: 'th', por: 'pt', rus: 'ru', deu: 'de', tur: 'tr'};
 
 /* remembered interface language and filters */
-const STORE = 'atlas-of-sensory-words';
+const STORE = 'atlas-of-sensory-words-2';
 function recall() { try { return JSON.parse(localStorage.getItem(STORE) || '{}') || {}; } catch (e) { return {}; } }
 function remember() { try { localStorage.setItem(STORE, JSON.stringify({lang: LEX && LEX.code, skin: SKIN})); } catch (e) { /* private mode */ } }
 
@@ -1860,7 +1860,7 @@ async function boot() {
  try { const f = await getJSON('sim-items.json'); (f.pairs || []).forEach(([a, b, v, n]) => { const i = byId.get(a), j = byId.get(b); if (i == null || j == null) return; FLV.push([i, j, v]); if (!fSim.has(i)) fSim.set(i, []); if (!fSim.has(j)) fSim.set(j, []); fSim.get(i).push({j, s: v, n}); fSim.get(j).push({j: i, s: v, n}); }); fSim.forEach(a => a.sort((p, q) => q.s - p.s)); } catch (e) { /* the page works without it */ }
  try { XM = await getJSON('crossmodal.json'); } catch (e) { /* the page works without it */ }
  sceneBackbone(); labelsBackbone();
- const live = LANGS.filter(l => l.status === 'live'), want = QS.get('lang') || MEM.lang || (live.find(l => (navigator.languages || [navigator.language || '']).slice(0, 1).some(x => BCP[l.code].slice(0, 2) === String(x).slice(0, 2).toLowerCase())) || {}).code;
+ const live = LANGS.filter(l => l.status === 'live'), want = QS.get('lang') || MEM.lang || 'eng';
  const first = live.find(l => l.code === want) || live.find(l => l.code === 'eng') || live[0];
  lxFill(); legend(); segs();
  requestAnimationFrame(frame);

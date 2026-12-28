@@ -6,7 +6,7 @@ You may use, adapt and share them, also commercially, if you credit the source a
 
 Credit line:
 
-> Digitaste. Atlas of sensory words. Version 0.9.4. 2026. https://lexicon.digitaste.ai. CC BY-SA 4.0.
+> Digitaste. Atlas of sensory words. Version 0.9.5. 2026. https://lexicon.digitaste.ai. CC BY-SA 4.0.
 
 ## Why ShareAlike
 

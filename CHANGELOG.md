@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.5, 28 December 2026
+
+The atlas opens in English for everyone; a language chosen on the page is remembered. Page titles, link previews and the share picture in English. Digitaste named as author in the page data, the citation file and the download, whose licence and citation files now carry the right version.
+
 ## 0.9.4, 27 December 2026
 
 A guide to reading the map, a note on the chat and a welcome to native speakers in the information panel, in 15 languages. Plain words in the gaps view in place of "exposure". Larger buttons on phones, and rows that go on fade at the edge. Visitors whose language is not in the atlas now start in English. The chat names at most eight entries in one answer.

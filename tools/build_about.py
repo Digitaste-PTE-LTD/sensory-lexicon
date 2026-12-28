@@ -6,7 +6,7 @@ import json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); D = os.path.join(R, 'site', 'data'); sys.path.insert(0, os.path.join(R, 'tools'))
 from about_text import K, T
 import info_text as I, guide_text as G
-VERSION, DATE = '0.9.4', '2026-12-27'
+VERSION, DATE = '0.9.5', '2026-12-28'
 GITHUB = True    # the page shows how to get everything from GitHub
 ZIP = f'atlas-of-sensory-words-{VERSION}.zip'
 rd = lambda f: json.load(open(os.path.join(D, f), encoding='utf-8'))

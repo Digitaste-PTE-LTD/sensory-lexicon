@@ -39,8 +39,8 @@ table('exposure.csv', 'lang flavour_id class level percentile value unit measure
 table('sources.csv', 'key citation url type licence'.split(), [[k, s['cite'], s.get('url', ''), s.get('type', ''), s.get('licence', '')] for k, s in S.items()])
 # the download on the site: the tables without exposure.csv, whose sources are not all free for commercial use
 import zipfile
-VERSION = '0.9.4'; Z = os.path.join(R, 'site', 'download', f'atlas-of-sensory-words-{VERSION}.zip'); os.makedirs(os.path.dirname(Z), exist_ok=True)
-README = f'''Atlas of sensory words (感官词语图鉴), version {VERSION}, trial version
+VERSION = '0.9.5'; Z = os.path.join(R, 'site', 'download', f'atlas-of-sensory-words-{VERSION}.zip'); os.makedirs(os.path.dirname(Z), exist_ok=True)
+README = f'''Atlas of sensory words, version {VERSION}, trial version
 Author: Digitaste Pte. Ltd., Singapore. https://lexicon.digitaste.ai
 Licence: CC BY-SA 4.0, details in LICENSE-DATA.md
 
@@ -59,7 +59,7 @@ confidence: high = the sense is in a reference, medium = the editor's judgement
 basis: "usage only" = no dictionary or paper behind the word
 Some target_id values are aroma sources and compounds, which are not foods. They are listed at
 https://lexicon.digitaste.ai/data/anchors.json
-No word has been checked by a native speaker yet. Definitions and examples are newly written, not copied from dictionaries.
+Corrections from native speakers are very welcome: https://www.digitaste.ai/contact/. Definitions and examples are newly written, not copied from dictionaries.
 
 Credit: Digitaste. Atlas of sensory words. Version {VERSION}. 2026. https://lexicon.digitaste.ai. CC BY-SA 4.0.
 '''

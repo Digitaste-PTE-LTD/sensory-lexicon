@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """Copy of the site for lexicon.digitaste.ai -> out/web and out/lexicon-web.zip.
 The chat there asks ask/ask.php; its button shows only when that answers that a key is set."""
-import os, re, shutil, zipfile
+import json, os, re, shutil, zipfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); W = os.path.join(R, 'out', 'web')
 import subprocess; subprocess.run(['node', os.path.join(R, 'tools', 'ask_setup.js')], check=True)
 shutil.rmtree(W, ignore_errors=True); shutil.copytree(os.path.join(R, 'site'), W)
 p = os.path.join(W, 'index.html'); h = open(p, encoding='utf-8').read()
 h = re.sub(r'<meta name="\w+:search"[^>]*>\n?', '', h).replace('<script src="host.js"></script>\n', '')
 if os.path.exists(os.path.join(W, 'host.js')): os.remove(os.path.join(W, 'host.js'))
-D = '以食物为底，看 15 种语言怎样形容它们的味道，哪里有词，哪里没有。An open atlas of sensory words in 15 languages, built on foods.'
-h = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{D}">\n<link rel="canonical" href="https://lexicon.digitaste.ai/">\n<meta property="og:title" content="感官词语图鉴 · Atlas of sensory words">\n<meta property="og:description" content="{D}">\n<meta property="og:url" content="https://lexicon.digitaste.ai/">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Digitaste">\n<meta property="og:image" content="https://lexicon.digitaste.ai/share.png">\n<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="apple-touch-icon" href="icon.png">\n<style>html:not(.hasask) :is(#aOpen,#ask){{display:none!important}}</style>', h, count=1)
+D = 'How 15 languages describe the taste, texture and aroma of foods: 9,200 words, open data by Digitaste.'
+V = re.search(r"VERSION, DATE = '([^']+)', '([^']+)'", open(os.path.join(R, 'tools', 'build_about.py'), encoding='utf-8').read())
+LD = json.dumps({'@context': 'https://schema.org', '@type': 'Dataset', 'name': 'Atlas of sensory words', 'description': D, 'url': 'https://lexicon.digitaste.ai/', 'version': V[1], 'dateModified': V[2],
+    'license': 'https://creativecommons.org/licenses/by-sa/4.0/', 'isAccessibleForFree': True, 'inLanguage': ['zh', 'en', 'ja', 'ko', 'es', 'fr', 'it', 'hi', 'ar', 'id', 'th', 'pt', 'ru', 'de', 'tr'],
+    'creator': {'@type': 'Organization', 'name': 'Digitaste', 'legalName': 'Digitaste Pte. Ltd.', 'url': 'https://digitaste.ai'}, 'sameAs': 'https://github.com/Digitaste-PTE-LTD/sensory-lexicon',
+    'creditText': f'Digitaste. Atlas of sensory words. Version {V[1]}. 2026. https://lexicon.digitaste.ai. CC BY-SA 4.0.',
+    'distribution': {'@type': 'DataDownload', 'encodingFormat': 'application/zip', 'contentUrl': f'https://lexicon.digitaste.ai/download/atlas-of-sensory-words-{V[1]}.zip'}}, ensure_ascii=False)
+h = re.sub(r'<meta name="description"[^>]*>', f'<meta name="description" content="{D}">\n<link rel="canonical" href="https://lexicon.digitaste.ai/">\n<meta property="og:title" content="Atlas of sensory words">\n<meta property="og:description" content="{D}">\n<meta property="og:url" content="https://lexicon.digitaste.ai/">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Digitaste">\n<meta property="og:image" content="https://lexicon.digitaste.ai/share.png">\n<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n<script type="application/ld+json">{LD}</script>\n<link rel="apple-touch-icon" href="icon.png">\n<style>html:not(.hasask) :is(#aOpen,#ask){{display:none!important}}</style>', h, count=1)
 h = re.sub(r'<link rel="icon"[^>]*>', '<link rel="icon" href="icon.png" type="image/png">', h, count=1)
 # WeChat takes the first large picture of a page as the thumbnail of a shared link
 h = h.replace('<body>', '<body>\n<div style="display:none"><img src="icon.png" alt="" width="512" height="512"></div>', 1)

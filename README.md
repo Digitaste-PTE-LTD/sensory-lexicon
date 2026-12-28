@@ -2,7 +2,7 @@
 
 How 15 languages describe the taste, texture and aroma of foods. Live site: https://lexicon.digitaste.ai
 
-Version 0.9.4, trial version. Corrections and additions from native speakers are very welcome: open an issue, or write to us at https://www.digitaste.ai/contact/.
+Version 0.9.5, trial version. Corrections and additions from native speakers are very welcome: open an issue, or write to us at https://www.digitaste.ai/contact/.
 
 ![Atlas of sensory words](site/share.png)
 
@@ -46,16 +46,21 @@ Exposure `level`: 0 almost none, 1 below typical (below the 40th percentile of f
 
 ## Download
 
-- Tables only: [atlas-of-sensory-words-0.9.4.zip](https://lexicon.digitaste.ai/download/atlas-of-sensory-words-0.9.4.zip), the tables above without `exposure.csv`, because some of its original sources allow non-commercial use only.
+- Tables only: [atlas-of-sensory-words-0.9.5.zip](https://lexicon.digitaste.ai/download/atlas-of-sensory-words-0.9.5.zip), the tables above without `exposure.csv`, because some of its original sources allow non-commercial use only.
 - Everything: choose Code, then Download ZIP on this page, or `git clone https://github.com/Digitaste-PTE-LTD/sensory-lexicon.git`.
 
 ## How to credit
 
 Author: Digitaste Pte. Ltd., Singapore.
 
-> Digitaste. Atlas of sensory words. Version 0.9.4. 2026. https://lexicon.digitaste.ai. CC BY-SA 4.0.
+> Digitaste. Atlas of sensory words. Version 0.9.5. 2026. https://lexicon.digitaste.ai. CC BY-SA 4.0.
 
 On a website, app or product: Data from the Atlas of sensory words by Digitaste, CC BY-SA 4.0, lexicon.digitaste.ai. If you change the data, say what changed and release it under CC BY-SA 4.0. The same text in 15 languages is at https://lexicon.digitaste.ai/about/.
+
+## Other open work by Digitaste
+
+- [Atlas of the edible](https://edible.digitaste.ai/): the animals, plants, fungi and other things people eat
+- [The shape of a sense](https://digitasteid.com/): 65 sensory axes with their descriptors, a reference for this atlas
 
 ## Run it
 
